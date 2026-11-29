@@ -3,7 +3,7 @@ name: Synchronized adaptive short-video publisher scheduler
 on:
   schedule:
     # GitHub polls every five minutes; the persisted cadence decides whether all publishers start.
-    - cron: "*/5 * * * *"
+    - cron: "*/20 * * * *"
   workflow_dispatch:
 
 permissions:
