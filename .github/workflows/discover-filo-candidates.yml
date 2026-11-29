@@ -3,7 +3,7 @@ name: Persian-first Filo trend scout # expanded source sweep
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 */2 * * *"
+    - cron: "17 */6 * * *"
   push:
     paths:
       - ".github/workflows/discover-filo-candidates.yml"
