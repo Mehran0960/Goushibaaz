@@ -22,9 +22,10 @@ on:
       - "docs/CHANGELOG.md"
       - ".github/pull_request_template.md"
       - "README.md"
-  # Native cadence matches the 40-minute publication slot (36 maximum per rolling 24h).
+  # Two UTC schedules form an exact 40-minute cadence: 36 checks per 24 hours.
   schedule:
-    - cron: "*/40 * * * *"
+    - cron: "0,40 0,2,4,6,8,10,12,14,16,18,20,22 * * *"
+    - cron: "20 1,3,5,7,9,11,13,15,17,19,21,23 * * *"
   workflow_dispatch:
 
 permissions:
