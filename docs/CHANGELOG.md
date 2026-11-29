@@ -601,3 +601,13 @@
 - **موارد دست‌نخورده:** اسکن YouTube، کشف نامزدهای فیلو، cadence اصلی انتشار ۴۰ دقیقه و سقف ۳۶ عملیات در پنجرهٔ شناور ۲۴ساعته تغییری نکرده‌اند.
 - **آزمون/شواهد:** PR #100؛ آزمون‌های Filo native و shared cadence، YAML validation و publisher workflow در اجرای PR پاس شده‌اند.
 - **بازگشت:** برگرداندن cron به `*/5`؛ state و سوابق منتشرشده نیاز به reset ندارند.
+
+
+## 2026-11-29 — اصلاح dispatch فیلو و انتشار عمومی تأییدشده
+
+- محدوده: زمان‌بندی Cron در Cloudflare Worker خارجی `affilio-minute-dispatcher` که گردش‌کار مستقل `Goushibaaz/filo-native-republish.yml` را فعال می‌کند؛ سند مرجع `docs/FILO-NATIVE-REPUBLICATION.md`.
+- دلیل: Cron ده‌دقیقه‌ای با شرط `minute % 5 === 3` در کد dispatcher سازگار نبود و شاخهٔ فیلو را بیدار نمی‌کرد.
+- تغییر: Cron به `*/2,3,13,23,33,43,53 * * * *` اصلاح شد؛ بررسی دو‌دقیقه‌ای OfferChin حفظ و dispatch مستقل فیلو دوباره فعال شد.
+- ایمنی/مجوز: هیچ‌یک از گیت‌های مجوز بازنشر، سه نمونهٔ مستقل، رشد واقعی، کیفیت یا cooldown تغییر نکرد.
+- آزمون و اثر عملیاتی: اجرای ۰۹:۵۳ UTC به‌درستی بدون نامزد متوقف شد؛ اجرای ۰۹:۵۸ UTC با نتیجهٔ `public_verified` و HTTP 200 منتشر کرد. ویدئوی «راهنمای نقاشی شیر» با کد عمومی `HMJY6R3` در فیلو تأیید شد.
+- مرجع: GitHub Actions run [46249964542](https://github.com/Mehran0960/Goushibaaz/actions/runs/46249964542).
