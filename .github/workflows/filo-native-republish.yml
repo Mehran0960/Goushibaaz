@@ -24,7 +24,7 @@ on:
       - "README.md"
   # Native five-minute trigger; workflow_dispatch remains available for manual or authorized external dispatch.
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/20 * * * *"
   workflow_dispatch:
 
 permissions:
