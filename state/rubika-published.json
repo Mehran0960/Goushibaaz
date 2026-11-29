@@ -318,7 +318,12 @@
       "chatId": "c0EHrgB0fb431bf54ac2552d95d29b86",
       "uploadedAt": "2026-11-27T04:54:52.849Z",
       "messageId": "1984632735647781160",
-      "publishedAt": "2026-11-27T04:54:54.143Z"
+      "publishedAt": "2026-11-27T04:54:54.143Z",
+      "deleteAttempts": 1,
+      "lastDeleteAttemptAt": "2026-11-29T13:52:45.874Z",
+      "retentionStatus": "deleted",
+      "deletedAt": "2026-11-29T13:52:45.874Z",
+      "retentionFailure": null
     },
     {
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Kin_Wikipedia_25_30%22_AI_9x16_Caption.webm",
@@ -343,7 +348,7 @@
     "sha256": "f95b5976731857ae91c67b8701142d5b398b16a6c51c2151acf32e5c3362804e"
   },
   "lastRetentionRun": {
-    "checkedAt": "2026-11-28T20:27:55.778Z",
+    "checkedAt": "2026-11-29T13:52:45.874Z",
     "deleted": 1,
     "outsideApiWindow": 0,
     "failed": 0
