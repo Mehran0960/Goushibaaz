@@ -5,7 +5,7 @@
 - **گردش‌کار:** `.github/workflows/filo-native-republish.yml`
 - **دفتر وضعیت و جلوگیری از تکرار:** `state/filo-native-republished.json`
 - **گزارش هر اجرا:** `out/filo-native-republish.json` و Artifact همان اجرای GitHub Actions
-- **تاریخ آخرین بازبینی این سند:** ۱۸ نوامبر ۲۰۲۶
+- **تاریخ آخرین بازبینی این سند:** ۲۹ نوامبر ۲۰۲۶
 
 این سند مرجع عملیاتی پروژه است. README فقط خلاصه‌ای از این سند است؛ در صورت اختلاف، کد و workflow فعال و سپس گزارش/دفتر همان اجرای واقعی ملاک‌اند. تغییرات رفتاری و عملیاتی باید در [دفتر تغییرات](CHANGELOG.md) ثبت شوند.
 
@@ -269,3 +269,14 @@ Workflow فعال در main در حال حاضر این محرک‌ها را ت�
 - External source metadata may use a grounded title fallback when the title is sufficiently specific; fallback preserves source wording and does not fabricate scene details.
 - Rights checks remain fail-closed: Commons/Archive reuse still requires an accepted explicit license; Filo-native republishing still requires authoritative permission and audio/monetization/status checks. Privacy exposure, explicit graphic/sexual content, self-harm and dangerous weapon-making instructions remain content-level exclusions, not topic bans.
 - CI now covers the expanded quality, editorial, trend-discovery and global-search regressions. Production publication is not implied by code merge or CI success; separate production execution and public verification remain required.
+
+
+## 2026-11-29 — تأیید مجدد dispatch و انتشار عمومی پس از اصلاح Cron خارجی
+
+- **علت وقفهٔ dispatch:** Cron مربوط به Worker خارجی `affilio-minute-dispatcher` با شرط داخلی فیلو در `minute % 5 === 3` هم‌زمان نبود؛ زمان‌بندی ده‌دقیقه‌ای در دقیقه‌های صفر/ده اجرا می‌شد و شاخهٔ مستقل فیلو را فراخوانی نمی‌کرد.
+- **اصلاح عملیاتی:** Cron Worker خارجی به `*/2,3,13,23,33,43,53 * * * *` تغییر یافت؛ این الگو، بررسی‌های دو‌دقیقه‌ای OfferChin را حفظ می‌کند و دقیقه‌های ۳ mod 5 را نیز برای dispatch فیلو فعال می‌کند. این تغییر در تنظیم Cloudflare انجام شد، نه در کد مخزن Goushibaaz.
+- **شاهد اول:** اجرای ۰۹:۵۳:۰۸ UTC با موفقیت اجرا شد، اما هیچ نامزدی حداقل سه نمونهٔ مستقل و سرعت/شتاب مثبت لازم را نداشت؛ بنابراین به‌درستی هیچ ویدئویی منتشر نشد.
+- **شاهد انتشار قطعی:** اجرای ۰۹:۵۸:۰۸ تا ۰۹:۵۹:۳۸ UTC در GitHub Actions با نتیجهٔ موفق پایان یافت و `FILO_NATIVE_REPUBLISH_RESULT.status=public_verified` ثبت کرد. ویدئوی مجاز «آموزش نقاشی شیر/کودکانه» با عنوان بازنشر «راهنمای نقاشی شیر» منتشر شد؛ کد عمومی جدید `HMJY6R3` و پاسخ HTTP برابر ۲۰۰ بود. گزارش، `canRepublish=true` و عبور از guardهای انتشار را ثبت کرد.
+- **دامنهٔ اسکن:** ۱٬۹۹۱ مورد بررسی و ۱٬۸۰۳ مورد واجد شرایط فید؛ ۵۷ دسته با پوشش صفحهٔ اول کامل و ۴۲ صفحهٔ عمیق موفق، بدون خطای صفحه.
+- **ایمنی:** هیچ گیت مجوز، شتاب اندازه‌گیری‌شده، نمونه‌های مستقل، cooldown، سقف ۳۶ عملیات/۲۴ ساعت یا جلوگیری از تکرار تضعیف نشد. اجرای سبز به‌تنهایی ملاک نبود؛ فقط `public_verified` به‌عنوان انتشار واقعی پذیرفته شد.
+
