@@ -124,7 +124,10 @@
       "attemptedAt": "2026-11-27T04:54:26.046Z",
       "chatId": "-1004484936700",
       "messageId": "10",
-      "publishedAt": "2026-11-27T04:54:29.342Z"
+      "publishedAt": "2026-11-27T04:54:29.342Z",
+      "retentionStatus": "outside_api_window",
+      "retentionFailure": "platform_bot_api_cannot_delete_messages_at_or_after_48_hours",
+      "retentionCheckedAt": "2026-11-29T13:52:45.874Z"
     },
     {
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Kin_Wikipedia_25_30%22_AI_9x16_Caption.webm",
@@ -148,9 +151,9 @@
     "sha256": "f95b5976731857ae91c67b8701142d5b398b16a6c51c2151acf32e5c3362804e"
   },
   "lastRetentionRun": {
-    "checkedAt": "2026-11-28T12:26:12.943Z",
-    "deleted": 1,
-    "outsideApiWindow": 0,
+    "checkedAt": "2026-11-29T13:52:45.874Z",
+    "deleted": 0,
+    "outsideApiWindow": 1,
     "failed": 0
   }
 }
