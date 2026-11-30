@@ -1713,7 +1713,9 @@ function descriptionBasedTitleCandidate(sourceDescription, sourceTitle = '') {
     .replace(/^(?:(?:در\s+این\s+(?:ویدئو|ویدیو|کلیپ|فیلم)|موضوع\s+(?:این\s+)?ویدئو)\s*[:،؛-]?\s*)+/iu, '')
     .replace(/\s+/g, ' ')
     .trim();
-  if (!raw) return null;
+  // A short/generic caption must not override a more specific source headline.
+  // Only descriptions meeting Filo's safe minimum can contribute an alternate title.
+  if (!raw || raw.length < FILO_DESCRIPTION_MIN_CHARS) return null;
   const sentences = raw.split(/(?<=[.!؟])\s+|[\n\r]+/u);
   for (const rawSentence of sentences) {
     const sentence = rawSentence
