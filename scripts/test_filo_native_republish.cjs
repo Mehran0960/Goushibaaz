@@ -757,8 +757,8 @@ assert.equal(
 );
 assert.equal(
   createDistinctRepostTitle('طنز بهترین رفیق ها'),
-  'طنزِ بهترین رفیق‌ها',
-  'a specific comedy topic should be retained while removing generic lead-in'
+  'طنز بهترین رفیق ها',
+  'an already concise, topic-specific source title should be kept instead of a near-duplicate rewrite'
 );
 assert.equal(
   createDistinctRepostTitle('طنز دیدار پاریس ژرمن و بارسلونا'),
