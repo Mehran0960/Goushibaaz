@@ -356,11 +356,11 @@ function isExcludedEditorialContent(text) {
   // Low-value Wikipedia/Wikimedia-branded clips are not suitable for the Filo entertainment feed.
   // This is an editorial exclusion, separate from the item-level reuse-rights checks below.
   const sourceText = String(text || '');
-  if (/(?:\\bwikipedia\\b|\\bwikimedia\\b|\\bwiki[\\s_-]+foundation\\b|ویکی[\\s‌-]*پدیا|ویکی[\\s‌-]*مدیا)/i.test(sourceText)) {
+  if (/(?:\bwikipedia\b|\bwikimedia\b|\bwiki[\s_-]+foundation\b|ویکی[\s‌-]*پدیا|ویکی[\s‌-]*مدیا)/i.test(sourceText)) {
     return true;
   }
   // Content-level safeguards only. Current affairs, conflict reporting, religion and finance are not banned topics.
-  return /porn|nsfw|explicit sexual|sexual exploitation|revenge porn|gore|graphic violence|dismemberment|self.?harm|suicide|non.?consensual intimate|doxxing|how to (?:make|build) (?:a )?(?:bomb|weapon)|ساخت\\s*(?:بمب|مواد منفجره|سلاح)|آموزش\\s*(?:ساخت|تهیه)\\s*(?:بمب|مواد منفجره|سلاح)|انتشار تصاویر خصوصی بدون رضایت|افشای آدرس منزل|کد ملی افراد|پورنو|محتوای جنسی صریح|صحنه دلخراش|قطع عضو|خودکشی|خودآزاری/i.test(sourceText);
+  return /porn|nsfw|explicit sexual|sexual exploitation|revenge porn|gore|graphic violence|dismemberment|self.?harm|suicide|non.?consensual intimate|doxxing|how to (?:make|build) (?:a )?(?:bomb|weapon)|ساخت\s*(?:بمب|مواد منفجره|سلاح)|آموزش\s*(?:ساخت|تهیه)\s*(?:بمب|مواد منفجره|سلاح)|انتشار تصاویر خصوصی بدون رضایت|افشای آدرس منزل|کد ملی افراد|پورنو|محتوای جنسی صریح|صحنه دلخراش|قطع عضو|خودکشی|خودآزاری/i.test(sourceText);
 }
 
 function classifyCandidate(candidate) {
