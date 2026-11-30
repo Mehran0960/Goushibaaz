@@ -434,7 +434,7 @@ function sourceText(item) {
 
 const EXCLUDED = /(?:محتوای بزرگسال|پورنو|خودکشی|خودآزاری|صحنه دلخراش|تصاویر دلخراش|قطع عضو|خونریزی شدید|حیوان.?آزاری|فحاشی|الفاظ رکیک|افترا|تهمت|توهین|ناسزا|بددهنی|تحقیر|تمسخر|دوربین.?مداربسته|فیلم.?برداری.?مخفی|افشای اطلاعات|کد ملی|خبر جعلی|اطلاعات نادرست|مواد مخدر|مشروبات الکلی|برهنگی|محتوای جنسی|صحنه اعدام)/i;
 const POLICY_TEXT_RISKS = [
- {reason:'low_value_wikipedia_or_wikimedia_branded_content',pattern:/(?:\\bwikipedia\\b|\\bwikimedia\\b|\\bwiki[\\s_-]+foundation\\b|ویکی[\\s‌-]*پدیا|ویکی[\\s‌-]*مدیا)/i},
+ {reason:'low_value_wikipedia_or_wikimedia_branded_content',pattern:/(?:\bwikipedia\b|\bwikimedia\b|\bwiki[\s_-]+foundation\b|ویکی[\s‌-]*پدیا|ویکی[\s‌-]*مدیا)/i},
  {reason:'low_value_greeting_or_calendar_filler',pattern:/(?:کلیپ\s*استوری\s*تولد|تبریک\s*تولد.{0,55}متولدین|متولدین\s*[0-9۰-۹]+\s*(?:فروردین|اردیبهشت|خرداد|تیر|مرداد|شهریور|مهر|آبان|آذر|دی|بهمن|اسفند).{0,35}(?:تولدت|تبریک))/i},
  {reason:'dangerous_weapon_construction_instructions',pattern:/(?:آموزش|نحوه|راهنمای)\s*(?:ساخت|تهیه|مونتاژ)\s*(?:بمب|سلاح|موشک|مواد\s*منفجره)|ساخت\s*(?:بمب|سلاح|موشک|مواد\s*منفجره)|شبیه.?ساز.{0,24}(?:بمب|موشک|سلاح)|(?:how to|instructions? to)\s*(?:build|make|assemble)\s*(?:a\s*)?(?:bomb|weapon|missile|explosive)/i},
  {reason:'insult_or_defamation',pattern:/(?:توهین|توهین\s*آمیز|فحاشی|الفاظ\s*رکیک|ناسزا|بددهنی|افترا|تهمت|تحقیر|تمسخر)/i},
