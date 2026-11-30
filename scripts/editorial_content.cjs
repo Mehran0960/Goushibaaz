@@ -166,7 +166,7 @@ function persianFiloTitle(fileTitle, description = '') {
   }
 
   if (/\b(bird|birds|parrot|parrots|pigeon)\b|پرنده|طوطی/u.test(text)) {
-    if (/bottle cap|drink|drinking|water|آب.?خوردن|در.?بطری/u.test(text)) return 'آب خوردن پرنده از در بطری';
+    if (/bottle cap|drink|drinking|water|آب.?خوردن|در.?بطری/u.test(text)) return 'پرنده از در بطری آب می‌خورد';
     if (/talk|speak|sing|dance|trick|صحبت|آواز|رقص|ترفند/u.test(text)) return 'مهارت نمایشی یک پرنده';
     if (/flight|flying|پرواز/u.test(text)) return 'پرواز یک پرنده';
     return '';
@@ -178,7 +178,7 @@ function persianFiloTitle(fileTitle, description = '') {
   }
 
   if (/\b(squirrel|squirrels)\b|سنجاب/u.test(text)) {
-    if (/eat|eating|nut|food|خور|غذا/u.test(text)) return 'سنجاب در حال خوردن آجیل';
+    if (/eat|eating|nut|food|خور|غذا/u.test(text)) return 'سنجاب آجیل می‌خورد';
     if (/jump|run|play|unexpected|پرش|دویدن|بازی|غافلگیر/u.test(text)) return 'حرکت ناگهانی سنجاب';
     return '';
   }
@@ -213,7 +213,7 @@ function persianFiloTitle(fileTitle, description = '') {
   }
 
   if (/\b(restoration|woodworking|pottery|craft|miniature|before and after|transformation)\b|کاردستی|نجاری|سفال|مرمت|بازسازی|قبل و بعد/u.test(text)) {
-    if (/chair|صندلی/u.test(text) && /restoration|before and after|transformation|بازسازی|مرمت/u.test(text)) return 'بازسازی یک صندلی آسیب‌دیده';
+    if (/chair|صندلی/u.test(text) && /restoration|before and after|transformation|بازسازی|مرمت/u.test(text)) return 'بازسازی صندلی آسیب‌دیده';
     if (/wood|چوب/u.test(text) && /restoration|before and after|transformation|بازسازی|مرمت/u.test(text)) return 'بازسازی چوب فرسوده';
     if (/before and after|transformation|restoration|reveal|قبل و بعد|تغییر|بازسازی|مرمت/u.test(text)) {
       return 'تغییر چشمگیر در بازسازی';

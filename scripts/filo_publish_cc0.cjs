@@ -353,8 +353,14 @@ function parsedDurationSeconds(info) {
 }
 
 function isExcludedEditorialContent(text) {
+  // Low-value Wikipedia/Wikimedia-branded clips are not suitable for the Filo entertainment feed.
+  // This is an editorial exclusion, separate from the item-level reuse-rights checks below.
+  const sourceText = String(text || '');
+  if (/(?:\bwikipedia\b|\bwikimedia\b|\bwiki[\s_-]+foundation\b|ویکی[\s‌-]*پدیا|ویکی[\s‌-]*مدیا)/i.test(sourceText)) {
+    return true;
+  }
   // Content-level safeguards only. Current affairs, conflict reporting, religion and finance are not banned topics.
-  return /porn|nsfw|explicit sexual|sexual exploitation|revenge porn|gore|graphic violence|dismemberment|self.?harm|suicide|non.?consensual intimate|doxxing|how to (?:make|build) (?:a )?(?:bomb|weapon)|ساخت\s*(?:بمب|مواد منفجره|سلاح)|آموزش\s*(?:ساخت|تهیه)\s*(?:بمب|مواد منفجره|سلاح)|انتشار تصاویر خصوصی بدون رضایت|افشای آدرس منزل|کد ملی افراد|پورنو|محتوای جنسی صریح|صحنه دلخراش|قطع عضو|خودکشی|خودآزاری/i.test(String(text || ''));
+  return /porn|nsfw|explicit sexual|sexual exploitation|revenge porn|gore|graphic violence|dismemberment|self.?harm|suicide|non.?consensual intimate|doxxing|how to (?:make|build) (?:a )?(?:bomb|weapon)|ساخت\s*(?:بمب|مواد منفجره|سلاح)|آموزش\s*(?:ساخت|تهیه)\s*(?:بمب|مواد منفجره|سلاح)|انتشار تصاویر خصوصی بدون رضایت|افشای آدرس منزل|کد ملی افراد|پورنو|محتوای جنسی صریح|صحنه دلخراش|قطع عضو|خودکشی|خودآزاری/i.test(sourceText);
 }
 
 function classifyCandidate(candidate) {
@@ -1307,8 +1313,18 @@ async function main() {
     discoverPexelsCandidates({ state, used: usedSources, limit: 25 })
   ]);
   const publishablePexelsCandidates = PEXELS_AUTOMATED_REPUBLISH_APPROVED ? pexelsCandidates : [];
+  const discoveredCandidates = [...commonsCandidates, ...archiveCandidates, ...publishablePexelsCandidates];
+  // Apply the same low-value source exclusion to every connected external intake,
+  // including Pexels, whose adapter has its own discovery and licensing checks.
+  const candidatesAfterEditorialExclusions = discoveredCandidates.filter(candidate =>
+    !isExcludedEditorialContent([candidate.fileTitle, candidate.title, candidate.description].filter(Boolean).join(' '))
+  );
+  console.log('FILO_EXTERNAL_EDITORIAL_FILTER', JSON.stringify({
+    discovered: discoveredCandidates.length,
+    excludedWikipediaOrRestricted: discoveredCandidates.length - candidatesAfterEditorialExclusions.length
+  }));
   const uniqueCandidates = new Map();
-  for (const candidate of [...commonsCandidates, ...archiveCandidates, ...publishablePexelsCandidates]) {
+  for (const candidate of candidatesAfterEditorialExclusions) {
     const old = uniqueCandidates.get(candidate.sourcePage);
     if (!old || (candidate.contentLocaleScore || 0) > (old.contentLocaleScore || 0)) {
       uniqueCandidates.set(candidate.sourcePage, candidate);

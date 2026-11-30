@@ -90,7 +90,7 @@ const MAX_PACING_WAIT_MS = 0;
 const MAX_DETAIL_CHECKS = 90;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 8;
-const TITLE_REWRITE_POLICY_VERSION = 11;
+const TITLE_REWRITE_POLICY_VERSION = 12;
 const FILO_TITLE_MIN_CHARS = 12;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -434,6 +434,7 @@ function sourceText(item) {
 
 const EXCLUDED = /(?:محتوای بزرگسال|پورنو|خودکشی|خودآزاری|صحنه دلخراش|تصاویر دلخراش|قطع عضو|خونریزی شدید|حیوان.?آزاری|فحاشی|الفاظ رکیک|افترا|تهمت|توهین|ناسزا|بددهنی|تحقیر|تمسخر|دوربین.?مداربسته|فیلم.?برداری.?مخفی|افشای اطلاعات|کد ملی|خبر جعلی|اطلاعات نادرست|مواد مخدر|مشروبات الکلی|برهنگی|محتوای جنسی|صحنه اعدام)/i;
 const POLICY_TEXT_RISKS = [
+ {reason:'low_value_wikipedia_or_wikimedia_branded_content',pattern:/(?:\bwikipedia\b|\bwikimedia\b|\bwiki[\s_-]+foundation\b|ویکی[\s‌-]*پدیا|ویکی[\s‌-]*مدیا)/i},
  {reason:'low_value_greeting_or_calendar_filler',pattern:/(?:کلیپ\s*استوری\s*تولد|تبریک\s*تولد.{0,55}متولدین|متولدین\s*[0-9۰-۹]+\s*(?:فروردین|اردیبهشت|خرداد|تیر|مرداد|شهریور|مهر|آبان|آذر|دی|بهمن|اسفند).{0,35}(?:تولدت|تبریک))/i},
  {reason:'dangerous_weapon_construction_instructions',pattern:/(?:آموزش|نحوه|راهنمای)\s*(?:ساخت|تهیه|مونتاژ)\s*(?:بمب|سلاح|موشک|مواد\s*منفجره)|ساخت\s*(?:بمب|سلاح|موشک|مواد\s*منفجره)|شبیه.?ساز.{0,24}(?:بمب|موشک|سلاح)|(?:how to|instructions? to)\s*(?:build|make|assemble)\s*(?:a\s*)?(?:bomb|weapon|missile|explosive)/i},
  {reason:'insult_or_defamation',pattern:/(?:توهین|توهین\s*آمیز|فحاشی|الفاظ\s*رکیک|ناسزا|بددهنی|افترا|تهمت|تحقیر|تمسخر)/i},
@@ -1663,18 +1664,24 @@ function compactHookTitle(value) {
     .replace(/^بهترین\s+رفیق(?:‌)?ها\s+در\s+قاب\s+طنز$/u, 'طنزِ بهترین رفیق‌ها')
     .replace(/^واکنش\s+بامزه\s+(.+?)\s+به\s+اتفاق\s+غیرمنتظره$/u, 'واکنش بامزه $1')
     .replace(/^تبریک\s+تولد\s+به\s+متولد\s+/u, 'تولد متولدین ')
+    .replace(/^سنجاب\s+در\s+حال\s+خوردن\s+آجیل$/u, 'سنجاب آجیل می‌خورد')
+    .replace(/^آب\s+خوردن\s+پرنده\s+از\s+در\s+بطری$/u, 'پرنده از در بطری آب می‌خورد')
     .replace(/پاک کردن/gu, 'پاک‌کردن')
     .replace(/یزدی ها/gu, 'یزدی‌ها')
     .replace(/\s+/g, ' ')
     .trim();
 
-  // Remove weak modifiers before trimming; never cut a name or the core action
-  // merely to satisfy the preferred length.
-  if (title.length > 52) {
-    title = title
-      .replace(/(^|\s)(?:بسیار|خیلی|فوق‌العاده|باورنکردنی|جذاب|دیدنی|تماشایی)(?:\s+و)?(?=\s|$)/gu, ' ')
-      .replace(/\s+/g, ' ')
-      .trim();
+  // Drop generic praise even from otherwise-short titles, but keep the rewrite
+  // only when it remains a complete, subject-bearing headline.
+  const withoutFiller = title
+    .replace(/(^|\s)(?:بسیار|خیلی|فوق‌العاده|باورنکردنی|جذاب|دیدنی|تماشایی)(?:\s+و)?(?=\s|$)/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (withoutFiller !== title &&
+      withoutFiller.length >= FILO_TITLE_MIN_CHARS &&
+      editorialTitleTokens(withoutFiller).length >= 2 &&
+      !hasIncompleteEditorialTitle(withoutFiller)) {
+    title = withoutFiller;
   }
   if (title.length > 64) {
     const prefix = title.slice(0, 65);
@@ -1689,12 +1696,15 @@ function hookTitleScore(value) {
   const words = editorialTitleTokens(title);
   const wordCount = title.split(/\s+/u).filter(Boolean).length;
   let score = 0;
-  if (wordCount >= 3 && wordCount <= 5) score += 12;
-  else if (wordCount === 2 || wordCount === 6) score += 7;
-  else if (wordCount >= 8) score -= 8;
-  if (title.length <= 38) score += 8;
-  else if (title.length <= 52) score += 5;
-  else if (title.length > 64) score -= 6;
+  if (wordCount >= 3 && wordCount <= 4) score += 14;
+  else if (wordCount === 2 || wordCount === 5) score += 8;
+  else if (wordCount === 6) score += 3;
+  else if (wordCount >= 7) score -= 10;
+  if (title.length <= 22) score += 10;
+  else if (title.length <= 32) score += 7;
+  else if (title.length <= 42) score += 4;
+  else if (title.length <= 52) score += 1;
+  else score -= 8;
   if (/(?:واکنش|شوت|گل|دریبل|پرش|بازسازی|پخت|ساخت|شوخی|همخوانی|رقص|شعبده|غافلگیری|مربا)/u.test(title)) score += 4;
   if (words.length < 2) score -= 20;
   if (/(?:جذاب|باورنکردنی|دیدنی|تماشایی|عالی|خاص)/u.test(title) && words.length < 3) score -= 3;
