@@ -18,6 +18,8 @@ const {
 const { inspectFiloUrlImportCandidate, isVerticalMediaForUrlImport } = require('./filo_url_import.cjs');
 const ACCOUNT = 'https://ifilo.net';
 const CC0_LICENSE_URL = 'https://creativecommons.org/publicdomain/zero/1.0/';
+// Wikimedia Commons is intentionally disabled for Filo because its current candidates have poor editorial fit.
+const WIKIMEDIA_COMMONS_DISCOVERY_ENABLED = false;
 const STATE_PATH = path.join('state', 'filo-published.json');
 const VIDEO_DIR = path.join(process.cwd(), 'work', 'filo-publish');
 const INPUT_FILE = path.join(VIDEO_DIR, 'source-video.bin');
@@ -378,6 +380,13 @@ function sourceVerticalScore(width, height) {
 }
 
 async function discoverCommercialCandidates(state) {
+  if (!WIKIMEDIA_COMMONS_DISCOVERY_ENABLED) {
+    console.log('FILO_DISCOVERY_SOURCE_DISABLED', JSON.stringify({
+      source: 'Wikimedia Commons',
+      reason: 'editorial_fit'
+    }));
+    return [];
+  }
   const used = new Set((state.posts || [])
     .filter(item => ACTIVE_SOURCE_STATUSES.has(item.status) || item.status === 'ineligible_source')
     .map(item => item.sourcePage));
@@ -1326,7 +1335,8 @@ async function main() {
     }))
   }));
   console.log('FILO_DISCOVERY_SOURCE_COVERAGE', JSON.stringify({
-    wikimedia_commons_queries: COMMONS_SEARCHES.length,
+    wikimedia_commons_enabled: WIKIMEDIA_COMMONS_DISCOVERY_ENABLED,
+    wikimedia_commons_queries: WIKIMEDIA_COMMONS_DISCOVERY_ENABLED ? COMMONS_SEARCHES.length : 0,
     internet_archive_queries: ARCHIVE_SEARCH_TERMS.length,
     eligible_commons: commonsCandidates.length,
     eligible_internet_archive: archiveCandidates.length,
