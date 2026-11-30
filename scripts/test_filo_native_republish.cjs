@@ -717,6 +717,9 @@ assert.equal(editorialTitleQualityReason('روش پخت خورشت بامیه ب
 assert.equal(compactHookTitle('روش پخت خورشت بامیه با مرغ'), 'پخت خورشت بامیه با مرغ');
 assert.equal(compactHookTitle('روش یزدی ها برای پاک کردن انار'), 'پاک‌کردن انار به سبک یزدی‌ها');
 assert.ok(hookTitleScore('پخت خورشت بامیه با مرغ') > hookTitleScore('روش آماده‌سازی یک غذای بسیار جذاب و فوق‌العاده'));
+const trimmedHook = compactHookTitle('این حرکت بسیار جذاب و تماشایی در فوتبال برای همه تماشاگران یک مسابقه محلی اتفاق افتاد');
+assert.doesNotMatch(trimmedHook, /بسیار|جذاب|تماشایی/u,
+  'long hooks should remove generic Persian praise words before shortening');
 assert.ok(createDistinctRepostTitle('طرز تهیه خورشت بامیه با مرغ').split(/\s+/u).length <= 6,
   'ordinary video titles should lead with the actual subject in a compact hook');
 
