@@ -19,7 +19,7 @@ assert.equal(persianTitle('Cat Playing with a Ball', ''), 'بازی گربه ب�
 assert.equal(persianTitle('Squirrel eating a nut', ''), 'سنجاب در حال خوردن آجیل');
 assert.equal(persianTitle('Unexpected football trick shot', ''), 'شوت مهارتی در فوتبال');
 assert.equal(persianTitle('Bird Drinking Water from Bottle Cap', ''), 'آب خوردن پرنده از در بطری');
-assert.equal(persianTitle('Wood restoration before and after', 'A damaged chair is transformed'), 'بازسازی یک صندلی قدیمی');
+assert.equal(persianTitle('Wood restoration before and after', 'A damaged chair is transformed'), 'بازسازی یک صندلی آسیب‌دیده');
 assert.equal(persianTitle('Cooking food art', ''), '', 'generic cooking metadata must not generate a generic caption');
 
 for (const title of [
@@ -28,7 +28,7 @@ for (const title of [
   persianTitle('Bird Drinking Water from Bottle Cap', '')
 ]) {
   assert.ok(title.length <= 52, 'titles should stay compact');
-  assert.equal(/[\\u{1F300}-\\u{1FAFF}]/u.test(title), false, 'Filo titles should not contain emoji');
+  assert.equal(/\\p{Extended_Pictographic}/u.test(title), false, 'Filo titles should not contain emoji');
 }
 
 console.log('EDITORIAL_CONTENT_TESTS_PASSED');
