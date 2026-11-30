@@ -151,7 +151,7 @@ jobs:
           assert.ok(policy.platform_profiles && policy.platform_profiles.filo);
           console.log('CONTENT_POLICY_JSON_OK');
           NODE
-          check_contains .github/workflows/dispatch-short-publishers.yml '    - cron: "*/5 * * * *"'
+          check_contains .github/workflows/dispatch-short-publishers.yml '    - cron: "*/20 * * * *"'
           check_contains scripts/synchronized_scheduler.cjs 'const MAX_DESTINATION_STARTS_PER_UTC_DAY = 1200;'
           check_contains scripts/synchronized_scheduler.cjs 'const FUTURE_PLATFORM_RESERVE = 3 + OPTIONAL_DESTINATION_RESERVE;'
           check_contains scripts/synchronized_scheduler.cjs 'const INTERVALS = [5, 8, 10, 15'
