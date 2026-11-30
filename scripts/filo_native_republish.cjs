@@ -1672,7 +1672,7 @@ function compactHookTitle(value) {
   // merely to satisfy the preferred length.
   if (title.length > 52) {
     title = title
-      .replace(/\b(?:بسیار|خیلی|فوق‌العاده|باورنکردنی|جذاب|دیدنی|تماشایی)\b/gu, ' ')
+      .replace(/(^|\s)(?:بسیار|خیلی|فوق‌العاده|باورنکردنی|جذاب|دیدنی|تماشایی)(?:\s+و)?(?=\s|$)/gu, ' ')
       .replace(/\s+/g, ' ')
       .trim();
   }
