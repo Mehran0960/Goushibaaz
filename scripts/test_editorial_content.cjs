@@ -6,6 +6,8 @@ const { looksRelevant, persianTitle, persianFiloTitle } = require('./editorial_c
 assert.equal(looksRelevant('Cat Jumpscare', 'A cat suddenly jumps in front of the camera'), true);
 assert.equal(looksRelevant('Unexpected football trick shot', ''), true);
 assert.equal(looksRelevant('Satisfying pottery process', ''), true);
+assert.equal(persianTitle('Cat Jumpscare', ''), 'پرش یا واکنش ناگهانی گربه',
+  'the shared Telegram/Bale/Rubika title policy must remain unchanged');
 assert.equal(persianFiloTitle('Commons challenge', ''), '', 'generic source labels must not become publication captions');
 assert.equal(persianFiloTitle('Redcurrant jam recipe 19', ''), 'مربای انگورفرنگی قرمز');
 assert.equal(looksRelevant('دوربین مخفی ایرانی', 'یک موقعیت طنز'), true);
