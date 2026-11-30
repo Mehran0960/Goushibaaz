@@ -727,7 +727,7 @@ assert.equal(
 );
 assert.equal(
   createDistinctRepostTitle('پاک کردن انار به سبک یزدی ها'),
-  'پاک کردن انار به سبک یزدی ها',
+  'پاک‌کردن انار به سبک یزدی‌ها',
   'a safe style-based title rewrite should keep the original claim and vary its wording'
 );
 assert.equal(
