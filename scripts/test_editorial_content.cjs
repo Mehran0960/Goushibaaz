@@ -1,31 +1,31 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const { looksRelevant, persianTitle } = require('./editorial_content.cjs');
+const { looksRelevant, persianTitle, persianFiloTitle } = require('./editorial_content.cjs');
 
 assert.equal(looksRelevant('Cat Jumpscare', 'A cat suddenly jumps in front of the camera'), true);
 assert.equal(looksRelevant('Unexpected football trick shot', ''), true);
 assert.equal(looksRelevant('Satisfying pottery process', ''), true);
-assert.equal(persianTitle('Commons challenge', ''), '', 'generic source labels must not become publication captions');
-assert.equal(persianTitle('Redcurrant jam recipe 19', ''), 'مربای انگورفرنگی قرمز');
+assert.equal(persianFiloTitle('Commons challenge', ''), '', 'generic source labels must not become publication captions');
+assert.equal(persianFiloTitle('Redcurrant jam recipe 19', ''), 'مربای انگورفرنگی قرمز');
 assert.equal(looksRelevant('دوربین مخفی ایرانی', 'یک موقعیت طنز'), true);
 assert.equal(looksRelevant('Iranian political protest', 'A street demonstration'), true,
   'editorial title rules must not become a topic allowlist');
-assert.equal(persianTitle('Iranian political protest', 'A street demonstration'), 'Iranian political protest',
+assert.equal(persianFiloTitle('Iranian political protest', 'A street demonstration'), 'Iranian political protest',
   'unknown topics may use a concise factual source title');
 
-assert.equal(persianTitle('Cat Jumpscare', ''), 'واکنش ناگهانی گربه');
-assert.equal(persianTitle('Cat Playing with a Ball', ''), 'بازی گربه با توپ');
-assert.equal(persianTitle('Squirrel eating a nut', ''), 'سنجاب در حال خوردن آجیل');
-assert.equal(persianTitle('Unexpected football trick shot', ''), 'شوت مهارتی در فوتبال');
-assert.equal(persianTitle('Bird Drinking Water from Bottle Cap', ''), 'آب خوردن پرنده از در بطری');
-assert.equal(persianTitle('Wood restoration before and after', 'A damaged chair is transformed'), 'بازسازی یک صندلی آسیب‌دیده');
-assert.equal(persianTitle('Cooking food art', ''), '', 'generic cooking metadata must not generate a generic caption');
+assert.equal(persianFiloTitle('Cat Jumpscare', ''), 'واکنش ناگهانی گربه');
+assert.equal(persianFiloTitle('Cat Playing with a Ball', ''), 'بازی گربه با توپ');
+assert.equal(persianFiloTitle('Squirrel eating a nut', ''), 'سنجاب در حال خوردن آجیل');
+assert.equal(persianFiloTitle('Unexpected football trick shot', ''), 'شوت مهارتی در فوتبال');
+assert.equal(persianFiloTitle('Bird Drinking Water from Bottle Cap', ''), 'آب خوردن پرنده از در بطری');
+assert.equal(persianFiloTitle('Wood restoration before and after', 'A damaged chair is transformed'), 'بازسازی یک صندلی آسیب‌دیده');
+assert.equal(persianFiloTitle('Cooking food art', ''), '', 'generic cooking metadata must not generate a generic caption');
 
 for (const title of [
-  persianTitle('Cat Jumpscare', ''),
-  persianTitle('Unexpected football trick shot', ''),
-  persianTitle('Bird Drinking Water from Bottle Cap', '')
+  persianFiloTitle('Cat Jumpscare', ''),
+  persianFiloTitle('Unexpected football trick shot', ''),
+  persianFiloTitle('Bird Drinking Water from Bottle Cap', '')
 ]) {
   assert.ok(title.length <= 52, 'titles should stay compact');
   assert.equal(/\p{Extended_Pictographic}/u.test(title), false, 'Filo titles should not contain emoji');
