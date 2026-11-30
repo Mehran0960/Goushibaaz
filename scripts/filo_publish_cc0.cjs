@@ -5,7 +5,7 @@ const { chromium } = require('playwright');
 const { rankCandidates, buildTrendWeights } = require('./quality_rank.cjs');
 const { buildTrendSearches, rotateSearchBatch } = require('./trend_discovery.cjs');
 const { probeMedia, validateSourceOrientation, convertToPortrait } = require('./media_format.cjs');
-const { looksRelevant, persianTitle } = require('./editorial_content.cjs');
+const { looksRelevant, persianFiloTitle } = require('./editorial_content.cjs');
 const { appendFiloEndCard } = require('./filo_endcard.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
 const { discoverPexelsCandidates, PEXELS_LICENSE_URL } = require('./pexels_source.cjs');
@@ -284,7 +284,7 @@ function descriptionForCandidate(candidate) {
     : licenseType === 'CC BY-SA 4.0'
       ? 'https://creativecommons.org/licenses/by-sa/4.0/'
       : CC0_LICENSE_URL);
-  const title = candidate.title || persianTitle(candidate.fileTitle, candidate.description);
+  const title = candidate.title || persianFiloTitle(candidate.fileTitle, candidate.description);
   const topic = persianTopicLabel(candidate);
   const changeNote = 'تغییرات انجام‌شده: قاب‌بندی عمودی ۹:۱۶ بدون برش تصویر اصلی، حفظ صدای موجود و افزودن کارت پایانی معرفی گوشی‌باز در فیلو.';
   return [
@@ -470,7 +470,7 @@ async function discoverCommercialCandidates(state) {
       };
       candidate.contentLocaleScore = Math.max(candidateContentPriority(candidate), search.localPriority ? 1 : 0);
       candidate.sourceVerticalScore = sourceVerticalScore(candidate.sourceWidth, candidate.sourceHeight);
-      candidate.title = persianTitle(candidate.fileTitle, candidate.description);
+      candidate.title = persianFiloTitle(candidate.fileTitle, candidate.description);
       if (!candidate.title) continue;
       candidate.descriptionText = descriptionForCandidate(candidate);
       const previousCandidate = found.get(sourcePage);
@@ -731,7 +731,7 @@ async function discoverInternetArchiveCandidates(state) {
           };
           candidate.contentLocaleScore = Math.max(candidateContentPriority(candidate), candidate.localPriorityQuery ? 1 : 0);
           candidate.sourceVerticalScore = sourceVerticalScore(candidate.sourceWidth, candidate.sourceHeight);
-          candidate.title = persianTitle(candidate.fileTitle, candidate.description);
+          candidate.title = persianFiloTitle(candidate.fileTitle, candidate.description);
           if (!candidate.title) continue;
           candidate.descriptionText = descriptionForCandidate(candidate);
           found.push(candidate);
