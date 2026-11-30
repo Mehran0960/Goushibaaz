@@ -1,3 +1,9 @@
+## 2026-11-30 — اصلاح assertion قدیمی همگام‌سازی اعتبارنامهٔ Cloudflare
+
+- **علت:** validator عمومی هنوز وجود cloudflare/wrangler-action@v4 را در deploy-goushibaaz.yml الزام می‌کرد، درحالی‌که workflow فعلی از GitHub OIDC و endpoint اختصاصی sync-youtube-key استفاده می‌کند.
+- **تغییر:** assertion به بررسی دریافت OIDC token با audience مورد انتظار و مسیر واقعی sync-youtube-key تغییر کرد.
+- **اثر:** فقط CI و مستندات اصلاح شدند؛ هیچ secret، Worker، credential، انتشار یا زمان‌بندی عملیاتی تغییر نکرد.
+
 ## 2026-11-30 — هم‌راستاسازی validator با زمان‌بندی واقعی ناشرهای مشترک
 
 - **علت:** validator عمومی برای .github/workflows/dispatch-short-publishers.yml هنوز cron قدیمی پنج‌دقیقه‌ای را الزام می‌کرد، درحالی‌که workflow واقعی از cron بیست‌دقیقه‌ای استفاده می‌کند.
