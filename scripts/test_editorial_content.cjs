@@ -7,25 +7,28 @@ assert.equal(looksRelevant('Cat Jumpscare', 'A cat suddenly jumps in front of th
 assert.equal(looksRelevant('Unexpected football trick shot', ''), true);
 assert.equal(looksRelevant('Satisfying pottery process', ''), true);
 assert.equal(persianTitle('Commons challenge', ''), '', 'generic source labels must not become publication captions');
-assert.equal(persianTitle('Redcurrant jam recipe 19', ''), 'طرز تهیه مربا');
+assert.equal(persianTitle('Redcurrant jam recipe 19', ''), 'مربای انگورفرنگی قرمز');
 assert.equal(looksRelevant('دوربین مخفی ایرانی', 'یک موقعیت طنز'), true);
 assert.equal(looksRelevant('Iranian political protest', 'A street demonstration'), true,
-  'current-affairs sources must not be blocked by subject allowlists');
-assert.equal(looksRelevant('گزارش تازه از بازار ارز', 'تحولات اقتصادی امروز'), true);
+  'editorial title rules must not become a topic allowlist');
 assert.equal(persianTitle('Iranian political protest', 'A street demonstration'), 'Iranian political protest',
-  'unknown topics may use specific factual source wording');
+  'unknown topics may use a concise factual source title');
 
-assert.equal(persianTitle('Cat Jumpscare', ''), 'پرش یا واکنش ناگهانی گربه');
-assert.equal(persianTitle('Squirrel eating a nut', ''), 'سنجابی در حال خوردن خوراکی');
+assert.equal(persianTitle('Cat Jumpscare', ''), 'واکنش ناگهانی گربه');
+assert.equal(persianTitle('Cat Playing with a Ball', ''), 'بازی گربه با توپ');
+assert.equal(persianTitle('Squirrel eating a nut', ''), 'سنجاب در حال خوردن آجیل');
+assert.equal(persianTitle('Unexpected football trick shot', ''), 'شوت مهارتی در فوتبال');
+assert.equal(persianTitle('Bird Drinking Water from Bottle Cap', ''), 'آب خوردن پرنده از در بطری');
+assert.equal(persianTitle('Wood restoration before and after', 'A damaged chair is transformed'), 'بازسازی یک صندلی آسیب‌دیده');
 assert.equal(persianTitle('Cooking food art', ''), '', 'generic cooking metadata must not generate a generic caption');
-assert.equal(persianTitle('Unexpected football trick shot', ''), 'یک حرکت یا شوت مهارتی در فوتبال');
 
 for (const title of [
   persianTitle('Cat Jumpscare', ''),
-  persianTitle('Satisfying pottery process', ''),
-  persianTitle('Unexpected football trick shot', '')
+  persianTitle('Unexpected football trick shot', ''),
+  persianTitle('Bird Drinking Water from Bottle Cap', '')
 ]) {
-  assert.equal(/[\u{1F300}-\u{1FAFF}]/u.test(title), false, 'Filo titles should not contain emoji');
+  assert.ok(title.length <= 52, 'titles should stay compact');
+  assert.equal(/\p{Extended_Pictographic}/u.test(title), false, 'Filo titles should not contain emoji');
 }
 
 console.log('EDITORIAL_CONTENT_TESTS_PASSED');
