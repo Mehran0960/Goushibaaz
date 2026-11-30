@@ -79,7 +79,9 @@ function persianTitle(fileTitle, description = '') {
     return '';
   }
   if (/\b(football|soccer|basketball|trick shot|parkour|freestyle|sports? skill|goal|dunk|skateboard)\b|فوتبال|بسکتبال|ورزش|دریبل|حرکت نمایشی|اسکیت/.test(text)) {
-    if (/dunk|دانک/u.test(text)) return 'دانک تماشایی بسکتبال';
+    if (/dunk|basketball|بسکتبال/u.test(text)) {
+      return /dunk/u.test(text) ? 'دانک تماشایی بسکتبال' : 'حرکت مهارتی بسکتبال';
+    }
     if (/trick shot|shot|free kick|long.?range|شوت|گل/u.test(text)) {
       if (/football|soccer|فوتبال|free kick|penalty/u.test(text)) return 'شوت مهارتی در فوتبال';
       if (/basketball|بسکتبال|hoop/u.test(text)) return 'شوت مهارتی بسکتبال';
@@ -90,7 +92,6 @@ function persianTitle(fileTitle, description = '') {
       if (/basketball|بسکتبال/u.test(text)) return 'دریبل مهارتی بسکتبال';
       return 'دریبل مهارتی ورزشی';
     }
-    if (/basketball|بسکتبال/u.test(text)) return 'حرکت مهارتی بسکتبال';
     if (/freestyle|impossible|skill|parkour|مهارت|حرکت نمایشی/u.test(text)) {
       return /football|soccer|فوتبال/u.test(text) ? 'حرکت مهارتی در فوتبال' : 'اجرای یک مهارت ورزشی';
     }
@@ -183,15 +184,23 @@ function persianFiloTitle(fileTitle, description = '') {
   }
 
   if (/\b(football|soccer|basketball|trick shot|parkour|freestyle|sports? skill|goal|dunk|skateboard)\b|فوتبال|بسکتبال|ورزش|دریبل|حرکت نمایشی|اسکیت/u.test(text)) {
-    if (/dunk|بسکتبال/u.test(text)) return /dunk/u.test(text) ? 'دانک تماشایی بسکتبال' : 'حرکت مهارتی بسکتبال';
-    if (/trick shot|shot|free kick|long.?range|شوت|گل/u.test(text)) return 'شوت مهارتی در فوتبال';
-    if (/dribble|دریبل/u.test(text)) return 'دریبل مهارتی در فوتبال';
+    if (/dunk|دانک/u.test(text)) return 'دانک تماشایی بسکتبال';
+    if (/trick shot|shot|free kick|long.?range|شوت|گل/u.test(text)) {
+      if (/football|soccer|فوتبال|free kick|penalty/u.test(text)) return 'شوت مهارتی در فوتبال';
+      if (/basketball|بسکتبال|hoop/u.test(text)) return 'شوت مهارتی بسکتبال';
+      return 'شوت مهارتی ورزشی';
+    }
+    if (/dribble|دریبل/u.test(text)) {
+      if (/football|soccer|فوتبال/u.test(text)) return 'دریبل مهارتی فوتبال';
+      if (/basketball|بسکتبال/u.test(text)) return 'دریبل مهارتی بسکتبال';
+      return 'دریبل مهارتی ورزشی';
+    }
+    if (/basketball|بسکتبال/u.test(text)) return 'حرکت مهارتی بسکتبال';
     if (/freestyle|impossible|skill|parkour|مهارت|حرکت نمایشی/u.test(text)) {
       return /football|soccer|فوتبال/u.test(text) ? 'حرکت مهارتی در فوتبال' : 'اجرای یک مهارت ورزشی';
     }
     return '';
   }
-
   if (/\b(optical illusion|brain teaser|puzzle)\b|خطای دید|معما/u.test(text)) {
     if (/optical illusion|illusion|خطای دید/u.test(text)) return 'خطای دید در یک تصویر';
     return 'معمای تصویری';
