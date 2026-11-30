@@ -28,7 +28,7 @@ for (const title of [
   persianTitle('Bird Drinking Water from Bottle Cap', '')
 ]) {
   assert.ok(title.length <= 52, 'titles should stay compact');
-  assert.equal(/\\p{Extended_Pictographic}/u.test(title), false, 'Filo titles should not contain emoji');
+  assert.equal(/\p{Extended_Pictographic}/u.test(title), false, 'Filo titles should not contain emoji');
 }
 
 console.log('EDITORIAL_CONTENT_TESTS_PASSED');
