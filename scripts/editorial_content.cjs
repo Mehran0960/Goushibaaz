@@ -91,7 +91,7 @@ function persianTitle(fileTitle, description = '') {
 
   if (/\b(football|soccer|basketball|trick shot|parkour|freestyle|sports? skill|goal|dunk|skateboard)\b|فوتبال|بسکتبال|ورزش|دریبل|حرکت نمایشی|اسکیت/u.test(text)) {
     if (/dunk|بسکتبال/u.test(text)) return /dunk/u.test(text) ? 'دانک تماشایی بسکتبال' : 'حرکت مهارتی بسکتبال';
-    if (/free kick|long.?range|شوت|گل/u.test(text)) return 'شوت مهارتی در فوتبال';
+    if (/trick shot|shot|free kick|long.?range|شوت|گل/u.test(text)) return 'شوت مهارتی در فوتبال';
     if (/dribble|دریبل/u.test(text)) return 'دریبل مهارتی در فوتبال';
     if (/trick shot|freestyle|impossible|skill|parkour|مهارت|حرکت نمایشی/u.test(text)) {
       return /football|soccer|فوتبال/u.test(text) ? 'حرکت مهارتی در فوتبال' : 'اجرای یک مهارت ورزشی';
@@ -111,7 +111,7 @@ function persianTitle(fileTitle, description = '') {
   }
 
   if (/\b(restoration|woodworking|pottery|craft|miniature|before and after|transformation)\b|کاردستی|نجاری|سفال|مرمت|بازسازی|قبل و بعد/u.test(text)) {
-    if (/chair|صندلی/u.test(text) && /restoration|before and after|transformation|بازسازی|مرمت/u.test(text)) return 'بازسازی یک صندلی قدیمی';
+    if (/chair|صندلی/u.test(text) && /restoration|before and after|transformation|بازسازی|مرمت/u.test(text)) return 'بازسازی یک صندلی آسیب‌دیده';
     if (/wood|چوب/u.test(text) && /restoration|before and after|transformation|بازسازی|مرمت/u.test(text)) return 'بازسازی چوب فرسوده';
     if (/before and after|transformation|restoration|reveal|قبل و بعد|تغییر|بازسازی|مرمت/u.test(text)) {
       return 'تغییر چشمگیر در بازسازی';
