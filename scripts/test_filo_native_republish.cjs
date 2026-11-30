@@ -82,6 +82,8 @@ const {
   shouldStopCategoryPagination,
   editorialTitleTokens,
   createDistinctRepostTitle,
+  compactHookTitle,
+  hookTitleScore,
   descriptionBasedTitleCandidate,
   topicDuplicateMatch,
   isCandidateLevelFiloRejection
@@ -712,14 +714,20 @@ assert.equal(editorialTitleQualityReason('پارت ۱۹'), 'title_generic_episod
 assert.equal(editorialTitleQualityReason('روش پخت خورشت بامیه با مرغ'), null,
   'specific subject-driven cooking titles must remain eligible');
 
+assert.equal(compactHookTitle('روش پخت خورشت بامیه با مرغ'), 'پخت خورشت بامیه با مرغ');
+assert.equal(compactHookTitle('روش یزدی ها برای پاک کردن انار'), 'پاک کردن انار به سبک یزدی ها');
+assert.ok(hookTitleScore('پخت خورشت بامیه با مرغ') > hookTitleScore('روش آماده‌سازی یک غذای بسیار جذاب و فوق‌العاده'));
+assert.ok(createDistinctRepostTitle('طرز تهیه خورشت بامیه با مرغ').split(/\s+/u).length <= 6,
+  'ordinary video titles should lead with the actual subject in a compact hook');
+
 assert.equal(
   createDistinctRepostTitle('طرز تهیه خورشت بامیه با مرغ'),
-  'روش پخت خورشت بامیه با مرغ',
+  'پخت خورشت بامیه با مرغ',
   'a safe recipe-title rewrite should preserve the facts while making the title distinct'
 );
 assert.equal(
   createDistinctRepostTitle('پاک کردن انار به سبک یزدی ها'),
-  'روش یزدی ها برای پاک کردن انار',
+  'پاک کردن انار به سبک یزدی ها',
   'a safe style-based title rewrite should keep the original claim and vary its wording'
 );
 assert.equal(
@@ -734,27 +742,27 @@ assert.equal(
 );
 assert.equal(
   createDistinctRepostTitle('آهنگ افشین آذری و وفا شریفوا آخشاملار هوالار قارالان کیمی'),
-  'همخوانی افشین آذری و وفا شریفوا با ترانه «آخشاملار هوالار قارالان کیمی»',
+  'همخوانی افشین آذری و وفا شریفوا',
   'music title rewriting should preserve the named artists and song name'
 );
 assert.equal(
   createDistinctRepostTitle('دانلود آهنگ جدید دومان به نام من همانم'),
-  'ترانه «من همانم» از دومان',
+  'آهنگ «من همانم» از دومان',
   'a download-style music title should become a clean title with artist and song'
 );
 assert.equal(
   createDistinctRepostTitle('طنر بازی کردن با غذا'),
-  'بازی با غذا در قالب طنز',
+  'بازی طنز با غذا',
   'a common typo in a comedy title should be corrected without inventing a subject'
 );
 assert.equal(
   createDistinctRepostTitle('طنز بهترین رفیق ها'),
-  'بهترین رفیق‌ها در قاب طنز',
+  'طنزِ بهترین رفیق‌ها',
   'a specific comedy topic should be retained while removing generic lead-in'
 );
 assert.equal(
   createDistinctRepostTitle('طنز دیدار پاریس ژرمن و بارسلونا'),
-  'شوخی با دیدار پاریس ژرمن و بارسلونا',
+  'شوخی با بازی پاریس ژرمن و بارسلونا',
   'a humor-tagged sports title should retain both teams and the meeting context'
 );
 assert.equal(editorialTitleQualityReason('لایک فالو حمایت یادتون نره عزیزای دلم'),
@@ -818,7 +826,7 @@ assert.equal(
     'کلیپ های طنز و خنده//بهرام افشاری',
     'در این ویدئو، واکنش بامزه بهرام افشاری به اتفاق غیرمنتظره را ببینید.'
   ),
-  'واکنش بامزه بهرام افشاری به اتفاق غیرمنتظره',
+  'واکنش بامزه بهرام افشاری',
   'a safe title can be derived from a factual source description when the title itself has no approved rewrite pattern'
 );
 assert.doesNotThrow(() => createDistinctRepostTitle(
@@ -830,7 +838,7 @@ assert.equal(removeRepeatedTrailingPhrase('لوبیا فرنگی پلو همرا
   'لوبیا فرنگی پلو همراه مرغ');
 assert.equal(
   createDistinctRepostTitle('طرز تهیه لوبیا فرنگی پلو همراه مرغ لوبیا فرنگی'),
-  'روش پخت لوبیا فرنگی پلو همراه مرغ',
+  'پخت لوبیا فرنگی پلو همراه مرغ',
   'repeated trailing phrase should be removed from final title'
 );
 const duplicateState = {
@@ -978,7 +986,7 @@ const shortMetadata = createRepostMetadata({
   title: 'طرز تهیه خورشت بامیه با مرغ',
   description: 'واکنش کوتاه خانواده'
 }, 'AbC1234');
-assert.equal(shortMetadata.title, 'روش پخت خورشت بامیه با مرغ');
+assert.equal(shortMetadata.title, 'پخت خورشت بامیه با مرغ');
 assert.match(shortMetadata.description, /این ویدئو دربارهٔ/);
 assert.match(shortMetadata.description, /واکنش کوتاه خانواده/);
 assert.match(shortMetadata.description, /طرز تهیه خورشت بامیه با مرغ/);
