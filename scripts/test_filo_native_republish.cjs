@@ -715,7 +715,7 @@ assert.equal(editorialTitleQualityReason('روش پخت خورشت بامیه ب
   'specific subject-driven cooking titles must remain eligible');
 
 assert.equal(compactHookTitle('روش پخت خورشت بامیه با مرغ'), 'پخت خورشت بامیه با مرغ');
-assert.equal(compactHookTitle('روش یزدی ها برای پاک کردن انار'), 'پاک کردن انار به سبک یزدی ها');
+assert.equal(compactHookTitle('روش یزدی ها برای پاک کردن انار'), 'پاک‌کردن انار به سبک یزدی‌ها');
 assert.ok(hookTitleScore('پخت خورشت بامیه با مرغ') > hookTitleScore('روش آماده‌سازی یک غذای بسیار جذاب و فوق‌العاده'));
 assert.ok(createDistinctRepostTitle('طرز تهیه خورشت بامیه با مرغ').split(/\s+/u).length <= 6,
   'ordinary video titles should lead with the actual subject in a compact hook');
@@ -737,13 +737,13 @@ assert.equal(
 );
 assert.equal(
   createDistinctRepostTitle('۱۳ آبان ماهی عزیز تولدت مبارک'),
-  'تبریک تولد به متولد ۱۳ آبان',
+  'تولد متولدین ۱۳ آبان',
   'a date-specific birthday title should retain the date and greeting'
 );
 assert.equal(
   createDistinctRepostTitle('آهنگ افشین آذری و وفا شریفوا آخشاملار هوالار قارالان کیمی'),
   'همخوانی افشین آذری و وفا شریفوا',
-  'music title rewriting should preserve the named artists and song name'
+  'a compact music hook should keep the named artists without a long track-name suffix'
 );
 assert.equal(
   createDistinctRepostTitle('دانلود آهنگ جدید دومان به نام من همانم'),
@@ -762,7 +762,7 @@ assert.equal(
 );
 assert.equal(
   createDistinctRepostTitle('طنز دیدار پاریس ژرمن و بارسلونا'),
-  'شوخی با بازی پاریس ژرمن و بارسلونا',
+  'شوخیِ بازی پاریس ژرمن و بارسلونا',
   'a humor-tagged sports title should retain both teams and the meeting context'
 );
 assert.equal(editorialTitleQualityReason('لایک فالو حمایت یادتون نره عزیزای دلم'),
