@@ -1,79 +1,100 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-11-30T03:35:21.701Z",
-  "trendsFetchedAt": "2026-11-30T03:33:58.610Z",
+  "updatedAt": "2026-11-30T07:20:10.867Z",
+  "trendsFetchedAt": "2026-11-30T07:19:05.599Z",
   "trends": [
     {
-      "title": "مرز ایران–عراق",
+      "title": "قیمت هر گرم طلا امروز دوشنبه",
       "keywords": [
-        "مرز",
-        "ایران",
-        "عراق"
+        "قیمت",
+        "هر",
+        "گرم",
+        "طلا",
+        "دوشنبه"
       ],
-      "traffic": 1000,
-      "publishedAt": "Sun, 29 Nov 2026 16:40:00 -0800",
-      "ageHours": 2.9
+      "traffic": 10000,
+      "publishedAt": "Sun, 29 Nov 2026 21:50:00 -0800",
+      "ageHours": 1.5
     },
     {
-      "title": "como vs juventus",
+      "title": "مسکن ملی",
       "keywords": [
-        "como",
-        "vs",
-        "juventus"
+        "مسکن",
+        "ملی"
       ],
       "traffic": 500,
-      "publishedAt": "Sun, 29 Nov 2026 11:40:00 -0800",
-      "ageHours": 7.9
+      "publishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+      "ageHours": 0.3
     },
     {
-      "title": "نیکی هیلی",
+      "title": "تورم در ایران",
       "keywords": [
-        "نیکی",
-        "هیلی"
+        "تورم",
+        "ایران"
       ],
       "traffic": 200,
-      "publishedAt": "Sun, 29 Nov 2026 18:00:00 -0800",
-      "ageHours": 1.6
+      "publishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+      "ageHours": 0.7
     },
     {
-      "title": "سحر دولتشاهی",
+      "title": "رهبر کره شمالی",
       "keywords": [
-        "سحر",
-        "دولتشاهی"
+        "رهبر",
+        "کره",
+        "شمالی"
       ],
       "traffic": 200,
-      "publishedAt": "Sun, 29 Nov 2026 16:30:00 -0800",
-      "ageHours": 3.1
+      "publishedAt": "Sun, 29 Nov 2026 22:30:00 -0800",
+      "ageHours": 0.8
     },
     {
-      "title": "فیلم ذوق مرگ",
+      "title": "اسامه بن لادن",
       "keywords": [
-        "فیلم",
-        "ذوق",
-        "مرگ"
+        "اسامه",
+        "بن",
+        "لادن"
       ],
       "traffic": 200,
-      "publishedAt": "Sun, 29 Nov 2026 12:50:00 -0800",
-      "ageHours": 6.7
+      "publishedAt": "Sun, 29 Nov 2026 21:30:00 -0800",
+      "ageHours": 1.8
     },
     {
-      "title": "کومو",
+      "title": "مربی",
       "keywords": [
-        "کومو"
+        "مربی"
       ],
       "traffic": 200,
-      "publishedAt": "Sun, 29 Nov 2026 12:20:00 -0800",
-      "ageHours": 7.2
+      "publishedAt": "Sun, 29 Nov 2026 21:10:00 -0800",
+      "ageHours": 2.2
     },
     {
-      "title": "nba",
+      "title": "دانشجو معلم",
       "keywords": [
-        "nba"
+        "دانشجو",
+        "معلم"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 29 Nov 2026 21:10:00 -0800",
+      "ageHours": 2.2
+    },
+    {
+      "title": "نانوایی",
+      "keywords": [
+        "نانوایی"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 29 Nov 2026 21:00:00 -0800",
+      "ageHours": 2.3
+    },
+    {
+      "title": "گفتوگو",
+      "keywords": [
+        "گفتوگو"
       ],
       "traffic": 100,
-      "publishedAt": "Sun, 29 Nov 2026 15:40:00 -0800",
-      "ageHours": 3.9
+      "publishedAt": "Sun, 29 Nov 2026 21:50:00 -0800",
+      "ageHours": 1.5
     }
   ],
   "queries": {
@@ -464,12 +485,12 @@
     "دارندگان قولنامه برای تعیین تکلیف مالکیت املاک ۲ سال فرصت دارند": {
       "query": "دارندگان قولنامه برای تعیین تکلیف مالکیت املاک ۲ سال فرصت دارند",
       "normalized": "دارندگان قولنامه برای تعیین تکلیف مالکیت املاک ۲ سال فرصت دارند",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-11-27T18:34:41.059Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-11-30T07:20:10.667Z",
       "lastError": null,
       "trendTitle": "مالکیت",
       "trendTraffic": 500,
@@ -478,17 +499,19 @@
         "مالکیت"
       ],
       "lastTrendSeenAt": "2026-11-27T18:34:41.059Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-11-30T07:20:10.667Z"
     },
     "ساماندهی ۲ هزار و ۳۵۴ ملک فاقد سند دولتی پیگیری می شود": {
       "query": "ساماندهی ۲ هزار و ۳۵۴ ملک فاقد سند دولتی پیگیری می‌شود",
       "normalized": "ساماندهی ۲ هزار و ۳۵۴ ملک فاقد سند دولتی پیگیری می شود",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-11-27T18:34:41.059Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-11-30T07:20:10.667Z",
       "lastError": null,
       "trendTitle": "مالکیت",
       "trendTraffic": 500,
@@ -497,7 +520,9 @@
         "مالکیت"
       ],
       "lastTrendSeenAt": "2026-11-27T18:34:41.059Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-11-30T07:20:10.667Z"
     },
     "تحریمهای آمریکا علیه ایران": {
       "query": "تحریمهای آمریکا علیه ایران",
@@ -4008,7 +4033,7 @@
         "juventus"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "request_failed",
       "completedAt": "2026-11-29T23:29:44.933Z",
       "refreshOnly": true,
@@ -4145,7 +4170,7 @@
         "کومو"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "max_pages_reached"
     },
     "کومو باکیفیت ترین جوان ایتالیایی لیگ قهرمانان تازیانه سوزان": {
@@ -4400,7 +4425,7 @@
         "مرگ"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "max_pages_reached"
     },
     "مهتاب کرامتی نعیمه نظام دوست بیژن بنفشه خواه و پژمان جمشیدی روی پرده سینما": {
@@ -4422,7 +4447,7 @@
         "مرگ"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "request_failed",
       "completedAt": "2026-11-29T23:29:44.957Z",
       "refreshOnly": true
@@ -4446,7 +4471,7 @@
         "مرگ"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "request_failed"
     },
     "باشگاه فوتبال اتلتیکو مادرید": {
@@ -4584,7 +4609,7 @@
         "کومو"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "request_failed",
       "completedAt": "2026-11-30T00:25:28.920Z",
       "refreshOnly": true
@@ -4606,7 +4631,7 @@
         "کومو"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "request_failed",
       "completedAt": "2026-11-30T00:25:28.920Z",
       "refreshOnly": true
@@ -4712,7 +4737,7 @@
         "juventus"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-11-30T03:35:21.547Z"
     },
@@ -4794,7 +4819,7 @@
         "nba"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "max_pages_reached"
     },
     "pregame phoenix suns can get back on track in another must win vs feisty jazz": {
@@ -4854,7 +4879,7 @@
         "عراق"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "max_pages_reached"
     },
     "مرز ایران و عراق ادامه ساخت استحکامات امنیتی در هورالعظیم": {
@@ -4876,7 +4901,7 @@
         "عراق"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "request_failed"
     },
     "سیاست تازه بغداد درقبال تهران در گفت وگو با فرزین کرباسی": {
@@ -4898,7 +4923,7 @@
         "عراق"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "request_failed"
     },
     "nico paz marcó un golazo de tiro libre y fue clave en la goleada del como ante juventus": {
@@ -4920,7 +4945,7 @@
         "juventus"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "نیکی هیلی": {
       "query": "نیکی هیلی",
@@ -4940,7 +4965,7 @@
         "هیلی"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "نیکی هیلی ایران هرگز تن به توافق نخواهد داد باید تمرکزمان را بر آنچه به نفع آمریکاست بگذاریم نه آنچه به نفع ایران است": {
       "query": "نیکی هیلی: ایران هرگز تن به توافق نخواهد داد/ باید تمرکزمان را بر آنچه به نفع آمریکاست بگذاریم؛ نه آنچه به نفع ایران است",
@@ -4960,7 +4985,7 @@
         "هیلی"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "نیکی هیلی آمریکا باید تلاش برای دستیابی به توافق با جمهوری اسلامی را متوقف کند": {
       "query": "نیکی هیلی: آمریکا باید تلاش برای دستیابی به توافق با جمهوری اسلامی را متوقف کند",
@@ -4980,7 +5005,7 @@
         "هیلی"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "سحر دولتشاهی": {
       "query": "سحر دولتشاهی",
@@ -5000,7 +5025,7 @@
         "دولتشاهی"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "سحر دولتشاهی پریخان خاتون صفوی می شود": {
       "query": "سحر دولتشاهی پریخان‌خاتون صفوی می‌شود",
@@ -5020,7 +5045,7 @@
         "دولتشاهی"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "گریم سحر دولتشاهی در سریال تاریخی حسن فتحی عکس": {
       "query": "گریم سحر دولتشاهی در سریال تاریخی حسن فتحی + عکس",
@@ -5040,7 +5065,7 @@
         "دولتشاهی"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "sources jazz signing free agent guard thomas to 2 year deal": {
       "query": "Sources-Jazz signing free agent guard Thomas to 2-year deal",
@@ -5059,7 +5084,7 @@
         "nba"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "anthony davis illness downgraded to out saturday": {
       "query": "Anthony Davis (illness) downgraded to out Saturday",
@@ -5078,6 +5103,550 @@
         "nba"
       ],
       "lastTrendSeenAt": "2026-11-30T03:33:58.877Z",
+      "activeInLatestFeed": false
+    },
+    "قیمت هر گرم طلا امروز دوشنبه": {
+      "query": "قیمت هر گرم طلا امروز دوشنبه",
+      "normalized": "قیمت هر گرم طلا امروز دوشنبه",
+      "nextPage": 21,
+      "complete": false,
+      "pagesFetched": 20,
+      "videosSeen": 400,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": "2026-11-30T07:20:10.635Z",
+      "lastError": null,
+      "trendTitle": "قیمت هر گرم طلا امروز دوشنبه",
+      "trendTraffic": 10000,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:50:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "هر",
+        "گرم",
+        "طلا",
+        "دوشنبه"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true,
+      "termination": "max_pages_reached"
+    },
+    "قیمت هر گرم طلا دوشنبه": {
+      "query": "قیمت هر گرم طلا دوشنبه",
+      "normalized": "قیمت هر گرم طلا دوشنبه",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": "2026-11-30T07:20:10.635Z",
+      "lastError": null,
+      "trendTitle": "قیمت هر گرم طلا امروز دوشنبه",
+      "trendTraffic": 10000,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:50:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "هر",
+        "گرم",
+        "طلا",
+        "دوشنبه"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-11-30T07:20:10.635Z"
+    },
+    "قیمت طلا ۱۸ عیار امروز دوشنبه ۹ آذر ۱۴۰۵ کاهش قیمت طلا": {
+      "query": "قیمت طلا ۱۸ عیار امروز دوشنبه ۹ آذر ۱۴۰۵ / کاهش قیمت طلا",
+      "normalized": "قیمت طلا ۱۸ عیار امروز دوشنبه ۹ آذر ۱۴۰۵ کاهش قیمت طلا",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 5,
+      "videosSeen": 37,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": "2026-11-30T07:20:10.637Z",
+      "lastError": null,
+      "trendTitle": "قیمت هر گرم طلا امروز دوشنبه",
+      "trendTraffic": 10000,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:50:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "هر",
+        "گرم",
+        "طلا",
+        "دوشنبه"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-11-30T07:20:10.637Z"
+    },
+    "مسکن ملی": {
+      "query": "مسکن ملی",
+      "normalized": "مسکن ملی",
+      "nextPage": 21,
+      "complete": false,
+      "pagesFetched": 20,
+      "videosSeen": 367,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": "2026-11-30T07:20:10.643Z",
+      "lastError": null,
+      "trendTitle": "مسکن ملی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+      "trendKeywords": [
+        "مسکن",
+        "ملی"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true,
+      "termination": "max_pages_reached"
+    },
+    "چالش های طرح نهضت ملی مسکن کهگیلویه و بویراحمد از آورده ها متقاضیان تا افزایش قیمت مصالح": {
+      "query": "چالش‌های طرح نهضت ملی مسکن کهگیلویه و بویراحمد؛ از آورده‌ها متقاضیان تا افزایش قیمت‌ مصالح",
+      "normalized": "چالش های طرح نهضت ملی مسکن کهگیلویه و بویراحمد از آورده ها متقاضیان تا افزایش قیمت مصالح",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": "2026-11-30T07:20:10.643Z",
+      "lastError": null,
+      "trendTitle": "مسکن ملی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+      "trendKeywords": [
+        "مسکن",
+        "ملی"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-11-30T07:20:10.643Z"
+    },
+    "معاون استاندار پروژه ۸۴۸ واحدی مسکن ملی دهدشت در اولویت قرار گیرد": {
+      "query": "معاون استاندار: پروژه ۸۴۸ واحدی مسکن ملی دهدشت در اولویت قرار گیرد",
+      "normalized": "معاون استاندار پروژه ۸۴۸ واحدی مسکن ملی دهدشت در اولویت قرار گیرد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": "2026-11-30T07:20:10.643Z",
+      "lastError": null,
+      "trendTitle": "مسکن ملی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+      "trendKeywords": [
+        "مسکن",
+        "ملی"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-11-30T07:20:10.643Z"
+    },
+    "تورم در ایران": {
+      "query": "تورم در ایران",
+      "normalized": "تورم در ایران",
+      "nextPage": 21,
+      "complete": false,
+      "pagesFetched": 20,
+      "videosSeen": 397,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": "2026-11-30T07:20:10.650Z",
+      "lastError": null,
+      "trendTitle": "تورم در ایران",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+      "trendKeywords": [
+        "تورم",
+        "ایران"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true,
+      "termination": "max_pages_reached"
+    },
+    "تورم ایران": {
+      "query": "تورم ایران",
+      "normalized": "تورم ایران",
+      "nextPage": 21,
+      "complete": false,
+      "pagesFetched": 20,
+      "videosSeen": 391,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": "2026-11-30T07:20:10.660Z",
+      "lastError": null,
+      "trendTitle": "تورم در ایران",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+      "trendKeywords": [
+        "تورم",
+        "ایران"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true,
+      "termination": "max_pages_reached"
+    },
+    "جایگاه ایران در رتبه بندی تورم در آسیا اول شد در جهان دوم تورم ایران ۲۲ برابر عراق است": {
+      "query": "جایگاه ایران در رتبه بندی تورم؛ در آسیا اول شد، در جهان دوم/ تورم ایران ۲۲ برابر عراق است",
+      "normalized": "جایگاه ایران در رتبه بندی تورم در آسیا اول شد در جهان دوم تورم ایران ۲۲ برابر عراق است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": "2026-11-30T07:20:10.660Z",
+      "lastError": null,
+      "trendTitle": "تورم در ایران",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+      "trendKeywords": [
+        "تورم",
+        "ایران"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-11-30T07:20:10.660Z"
+    },
+    "رهبر کره شمالی": {
+      "query": "رهبر کره شمالی",
+      "normalized": "رهبر کره شمالی",
+      "nextPage": 21,
+      "complete": false,
+      "pagesFetched": 20,
+      "videosSeen": 360,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": "2026-11-30T07:20:10.667Z",
+      "lastError": null,
+      "trendTitle": "رهبر کره شمالی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 22:30:00 -0800",
+      "trendKeywords": [
+        "رهبر",
+        "کره",
+        "شمالی"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true,
+      "termination": "max_pages_reached"
+    },
+    "رئیس کره شمالی عازم چین می شود": {
+      "query": "رئیس کره شمالی عازم چین می‌شود",
+      "normalized": "رئیس کره شمالی عازم چین می شود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 2,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": "2026-11-30T07:20:10.667Z",
+      "lastError": null,
+      "trendTitle": "رهبر کره شمالی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 22:30:00 -0800",
+      "trendKeywords": [
+        "رهبر",
+        "کره",
+        "شمالی"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-11-30T07:20:10.667Z"
+    },
+    "رهبر کره شمالی به چین سفر می کند": {
+      "query": "رهبر کره شمالی به چین سفر می‌کند",
+      "normalized": "رهبر کره شمالی به چین سفر می کند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 2,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": "2026-11-30T07:20:10.667Z",
+      "lastError": null,
+      "trendTitle": "رهبر کره شمالی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 22:30:00 -0800",
+      "trendKeywords": [
+        "رهبر",
+        "کره",
+        "شمالی"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-11-30T07:20:10.667Z"
+    },
+    "اسامه بن لادن": {
+      "query": "اسامه بن لادن",
+      "normalized": "اسامه بن لادن",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "اسامه بن لادن",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:30:00 -0800",
+      "trendKeywords": [
+        "اسامه",
+        "بن",
+        "لادن"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true
+    },
+    "خلبانی که ناآگاهانه اسامه بن لادن را از سودان به افغانستان منتقل کرد": {
+      "query": "خلبانی که ناآگاهانه اسامه بن‌لادن را از سودان به افغانستان منتقل کرد",
+      "normalized": "خلبانی که ناآگاهانه اسامه بن لادن را از سودان به افغانستان منتقل کرد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "اسامه بن لادن",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:30:00 -0800",
+      "trendKeywords": [
+        "اسامه",
+        "بن",
+        "لادن"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true
+    },
+    "مربی": {
+      "query": "مربی",
+      "normalized": "مربی",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "مربی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "مربی"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true
+    },
+    "شمارش معکوس برای انفجار ۳ بمب بی صدای فوتبال ایران": {
+      "query": "شمارش معکوس برای انفجار ۳ بمب بی‌صدای فوتبال ایران!",
+      "normalized": "شمارش معکوس برای انفجار ۳ بمب بی صدای فوتبال ایران",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "مربی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "مربی"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true
+    },
+    "سونامی تغییرات روی نیمکت لیگ برتر ۷ مربی رفتند ۲ نفر در آستانه جدایی": {
+      "query": "سونامی تغییرات روی نیمکت لیگ برتر؛ ۷ مربی رفتند، ۲ نفر در آستانه جدایی",
+      "normalized": "سونامی تغییرات روی نیمکت لیگ برتر ۷ مربی رفتند ۲ نفر در آستانه جدایی",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "مربی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "مربی"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true
+    },
+    "دانشجو معلم": {
+      "query": "دانشجو معلم",
+      "normalized": "دانشجو معلم",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "دانشجو معلم",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "دانشجو",
+        "معلم"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true
+    },
+    "جزئیات مصاحبه مرحله دوم پذیرش کنکور و دانشجو معلمان اعلام شد": {
+      "query": "جزئیات مصاحبه مرحله دوم پذیرش کنکور و دانشجو معلمان اعلام شد",
+      "normalized": "جزئیات مصاحبه مرحله دوم پذیرش کنکور و دانشجو معلمان اعلام شد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "دانشجو معلم",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "دانشجو",
+        "معلم"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true
+    },
+    "زمان انجام مصاحبه متقاضیان کدرشته های خاص کنکور ۱۴۰۵ اعلام شد": {
+      "query": "زمان انجام مصاحبه متقاضیان کدرشته‌های خاص کنکور ۱۴۰۵ اعلام شد",
+      "normalized": "زمان انجام مصاحبه متقاضیان کدرشته های خاص کنکور ۱۴۰۵ اعلام شد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "دانشجو معلم",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "دانشجو",
+        "معلم"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.987Z",
+      "activeInLatestFeed": true
+    },
+    "نانوایی": {
+      "query": "نانوایی",
+      "normalized": "نانوایی",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.987Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "نانوایی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:00:00 -0800",
+      "trendKeywords": [
+        "نانوایی"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.988Z",
+      "activeInLatestFeed": true
+    },
+    "مهروموم ۲ نانوایی سنگک در یاسوج به دلیل گران فروشی": {
+      "query": "مهروموم ۲ نانوایی سنگک در یاسوج به دلیل گران‌فروشی",
+      "normalized": "مهروموم ۲ نانوایی سنگک در یاسوج به دلیل گران فروشی",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.988Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "نانوایی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:00:00 -0800",
+      "trendKeywords": [
+        "نانوایی"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.988Z",
+      "activeInLatestFeed": true
+    },
+    "جریمه ۱۸ میلیارد ریالی واحد صنفی متخلف عرضه کننده روغن موتور در یاسوج": {
+      "query": "جریمه ۱۸ میلیارد ریالی واحد صنفی متخلف عرضه‌کننده روغن موتور در یاسوج",
+      "normalized": "جریمه ۱۸ میلیارد ریالی واحد صنفی متخلف عرضه کننده روغن موتور در یاسوج",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.988Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "نانوایی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:00:00 -0800",
+      "trendKeywords": [
+        "نانوایی"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.988Z",
+      "activeInLatestFeed": true
+    },
+    "گفتوگو": {
+      "query": "گفتوگو",
+      "normalized": "گفتوگو",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.988Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "گفتوگو",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:50:00 -0800",
+      "trendKeywords": [
+        "گفتوگو"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.988Z",
+      "activeInLatestFeed": true
+    },
+    "لاوروف اروپا درگیری اوکراین را پیچیده کرده است مسکو آماده گفت وگو برای حل وفصل است": {
+      "query": "لاوروف: اروپا درگیری اوکراین را پیچیده کرده است/ مسکو آماده گفت‌وگو برای حل‌وفصل است",
+      "normalized": "لاوروف اروپا درگیری اوکراین را پیچیده کرده است مسکو آماده گفت وگو برای حل وفصل است",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.988Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "گفتوگو",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:50:00 -0800",
+      "trendKeywords": [
+        "گفتوگو"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.988Z",
+      "activeInLatestFeed": true
+    },
+    "مقام روس موضع اروپا در قبال مذاکرات اوکراین متناقض است": {
+      "query": "مقام روس: موضع اروپا در قبال مذاکرات اوکراین متناقض است",
+      "normalized": "مقام روس موضع اروپا در قبال مذاکرات اوکراین متناقض است",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-11-30T07:19:05.988Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "گفتوگو",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 29 Nov 2026 21:50:00 -0800",
+      "trendKeywords": [
+        "گفتوگو"
+      ],
+      "lastTrendSeenAt": "2026-11-30T07:19:05.988Z",
       "activeInLatestFeed": true
     }
   },
@@ -13227,34 +13796,6 @@
       "lastTrendMatchedAt": "2026-11-29T09:50:07.057Z",
       "lastMetricsFetchedAt": "2026-11-29T09:49:30.868Z"
     },
-    "hfAlgzE": {
-      "video_code": "hfAlgzE",
-      "title": "کلیپ خیلی زیبا و دیدنی از دی حسن",
-      "sender_name": "سلیمه",
-      "category_id": 22,
-      "duration": 414,
-      "visit_count": 32201,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "حسن حبیبی",
-          "trendTitle": "حسن حبیبی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 2 Nov 2026 12:50:00 -0800",
-          "trendKeywords": [
-            "حسن",
-            "حبیبی"
-          ],
-          "page": 18
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T21:30:01.339Z"
-    },
     "CWqrxqz": {
       "video_code": "CWqrxqz",
       "title": "کلیپ جذاب و دیدنی از دی حسن",
@@ -14631,7 +15172,7 @@
       "sender_name": "فیلو فیلم تک",
       "category_id": 1,
       "duration": 294,
-      "visit_count": 218716,
+      "visit_count": 218722,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -14659,9 +15200,21 @@
             "ایرنا"
           ],
           "page": 61
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.886Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
     },
     "4F4eiK6": {
       "video_code": "4F4eiK6",
@@ -14776,7 +15329,7 @@
       "sender_name": "علی فلاحی ::::» سلطان پلاسمای خون ایران",
       "category_id": 1,
       "duration": 71,
-      "visit_count": 243568,
+      "visit_count": 243598,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -14804,9 +15357,21 @@
             "ایرنا"
           ],
           "page": 63
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.886Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
     },
     "yqEV6D0": {
       "video_code": "yqEV6D0",
@@ -14814,7 +15379,7 @@
       "sender_name": "Moklip",
       "category_id": 1,
       "duration": 571,
-      "visit_count": 223357,
+      "visit_count": 223359,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -14854,10 +15419,21 @@
             "ایران"
           ],
           "page": 6
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.901Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:54.403Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
     },
     "rLsKEq2": {
       "video_code": "rLsKEq2",
@@ -15038,7 +15614,7 @@
       "sender_name": "فیلو فیلم تک",
       "category_id": 1,
       "duration": 656,
-      "visit_count": 201805,
+      "visit_count": 201811,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -15066,9 +15642,21 @@
             "ایرنا"
           ],
           "page": 64
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.886Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
     },
     "DDXO6Go": {
       "video_code": "DDXO6Go",
@@ -15142,7 +15730,7 @@
       "sender_name": "شاهین",
       "category_id": 1,
       "duration": 538,
-      "visit_count": 30973,
+      "visit_count": 30975,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -15170,9 +15758,21 @@
             "ایرنا"
           ],
           "page": 67
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.887Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
     },
     "XDDbpg1": {
       "video_code": "XDDbpg1",
@@ -15324,7 +15924,7 @@
       "sender_name": "فیلو فیلم تک",
       "category_id": 1,
       "duration": 656,
-      "visit_count": 95390,
+      "visit_count": 95397,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -15352,9 +15952,21 @@
             "ایرنا"
           ],
           "page": 68
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.887Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
     },
     "sOiXuB1": {
       "video_code": "sOiXuB1",
@@ -15722,10 +16334,21 @@
             "عراق"
           ],
           "page": 3
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.556Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:48.869Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "P9J2GSw": {
       "video_code": "P9J2GSw",
@@ -16154,10 +16777,21 @@
             "عراق"
           ],
           "page": 3
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.556Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:48.869Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "uEGDGug": {
       "video_code": "uEGDGug",
@@ -16203,7 +16837,7 @@
       "sender_name": "سید رضا رضایی",
       "category_id": 25,
       "duration": 35,
-      "visit_count": 31633,
+      "visit_count": 31647,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -16232,10 +16866,21 @@
             "خودرو"
           ],
           "page": 8
+        },
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T14:25:37.969Z",
-      "lastMetricsFetchedAt": "2026-11-18T14:24:32.611Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:31.693Z"
     },
     "3vQWALj": {
       "video_code": "3vQWALj",
@@ -16310,7 +16955,7 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 320,
-      "visit_count": 88754,
+      "visit_count": 88771,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -16338,9 +16983,21 @@
             "ایرنا"
           ],
           "page": 70
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.888Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "nNsnYlx": {
       "video_code": "nNsnYlx",
@@ -16691,7 +17348,7 @@
       "sender_name": "سادگانه  💯",
       "category_id": 1,
       "duration": 656,
-      "visit_count": 102322,
+      "visit_count": 102323,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -16731,10 +17388,21 @@
             "عراق"
           ],
           "page": 3
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.556Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:48.869Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:51.191Z"
     },
     "AdJXj0g": {
       "video_code": "AdJXj0g",
@@ -16939,10 +17607,21 @@
             "عراق"
           ],
           "page": 3
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 16
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.556Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:48.869Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
     },
     "VeNFHSn": {
       "video_code": "VeNFHSn",
@@ -17135,10 +17814,21 @@
             "عراق"
           ],
           "page": 3
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 16
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:48.869Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
     },
     "FfLoQnz": {
       "video_code": "FfLoQnz",
@@ -17344,10 +18034,21 @@
             "عراق"
           ],
           "page": 3
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 17
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:48.869Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.054Z"
     },
     "GlpiKFQ": {
       "video_code": "GlpiKFQ",
@@ -17383,7 +18084,7 @@
       "sender_name": "شاهین",
       "category_id": 1,
       "duration": 692,
-      "visit_count": 54765,
+      "visit_count": 54766,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -17423,10 +18124,21 @@
             "عراق"
           ],
           "page": 4
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 17
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:50.351Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.054Z"
     },
     "ol9W7i3": {
       "video_code": "ol9W7i3",
@@ -17517,10 +18229,21 @@
             "عراق"
           ],
           "page": 4
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 17
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:50.351Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.054Z"
     },
     "CmL7ulw": {
       "video_code": "CmL7ulw",
@@ -17570,10 +18293,21 @@
             "عراق"
           ],
           "page": 4
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 17
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:50.351Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.054Z"
     },
     "MdaUH3o": {
       "video_code": "MdaUH3o",
@@ -17611,10 +18345,21 @@
             "عراق"
           ],
           "page": 4
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 17
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:50.351Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.054Z"
     },
     "zoU8MIJ": {
       "video_code": "zoU8MIJ",
@@ -17692,10 +18437,21 @@
             "عراق"
           ],
           "page": 4
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 17
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:50.351Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.054Z"
     },
     "6vxp23R": {
       "video_code": "6vxp23R",
@@ -17789,10 +18545,21 @@
             "عراق"
           ],
           "page": 4
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 18
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:50.351Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.942Z"
     },
     "5SfeSl8": {
       "video_code": "5SfeSl8",
@@ -17830,10 +18597,21 @@
             "عراق"
           ],
           "page": 4
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 18
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:50.351Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.942Z"
     },
     "5j45Tbm": {
       "video_code": "5j45Tbm",
@@ -18047,10 +18825,21 @@
             "عراق"
           ],
           "page": 4
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 18
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:50.351Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.942Z"
     },
     "RfEzY8I": {
       "video_code": "RfEzY8I",
@@ -18125,7 +18914,7 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 60,
-      "visit_count": 73054,
+      "visit_count": 73057,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -18143,9 +18932,21 @@
             "افغانستان"
           ],
           "page": 12
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 18
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T21:31:42.828Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.942Z"
     },
     "TV6n19R": {
       "video_code": "TV6n19R",
@@ -18285,10 +19086,21 @@
             "عراق"
           ],
           "page": 5
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 18
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:51.297Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.942Z"
     },
     "BbggHjM": {
       "video_code": "BbggHjM",
@@ -18382,10 +19194,21 @@
             "عراق"
           ],
           "page": 5
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 18
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:51.297Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.942Z"
     },
     "hCqZHAa": {
       "video_code": "hCqZHAa",
@@ -18518,10 +19341,21 @@
             "عراق"
           ],
           "page": 5
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 19
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:51.297Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.012Z"
     },
     "Ih3vX1N": {
       "video_code": "Ih3vX1N",
@@ -18597,10 +19431,21 @@
             "عراق"
           ],
           "page": 3
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:48.869Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:51.191Z"
     },
     "gr0z50y": {
       "video_code": "gr0z50y",
@@ -18666,10 +19511,21 @@
             "عراق"
           ],
           "page": 5
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 19
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:51.297Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.012Z"
     },
     "jAMLdI6": {
       "video_code": "jAMLdI6",
@@ -18707,10 +19563,21 @@
             "عراق"
           ],
           "page": 5
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 19
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:51.297Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.012Z"
     },
     "YJl4F8x": {
       "video_code": "YJl4F8x",
@@ -18817,10 +19684,21 @@
             "عراق"
           ],
           "page": 5
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 20
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:51.297Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.974Z"
     },
     "Ev6Ba7M": {
       "video_code": "Ev6Ba7M",
@@ -18898,10 +19776,21 @@
             "عراق"
           ],
           "page": 6
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 20
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:52.170Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.974Z"
     },
     "IF4dqi5": {
       "video_code": "IF4dqi5",
@@ -23853,7 +24742,7 @@
       "sender_name": "اسنیک مامانی (فالو لطفا)",
       "category_id": 11,
       "duration": 207,
-      "visit_count": 34166,
+      "visit_count": 34167,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -23934,10 +24823,21 @@
             "یزدانی"
           ],
           "page": 3
+        },
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-29T09:50:07.058Z",
-      "lastMetricsFetchedAt": "2026-11-29T09:49:31.918Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.640Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:35.239Z"
     },
     "sACWbPg": {
       "video_code": "sACWbPg",
@@ -24408,10 +25308,21 @@
             "یزدانی"
           ],
           "page": 3
+        },
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-29T09:50:07.058Z",
-      "lastMetricsFetchedAt": "2026-11-29T09:49:31.918Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.640Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:36.110Z"
     },
     "RCainJZ": {
       "video_code": "RCainJZ",
@@ -24870,7 +25781,7 @@
       "sender_name": "احمد علی - 1",
       "category_id": 1,
       "duration": 531,
-      "visit_count": 71627,
+      "visit_count": 71630,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -24937,10 +25848,21 @@
             "کویت"
           ],
           "page": 4
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T13:25:12.555Z",
-      "lastMetricsFetchedAt": "2026-11-18T13:24:54.501Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
     },
     "yiX1IzV": {
       "video_code": "yiX1IzV",
@@ -32060,7 +32982,7 @@
       "sender_name": "احمد علی - 1",
       "category_id": 1,
       "duration": 529,
-      "visit_count": 22115,
+      "visit_count": 22117,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -32120,10 +33042,21 @@
             "فقیه"
           ],
           "page": 1
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T05:50:36.160Z",
-      "lastMetricsFetchedAt": "2026-11-18T05:50:08.207Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:51.191Z"
     },
     "xOG58V6": {
       "video_code": "xOG58V6",
@@ -35804,7 +36737,7 @@
       "sender_name": "دنیای فیلم و سریال(فالو=فالو)",
       "category_id": 6,
       "duration": 444,
-      "visit_count": 32145,
+      "visit_count": 32147,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -35831,9 +36764,21 @@
             "ایرنا"
           ],
           "page": 73
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.889Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:51.191Z"
     },
     "A1bNmd6": {
       "video_code": "A1bNmd6",
@@ -37230,10 +38175,21 @@
             "ایران"
           ],
           "page": 5
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.901Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:53.200Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.646Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:45.643Z"
     },
     "sl45EuB": {
       "video_code": "sl45EuB",
@@ -37399,7 +38355,7 @@
       "sender_name": "اسنیک مامانی (فالو لطفا)",
       "category_id": 6,
       "duration": 459,
-      "visit_count": 200726,
+      "visit_count": 200735,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -37416,9 +38372,21 @@
             "ایرنا"
           ],
           "page": 52
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T22:16:57.062Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.646Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:46.586Z"
     },
     "T4WEtbX": {
       "video_code": "T4WEtbX",
@@ -37426,7 +38394,7 @@
       "sender_name": "FC",
       "category_id": 1,
       "duration": 132,
-      "visit_count": 243712,
+      "visit_count": 243713,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -37453,10 +38421,21 @@
             "اعدام"
           ],
           "page": 1
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-29T23:29:44.935Z",
-      "lastMetricsFetchedAt": "2026-11-29T23:29:19.025Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.646Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:46.586Z"
     },
     "NZcfmgm": {
       "video_code": "NZcfmgm",
@@ -37552,7 +38531,7 @@
       "sender_name": "Ali✅",
       "category_id": 1,
       "duration": 107,
-      "visit_count": 854423,
+      "visit_count": 854429,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -37581,10 +38560,21 @@
             "ایران"
           ],
           "page": 4
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.901Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:52.190Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.646Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:46.586Z"
     },
     "IVVddfj": {
       "video_code": "IVVddfj",
@@ -37592,7 +38582,7 @@
       "sender_name": "حمیدرضا",
       "category_id": 1,
       "duration": 571,
-      "visit_count": 526276,
+      "visit_count": 526287,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -37621,10 +38611,21 @@
             "ایران"
           ],
           "page": 4
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.901Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:52.190Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.646Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:46.586Z"
     },
     "SfKKvYt": {
       "video_code": "SfKKvYt",
@@ -37632,7 +38633,7 @@
       "sender_name": "فیلو فیلم تک",
       "category_id": 1,
       "duration": 656,
-      "visit_count": 468490,
+      "visit_count": 468502,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -37649,9 +38650,21 @@
             "ایرنا"
           ],
           "page": 53
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T22:16:57.062Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.646Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:46.586Z"
     },
     "3o4RIOu": {
       "video_code": "3o4RIOu",
@@ -37803,7 +38816,7 @@
       "sender_name": "فیلو فیلم تک",
       "category_id": 1,
       "duration": 656,
-      "visit_count": 353416,
+      "visit_count": 353454,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -37820,9 +38833,21 @@
             "ایرنا"
           ],
           "page": 56
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T22:16:57.063Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:47.490Z"
     },
     "TltddUg": {
       "video_code": "TltddUg",
@@ -38246,7 +39271,7 @@
       "sender_name": "🌺 ثـــریا 🌺",
       "category_id": 9,
       "duration": 168,
-      "visit_count": 31474,
+      "visit_count": 31477,
       "create_date": "1 سال پیش",
       "styled_create_date": "1 سال پیش",
       "active": 1,
@@ -38274,10 +39299,21 @@
             "پی"
           ],
           "page": 7
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-26T23:05:47.858Z",
-      "lastMetricsFetchedAt": "2026-11-26T23:05:16.419Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
     },
     "ofb8QAd": {
       "video_code": "ofb8QAd",
@@ -38312,7 +39348,7 @@
       "sender_name": "احمد علی - 1",
       "category_id": 1,
       "duration": 559,
-      "visit_count": 82032,
+      "visit_count": 82034,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -38341,10 +39377,21 @@
             "ایران"
           ],
           "page": 5
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.901Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:53.200Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
     },
     "P70zCFd": {
       "video_code": "P70zCFd",
@@ -38426,7 +39473,7 @@
       "sender_name": "فیلو فیلم تک",
       "category_id": 1,
       "duration": 114,
-      "visit_count": 278803,
+      "visit_count": 278811,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -38443,9 +39490,21 @@
             "ایرنا"
           ],
           "page": 58
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T22:16:57.063Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:47.490Z"
     },
     "nQU8DjX": {
       "video_code": "nQU8DjX",
@@ -38491,7 +39550,7 @@
       "sender_name": "asef solaymani",
       "category_id": 13,
       "duration": 45,
-      "visit_count": 1038268,
+      "visit_count": 1038335,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -38508,9 +39567,21 @@
             "ایرنا"
           ],
           "page": 59
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T22:16:57.064Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:47.490Z"
     },
     "Ye3wn6a": {
       "video_code": "Ye3wn6a",
@@ -38582,7 +39653,7 @@
       "sender_name": "مسلم حیدری",
       "category_id": 1,
       "duration": 483,
-      "visit_count": 229441,
+      "visit_count": 229443,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -38599,9 +39670,21 @@
             "ایرنا"
           ],
           "page": 59
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T22:16:57.064Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:47.490Z"
     },
     "SmnjMHm": {
       "video_code": "SmnjMHm",
@@ -38609,7 +39692,7 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 520,
-      "visit_count": 82589,
+      "visit_count": 82591,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -38638,10 +39721,21 @@
             "ایران"
           ],
           "page": 6
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.901Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:54.403Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:47.490Z"
     },
     "gw9gCoZ": {
       "video_code": "gw9gCoZ",
@@ -38730,7 +39824,7 @@
       "sender_name": "همه چی سرا",
       "category_id": 1,
       "duration": 284,
-      "visit_count": 100777,
+      "visit_count": 100782,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -38747,9 +39841,21 @@
             "ایرنا"
           ],
           "page": 59
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T22:16:57.064Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:47.490Z"
     },
     "1kIIxTP": {
       "video_code": "1kIIxTP",
@@ -39003,7 +40109,7 @@
       "sender_name": "آهنگهای عاشقانه، طنز های جالب",
       "category_id": 1,
       "duration": 320,
-      "visit_count": 261304,
+      "visit_count": 261323,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -39020,9 +40126,21 @@
             "ایرنا"
           ],
           "page": 60
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T22:16:57.064Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:47.490Z"
     },
     "gPT4I3O": {
       "video_code": "gPT4I3O",
@@ -42412,7 +43530,7 @@
       "sender_name": "military news",
       "category_id": 1,
       "duration": 496,
-      "visit_count": 100551,
+      "visit_count": 100554,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -42439,9 +43557,21 @@
             "ایرنا"
           ],
           "page": 74
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 16
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.889Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
     },
     "jAPp9B6": {
       "video_code": "jAPp9B6",
@@ -44970,33 +46100,6 @@
             "پهپاد"
           ],
           "page": 17
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T04:05:15.883Z"
-    },
-    "hJCXg4B": {
-      "video_code": "hJCXg4B",
-      "title": "خواهران و برادران قسمت ۱۷۰ دوبله فارسی",
-      "sender_name": "⭐ کلیپ آنلاین ⭐",
-      "category_id": 3,
-      "duration": 2842,
-      "visit_count": 32176,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "شکار دو فروند پهپاد شناسایی آمریکایی از نوع MQM-170 در آسمان جنوب",
-          "trendTitle": "پهپاد",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 2 Nov 2026 18:10:00 -0800",
-          "trendKeywords": [
-            "پهپاد"
-          ],
-          "page": 18
         }
       ],
       "lastTrendMatchedAt": "2026-11-03T04:05:15.883Z"
@@ -53018,7 +54121,7 @@
       "sender_name": "فیلو فیلم تک",
       "category_id": 1,
       "duration": 59,
-      "visit_count": 224367,
+      "visit_count": 224392,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -53068,10 +54171,21 @@
             "خردادیان"
           ],
           "page": 24
+        },
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-11-19T19:26:18.632Z",
-      "lastMetricsFetchedAt": "2026-11-19T19:25:32.437Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:31.693Z"
     },
     "vK47ZfQ": {
       "video_code": "vK47ZfQ",
@@ -54022,7 +55136,7 @@
       "sender_name": "فالو مساوی با فالو",
       "category_id": 11,
       "duration": 380,
-      "visit_count": 25469,
+      "visit_count": 25470,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -54062,10 +55176,21 @@
             "خردادیان"
           ],
           "page": 27
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 17
         }
       ],
-      "lastTrendMatchedAt": "2026-11-19T19:26:18.633Z",
-      "lastMetricsFetchedAt": "2026-11-19T19:25:34.900Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.054Z"
     },
     "pCtscu1": {
       "video_code": "pCtscu1",
@@ -54702,7 +55827,7 @@
       "sender_name": "Ali✅",
       "category_id": 3,
       "duration": 59,
-      "visit_count": 145722,
+      "visit_count": 145729,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -54752,10 +55877,21 @@
             "خردادیان"
           ],
           "page": 31
+        },
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-19T19:26:18.635Z",
-      "lastMetricsFetchedAt": "2026-11-19T19:25:38.078Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:33.542Z"
     },
     "YZI19mf": {
       "video_code": "YZI19mf",
@@ -56828,33 +57964,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-03T10:38:29.781Z"
     },
-    "jr1lb7C": {
-      "video_code": "jr1lb7C",
-      "title": "طرز تهیه کوکو با کمترین روغن",
-      "sender_name": "🌺 ثـــریا 🌺",
-      "category_id": 29,
-      "duration": 44,
-      "visit_count": 32179,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "روغن",
-          "trendTitle": "روغن",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 3 Nov 2026 01:00:00 -0800",
-          "trendKeywords": [
-            "روغن"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T10:38:29.781Z"
-    },
     "Eii69nX": {
       "video_code": "Eii69nX",
       "title": "آشپزی ایرانی جدید ،مرغ رو اینجوری بدون روغن رژیمی و با بخار پیاز بپز",
@@ -58375,7 +59484,7 @@
       "sender_name": "⚔K A ꓤ  E N✔",
       "category_id": 9,
       "duration": 226,
-      "visit_count": 94456,
+      "visit_count": 94466,
       "create_date": "7 سال پیش",
       "styled_create_date": "7 سال پیش",
       "active": 1,
@@ -58392,9 +59501,21 @@
             "تیم"
           ],
           "page": 10
+        },
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-11-03T10:51:08.345Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:31.693Z"
     },
     "QuiYXvc": {
       "video_code": "QuiYXvc",
@@ -59213,7 +60334,7 @@
       "sender_name": "محسن حیاتی",
       "category_id": 11,
       "duration": 47,
-      "visit_count": 40013,
+      "visit_count": 40060,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -59230,9 +60351,21 @@
             "تیم"
           ],
           "page": 12
+        },
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-03T10:51:08.346Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:33.542Z"
     },
     "JgTRtUA": {
       "video_code": "JgTRtUA",
@@ -63452,7 +64585,7 @@
       "sender_name": "ترفند خلاقیت لایف هک  ✅️",
       "category_id": 25,
       "duration": 321,
-      "visit_count": 24470,
+      "visit_count": 24473,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -63504,10 +64637,21 @@
             "ایران"
           ],
           "page": 9
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 19
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.903Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:57.986Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.012Z"
     },
     "5RWLRgA": {
       "video_code": "5RWLRgA",
@@ -65645,7 +66789,7 @@
       "sender_name": "اسرار ماورا",
       "category_id": 2,
       "duration": 82,
-      "visit_count": 90363,
+      "visit_count": 90411,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -65662,9 +66806,21 @@
             "ایرنا"
           ],
           "page": 61
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.886Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
     },
     "zndC1w1": {
       "video_code": "zndC1w1",
@@ -65672,7 +66828,7 @@
       "sender_name": "funolx",
       "category_id": 6,
       "duration": 284,
-      "visit_count": 115813,
+      "visit_count": 115862,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -65689,9 +66845,21 @@
             "ایرنا"
           ],
           "page": 61
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.886Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
     },
     "gYg318c": {
       "video_code": "gYg318c",
@@ -65976,7 +67144,7 @@
       "sender_name": "فیلو فیلم تک",
       "category_id": 6,
       "duration": 459,
-      "visit_count": 64063,
+      "visit_count": 64072,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -65993,9 +67161,21 @@
             "ایرنا"
           ],
           "page": 62
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.886Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
     },
     "Km28AjB": {
       "video_code": "Km28AjB",
@@ -66135,7 +67315,7 @@
       "sender_name": "الناز",
       "category_id": 1,
       "duration": 520,
-      "visit_count": 82422,
+      "visit_count": 82425,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -66164,10 +67344,21 @@
             "ایران"
           ],
           "page": 7
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.902Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:55.586Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
     },
     "6X6u9Tu": {
       "video_code": "6X6u9Tu",
@@ -66175,7 +67366,7 @@
       "sender_name": "فیلو فیلم تک",
       "category_id": 6,
       "duration": 320,
-      "visit_count": 76930,
+      "visit_count": 76932,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -66192,9 +67383,21 @@
             "ایرنا"
           ],
           "page": 63
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.886Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
     },
     "NGOahx6": {
       "video_code": "NGOahx6",
@@ -66202,7 +67405,7 @@
       "sender_name": "ویدیو های یوتیوب",
       "category_id": 30,
       "duration": 765,
-      "visit_count": 33272,
+      "visit_count": 33279,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -66231,10 +67434,21 @@
             "ایران"
           ],
           "page": 6
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.901Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:54.403Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
     },
     "x6Sj1Gj": {
       "video_code": "x6Sj1Gj",
@@ -66242,7 +67456,7 @@
       "sender_name": "قلم تی وی",
       "category_id": 1,
       "duration": 725,
-      "visit_count": 75218,
+      "visit_count": 75220,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -66259,9 +67473,21 @@
             "ایرنا"
           ],
           "page": 63
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.886Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
     },
     "b993xfd": {
       "video_code": "b993xfd",
@@ -66439,7 +67665,7 @@
       "sender_name": "آرامش",
       "category_id": 9,
       "duration": 224,
-      "visit_count": 140652,
+      "visit_count": 140664,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -66456,9 +67682,21 @@
             "ایرنا"
           ],
           "page": 64
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.886Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
     },
     "ZX9Lw68": {
       "video_code": "ZX9Lw68",
@@ -66493,7 +67731,7 @@
       "sender_name": "دنیای فیلم و سریال(فالو=فالو)",
       "category_id": 6,
       "duration": 276,
-      "visit_count": 64565,
+      "visit_count": 64569,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -66510,9 +67748,21 @@
             "ایرنا"
           ],
           "page": 64
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.886Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
     },
     "eh4PSok": {
       "video_code": "eh4PSok",
@@ -66520,7 +67770,7 @@
       "sender_name": "Ali✅",
       "category_id": 6,
       "duration": 284,
-      "visit_count": 226073,
+      "visit_count": 226117,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -66537,9 +67787,21 @@
             "ایرنا"
           ],
           "page": 64
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.886Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
     },
     "lTiahld": {
       "video_code": "lTiahld",
@@ -66547,7 +67809,7 @@
       "sender_name": "کافه فیلم",
       "category_id": 9,
       "duration": 95,
-      "visit_count": 165314,
+      "visit_count": 165315,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -66564,9 +67826,21 @@
             "ایرنا"
           ],
           "page": 64
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.886Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
     },
     "6vsxHfZ": {
       "video_code": "6vsxHfZ",
@@ -66753,7 +68027,7 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 1002,
-      "visit_count": 80411,
+      "visit_count": 80416,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -66782,10 +68056,21 @@
             "ایران"
           ],
           "page": 6
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.901Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:54.403Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
     },
     "MRDGftR": {
       "video_code": "MRDGftR",
@@ -66793,7 +68078,7 @@
       "sender_name": "شاهین",
       "category_id": 1,
       "duration": 648,
-      "visit_count": 104465,
+      "visit_count": 104471,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -66810,9 +68095,21 @@
             "ایرنا"
           ],
           "page": 65
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.887Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
     },
     "Xdy3nTR": {
       "video_code": "Xdy3nTR",
@@ -66847,7 +68144,7 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 603,
-      "visit_count": 146106,
+      "visit_count": 146109,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -66864,9 +68161,21 @@
             "ایرنا"
           ],
           "page": 65
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.887Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
     },
     "FE7SZBO": {
       "video_code": "FE7SZBO",
@@ -66928,7 +68237,7 @@
       "sender_name": "روزبه",
       "category_id": 8,
       "duration": 673,
-      "visit_count": 103107,
+      "visit_count": 103139,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
       "active": 1,
@@ -66945,9 +68254,21 @@
             "ایرنا"
           ],
           "page": 66
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.887Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
     },
     "mxVyrTx": {
       "video_code": "mxVyrTx",
@@ -67046,10 +68367,21 @@
             "اعدام"
           ],
           "page": 5
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-29T23:29:44.936Z",
-      "lastMetricsFetchedAt": "2026-11-29T23:29:22.396Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "7lP5GaG": {
       "video_code": "7lP5GaG",
@@ -67232,7 +68564,7 @@
       "sender_name": "علی فلاحی ::::» سلطان پلاسمای خون ایران",
       "category_id": 1,
       "duration": 61,
-      "visit_count": 472298,
+      "visit_count": 472300,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -67271,10 +68603,21 @@
             "شادمانی"
           ],
           "page": 3
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T10:25:47.667Z",
-      "lastMetricsFetchedAt": "2026-11-24T10:25:08.323Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "KlLd40N": {
       "video_code": "KlLd40N",
@@ -67383,7 +68726,7 @@
       "sender_name": "خبر داغ",
       "category_id": 6,
       "duration": 459,
-      "visit_count": 40770,
+      "visit_count": 40772,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -67400,9 +68743,21 @@
             "ایرنا"
           ],
           "page": 67
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.887Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
     },
     "7WyCJOM": {
       "video_code": "7WyCJOM",
@@ -67502,7 +68857,7 @@
       "sender_name": "FilmKadeh",
       "category_id": 1,
       "duration": 29,
-      "visit_count": 230647,
+      "visit_count": 230654,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -67519,9 +68874,21 @@
             "ایرنا"
           ],
           "page": 67
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.887Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
     },
     "iGtzkac": {
       "video_code": "iGtzkac",
@@ -67529,7 +68896,7 @@
       "sender_name": "نبض تو",
       "category_id": 2,
       "duration": 543,
-      "visit_count": 50488,
+      "visit_count": 50536,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -67546,9 +68913,21 @@
             "ایرنا"
           ],
           "page": 67
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.887Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
     },
     "0KjTQhu": {
       "video_code": "0KjTQhu",
@@ -67687,7 +69066,7 @@
       "sender_name": "احمد علی - 1",
       "category_id": 1,
       "duration": 555,
-      "visit_count": 21930,
+      "visit_count": 21932,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -67714,9 +69093,21 @@
             "اخبار"
           ],
           "page": 2
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 16
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.917Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
     },
     "PazHjff": {
       "video_code": "PazHjff",
@@ -67724,7 +69115,7 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 504,
-      "visit_count": 68834,
+      "visit_count": 68839,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -67741,9 +69132,21 @@
             "ایرنا"
           ],
           "page": 68
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.888Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "PwXr8ds": {
       "video_code": "PwXr8ds",
@@ -67845,10 +69248,21 @@
             "کنست"
           ],
           "page": 10
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T14:45:23.131Z",
-      "lastMetricsFetchedAt": "2026-11-18T14:44:49.481Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "K26lRH9": {
       "video_code": "K26lRH9",
@@ -68056,7 +69470,7 @@
       "sender_name": "خبر جنگی",
       "category_id": 1,
       "duration": 26,
-      "visit_count": 141543,
+      "visit_count": 141545,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -68073,9 +69487,21 @@
             "ایرنا"
           ],
           "page": 69
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.888Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "xRt2KYo": {
       "video_code": "xRt2KYo",
@@ -68177,7 +69603,7 @@
       "sender_name": "دنیای انیمیشن و سینما",
       "category_id": 21,
       "duration": 654,
-      "visit_count": 64451,
+      "visit_count": 64502,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
       "active": 1,
@@ -68194,9 +69620,21 @@
             "ایرنا"
           ],
           "page": 69
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.888Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "pJLaxn5": {
       "video_code": "pJLaxn5",
@@ -68204,7 +69642,7 @@
       "sender_name": "military news",
       "category_id": 2,
       "duration": 563,
-      "visit_count": 41391,
+      "visit_count": 41429,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -68221,9 +69659,21 @@
             "ایرنا"
           ],
           "page": 69
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.888Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "W9JGTgC": {
       "video_code": "W9JGTgC",
@@ -68271,7 +69721,7 @@
       "sender_name": "الناز",
       "category_id": 1,
       "duration": 373,
-      "visit_count": 43807,
+      "visit_count": 43808,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -68300,10 +69750,21 @@
             "ایران"
           ],
           "page": 8
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.902Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:56.757Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "IQOChav": {
       "video_code": "IQOChav",
@@ -68338,7 +69799,7 @@
       "sender_name": "علی فلاحی ::::» سلطان پلاسمای خون ایران",
       "category_id": 13,
       "duration": 45,
-      "visit_count": 70400,
+      "visit_count": 70420,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -68355,9 +69816,21 @@
             "ایرنا"
           ],
           "page": 70
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.888Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "GWhhyjH": {
       "video_code": "GWhhyjH",
@@ -68365,7 +69838,7 @@
       "sender_name": "alimohammadifg",
       "category_id": 6,
       "duration": 220,
-      "visit_count": 47793,
+      "visit_count": 47797,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -68382,9 +69855,21 @@
             "ایرنا"
           ],
           "page": 70
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.888Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "g6QCo6w": {
       "video_code": "g6QCo6w",
@@ -68546,7 +70031,7 @@
       "sender_name": "alimohammadifg",
       "category_id": 1,
       "duration": 203,
-      "visit_count": 73194,
+      "visit_count": 73229,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -68563,9 +70048,21 @@
             "ایرنا"
           ],
           "page": 71
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.888Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "81bruMR": {
       "video_code": "81bruMR",
@@ -68600,7 +70097,7 @@
       "sender_name": "آرامش",
       "category_id": 1,
       "duration": 454,
-      "visit_count": 185611,
+      "visit_count": 185613,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -68617,9 +70114,21 @@
             "ایرنا"
           ],
           "page": 71
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.888Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
     },
     "Ec6EcJt": {
       "video_code": "Ec6EcJt",
@@ -68692,7 +70201,7 @@
       "sender_name": "دنیای فیلم و سریال(فالو=فالو)",
       "category_id": 6,
       "duration": 328,
-      "visit_count": 45492,
+      "visit_count": 45493,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -68709,9 +70218,21 @@
             "ایرنا"
           ],
           "page": 72
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.889Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:51.191Z"
     },
     "1wedgtM": {
       "video_code": "1wedgtM",
@@ -68719,7 +70240,7 @@
       "sender_name": "آهنگهای عاشقانه، طنز های جالب",
       "category_id": 3,
       "duration": 459,
-      "visit_count": 38729,
+      "visit_count": 38767,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -68736,9 +70257,21 @@
             "ایرنا"
           ],
           "page": 72
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.889Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "ND7aq2B": {
       "video_code": "ND7aq2B",
@@ -68922,7 +70455,7 @@
       "sender_name": "سرگرمی متنوع  (فالو = فالو )",
       "category_id": 1,
       "duration": 504,
-      "visit_count": 45259,
+      "visit_count": 45263,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -68939,9 +70472,21 @@
             "ایرنا"
           ],
           "page": 72
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.889Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:51.191Z"
     },
     "ia8oN6F": {
       "video_code": "ia8oN6F",
@@ -68949,7 +70494,7 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 712,
-      "visit_count": 33510,
+      "visit_count": 33512,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -68966,9 +70511,21 @@
             "ایرنا"
           ],
           "page": 72
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.889Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:51.191Z"
     },
     "2urcqrW": {
       "video_code": "2urcqrW",
@@ -68976,7 +70533,7 @@
       "sender_name": "احمد علی - 1",
       "category_id": 1,
       "duration": 602,
-      "visit_count": 80328,
+      "visit_count": 80333,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -68993,9 +70550,21 @@
             "ایرنا"
           ],
           "page": 72
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.889Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:51.191Z"
     },
     "ukhMNnU": {
       "video_code": "ukhMNnU",
@@ -69160,7 +70729,7 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 486,
-      "visit_count": 59370,
+      "visit_count": 59371,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -69189,10 +70758,21 @@
             "ایران"
           ],
           "page": 7
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.902Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:55.586Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:51.191Z"
     },
     "X0HG53W": {
       "video_code": "X0HG53W",
@@ -69227,7 +70807,7 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 817,
-      "visit_count": 44205,
+      "visit_count": 44210,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -69244,9 +70824,21 @@
             "ایرنا"
           ],
           "page": 73
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.889Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:51.191Z"
     },
     "ALmMwLO": {
       "video_code": "ALmMwLO",
@@ -69254,7 +70846,7 @@
       "sender_name": "فالو = فالو",
       "category_id": 1,
       "duration": 582,
-      "visit_count": 83245,
+      "visit_count": 83248,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -69283,10 +70875,21 @@
             "ایران"
           ],
           "page": 7
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 16
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.902Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:55.586Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
     },
     "4rDcAkY": {
       "video_code": "4rDcAkY",
@@ -69311,9 +70914,21 @@
             "ایرنا"
           ],
           "page": 73
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.889Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:51.191Z"
     },
     "jWVuZp3": {
       "video_code": "jWVuZp3",
@@ -69493,7 +71108,7 @@
       "sender_name": "هانا کلیپ",
       "category_id": 1,
       "duration": 96,
-      "visit_count": 123241,
+      "visit_count": 123272,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -69510,9 +71125,21 @@
             "ایرنا"
           ],
           "page": 74
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.889Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:51.191Z"
     },
     "1dYBA3j": {
       "video_code": "1dYBA3j",
@@ -69520,7 +71147,7 @@
       "sender_name": "Soniya",
       "category_id": 21,
       "duration": 491,
-      "visit_count": 55939,
+      "visit_count": 55953,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -69537,9 +71164,21 @@
             "ایرنا"
           ],
           "page": 74
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 16
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.889Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
     },
     "bETl2JF": {
       "video_code": "bETl2JF",
@@ -69585,7 +71224,7 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 743,
-      "visit_count": 68151,
+      "visit_count": 68153,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -69637,10 +71276,21 @@
             "ایران"
           ],
           "page": 1
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 16
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.906Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:46.912Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
     },
     "u8LE7gj": {
       "video_code": "u8LE7gj",
@@ -69816,7 +71466,7 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 603,
-      "visit_count": 88136,
+      "visit_count": 88140,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -69833,9 +71483,21 @@
             "ایرنا"
           ],
           "page": 75
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 16
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.890Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
     },
     "xHbomF5": {
       "video_code": "xHbomF5",
@@ -69843,7 +71505,7 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 296,
-      "visit_count": 55131,
+      "visit_count": 55132,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -69860,9 +71522,21 @@
             "ایرنا"
           ],
           "page": 75
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 16
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.890Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
     },
     "alRSwaZ": {
       "video_code": "alRSwaZ",
@@ -69897,7 +71571,7 @@
       "sender_name": "علی فلاحی ::::» سلطان پلاسمای خون ایران",
       "category_id": 13,
       "duration": 53,
-      "visit_count": 52234,
+      "visit_count": 52302,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -69914,9 +71588,21 @@
             "ایرنا"
           ],
           "page": 76
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 16
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.890Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
     },
     "ZdaL64f": {
       "video_code": "ZdaL64f",
@@ -70263,7 +71949,7 @@
       "sender_name": "Ali✅",
       "category_id": 13,
       "duration": 44,
-      "visit_count": 79902,
+      "visit_count": 79958,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -70280,9 +71966,21 @@
             "ایرنا"
           ],
           "page": 78
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 16
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.890Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
     },
     "Yi5f7cN": {
       "video_code": "Yi5f7cN",
@@ -70317,7 +72015,7 @@
       "sender_name": "نبض تو",
       "category_id": 13,
       "duration": 44,
-      "visit_count": 63999,
+      "visit_count": 64017,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -70334,9 +72032,21 @@
             "ایرنا"
           ],
           "page": 78
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 16
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.890Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
     },
     "KeNjPqU": {
       "video_code": "KeNjPqU",
@@ -70371,7 +72081,7 @@
       "sender_name": "⭐Aramesh⭐",
       "category_id": 22,
       "duration": 198,
-      "visit_count": 50009,
+      "visit_count": 50040,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -70388,9 +72098,21 @@
             "ایرنا"
           ],
           "page": 78
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 16
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.890Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
     },
     "fmtuGHR": {
       "video_code": "fmtuGHR",
@@ -70490,7 +72212,7 @@
       "sender_name": "احمد علی - 1",
       "category_id": 1,
       "duration": 514,
-      "visit_count": 51644,
+      "visit_count": 51646,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -70507,9 +72229,21 @@
             "ایرنا"
           ],
           "page": 79
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 17
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.891Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.054Z"
     },
     "sRLpuj2": {
       "video_code": "sRLpuj2",
@@ -70517,7 +72251,7 @@
       "sender_name": "پاتوق ایرانیان عاشق",
       "category_id": 22,
       "duration": 484,
-      "visit_count": 58898,
+      "visit_count": 58913,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -70534,9 +72268,21 @@
             "ایرنا"
           ],
           "page": 79
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 17
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.891Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.054Z"
     },
     "rh1lfou": {
       "video_code": "rh1lfou",
@@ -70634,7 +72380,7 @@
       "sender_name": "آرامش",
       "category_id": 21,
       "duration": 136,
-      "visit_count": 157520,
+      "visit_count": 157530,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -70651,9 +72397,21 @@
             "ایرنا"
           ],
           "page": 79
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.891Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:50.281Z"
     },
     "s40WfCR": {
       "video_code": "s40WfCR",
@@ -70712,10 +72470,21 @@
             "عراق"
           ],
           "page": 4
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 17
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:50.351Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.054Z"
     },
     "RkUYRXL": {
       "video_code": "RkUYRXL",
@@ -70750,7 +72519,7 @@
       "sender_name": "همراه پلاس",
       "category_id": 1,
       "duration": 61,
-      "visit_count": 201569,
+      "visit_count": 201572,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -70789,10 +72558,21 @@
             "شادمانی"
           ],
           "page": 5
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 17
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T10:25:47.668Z",
-      "lastMetricsFetchedAt": "2026-11-24T10:25:11.410Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.054Z"
     },
     "x2hSkOd": {
       "video_code": "x2hSkOd",
@@ -71828,7 +73608,7 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 1186,
-      "visit_count": 41841,
+      "visit_count": 41852,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -71846,9 +73626,21 @@
             "۳۵"
           ],
           "page": 2
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T03:01:42.328Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:51.191Z"
     },
     "9nd45E8": {
       "video_code": "9nd45E8",
@@ -75948,7 +77740,7 @@
       "sender_name": "فیلو فیلم تک",
       "category_id": 1,
       "duration": 109,
-      "visit_count": 116999,
+      "visit_count": 117002,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -75965,9 +77757,21 @@
             "اخبار"
           ],
           "page": 2
+        },
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.913Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:31.693Z"
     },
     "pKSDIJv": {
       "video_code": "pKSDIJv",
@@ -93396,35 +95200,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-20T22:30:03.243Z"
     },
-    "fL7QyxY": {
-      "video_code": "fL7QyxY",
-      "title": "فیلم | پسر محمد رضا گلزار و همسرش آیسان آقاخانی",
-      "sender_name": "فیلم بازان",
-      "category_id": 3,
-      "duration": 46,
-      "visit_count": 32256,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T17:05:45.236Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمد شعبانپور",
-          "trendTitle": "محمد شعبانپور",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "شعبانپور"
-          ],
-          "page": 48
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T17:05:51.956Z"
-    },
     "Q0XMUsY": {
       "video_code": "Q0XMUsY",
       "title": "کلبپ خنده دار جدید و باحال محمد امین کریم پور",
@@ -93761,35 +95536,6 @@
             "شعبانپور"
           ],
           "page": 36
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T17:25:47.890Z"
-    },
-    "0JwwEO3": {
-      "video_code": "0JwwEO3",
-      "title": "شب فرا رسیده،قسمت 12 (آخر) با دوبله فارسی",
-      "sender_name": "MEHDI",
-      "category_id": 3,
-      "duration": 2481,
-      "visit_count": 32196,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T17:25:28.385Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قسمت آخر برنامه شفرونی با حضور الهام اخوان و محمد شعبان‌پور (امشب ۲۵ آبان ۱۴۰۵)",
-          "trendTitle": "محمد شعبانپور",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "شعبانپور"
-          ],
-          "page": 37
         }
       ],
       "lastTrendMatchedAt": "2026-11-17T17:25:47.890Z"
@@ -95670,35 +97416,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T17:25:47.892Z"
     },
-    "U7vbYii": {
-      "video_code": "U7vbYii",
-      "title": "سریال هیولا قسمت 19 ( آخر )",
-      "sender_name": "Mehrshad",
-      "category_id": 3,
-      "duration": 2740,
-      "visit_count": 32261,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T17:25:40.491Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قسمت آخر برنامه شفرونی با حضور الهام اخوان و محمد شعبان‌پور (امشب ۲۵ آبان ۱۴۰۵)",
-          "trendTitle": "محمد شعبانپور",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "شعبانپور"
-          ],
-          "page": 45
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T17:25:47.892Z"
-    },
     "9T4GIQd": {
       "video_code": "9T4GIQd",
       "title": "ویدیو از سارا و سعیده و نسی (قسمت آخر قایم موشک بازی کردن در ۳ صبح)",
@@ -97059,10 +98776,10 @@
       "sender_name": "مهدی",
       "category_id": 1,
       "duration": 1007,
-      "visit_count": 45515,
+      "visit_count": 45518,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:25:23.159Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.974Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -97077,9 +98794,20 @@
             "سوریه"
           ],
           "page": 1
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 20
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T17:25:48.146Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z"
     },
     "SyjqVqe": {
       "video_code": "SyjqVqe",
@@ -100093,34 +101821,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T04:00:57.691Z"
     },
-    "e87BUJE": {
-      "video_code": "e87BUJE",
-      "title": "صحبت های تتلو در بازداشت پلیس ترکیه",
-      "sender_name": "رویا (فالو=فالو)",
-      "category_id": 1,
-      "duration": 46,
-      "visit_count": 32222,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T04:00:40.970Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "بازداشت",
-          "trendTitle": "بازداشت",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "بازداشت"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T04:00:57.691Z"
-    },
     "zNZF8Vl": {
       "video_code": "zNZF8Vl",
       "title": "بازداشت عبدالمالک ریگی به روایت فیلم سینمایی «روز صفر»",
@@ -100183,10 +101883,10 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 247,
-      "visit_count": 88542,
+      "visit_count": 88559,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T04:00:40.970Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:32.604Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -100201,9 +101901,20 @@
             "بازداشت"
           ],
           "page": 3
+        },
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T04:00:57.691Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z"
     },
     "IzROZNJ": {
       "video_code": "IzROZNJ",
@@ -100239,10 +101950,10 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 247,
-      "visit_count": 59498,
+      "visit_count": 59500,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T04:00:40.970Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:33.542Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -100257,9 +101968,20 @@
             "بازداشت"
           ],
           "page": 3
+        },
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T04:00:57.691Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z"
     },
     "DWTSK16": {
       "video_code": "DWTSK16",
@@ -100351,10 +102073,10 @@
       "sender_name": "فیلو فیلم تک",
       "category_id": 1,
       "duration": 236,
-      "visit_count": 35219,
+      "visit_count": 35221,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T04:00:40.970Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:34.365Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -100369,9 +102091,20 @@
             "بازداشت"
           ],
           "page": 3
+        },
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T04:00:57.691Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.640Z"
     },
     "QEnb8RX": {
       "video_code": "QEnb8RX",
@@ -105173,34 +106906,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T19:25:53.225Z"
     },
-    "CKClPiG": {
-      "video_code": "CKClPiG",
-      "title": "Ep27)دانلود سریال سوگند با دوبلۀ فارسی _ قسمت 27",
-      "sender_name": "Filo Series",
-      "category_id": 3,
-      "duration": 2520,
-      "visit_count": 32226,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T19:25:29.914Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پدر و مدیر مدرسه سوگند صیادی بازداشت شدند",
-          "trendTitle": "بازداشت",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "بازداشت"
-          ],
-          "page": 23
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T19:25:53.226Z"
-    },
     "yJKDqij": {
       "video_code": "yJKDqij",
       "title": "سریال سوگند قسمت 13 زیرنویس فارسی سانسورشده",
@@ -105749,34 +107454,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-17T20:01:23.946Z"
-    },
-    "i9UDsN3": {
-      "video_code": "i9UDsN3",
-      "title": "فلم سینمایی هندی عشق و نفرت",
-      "sender_name": "امیدم",
-      "category_id": 3,
-      "duration": 5617,
-      "visit_count": 32169,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T20:01:05.711Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "فلز",
-          "trendTitle": "فلز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "فلز"
-          ],
-          "page": 20
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T20:01:23.948Z"
     },
     "0Y1cgbq": {
       "video_code": "0Y1cgbq",
@@ -107314,10 +108991,10 @@
       "sender_name": "DinarTavalod",
       "category_id": 30,
       "duration": 93,
-      "visit_count": 130291,
+      "visit_count": 130314,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T00:40:07.230Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:43.567Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -107333,9 +109010,20 @@
             "سنجش"
           ],
           "page": 7
+        },
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 19
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T00:40:19.287Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.643Z"
     },
     "imhQhG6": {
       "video_code": "imhQhG6",
@@ -113043,34 +114731,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T07:35:53.655Z"
     },
-    "SiwQPN5": {
-      "video_code": "SiwQPN5",
-      "title": "آشپزی مینیاتوری در طبیعت : غذاهای دریایی",
-      "sender_name": "aparatgram",
-      "category_id": 29,
-      "duration": 696,
-      "visit_count": 32202,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T07:35:35.771Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "آشپزی",
-          "trendTitle": "آشپزی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "آشپزی"
-          ],
-          "page": 32
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T07:35:53.655Z"
-    },
     "0OTXVpU": {
       "video_code": "0OTXVpU",
       "title": "🎥 طرز تهیه «شامی ترش همدان»👈👈 آموزش آشپزی",
@@ -114933,35 +116593,6 @@
       "category_id": 28,
       "duration": 15,
       "visit_count": 41175,
-      "create_date": "1 سال پیش",
-      "styled_create_date": "1 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T10:54:56.283Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "مردها امسال دو بار «روز مرد» دارند",
-          "trendTitle": "روز پدر",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Wed, 18 Nov 2026 00:40:00 -0800",
-          "trendKeywords": [
-            "روز",
-            "پدر"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T10:56:03.485Z"
-    },
-    "HC1aB7k": {
-      "video_code": "HC1aB7k",
-      "title": "کلیپ تبریک روز مرد _ مرد های زندگیم روزتون مبارک",
-      "sender_name": "Benjamin",
-      "category_id": 28,
-      "duration": 22,
-      "visit_count": 32260,
       "create_date": "1 سال پیش",
       "styled_create_date": "1 سال پیش",
       "lastMetricsFetchedAt": "2026-11-18T10:54:56.283Z",
@@ -119470,10 +121101,10 @@
       "sender_name": "آرامش",
       "category_id": 1,
       "duration": 119,
-      "visit_count": 49309,
+      "visit_count": 49311,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T10:05:12.473Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:36.110Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -119490,9 +121121,20 @@
             "کفایی"
           ],
           "page": 12
+        },
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T10:05:35.670Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.640Z"
     },
     "EuMhFYp": {
       "video_code": "EuMhFYp",
@@ -127858,35 +129500,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T18:05:35.017Z"
     },
-    "6vYrpl1": {
-      "video_code": "6vYrpl1",
-      "title": "زنده یاد آرش میر احمدی در نقش ابو مهدی المهندی",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 8,
-      "duration": 11,
-      "visit_count": 32191,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T11:14:39.493Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی قایدی",
-          "trendTitle": "مهدی قایدی",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Wed, 18 Nov 2026 01:00:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "قایدی"
-          ],
-          "page": 74
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T11:15:32.346Z"
-    },
     "0BY8pPe": {
       "video_code": "0BY8pPe",
       "title": "طنز باحال سرباز و فرمانده",
@@ -135478,10 +137091,10 @@
       "sender_name": "مهدی",
       "category_id": 1,
       "duration": 100,
-      "visit_count": 70345,
+      "visit_count": 70346,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T14:04:45.713Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.012Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -135496,9 +137109,20 @@
             "چین"
           ],
           "page": 6
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 19
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T14:05:35.852Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z"
     },
     "pDrmqbX": {
       "video_code": "pDrmqbX",
@@ -140534,35 +142158,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-18T17:25:48.123Z"
-    },
-    "CG3nbg3": {
-      "video_code": "CG3nbg3",
-      "title": "فیلم سینمایی بلک پنتر ۲ : واکاندا برای همیشه",
-      "sender_name": "پرشین فیلم",
-      "category_id": 3,
-      "duration": 9238,
-      "visit_count": 32174,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:05:02.484Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "بلک فرایدی",
-          "trendTitle": "بلک فرایدی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 18 Nov 2026 08:40:00 -0800",
-          "trendKeywords": [
-            "بلک",
-            "فرایدی"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T17:05:35.945Z"
     },
     "ePfxPRf": {
       "video_code": "ePfxPRf",
@@ -150172,46 +151767,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-21T22:05:18.014Z"
     },
-    "wTxXEEu": {
-      "video_code": "wTxXEEu",
-      "title": "دوربین مخفی کوثر عاشق وحید شد",
-      "sender_name": "دوربین مخفی دهقان",
-      "category_id": 2,
-      "duration": 714,
-      "visit_count": 11854,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-21T22:04:58.085Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "وحید صابری",
-          "trendTitle": "وحید صابری",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sat, 21 Nov 2026 12:20:00 -0800",
-          "trendKeywords": [
-            "وحید",
-            "صابری"
-          ],
-          "page": 8
-        },
-        {
-          "query": "وحید صابری، آوازخوان نام‌آشنای افغانستان، در تاشکند درگذشت",
-          "trendTitle": "وحید صابری",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sat, 21 Nov 2026 12:20:00 -0800",
-          "trendKeywords": [
-            "وحید",
-            "صابری"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-21T22:05:18.014Z"
-    },
     "35L8T00": {
       "video_code": "35L8T00",
       "title": "کلیپ طنز وحید رضا صادق پور _ انواع صندوقدار",
@@ -155656,34 +157211,6 @@
             "s27"
           ],
           "page": 17
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-22T21:34:55.852Z"
-    },
-    "owoB0OY": {
-      "video_code": "owoB0OY",
-      "title": "سریال سوپرنچرال فصل 4 قسمت 7 دوبله فارسی 2020 Supernatural",
-      "sender_name": "آماندا",
-      "category_id": 3,
-      "duration": 2355,
-      "visit_count": 32237,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-22T21:34:34.546Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "s27",
-          "trendTitle": "s27",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 22 Nov 2026 10:00:00 -0800",
-          "trendKeywords": [
-            "s27"
-          ],
-          "page": 18
         }
       ],
       "lastTrendMatchedAt": "2026-11-22T21:34:55.852Z"
@@ -170711,10 +172238,10 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 61,
-      "visit_count": 121724,
+      "visit_count": 121726,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T10:25:14.155Z",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.974Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -170741,9 +172268,20 @@
             "شادمانی"
           ],
           "page": 7
+        },
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 20
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T10:25:47.668Z"
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z"
     },
     "qkgYtxX": {
       "video_code": "qkgYtxX",
@@ -174757,44 +176295,6 @@
             "بیرانوند"
           ],
           "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-24T12:45:30.879Z"
-    },
-    "YBOO3W5": {
-      "video_code": "YBOO3W5",
-      "title": "تحقیر بیرانوند توسط هواداران پرسپولیس",
-      "sender_name": "ترفند خلاقیت لایف هک  ✅️",
-      "category_id": 11,
-      "duration": 13,
-      "visit_count": 11851,
-      "create_date": "1 سال پیش",
-      "styled_create_date": "1 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T12:44:40.466Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "بیرانوند: به هیچ‌کس برای معافیت زنگ نمی‌زنم/ بی‌احترامی نکردم",
-          "trendTitle": "بیرانوند",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Tue, 24 Nov 2026 03:30:00 -0800",
-          "trendKeywords": [
-            "بیرانوند"
-          ],
-          "page": 5
-        },
-        {
-          "query": "بیرانوند",
-          "trendTitle": "بیرانوند",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Tue, 24 Nov 2026 03:30:00 -0800",
-          "trendKeywords": [
-            "بیرانوند"
-          ],
-          "page": 5
         }
       ],
       "lastTrendMatchedAt": "2026-11-24T12:45:30.879Z"
@@ -185653,8 +187153,472 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-30T03:35:21.558Z"
+    },
+    "rsxyyG9": {
+      "video_code": "rsxyyG9",
+      "title": "تنها گل ملی پژمان جمشیدی",
+      "sender_name": "سعید",
+      "category_id": 11,
+      "duration": 68,
+      "visit_count": 61705,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:31.693Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 6
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z"
+    },
+    "8PwLhYp": {
+      "video_code": "8PwLhYp",
+      "title": "سرقت از بانک ملی با سلاح که دو کشته داد",
+      "sender_name": "نبض تو",
+      "category_id": 1,
+      "duration": 93,
+      "visit_count": 240716,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:31.693Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 6
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z"
+    },
+    "TeTRODs": {
+      "video_code": "TeTRODs",
+      "title": "آموزش به دست آوردن کد ملی از طریق شاد",
+      "sender_name": "ویدئو ۱۰۰ژانر",
+      "category_id": 7,
+      "duration": 165,
+      "visit_count": 52804,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:31.693Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 6
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z"
+    },
+    "nYcLVnc": {
+      "video_code": "nYcLVnc",
+      "title": "سرقت از بانک ملی با سلاح که دو کشته داد",
+      "sender_name": "alimohammadifg",
+      "category_id": 1,
+      "duration": 121,
+      "visit_count": 32466,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:36.110Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.640Z"
+    },
+    "4THpBW1": {
+      "video_code": "4THpBW1",
+      "title": "رژه ارتش آزادیبخش ملی ایران - اشرف ۲۶مهر۱۳۷۰",
+      "sender_name": "FilmKadeh",
+      "category_id": 1,
+      "duration": 2186,
+      "visit_count": 43816,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:37.931Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مسکن ملی",
+          "trendTitle": "مسکن ملی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "مسکن",
+            "ملی"
+          ],
+          "page": 13
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.641Z"
+    },
+    "VLstin2": {
+      "video_code": "VLstin2",
+      "title": "فیلم | ديالوگي ماندگار در تاريخ سينماي ايران از بهروز وثوقي در فيلم قيصر",
+      "sender_name": "Ali✅",
+      "category_id": 3,
+      "duration": 157,
+      "visit_count": 113039,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.054Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 17
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z"
+    },
+    "bruNoXv": {
+      "video_code": "bruNoXv",
+      "title": "حمید فرخ نژاد جواب خیانتش را به ایران گرفت و در سال",
+      "sender_name": "Radin فالو مساوی فالو",
+      "category_id": 1,
+      "duration": 236,
+      "visit_count": 41637,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.942Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 18
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z"
+    },
+    "z4SGUMa": {
+      "video_code": "z4SGUMa",
+      "title": "پشت پرده حمله به سفارت آذربایجان در ایران! پورآقایی",
+      "sender_name": "داود پورآقایی",
+      "category_id": 1,
+      "duration": 509,
+      "visit_count": 55367,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.942Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 18
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z"
+    },
+    "bSPRCi8": {
+      "video_code": "bSPRCi8",
+      "title": "سرقت مسلحانه طلا فروشی در ایران!",
+      "sender_name": "سعید",
+      "category_id": 1,
+      "duration": 304,
+      "visit_count": 36897,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.942Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 18
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z"
+    },
+    "BydnI6T": {
+      "video_code": "BydnI6T",
+      "title": "فیلم | اجرای بدل سیاوش قمیشی در ایران با مجوز صداوسیما!!!",
+      "sender_name": "Ali✅",
+      "category_id": 9,
+      "duration": 95,
+      "visit_count": 55035,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:53.942Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 18
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z"
+    },
+    "qAO6tkn": {
+      "video_code": "qAO6tkn",
+      "title": "مراسم تشیع جنازه تتلو در ایران و عزا داری در ترکیه",
+      "sender_name": "FC",
+      "category_id": 8,
+      "duration": 420,
+      "visit_count": 41418,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.012Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 19
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z"
+    },
+    "XMTBfSx": {
+      "video_code": "XMTBfSx",
+      "title": "مشاهده بزرگترین مار در پل زال ایران | مار صد متری در ایران",
+      "sender_name": "Amir Hossein abbasi | life style",
+      "category_id": 13,
+      "duration": 23,
+      "visit_count": 45348,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.012Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 19
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z"
+    },
+    "pfo2NKL": {
+      "video_code": "pfo2NKL",
+      "title": "بزرگترین مار به طول ۱۰۰ متر در ایران دهکده پل زال کشف شد",
+      "sender_name": "دنیای فیلم و سریال(فالو=فالو)",
+      "category_id": 13,
+      "duration": 45,
+      "visit_count": 139587,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.012Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 19
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z"
+    },
+    "yra9g7o": {
+      "video_code": "yra9g7o",
+      "title": "کشف بزرگترین مار جهان در ايران | حتما ببینید",
+      "sender_name": "پاتوق سرگرمی ها",
+      "category_id": 13,
+      "duration": 45,
+      "visit_count": 159663,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.974Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 20
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z"
+    },
+    "5QuTatq": {
+      "video_code": "5QuTatq",
+      "title": "دایناسور ایرانی _ کشف دایناسور هایی که در ایران زندگی می‌کردند",
+      "sender_name": "Filo Series",
+      "category_id": 13,
+      "duration": 239,
+      "visit_count": 37384,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.974Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 20
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z"
+    },
+    "U6H8yxR": {
+      "video_code": "U6H8yxR",
+      "title": "خلاصه بازی زیبا و پرگل ایران 14 - 0 کامبوج (گلباران برای حضور بانوان در آزادی)",
+      "sender_name": "آماندا",
+      "category_id": 11,
+      "duration": 903,
+      "visit_count": 37151,
+      "create_date": "7 سال پیش",
+      "styled_create_date": "7 سال پیش",
+      "lastMetricsFetchedAt": "2026-11-30T07:19:55.974Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "تورم در ایران",
+          "trendTitle": "تورم در ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
+          "trendKeywords": [
+            "تورم",
+            "ایران"
+          ],
+          "page": 20
+        }
+      ],
+      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z"
     }
   },
-  "totalPagesFetched": 18919,
-  "totalVideosSeen": 333564
+  "totalPagesFetched": 19042,
+  "totalVideosSeen": 335520
 }
