@@ -273,15 +273,8 @@ jobs:
           check_contains scripts/rubika_publish_cc0.cjs 'trendSearchAcceleration: search.trendAcceleration || undefined'
           node -e "const p=require('./config/content-policy.json'); const f=p.platform_profiles&&p.platform_profiles.filo; if(p.vertical_video.aspect_ratio!=='9:16'||p.vertical_video.output_width!==1080||p.vertical_video.output_height!==1920||!f||f.output_width!==720||f.output_height!==1280||f.cover_width!==720||f.cover_height!==1280||f.end_card_seconds!==1.6) process.exit(1); console.log('CONTENT_POLICY_CHECK_OK')"
           check_contains .github/workflows/filo-native-republish.yml 'workflow_dispatch:'
-          if grep -Fq -- '    - cron: "*/20 * * * *"' .github/workflows/filo-native-republish.yml; then
-            echo "CHECK_OK legacy native Filo schedule remains valid during the rollout"
-          elif grep -Fq -- '    - cron: "0,40 0,2,4,6,8,10,12,14,16,18,20,22 * * *"' .github/workflows/filo-native-republish.yml \
-            && grep -Fq -- '    - cron: "20 1,3,5,7,9,11,13,15,17,19,21,23 * * *"' .github/workflows/filo-native-republish.yml; then
-            echo "CHECK_OK native Filo schedule exposes 36 staggered daily opportunities"
-          else
-            echo "::error file=.github/workflows/filo-native-republish.yml::Unexpected native Filo schedule"
-            exit 1
-          fi
+          check_contains .github/workflows/filo-native-republish.yml '    - cron: "0,40 0,2,4,6,8,10,12,14,16,18,20,22 * * *"'
+          check_contains .github/workflows/filo-native-republish.yml '    - cron: "20 1,3,5,7,9,11,13,15,17,19,21,23 * * *"'
           check_contains .github/workflows/publish-approved-video-to-filo.yml 'workflow_dispatch:'
           check_absent .github/workflows/publish-approved-video-to-filo.yml 'cron: "*/5 * * * *"'
           check_absent .github/workflows/publish-approved-video-to-filo.yml 'five-minute best-effort attempts'

@@ -90,7 +90,7 @@ const MAX_PACING_WAIT_MS = 0;
 const MAX_DETAIL_CHECKS = 90;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 8;
-const TITLE_REWRITE_POLICY_VERSION = 10;
+const TITLE_REWRITE_POLICY_VERSION = 11;
 const FILO_TITLE_MIN_CHARS = 12;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -1648,6 +1648,59 @@ function removeRepeatedTrailingPhrase(value) {
   return words.join(' ');
 }
 
+function compactHookTitle(value) {
+  let title = normalizeCaptionEditorialText(value);
+  title = title
+    .replace(/^روش\s+([^،؛:]+?)\s+برای\s+پاک\s+کردن\s+(.+)$/u, 'پاک کردن $2 به سبک $1')
+    .replace(/^روش\s+پخت\s+/u, 'پخت ')
+    .replace(/^روش\s+ساخت\s+/u, 'ساخت ')
+    .replace(/^روش\s+آماده‌سازی\s+/u, 'آماده‌سازی ')
+    .replace(/^راهنمای\s+/u, '')
+    .replace(/^ترانه\s+«(.+)»\s+از\s+(.+)$/u, 'آهنگ «$1» از $2')
+    .replace(/^همخوانی\s+(.+?)\s+و\s+(.+?)\s+با\s+ترانه\s+«.+»$/u, 'همخوانی $1 و $2')
+    .replace(/^شوخی\s+با\s+دیدار\s+/u, 'شوخیِ بازی ')
+    .replace(/^بازی\s+با\s+(.+)\s+در\s+قالب\s+طنز$/u, 'بازی طنز با $1')
+    .replace(/^بهترین\s+رفیق(?:‌)?ها\s+در\s+قاب\s+طنز$/u, 'طنزِ بهترین رفیق‌ها')
+    .replace(/^واکنش\s+بامزه\s+(.+?)\s+به\s+اتفاق\s+غیرمنتظره$/u, 'واکنش بامزه $1')
+    .replace(/^تبریک\s+تولد\s+به\s+متولد\s+/u, 'تولد متولدین ')
+    .replace(/پاک کردن/gu, 'پاک‌کردن')
+    .replace(/یزدی ها/gu, 'یزدی‌ها')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  // Remove weak modifiers before trimming; never cut a name or the core action
+  // merely to satisfy the preferred length.
+  if (title.length > 52) {
+    title = title
+      .replace(/(^|\s)(?:بسیار|خیلی|فوق‌العاده|باورنکردنی|جذاب|دیدنی|تماشایی)(?:\s+و)?(?=\s|$)/gu, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+  if (title.length > 64) {
+    const prefix = title.slice(0, 65);
+    const boundary = prefix.lastIndexOf(' ');
+    if (boundary >= 28) title = prefix.slice(0, boundary).trim();
+  }
+  return title;
+}
+
+function hookTitleScore(value) {
+  const title = normalizeCaptionEditorialText(value);
+  const words = editorialTitleTokens(title);
+  const wordCount = title.split(/\s+/u).filter(Boolean).length;
+  let score = 0;
+  if (wordCount >= 3 && wordCount <= 5) score += 12;
+  else if (wordCount === 2 || wordCount === 6) score += 7;
+  else if (wordCount >= 8) score -= 8;
+  if (title.length <= 38) score += 8;
+  else if (title.length <= 52) score += 5;
+  else if (title.length > 64) score -= 6;
+  if (/(?:واکنش|شوت|گل|دریبل|پرش|بازسازی|پخت|ساخت|شوخی|همخوانی|رقص|شعبده|غافلگیری|مربا)/u.test(title)) score += 4;
+  if (words.length < 2) score -= 20;
+  if (/(?:جذاب|باورنکردنی|دیدنی|تماشایی|عالی|خاص)/u.test(title) && words.length < 3) score -= 3;
+  return score;
+}
+
 function descriptionBasedTitleCandidate(sourceDescription, sourceTitle = '') {
   const normalizedSourceTitle = String(sourceTitle || '').trim();
   const cleanedSourceTitle = normalizedSourceTitle
@@ -1660,7 +1713,9 @@ function descriptionBasedTitleCandidate(sourceDescription, sourceTitle = '') {
     .replace(/^(?:(?:در\s+این\s+(?:ویدئو|ویدیو|کلیپ|فیلم)|موضوع\s+(?:این\s+)?ویدئو)\s*[:،؛-]?\s*)+/iu, '')
     .replace(/\s+/g, ' ')
     .trim();
-  if (!raw) return null;
+  // A short/generic caption must not override a more specific source headline.
+  // Only descriptions meeting Filo's safe minimum can contribute an alternate title.
+  if (!raw || raw.length < FILO_DESCRIPTION_MIN_CHARS) return null;
   const sentences = raw.split(/(?<=[.!؟])\s+|[\n\r]+/u);
   for (const rawSentence of sentences) {
     const sentence = rawSentence
@@ -1737,7 +1792,7 @@ function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCo
   for (const draft of drafts) {
     const factualDraft = removeRepeatedTrailingPhrase(draft);
     if (factualDraft.length < FILO_TITLE_MIN_CHARS) continue;
-    const candidate = fitFiloTitleLength(factualDraft);
+    const candidate = fitFiloTitleLength(compactHookTitle(factualDraft));
     if (candidates.includes(candidate)) continue;
     if (editorialTitleQualityReason(candidate)) continue;
     const tokens = editorialTitleTokens(candidate);
@@ -1753,13 +1808,18 @@ function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCo
     if (policyTextRiskReason({ title: candidate })) continue;
     candidates.push(candidate);
   }
-  if (candidates.length) return candidates[0];
+  if (candidates.length) {
+    candidates.sort((left, right) =>
+      hookTitleScore(right) - hookTitleScore(left) || left.length - right.length
+    );
+    return candidates[0];
+  }
 
-  // No fallback may bypass editorial quality. Reuse only the first complete,
-  // factual sentence extracted by the shared description-title parser.
+  // No fallback may bypass editorial quality. A factual description can still
+  // supply the subject, but the final headline is compacted before validation.
   const fallbackDescription = descriptionBasedTitleCandidate(sourceDescription, sourceTitle);
   for (const fallback of [cleaned, fallbackDescription]) {
-    const candidate = fitFiloTitleLength(fallback);
+    const candidate = fitFiloTitleLength(compactHookTitle(fallback));
     if (!candidate) continue;
     if (editorialTitleQualityReason(candidate)) continue;
     if (policyTextRiskReason({ title: candidate })) continue;
@@ -4459,6 +4519,8 @@ module.exports = {
   editorialTitleTokens,
   characterBigramDice,
   createDistinctRepostTitle,
+  compactHookTitle,
+  hookTitleScore,
   descriptionBasedTitleCandidate,
   topicDuplicateMatch,
   isCandidateLevelFiloRejection

@@ -82,6 +82,8 @@ const {
   shouldStopCategoryPagination,
   editorialTitleTokens,
   createDistinctRepostTitle,
+  compactHookTitle,
+  hookTitleScore,
   descriptionBasedTitleCandidate,
   topicDuplicateMatch,
   isCandidateLevelFiloRejection
@@ -712,14 +714,23 @@ assert.equal(editorialTitleQualityReason('پارت ۱۹'), 'title_generic_episod
 assert.equal(editorialTitleQualityReason('روش پخت خورشت بامیه با مرغ'), null,
   'specific subject-driven cooking titles must remain eligible');
 
+assert.equal(compactHookTitle('روش پخت خورشت بامیه با مرغ'), 'پخت خورشت بامیه با مرغ');
+assert.equal(compactHookTitle('روش یزدی ها برای پاک کردن انار'), 'پاک‌کردن انار به سبک یزدی‌ها');
+assert.ok(hookTitleScore('پخت خورشت بامیه با مرغ') > hookTitleScore('روش آماده‌سازی یک غذای بسیار جذاب و فوق‌العاده'));
+const trimmedHook = compactHookTitle('این حرکت بسیار جذاب و تماشایی در فوتبال برای همه تماشاگران یک مسابقه محلی اتفاق افتاد');
+assert.doesNotMatch(trimmedHook, /بسیار|جذاب|تماشایی/u,
+  'long hooks should remove generic Persian praise words before shortening');
+assert.ok(createDistinctRepostTitle('طرز تهیه خورشت بامیه با مرغ').split(/\s+/u).length <= 6,
+  'ordinary video titles should lead with the actual subject in a compact hook');
+
 assert.equal(
   createDistinctRepostTitle('طرز تهیه خورشت بامیه با مرغ'),
-  'روش پخت خورشت بامیه با مرغ',
+  'پخت خورشت بامیه با مرغ',
   'a safe recipe-title rewrite should preserve the facts while making the title distinct'
 );
 assert.equal(
   createDistinctRepostTitle('پاک کردن انار به سبک یزدی ها'),
-  'روش یزدی ها برای پاک کردن انار',
+  'پاک‌کردن انار به سبک یزدی‌ها',
   'a safe style-based title rewrite should keep the original claim and vary its wording'
 );
 assert.equal(
@@ -729,32 +740,32 @@ assert.equal(
 );
 assert.equal(
   createDistinctRepostTitle('۱۳ آبان ماهی عزیز تولدت مبارک'),
-  'تبریک تولد به متولد ۱۳ آبان',
+  'تولد متولدین ۱۳ آبان',
   'a date-specific birthday title should retain the date and greeting'
 );
 assert.equal(
   createDistinctRepostTitle('آهنگ افشین آذری و وفا شریفوا آخشاملار هوالار قارالان کیمی'),
-  'همخوانی افشین آذری و وفا شریفوا با ترانه «آخشاملار هوالار قارالان کیمی»',
-  'music title rewriting should preserve the named artists and song name'
+  'همخوانی افشین آذری و وفا شریفوا',
+  'a compact music hook should keep the named artists without a long track-name suffix'
 );
 assert.equal(
   createDistinctRepostTitle('دانلود آهنگ جدید دومان به نام من همانم'),
-  'ترانه «من همانم» از دومان',
+  'آهنگ «من همانم» از دومان',
   'a download-style music title should become a clean title with artist and song'
 );
 assert.equal(
   createDistinctRepostTitle('طنر بازی کردن با غذا'),
-  'بازی با غذا در قالب طنز',
+  'بازی طنز با غذا',
   'a common typo in a comedy title should be corrected without inventing a subject'
 );
 assert.equal(
   createDistinctRepostTitle('طنز بهترین رفیق ها'),
-  'بهترین رفیق‌ها در قاب طنز',
-  'a specific comedy topic should be retained while removing generic lead-in'
+  'طنز بهترین رفیق ها',
+  'an already concise, topic-specific source title should be kept instead of a near-duplicate rewrite'
 );
 assert.equal(
   createDistinctRepostTitle('طنز دیدار پاریس ژرمن و بارسلونا'),
-  'شوخی با دیدار پاریس ژرمن و بارسلونا',
+  'شوخیِ بازی پاریس ژرمن و بارسلونا',
   'a humor-tagged sports title should retain both teams and the meeting context'
 );
 assert.equal(editorialTitleQualityReason('لایک فالو حمایت یادتون نره عزیزای دلم'),
@@ -818,7 +829,7 @@ assert.equal(
     'کلیپ های طنز و خنده//بهرام افشاری',
     'در این ویدئو، واکنش بامزه بهرام افشاری به اتفاق غیرمنتظره را ببینید.'
   ),
-  'واکنش بامزه بهرام افشاری به اتفاق غیرمنتظره',
+  'واکنش بامزه بهرام افشاری',
   'a safe title can be derived from a factual source description when the title itself has no approved rewrite pattern'
 );
 assert.doesNotThrow(() => createDistinctRepostTitle(
@@ -830,7 +841,7 @@ assert.equal(removeRepeatedTrailingPhrase('لوبیا فرنگی پلو همرا
   'لوبیا فرنگی پلو همراه مرغ');
 assert.equal(
   createDistinctRepostTitle('طرز تهیه لوبیا فرنگی پلو همراه مرغ لوبیا فرنگی'),
-  'روش پخت لوبیا فرنگی پلو همراه مرغ',
+  'پخت لوبیا فرنگی پلو همراه مرغ',
   'repeated trailing phrase should be removed from final title'
 );
 const duplicateState = {
@@ -895,7 +906,7 @@ cacheCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   'title_without_safe_editorial_rewrite',Date.parse('2026-11-04T12:00:00.000Z'));
 assert.ok(getCachedCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   Date.parse('2026-11-04T13:00:00.000Z')));
-assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 10);
+assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 11);
 assert.equal(isTitleRewriteRejectionReason('title_without_safe_editorial_rewrite'), true);
 assert.equal(isTitleRewriteRejectionReason('title_promotional_or_call_to_action'), true);
 assert.equal(isTitleRewriteRejectionReason('title_generic_episode_label'), true);
@@ -973,12 +984,14 @@ assert.ok(missingDescriptionFallback.length >= 30,
   'missing descriptions receive a neutral source-title-based description rather than filler');
 
 const sourceDescription = 'در این ویدئو، هنگام برگزاری مولودی واکنش خانواده به تنها ماندن یکی از اعضا دیده می‌شود و رفتار او باعث خنده اطرافیان می‌شود.';
+assert.equal(descriptionBasedTitleCandidate('واکنش کوتاه خانواده', 'طرز تهیه خورشت بامیه با مرغ'), null,
+  'a short, generic description must not override a more specific source headline');
 const shortMetadata = createRepostMetadata({
   ...valid,
   title: 'طرز تهیه خورشت بامیه با مرغ',
   description: 'واکنش کوتاه خانواده'
 }, 'AbC1234');
-assert.equal(shortMetadata.title, 'روش پخت خورشت بامیه با مرغ');
+assert.equal(shortMetadata.title, 'پخت خورشت بامیه با مرغ');
 assert.match(shortMetadata.description, /این ویدئو دربارهٔ/);
 assert.match(shortMetadata.description, /واکنش کوتاه خانواده/);
 assert.match(shortMetadata.description, /طرز تهیه خورشت بامیه با مرغ/);
@@ -1004,7 +1017,7 @@ assert.equal(createRepostMetadata({
   ...valid,
   title: 'آموزش پخت کیک شکلاتی / آموزش آشپزی / اسمرفود',
   description: 'پخت کیک شکلاتی'
-}, 'Cake001').title, 'روش پخت کیک شکلاتی',
+}, 'Cake001').title, 'پخت کیک شکلاتی',
 'category suffixes should be removed and specific how-to titles should be rewritten cleanly');
 assert.throws(() => createRepostMetadata({
   ...valid,

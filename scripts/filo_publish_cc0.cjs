@@ -5,7 +5,7 @@ const { chromium } = require('playwright');
 const { rankCandidates, buildTrendWeights } = require('./quality_rank.cjs');
 const { buildTrendSearches, rotateSearchBatch } = require('./trend_discovery.cjs');
 const { probeMedia, validateSourceOrientation, convertToPortrait } = require('./media_format.cjs');
-const { looksRelevant, persianTitle } = require('./editorial_content.cjs');
+const { looksRelevant, persianFiloTitle } = require('./editorial_content.cjs');
 const { appendFiloEndCard } = require('./filo_endcard.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
 const { discoverPexelsCandidates, PEXELS_LICENSE_URL } = require('./pexels_source.cjs');
@@ -18,6 +18,8 @@ const {
 const { inspectFiloUrlImportCandidate, isVerticalMediaForUrlImport } = require('./filo_url_import.cjs');
 const ACCOUNT = 'https://ifilo.net';
 const CC0_LICENSE_URL = 'https://creativecommons.org/publicdomain/zero/1.0/';
+// Wikimedia Commons is intentionally disabled for Filo because its current candidates have poor editorial fit.
+const WIKIMEDIA_COMMONS_DISCOVERY_ENABLED = false;
 const STATE_PATH = path.join('state', 'filo-published.json');
 const VIDEO_DIR = path.join(process.cwd(), 'work', 'filo-publish');
 const INPUT_FILE = path.join(VIDEO_DIR, 'source-video.bin');
@@ -282,7 +284,7 @@ function descriptionForCandidate(candidate) {
     : licenseType === 'CC BY-SA 4.0'
       ? 'https://creativecommons.org/licenses/by-sa/4.0/'
       : CC0_LICENSE_URL);
-  const title = candidate.title || persianTitle(candidate.fileTitle, candidate.description);
+  const title = candidate.title || persianFiloTitle(candidate.fileTitle, candidate.description);
   const topic = persianTopicLabel(candidate);
   const changeNote = 'تغییرات انجام‌شده: قاب‌بندی عمودی ۹:۱۶ بدون برش تصویر اصلی، حفظ صدای موجود و افزودن کارت پایانی معرفی گوشی‌باز در فیلو.';
   return [
@@ -378,6 +380,13 @@ function sourceVerticalScore(width, height) {
 }
 
 async function discoverCommercialCandidates(state) {
+  if (!WIKIMEDIA_COMMONS_DISCOVERY_ENABLED) {
+    console.log('FILO_DISCOVERY_SOURCE_DISABLED', JSON.stringify({
+      source: 'Wikimedia Commons',
+      reason: 'editorial_fit'
+    }));
+    return [];
+  }
   const used = new Set((state.posts || [])
     .filter(item => ACTIVE_SOURCE_STATUSES.has(item.status) || item.status === 'ineligible_source')
     .map(item => item.sourcePage));
@@ -461,7 +470,7 @@ async function discoverCommercialCandidates(state) {
       };
       candidate.contentLocaleScore = Math.max(candidateContentPriority(candidate), search.localPriority ? 1 : 0);
       candidate.sourceVerticalScore = sourceVerticalScore(candidate.sourceWidth, candidate.sourceHeight);
-      candidate.title = persianTitle(candidate.fileTitle, candidate.description);
+      candidate.title = persianFiloTitle(candidate.fileTitle, candidate.description);
       if (!candidate.title) continue;
       candidate.descriptionText = descriptionForCandidate(candidate);
       const previousCandidate = found.get(sourcePage);
@@ -722,7 +731,7 @@ async function discoverInternetArchiveCandidates(state) {
           };
           candidate.contentLocaleScore = Math.max(candidateContentPriority(candidate), candidate.localPriorityQuery ? 1 : 0);
           candidate.sourceVerticalScore = sourceVerticalScore(candidate.sourceWidth, candidate.sourceHeight);
-          candidate.title = persianTitle(candidate.fileTitle, candidate.description);
+          candidate.title = persianFiloTitle(candidate.fileTitle, candidate.description);
           if (!candidate.title) continue;
           candidate.descriptionText = descriptionForCandidate(candidate);
           found.push(candidate);
@@ -1326,7 +1335,8 @@ async function main() {
     }))
   }));
   console.log('FILO_DISCOVERY_SOURCE_COVERAGE', JSON.stringify({
-    wikimedia_commons_queries: COMMONS_SEARCHES.length,
+    wikimedia_commons_enabled: WIKIMEDIA_COMMONS_DISCOVERY_ENABLED,
+    wikimedia_commons_queries: WIKIMEDIA_COMMONS_DISCOVERY_ENABLED ? COMMONS_SEARCHES.length : 0,
     internet_archive_queries: ARCHIVE_SEARCH_TERMS.length,
     eligible_commons: commonsCandidates.length,
     eligible_internet_archive: archiveCandidates.length,
