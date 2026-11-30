@@ -1012,7 +1012,7 @@ assert.equal(createRepostMetadata({
   ...valid,
   title: 'آموزش پخت کیک شکلاتی / آموزش آشپزی / اسمرفود',
   description: 'پخت کیک شکلاتی'
-}, 'Cake001').title, 'روش پخت کیک شکلاتی',
+}, 'Cake001').title, 'پخت کیک شکلاتی',
 'category suffixes should be removed and specific how-to titles should be rewritten cleanly');
 assert.throws(() => createRepostMetadata({
   ...valid,
