@@ -383,6 +383,14 @@ assert.equal(feedCandidateEligible({ ...valid, title: 'سکانس سریال ا�
   'film and series subjects are not blocked by title alone; item-level rights checks remain authoritative');
 assert.equal(feedCandidateEligible({ ...valid, title: 'تصاویر دوربین مداربسته بدون رضایت افراد' }, { posts: [] }), false);
 assert.equal(policyTextRiskReason({ title: 'پیغام توهین آمیز به یک بازیکن' }), 'insult_or_defamation');
+assert.equal(policyTextRiskReason({ title: 'Kin Wikipedia 25 15 9x16 Clean' }),
+  'low_value_wikipedia_or_wikimedia_branded_content',
+  'Wikipedia-branded source clips should not enter the native Filo publication pool');
+assert.equal(policyTextRiskReason({ description: 'A documentary clip from Wikimedia Commons' }),
+  'low_value_wikipedia_or_wikimedia_branded_content',
+  'Wikimedia-branded descriptions must be filtered even when the title is neutral');
+assert.equal(feedCandidateEligible({ ...valid, title: 'Kin Wikipedia 25 30 AI 9x16' }, { posts: [] }), false,
+  'Wikipedia-branded items must be rejected before native publication');
 assert.equal(policyTextRiskReason({ title: 'شبیه ساز بمب اتم در تهران' }), 'dangerous_weapon_construction_instructions');
 assert.equal(feedCandidateEligible({ ...valid, title: 'شبیه ساز بمب اتم در تهران' }, { posts: [] }), false);
 assert.equal(policyTextRiskReason({ description: 'دانلود و تماشای رایگان جدیدترین ویدیوها با کیفیت عالی در رسانه آی‌آرمووی.' }), 'external_video_service_advertising');
@@ -716,7 +724,13 @@ assert.equal(editorialTitleQualityReason('روش پخت خورشت بامیه ب
 
 assert.equal(compactHookTitle('روش پخت خورشت بامیه با مرغ'), 'پخت خورشت بامیه با مرغ');
 assert.equal(compactHookTitle('روش یزدی ها برای پاک کردن انار'), 'پاک‌کردن انار به سبک یزدی‌ها');
+assert.equal(compactHookTitle('سنجاب در حال خوردن آجیل'), 'سنجاب آجیل می‌خورد');
+assert.equal(compactHookTitle('آب خوردن پرنده از در بطری'), 'پرنده از در بطری آب می‌خورد');
+assert.equal(compactHookTitle('این اتفاق بسیار جذاب برای یک سنجاب افتاد'), 'این اتفاق برای یک سنجاب افتاد',
+  'generic praise should be removed even when the source title is not longer than the title target');
 assert.ok(hookTitleScore('پخت خورشت بامیه با مرغ') > hookTitleScore('روش آماده‌سازی یک غذای بسیار جذاب و فوق‌العاده'));
+assert.ok(hookTitleScore('سنجاب آجیل می‌خورد') > hookTitleScore('سنجاب در حال خوردن آجیل'),
+  'short subject-action titles should outrank wordier equivalents');
 const trimmedHook = compactHookTitle('این حرکت بسیار جذاب و تماشایی در فوتبال برای همه تماشاگران یک مسابقه محلی اتفاق افتاد');
 assert.doesNotMatch(trimmedHook, /بسیار|جذاب|تماشایی/u,
   'long hooks should remove generic Persian praise words before shortening');
