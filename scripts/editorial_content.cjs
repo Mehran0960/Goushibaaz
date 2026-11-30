@@ -79,10 +79,21 @@ function persianTitle(fileTitle, description = '') {
     return '';
   }
   if (/\b(football|soccer|basketball|trick shot|parkour|freestyle|sports? skill|goal|dunk|skateboard)\b|فوتبال|بسکتبال|ورزش|دریبل|حرکت نمایشی|اسکیت/.test(text)) {
-    if (/trick shot|freestyle|impossible|skill|goal|dunk|parkour|unexpected|باورنکردنی|مهارت|گل|شوت|دریبل|حرکت نمایشی/.test(text)) {
-      if (/football|soccer|فوتبال/.test(text)) return 'یک حرکت یا شوت مهارتی در فوتبال';
-      if (/basketball|بسکتبال/.test(text)) return 'یک حرکت مهارتی در بسکتبال';
-      return 'اجرای یک مهارت ورزشی';
+    if (/dunk|basketball|بسکتبال/u.test(text)) {
+      return /dunk/u.test(text) ? 'دانک تماشایی بسکتبال' : 'حرکت مهارتی بسکتبال';
+    }
+    if (/trick shot|shot|free kick|long.?range|شوت|گل/u.test(text)) {
+      if (/football|soccer|فوتبال|free kick|penalty/u.test(text)) return 'شوت مهارتی در فوتبال';
+      if (/basketball|بسکتبال|hoop/u.test(text)) return 'شوت مهارتی بسکتبال';
+      return 'شوت مهارتی ورزشی';
+    }
+    if (/dribble|دریبل/u.test(text)) {
+      if (/football|soccer|فوتبال/u.test(text)) return 'دریبل مهارتی فوتبال';
+      if (/basketball|بسکتبال/u.test(text)) return 'دریبل مهارتی بسکتبال';
+      return 'دریبل مهارتی ورزشی';
+    }
+    if (/freestyle|impossible|skill|parkour|مهارت|حرکت نمایشی/u.test(text)) {
+      return /football|soccer|فوتبال/u.test(text) ? 'حرکت مهارتی در فوتبال' : 'اجرای یک مهارت ورزشی';
     }
     return '';
   }
