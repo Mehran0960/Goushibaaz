@@ -981,6 +981,8 @@ assert.ok(missingDescriptionFallback.length >= 30,
   'missing descriptions receive a neutral source-title-based description rather than filler');
 
 const sourceDescription = 'در این ویدئو، هنگام برگزاری مولودی واکنش خانواده به تنها ماندن یکی از اعضا دیده می‌شود و رفتار او باعث خنده اطرافیان می‌شود.';
+assert.equal(descriptionBasedTitleCandidate('واکنش کوتاه خانواده', 'طرز تهیه خورشت بامیه با مرغ'), null,
+  'a short, generic description must not override a more specific source headline');
 const shortMetadata = createRepostMetadata({
   ...valid,
   title: 'طرز تهیه خورشت بامیه با مرغ',
