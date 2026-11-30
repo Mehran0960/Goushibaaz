@@ -20,6 +20,8 @@ assert.equal(persianFiloTitle('Cat Jumpscare', ''), 'واکنش ناگهانی �
 assert.equal(persianFiloTitle('Cat Playing with a Ball', ''), 'بازی گربه با توپ');
 assert.equal(persianFiloTitle('Squirrel eating a nut', ''), 'سنجاب در حال خوردن آجیل');
 assert.equal(persianFiloTitle('Unexpected football trick shot', ''), 'شوت مهارتی در فوتبال');
+assert.equal(persianFiloTitle('Basketball trick shot', ''), 'شوت مهارتی بسکتبال');
+assert.equal(persianFiloTitle('Trick shot', ''), 'شوت مهارتی ورزشی');
 assert.equal(persianFiloTitle('Bird Drinking Water from Bottle Cap', ''), 'آب خوردن پرنده از در بطری');
 assert.equal(persianFiloTitle('Wood restoration before and after', 'A damaged chair is transformed'), 'بازسازی یک صندلی آسیب‌دیده');
 assert.equal(persianFiloTitle('Cooking food art', ''), '', 'generic cooking metadata must not generate a generic caption');
