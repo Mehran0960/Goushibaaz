@@ -42,6 +42,9 @@ assert.equal(description, 'این ویدئو درباره فوتبال است.\n
 assert.equal(cleanFiloSourceDescription('This cat runs through the garden.\nPlease like and follow our channel.'),
   'This cat runs through the garden.',
   'English creator promotion must be removed while factual source text is retained');
+assert.equal(cleanFiloSourceDescription('I like this cat because it is playful.'),
+  'I like this cat because it is playful.',
+  'factual uses of the word like must not be deleted as a call to action');
 const publishedDescription = appendFiloCallToAction(
   description + '\n\nمنبع: https://example.com/video\nمجوز: CC BY 4.0',
   'فوتبال'
