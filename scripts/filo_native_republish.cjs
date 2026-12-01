@@ -1918,8 +1918,9 @@ function createRepostMetadata(video, sourceCode) {
   const rewrittenTitle = createDistinctRepostTitle(sourceTitle, sourceDescription, sourceCode);
   // A clean, usable reference headline is primary; the existing factual rewrite
   // remains a fallback only for missing, generic or unsafe source titles.
+  const cleanedSourceTitle = primaryEditorialTitleSegment(cleanRepostCaptionTitle(sourceTitle)) || sourceTitle;
   const title = buildFiloTitle(
-    sourceTitle,
+    cleanedSourceTitle,
     sourceDescription,
     rewrittenTitle,
     sourceCode,
