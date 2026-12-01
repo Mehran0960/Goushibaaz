@@ -50,7 +50,7 @@ assert.equal(persianFiloTitle("Piano performance for Mother's Day ❤️", ''), 
 assert.match(persianFiloTitle('SpongeBob SquarePants animation', ''), /^SpongeBob SquarePants animation\s+[🧽😂]$/u);
 assert.equal(persianFiloTitle('ورزش نکنی سنگین تری 😂', ''), 'ورزش نکنی سنگین تری 😂',
   'a natural Persian source title and its emoji should remain unchanged');
-assert.match(persianFiloTitle('پیانو نوازی برای روز مادر', ''), /^پیانو نوازی برای روز مادر\s+[💐❤️🌷]$/u,
+assert.match(persianFiloTitle('پیانو نوازی برای روز مادر', ''), /^پیانو نوازی برای روز مادر\s+(?:💐|❤️|🌷)$/u,
   'a natural Persian source title must be retained and receive a relevant emoji when it has none');
 
 assert.equal(
