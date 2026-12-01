@@ -1836,10 +1836,12 @@ function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCo
   }
   if (candidates.length) {
     const cleanSourceKey = normalizeComparable(cleaned);
+    const hasSpecificRewriteRule = rules.some(([pattern]) => pattern.test(cleaned));
     const isNaturalSourceTitle = value => {
       const title = normalizeCaptionEditorialText(value);
       const wordCount = title.split(/\s+/u).filter(Boolean).length;
-      return Boolean(cleanSourceKey) &&
+      return !hasSpecificRewriteRule &&
+        Boolean(cleanSourceKey) &&
         normalizeComparable(value) === cleanSourceKey &&
         title.length <= 56 &&
         wordCount >= 2 && wordCount <= 7 &&
