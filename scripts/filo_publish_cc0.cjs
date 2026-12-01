@@ -744,7 +744,7 @@ async function discoverInternetArchiveCandidates(state) {
           };
           candidate.contentLocaleScore = Math.max(candidateContentPriority(candidate), candidate.localPriorityQuery ? 1 : 0);
           candidate.sourceVerticalScore = sourceVerticalScore(candidate.sourceWidth, candidate.sourceHeight);
-          candidate.title = persianFiloTitle(candidate.fileTitle, candidate.description);
+          candidate.title = persianFiloTitle(candidate.fileTitle, candidate.description, candidate.sourcePage);
           if (!candidate.title) continue;
           candidate.descriptionText = descriptionForCandidate(candidate);
           found.push(candidate);
