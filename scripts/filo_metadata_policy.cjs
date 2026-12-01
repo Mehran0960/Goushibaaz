@@ -82,7 +82,7 @@ function relevantFiloEmoji(title, description = '', seed = '') {
   else if (/bird|parrot|پرنده|طوطی/u.test(text)) pool = ['🐦', '🪽', '🐾'];
   else if (/squirrel|سنجاب/u.test(text)) pool = ['🐿️', '🐾', '🌰'];
   else if (/animal|wildlife|حیوان|جانور/u.test(text)) pool = ['🐾', '🦊', '🌿'];
-  else if (/recipe|cooking|food|kitchen|آشپزی|غذا|خوراک|دستور پخت/u.test(text)) pool = ['🍳', '🍲', '😋'];
+  else if (/recipe|cooking|food|kitchen|آشپزی|غذا|خوراک|خورشت|تهیه|پخت|دستور پخت/u.test(text)) pool = ['🍳', '🍲', '😋'];
   else if (/puzzle|quiz|riddle|معما|چیستان|سؤال|سوال|آزمون/u.test(text)) pool = ['🧩', '🧠', '❓'];
   else if (/science|experiment|آزمایش|علمی/u.test(text)) pool = ['🔬', '🧪', '💡'];
   else if (/technology|tech|robot|gadget|فناوری|تکنولوژی|ربات|هوش مصنوعی/u.test(text)) pool = ['🤖', '⚙️', '💡'];
