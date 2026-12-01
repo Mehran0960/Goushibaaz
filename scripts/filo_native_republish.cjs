@@ -1505,6 +1505,7 @@ function appendTrailingExpressiveEmoji(title, emoji) {
   if (!value || !emoji || /\p{Extended_Pictographic}\s*$/u.test(value)) return value;
   return value + ' ' + emoji;
 }
+
 function normalizeCaptionEditorialText(value) {
   return String(value || '').normalize('NFKC')
     .replace(/[\u200B-\u200F\u2060\uFE0E]/g, '')
@@ -1834,7 +1835,18 @@ function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCo
     candidates.push(candidate);
   }
   if (candidates.length) {
+    const cleanSourceKey = normalizeComparable(cleaned);
+    const isNaturalSourceTitle = value => {
+      const title = normalizeCaptionEditorialText(value);
+      const wordCount = title.split(/\s+/u).filter(Boolean).length;
+      return Boolean(cleanSourceKey) &&
+        normalizeComparable(value) === cleanSourceKey &&
+        title.length <= 56 &&
+        wordCount >= 2 && wordCount <= 7 &&
+        !/^(?:های|ها|طنز|خنده|کلیپ|ویدئو|ویدیو|فیلم|لحظه|قسمت|پارت|طرز|روش|آموزش|راهنمای)(?:\s|$)/u.test(title);
+    };
     candidates.sort((left, right) =>
+      Number(isNaturalSourceTitle(right)) - Number(isNaturalSourceTitle(left)) ||
       hookTitleScore(right) - hookTitleScore(left) || left.length - right.length
     );
     return candidates[0];
