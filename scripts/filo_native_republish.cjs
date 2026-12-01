@@ -90,7 +90,7 @@ const MAX_PACING_WAIT_MS = 0;
 const MAX_DETAIL_CHECKS = 90;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 8;
-const TITLE_REWRITE_POLICY_VERSION = 12;
+const TITLE_REWRITE_POLICY_VERSION = 13;
 const FILO_TITLE_MIN_CHARS = 12;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -1495,6 +1495,17 @@ function trimAtWord(text, maxLength) {
   return (boundary > maxLength * 0.65 ? clipped.slice(0, boundary) : clipped).trim();
 }
 
+function extractTrailingExpressiveEmoji(value) {
+  const match = String(value || '').trim().match(/(\\p{Extended_Pictographic}(?:[\\uFE0E\\uFE0F\\u200D\\p{Extended_Pictographic}\\p{Emoji_Modifier}]*)*)$/u);
+  return match ? match[1] : '';
+}
+
+function appendTrailingExpressiveEmoji(title, emoji) {
+  const value = String(title || '').trim();
+  if (!value || !emoji || /\\p{Extended_Pictographic}\\s*$/u.test(value)) return value;
+  return value + ' ' + emoji;
+}
+
 function normalizeCaptionEditorialText(value) {
   return String(value || '').normalize('NFKC')
     .replace(/[\u200B-\u200F\u2060\uFE0E]/g, '')
@@ -1506,6 +1517,7 @@ function normalizeCaptionEditorialText(value) {
 }
 
 function cleanRepostCaptionTitle(sourceTitle) {
+  const trailingEmoji = extractTrailingExpressiveEmoji(sourceTitle);
   const title = normalizeCaptionEditorialText(sourceTitle)
     .replace(/https?:\/\/\S+|www\.\S+/giu, ' ')
     .replace(/#[^\s#]+/gu, ' ')
@@ -1522,7 +1534,7 @@ function cleanRepostCaptionTitle(sourceTitle) {
     .replace(/\s+([،؛:,.!?؟])/gu, '$1')
     .replace(/\s+/g, ' ')
     .trim();
-  return trimAtWord(title, 176);
+  return appendTrailingExpressiveEmoji(trimAtWord(title, 176), trailingEmoji);
 }
 
 function hasIncompleteEditorialTitle(value) {
@@ -1650,6 +1662,7 @@ function removeRepeatedTrailingPhrase(value) {
 }
 
 function compactHookTitle(value) {
+  const trailingEmoji = extractTrailingExpressiveEmoji(value);
   let title = normalizeCaptionEditorialText(value);
   title = title
     .replace(/^روش\s+([^،؛:]+?)\s+برای\s+پاک\s+کردن\s+(.+)$/u, 'پاک کردن $2 به سبک $1')
@@ -1688,7 +1701,7 @@ function compactHookTitle(value) {
     const boundary = prefix.lastIndexOf(' ');
     if (boundary >= 28) title = prefix.slice(0, boundary).trim();
   }
-  return title;
+  return appendTrailingExpressiveEmoji(title, trailingEmoji);
 }
 
 function hookTitleScore(value) {
@@ -1814,7 +1827,10 @@ function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCo
     const counts = new Map();
     for (const token of contentWords) counts.set(token, (counts.get(token) || 0) + 1);
     if ([...counts.values()].some(count => count > 1)) continue;
-    if (characterBigramDice(sourceTitle, candidate) > 0.86) continue;
+    // A clean, subject-bearing source headline may remain as-is. The similarity
+    // guard applies only to alternate drafts, not to the validated source title.
+    const keepsCleanSourceTitle = normalizeComparable(candidate) === normalizeComparable(cleaned);
+    if (characterBigramDice(sourceTitle, candidate) > 0.86 && !keepsCleanSourceTitle) continue;
     if (policyTextRiskReason({ title: candidate })) continue;
     candidates.push(candidate);
   }
