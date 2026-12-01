@@ -854,11 +854,16 @@ assert.equal(
   'شوخی با خرید لباس در فروشگاه',
   'a generic episode title may be replaced only by a factual, subject-bearing description'
 );
-assert.doesNotMatch(cleanRepostDescription(
+const cleanedPromoDescription = cleanRepostDescription(
   'موضوع ویدئو: شوخی در خرید لباس. لایک فالو حمایت یادتون نره عزیزای دلم. برای کلیپ های بیشتر کانال ما را دنبال کنید.',
   'عنوان منبع',
   'شوخی در خرید لباس در فروشگاه'
+);
+assert.doesNotMatch(cleanedPromoDescription.replace(
+  /اگه این ویدئو رو دوست داشتی، لایکش کن و گوشی‌باز رو در فیلو دنبال کن ❤️/gu, ''
 ), /لایک|فالو|حمایت|دنبال کنید|کلیپ های بیشتر/);
+assert.equal(cleanedPromoDescription.split('گوشی‌باز رو در فیلو دنبال کن').length - 1, 1,
+  'source promotion is removed and replaced by a single project CTA');
 
 assert.doesNotThrow(() => createDistinctRepostTitle('کلیپ های طنز و خنده//بهرام افشاری', '', 'Channel01'),
   'a weak channel-style title must never become an eligibility rejection');
