@@ -32,6 +32,7 @@ jobs:
           npm install --no-save playwright >/dev/null
           npx playwright install --with-deps chromium >/dev/null
           node --check scripts/filo_publish_cc0.cjs
+          node --check scripts/filo_metadata_policy.cjs
           node --check scripts/filo_publication_cadence.cjs
           node --check scripts/filo_thumbnail_overlay.cjs
           node scripts/test_filo_thumbnail_overlay.cjs
@@ -40,6 +41,7 @@ jobs:
           node --check scripts/editorial_content.cjs
           node --check scripts/filo_endcard.cjs
           node scripts/test_editorial_content.cjs
+          node scripts/test_filo_metadata_policy.cjs
           node scripts/test_filo_endcard.cjs
 
       - name: Find a trend-led video with verified reuse rights, prepare 720p vertical video and cover, publish to Filo
