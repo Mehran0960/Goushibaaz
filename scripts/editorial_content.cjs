@@ -337,7 +337,7 @@ function cleanFiloSourceDescription(value, maxLength = 650) {
     .replace(/\r/g, '\n')
     .replace(/[ \t]+/g, ' ');
   const isPromotion = sentence =>
-    /(?:لایک|لایك|لایکش|پسند(?:ید|کن)|فالو|دنبال.{0,20}(?:کنید|کنین|کن)|سابسکرایب|اشتراک|عضو\s*(?:شوید|بشید)|گوشی.?باز.{0,30}فیلو.{0,20}دنبال|برای\s+(?:دیدن|تماشای)\s+ویدئوهای\s+بیشتر)/iu.test(sentence);
+    /(?:لایک|لایك|لایکش|پسند(?:ید|کن)|فالو|دنبال.{0,20}(?:کنید|کنین|کن)|سابسکرایب|اشتراک|عضو\s*(?:شوید|بشید)|گوشی.?باز.{0,30}فیلو.{0,20}دنبال|برای\s+(?:دیدن|تماشای)\s+ویدئوهای\s+بیشتر|please\s+(?:like|follow|subscribe)|like\s+(?:and\s+)?follow|like\s+this\s+video|follow\s+me|subscribe\s+to|check\s+out\s+my\s+channel|for\s+more\s+videos)/iu.test(sentence);
   const seen = new Set();
   const parts = decoded.split(/(?<=[.!؟])\s+|\n+/u)
     .map(part => part.replace(/https?:\/\/\S+|www\.\S+/giu, ' ')
@@ -361,7 +361,7 @@ function cleanFiloSourceDescription(value, maxLength = 650) {
 function appendFiloCallToAction(description) {
   const body = String(description || '').split(/\r?\n/u)
     .map(line => line.trim())
-    .filter(line => line && !/(?:لایک|لایك|لایکش|پسند|فالو|دنبال.{0,24}(?:کنید|کنین|کن)|سابسکرایب|اشتراک|عضو\s*(?:شوید|بشید)|برای\s+(?:دیدن|تماشای)\s+ویدئوهای\s+بیشتر)/iu.test(line))
+    .filter(line => line && !/(?:لایک|لایك|لایکش|پسند|فالو|دنبال.{0,24}(?:کنید|کنین|کن)|سابسکرایب|اشتراک|عضو\s*(?:شوید|بشید)|برای\s+(?:دیدن|تماشای)\s+ویدئوهای\s+بیشتر|please\s+(?:like|follow|subscribe)|like\s+(?:and\s+)?follow|like\s+this\s+video|follow\s+me|subscribe\s+to|check\s+out\s+my\s+channel|for\s+more\s+videos)/iu.test(line))
     .join('\n')
     .trim();
   return [body, FILO_CTA].filter(Boolean).join('\n\n');
