@@ -7,6 +7,8 @@ on:
       - ".github/workflows/validate-filo-publisher.yml"
       - ".github/workflows/filo-native-republish.yml"
       - "scripts/filo_publish_cc0.cjs"
+      - "scripts/filo_metadata_policy.cjs"
+      - "scripts/test_filo_metadata_policy.cjs"
       - "scripts/trend_discovery.cjs"
       - "scripts/test_trend_discovery.cjs"
       - "scripts/filo_global_search.cjs"
@@ -17,6 +19,8 @@ on:
     paths:
       - ".github/workflows/validate-filo-publisher.yml"
       - "scripts/filo_publish_cc0.cjs"
+      - "scripts/filo_metadata_policy.cjs"
+      - "scripts/test_filo_metadata_policy.cjs"
       - "scripts/filo_url_import.cjs"
       - "scripts/test_filo_url_import.cjs"
       - "scripts/editorial_content.cjs"
@@ -83,6 +87,8 @@ jobs:
       - name: Validate JavaScript and shell syntax
         run: |
           node --check scripts/filo_publish_cc0.cjs
+          node --check scripts/filo_metadata_policy.cjs
+          node --check scripts/test_filo_metadata_policy.cjs
           node --check scripts/filo_url_import.cjs
           node --check scripts/test_filo_url_import.cjs
           node --check scripts/editorial_content.cjs
@@ -117,6 +123,7 @@ jobs:
         run: |
           node scripts/test_filo_url_import.cjs
           node scripts/test_editorial_content.cjs
+          node scripts/test_filo_metadata_policy.cjs
           node scripts/test_filo_endcard.cjs
           node scripts/test_shared_publish.cjs
           node scripts/test_archive_search.cjs
