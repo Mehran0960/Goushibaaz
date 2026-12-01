@@ -289,7 +289,7 @@ function relevantTitleEmoji(sourceTitle, sourceDescription, seed = '') {
   else if (/dog|puppy|سگ/u.test(text)) choices = ['🐶', '🐾', '🦴'];
   else if (/squirrel|animal|bird|parrot|سنجاب|پرنده|حیوان|طوطی/u.test(text)) choices = /bird|پرنده|طوطی/u.test(text) ? ['🐦', '🦜', '🕊️'] : ['🐾', '🦜', '🐿️'];
   else if (/cake|dessert|baking|کیک|شیرینی/u.test(text)) choices = ['🍰', '🧁', '😋'];
-  else if (/cook|recipe|food|kitchen|آشپزی|پخت|غذا|خوراک/u.test(text)) choices = ['🍳', '🍲', '😋'];
+  else if (/cook|recipe|food|kitchen|آشپزی|پخت|غذا|خوراک|خورشت|بامیه|مرغ|کیک|شیرینی/u.test(text)) choices = ['🍳', '🍲', '😋'];
   else if (/game|gaming|بازی|گیمر/u.test(text)) choices = ['🎮', '🕹️', '🏆'];
   else if (/car|vehicle|automotive|خودرو|ماشین|موتور/u.test(text)) choices = ['🚗', '🏎️', '🛞'];
   else if (/travel|tour|سفر|گردشگر|جهانگرد/u.test(text)) choices = ['✈️', '🌍', '🧭'];
@@ -310,7 +310,7 @@ function appendRelevantFiloTitleEmoji(title, sourceTitle = '', sourceDescription
   let value = String(title || '').replace(/\s+/g, ' ').trim();
   if (!value) return '';
   const emoji = trailingEmoji(sourceTitle) || trailingEmoji(value) ||
-    relevantTitleEmoji(sourceTitle || value, sourceDescription, seed);
+    relevantTitleEmoji([sourceTitle, sourceDescription, value].filter(Boolean).join(' '), sourceDescription, seed);
   if (!emoji) return value;
   if (!trailingEmoji(value)) value += ' ' + emoji;
   if (value.length > maxLength) {
