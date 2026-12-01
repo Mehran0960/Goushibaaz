@@ -71,11 +71,11 @@ function relevantFiloEmoji(title, description = '', seed = '') {
   let pool = ['🎬', '🎥', '✨'];
 
   if (/spongebob|اسفنجی|pineapple|آناناس/u.test(text)) pool = ['🍍', '🧽', '🎬'];
-  else if (/mother.?s?\s*day|روز\s*مادر/u.test(text)) pool = ['❤️', '🌷', '🎁'];
   else if (/basketball|بسکتبال|دانک/u.test(text)) pool = ['🏀', '🏆', '🔥'];
   else if (/football|soccer|فوتبال|گل\s*زنی|دریبل/u.test(text)) pool = ['⚽', '🥅', '🏆'];
   else if (/sport|sports|ورزش|اسکیت|پارکور|ورزشکار|trick shot|شوت/u.test(text)) pool = ['🏆', '💪', '🎯'];
   else if (/piano|پیانو/u.test(text)) pool = ['🎹', '🎼', '🎵'];
+  else if (/mother.?s?\s*day|روز\s*مادر/u.test(text)) pool = ['❤️', '🌷', '🎁'];
   else if (/music|song|singer|dance|آهنگ|موسیقی|نوازند|رقص|خوانند/u.test(text)) pool = ['🎵', '🎶', '🎤'];
   else if (/cat|cats|kitten|گربه/u.test(text)) pool = ['🐱', '🐾', '😹'];
   else if (/dog|dogs|puppy|سگ/u.test(text)) pool = ['🐶', '🐾', '🦴'];
