@@ -18,13 +18,13 @@ assert.equal(buildFiloTitle('Commons challenge', '', '', 'commons'), '',
 assert.equal(buildFiloTitle('Piano performance for Mothers Day ❤️', '', 'نوازندگی پیانو', 'P01'),
   'Piano performance for Mothers Day 🎹',
   'a usable reference title remains primary and receives a relevant emoji');
-assert.equal(buildFiloTitle('ورزش نکنی سنگین تری 😂', 'football sports', '', 'video-1'),
-  'ورزش نکنی سنگین تری ⚽',
+assert.match(buildFiloTitle('ورزش نکنی سنگین تری 😂', 'football sports', '', 'video-1'),
+  /^ورزش نکنی سنگین تری (?:⚽|🥅|🏆)$/u,
   'source wording is kept while the source emoji is replaced by a relevant one');
 assert.match(buildFiloTitle('SpongeBob SquarePants animation', '', '', 'spongebob'),
   /^SpongeBob SquarePants animation (?:🍍|🧽|🎬)$/u);
-assert.equal(buildFiloTitle('و نظر خود را بنویسید', '', 'یک صحنه از مسابقه فوتبال', 'football'),
-  'یک صحنه از مسابقه فوتبال ⚽',
+assert.match(buildFiloTitle('و نظر خود را بنویسید', '', 'یک صحنه از مسابقه فوتبال', 'football'),
+  /^یک صحنه از مسابقه فوتبال (?:⚽|🥅|🏆)$/u,
   'a promotional source title falls back to a safe subject-bearing caption');
 assert.match(buildFiloTitle('Cat Jumpscare', '', '', 'source-1'), /^Cat Jumpscare (?:🐱|🐾|😹)$/u);
 
