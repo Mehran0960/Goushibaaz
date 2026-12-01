@@ -36,3 +36,11 @@ for (const title of [
 }
 
 console.log('EDITORIAL_CONTENT_TESTS_PASSED');
+
+assert.equal(persianFiloTitle("Piano performance for Mother's Day ❤️", ''), 'پیانو نوازی برای روز مادر ❤️',
+  'piano and occasion metadata should produce a specific, concise Persian title and keep source emoji');
+assert.equal(persianFiloTitle('SpongeBob SquarePants animation', ''), 'انیمیشن باب اسفنجی',
+  'a named animation should be titled by its subject, not a generic entertainment hook');
+assert.equal(persianFiloTitle('ورزش نکنی سنگین تری 😂', ''), 'ورزش نکنی سنگین تری 😂',
+  'a natural conversational sports title should be retained, including its source emoji');
+
