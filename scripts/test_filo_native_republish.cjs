@@ -1016,8 +1016,10 @@ assert.equal(cleanRepostCaptionTitle(
 ), 'کلیپ های طنز و خنده بهرام افشاری',
   'repeated separators and trailing channel promotion must be removed while preserving the source subject');
 const shortDescription = cleanRepostDescription('واکنش کوتاه خانواده در لحظه رسیدن مهمان.', 'عنوان منبع', cleanedTitle);
-assert.equal(shortDescription, 'واکنش کوتاه خانواده در لحظه رسیدن مهمان.',
-  'a factual source description above the safe minimum remains unchanged');
+assert.ok(shortDescription.startsWith('واکنش کوتاه خانواده در لحظه رسیدن مهمان.'),
+  'a factual source description above the safe minimum remains the body');
+assert.equal(shortDescription.split('گوشی‌باز رو در فیلو دنبال کن').length - 1, 1,
+  'one standardized like/follow CTA is appended after the source description');
 const missingDescriptionFallback = cleanRepostDescription('', 'عنوان منبع', cleanedTitle);
 assert.ok(missingDescriptionFallback.includes('این ویدئو دربارهٔ'));
 assert.ok(missingDescriptionFallback.includes('عنوان منبع'));
@@ -1034,7 +1036,9 @@ const shortMetadata = createRepostMetadata({
   title: 'طرز تهیه خورشت بامیه با مرغ',
   description: 'واکنش کوتاه خانواده'
 }, 'AbC1234');
-assert.equal(shortMetadata.title, 'پخت خورشت بامیه با مرغ');
+assert.ok(shortMetadata.title.startsWith('طرز تهیه خورشت بامیه با مرغ '),
+  'the usable source title remains primary rather than being rewritten');
+assert.match(shortMetadata.title, /(?:🍳|🍲|😋)$/u);
 assert.match(shortMetadata.description, /این ویدئو دربارهٔ/);
 assert.match(shortMetadata.description, /واکنش کوتاه خانواده/);
 assert.match(shortMetadata.description, /طرز تهیه خورشت بامیه با مرغ/);
@@ -1056,12 +1060,14 @@ assert.equal(fittedLongTitle, '',
   'long titles without a natural sentence boundary must be rejected instead of being cut mid-sentence');
 assert.equal(editorialTitleQualityReason('ترفند آشپزی'), 'title_generic_without_subject',
   'category labels alone are not a sufficiently informative editorial headline');
-assert.equal(createRepostMetadata({
+const cakeMetadata = createRepostMetadata({
   ...valid,
   title: 'آموزش پخت کیک شکلاتی / آموزش آشپزی / اسمرفود',
   description: 'پخت کیک شکلاتی'
-}, 'Cake001').title, 'پخت کیک شکلاتی',
-'category suffixes should be removed and specific how-to titles should be rewritten cleanly');
+}, 'Cake001');
+assert.ok(cakeMetadata.title.startsWith('آموزش پخت کیک شکلاتی '),
+  'category suffixes are removed while the usable first source headline is kept');
+assert.match(cakeMetadata.title, /(?:🍳|🍲|😋)$/u);
 assert.throws(() => createRepostMetadata({
   ...valid,
   title: 'پیغام توهین آمیز به یک بازیکن',
