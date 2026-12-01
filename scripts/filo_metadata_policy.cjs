@@ -6,7 +6,7 @@ const GENERIC_TITLE_TOKENS = new Set([
   'file', 'video', 'videos', 'clip', 'clips', 'footage', 'short', 'shorts',
   'commons', 'archive', 'challenge', 'viral', 'trending', 'latest', 'watch',
   'please', 'follow', 'subscribe', 'like', 'official', 'hd', '4k', 'full',
-  'ویدئو', 'ویدیو', 'کلیپ', 'فیلم', 'تصویر', 'تصاویر', 'لحظه', 'چالش',
+  'ویدئو', 'ویدئوی', 'ویدیو', 'ویدیوی', 'کلیپ', 'کلیپی', 'فیلم', 'تصویر', 'تصاویر', 'لحظه', 'چالش', 'کوتاه', 'قسمت', 'پارت', 'شماره',
   'جالب', 'دیدنی', 'بامزه', 'عالی', 'جذاب', 'جدید', 'کامل', 'رسمی',
   'برای', 'درباره', 'این', 'یک', 'از', 'در', 'با', 'به', 'و', 'را'
 ]);
@@ -54,7 +54,7 @@ function titleHasSubject(value) {
   const substantive = tokens.filter(token =>
     token.length > 1 && !GENERIC_TITLE_TOKENS.has(token)
   );
-  return substantive.length >= 1;
+  return substantive.length >= 2;
 }
 
 function stableIndex(seed, length) {
@@ -74,12 +74,13 @@ function relevantFiloEmoji(title, description = '', seed = '') {
   else if (/mother.?s?\s*day|روز\s*مادر/u.test(text)) pool = ['❤️', '🌷', '🎁'];
   else if (/basketball|بسکتبال|دانک/u.test(text)) pool = ['🏀', '🏆', '🔥'];
   else if (/football|soccer|فوتبال|گل\s*زنی|دریبل/u.test(text)) pool = ['⚽', '🥅', '🏆'];
-  else if (/sport|sports|ورزش|اسکیت|پارکور|ورزشکار/u.test(text)) pool = ['🏆', '💪', '🔥'];
+  else if (/sport|sports|ورزش|اسکیت|پارکور|ورزشکار|trick shot|شوت/u.test(text)) pool = ['🏆', '💪', '🎯'];
   else if (/piano|پیانو/u.test(text)) pool = ['🎹', '🎼', '🎵'];
   else if (/music|song|singer|dance|آهنگ|موسیقی|نوازند|رقص|خوانند/u.test(text)) pool = ['🎵', '🎶', '🎤'];
   else if (/cat|cats|kitten|گربه/u.test(text)) pool = ['🐱', '🐾', '😹'];
   else if (/dog|dogs|puppy|سگ/u.test(text)) pool = ['🐶', '🐾', '🦴'];
   else if (/bird|parrot|پرنده|طوطی/u.test(text)) pool = ['🐦', '🪽', '🐾'];
+  else if (/squirrel|سنجاب/u.test(text)) pool = ['🐿️', '🐾', '🌰'];
   else if (/animal|wildlife|حیوان|جانور/u.test(text)) pool = ['🐾', '🦊', '🌿'];
   else if (/recipe|cooking|food|kitchen|آشپزی|غذا|خوراک|دستور پخت/u.test(text)) pool = ['🍳', '🍲', '😋'];
   else if (/puzzle|quiz|riddle|معما|چیستان|سؤال|سوال|آزمون/u.test(text)) pool = ['🧩', '🧠', '❓'];
