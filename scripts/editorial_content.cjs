@@ -284,17 +284,17 @@ function relevantTitleEmoji(sourceTitle, sourceDescription, seed = '') {
   else if (/music|song|singer|instrument|موسیقی|آهنگ|ترانه|خوانند|نوازند/u.test(text)) choices = ['🎵', '🎶', '🎤'];
   else if (/basketball|بسکتبال|دانک/u.test(text)) choices = ['🏀', '🏆', '⛹️'];
   else if (/football|soccer|فوتبال|گل/u.test(text)) choices = ['⚽', '🏆', '🥅'];
-  else if (/football|soccer|فوتبال|گل/u.test(text)) choices = ['⚽', '🏆', '🥅'];
-  else if (/basketball|بسکتبال|دانک/u.test(text)) choices = ['🏀', '🏆', '⛹️'];
+  else if (/sport|ورزش|تمرین|مسابقه/u.test(text)) choices = ['🏅', '💪', '🏆'];
   else if (/cat|kitten|گربه/u.test(text)) choices = ['🐱', '🐾', '😺'];
   else if (/dog|puppy|سگ/u.test(text)) choices = ['🐶', '🐾', '🦴'];
-  else if (/squirrel|animal|bird|parrot|سنجاب|پرنده|حیوان|طوطی/u.test(text)) choices = /bird|پرنده|طوطی/u.test(text) ? ['🐦', '🦜', '🕊️'] : ['🐾', '🦜', '🐿️'];
-  else if (/cake|dessert|baking|کیک|شیرینی/u.test(text)) choices = ['🍰', '🧁', '😋'];
-  else if (/cook|recipe|food|kitchen|آشپزی|پخت|غذا|خوراک|خورشت|بامیه|مرغ|کیک|شیرینی/u.test(text)) choices = ['🍳', '🍲', '😋'];
+  else if (/squirrel|animal|bird|parrot|سنجاب|پرنده|حیوان|طوطی/u.test(text)) {
+    choices = /bird|پرنده|طوطی/u.test(text) ? ['🐦', '🦜', '🕊️'] : ['🐾', '🦜', '🐿️'];
+  } else if (/cake|dessert|baking|کیک|شیرینی/u.test(text)) choices = ['🍰', '🧁', '😋'];
+  else if (/cook|recipe|food|kitchen|آشپزی|پخت|غذا|خوراک|خورشت|بامیه|مرغ/u.test(text)) choices = ['🍳', '🍲', '😋'];
   else if (/game|gaming|بازی|گیمر/u.test(text)) choices = ['🎮', '🕹️', '🏆'];
   else if (/car|vehicle|automotive|خودرو|ماشین|موتور/u.test(text)) choices = ['🚗', '🏎️', '🛞'];
   else if (/travel|tour|سفر|گردشگر|جهانگرد/u.test(text)) choices = ['✈️', '🌍', '🧭'];
-  else if (/nature|landscape|ocean|forest|nature|طبیعت|دریا|جنگل|کوه/u.test(text)) choices = ['🌿', '🌊', '🌄'];
+  else if (/nature|landscape|ocean|forest|طبیعت|دریا|جنگل|کوه/u.test(text)) choices = ['🌿', '🌊', '🌄'];
   else if (/science|experiment|research|آزمایش|علمی|پژوهش/u.test(text)) choices = ['🔬', '🧪', '💡'];
   else if (/technology|tech|computer|phone|فناوری|تکنولوژی|کامپیوتر|موبایل/u.test(text)) choices = ['💡', '📱', '🤖'];
   else if (/restoration|woodworking|pottery|craft|بازسازی|مرمت|نجاری|سفال|چوب/u.test(text)) choices = ['🪵', '🛠️', '✨'];
@@ -302,7 +302,6 @@ function relevantTitleEmoji(sourceTitle, sourceDescription, seed = '') {
   else if (/puzzle|brain teaser|معما|چیستان|چالش فکری/u.test(text)) choices = ['🧩', '🧠', '💡'];
   return choices[stableEmojiIndex(seed || sourceTitle || sourceDescription, choices.length)];
 }
-
 function trailingEmoji(value) {
   return trailingSourceEmoji(value);
 }
