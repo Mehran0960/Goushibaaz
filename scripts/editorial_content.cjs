@@ -3,7 +3,10 @@ const GENERIC_TITLE_WORDS = new Set([
   'file','video','clip','footage','commons','archive','short','the','a','an','and','or',
   'of','to','in','on','from','with','for','by','at','is','are','was','were','this','that',
   'moment','story','about','making','process','caught','camera','درباره','برای','این','یک',
-  'ویدیو','ویدئو','کلیپ','فیلم','لحظه','از','در','با','به','که','را','های','و'
+  'ویدیو','ویدئو','کلیپ','فیلم','لحظه','از','در','با','به','که','را','های','و',
+  'challenge','shorts','viral','trending','latest','daily','episode','part','compilation',
+  'highlights','official','random','unexpected','before','after','and','with','from','for',
+  'trick','shot','cooking','food','art','content','video','clip','performance'
 ]);
 const TITLE_MAX_CHARS = 52;
 
@@ -368,25 +371,26 @@ function appendFiloCallToAction(description) {
   return [body, FILO_CTA].filter(Boolean).join('\n\n');
 }
 
-function safePersianSourceTitle(fileTitle) {
+function safeFiloSourceTitle(fileTitle) {
   const source = normalizedSourceTitle(fileTitle)
     .replace(/https?:\/\/\S+|www\.\S+/giu, ' ')
     .replace(/#[^\s#]+/gu, ' ')
     .replace(/@[\p{L}\p{N}_.-]+/gu, ' ')
     .replace(/\s+/g, ' ')
     .trim();
-  if (!/[\u0600-\u06FF]/u.test(source) || source.length < 12 || source.length > 80) return '';
-  if (/(?:لایک|لایك|فالو|دنبال.{0,20}کن|سابسکرایب|عضو\s*(?:شوید|بشید))/iu.test(source)) return '';
-  const words = source.replace(/\p{Extended_Pictographic}/gu, ' ')
+  if (source.length < 12 || source.length > 80) return '';
+  if (/(?:لایک|لایك|فالو|دنبال.{0,20}کن|سابسکرایب|عضو\s*(?:شوید|بشید)|please\s+(?:like|follow|subscribe)|like\s+(?:and\s+)?follow|follow\s+me)/iu.test(source)) return '';
+  const fitted = fitShortTitle(source, 80);
+  if (!fitted) return '';
+  const words = fitted.replace(/\p{Extended_Pictographic}/gu, ' ')
     .match(/[\p{L}\p{N}]{2,}/gu) || [];
   const meaningful = [...new Set(words.filter(word => !GENERIC_TITLE_WORDS.has(word.toLocaleLowerCase('fa-IR'))))];
-  return meaningful.length >= 2 ? source : '';
+  return meaningful.length >= 2 ? fitted : '';
 }
-
 function persianFiloTitle(fileTitle, description = '', sourceSeed = '') {
   const sourceTitle = normalizedSourceTitle(fileTitle);
-  const naturalPersianTitle = safePersianSourceTitle(sourceTitle);
-  const title = naturalPersianTitle || persianFiloTitleBase(fileTitle, description);
+  const cleanSourceTitle = safeFiloSourceTitle(fileTitle);
+  const title = cleanSourceTitle || persianFiloTitleBase(fileTitle, description);
   return appendRelevantFiloTitleEmoji(title, fileTitle, description, sourceSeed || fileTitle, 80);
 }
 
