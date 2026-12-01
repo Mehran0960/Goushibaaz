@@ -1,0 +1,52 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const {
+  FILO_CALL_TO_ACTION,
+  cleanFiloSourceTitle,
+  cleanFiloSourceDescription,
+  relevantFiloEmoji,
+  buildFiloTitle,
+  appendFiloCallToAction
+} = require('./filo_metadata_policy.cjs');
+
+assert.equal(cleanFiloSourceTitle('File: Cat Jumpscare.mp4 😂 #funny'), 'Cat Jumpscare');
+assert.equal(cleanFiloSourceTitle('ورزش نکنی سنگین تری 😂'), 'ورزش نکنی سنگین تری');
+assert.equal(cleanFiloSourceTitle('ویدئوی کوتاه'), 'ویدئوی کوتاه');
+assert.equal(buildFiloTitle('Commons challenge', '', '', 'commons'), '',
+  'generic archive labels must not become published titles');
+assert.equal(buildFiloTitle('Piano performance for Mothers Day ❤️', '', 'نوازندگی پیانو', 'P01'),
+  'Piano performance for Mothers Day 🎹',
+  'a usable reference title remains primary and receives a relevant emoji');
+assert.equal(buildFiloTitle('ورزش نکنی سنگین تری 😂', 'football sports', '', 'video-1'),
+  'ورزش نکنی سنگین تری ⚽',
+  'source wording is kept while the source emoji is replaced by a relevant one');
+assert.equal(buildFiloTitle('SpongeBob SquarePants animation', '', '', 'spongebob'),
+  'SpongeBob SquarePants animation 🍍');
+assert.equal(buildFiloTitle('و نظر خود را بنویسید', '', 'یک صحنه از مسابقه فوتبال', 'football'),
+  'یک صحنه از مسابقه فوتبال ⚽',
+  'a promotional source title falls back to a safe subject-bearing caption');
+assert.equal(buildFiloTitle('Cat Jumpscare', '', '', 'source-1'), 'Cat Jumpscare 🐱');
+
+const description = cleanFiloSourceDescription([
+  'این ویدئو درباره فوتبال است.',
+  'لطفاً لایک کنید و کانال را دنبال کنید.',
+  'این ویدئو درباره فوتبال است.',
+  'یک حرکت دیدنی در مسابقه.'
+].join('\n'));
+assert.equal(description, 'این ویدئو درباره فوتبال است.\nیک حرکت دیدنی در مسابقه.');
+const publishedDescription = appendFiloCallToAction(
+  description + '\n\nمنبع: https://example.com/video\nمجوز: CC BY 4.0',
+  'فوتبال'
+);
+assert.equal(publishedDescription.split(FILO_CALL_TO_ACTION).length - 1, 1);
+assert.ok(publishedDescription.includes('منبع: https://example.com/video'));
+assert.ok(publishedDescription.includes('مجوز: CC BY 4.0'));
+assert.ok(publishedDescription.endsWith(FILO_CALL_TO_ACTION));
+assert.equal(appendFiloCallToAction('توضیح ویدئو\nبرای ویدئوهای بیشتر گوشی‌باز را دنبال کنید.', 'عنوان مرجع')
+  .split(FILO_CALL_TO_ACTION).length - 1, 1);
+assert.equal(relevantFiloEmoji('Piano performance', '', 'same-seed'),
+  relevantFiloEmoji('Piano performance', '', 'same-seed'),
+  'emoji selection must remain deterministic for idempotent retries');
+
+console.log('FILO_METADATA_POLICY_TESTS_PASSED');
