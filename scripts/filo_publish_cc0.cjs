@@ -5,7 +5,7 @@ const { chromium } = require('playwright');
 const { rankCandidates, buildTrendWeights } = require('./quality_rank.cjs');
 const { buildTrendSearches, rotateSearchBatch } = require('./trend_discovery.cjs');
 const { probeMedia, validateSourceOrientation, convertToPortrait } = require('./media_format.cjs');
-const { looksRelevant, persianFiloTitle } = require('./editorial_content.cjs');
+const { looksRelevant, persianFiloTitle, cleanFiloSourceDescription, appendFiloCallToAction } = require('./editorial_content.cjs');
 const { appendFiloEndCard } = require('./filo_endcard.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
 const { discoverPexelsCandidates, PEXELS_LICENSE_URL } = require('./pexels_source.cjs');
@@ -251,10 +251,12 @@ function persianTopicLabel(candidate) {
 }
 
 function descriptionForCandidate(candidate) {
+  const sourceDescription = cleanFiloSourceDescription(candidate.description || '');
+  let description = '';
+
   if (candidate.sourceType === 'pexels') {
-    return [
-      candidate.title + '؛ کلیپی کوتاه درباره ' + persianTopicLabel(candidate) + '.',
-      'برای دیدن ویدئوهای بیشتر، گوشی‌باز را در فیلو دنبال کنید.',
+    description = [
+      sourceDescription || (candidate.title + '؛ کلیپی کوتاه درباره ' + persianTopicLabel(candidate) + '.'),
       '',
       'این ویدئو با عنوان‌گذاری فارسی اختصاصی، تدوین عمودی و کارت پایانی گوشی‌باز آماده شده است.',
       'منبع ویدئو: Pexels',
@@ -263,19 +265,22 @@ function descriptionForCandidate(candidate) {
       'صفحه ویدئو: ' + candidate.sourcePage,
       'Pexels: https://www.pexels.com',
       'مجوز: Pexels License — ' + PEXELS_LICENSE_URL
-    ].join('\n');
+    ].filter(Boolean).join('\n');
+    return appendFiloCallToAction(description);
   }
+
   if (candidate.contentOrigin === 'original_goushibaaz') {
     const optionLine = candidate.options.map((value, i) => ['۱', '۲', '۳'][i] + ') ' + value).join(' | ');
-    return [
+    description = [
       candidate.title + '؛ یک معمای هوش و چالش فکری کوتاه درباره ' + candidate.topic + '.',
       'قبل از دیدن پاسخ، سؤال را حل کن و جواب خودت را در دیدگاه‌ها بنویس.',
       'گزینه‌ها: ' + optionLine,
       '',
-      'تولید اختصاصی گوشی‌باز؛ متن، روایت فارسی و تصویرسازی این ویدئو برای این کانال ساخته شده است.',
-      '',
-      'برای دیدن چالش‌های بعدی، گوشی‌باز را در فیلو دنبال کن.'
+      'تولید اختصاصی گوشی‌باز؛ متن، روایت فارسی و تصویرسازی این ویدئو برای این کانال ساخته شده است.'
     ].join('\n');
+    // Original Goushibaaz videos retain their own puzzle prompt and answer options;
+    // unrelated source descriptions must never be copied into this branch.
+    return appendFiloCallToAction(description);
   }
 
   const licenseType = candidate.licenseType || commercialLicenseProfile(candidate.licenseName, candidate.licenseUrl)?.type || 'CC0 1.0';
@@ -284,12 +289,11 @@ function descriptionForCandidate(candidate) {
     : licenseType === 'CC BY-SA 4.0'
       ? 'https://creativecommons.org/licenses/by-sa/4.0/'
       : CC0_LICENSE_URL);
-  const title = candidate.title || persianFiloTitle(candidate.fileTitle, candidate.description);
+  const title = candidate.title || persianFiloTitle(candidate.fileTitle, candidate.description, candidate.sourcePage);
   const topic = persianTopicLabel(candidate);
   const changeNote = 'تغییرات انجام‌شده: قاب‌بندی عمودی ۹:۱۶ بدون برش تصویر اصلی، حفظ صدای موجود و افزودن کارت پایانی معرفی گوشی‌باز در فیلو.';
-  return [
-    title + '؛ یک کلیپ کوتاه درباره ' + topic + '.',
-    'برای دیدن ویدئوهای بیشتر از این مجموعه، گوشی‌باز را در فیلو دنبال کنید.',
+  description = [
+    sourceDescription || (title + '؛ یک کلیپ کوتاه درباره ' + topic + '.'),
     '',
     'منبع: ' + candidate.fileTitle.replace(/^File:/i, ''),
     'پدیدآورنده: ' + (candidate.author || 'طبق اطلاعات صفحهٔ منبع'),
@@ -298,7 +302,8 @@ function descriptionForCandidate(candidate) {
     ...(licenseType === 'CC BY-SA 4.0' ? ['مجوز نسخه تدوین‌شده: CC BY-SA 4.0 (با همان شرایط اشتراک‌گذاری).'] : []),
     candidate.sourcePage,
     licenseUrl
-  ].join('\n');
+  ].filter(Boolean).join('\n');
+  return appendFiloCallToAction(description);
 }
 
 function publicationCadenceDecision(state, now = new Date()) {
@@ -476,7 +481,7 @@ async function discoverCommercialCandidates(state) {
       };
       candidate.contentLocaleScore = Math.max(candidateContentPriority(candidate), search.localPriority ? 1 : 0);
       candidate.sourceVerticalScore = sourceVerticalScore(candidate.sourceWidth, candidate.sourceHeight);
-      candidate.title = persianFiloTitle(candidate.fileTitle, candidate.description);
+      candidate.title = persianFiloTitle(candidate.fileTitle, candidate.description, candidate.sourcePage);
       if (!candidate.title) continue;
       candidate.descriptionText = descriptionForCandidate(candidate);
       const previousCandidate = found.get(sourcePage);
@@ -737,7 +742,7 @@ async function discoverInternetArchiveCandidates(state) {
           };
           candidate.contentLocaleScore = Math.max(candidateContentPriority(candidate), candidate.localPriorityQuery ? 1 : 0);
           candidate.sourceVerticalScore = sourceVerticalScore(candidate.sourceWidth, candidate.sourceHeight);
-          candidate.title = persianFiloTitle(candidate.fileTitle, candidate.description);
+          candidate.title = persianFiloTitle(candidate.fileTitle, candidate.description, candidate.sourcePage);
           if (!candidate.title) continue;
           candidate.descriptionText = descriptionForCandidate(candidate);
           found.push(candidate);

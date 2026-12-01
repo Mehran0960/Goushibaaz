@@ -20,6 +20,7 @@ const {
   policyTextRiskReason,
   imageDimensionsFromDataUrl,
   createRepostMetadata,
+  createSourceFirstRepostTitle,
   normalizeComparable,
   detailGate,
   buildNativePublishGuardFailures,
@@ -936,7 +937,7 @@ cacheCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   'title_without_safe_editorial_rewrite',Date.parse('2026-11-04T12:00:00.000Z'));
 assert.ok(getCachedCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   Date.parse('2026-11-04T13:00:00.000Z')));
-assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 13);
+assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 14);
 assert.equal(isTitleRewriteRejectionReason('title_without_safe_editorial_rewrite'), true);
 assert.equal(isTitleRewriteRejectionReason('title_promotional_or_call_to_action'), true);
 assert.equal(isTitleRewriteRejectionReason('title_generic_episode_label'), true);
@@ -1021,7 +1022,10 @@ const shortMetadata = createRepostMetadata({
   title: 'طرز تهیه خورشت بامیه با مرغ',
   description: 'واکنش کوتاه خانواده'
 }, 'AbC1234');
-assert.equal(shortMetadata.title, 'پخت خورشت بامیه با مرغ');
+assert.equal(shortMetadata.title.startsWith('طرز تهیه خورشت بامیه با مرغ'), true,
+  'a clean subject-bearing Persian source title must be retained instead of rewritten');
+assert.match(shortMetadata.title, /\p{Extended_Pictographic}\s*$/u,
+  'a relevant emoji should be appended when the source title has none');
 assert.match(shortMetadata.description, /این ویدئو دربارهٔ/);
 assert.match(shortMetadata.description, /واکنش کوتاه خانواده/);
 assert.match(shortMetadata.description, /طرز تهیه خورشت بامیه با مرغ/);
@@ -1029,6 +1033,9 @@ assert.doesNotMatch(shortMetadata.description, /روش پخت خورشت بام�
   'description fallback must refer to the original source wording rather than the editorial rewrite');
 assert.ok(shortMetadata.description.length >= 30,
   'short captions must be expanded only with a neutral sentence grounded in the source title');
+assert.equal(shortMetadata.description.split('لایکش کن').length - 1, 1,
+  'native repost descriptions must contain exactly one like/follow call to action');
+assert.match(shortMetadata.description, /گوشی‌باز رو در فیلو دنبال کن/u);
 assert.ok(shortMetadata.title.length >= 12 && shortMetadata.title.length <= 80,
   'generated titles must remain within the current 80-character Filo field limit');
 const shortTitle = createDistinctRepostTitle('طرز تهیه چای', '');
@@ -1047,7 +1054,7 @@ assert.equal(createRepostMetadata({
   ...valid,
   title: 'آموزش پخت کیک شکلاتی / آموزش آشپزی / اسمرفود',
   description: 'پخت کیک شکلاتی'
-}, 'Cake001').title, 'پخت کیک شکلاتی',
+}, 'Cake001').title.startsWith('آموزش پخت کیک شکلاتی '), true,
 'category suffixes should be removed and specific how-to titles should be rewritten cleanly');
 assert.throws(() => createRepostMetadata({
   ...valid,
@@ -1904,3 +1911,13 @@ runAsyncTests().catch(error => {
   console.error(error);
   process.exitCode = 1;
 });
+
+
+assert.equal(
+  createSourceFirstRepostTitle('ورزش نکنی سنگین تری 😂', '', 'Sports01'),
+  'ورزش نکنی سنگین تری 😂',
+  'the natural source title and its own terminal emoji should be preserved exactly'
+);
+const generatedEmojiTitle = createSourceFirstRepostTitle('بازی گربه با توپ', '', 'CatVideo01');
+assert.match(generatedEmojiTitle, /\p{Extended_Pictographic}\s*$/u,
+  'a source title without an emoji should receive one topic-relevant terminal emoji');

@@ -6,6 +6,7 @@ const crypto = require('node:crypto');
 const { chromium } = require('playwright');
 const { buildTrendWeights, categoryFor } = require('./quality_rank.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
+const { appendRelevantFiloTitleEmoji, cleanFiloSourceDescription, appendFiloCallToAction } = require('./editorial_content.cjs');
 const {
   DEFAULT_MIN_PUBLICATION_GAP_MS,
   DEFAULT_MAX_DAILY_PUBLICATIONS,
@@ -89,8 +90,8 @@ const MIN_PUBLISH_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
 const MAX_PACING_WAIT_MS = 0;
 const MAX_DETAIL_CHECKS = 90;
 const MIN_DURATION_SECONDS = 10;
-const CAPTION_POLICY_VERSION = 8;
-const TITLE_REWRITE_POLICY_VERSION = 13;
+const CAPTION_POLICY_VERSION = 9;
+const TITLE_REWRITE_POLICY_VERSION = 14;
 const FILO_TITLE_MIN_CHARS = 12;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -1906,19 +1907,42 @@ function cleanRepostDescription(sourceDescription, sourceTitle, repostTitle) {
   return trimAtWord(finalDescription || topic || 'توضیحات تکمیلی در متن اصلی موجود نیست.', 900);
 }
 
+function createSourceFirstRepostTitle(sourceTitle, sourceDescription = '', sourceCode = '') {
+  let cleaned = '';
+  try {
+    cleaned = primaryEditorialTitleSegment(cleanRepostCaptionTitle(sourceTitle));
+  } catch {}
+  const sourceTitleIsSafe = Boolean(
+    cleaned &&
+    !editorialTitleQualityReason(cleaned) &&
+    !policyTextRiskReason({ title: cleaned }) &&
+    fitFiloTitleLength(cleaned)
+  );
+  const baseTitle = sourceTitleIsSafe
+    ? fitFiloTitleLength(cleaned)
+    : createDistinctRepostTitle(sourceTitle, sourceDescription, sourceCode);
+  if (!baseTitle) return '';
+  const withEmoji = appendRelevantFiloTitleEmoji(
+    baseTitle, sourceTitle, sourceDescription, sourceCode, FILO_TITLE_MAX_CHARS
+  );
+  return fitFiloTitleLength(withEmoji);
+}
+
 function createRepostMetadata(video, sourceCode) {
   const sourceTitle = String(video && video.title || '').replace(/\s+/g, ' ').trim();
   const sourceDescription = String(video && video.description || '').replace(/\s+/g, ' ').trim();
   const risk = policyTextRiskReason(video);
   if (risk) throw new Error('filo_policy_text_risk:' + risk);
-  const title = createDistinctRepostTitle(sourceTitle, sourceDescription, sourceCode);
+  const title = createSourceFirstRepostTitle(sourceTitle, sourceDescription, sourceCode);
   const titleIssue = editorialTitleQualityReason(title) ||
     (title.length < FILO_TITLE_MIN_CHARS || title.length > FILO_TITLE_MAX_CHARS
       ? 'title_length_out_of_policy' : null);
   if (titleIssue || hasIncompleteEditorialTitle(title)) {
     throw new Error('filo_title_policy:' + (titleIssue || 'title_incomplete_sentence'));
   }
-  const description = cleanRepostDescription(sourceDescription, sourceTitle, title);
+  const description = appendFiloCallToAction(
+    cleanRepostDescription(cleanFiloSourceDescription(sourceDescription, 800), sourceTitle, title)
+  );
   return { title, description, sourceTitle, sourceDescription, sourceCode };
 }
 
@@ -4493,6 +4517,7 @@ module.exports = {
   imageDimensionsFromDataUrl,
   rankCandidatesByMomentum,
   createRepostMetadata,
+  createSourceFirstRepostTitle,
   normalizeComparable,
   detailGate,
   buildNativePublishGuardFailures,
