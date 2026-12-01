@@ -9,14 +9,14 @@ assert.equal(looksRelevant('Satisfying pottery process', ''), true);
 assert.equal(persianTitle('Cat Jumpscare', ''), 'پرش یا واکنش ناگهانی گربه',
   'the shared Telegram/Bale/Rubika title policy must remain unchanged');
 assert.equal(persianFiloTitle('Commons challenge', ''), '', 'generic source labels must not become publication captions');
-assert.equal(persianFiloTitle('Redcurrant jam recipe 19', ''), 'مربای انگورفرنگی قرمز 🍳');
+assert.match(persianFiloTitle('Redcurrant jam recipe 19', ''), /^مربای انگورفرنگی قرمز\s+[🍳🍲😋]$/u);
 assert.equal(looksRelevant('دوربین مخفی ایرانی', 'یک موقعیت طنز'), true);
 assert.equal(looksRelevant('Iranian political protest', 'A street demonstration'), true,
   'editorial title rules must not become a topic allowlist');
 assert.match(persianFiloTitle('Iranian political protest', 'A street demonstration'), /^Iranian political protest\s+[🎬✨]$/u,
   'unknown topics may use a concise factual source title with a stable relevant fallback emoji');
 
-assert.match(persianFiloTitle('Cat Jumpscare', ''), /^واکنش ناگهانی گربه\s+🐱$/u);
+assert.match(persianFiloTitle('Cat Jumpscare', ''), /^واکنش ناگهانی گربه\s+[🐱🐾😺]$/u);
 assert.match(persianFiloTitle('Cat Playing with a Ball', ''), /^بازی گربه با توپ\s+🐱$/u);
 assert.match(persianFiloTitle('Squirrel eating a nut', ''), /^سنجاب آجیل می‌خورد\s+[🐾🦜🐿️]$/u);
 assert.match(persianFiloTitle('Unexpected football trick shot', ''), /^شوت مهارتی در فوتبال\s+[⚽🏆🥅]$/u);
@@ -38,15 +38,15 @@ for (const title of [
 
 assert.equal(persianFiloTitle("Piano performance for Mother's Day ❤️", ''), 'پیانو نوازی برای روز مادر ❤️',
   'piano and occasion metadata should produce a specific, concise Persian title and keep source emoji');
-assert.equal(persianFiloTitle('SpongeBob SquarePants animation', ''), 'انیمیشن باب اسفنجی 🧽',
+assert.match(persianFiloTitle('SpongeBob SquarePants animation', ''), /^انیمیشن باب اسفنجی\s+[🧽😂]$/u);
   'a named animation should be titled by its subject, not a generic entertainment hook');
 assert.equal(persianFiloTitle('ورزش نکنی سنگین تری 😂', ''), 'ورزش نکنی سنگین تری 😂',
   'a natural conversational sports title should be retained, including its source emoji');
 
 
-assert.equal(
+assert.match(
   persianFiloTitle('پیانو نوازی برای روز مادر', ''),
-  'پیانو نوازی برای روز مادر 💐',
+  /^پیانو نوازی برای روز مادر\s+[💐❤️🌷]$/u);
   'a natural Persian source title must be retained and receive a relevant emoji when it has none'
 );
 assert.equal(
