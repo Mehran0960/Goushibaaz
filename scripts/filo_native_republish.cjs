@@ -1496,16 +1496,15 @@ function trimAtWord(text, maxLength) {
 }
 
 function extractTrailingExpressiveEmoji(value) {
-  const match = String(value || '').trim().match(/(\\p{Extended_Pictographic}(?:[\\uFE0E\\uFE0F\\u200D\\p{Extended_Pictographic}\\p{Emoji_Modifier}]*)*)$/u);
+  const match = String(value || '').trim().match(/(\p{Extended_Pictographic}(?:[\uFE0E\uFE0F\u200D\p{Extended_Pictographic}\p{Emoji_Modifier}]*)*)$/u);
   return match ? match[1] : '';
 }
 
 function appendTrailingExpressiveEmoji(title, emoji) {
   const value = String(title || '').trim();
-  if (!value || !emoji || /\\p{Extended_Pictographic}\\s*$/u.test(value)) return value;
+  if (!value || !emoji || /\p{Extended_Pictographic}\s*$/u.test(value)) return value;
   return value + ' ' + emoji;
 }
-
 function normalizeCaptionEditorialText(value) {
   return String(value || '').normalize('NFKC')
     .replace(/[\u200B-\u200F\u2060\uFE0E]/g, '')
