@@ -328,12 +328,25 @@ const cleanedDescription = cleanRepostDescription(
   'یک صحنه از مسابقه فوتبال'
 );
 assert.ok(!/لایک کنید|نظر خود را بنویسید/u.test(cleanedDescription),
-  'engagement bait must not leak into the searchable description');
+  'source engagement bait must not leak into the searchable description');
+assert.equal(cleanedDescription.split('گوشی‌باز رو در فیلو دنبال کن').length - 1, 1,
+  'every native repost description must receive one consistent like/follow call to action');
 assert.ok(cleanedDescription.includes('این ویدئو درباره فوتبال است.'),
   'the first descriptive sentence must be retained even when a factual minimum-length prefix is added');
 assert.ok(cleanedDescription.length >= 30);
 assert.equal(cleanedDescription.split('این ویدئو درباره فوتبال است').length - 1, 1,
   'duplicate description sentences must be removed');
+
+const sourceFirstMetadata = createRepostMetadata({
+  title: 'Original camera title: Incredible football free kick',
+  description: 'The striker scores from a difficult angle. Please like and follow our channel.'
+}, 'FiloSource01');
+assert.ok(sourceFirstMetadata.title.startsWith('Original camera title: Incredible football free kick '),
+  'a clean source headline must be retained instead of being paraphrased');
+assert.match(sourceFirstMetadata.title, /(?:⚽|🥅|🏆)$/u,
+  'native source headlines must receive a relevant football emoji');
+assert.equal(sourceFirstMetadata.description.split('گوشی‌باز رو در فیلو دنبال کن').length - 1, 1,
+  'native descriptions must receive exactly one standardized like/follow CTA');
 assert.equal(createDistinctRepostTitle('و نظر خود را بنویسید', '', 'AbC1234'),
   '',
   'a generic engagement prompt must never become the repost title or expose an internal source code');
