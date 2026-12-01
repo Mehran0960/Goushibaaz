@@ -388,7 +388,7 @@ function fitFiloSourceTitle(value, emoji) {
  */
 function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbackTitle = '') {
   const pool = filoEmojiPool(sourceTitle || fallbackTitle, sourceContext);
-  const seed = String(sourceId || '') + '|' + String(sourceTitle || fallbackTitle || '') + '|' + String(sourceContext || '');
+  const seed = String(sourceId || (String(sourceTitle || fallbackTitle || '') + '|' + String(sourceContext || '')));
   const selectedEmoji = pool[stableFiloEmojiIndex(seed, pool.length)];
   const build = value => {
     const raw = String(value || '').trim();
@@ -401,7 +401,7 @@ function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbac
 }
 
 function isFiloLikeFollowCta(value) {
-  return /(?:لایک|لایك|like\b|فالو|follow\b|سابسکرایب|subscribe\b|دنبال\s*(?:کن|کنید|کنین|کردن)|عضو\s*(?:شو|بشو|بشید|شید))/iu.test(String(value || ''));
+  return /(?:خوشت\s*اومد|لایک|لایك|like\b|فالو|follow\b|سابسکرایب|subscribe\b|دنبال\s*(?:کن|کنید|کنین|کردن)|عضو\s*(?:شو|بشو|بشید|شید))/iu.test(String(value || ''));
 }
 
 function dedupeFiloDescriptionLines(value) {
@@ -439,7 +439,7 @@ function truncateFiloDescription(value, maxLength) {
 function appendFiloCallToAction(description, maxChars = 1100) {
   const safeMax = Math.max(FILO_STANDARD_CTA.length + 2, Math.trunc(Number(maxChars) || 1100));
   const lines = dedupeFiloDescriptionLines(description);
-  const isCreditLine = line => /^(?:منبع|پدیدآورنده|تصویربردار|پروفایل تصویربردار|صفحه ویدئو|مجوز|مجوز نسخه تدوین‌شده|Pexels:|https?:\/\/)/iu.test(line);
+  const isCreditLine = line => /^(?:منبع|پدیدآورنده|تصویربردار|پروفایل تصویربردار|صفحه ویدئو|مجوز|مجوز نسخه تدوین‌شده|تغییرات انجام‌شده|Pexels:|https?:\/\/)/iu.test(line);
   const creditLines = lines.filter(isCreditLine);
   const bodyLines = lines.filter(line => !isCreditLine(line));
   const credits = creditLines.join('\n');
