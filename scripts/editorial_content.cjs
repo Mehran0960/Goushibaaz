@@ -139,9 +139,18 @@ function persianTitle(fileTitle, description = '') {
   return '';
 }
 
-function persianFiloTitle(fileTitle, description = '') {
+function persianFiloTitleBase(fileTitle, description = '') {
   const title = normalizedSourceTitle(fileTitle);
   const text = sourceText(title, description);
+
+  // Prefer an actual subject or named franchise to a generic entertainment hook.
+  if (/\bspongebob(?:\s+squarepants)?\b|باب[\s‌-]*اسفنجی/u.test(text)) {
+    return 'انیمیشن باب اسفنجی';
+  }
+  if (/\bpiano\b|پیانو/u.test(text)) {
+    if (/mother.?s\s+day|روز\s+مادر/u.test(text)) return 'پیانو نوازی برای روز مادر';
+    return 'نوازندگی پیانو';
+  }
 
   // The hook leads with the concrete subject/action; surprise is used only when
   // the source metadata explicitly supports it.
@@ -247,6 +256,18 @@ function persianFiloTitle(fileTitle, description = '') {
     token.length >= 3 && !GENERIC_TITLE_WORDS.has(token)
   ))];
   return specific.length >= 2 ? source : '';
+}
+
+function trailingSourceEmoji(value) {
+  const match = String(value || '').trim().match(/(\p{Extended_Pictographic}(?:[\uFE0E\uFE0F\u200D\p{Extended_Pictographic}\p{Emoji_Modifier}]*)*)$/u);
+  return match ? match[1] : '';
+}
+
+function persianFiloTitle(fileTitle, description = '') {
+  const title = persianFiloTitleBase(fileTitle, description);
+  const emoji = trailingSourceEmoji(fileTitle);
+  if (!title || !emoji || /\p{Extended_Pictographic}\s*$/u.test(title)) return title;
+  return title.trim() + ' ' + emoji;
 }
 
 module.exports = { looksRelevant, persianTitle, persianFiloTitle, fitShortTitle };
