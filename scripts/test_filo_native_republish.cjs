@@ -731,6 +731,14 @@ assert.equal(createDistinctRepostTitle('پیانو نوازی برای روز م
   'a concise, subject-and-occasion title should keep its natural source wording');
 assert.equal(createDistinctRepostTitle('ورزش نکنی سنگین تری 😂'), 'ورزش نکنی سنگین تری 😂',
   'a source-grounded conversational joke should not be formalized into generic clickbait');
+assert.equal(
+  createDistinctRepostTitle(
+    'ورزش نکنی سنگین تری 😂',
+    'در این ویدئو دربارهٔ اهمیت ورزش و تحرک روزانه صحبت می‌شود.'
+  ),
+  'ورزش نکنی سنگین تری 😂',
+  'a clean source headline should outrank an alternate description-based hook'
+);
 assert.equal(createDistinctRepostTitle('انیمیشن باب اسفنجی'), 'انیمیشن باب اسفنجی',
   'a clear subject label is preferable to an unnecessary rewritten hook');
 assert.equal(compactHookTitle('آب خوردن پرنده از در بطری'), 'پرنده از در بطری آب می‌خورد');
