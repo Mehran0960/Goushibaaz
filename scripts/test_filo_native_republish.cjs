@@ -328,7 +328,10 @@ const cleanedDescription = cleanRepostDescription(
   'یک صحنه از مسابقه فوتبال'
 );
 assert.ok(!/لایک کنید|نظر خود را بنویسید/u.test(cleanedDescription),
-  'engagement bait must not leak into the searchable description');
+  'source engagement bait must be removed before the standard CTA is appended');
+assert.ok(cleanedDescription.includes('خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن'),
+  'native repost descriptions must carry the standard project CTA');
+assert.equal(cleanedDescription.split('خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن').length - 1, 1);
 assert.ok(cleanedDescription.includes('این ویدئو درباره فوتبال است.'),
   'the first descriptive sentence must be retained even when a factual minimum-length prefix is added');
 assert.ok(cleanedDescription.length >= 30);
@@ -841,11 +844,14 @@ assert.equal(
   'شوخی با خرید لباس در فروشگاه',
   'a generic episode title may be replaced only by a factual, subject-bearing description'
 );
-assert.doesNotMatch(cleanRepostDescription(
+const standardizedSourceCaption = cleanRepostDescription(
   'موضوع ویدئو: شوخی در خرید لباس. لایک فالو حمایت یادتون نره عزیزای دلم. برای کلیپ های بیشتر کانال ما را دنبال کنید.',
   'عنوان منبع',
   'شوخی در خرید لباس در فروشگاه'
-), /لایک|فالو|حمایت|دنبال کنید|کلیپ های بیشتر/);
+);
+assert.doesNotMatch(standardizedSourceCaption, /لایک فالو|فالو|حمایت|دنبال کنید|کلیپ های بیشتر/);
+assert.ok(standardizedSourceCaption.endsWith('👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.'),
+  'obsolete source CTAs must be removed and replaced with the single standard project CTA');
 
 assert.doesNotThrow(() => createDistinctRepostTitle('کلیپ های طنز و خنده//بهرام افشاری', '', 'Channel01'),
   'a weak channel-style title must never become an eligibility rejection');
@@ -936,7 +942,7 @@ cacheCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   'title_without_safe_editorial_rewrite',Date.parse('2026-11-04T12:00:00.000Z'));
 assert.ok(getCachedCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   Date.parse('2026-11-04T13:00:00.000Z')));
-assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 13);
+assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 14);
 assert.equal(isTitleRewriteRejectionReason('title_without_safe_editorial_rewrite'), true);
 assert.equal(isTitleRewriteRejectionReason('title_promotional_or_call_to_action'), true);
 assert.equal(isTitleRewriteRejectionReason('title_generic_episode_label'), true);
@@ -1003,8 +1009,9 @@ assert.equal(cleanRepostCaptionTitle(
 ), 'کلیپ های طنز و خنده بهرام افشاری',
   'repeated separators and trailing channel promotion must be removed while preserving the source subject');
 const shortDescription = cleanRepostDescription('واکنش کوتاه خانواده در لحظه رسیدن مهمان.', 'عنوان منبع', cleanedTitle);
-assert.equal(shortDescription, 'واکنش کوتاه خانواده در لحظه رسیدن مهمان.',
-  'a factual source description above the safe minimum remains unchanged');
+assert.ok(shortDescription.startsWith('واکنش کوتاه خانواده در لحظه رسیدن مهمان.'),
+  'a factual source description above the safe minimum remains the body');
+assert.ok(shortDescription.includes('خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن'));
 const missingDescriptionFallback = cleanRepostDescription('', 'عنوان منبع', cleanedTitle);
 assert.ok(missingDescriptionFallback.includes('این ویدئو دربارهٔ'));
 assert.ok(missingDescriptionFallback.includes('عنوان منبع'));
@@ -1021,7 +1028,9 @@ const shortMetadata = createRepostMetadata({
   title: 'طرز تهیه خورشت بامیه با مرغ',
   description: 'واکنش کوتاه خانواده'
 }, 'AbC1234');
-assert.equal(shortMetadata.title, 'پخت خورشت بامیه با مرغ');
+assert.ok(shortMetadata.title.startsWith('طرز تهیه خورشت بامیه با مرغ '),
+  'a suitable source title must be retained instead of replacing it with an editorial rewrite');
+assert.match(shortMetadata.title, /\p{Extended_Pictographic}\s*$/u);
 assert.match(shortMetadata.description, /این ویدئو دربارهٔ/);
 assert.match(shortMetadata.description, /واکنش کوتاه خانواده/);
 assert.match(shortMetadata.description, /طرز تهیه خورشت بامیه با مرغ/);
@@ -1047,8 +1056,8 @@ assert.equal(createRepostMetadata({
   ...valid,
   title: 'آموزش پخت کیک شکلاتی / آموزش آشپزی / اسمرفود',
   description: 'پخت کیک شکلاتی'
-}, 'Cake001').title, 'پخت کیک شکلاتی',
-'category suffixes should be removed and specific how-to titles should be rewritten cleanly');
+}, 'Cake001').title.startsWith('آموزش پخت کیک شکلاتی '), true,
+'category suffixes should be removed while a usable source headline is retained');
 assert.throws(() => createRepostMetadata({
   ...valid,
   title: 'پیغام توهین آمیز به یک بازیکن',

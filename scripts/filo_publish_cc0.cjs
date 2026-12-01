@@ -5,7 +5,7 @@ const { chromium } = require('playwright');
 const { rankCandidates, buildTrendWeights } = require('./quality_rank.cjs');
 const { buildTrendSearches, rotateSearchBatch } = require('./trend_discovery.cjs');
 const { probeMedia, validateSourceOrientation, convertToPortrait } = require('./media_format.cjs');
-const { looksRelevant, persianFiloTitle } = require('./editorial_content.cjs');
+const { looksRelevant, persianFiloTitle, buildFiloSourceTitle, appendFiloCallToAction } = require('./editorial_content.cjs');
 const { appendFiloEndCard } = require('./filo_endcard.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
 const { discoverPexelsCandidates, PEXELS_LICENSE_URL } = require('./pexels_source.cjs');
@@ -252,30 +252,27 @@ function persianTopicLabel(candidate) {
 
 function descriptionForCandidate(candidate) {
   if (candidate.sourceType === 'pexels') {
-    return [
+    return appendFiloCallToAction([
       candidate.title + '؛ کلیپی کوتاه درباره ' + persianTopicLabel(candidate) + '.',
-      'برای دیدن ویدئوهای بیشتر، گوشی‌باز را در فیلو دنبال کنید.',
-      '',
       'این ویدئو با عنوان‌گذاری فارسی اختصاصی، تدوین عمودی و کارت پایانی گوشی‌باز آماده شده است.',
+      '',
       'منبع ویدئو: Pexels',
       'تصویربردار: ' + (candidate.author || 'Pexels contributor'),
       'پروفایل تصویربردار: ' + (candidate.authorUrl || 'https://www.pexels.com'),
       'صفحه ویدئو: ' + candidate.sourcePage,
       'Pexels: https://www.pexels.com',
       'مجوز: Pexels License — ' + PEXELS_LICENSE_URL
-    ].join('\n');
+    ].join('\n'));
   }
   if (candidate.contentOrigin === 'original_goushibaaz') {
     const optionLine = candidate.options.map((value, i) => ['۱', '۲', '۳'][i] + ') ' + value).join(' | ');
-    return [
+    return appendFiloCallToAction([
       candidate.title + '؛ یک معمای هوش و چالش فکری کوتاه درباره ' + candidate.topic + '.',
       'قبل از دیدن پاسخ، سؤال را حل کن و جواب خودت را در دیدگاه‌ها بنویس.',
       'گزینه‌ها: ' + optionLine,
       '',
-      'تولید اختصاصی گوشی‌باز؛ متن، روایت فارسی و تصویرسازی این ویدئو برای این کانال ساخته شده است.',
-      '',
-      'برای دیدن چالش‌های بعدی، گوشی‌باز را در فیلو دنبال کن.'
-    ].join('\n');
+      'تولید اختصاصی گوشی‌باز؛ متن، روایت فارسی و تصویرسازی این ویدئو برای این کانال ساخته شده است.'
+    ].join('\n'));
   }
 
   const licenseType = candidate.licenseType || commercialLicenseProfile(candidate.licenseName, candidate.licenseUrl)?.type || 'CC0 1.0';
@@ -286,19 +283,22 @@ function descriptionForCandidate(candidate) {
       : CC0_LICENSE_URL);
   const title = candidate.title || persianFiloTitle(candidate.fileTitle, candidate.description);
   const topic = persianTopicLabel(candidate);
+  const sourceDescription = String(candidate.description || '').replace(/\s+/g, ' ').trim();
+  const sourceBody = sourceDescription.length >= 30
+    ? sourceDescription
+    : title + '؛ یک کلیپ کوتاه درباره ' + topic + '.';
   const changeNote = 'تغییرات انجام‌شده: قاب‌بندی عمودی ۹:۱۶ بدون برش تصویر اصلی، حفظ صدای موجود و افزودن کارت پایانی معرفی گوشی‌باز در فیلو.';
-  return [
-    title + '؛ یک کلیپ کوتاه درباره ' + topic + '.',
-    'برای دیدن ویدئوهای بیشتر از این مجموعه، گوشی‌باز را در فیلو دنبال کنید.',
+  return appendFiloCallToAction([
+    sourceBody,
     '',
-    'منبع: ' + candidate.fileTitle.replace(/^File:/i, ''),
+    'منبع: ' + String(candidate.fileTitle || '').replace(/^File:/i, ''),
     'پدیدآورنده: ' + (candidate.author || 'طبق اطلاعات صفحهٔ منبع'),
     'مجوز: ' + licenseType,
     ...(['CC BY 4.0', 'CC BY-SA 4.0'].includes(licenseType) ? [changeNote] : []),
     ...(licenseType === 'CC BY-SA 4.0' ? ['مجوز نسخه تدوین‌شده: CC BY-SA 4.0 (با همان شرایط اشتراک‌گذاری).'] : []),
     candidate.sourcePage,
     licenseUrl
-  ].join('\n');
+  ].join('\n'));
 }
 
 function publicationCadenceDecision(state, now = new Date()) {
@@ -1314,9 +1314,25 @@ async function main() {
   ]);
   const publishablePexelsCandidates = PEXELS_AUTOMATED_REPUBLISH_APPROVED ? pexelsCandidates : [];
   const discoveredCandidates = [...commonsCandidates, ...archiveCandidates, ...publishablePexelsCandidates];
+  // Normalize every Filo-bound candidate at one boundary so native-source,
+  // licensed-source, Pexels and project-original videos share one caption policy.
+  for (const item of discoveredCandidates) {
+    const fallbackTitle = item.title || persianFiloTitle(item.fileTitle || '', item.description || '');
+    const sourceTitle = item.contentOrigin === 'original_goushibaaz' || item.sourceType === 'pexels'
+      ? fallbackTitle
+      : String(item.fileTitle || item.sourceTitle || fallbackTitle || '');
+    item.title = buildFiloSourceTitle(
+      sourceTitle,
+      item.pexelsVideoId || item.archiveIdentifier || item.sourcePage || sourceTitle,
+      item.description || '',
+      fallbackTitle
+    );
+    item.descriptionText = descriptionForCandidate(item);
+  }
   // Apply the same low-value source exclusion to every connected external intake,
   // including Pexels, whose adapter has its own discovery and licensing checks.
-  const candidatesAfterEditorialExclusions = discoveredCandidates.filter(candidate =>
+  const candidatesWithValidTitles = discoveredCandidates.filter(candidate => Boolean(candidate.title));
+  const candidatesAfterEditorialExclusions = candidatesWithValidTitles.filter(candidate =>
     !isExcludedEditorialContent([candidate.fileTitle, candidate.title, candidate.description].filter(Boolean).join(' '))
   );
   console.log('FILO_EXTERNAL_EDITORIAL_FILTER', JSON.stringify({

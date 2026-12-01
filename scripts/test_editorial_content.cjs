@@ -1,7 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const { looksRelevant, persianTitle, persianFiloTitle } = require('./editorial_content.cjs');
+const { looksRelevant, persianTitle, persianFiloTitle, buildFiloSourceTitle, appendFiloCallToAction, FILO_STANDARD_CTA } = require('./editorial_content.cjs');
 
 assert.equal(looksRelevant('Cat Jumpscare', 'A cat suddenly jumps in front of the camera'), true);
 assert.equal(looksRelevant('Unexpected football trick shot', ''), true);
@@ -42,5 +42,46 @@ assert.equal(persianFiloTitle('SpongeBob SquarePants animation', ''), 'انیم�
   'a named animation should be titled by its subject, not a generic entertainment hook');
 assert.equal(persianFiloTitle('ورزش نکنی سنگین تری 😂', ''), 'ورزش نکنی سنگین تری 😂',
   'a natural conversational sports title should be retained, including its source emoji');
+
+
+const pianoSource = buildFiloSourceTitle(
+  'پیانو نوازی برای روز مادر',
+  'piano-source-123',
+  'اجرای موسیقی با پیانو',
+  'نوازندگی پیانو'
+);
+assert.ok(pianoSource.startsWith('پیانو نوازی برای روز مادر '),
+  'the cleaned source title must remain primary');
+assert.match(pianoSource, /\p{Extended_Pictographic}\s*$/u,
+  'a relevant emoji must be appended to the source title');
+assert.equal(pianoSource, buildFiloSourceTitle(
+  'پیانو نوازی برای روز مادر',
+  'piano-source-123',
+  'اجرای موسیقی با پیانو',
+  'نوازندگی پیانو'
+), 'the emoji must remain deterministic for the same source');
+assert.equal(
+  buildFiloSourceTitle('ورزش نکنی سنگین تری 😂', 'native-emoji-1', 'ورزش', ''),
+  'ورزش نکنی سنگین تری 😂',
+  'a terminal emoji already supplied by the source must be preserved without adding another'
+);
+const fallbackWithEmoji = buildFiloSourceTitle('ویدئوی جدید', 'weak-source', '', 'شوت مهارتی در فوتبال');
+assert.ok(fallbackWithEmoji.startsWith('شوت مهارتی در فوتبال '),
+  'generic source titles must use the existing factual fallback');
+const caption = appendFiloCallToAction([
+  'شرح اصلی ویدئو درباره اجرای پیانو و فضای مراسم است.',
+  'برای دیدن ویدئوهای بیشتر گوشی‌باز را در فیلو دنبال کنید.',
+  'پدیدآورنده: سازنده اصلی',
+  'مجوز: CC BY 4.0',
+  'https://creativecommons.org/licenses/by/4.0/'
+].join('\n'));
+assert.ok(caption.includes('شرح اصلی ویدئو درباره اجرای پیانو'));
+assert.ok(caption.includes('پدیدآورنده: سازنده اصلی'));
+assert.ok(caption.includes('مجوز: CC BY 4.0'));
+assert.ok(caption.includes('https://creativecommons.org/licenses/by/4.0/'));
+assert.equal(caption.split(FILO_STANDARD_CTA).length - 1, 1,
+  'exactly one standard like/follow CTA must remain');
+assert.equal(appendFiloCallToAction(caption), caption,
+  'reprocessing a caption must not duplicate the CTA');
 
 console.log('EDITORIAL_CONTENT_TESTS_PASSED');
