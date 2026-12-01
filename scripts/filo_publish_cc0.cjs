@@ -256,8 +256,7 @@ function descriptionForCandidate(candidate) {
 
   if (candidate.sourceType === 'pexels') {
     description = [
-      candidate.title + '؛ کلیپی کوتاه درباره ' + persianTopicLabel(candidate) + '.',
-      sourceDescription,
+      sourceDescription || (candidate.title + '؛ کلیپی کوتاه درباره ' + persianTopicLabel(candidate) + '.'),
       '',
       'این ویدئو با عنوان‌گذاری فارسی اختصاصی، تدوین عمودی و کارت پایانی گوشی‌باز آماده شده است.',
       'منبع ویدئو: Pexels',
@@ -294,8 +293,7 @@ function descriptionForCandidate(candidate) {
   const topic = persianTopicLabel(candidate);
   const changeNote = 'تغییرات انجام‌شده: قاب‌بندی عمودی ۹:۱۶ بدون برش تصویر اصلی، حفظ صدای موجود و افزودن کارت پایانی معرفی گوشی‌باز در فیلو.';
   description = [
-    title + '؛ یک کلیپ کوتاه درباره ' + topic + '.',
-    sourceDescription,
+    sourceDescription || (title + '؛ یک کلیپ کوتاه درباره ' + topic + '.'),
     '',
     'منبع: ' + candidate.fileTitle.replace(/^File:/i, ''),
     'پدیدآورنده: ' + (candidate.author || 'طبق اطلاعات صفحهٔ منبع'),
