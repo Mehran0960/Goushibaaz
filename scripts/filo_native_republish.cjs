@@ -6,6 +6,7 @@ const crypto = require('node:crypto');
 const { chromium } = require('playwright');
 const { buildTrendWeights, categoryFor } = require('./quality_rank.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
+const { buildFiloTitle, appendFiloCallToAction } = require('./filo_metadata_policy.cjs');
 const {
   DEFAULT_MIN_PUBLICATION_GAP_MS,
   DEFAULT_MAX_DAILY_PUBLICATIONS,
@@ -89,8 +90,8 @@ const MIN_PUBLISH_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
 const MAX_PACING_WAIT_MS = 0;
 const MAX_DETAIL_CHECKS = 90;
 const MIN_DURATION_SECONDS = 10;
-const CAPTION_POLICY_VERSION = 8;
-const TITLE_REWRITE_POLICY_VERSION = 13;
+const CAPTION_POLICY_VERSION = 9;
+const TITLE_REWRITE_POLICY_VERSION = 14;
 const FILO_TITLE_MIN_CHARS = 12;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -1903,7 +1904,10 @@ function cleanRepostDescription(sourceDescription, sourceTitle, repostTitle) {
   const finalDescription = description.length >= FILO_DESCRIPTION_MIN_CHARS
     ? description
     : [groundedFallback, description].filter(Boolean).join(' ');
-  return trimAtWord(finalDescription || topic || 'توضیحات تکمیلی در متن اصلی موجود نیست.', 900);
+  return appendFiloCallToAction(
+    trimAtWord(finalDescription || topic || 'توضیحات تکمیلی در متن اصلی موجود نیست.', 900),
+    sourceTitle
+  );
 }
 
 function createRepostMetadata(video, sourceCode) {
@@ -1911,7 +1915,16 @@ function createRepostMetadata(video, sourceCode) {
   const sourceDescription = String(video && video.description || '').replace(/\s+/g, ' ').trim();
   const risk = policyTextRiskReason(video);
   if (risk) throw new Error('filo_policy_text_risk:' + risk);
-  const title = createDistinctRepostTitle(sourceTitle, sourceDescription, sourceCode);
+  const rewrittenTitle = createDistinctRepostTitle(sourceTitle, sourceDescription, sourceCode);
+  // A clean, usable reference headline is primary; the existing factual rewrite
+  // remains a fallback only for missing, generic or unsafe source titles.
+  const title = buildFiloTitle(
+    sourceTitle,
+    sourceDescription,
+    rewrittenTitle,
+    sourceCode,
+    FILO_TITLE_MAX_CHARS
+  );
   const titleIssue = editorialTitleQualityReason(title) ||
     (title.length < FILO_TITLE_MIN_CHARS || title.length > FILO_TITLE_MAX_CHARS
       ? 'title_length_out_of_policy' : null);
