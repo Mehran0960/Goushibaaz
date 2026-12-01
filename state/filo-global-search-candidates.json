@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-01T14:14:56.635Z",
-  "trendsFetchedAt": "2026-12-01T14:14:03.250Z",
+  "updatedAt": "2026-12-01T15:14:51.170Z",
+  "trendsFetchedAt": "2026-12-01T15:14:01.873Z",
   "trends": [
+    {
+      "title": "ترامپ",
+      "keywords": [
+        "ترامپ"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Tue, 1 Dec 2026 06:50:00 -0800",
+      "ageHours": 0.4
+    },
     {
       "title": "اذان مغرب",
       "keywords": [
@@ -12,25 +21,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
-      "ageHours": 0.7
-    },
-    {
-      "title": "آیزنکوت",
-      "keywords": [
-        "آیزنکوت"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "آنفلوانزا",
-      "keywords": [
-        "آنفلوانزا"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Tue, 1 Dec 2026 05:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.7
     },
     {
       "title": "مسعود پزشکیان",
@@ -40,28 +31,19 @@
       ],
       "traffic": 500,
       "publishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 1.6
     },
     {
-      "title": "ثبت نام سایپا",
+      "title": "بنیاد شهید و امور ایثارگران",
       "keywords": [
-        "ثبت",
-        "نام",
-        "سایپا"
-      ],
-      "traffic": 500,
-      "publishedAt": "Tue, 1 Dec 2026 05:00:00 -0800",
-      "ageHours": 1.2
-    },
-    {
-      "title": "آیزنکوت اسرائیل",
-      "keywords": [
-        "آیزنکوت",
-        "اسرائیل"
+        "بنیاد",
+        "شهید",
+        "امور",
+        "ایثارگران"
       ],
       "traffic": 200,
-      "publishedAt": "Tue, 1 Dec 2026 05:50:00 -0800",
-      "ageHours": 0.4
+      "publishedAt": "Tue, 1 Dec 2026 06:30:00 -0800",
+      "ageHours": 0.7
     },
     {
       "title": "باشگاه فوتبال سپاهان",
@@ -70,9 +52,37 @@
         "فوتبال",
         "سپاهان"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Tue, 1 Dec 2026 05:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 1.4
+    },
+    {
+      "title": "آیزنکوت",
+      "keywords": [
+        "آیزنکوت"
+      ],
+      "traffic": 200,
+      "publishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
+      "ageHours": 1.9
+    },
+    {
+      "title": "احمد وحیدی",
+      "keywords": [
+        "احمد",
+        "وحیدی"
+      ],
+      "traffic": 100,
+      "publishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "زیکش",
+      "keywords": [
+        "زیکش"
+      ],
+      "traffic": 100,
+      "publishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "باشگاه فوتبال النصر عربستان سعودی",
@@ -85,7 +95,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.7
     },
     {
       "title": "نیروهای مسلح",
@@ -95,17 +105,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "آرین سلیمی",
-      "keywords": [
-        "آرین",
-        "سلیمی"
-      ],
-      "traffic": 100,
-      "publishedAt": "Tue, 1 Dec 2026 05:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.9
     }
   ],
   "queries": {
@@ -438,12 +438,12 @@
     "باشگاه فوتبال الوصل": {
       "query": "باشگاه فوتبال الوصل",
       "normalized": "باشگاه فوتبال الوصل",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 9,
+      "complete": true,
+      "pagesFetched": 8,
+      "videosSeen": 112,
       "createdAt": "2026-11-28T20:28:34.654Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T15:14:50.982Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال الوصل",
       "trendTraffic": 500,
@@ -454,17 +454,19 @@
         "الوصل"
       ],
       "lastTrendSeenAt": "2026-11-28T20:28:34.654Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T15:14:50.982Z"
     },
     "گل های بازی الوصل ۴ ۲ الظفره درخشش مهدی طارمی": {
       "query": "گل‌های بازی الوصل ۴-۲ الظفره؛ درخشش مهدی طارمی",
       "normalized": "گل های بازی الوصل ۴ ۲ الظفره درخشش مهدی طارمی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-11-28T20:28:34.654Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T15:14:50.982Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال الوصل",
       "trendTraffic": 500,
@@ -475,7 +477,9 @@
         "الوصل"
       ],
       "lastTrendSeenAt": "2026-11-28T20:28:34.654Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T15:14:50.982Z"
     },
     "آتش بازی طارمی در شب صدرنشینی الوصل یک گل و دو پاس گل برای ستاره ایرانی": {
       "query": "آتش بازی طارمی در شب صدرنشینی الوصل؛ یک گل و دو پاس گل برای ستاره ایرانی",
@@ -3957,22 +3961,25 @@
     "حسرت پرسپولیس برای مهاجمی که آقای گل شد طوفان جوانان سپاهان پیش از نبرد بزرگ": {
       "query": "حسرت پرسپولیس برای مهاجمی که آقای گل شد؛ طوفان جوانان سپاهان پیش از نبرد بزرگ",
       "normalized": "حسرت پرسپولیس برای مهاجمی که آقای گل شد طوفان جوانان سپاهان پیش از نبرد بزرگ",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-11-30T09:34:03.611Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T15:14:50.960Z",
       "lastError": null,
-      "trendTitle": "باشگاه سپاهان",
+      "trendTitle": "باشگاه فوتبال سپاهان",
       "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 29 Nov 2026 23:00:00 -0800",
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:50:00 -0800",
       "trendKeywords": [
         "باشگاه",
+        "فوتبال",
         "سپاهان"
       ],
-      "lastTrendSeenAt": "2026-11-30T09:34:03.611Z",
-      "activeInLatestFeed": false
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T15:14:50.960Z"
     },
     "خبر خوب برای سپاهان در آستانه بازی حساس با پرسپولیس": {
       "query": "خبر خوب برای سپاهان در آستانه بازی حساس با پرسپولیس",
@@ -6037,7 +6044,7 @@
         "اذان",
         "مغرب"
       ],
-      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-01T14:14:56.489Z"
@@ -6059,7 +6066,7 @@
         "اذان",
         "مغرب"
       ],
-      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-01T14:14:56.489Z"
@@ -6081,7 +6088,7 @@
         "اذان",
         "مغرب"
       ],
-      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-01T14:14:56.489Z"
@@ -6097,12 +6104,12 @@
       "lastAttemptAt": "2026-12-01T14:14:56.489Z",
       "lastError": null,
       "trendTitle": "آیزنکوت",
-      "trendTraffic": 1000,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
       "trendKeywords": [
         "آیزنکوت"
       ],
-      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-01T14:14:56.489Z"
@@ -6124,7 +6131,7 @@
         "آیزنکوت"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T14:14:56.489Z"
     },
@@ -6145,7 +6152,7 @@
         "آیزنکوت"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T14:14:56.489Z"
     },
@@ -6166,7 +6173,7 @@
         "آنفلوانزا"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T14:14:56.491Z"
     },
@@ -6187,7 +6194,7 @@
         "آنفلوانزا"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T14:14:56.491Z"
     },
@@ -6208,7 +6215,7 @@
         "آنفلوانزا"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T14:14:56.491Z"
     },
@@ -6229,7 +6236,7 @@
         "مسعود",
         "پزشکیان"
       ],
-      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-01T14:14:56.495Z"
@@ -6252,7 +6259,7 @@
         "پزشکیان"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T14:14:56.495Z"
     },
@@ -6274,7 +6281,7 @@
         "پزشکیان"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T14:14:56.495Z"
     },
@@ -6297,7 +6304,7 @@
         "سایپا"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "طرح فروش کوییک s با قیمت جدید اعلام شد ۱۰ آذر": {
       "query": "طرح فروش کوییک S با قیمت جدید اعلام شد – ۱۰ آذر",
@@ -6318,7 +6325,7 @@
         "سایپا"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "شرایط فروش کوییک s با افزایش بیش از نیم میلیارد اعلام شد آذر ۱۴۰۵": {
       "query": "شرایط فروش کوییک S با افزایش بیش از نیم میلیارد اعلام شد – آذر ۱۴۰۵",
@@ -6339,7 +6346,7 @@
         "سایپا"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "آیزنکوت اسرائیل": {
       "query": "آیزنکوت اسرائیل",
@@ -6359,7 +6366,7 @@
         "اسرائیل"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "مهدی محمودیان در نامه ای بار دیگر از شکنجه خود در بازداشتگاه خبر داد": {
       "query": "مهدی محمودیان در نامه‌ای بار دیگر از «شکنجه» خود در بازداشتگاه خبر داد",
@@ -6379,48 +6386,51 @@
         "اسرائیل"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "ترامپ با آیزنکوت درباره ایران گفت وگو کرد نتانیاهو هوادارانش را به خیابان فراخواند": {
       "query": "ترامپ با آیزنکوت درباره ایران گفت‌وگو کرد؛ نتانیاهو هوادارانش را به خیابان فراخواند",
       "normalized": "ترامپ با آیزنکوت درباره ایران گفت وگو کرد نتانیاهو هوادارانش را به خیابان فراخواند",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-01T14:14:03.805Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T15:14:50.960Z",
       "lastError": null,
-      "trendTitle": "آیزنکوت اسرائیل",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 1 Dec 2026 05:50:00 -0800",
+      "trendTitle": "ترامپ",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 06:50:00 -0800",
       "trendKeywords": [
-        "آیزنکوت",
-        "اسرائیل"
+        "ترامپ"
       ],
-      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T15:14:50.960Z"
     },
     "باشگاه فوتبال سپاهان": {
       "query": "باشگاه فوتبال سپاهان",
       "normalized": "باشگاه فوتبال سپاهان",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 261,
       "createdAt": "2026-12-01T14:14:03.805Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T15:14:50.969Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال سپاهان",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 1 Dec 2026 05:50:00 -0800",
       "trendKeywords": [
         "باشگاه",
         "فوتبال",
         "سپاهان"
       ],
-      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T15:14:50.969Z"
     },
     "خلاصه دیدار سپاهان و نساجی با گزارش مزدک میرزایی": {
       "query": "خلاصه دیدار سپاهان و نساجی با گزارش مزدک میرزایی",
@@ -6441,7 +6451,7 @@
         "سپاهان"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "هفته چهاردم لیگ برتر فوتبال ایران سپاهان نسانجی": {
       "query": "هفته چهاردم لیگ برتر فوتبال ایران؛ سپاهان - نسانجی",
@@ -6462,17 +6472,17 @@
         "سپاهان"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "باشگاه فوتبال النصر عربستان سعودی": {
       "query": "باشگاه فوتبال النصر عربستان سعودی",
       "normalized": "باشگاه فوتبال النصر عربستان سعودی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 1,
       "createdAt": "2026-12-01T14:14:03.806Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T15:14:50.969Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال النصر عربستان سعودی",
       "trendTraffic": 100,
@@ -6484,18 +6494,20 @@
         "عربستان",
         "سعودی"
       ],
-      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T15:14:50.969Z"
     },
     "۳ قانون سخت گیرانه رونالدو برای پسرش": {
       "query": "۳ قانون سخت گیرانه رونالدو برای پسرش",
       "normalized": "۳ قانون سخت گیرانه رونالدو برای پسرش",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-01T14:14:03.806Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T15:14:50.969Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال النصر عربستان سعودی",
       "trendTraffic": 100,
@@ -6507,18 +6519,20 @@
         "عربستان",
         "سعودی"
       ],
-      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T15:14:50.969Z"
     },
     "رونالدو با پسرش همبازی شد دعوت جونیور به تمرین تیم اصلی النصر": {
       "query": "رونالدو با پسرش همبازی شد؛ دعوت جونیور به تمرین تیم اصلی النصر",
       "normalized": "رونالدو با پسرش همبازی شد دعوت جونیور به تمرین تیم اصلی النصر",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-01T14:14:03.806Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T15:14:50.969Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال النصر عربستان سعودی",
       "trendTraffic": 100,
@@ -6530,18 +6544,20 @@
         "عربستان",
         "سعودی"
       ],
-      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T15:14:50.969Z"
     },
     "نیروهای مسلح": {
       "query": "نیروهای مسلح",
       "normalized": "نیروهای مسلح",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 265,
       "createdAt": "2026-12-01T14:14:03.806Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T15:14:50.976Z",
       "lastError": null,
       "trendTitle": "نیروهای مسلح",
       "trendTraffic": 100,
@@ -6550,8 +6566,10 @@
         "نیروهای",
         "مسلح"
       ],
-      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T15:14:50.976Z"
     },
     "حمله حوثی ها به تاسیسات گازی عربستان هم زمان با تشدید جنگ در یمن": {
       "query": "حمله حوثی‌ها به تاسیسات گازی عربستان هم‌زمان با تشدید جنگ در یمن",
@@ -6571,7 +6589,7 @@
         "مسلح"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "اعلام هلاکت 30 نظامی سعودی در حمله موشکی دقیق ارتش یمن": {
       "query": "اعلام هلاکت 30 نظامی سعودی در حمله موشکی دقیق ارتش یمن",
@@ -6591,7 +6609,7 @@
         "مسلح"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "آرین سلیمی": {
       "query": "آرین سلیمی",
@@ -6611,7 +6629,7 @@
         "سلیمی"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "صعود زندی به فینال تکواندوی گرندپری قزاقستان شکست آرین سلیمی در مبارزه تکراری فینال المپیک": {
       "query": "صعود زندی به فینال تکواندوی گرندپری قزاقستان/شکست آرین سلیمی در مبارزه تکراری فینال المپیک",
@@ -6631,7 +6649,7 @@
         "سلیمی"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "رئیس جمهور پزشکیان درخشش تیم ملی تکواندو ایران در رقابت های گرندپری قزاقستان را تبریک گفت": {
       "query": "رئیس‌جمهور پزشکیان درخشش تیم ملی تکواندو ایران در رقابت‌های گرندپری قزاقستان را تبریک گفت",
@@ -6651,6 +6669,357 @@
         "سلیمی"
       ],
       "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
+      "activeInLatestFeed": false
+    },
+    "ترامپ": {
+      "query": "ترامپ",
+      "normalized": "ترامپ",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 239,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": "2026-12-01T15:14:50.979Z",
+      "lastError": null,
+      "trendTitle": "ترامپ",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 06:50:00 -0800",
+      "trendKeywords": [
+        "ترامپ"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T15:14:50.979Z"
+    },
+    "ترامپ از گفت وگوی بسیار خوب با آیزنکوت دربارۀ ایران و غزه خبر داد": {
+      "query": "ترامپ از گفت‌وگوی «بسیار خوب» با آیزنکوت دربارۀ ایران و غزه خبر داد",
+      "normalized": "ترامپ از گفت وگوی بسیار خوب با آیزنکوت دربارۀ ایران و غزه خبر داد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": "2026-12-01T15:14:50.979Z",
+      "lastError": null,
+      "trendTitle": "ترامپ",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 06:50:00 -0800",
+      "trendKeywords": [
+        "ترامپ"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T15:14:50.979Z"
+    },
+    "آئین گرامیداشت روز جهانی افراد دارای معلولیت": {
+      "query": "آئین گرامیداشت روز جهانی افراد دارای معلولیت",
+      "normalized": "آئین گرامیداشت روز جهانی افراد دارای معلولیت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 1,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": "2026-12-01T15:14:50.979Z",
+      "lastError": null,
+      "trendTitle": "مسعود پزشکیان",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+      "trendKeywords": [
+        "مسعود",
+        "پزشکیان"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T15:14:50.979Z"
+    },
+    "پزشکیان از شعار درباره حمایت از معلولان فاصله بگیریم و در عمل اقدام کنیم": {
+      "query": "پزشکیان: از شعار درباره حمایت از معلولان فاصله بگیریم و در عمل اقدام کنیم",
+      "normalized": "پزشکیان از شعار درباره حمایت از معلولان فاصله بگیریم و در عمل اقدام کنیم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": "2026-12-01T15:14:50.979Z",
+      "lastError": null,
+      "trendTitle": "مسعود پزشکیان",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+      "trendKeywords": [
+        "مسعود",
+        "پزشکیان"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T15:14:50.979Z"
+    },
+    "بنیاد شهید و امور ایثارگران": {
+      "query": "بنیاد شهید و امور ایثارگران",
+      "normalized": "بنیاد شهید و امور ایثارگران",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 4,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": "2026-12-01T15:14:50.980Z",
+      "lastError": null,
+      "trendTitle": "بنیاد شهید و امور ایثارگران",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 06:30:00 -0800",
+      "trendKeywords": [
+        "بنیاد",
+        "شهید",
+        "امور",
+        "ایثارگران"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T15:14:50.980Z"
+    },
+    "بنیاد شهید امور ایثارگران": {
+      "query": "بنیاد شهید امور ایثارگران",
+      "normalized": "بنیاد شهید امور ایثارگران",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "بنیاد شهید و امور ایثارگران",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 06:30:00 -0800",
+      "trendKeywords": [
+        "بنیاد",
+        "شهید",
+        "امور",
+        "ایثارگران"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true
+    },
+    "پزشکیان دارایی های بنیاد شهید باید مشکلات معیشتی خانواده شهدا و ایثارگران را حل کند": {
+      "query": "پزشکیان: دارایی‌های بنیاد شهید باید مشکلات معیشتی خانواده شهدا و ایثارگران را حل کند",
+      "normalized": "پزشکیان دارایی های بنیاد شهید باید مشکلات معیشتی خانواده شهدا و ایثارگران را حل کند",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "بنیاد شهید و امور ایثارگران",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 06:30:00 -0800",
+      "trendKeywords": [
+        "بنیاد",
+        "شهید",
+        "امور",
+        "ایثارگران"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true
+    },
+    "خیز کسری برای جاودانگی پیش به سوی رکورد ماندگار": {
+      "query": "خیز کسری برای جاودانگی؛ پیش به سوی رکورد ماندگار",
+      "normalized": "خیز کسری برای جاودانگی پیش به سوی رکورد ماندگار",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال سپاهان",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:50:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "سپاهان"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true
+    },
+    "آیزنکوت از تکمیل توافق با متحدانش برای تشکیل دولت خبر داد نتانیاهو فراخوان تجمع داد": {
+      "query": "آیزنکوت از تکمیل توافق با متحدانش برای تشکیل دولت خبر داد؛ نتانیاهو فراخوان تجمع داد",
+      "normalized": "آیزنکوت از تکمیل توافق با متحدانش برای تشکیل دولت خبر داد نتانیاهو فراخوان تجمع داد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "آیزنکوت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "آیزنکوت"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true
+    },
+    "توافق آیزنکوت بنت و لاپید برای تشکیل دولت جدید اسرائیل": {
+      "query": "توافق آیزنکوت، بنت و لاپید برای تشکیل دولت جدید اسرائیل",
+      "normalized": "توافق آیزنکوت بنت و لاپید برای تشکیل دولت جدید اسرائیل",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "آیزنکوت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "آیزنکوت"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true
+    },
+    "احمد وحیدی": {
+      "query": "احمد وحیدی",
+      "normalized": "احمد وحیدی",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "احمد وحیدی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+      "trendKeywords": [
+        "احمد",
+        "وحیدی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true
+    },
+    "حضور رئیس قوه قضاییه در منزل والده شهیدان حسن و محمدحسین باقری": {
+      "query": "حضور رئیس قوه قضاییه در منزل والده‌ شهیدان حسن و محمدحسین باقری",
+      "normalized": "حضور رئیس قوه قضاییه در منزل والده شهیدان حسن و محمدحسین باقری",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "احمد وحیدی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+      "trendKeywords": [
+        "احمد",
+        "وحیدی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true
+    },
+    "سرلشکر وحیدی مادران شهدا ستون صبر ملت هستند": {
+      "query": "سرلشکر وحیدی: مادران شهدا ستون صبر ملت هستند",
+      "normalized": "سرلشکر وحیدی مادران شهدا ستون صبر ملت هستند",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "احمد وحیدی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+      "trendKeywords": [
+        "احمد",
+        "وحیدی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true
+    },
+    "زیکش": {
+      "query": "زیکش",
+      "normalized": "زیکش",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "زیکش",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+      "trendKeywords": [
+        "زیکش"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true
+    },
+    "زیکش همچنان در ریزش": {
+      "query": "زیکش همچنان در ریزش",
+      "normalized": "زیکش همچنان در ریزش",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "زیکش",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+      "trendKeywords": [
+        "زیکش"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true
+    },
+    "گزارش ها از ۶۰ کشته و ۱۵۰ زخمی در حمله حوثی ها به مقر نیروهای یمنی در عربستان": {
+      "query": "گزارش‌ها از «۶۰ کشته و ۱۵۰ زخمی» در حمله حوثی‌ها به مقر نیروهای یمنی در عربستان",
+      "normalized": "گزارش ها از ۶۰ کشته و ۱۵۰ زخمی در حمله حوثی ها به مقر نیروهای یمنی در عربستان",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "نیروهای مسلح",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "نیروهای",
+        "مسلح"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
+      "activeInLatestFeed": true
+    },
+    "هفت شرط یمن برای پایان جنگ با عربستان در سالروز اخراج انگلیس از عدن": {
+      "query": "هفت شرط یمن برای پایان جنگ با عربستان در سالروز اخراج انگلیس از عدن",
+      "normalized": "هفت شرط یمن برای پایان جنگ با عربستان در سالروز اخراج انگلیس از عدن",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T15:14:02.507Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "نیروهای مسلح",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "نیروهای",
+        "مسلح"
+      ],
+      "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
       "activeInLatestFeed": true
     }
   },
@@ -36461,44 +36830,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-22T09:30:20.905Z",
       "lastMetricsFetchedAt": "2026-11-22T09:30:11.041Z"
-    },
-    "FvFcujf": {
-      "video_code": "FvFcujf",
-      "title": "خبر فوری,حمله ایران به اسرائیل قطعی شد",
-      "sender_name": "فالو کردم فالو کن واگرنه انفالویی",
-      "category_id": 1,
-      "duration": 5,
-      "visit_count": 12087,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "خبر فوری",
-          "trendTitle": "خبر فوری",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 2 Nov 2026 13:40:00 -0800",
-          "trendKeywords": [
-            "خبر",
-            "فوری"
-          ],
-          "page": 5
-        },
-        {
-          "query": "اسرائیل",
-          "trendTitle": "اسرائیل",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 3 Nov 2026 16:20:00 -0800",
-          "trendKeywords": [
-            "اسرائیل"
-          ],
-          "page": 15
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.884Z"
     },
     "RZ2A2z4": {
       "video_code": "RZ2A2z4",
@@ -75415,34 +75746,6 @@
       "lastTrendMatchedAt": "2026-11-17T19:25:53.226Z",
       "lastMetricsFetchedAt": "2026-11-17T19:25:32.653Z"
     },
-    "2c43JoD": {
-      "video_code": "2c43JoD",
-      "title": "Ep235)سریال برگریزان – قسمت 235– دوبله فارسی",
-      "sender_name": "Farsi 1",
-      "category_id": 3,
-      "duration": 2367,
-      "visit_count": 32889,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سوخو-۳۵",
-          "trendTitle": "سوخو-۳۵",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 3 Nov 2026 18:20:00 -0800",
-          "trendKeywords": [
-            "سوخو",
-            "۳۵"
-          ],
-          "page": 23
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.907Z"
-    },
     "uPtk35U": {
       "video_code": "uPtk35U",
       "title": "۳۵ دقیقه ورزش ایروبیک برای چربیسوزی",
@@ -110805,36 +111108,6 @@
             "قطار"
           ],
           "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T05:50:36.156Z"
-    },
-    "K7VEbNj": {
-      "video_code": "K7VEbNj",
-      "title": "ببینید | سریع‌ترین قطار دنیا در ژاپن؛ با ۱۳۰۰کیلومتر سرعت در ساعت",
-      "sender_name": "فیلو پلاس✅",
-      "category_id": 2,
-      "duration": 7,
-      "visit_count": 32857,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T05:50:08.139Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "خرید بلیط قطار",
-          "trendTitle": "خرید بلیط قطار",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 17 Nov 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "خرید",
-            "بلیط",
-            "قطار"
-          ],
-          "page": 8
         }
       ],
       "lastTrendMatchedAt": "2026-11-18T05:50:36.156Z"
@@ -170632,36 +170905,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-24T10:25:47.659Z"
     },
-    "iNqIXci": {
-      "video_code": "iNqIXci",
-      "title": "تصاویری جان گداز از لحظات اولیه شهادت ۴ تن از شهدای حمله تروریستی جاده خاش",
-      "sender_name": "همراه پلاس",
-      "category_id": 1,
-      "duration": 40,
-      "visit_count": 32854,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T10:24:43.379Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "عرضه اولیه به آب رسید",
-          "trendTitle": "عرضه اولیه سهام",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 24 Nov 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "عرضه",
-            "اولیه",
-            "سهام"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-24T10:25:47.659Z"
-    },
     "sj6btd4": {
       "video_code": "sj6btd4",
       "title": "پاس گل سردار آزمون و تعجب کردن گزارشگر",
@@ -190065,8 +190308,121 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-01T14:14:56.493Z"
+    },
+    "qqy4Fhz": {
+      "video_code": "qqy4Fhz",
+      "title": "درگیری سارقان مسلح طلافروشی و ورود نیروهای نوپو",
+      "sender_name": "شاهین",
+      "category_id": 1,
+      "duration": 69,
+      "visit_count": 243796,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-01T15:14:28.528Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "نیروهای مسلح",
+          "trendTitle": "نیروهای مسلح",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "نیروهای",
+            "مسلح"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-01T15:14:50.970Z"
+    },
+    "gHItJuB": {
+      "video_code": "gHItJuB",
+      "title": "صلی علی سه ترکه...چشمای ترامپ بترکه 😅🙏❤️🙏",
+      "sender_name": "بی همتا(لطفا فالو کنید  فالو میکنم)",
+      "category_id": 1,
+      "duration": 22,
+      "visit_count": 60426,
+      "create_date": "1 سال پیش",
+      "styled_create_date": "1 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-01T15:14:36.556Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "ترامپ",
+          "trendTitle": "ترامپ",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "ترامپ"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-01T15:14:50.978Z"
+    },
+    "6TNnuqk": {
+      "video_code": "6TNnuqk",
+      "title": "صل علی سه ترکه ،چشما ترامپ بترکه",
+      "sender_name": "yasin",
+      "category_id": 1,
+      "duration": 22,
+      "visit_count": 38162,
+      "create_date": "1 سال پیش",
+      "styled_create_date": "1 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-01T15:14:37.424Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "ترامپ",
+          "trendTitle": "ترامپ",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "ترامپ"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-01T15:14:50.978Z"
+    },
+    "G2rYQ2b": {
+      "video_code": "G2rYQ2b",
+      "title": "کلیپ استوری انگیزشی گربه نگهبان کار سریال فیلم کارتون بازی فوتبال هوش مصنوعی ترامپ نتانیاهو",
+      "sender_name": "بازدید لایک کامنت دنبال",
+      "category_id": 21,
+      "duration": 71,
+      "visit_count": 48997,
+      "create_date": "1 سال پیش",
+      "styled_create_date": "1 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-01T15:14:37.424Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "ترامپ",
+          "trendTitle": "ترامپ",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "ترامپ"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-01T15:14:50.978Z"
     }
   },
-  "totalPagesFetched": 19701,
-  "totalVideosSeen": 344071
+  "totalPagesFetched": 19782,
+  "totalVideosSeen": 344954
 }
