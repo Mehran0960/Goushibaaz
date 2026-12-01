@@ -1024,7 +1024,7 @@ const shortMetadata = createRepostMetadata({
 }, 'AbC1234');
 assert.equal(shortMetadata.title.startsWith('طرز تهیه خورشت بامیه با مرغ'), true,
   'a clean subject-bearing Persian source title must be retained instead of rewritten');
-assert.match(shortMetadata.title, /\\p{Extended_Pictographic}\\s*$/u,
+assert.match(shortMetadata.title, /\p{Extended_Pictographic}\s*$/u,
   'a relevant emoji should be appended when the source title has none');
 assert.match(shortMetadata.description, /این ویدئو دربارهٔ/);
 assert.match(shortMetadata.description, /واکنش کوتاه خانواده/);
@@ -1919,5 +1919,5 @@ assert.equal(
   'the natural source title and its own terminal emoji should be preserved exactly'
 );
 const generatedEmojiTitle = createSourceFirstRepostTitle('بازی گربه با توپ', '', 'CatVideo01');
-assert.match(generatedEmojiTitle, /\\p{Extended_Pictographic}\\s*$/u,
+assert.match(generatedEmojiTitle, /\p{Extended_Pictographic}\s*$/u,
   'a source title without an emoji should receive one topic-relevant terminal emoji');
