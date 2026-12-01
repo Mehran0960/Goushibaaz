@@ -28,7 +28,7 @@ assert.match(persianFiloTitle('Cat Jumpscare', ''), /^Cat Jumpscare\s+[🐱🐾�
 assert.match(persianFiloTitle('Cat Playing with a Ball', ''), /^Cat Playing with a Ball\s+[🐱🐾😺]$/u);
 assert.match(persianFiloTitle('Squirrel eating a nut', ''), /^Squirrel eating a nut\s+[🐾🦜🐿️]$/u);
 assert.match(persianFiloTitle('Unexpected football trick shot', ''), /^شوت مهارتی در فوتبال\s+[⚽🏆🥅]$/u);
-assert.match(persianFiloTitle('Basketball trick shot', ''), /^شوت مهارتی بسکتبال\s+[🏀🏆⛹️]$/u);
+assert.match(persianFiloTitle('Basketball trick shot', ''), /^شوت مهارتی بسکتبال\s+(?:🏀|🏆|⛹️)$/u);
 assert.match(persianFiloTitle('Trick shot', ''), /^شوت مهارتی ورزشی\s+[🏅💪🏆]$/u);
 assert.match(persianFiloTitle('Bird Drinking Water from Bottle Cap', ''), /^Bird Drinking Water from Bottle Cap\s+[🐦🦜🕊️]$/u);
 assert.match(persianFiloTitle('Wood restoration before and after', 'A damaged chair is transformed'), /^Wood restoration before and after\s+[🪵🛠️✨]$/u);
