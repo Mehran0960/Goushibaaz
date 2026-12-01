@@ -320,7 +320,7 @@ const metadataRejectedLedger = {posts:[{
   reason:'توضیح بسیار کوتاه است!',
   responseDiagnostics:{uiErrors:['توضیح بسیار کوتاه است!']}
 }]};
-assert.equal(cleanRepostCaptionTitle('🎈🎈 یک اتفاق جالب!!! در بازی فوتبال 😂'), 'یک اتفاق جالب! در بازی فوتبال');
+assert.equal(cleanRepostCaptionTitle('🎈🎈 یک اتفاق جالب!!! در بازی فوتبال 😂'), 'یک اتفاق جالب! در بازی فوتبال 😂');
 assert.equal(editorialTitleQualityReason('و نظر خود را بنویسید'), 'title_engagement_bait_without_subject');
 const cleanedDescription = cleanRepostDescription(
   'این ویدئو درباره فوتبال است. لطفاً لایک کنید و نظر خود را بنویسید. این ویدئو درباره فوتبال است.',
@@ -725,6 +725,22 @@ assert.equal(editorialTitleQualityReason('روش پخت خورشت بامیه ب
 assert.equal(compactHookTitle('روش پخت خورشت بامیه با مرغ'), 'پخت خورشت بامیه با مرغ');
 assert.equal(compactHookTitle('روش یزدی ها برای پاک کردن انار'), 'پاک‌کردن انار به سبک یزدی‌ها');
 assert.equal(compactHookTitle('سنجاب در حال خوردن آجیل'), 'سنجاب آجیل می‌خورد');
+assert.equal(compactHookTitle('پیانو نوازی برای روز مادر ❤️'), 'پیانو نوازی برای روز مادر ❤️',
+  'the Filo title cleaner must preserve a source-provided expressive emoji');
+assert.equal(createDistinctRepostTitle('پیانو نوازی برای روز مادر ❤️'), 'پیانو نوازی برای روز مادر ❤️',
+  'a concise, subject-and-occasion title should keep its natural source wording');
+assert.equal(createDistinctRepostTitle('ورزش نکنی سنگین تری 😂'), 'ورزش نکنی سنگین تری 😂',
+  'a source-grounded conversational joke should not be formalized into generic clickbait');
+assert.equal(
+  createDistinctRepostTitle(
+    'ورزش نکنی سنگین تری 😂',
+    'در این ویدئو دربارهٔ اهمیت ورزش و تحرک روزانه صحبت می‌شود.'
+  ),
+  'ورزش نکنی سنگین تری 😂',
+  'a clean source headline should outrank an alternate description-based hook'
+);
+assert.equal(createDistinctRepostTitle('انیمیشن باب اسفنجی'), 'انیمیشن باب اسفنجی',
+  'a clear subject label is preferable to an unnecessary rewritten hook');
 assert.equal(compactHookTitle('آب خوردن پرنده از در بطری'), 'پرنده از در بطری آب می‌خورد');
 assert.equal(compactHookTitle('این اتفاق بسیار جذاب برای یک سنجاب افتاد'), 'این اتفاق برای یک سنجاب افتاد',
   'generic praise should be removed even when the source title is not longer than the title target');
@@ -920,7 +936,7 @@ cacheCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   'title_without_safe_editorial_rewrite',Date.parse('2026-11-04T12:00:00.000Z'));
 assert.ok(getCachedCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   Date.parse('2026-11-04T13:00:00.000Z')));
-assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 12);
+assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 13);
 assert.equal(isTitleRewriteRejectionReason('title_without_safe_editorial_rewrite'), true);
 assert.equal(isTitleRewriteRejectionReason('title_promotional_or_call_to_action'), true);
 assert.equal(isTitleRewriteRejectionReason('title_generic_episode_label'), true);

@@ -35,4 +35,12 @@ for (const title of [
   assert.equal(/\p{Extended_Pictographic}/u.test(title), false, 'Filo titles should not contain emoji');
 }
 
+
+assert.equal(persianFiloTitle("Piano performance for Mother's Day ❤️", ''), 'پیانو نوازی برای روز مادر ❤️',
+  'piano and occasion metadata should produce a specific, concise Persian title and keep source emoji');
+assert.equal(persianFiloTitle('SpongeBob SquarePants animation', ''), 'انیمیشن باب اسفنجی',
+  'a named animation should be titled by its subject, not a generic entertainment hook');
+assert.equal(persianFiloTitle('ورزش نکنی سنگین تری 😂', ''), 'ورزش نکنی سنگین تری 😂',
+  'a natural conversational sports title should be retained, including its source emoji');
+
 console.log('EDITORIAL_CONTENT_TESTS_PASSED');
