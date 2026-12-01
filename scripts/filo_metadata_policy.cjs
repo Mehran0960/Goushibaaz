@@ -32,11 +32,11 @@ function cleanFiloSourceTitle(value) {
   let title = normalizeSpaces(value)
     .replace(/^File:\s*/i, '')
     .replace(/^فایل:\s*/u, '')
-    .replace(/\.(?:webm|mp4|mov|m4v|mkv|avi)$/i, '')
     .replace(/https?:\/\/\S+|www\.\S+/giu, ' ')
     .replace(/#[^\s#]+/gu, ' ')
     .replace(/@[\p{L}\p{N}_.-]+/gu, ' ')
     .replace(EMOJI_PATTERN, ' ')
+    .replace(/\.(?:webm|mp4|mov|m4v|mkv|avi)(?=\s|$)/giu, ' ')
     .replace(/^[\s:—–|/-]+|[\s:—–|/-]+$/gu, '');
   title = stripPromotionalTail(title)
     .replace(/([!?؟،؛:,.…])\1+/gu, '$1')
