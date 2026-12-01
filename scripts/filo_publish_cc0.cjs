@@ -8,6 +8,7 @@ const { probeMedia, validateSourceOrientation, convertToPortrait } = require('./
 const { looksRelevant, persianFiloTitle } = require('./editorial_content.cjs');
 const { appendFiloEndCard } = require('./filo_endcard.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
+const { buildFiloTitle, cleanFiloSourceDescription, appendFiloCallToAction } = require('./filo_metadata_policy.cjs');
 const { discoverPexelsCandidates, PEXELS_LICENSE_URL } = require('./pexels_source.cjs');
 const { buildInternetArchiveSearchQuery } = require('./archive_search.cjs');
 const {
@@ -251,31 +252,47 @@ function persianTopicLabel(candidate) {
 }
 
 function descriptionForCandidate(candidate) {
+  // Pexels exposes tags rather than a creator-written video title/description;
+  // keep its existing evidence-based Persian title. Other sources use the
+  // reference file title first, with the existing factual title as fallback.
+  const sourceTitle = candidate.sourceType === 'pexels'
+    ? (candidate.title || candidate.fileTitle)
+    : (candidate.sourceTitle || candidate.fileTitle || candidate.title);
+  candidate.title = buildFiloTitle(
+    sourceTitle,
+    candidate.description || '',
+    candidate.title || '',
+    candidate.sourcePage || candidate.puzzleId || sourceTitle,
+    80
+  ) || candidate.title;
+  const sourceDescription = cleanFiloSourceDescription(candidate.description || '');
+  const publishDescription = parts => appendFiloCallToAction(
+    parts.filter(Boolean).join('\n'),
+    candidate.title
+  );
+
   if (candidate.sourceType === 'pexels') {
-    return [
-      candidate.title + '؛ کلیپی کوتاه درباره ' + persianTopicLabel(candidate) + '.',
-      'برای دیدن ویدئوهای بیشتر، گوشی‌باز را در فیلو دنبال کنید.',
-      '',
-      'این ویدئو با عنوان‌گذاری فارسی اختصاصی، تدوین عمودی و کارت پایانی گوشی‌باز آماده شده است.',
+    return publishDescription([
+      sourceDescription,
+      candidate.title + '؛ ویدئویی کوتاه با تدوین عمودی و کارت پایانی گوشی‌باز.',
       'منبع ویدئو: Pexels',
       'تصویربردار: ' + (candidate.author || 'Pexels contributor'),
       'پروفایل تصویربردار: ' + (candidate.authorUrl || 'https://www.pexels.com'),
       'صفحه ویدئو: ' + candidate.sourcePage,
       'Pexels: https://www.pexels.com',
       'مجوز: Pexels License — ' + PEXELS_LICENSE_URL
-    ].join('\n');
+    ]);
   }
+
   if (candidate.contentOrigin === 'original_goushibaaz') {
     const optionLine = candidate.options.map((value, i) => ['۱', '۲', '۳'][i] + ') ' + value).join(' | ');
-    return [
+    return publishDescription([
       candidate.title + '؛ یک معمای هوش و چالش فکری کوتاه درباره ' + candidate.topic + '.',
       'قبل از دیدن پاسخ، سؤال را حل کن و جواب خودت را در دیدگاه‌ها بنویس.',
       'گزینه‌ها: ' + optionLine,
       '',
-      'تولید اختصاصی گوشی‌باز؛ متن، روایت فارسی و تصویرسازی این ویدئو برای این کانال ساخته شده است.',
-      '',
-      'برای دیدن چالش‌های بعدی، گوشی‌باز را در فیلو دنبال کن.'
-    ].join('\n');
+      'تولید اختصاصی گوشی‌باز؛ متن، روایت فارسی و تصویرسازی این ویدئو برای این کانال ساخته شده است.'
+    ]);
   }
 
   const licenseType = candidate.licenseType || commercialLicenseProfile(candidate.licenseName, candidate.licenseUrl)?.type || 'CC0 1.0';
@@ -287,10 +304,9 @@ function descriptionForCandidate(candidate) {
   const title = candidate.title || persianFiloTitle(candidate.fileTitle, candidate.description);
   const topic = persianTopicLabel(candidate);
   const changeNote = 'تغییرات انجام‌شده: قاب‌بندی عمودی ۹:۱۶ بدون برش تصویر اصلی، حفظ صدای موجود و افزودن کارت پایانی معرفی گوشی‌باز در فیلو.';
-  return [
+  return publishDescription([
+    sourceDescription,
     title + '؛ یک کلیپ کوتاه درباره ' + topic + '.',
-    'برای دیدن ویدئوهای بیشتر از این مجموعه، گوشی‌باز را در فیلو دنبال کنید.',
-    '',
     'منبع: ' + candidate.fileTitle.replace(/^File:/i, ''),
     'پدیدآورنده: ' + (candidate.author || 'طبق اطلاعات صفحهٔ منبع'),
     'مجوز: ' + licenseType,
@@ -298,9 +314,8 @@ function descriptionForCandidate(candidate) {
     ...(licenseType === 'CC BY-SA 4.0' ? ['مجوز نسخه تدوین‌شده: CC BY-SA 4.0 (با همان شرایط اشتراک‌گذاری).'] : []),
     candidate.sourcePage,
     licenseUrl
-  ].join('\n');
+  ]);
 }
-
 function publicationCadenceDecision(state, now = new Date()) {
   let nativeState = { posts: [] };
   try {
