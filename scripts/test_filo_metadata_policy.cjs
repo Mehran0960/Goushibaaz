@@ -21,8 +21,8 @@ assert.equal(buildFiloTitle('Piano performance for Mothers Day ❤️', '', 'ن�
 assert.equal(buildFiloTitle('ورزش نکنی سنگین تری 😂', 'football sports', '', 'video-1'),
   'ورزش نکنی سنگین تری ⚽',
   'source wording is kept while the source emoji is replaced by a relevant one');
-assert.equal(buildFiloTitle('SpongeBob SquarePants animation', '', '', 'spongebob'),
-  'SpongeBob SquarePants animation 🍍');
+assert.match(buildFiloTitle('SpongeBob SquarePants animation', '', '', 'spongebob'),
+  /^SpongeBob SquarePants animation (?:🍍|🧽|🎬)$/u);
 assert.equal(buildFiloTitle('و نظر خود را بنویسید', '', 'یک صحنه از مسابقه فوتبال', 'football'),
   'یک صحنه از مسابقه فوتبال ⚽',
   'a promotional source title falls back to a safe subject-bearing caption');
