@@ -1,106 +1,70 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-01T06:04:47.569Z",
-  "trendsFetchedAt": "2026-12-01T06:04:00.628Z",
+  "updatedAt": "2026-12-01T10:00:07.436Z",
+  "trendsFetchedAt": "2026-12-01T09:59:10.629Z",
   "trends": [
     {
-      "title": "پنجشنبه",
+      "title": "خبر فوری حج تمتع 1406",
       "keywords": [
-        "پنجشنبه"
+        "خبر",
+        "فوری",
+        "حج",
+        "تمتع",
+        "1406"
       ],
-      "traffic": 5000,
-      "publishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
-      "ageHours": 1.1
+      "traffic": 2000,
+      "publishedAt": "Mon, 30 Nov 2026 23:20:00 -0800",
+      "ageHours": 2.7
     },
     {
-      "title": "آنتونیو گوترش",
+      "title": "جعفر سلمانی",
       "keywords": [
-        "آنتونیو",
-        "گوترش"
+        "جعفر",
+        "سلمانی"
       ],
       "traffic": 500,
-      "publishedAt": "Mon, 30 Nov 2026 21:40:00 -0800",
-      "ageHours": 0.4
+      "publishedAt": "Tue, 1 Dec 2026 00:40:00 -0800",
+      "ageHours": 1.3
     },
     {
-      "title": "پالایشگاه نفت",
+      "title": "فورتنایت",
       "keywords": [
-        "پالایشگاه",
-        "نفت"
+        "فورتنایت"
       ],
-      "traffic": 500,
-      "publishedAt": "Mon, 30 Nov 2026 20:20:00 -0800",
+      "traffic": 200,
+      "publishedAt": "Tue, 1 Dec 2026 00:30:00 -0800",
+      "ageHours": 1.5
+    },
+    {
+      "title": "محمد ربیعی",
+      "keywords": [
+        "محمد",
+        "ربیعی"
+      ],
+      "traffic": 200,
+      "publishedAt": "Tue, 1 Dec 2026 00:20:00 -0800",
       "ageHours": 1.7
     },
     {
-      "title": "توافق ایران و آمریکا",
+      "title": "فران تورس",
       "keywords": [
-        "توافق",
-        "ایران",
-        "آمریکا"
+        "فران",
+        "تورس"
       ],
       "traffic": 200,
-      "publishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
-      "ageHours": 1.1
+      "publishedAt": "Tue, 1 Dec 2026 00:00:00 -0800",
+      "ageHours": 2
     },
     {
-      "title": "گفتوگو",
+      "title": "ترابزون اسپور",
       "keywords": [
-        "گفتوگو"
+        "ترابزون",
+        "اسپور"
       ],
       "traffic": 200,
-      "publishedAt": "Mon, 30 Nov 2026 20:40:00 -0800",
-      "ageHours": 1.4
-    },
-    {
-      "title": "حکیم جفریز",
-      "keywords": [
-        "حکیم",
-        "جفریز"
-      ],
-      "traffic": 200,
-      "publishedAt": "Mon, 30 Nov 2026 20:00:00 -0800",
-      "ageHours": 2.1
-    },
-    {
-      "title": "سم هیوین",
-      "keywords": [
-        "سم",
-        "هیوین"
-      ],
-      "traffic": 200,
-      "publishedAt": "Mon, 30 Nov 2026 19:50:00 -0800",
-      "ageHours": 2.2
-    },
-    {
-      "title": "محمدحسین میثاقی",
-      "keywords": [
-        "محمدحسین",
-        "میثاقی"
-      ],
-      "traffic": 100,
-      "publishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "هری کین",
-      "keywords": [
-        "هری",
-        "کین"
-      ],
-      "traffic": 100,
-      "publishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "کلاس",
-      "keywords": [
-        "کلاس"
-      ],
-      "traffic": 100,
-      "publishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
-      "ageHours": 1.2
+      "publishedAt": "Tue, 1 Dec 2026 00:00:00 -0800",
+      "ageHours": 2
     }
   ],
   "queries": {
@@ -549,12 +513,12 @@
     "شبکه ورزش زنده": {
       "query": "شبکه ورزش زنده",
       "normalized": "شبکه ورزش زنده",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 250,
       "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T10:00:07.244Z",
       "lastError": null,
       "trendTitle": "شبکه ورزش زنده",
       "trendTraffic": 200,
@@ -565,17 +529,19 @@
         "زنده"
       ],
       "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T10:00:07.244Z"
     },
     "فرصت طلایی برای سپاهان در مسیر تمدید صدرنشینی دقیقی بالاخره طلسم شکنی می کند": {
       "query": "فرصت طلایی برای سپاهان در مسیر تمدید صدرنشینی؛ دقیقی بالاخره طلسم‌شکنی می‌کند؟",
       "normalized": "فرصت طلایی برای سپاهان در مسیر تمدید صدرنشینی دقیقی بالاخره طلسم شکنی می کند",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T10:00:07.244Z",
       "lastError": null,
       "trendTitle": "شبکه ورزش زنده",
       "trendTraffic": 200,
@@ -586,7 +552,9 @@
         "زنده"
       ],
       "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T10:00:07.244Z"
     },
     "سرمربی تیم فوتبال نساجی تیم سپاهان بازار نقل وانتقالات را تحت تأثیر قرار می دهد": {
       "query": "سرمربی تیم فوتبال نساجی: تیم سپاهان بازار نقل‌وانتقالات را تحت تأثیر قرار می‌دهد",
@@ -4041,7 +4009,7 @@
         "گفتوگو"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T05:14:56.754Z"
     },
@@ -4967,40 +4935,46 @@
     "خلاصه بازی بشیکتاش ۱ ۱ گالاتاسرای گلزنی ولاهوویچ پاس گلی برای تیم صلاح": {
       "query": "خلاصه بازی بشیکتاش ۱-۱ گالاتاسرای؛ گلزنی ولاهوویچ، پاس گلی برای تیم صلاح!",
       "normalized": "خلاصه بازی بشیکتاش ۱ ۱ گالاتاسرای گلزنی ولاهوویچ پاس گلی برای تیم صلاح",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-01T02:09:01.030Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T10:00:07.219Z",
       "lastError": null,
-      "trendTitle": "گالاتاسرای",
+      "trendTitle": "ترابزون اسپور",
       "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 30 Nov 2026 10:50:00 -0800",
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:00:00 -0800",
       "trendKeywords": [
-        "گالاتاسرای"
+        "ترابزون",
+        "اسپور"
       ],
-      "lastTrendSeenAt": "2026-12-01T02:09:01.030Z",
-      "activeInLatestFeed": false
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T10:00:07.219Z"
     },
     "فوتبال گزتپه ترابزون اسپور": {
       "query": "فوتبال گزتپه - ترابزون اسپور",
       "normalized": "فوتبال گزتپه ترابزون اسپور",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 1,
       "createdAt": "2026-12-01T02:09:01.030Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T10:00:07.220Z",
       "lastError": null,
-      "trendTitle": "گالاتاسرای",
+      "trendTitle": "ترابزون اسپور",
       "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 30 Nov 2026 10:50:00 -0800",
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:00:00 -0800",
       "trendKeywords": [
-        "گالاتاسرای"
+        "ترابزون",
+        "اسپور"
       ],
-      "lastTrendSeenAt": "2026-12-01T02:09:01.030Z",
-      "activeInLatestFeed": false
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T10:00:07.220Z"
     },
     "رقابت نزدیک جواد عزتی و رضا عطاران": {
       "query": "رقابت نزدیک جواد عزتی و رضا عطاران",
@@ -5375,7 +5349,7 @@
         "نفت"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T05:14:56.776Z"
     },
@@ -5439,7 +5413,7 @@
         "هیوین"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T06:04:47.406Z"
     },
@@ -5461,7 +5435,7 @@
         "هیوین"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T06:04:47.406Z"
     },
@@ -5483,7 +5457,7 @@
         "هیوین"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T06:04:47.406Z"
     },
@@ -5564,7 +5538,7 @@
         "گفتوگو"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T06:04:47.406Z"
     },
@@ -5585,7 +5559,7 @@
         "گفتوگو"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T06:04:47.406Z"
     },
@@ -5607,7 +5581,7 @@
         "جفریز"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T06:04:47.411Z"
     },
@@ -5629,7 +5603,7 @@
         "جفریز"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T06:04:47.411Z"
     },
@@ -5651,7 +5625,7 @@
         "جفریز"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T06:04:47.411Z"
     },
@@ -5672,7 +5646,7 @@
         "پنجشنبه"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T06:04:47.414Z"
     },
@@ -5693,7 +5667,7 @@
         "پنجشنبه"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T06:04:47.414Z"
     },
@@ -5714,7 +5688,7 @@
         "پنجشنبه"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T06:04:47.414Z"
     },
@@ -5736,7 +5710,7 @@
         "گوترش"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T06:04:47.415Z"
     },
@@ -5758,7 +5732,7 @@
         "گوترش"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "بیش از ۲۵۸۰۰۰ ویتنامی مبتلا به اچ آی وی هستند بزرگترین نگرانی چیست": {
       "query": "بیش از ۲۵۸۰۰۰ ویتنامی مبتلا به اچ‌آی‌وی هستند: بزرگترین نگرانی چیست؟",
@@ -5778,7 +5752,7 @@
         "گوترش"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "بنزین در آمریکا ارزان تر از ایران چرا مسئولان حقیقت را نمی گویند": {
       "query": "بنزین در آمریکا ارزان‌تر از ایران؛ چرا مسئولان حقیقت را نمی‌گویند؟",
@@ -5798,7 +5772,7 @@
         "نفت"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "اگر اهرم فشار تنگه هرمز نتیجه داده پس چرا قیمت بنزین آمریکا کاهش یافت": {
       "query": "اگر اهرم فشار تنگه هرمز نتیجه داده،پس چرا قیمت بنزین آمریکا کاهش یافت؟",
@@ -5818,7 +5792,7 @@
         "نفت"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "توافق ایران و آمریکا": {
       "query": "توافق ایران و آمریکا",
@@ -5839,7 +5813,7 @@
         "آمریکا"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "توافق ایران آمریکا": {
       "query": "توافق ایران آمریکا",
@@ -5860,7 +5834,7 @@
         "آمریکا"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "سه مسیر پیش روی جنگ ایران و آمریکا بن بست فرسایشی توافق محدود یا تشدید دوباره": {
       "query": "سه مسیر پیش روی جنگ ایران و آمریکا؛ بن‌بست فرسایشی، توافق محدود یا تشدید دوباره؟",
@@ -5881,7 +5855,7 @@
         "آمریکا"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "محمدحسین میثاقی": {
       "query": "محمدحسین میثاقی",
@@ -5901,7 +5875,7 @@
         "میثاقی"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "میثاقی استقلال از پتروشیمی خلیج فارس وامی ۴ میلیون دلاری با سود ۸ درصد گرفته": {
       "query": "میثاقی: استقلال از پتروشیمی خلیج‌فارس وامی ۴ میلیون دلاری با سود ۸ درصد گرفته",
@@ -5921,7 +5895,7 @@
         "میثاقی"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "ویدیو افشاگری میثاقی از وام میلیون دلاری هلدینگ به استقلال با سود اندک الهلال و بارسلونا هم این ها را ندارند": {
       "query": "ویدیو| افشاگری میثاقی از وام میلیون دلاری هلدینگ به استقلال با سود اندک: الهلال و بارسلونا هم این‌ها را ندارند!",
@@ -5941,7 +5915,7 @@
         "میثاقی"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "هری کین": {
       "query": "هری کین",
@@ -5961,7 +5935,7 @@
         "کین"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "خبری از طارمی نیست مهاجم الجزایری مارسی در فهرست خرید زمستانی بایرن مونیخ": {
       "query": "خبری از طارمی نیست، مهاجم الجزایری مارسی در فهرست خرید زمستانی بایرن‌مونیخ",
@@ -5981,7 +5955,7 @@
         "کین"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "گزینه غیرمنتظره بایرن مونیخ برای جانشینی هری کین": {
       "query": "گزینه غیرمنتظره بایرن‌مونیخ برای جانشینی هری کین",
@@ -6001,7 +5975,7 @@
         "کین"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "کلاس": {
       "query": "کلاس",
@@ -6020,7 +5994,7 @@
         "کلاس"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "اعلام شرایط تعطیلی 5 روزه آنفلوآنزا در مدارس همه گیری در تهران نداریم": {
       "query": "اعلام شرایط تعطیلی 5 روزه آنفلوآنزا در مدارس؛ همه‌گیری در تهران نداریم",
@@ -6039,7 +6013,7 @@
         "کلاس"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "شیوع گسترده آنفلوانزا در سایه بحران دارو و معیشت مردم توان پرداخت هزینه درمان را ندارند": {
       "query": "شیوع گسترده آنفلوانزا در سایه بحران دارو و معیشت؛ مردم توان پرداخت هزینه درمان را ندارند",
@@ -6058,6 +6032,352 @@
         "کلاس"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
+      "activeInLatestFeed": false
+    },
+    "خبر فوری حج تمتع 1406": {
+      "query": "خبر فوری حج تمتع 1406",
+      "normalized": "خبر فوری حج تمتع 1406",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 1,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": "2026-12-01T10:00:07.220Z",
+      "lastError": null,
+      "trendTitle": "خبر فوری حج تمتع 1406",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Mon, 30 Nov 2026 23:20:00 -0800",
+      "trendKeywords": [
+        "خبر",
+        "فوری",
+        "حج",
+        "تمتع",
+        "1406"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T10:00:07.220Z"
+    },
+    "سازمان حج و زیارت آماده آغاز ثبت نام حج تمتع 1406 شد": {
+      "query": "سازمان حج و زیارت آماده آغاز ثبت‌نام حج تمتع 1406 شد",
+      "normalized": "سازمان حج و زیارت آماده آغاز ثبت نام حج تمتع 1406 شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": "2026-12-01T10:00:07.220Z",
+      "lastError": null,
+      "trendTitle": "خبر فوری حج تمتع 1406",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Mon, 30 Nov 2026 23:20:00 -0800",
+      "trendKeywords": [
+        "خبر",
+        "فوری",
+        "حج",
+        "تمتع",
+        "1406"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T10:00:07.220Z"
+    },
+    "صرفه جویی در هزینه ها با حفظ کیفیت اولویت مجموعه حج و زیارت است": {
+      "query": "صرفه جویی در هزینه‌ها با حفظ کیفیت اولویت مجموعه حج و زیارت است",
+      "normalized": "صرفه جویی در هزینه ها با حفظ کیفیت اولویت مجموعه حج و زیارت است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": "2026-12-01T10:00:07.220Z",
+      "lastError": null,
+      "trendTitle": "خبر فوری حج تمتع 1406",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Mon, 30 Nov 2026 23:20:00 -0800",
+      "trendKeywords": [
+        "خبر",
+        "فوری",
+        "حج",
+        "تمتع",
+        "1406"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T10:00:07.220Z"
+    },
+    "جعفر سلمانی": {
+      "query": "جعفر سلمانی",
+      "normalized": "جعفر سلمانی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 246,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": "2026-12-01T10:00:07.229Z",
+      "lastError": null,
+      "trendTitle": "جعفر سلمانی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:40:00 -0800",
+      "trendKeywords": [
+        "جعفر",
+        "سلمانی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T10:00:07.229Z"
+    },
+    "پس از منصوریان و یزدانی جعفر سلمانی هم از الطلبه جدا شد": {
+      "query": "پس از منصوریان و یزدانی؛ جعفر سلمانی هم از الطلبه جدا شد!",
+      "normalized": "پس از منصوریان و یزدانی جعفر سلمانی هم از الطلبه جدا شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": "2026-12-01T10:00:07.229Z",
+      "lastError": null,
+      "trendTitle": "جعفر سلمانی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:40:00 -0800",
+      "trendKeywords": [
+        "جعفر",
+        "سلمانی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T10:00:07.229Z"
+    },
+    "جعفر سلمانی در آستانه بازگشت به لیگ برتر بحران در باشگاه عراقی ادامه دارد": {
+      "query": "جعفر سلمانی در آستانه بازگشت به لیگ برتر/ بحران در باشگاه عراقی ادامه دارد",
+      "normalized": "جعفر سلمانی در آستانه بازگشت به لیگ برتر بحران در باشگاه عراقی ادامه دارد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": "2026-12-01T10:00:07.229Z",
+      "lastError": null,
+      "trendTitle": "جعفر سلمانی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:40:00 -0800",
+      "trendKeywords": [
+        "جعفر",
+        "سلمانی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T10:00:07.229Z"
+    },
+    "فورتنایت": {
+      "query": "فورتنایت",
+      "normalized": "فورتنایت",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 266,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": "2026-12-01T10:00:07.236Z",
+      "lastError": null,
+      "trendTitle": "فورتنایت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:30:00 -0800",
+      "trendKeywords": [
+        "فورتنایت"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T10:00:07.236Z"
+    },
+    "بازی fortnite infinite رسما معرفی شد تغییرات گسترده در راه است": {
+      "query": "بازی Fortnite Infinite رسما معرفی شد؛ تغییرات گسترده در راه است",
+      "normalized": "بازی fortnite infinite رسما معرفی شد تغییرات گسترده در راه است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": "2026-12-01T10:00:07.236Z",
+      "lastError": null,
+      "trendTitle": "فورتنایت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:30:00 -0800",
+      "trendKeywords": [
+        "فورتنایت"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T10:00:07.236Z"
+    },
+    "وداع با فورتنایت همیشگی تغییری تاریخی در راه است": {
+      "query": "وداع با فورتنایت همیشگی؛ تغییری تاریخی در راه است",
+      "normalized": "وداع با فورتنایت همیشگی تغییری تاریخی در راه است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": "2026-12-01T10:00:07.236Z",
+      "lastError": null,
+      "trendTitle": "فورتنایت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:30:00 -0800",
+      "trendKeywords": [
+        "فورتنایت"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T10:00:07.236Z"
+    },
+    "محمد ربیعی": {
+      "query": "محمد ربیعی",
+      "normalized": "محمد ربیعی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 249,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": "2026-12-01T10:00:07.240Z",
+      "lastError": null,
+      "trendTitle": "محمد ربیعی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:20:00 -0800",
+      "trendKeywords": [
+        "محمد",
+        "ربیعی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T10:00:07.240Z"
+    },
+    "کلیدی ترین مهره ربیعی در دو برد پیاپی انتقام از تبریزی ها و حالا استقلال": {
+      "query": "کلیدی‌ترین مهره ربیعی در دو برد پیاپی؛ انتقام از تبریزی‌ها و حالا استقلال!",
+      "normalized": "کلیدی ترین مهره ربیعی در دو برد پیاپی انتقام از تبریزی ها و حالا استقلال",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "محمد ربیعی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:20:00 -0800",
+      "trendKeywords": [
+        "محمد",
+        "ربیعی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true
+    },
+    "زخم بزرگ ربیعی روی تن استقلال ۰ ۳ هنوز از یاد آبی ها نرفته است": {
+      "query": "زخم بزرگ ربیعی روی تن استقلال/ ۰-۳ هنوز از یاد آبی‌ها نرفته است!",
+      "normalized": "زخم بزرگ ربیعی روی تن استقلال ۰ ۳ هنوز از یاد آبی ها نرفته است",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "محمد ربیعی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:20:00 -0800",
+      "trendKeywords": [
+        "محمد",
+        "ربیعی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true
+    },
+    "فران تورس": {
+      "query": "فران تورس",
+      "normalized": "فران تورس",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "فران تورس",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:00:00 -0800",
+      "trendKeywords": [
+        "فران",
+        "تورس"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true
+    },
+    "مهاجمی که فرصت ها را هدر می دهد نگرانی ها درباره فران تورس": {
+      "query": "مهاجمی که فرصت‌ها را هدر می‌دهد؛ نگرانی‌ها درباره فران تورس",
+      "normalized": "مهاجمی که فرصت ها را هدر می دهد نگرانی ها درباره فران تورس",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "فران تورس",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:00:00 -0800",
+      "trendKeywords": [
+        "فران",
+        "تورس"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true
+    },
+    "فرران تورس در پاریس به بن بست رسید وعده بازگشت به لالیگا پس از قهرمانی اروپا": {
+      "query": "فرران تورس در پاریس به بن‌بست رسید؛ وعده بازگشت به لالیگا پس از قهرمانی اروپا",
+      "normalized": "فرران تورس در پاریس به بن بست رسید وعده بازگشت به لالیگا پس از قهرمانی اروپا",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "فران تورس",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:00:00 -0800",
+      "trendKeywords": [
+        "فران",
+        "تورس"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
+      "activeInLatestFeed": true
+    },
+    "ترابزون اسپور": {
+      "query": "ترابزون اسپور",
+      "normalized": "ترابزون اسپور",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T09:59:10.982Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "ترابزون اسپور",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 00:00:00 -0800",
+      "trendKeywords": [
+        "ترابزون",
+        "اسپور"
+      ],
+      "lastTrendSeenAt": "2026-12-01T09:59:10.982Z",
       "activeInLatestFeed": true
     }
   },
@@ -14199,34 +14519,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-29T09:50:07.057Z",
       "lastMetricsFetchedAt": "2026-11-29T09:49:30.868Z"
-    },
-    "CWqrxqz": {
-      "video_code": "CWqrxqz",
-      "title": "کلیپ جذاب و دیدنی از دی حسن",
-      "sender_name": "سلیمه",
-      "category_id": 22,
-      "duration": 90,
-      "visit_count": 32717,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "حسن حبیبی",
-          "trendTitle": "حسن حبیبی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 2 Nov 2026 12:50:00 -0800",
-          "trendKeywords": [
-            "حسن",
-            "حبیبی"
-          ],
-          "page": 18
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T21:30:01.339Z"
     },
     "JGcRzxz": {
       "video_code": "JGcRzxz",
@@ -80978,10 +81270,10 @@
       "sender_name": "ساسان(فالو =فالو)",
       "category_id": 9,
       "duration": 254,
-      "visit_count": 487666,
+      "visit_count": 487675,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-19T19:25:24.954Z",
+      "lastMetricsFetchedAt": "2026-12-01T10:00:03.849Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -81019,9 +81311,20 @@
             "تاجرنیا"
           ],
           "page": 26
+        },
+        {
+          "query": "محمد ربیعی",
+          "trendTitle": "محمد ربیعی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 1 Dec 2026 00:20:00 -0800",
+          "trendKeywords": [
+            "محمد",
+            "ربیعی"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-19T19:26:18.625Z"
+      "lastTrendMatchedAt": "2026-12-01T10:00:07.240Z"
     },
     "XsdPaKR": {
       "video_code": "XsdPaKR",
@@ -81029,10 +81332,10 @@
       "sender_name": "bahram sh",
       "category_id": 9,
       "duration": 138,
-      "visit_count": 519975,
+      "visit_count": 519982,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T20:29:19.655Z",
+      "lastMetricsFetchedAt": "2026-12-01T10:00:03.849Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -81070,9 +81373,20 @@
             "قیطاسی"
           ],
           "page": 15
+        },
+        {
+          "query": "محمد ربیعی",
+          "trendTitle": "محمد ربیعی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 1 Dec 2026 00:20:00 -0800",
+          "trendKeywords": [
+            "محمد",
+            "ربیعی"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T20:29:39.301Z"
+      "lastTrendMatchedAt": "2026-12-01T10:00:07.240Z"
     },
     "vK1QLZW": {
       "video_code": "vK1QLZW",
@@ -101439,10 +101753,10 @@
       "sender_name": "زینو",
       "category_id": 9,
       "duration": 180,
-      "visit_count": 57904,
+      "visit_count": 57909,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T20:00:58.622Z",
+      "lastMetricsFetchedAt": "2026-12-01T09:59:37.840Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -101460,7 +101774,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-17T20:01:23.956Z"
+      "lastTrendMatchedAt": "2026-12-01T10:00:07.221Z"
     },
     "fZQxvEg": {
       "video_code": "fZQxvEg",
@@ -143148,10 +143462,10 @@
       "sender_name": "بانک اصناف و راهنمای گردشگری تهران",
       "category_id": 3,
       "duration": 999,
-      "visit_count": 66845,
+      "visit_count": 66981,
       "create_date": "1 سال پیش",
       "styled_create_date": "1 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-23T16:29:52.198Z",
+      "lastMetricsFetchedAt": "2026-12-01T09:59:46.011Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -143186,9 +143500,21 @@
             "شبکه"
           ],
           "page": 4
+        },
+        {
+          "query": "شبکه ورزش زنده",
+          "trendTitle": "شبکه ورزش زنده",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 28 Nov 2026 04:00:00 -0800",
+          "trendKeywords": [
+            "شبکه",
+            "ورزش",
+            "زنده"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-23T16:30:57.952Z"
+      "lastTrendMatchedAt": "2026-12-01T10:00:07.241Z"
     },
     "l3HD4fU": {
       "video_code": "l3HD4fU",
@@ -160259,10 +160585,10 @@
       "sender_name": "همه چی آزاد",
       "category_id": 1,
       "duration": 38,
-      "visit_count": 26548,
+      "visit_count": 26554,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-23T16:29:53.054Z",
+      "lastMetricsFetchedAt": "2026-12-01T09:59:46.011Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -160287,9 +160613,21 @@
             "شبکه"
           ],
           "page": 5
+        },
+        {
+          "query": "شبکه ورزش زنده",
+          "trendTitle": "شبکه ورزش زنده",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 28 Nov 2026 04:00:00 -0800",
+          "trendKeywords": [
+            "شبکه",
+            "ورزش",
+            "زنده"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-23T16:30:57.953Z"
+      "lastTrendMatchedAt": "2026-12-01T10:00:07.241Z"
     },
     "jE7Km6z": {
       "video_code": "jE7Km6z",
@@ -189049,8 +189387,37 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-01T06:04:47.411Z"
+    },
+    "vzUC4x1": {
+      "video_code": "vzUC4x1",
+      "title": "بچه رییس و اهنگ جعفر",
+      "sender_name": "parsa",
+      "category_id": 9,
+      "duration": 182,
+      "visit_count": 95111,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-01T09:59:37.840Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "جعفر سلمانی",
+          "trendTitle": "جعفر سلمانی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 00:40:00 -0800",
+          "trendKeywords": [
+            "جعفر",
+            "سلمانی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-01T10:00:07.221Z"
     }
   },
-  "totalPagesFetched": 19455,
-  "totalVideosSeen": 341288
+  "totalPagesFetched": 19543,
+  "totalVideosSeen": 342301
 }
