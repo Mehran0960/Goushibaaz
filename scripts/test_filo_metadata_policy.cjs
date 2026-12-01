@@ -13,6 +13,10 @@ const {
 assert.equal(cleanFiloSourceTitle('File: Cat Jumpscare.mp4 😂 #funny'), 'Cat Jumpscare');
 assert.equal(cleanFiloSourceTitle('ورزش نکنی سنگین تری 😂'), 'ورزش نکنی سنگین تری');
 assert.equal(cleanFiloSourceTitle('ویدئوی کوتاه'), 'ویدئوی کوتاه');
+assert.equal(cleanFiloSourceTitle('A dog rescue — please like and subscribe'), 'A dog rescue',
+  'English promotional suffixes must not become part of a source headline');
+assert.match(buildFiloTitle('A dog rescue — please like and subscribe', '', 'A dog rescue', 'dog-01'),
+  /^A dog rescue (?:🐶|🐾|🦴)$/u);
 assert.equal(buildFiloTitle('Commons challenge', '', '', 'commons'), '',
   'generic archive labels must not become published titles');
 assert.equal(buildFiloTitle('Piano performance for Mothers Day ❤️', '', 'نوازندگی پیانو', 'P01'),
@@ -35,6 +39,9 @@ const description = cleanFiloSourceDescription([
   'یک حرکت دیدنی در مسابقه.'
 ].join('\n'));
 assert.equal(description, 'این ویدئو درباره فوتبال است.\nیک حرکت دیدنی در مسابقه.');
+assert.equal(cleanFiloSourceDescription('This cat runs through the garden.\nPlease like and follow our channel.'),
+  'This cat runs through the garden.',
+  'English creator promotion must be removed while factual source text is retained');
 const publishedDescription = appendFiloCallToAction(
   description + '\n\nمنبع: https://example.com/video\nمجوز: CC BY 4.0',
   'فوتبال'
