@@ -19,7 +19,8 @@ assert.match(persianFiloTitle('Iranian political protest', 'A street demonstrati
 
 assert.match(persianFiloTitle('Cat Jumpscare', ''), /^Cat Jumpscare .+$/u,
   'native source wording takes precedence when it is sufficiently descriptive');
-assert.equal(persianFiloTitle('Cat Playing with a Ball', ''), 'بازی گربه با توپ');
+assert.match(persianFiloTitle('Cat Playing with a Ball', ''), /^Cat Playing with a Ball .+$/u,
+  'a usable reference title remains primary instead of being paraphrased');
 assert.match(persianFiloTitle('Squirrel eating a nut', ''), /^Squirrel eating a nut .+$/u);
 assert.match(persianFiloTitle('Unexpected football trick shot', ''), /^Unexpected football trick shot .+$/u);
 assert.match(persianFiloTitle('Basketball trick shot', ''), /^Basketball trick shot .+$/u);
