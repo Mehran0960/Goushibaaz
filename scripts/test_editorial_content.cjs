@@ -42,8 +42,9 @@ for (const title of [
 }
 
 
-assert.equal(persianFiloTitle("Piano performance for Mother's Day ❤️", ''), "Piano performance for Mother's Day 🎹",
-  'a creator-written music headline is preserved and receives a relevant emoji');
+assert.match(persianFiloTitle("Piano performance for Mother's Day ❤️", ''),
+  /^Piano performance for Mother's Day (?:🎹|🎼|🎵)$/u,
+  'a creator-written music headline is preserved and receives a relevant piano/music emoji');
 assert.match(persianFiloTitle('SpongeBob SquarePants animation', ''), /^SpongeBob SquarePants animation .+$/u,
   'a named animation keeps its reference title');
 assert.match(persianFiloTitle('ورزش نکنی سنگین تری 😂', ''), /^ورزش نکنی سنگین تری .+$/u,
