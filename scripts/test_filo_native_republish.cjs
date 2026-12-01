@@ -329,7 +329,7 @@ const cleanedDescription = cleanRepostDescription(
 );
 assert.ok(!/لایک کنید|نظر خود را بنویسید/u.test(cleanedDescription),
   'source engagement bait must be removed before the standard CTA is appended');
-assert.match(cleanedDescription, /خوشت اومد\؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن/u,
+assert.ok(cleanedDescription.includes('خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن'),
   'native repost descriptions must carry the standard project CTA');
 assert.equal(cleanedDescription.split('خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن').length - 1, 1);
 assert.ok(cleanedDescription.includes('این ویدئو درباره فوتبال است.'),
@@ -1008,7 +1008,7 @@ assert.equal(cleanRepostCaptionTitle(
 const shortDescription = cleanRepostDescription('واکنش کوتاه خانواده در لحظه رسیدن مهمان.', 'عنوان منبع', cleanedTitle);
 assert.ok(shortDescription.startsWith('واکنش کوتاه خانواده در لحظه رسیدن مهمان.'),
   'a factual source description above the safe minimum remains the body');
-assert.match(shortDescription, /خوشت اومد\؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن/u);
+assert.ok(shortDescription.includes('خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن'));
 const missingDescriptionFallback = cleanRepostDescription('', 'عنوان منبع', cleanedTitle);
 assert.ok(missingDescriptionFallback.includes('این ویدئو دربارهٔ'));
 assert.ok(missingDescriptionFallback.includes('عنوان منبع'));
