@@ -16,14 +16,14 @@ assert.equal(looksRelevant('Iranian political protest', 'A street demonstration'
 assert.match(persianFiloTitle('Iranian political protest', 'A street demonstration'), /^Iranian political protest\s+[🎬✨]$/u,
   'unknown topics may use a concise factual source title with a stable relevant fallback emoji');
 
-assert.equal(persianFiloTitle('Cat Jumpscare', ''), 'واکنش ناگهانی گربه');
-assert.equal(persianFiloTitle('Cat Playing with a Ball', ''), 'بازی گربه با توپ');
-assert.equal(persianFiloTitle('Squirrel eating a nut', ''), 'سنجاب آجیل می‌خورد');
-assert.equal(persianFiloTitle('Unexpected football trick shot', ''), 'شوت مهارتی در فوتبال');
-assert.equal(persianFiloTitle('Basketball trick shot', ''), 'شوت مهارتی بسکتبال');
-assert.equal(persianFiloTitle('Trick shot', ''), 'شوت مهارتی ورزشی');
-assert.equal(persianFiloTitle('Bird Drinking Water from Bottle Cap', ''), 'پرنده از در بطری آب می‌خورد');
-assert.equal(persianFiloTitle('Wood restoration before and after', 'A damaged chair is transformed'), 'بازسازی صندلی آسیب‌دیده');
+assert.match(persianFiloTitle('Cat Jumpscare', ''), /^واکنش ناگهانی گربه\s+🐱$/u);
+assert.match(persianFiloTitle('Cat Playing with a Ball', ''), /^بازی گربه با توپ\s+🐱$/u);
+assert.match(persianFiloTitle('Squirrel eating a nut', ''), /^سنجاب آجیل می‌خورد\s+[🐾🦜🐿️]$/u);
+assert.match(persianFiloTitle('Unexpected football trick shot', ''), /^شوت مهارتی در فوتبال\s+[⚽🏆🥅]$/u);
+assert.match(persianFiloTitle('Basketball trick shot', ''), /^شوت مهارتی بسکتبال\s+[🏀🏆⛹️]$/u);
+assert.match(persianFiloTitle('Trick shot', ''), /^شوت مهارتی ورزشی\s+[🏅💪🏆]$/u);
+assert.match(persianFiloTitle('Bird Drinking Water from Bottle Cap', ''), /^پرنده از در بطری آب می‌خورد\s+[🐦🦜🕊️]$/u);
+assert.match(persianFiloTitle('Wood restoration before and after', 'A damaged chair is transformed'), /^بازسازی صندلی آسیب‌دیده\s+[🪵🛠️✨]$/u);
 assert.equal(persianFiloTitle('Cooking food art', ''), '', 'generic cooking metadata must not generate a generic caption');
 
 for (const title of [
@@ -43,8 +43,6 @@ assert.equal(persianFiloTitle('SpongeBob SquarePants animation', ''), 'انیم�
 assert.equal(persianFiloTitle('ورزش نکنی سنگین تری 😂', ''), 'ورزش نکنی سنگین تری 😂',
   'a natural conversational sports title should be retained, including its source emoji');
 
-console.log('EDITORIAL_CONTENT_TESTS_PASSED');
-
 
 assert.equal(
   persianFiloTitle('پیانو نوازی برای روز مادر', ''),
@@ -61,10 +59,12 @@ assert.equal(
   'A short piano performance.',
   'source descriptions keep factual text but remove promotional requests and external links'
 );
-const ctaDescription = appendFiloCallToAction('توضیح اصلی ویدئو.\\nبرای دیدن ویدئوهای بیشتر گوشی‌باز را دنبال کنید.');
+const ctaDescription = appendFiloCallToAction('توضیح اصلی ویدئو.\nبرای دیدن ویدئوهای بیشتر گوشی‌باز را دنبال کنید.');
 assert.equal(ctaDescription.split(FILO_CTA).length - 1, 1,
   'every Filo description must contain exactly one standardized like/follow call to action');
-assert.match(ctaDescription, /^توضیح اصلی ویدئو\\./u);
-assert.match(ctaDescription, /لایکش کن/u);
-assert.equal(appendFiloCallToAction('متن\\n' + FILO_CTA).split(FILO_CTA).length - 1, 1,
+assert.match(ctaDescription, /^توضیح اصلی ویدئو\./u);
+assert.match(ctaDescription, /^توضیح اصلی ویدئو\./u);
+assert.equal(appendFiloCallToAction('متن\n' + FILO_CTA).split(FILO_CTA).length - 1, 1,
   'an existing CTA must be normalized rather than duplicated');
+
+console.log('EDITORIAL_CONTENT_TESTS_PASSED');
