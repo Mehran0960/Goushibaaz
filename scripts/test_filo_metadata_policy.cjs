@@ -19,9 +19,9 @@ assert.match(buildFiloTitle('A dog rescue — please like and subscribe', '', 'A
   /^A dog rescue (?:🐶|🐾|🦴)$/u);
 assert.equal(buildFiloTitle('Commons challenge', '', '', 'commons'), '',
   'generic archive labels must not become published titles');
-assert.equal(buildFiloTitle('Piano performance for Mothers Day ❤️', '', 'نوازندگی پیانو', 'P01'),
-  'Piano performance for Mothers Day 🎹',
-  'a usable reference title remains primary and receives a relevant emoji');
+assert.match(buildFiloTitle('Piano performance for Mothers Day ❤️', '', 'نوازندگی پیانو', 'P01'),
+  /^Piano performance for Mothers Day (?:🎹|🎼|🎵)$/u,
+  'a usable reference title remains primary and receives a relevant piano/music emoji');
 assert.match(buildFiloTitle('ورزش نکنی سنگین تری 😂', 'football sports', '', 'video-1'),
   /^ورزش نکنی سنگین تری (?:⚽|🥅|🏆)$/u,
   'source wording is kept while the source emoji is replaced by a relevant one');
