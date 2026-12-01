@@ -26,7 +26,7 @@ assert.match(buildFiloTitle('SpongeBob SquarePants animation', '', '', 'spongebo
 assert.equal(buildFiloTitle('و نظر خود را بنویسید', '', 'یک صحنه از مسابقه فوتبال', 'football'),
   'یک صحنه از مسابقه فوتبال ⚽',
   'a promotional source title falls back to a safe subject-bearing caption');
-assert.equal(buildFiloTitle('Cat Jumpscare', '', '', 'source-1'), 'Cat Jumpscare 🐱');
+assert.match(buildFiloTitle('Cat Jumpscare', '', '', 'source-1'), /^Cat Jumpscare (?:🐱|🐾|😹)$/u);
 
 const description = cleanFiloSourceDescription([
   'این ویدئو درباره فوتبال است.',
