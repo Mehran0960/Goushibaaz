@@ -10,7 +10,7 @@ const GENERIC_TITLE_TOKENS = new Set([
   'جالب', 'دیدنی', 'بامزه', 'عالی', 'جذاب', 'جدید', 'کامل', 'رسمی',
   'برای', 'درباره', 'این', 'یک', 'از', 'در', 'با', 'به', 'و', 'را'
 ]);
-const PROMOTIONAL_SENTENCE = /(?:\b(?:please\s+)?(?:like\s+(?:this\s+)?(?:video|post)?|follow\s+(?:me|us|my|our|the\s+channel)|subscribe(?:\s+to)?|turn\s+on\s+(?:the\s+)?notifications|share\s+(?:this\s+)?(?:video|post)|watch\s+more|for\s+more\s+videos)\b|لایک\s*(?:کنید|کنین|کن|بزنید|بزن|یادتون)|لایك\s*(?:کنید|کنین|کن|بزنید)|فالو\s*(?:کنید|کنین|کن|یادتون)|دنبال(?:\s*کنید|\s*کنین|\s*کن|\s*کردن)|عضو\s*(?:شوید|بشید|شو)|سابسکرایب|اشتراک\s*(?:بگذارید|کنید)|زنگوله\s*(?:را\s*)?(?:فعال|بزنید)|حمایت\s*(?:کنید|کنین|کن)|برای\s+(?:دیدن|تماشای)\s+(?:ویدئو|ویدیو|کلیپ).{0,50}(?:دنبال|فالو|عضو)|نظرت(?:ان|ون)\s*(?:را\s*)?(?:بنویسید|بگید)|نظر\s+خود\s+را\s+بنویسید|کامنت\s*(?:بگذارید|بدید|کنید)|پیج\s+را\s+فالو)/iu;
+const PROMOTIONAL_SENTENCE = /(?:\b(?:please\s+)?(?:like\s+(?:this\s+)?(?:video|post)?|follow\s+(?:me|us|my|our|for\s+more|the\s+channel)|subscribe(?:\s+to)?|share\s+(?:this\s+)?(?:video|post)|comment\s+(?:below|here)|leave\s+a\s+comment|turn\s+on\s+(?:the\s+)?notifications|share\s+(?:this\s+)?(?:video|post)|watch\s+more|for\s+more\s+videos)\b|لایک\s*(?:کنید|کنین|کن|بزنید|بزن|یادتون)|لایك\s*(?:کنید|کنین|کن|بزنید)|فالو\s*(?:کنید|کنین|کن|یادتون)|دنبال(?:\s*کنید|\s*کنین|\s*کن|\s*کردن)|عضو\s*(?:شوید|بشید|شو)|سابسکرایب|اشتراک\s*(?:بگذارید|کنید)|زنگوله\s*(?:را\s*)?(?:فعال|بزنید)|حمایت\s*(?:کنید|کنین|کن)|برای\s+(?:دیدن|تماشای)\s+(?:ویدئو|ویدیو|کلیپ).{0,50}(?:دنبال|فالو|عضو)|نظرت(?:ان|ون)\s*(?:را\s*)?(?:بنویسید|بگید)|نظر\s+خود\s+را\s+بنویسید|کامنت\s*(?:بگذارید|بدید|کنید)|پیج\s+را\s+فالو)/iu;
 
 function normalizeSpaces(value) {
   return String(value || '')
@@ -24,7 +24,7 @@ function normalizeSpaces(value) {
 
 function stripPromotionalTail(value) {
   return String(value || '')
-    .replace(/(?:[،؛|—–-]\s*)?(?:لطفاً|لطفا)?\s*(?:لایک|لایك|فالو|دنبال(?:\s*کردن|\s*کنید|\s*کنین)?|سابسکرایب|عضو\s*شوید|ما\s*را\s*دنبال\s*کنید|برای\s+ویدئوهای\s+بیشتر|(?:و\s*)?نظر\s+خود\s+را\s+بنویسید|نظرت(?:ان|ون)\s*(?:را\s*)?بنویسید|کامنت\s*(?:بگذارید|بدید|کنید)).{0,220}$/iu, '')
+    .replace(/(?:[،؛|—–-]\s*)?(?:لطفاً|لطفا)?\s*(?:لایک|لایك|فالو|دنبال(?:\s*کردن|\s*کنید|\s*کنین)?|سابسکرایب|عضو\s*شوید|ما\s*را\s*دنبال\s*کنید|برای\s+ویدئوهای\s+بیشتر|(?:و\s*)?نظر\s+خود\s+را\s+بنویسید|نظرت(?:ان|ون)\s*(?:را\s*)?بنویسید|کامنت\s*(?:بگذارید|بدید|کنید)|(?:please\s+)?(?:like\s+(?:this\s+)?(?:video|post)|like\s+and\s+subscribe|follow\s+(?:me|us|my|our|for\s+more)|subscribe(?:\s+(?:for\s+more|to\s+(?:my|our)\s+channel))?|share\s+(?:this\s+)?(?:video|post)|watch\s+more|comment\s+(?:below|here))).{0,220}$/iu, '')
     .trim();
 }
 
