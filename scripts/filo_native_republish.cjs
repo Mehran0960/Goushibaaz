@@ -6,7 +6,7 @@ const crypto = require('node:crypto');
 const { chromium } = require('playwright');
 const { buildTrendWeights, categoryFor } = require('./quality_rank.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
-const { appendRelevantFiloTitleEmoji, appendFiloCallToAction } = require('./editorial_content.cjs');
+const { appendRelevantFiloTitleEmoji, cleanFiloSourceDescription, appendFiloCallToAction } = require('./editorial_content.cjs');
 const {
   DEFAULT_MIN_PUBLICATION_GAP_MS,
   DEFAULT_MAX_DAILY_PUBLICATIONS,
@@ -1941,7 +1941,7 @@ function createRepostMetadata(video, sourceCode) {
     throw new Error('filo_title_policy:' + (titleIssue || 'title_incomplete_sentence'));
   }
   const description = appendFiloCallToAction(
-    cleanRepostDescription(sourceDescription, sourceTitle, title)
+    cleanRepostDescription(cleanFiloSourceDescription(sourceDescription, 800), sourceTitle, title)
   );
   return { title, description, sourceTitle, sourceDescription, sourceCode };
 }
