@@ -264,11 +264,138 @@ function trailingSourceEmoji(value) {
   return match ? match[1] : '';
 }
 
-function persianFiloTitle(fileTitle, description = '') {
-  const title = persianFiloTitleBase(fileTitle, description);
-  const emoji = trailingSourceEmoji(fileTitle);
-  if (!title || !emoji || /\p{Extended_Pictographic}\s*$/u.test(title)) return title;
-  return title.trim() + ' ' + emoji;
+const FILO_CTA = 'اگه از این ویدئو خوشت اومد، لایکش کن و گوشی‌باز رو در فیلو دنبال کن ❤️';
+
+function stableEmojiIndex(value, length) {
+  let hash = 2166136261;
+  for (const char of String(value || 'filo')) {
+    hash ^= char.codePointAt(0);
+    hash = Math.imul(hash, 16777619);
+  }
+  return (hash >>> 0) % Math.max(1, length);
 }
 
-module.exports = { looksRelevant, persianTitle, persianFiloTitle, fitShortTitle };
+function relevantTitleEmoji(sourceTitle, sourceDescription, seed = '') {
+  const text = [sourceTitle, sourceDescription].filter(Boolean).join(' ').toLocaleLowerCase('fa-IR');
+  let choices = ['🎬', '✨'];
+  if (/spongebob|باب[\s‌-]*اسفنجی/u.test(text)) choices = ['🧽', '😂'];
+  else if (/mother.?s\s+day|روز\s+مادر|مادر/u.test(text)) choices = ['💐', '❤️', '🌷'];
+  else if (/piano|پیانو/u.test(text)) choices = ['🎹', '🎵', '🎶'];
+  else if (/music|song|singer|instrument|موسیقی|آهنگ|ترانه|خوانند|نوازند/u.test(text)) choices = ['🎵', '🎶', '🎤'];
+  else if (/football|soccer|فوتبال|گل|شوت/u.test(text)) choices = ['⚽', '🏆', '🥅'];
+  else if (/basketball|بسکتبال|دانک/u.test(text)) choices = ['🏀', '🏆', '⛹️'];
+  else if (/sport|ورزش|تمرین|مسابقه/u.test(text)) choices = ['🏅', '💪', '🏆'];
+  else if (/cat|kitten|گربه/u.test(text)) choices = ['🐱', '🐾', '😺'];
+  else if (/dog|puppy|سگ/u.test(text)) choices = ['🐶', '🐾', '🦴'];
+  else if (/animal|bird|parrot|سنجاب|پرنده|حیوان|طوطی/u.test(text)) choices = ['🐾', '🦜', '🐿️'];
+  else if (/cake|dessert|baking|کیک|شیرینی/u.test(text)) choices = ['🍰', '🧁', '😋'];
+  else if (/cook|recipe|food|kitchen|آشپزی|پخت|غذا|خوراک/u.test(text)) choices = ['🍳', '🍲', '😋'];
+  else if (/game|gaming|بازی|گیمر/u.test(text)) choices = ['🎮', '🕹️', '🏆'];
+  else if (/car|vehicle|automotive|خودرو|ماشین|موتور/u.test(text)) choices = ['🚗', '🏎️', '🛞'];
+  else if (/travel|tour|سفر|گردشگر|جهانگرد/u.test(text)) choices = ['✈️', '🌍', '🧭'];
+  else if (/nature|landscape|ocean|forest|nature|طبیعت|دریا|جنگل|کوه/u.test(text)) choices = ['🌿', '🌊', '🌄'];
+  else if (/science|experiment|research|آزمایش|علمی|پژوهش/u.test(text)) choices = ['🔬', '🧪', '💡'];
+  else if (/technology|tech|computer|phone|فناوری|تکنولوژی|کامپیوتر|موبایل/u.test(text)) choices = ['💡', '📱', '🤖'];
+  else if (/comedy|funny|humou?r|prank|خنده|طنز|بامزه|شوخی|سوتی/u.test(text)) choices = ['😂', '🤣', '😅'];
+  else if (/puzzle|brain teaser|معما|چیستان|چالش فکری/u.test(text)) choices = ['🧩', '🧠', '💡'];
+  return choices[stableEmojiIndex(seed || sourceTitle || sourceDescription, choices.length)];
+}
+
+function trailingEmoji(value) {
+  return trailingSourceEmoji(value);
+}
+
+function appendRelevantFiloTitleEmoji(title, sourceTitle = '', sourceDescription = '', seed = '', maxLength = 80) {
+  let value = String(title || '').replace(/\s+/g, ' ').trim();
+  if (!value) return '';
+  const emoji = trailingEmoji(sourceTitle) || trailingEmoji(value) ||
+    relevantTitleEmoji(sourceTitle || value, sourceDescription, seed);
+  if (!emoji) return value;
+  if (!trailingEmoji(value)) value += ' ' + emoji;
+  if (value.length > maxLength) {
+    const suffix = ' ' + emoji;
+    const available = maxLength - suffix.length;
+    const prefix = value.slice(0, available);
+    const boundary = prefix.lastIndexOf(' ');
+    if (boundary < Math.min(12, available * 0.55)) return '';
+    value = prefix.slice(0, boundary).trim() + suffix;
+  }
+  return value;
+}
+
+function cleanFiloSourceDescription(value, maxLength = 650) {
+  const decoded = String(value || '')
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/gi, '&')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#0*39;/gi, "'")
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, ' ')
+    .replace(/\r/g, '\n')
+    .replace(/[ \t]+/g, ' ');
+  const isPromotion = sentence =>
+    /(?:لایک|لایك|لایکش|پسند(?:ید|کن)|فالو|دنبال.{0,20}(?:کنید|کنین|کن)|سابسکرایب|اشتراک|عضو\s*(?:شوید|بشید)|گوشی.?باز.{0,30}فیلو.{0,20}دنبال|برای\s+(?:دیدن|تماشای)\s+ویدئوهای\s+بیشتر)/iu.test(sentence);
+  const seen = new Set();
+  const parts = decoded.split(/(?<=[.!؟])\s+|\n+/u)
+    .map(part => part.replace(/https?:\/\/\S+|www\.\S+/giu, ' ')
+      .replace(/#[^\s#]+/gu, ' ')
+      .replace(/@[\p{L}\p{N}_.-]+/gu, ' ')
+      .replace(/\s+/g, ' ')
+      .trim())
+    .filter(part => part && !isPromotion(part));
+  const result = parts.filter(part => {
+    const key = part.toLocaleLowerCase('fa-IR').replace(/[\s‌\u200e\u200f،؛:,.!?؟]/gu, '');
+    if (!key || seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  }).join(' ').replace(/\s+([،؛:,.!?؟])/gu, '$1').trim();
+  if (result.length <= maxLength) return result;
+  const prefix = result.slice(0, maxLength + 1);
+  const boundary = Math.max(prefix.lastIndexOf('. '), prefix.lastIndexOf('؟ '), prefix.lastIndexOf('! '), prefix.lastIndexOf(' '));
+  return boundary >= Math.min(100, maxLength * 0.45) ? prefix.slice(0, boundary).trim() : '';
+}
+
+function appendFiloCallToAction(description) {
+  const body = String(description || '').split(/\r?\n/u)
+    .map(line => line.trim())
+    .filter(line => line && !/(?:لایک|لایك|لایکش|پسند|فالو|دنبال.{0,24}(?:کنید|کنین|کن)|سابسکرایب|اشتراک|عضو\s*(?:شوید|بشید)|برای\s+(?:دیدن|تماشای)\s+ویدئوهای\s+بیشتر)/iu.test(line))
+    .join('\n')
+    .trim();
+  return [body, FILO_CTA].filter(Boolean).join('\n\n');
+}
+
+function safePersianSourceTitle(fileTitle) {
+  const source = normalizedSourceTitle(fileTitle)
+    .replace(/https?:\/\/\S+|www\.\S+/giu, ' ')
+    .replace(/#[^\s#]+/gu, ' ')
+    .replace(/@[\p{L}\p{N}_.-]+/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!/[\u0600-\u06FF]/u.test(source) || source.length < 12 || source.length > 80) return '';
+  if (/(?:لایک|لایك|فالو|دنبال.{0,20}کن|سابسکرایب|عضو\s*(?:شوید|بشید))/iu.test(source)) return '';
+  const words = source.replace(/\p{Extended_Pictographic}/gu, ' ')
+    .match(/[\p{L}\p{N}]{2,}/gu) || [];
+  const meaningful = [...new Set(words.filter(word => !GENERIC_TITLE_WORDS.has(word.toLocaleLowerCase('fa-IR'))))];
+  return meaningful.length >= 2 ? source : '';
+}
+
+function persianFiloTitle(fileTitle, description = '', sourceSeed = '') {
+  const sourceTitle = normalizedSourceTitle(fileTitle);
+  const naturalPersianTitle = safePersianSourceTitle(sourceTitle);
+  const title = naturalPersianTitle || persianFiloTitleBase(fileTitle, description);
+  return appendRelevantFiloTitleEmoji(title, fileTitle, description, sourceSeed || fileTitle, 80);
+}
+
+module.exports = {
+  looksRelevant,
+  persianTitle,
+  persianFiloTitle,
+  fitShortTitle,
+  appendRelevantFiloTitleEmoji,
+  cleanFiloSourceDescription,
+  appendFiloCallToAction,
+  FILO_CTA
+};
