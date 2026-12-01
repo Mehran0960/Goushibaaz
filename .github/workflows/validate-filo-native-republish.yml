@@ -6,6 +6,8 @@ on:
       - "scripts/filo_native_republish.cjs"
       - "scripts/test_filo_native_republish.cjs"
       - "scripts/filo_publish_cc0.cjs"
+      - "scripts/filo_metadata_policy.cjs"
+      - "scripts/test_filo_metadata_policy.cjs"
       - "scripts/filo_publication_cadence.cjs"
       - "scripts/filo_thumbnail_overlay.cjs"
       - "scripts/test_filo_thumbnail_overlay.cjs"
@@ -37,6 +39,8 @@ on:
       - "scripts/filo_native_republish.cjs"
       - "scripts/test_filo_native_republish.cjs"
       - "scripts/filo_publish_cc0.cjs"
+      - "scripts/filo_metadata_policy.cjs"
+      - "scripts/test_filo_metadata_policy.cjs"
       - "scripts/filo_publication_cadence.cjs"
       - "scripts/filo_external_ingest_due.cjs"
       - "scripts/filo_url_import.cjs"
@@ -83,6 +87,8 @@ jobs:
       - name: Validate the Filo publishers and shared cadence
         run: |
           node --check scripts/filo_native_republish.cjs
+          node --check scripts/filo_metadata_policy.cjs
+          node --check scripts/test_filo_metadata_policy.cjs
           node --check scripts/filo_publish_cc0.cjs
           node --check scripts/filo_publication_cadence.cjs
           node --check scripts/filo_thumbnail_overlay.cjs
@@ -94,6 +100,7 @@ jobs:
           node --check scripts/test_filo_publication_cadence.cjs
           node --check scripts/test_filo_external_ingest_due.cjs
           node scripts/test_filo_native_republish.cjs
+          node scripts/test_filo_metadata_policy.cjs
           node scripts/test_filo_publication_cadence.cjs
           node scripts/test_filo_external_ingest_due.cjs
           node --check scripts/quality_rank.cjs
