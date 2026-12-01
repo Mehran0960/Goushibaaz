@@ -1,81 +1,114 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-01T10:20:08.068Z",
-  "trendsFetchedAt": "2026-12-01T10:19:03.567Z",
+  "updatedAt": "2026-12-01T14:14:56.635Z",
+  "trendsFetchedAt": "2026-12-01T14:14:03.250Z",
   "trends": [
     {
-      "title": "شورای عالی امنیت ملی",
+      "title": "اذان مغرب",
       "keywords": [
-        "شورای",
-        "عالی",
-        "امنیت",
-        "ملی"
+        "اذان",
+        "مغرب"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
+      "ageHours": 0.7
+    },
+    {
+      "title": "آیزنکوت",
+      "keywords": [
+        "آیزنکوت"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
+      "ageHours": 0.9
+    },
+    {
+      "title": "آنفلوانزا",
+      "keywords": [
+        "آنفلوانزا"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Tue, 1 Dec 2026 05:10:00 -0800",
+      "ageHours": 1.1
+    },
+    {
+      "title": "مسعود پزشکیان",
+      "keywords": [
+        "مسعود",
+        "پزشکیان"
       ],
       "traffic": 500,
-      "publishedAt": "Tue, 1 Dec 2026 01:50:00 -0800",
-      "ageHours": 0.5
+      "publishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+      "ageHours": 0.6
     },
     {
-      "title": "جعفر سلمانی",
+      "title": "ثبت نام سایپا",
       "keywords": [
-        "جعفر",
-        "سلمانی"
+        "ثبت",
+        "نام",
+        "سایپا"
       ],
       "traffic": 500,
-      "publishedAt": "Tue, 1 Dec 2026 00:40:00 -0800",
-      "ageHours": 1.7
+      "publishedAt": "Tue, 1 Dec 2026 05:00:00 -0800",
+      "ageHours": 1.2
     },
     {
-      "title": "کنکور",
+      "title": "آیزنکوت اسرائیل",
       "keywords": [
-        "کنکور"
+        "آیزنکوت",
+        "اسرائیل"
       ],
       "traffic": 200,
-      "publishedAt": "Tue, 1 Dec 2026 02:00:00 -0800",
-      "ageHours": 0.3
+      "publishedAt": "Tue, 1 Dec 2026 05:50:00 -0800",
+      "ageHours": 0.4
     },
     {
-      "title": "فورتنایت",
+      "title": "باشگاه فوتبال سپاهان",
       "keywords": [
-        "فورتنایت"
-      ],
-      "traffic": 200,
-      "publishedAt": "Tue, 1 Dec 2026 00:30:00 -0800",
-      "ageHours": 1.8
-    },
-    {
-      "title": "قیمت ریپل",
-      "keywords": [
-        "قیمت",
-        "ریپل"
+        "باشگاه",
+        "فوتبال",
+        "سپاهان"
       ],
       "traffic": 100,
-      "publishedAt": "Tue, 1 Dec 2026 01:50:00 -0800",
-      "ageHours": 0.5
+      "publishedAt": "Tue, 1 Dec 2026 05:50:00 -0800",
+      "ageHours": 0.4
+    },
+    {
+      "title": "باشگاه فوتبال النصر عربستان سعودی",
+      "keywords": [
+        "باشگاه",
+        "فوتبال",
+        "النصر",
+        "عربستان",
+        "سعودی"
+      ],
+      "traffic": 100,
+      "publishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
+      "ageHours": 0.7
+    },
+    {
+      "title": "نیروهای مسلح",
+      "keywords": [
+        "نیروهای",
+        "مسلح"
+      ],
+      "traffic": 100,
+      "publishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
+      "ageHours": 0.9
+    },
+    {
+      "title": "آرین سلیمی",
+      "keywords": [
+        "آرین",
+        "سلیمی"
+      ],
+      "traffic": 100,
+      "publishedAt": "Tue, 1 Dec 2026 05:10:00 -0800",
+      "ageHours": 1.1
     }
   ],
   "queries": {
-    "سوخت": {
-      "query": "سوخت",
-      "normalized": "سوخت",
-      "nextPage": 36,
-      "complete": false,
-      "pagesFetched": 40,
-      "videosSeen": 800,
-      "createdAt": "2026-11-25T03:54:00.088Z",
-      "lastAttemptAt": "2026-11-28T12:56:01.808Z",
-      "lastError": null,
-      "trendTitle": "سوخت",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sat, 28 Nov 2026 04:10:00 -0800",
-      "trendKeywords": [
-        "سوخت"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "max_pages_reached"
-    },
     "جواد عزتی": {
       "query": "جواد عزتی",
       "normalized": "جواد عزتی",
@@ -97,29 +130,6 @@
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T02:09:48.208Z"
-    },
-    "حسام نواب صفوی بازیگر وکیل پرونده خون خواهی دانش آموزان شهید میناب شد": {
-      "query": "حسام نواب صفوی، بازیگر، وکیل پرونده خون‌خواهی دانش‌آموزان شهید میناب شد",
-      "normalized": "حسام نواب صفوی بازیگر وکیل پرونده خون خواهی دانش آموزان شهید میناب شد",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 9,
-      "videosSeen": 4,
-      "createdAt": "2026-11-27T19:34:39.615Z",
-      "lastAttemptAt": "2026-11-28T12:56:01.808Z",
-      "lastError": null,
-      "trendTitle": "وکیل",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 28 Nov 2026 04:00:00 -0800",
-      "trendKeywords": [
-        "وکیل"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-11-28T12:56:01.808Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-11-28T12:56:01.808Z"
     },
     "فروش بیش از ۳۵۰ میلیارد ریالی سینماهای خراسان رضوی در آبان ماه": {
       "query": "فروش بیش از ۳۵۰ میلیارد ریالی سینماهای خراسان رضوی در آبان‌ماه",
@@ -144,559 +154,6 @@
       "completedAt": "2026-11-28T22:55:33.879Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-11-28T22:55:33.879Z"
-    },
-    "پزشکیان جنایت دشمن در میناب را هرگز فراموش نخواهیم کرد": {
-      "query": "پزشکیان: جنایت دشمن در میناب را هرگز فراموش نخواهیم کرد",
-      "normalized": "پزشکیان جنایت دشمن در میناب را هرگز فراموش نخواهیم کرد",
-      "nextPage": 21,
-      "complete": false,
-      "pagesFetched": 20,
-      "videosSeen": 397,
-      "createdAt": "2026-11-27T21:58:36.185Z",
-      "lastAttemptAt": "2026-11-28T12:56:01.815Z",
-      "lastError": null,
-      "trendTitle": "وکیل",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 28 Nov 2026 04:00:00 -0800",
-      "trendKeywords": [
-        "وکیل"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "max_pages_reached"
-    },
-    "تراکتور مقابل ذوبآهن": {
-      "query": "تراکتور مقابل ذوبآهن",
-      "normalized": "تراکتور مقابل ذوبآهن",
-      "nextPage": 21,
-      "complete": false,
-      "pagesFetched": 20,
-      "videosSeen": 400,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-11-28T12:56:01.819Z",
-      "lastError": null,
-      "trendTitle": "تراکتور مقابل ذوبآهن",
-      "trendTraffic": 10000,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:20:00 -0800",
-      "trendKeywords": [
-        "تراکتور",
-        "مقابل",
-        "ذوبآهن"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "max_pages_reached"
-    },
-    "تیم نکو به دنبال هت تریک و پرواز به سوی صدر روز موعود برای ربیعی از راه رسید": {
-      "query": "تیمِ نکو به دنبال هت‌تریک و پرواز به سوی صدر؛ روز موعود برای ربیعی از راه رسید!",
-      "normalized": "تیم نکو به دنبال هت تریک و پرواز به سوی صدر روز موعود برای ربیعی از راه رسید",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-11-28T12:56:01.819Z",
-      "lastError": null,
-      "trendTitle": "تراکتور مقابل ذوبآهن",
-      "trendTraffic": 10000,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:20:00 -0800",
-      "trendKeywords": [
-        "تراکتور",
-        "مقابل",
-        "ذوبآهن"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-11-28T12:56:01.819Z"
-    },
-    "فرصت طلایی تراکتور برای بازگشت به صدر و یکه تازی در لیگ برتر": {
-      "query": "فرصت طلایی تراکتور برای بازگشت به صدر و یکه‌تازی در لیگ برتر",
-      "normalized": "فرصت طلایی تراکتور برای بازگشت به صدر و یکه تازی در لیگ برتر",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-11-28T12:56:01.819Z",
-      "lastError": null,
-      "trendTitle": "تراکتور مقابل ذوبآهن",
-      "trendTraffic": 10000,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:20:00 -0800",
-      "trendKeywords": [
-        "تراکتور",
-        "مقابل",
-        "ذوبآهن"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-11-28T12:56:01.819Z"
-    },
-    "اجرای هم زمان ۳ طرح بنزینی در ۱۱ استان کشور سهمیه سوخت به کارت بانکی منتقل می شود": {
-      "query": "اجرای هم‌زمان ۳ طرح بنزینی در ۱۱ استان کشور/ سهمیه سوخت به کارت بانکی منتقل می‌شود",
-      "normalized": "اجرای هم زمان ۳ طرح بنزینی در ۱۱ استان کشور سهمیه سوخت به کارت بانکی منتقل می شود",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-11-28T12:56:01.819Z",
-      "lastError": null,
-      "trendTitle": "سوخت",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sat, 28 Nov 2026 04:10:00 -0800",
-      "trendKeywords": [
-        "سوخت"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-11-28T12:56:01.819Z"
-    },
-    "بازخوانی اصلاحات سوختی و سرنوشت تصمیمات مدیریت بنزین": {
-      "query": "بازخوانی اصلاحات سوختی و سرنوشت تصمیمات مدیریت بنزین",
-      "normalized": "بازخوانی اصلاحات سوختی و سرنوشت تصمیمات مدیریت بنزین",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-11-28T12:56:01.819Z",
-      "lastError": null,
-      "trendTitle": "سوخت",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sat, 28 Nov 2026 04:10:00 -0800",
-      "trendKeywords": [
-        "سوخت"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-11-28T12:56:01.819Z"
-    },
-    "فوتبال ساحلی": {
-      "query": "فوتبال ساحلی",
-      "normalized": "فوتبال ساحلی",
-      "nextPage": 21,
-      "complete": false,
-      "pagesFetched": 20,
-      "videosSeen": 400,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-11-28T12:56:01.822Z",
-      "lastError": null,
-      "trendTitle": "فوتبال ساحلی",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:30:00 -0800",
-      "trendKeywords": [
-        "فوتبال",
-        "ساحلی"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "max_pages_reached"
-    },
-    "فوتبال ساحلی ایران ژاپن گزارش پیام بسیجی": {
-      "query": "فوتبال ساحلی ایران - ژاپن (گزارش پیام بسیجی)",
-      "normalized": "فوتبال ساحلی ایران ژاپن گزارش پیام بسیجی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 9,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-11-28T12:56:01.822Z",
-      "lastError": null,
-      "trendTitle": "فوتبال ساحلی",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:30:00 -0800",
-      "trendKeywords": [
-        "فوتبال",
-        "ساحلی"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-11-28T12:56:01.822Z"
-    },
-    "صعود ساحلی بازان ایران به فینال جام ملت های آسیا با گلباران لبنان": {
-      "query": "صعود ساحلی‌بازان ایران به فینال جام ملت‌های آسیا با گلباران لبنان",
-      "normalized": "صعود ساحلی بازان ایران به فینال جام ملت های آسیا با گلباران لبنان",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-11-28T12:56:01.822Z",
-      "lastError": null,
-      "trendTitle": "فوتبال ساحلی",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:30:00 -0800",
-      "trendKeywords": [
-        "فوتبال",
-        "ساحلی"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-11-28T12:56:01.822Z"
-    },
-    "قیمت پارسیان": {
-      "query": "قیمت پارسیان",
-      "normalized": "قیمت پارسیان",
-      "nextPage": 21,
-      "complete": false,
-      "pagesFetched": 20,
-      "videosSeen": 395,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-11-28T12:56:01.826Z",
-      "lastError": null,
-      "trendTitle": "قیمت پارسیان",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:30:00 -0800",
-      "trendKeywords": [
-        "قیمت",
-        "پارسیان"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "max_pages_reached"
-    },
-    "قیمت انواع سکه پارسیان در آذر ماه ۱۴۰۵": {
-      "query": "قیمت انواع سکه پارسیان در آذر ماه ۱۴۰۵",
-      "normalized": "قیمت انواع سکه پارسیان در آذر ماه ۱۴۰۵",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-12-01T02:09:48.229Z",
-      "lastError": null,
-      "trendTitle": "قیمت پارسیان",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:30:00 -0800",
-      "trendKeywords": [
-        "قیمت",
-        "پارسیان"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T02:09:48.229Z"
-    },
-    "قیمت سکه پارسیان امروز پنجشنبه ۵ آذر ۱۴۰۵ جدول نرخ ۱۰۰ تا ۱۵۰۰ سوت": {
-      "query": "قیمت سکه پارسیان امروز پنجشنبه ۵ آذر ۱۴۰۵/ جدول نرخ ۱۰۰ تا ۱۵۰۰ سوت",
-      "normalized": "قیمت سکه پارسیان امروز پنجشنبه ۵ آذر ۱۴۰۵ جدول نرخ ۱۰۰ تا ۱۵۰۰ سوت",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-12-01T02:09:48.229Z",
-      "lastError": null,
-      "trendTitle": "قیمت پارسیان",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:30:00 -0800",
-      "trendKeywords": [
-        "قیمت",
-        "پارسیان"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T02:09:48.229Z"
-    },
-    "وکیل": {
-      "query": "وکیل",
-      "normalized": "وکیل",
-      "nextPage": 18,
-      "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 270,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-12-01T05:14:56.780Z",
-      "lastError": null,
-      "trendTitle": "وکیل",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 28 Nov 2026 04:00:00 -0800",
-      "trendKeywords": [
-        "وکیل"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T05:14:56.780Z"
-    },
-    "al hazem vs al nassr": {
-      "query": "al-hazem vs al-nassr",
-      "normalized": "al hazem vs al nassr",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 1,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-12-01T05:14:56.780Z",
-      "lastError": null,
-      "trendTitle": "al-hazem vs al-nassr",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:50:00 -0800",
-      "trendKeywords": [
-        "al",
-        "hazem",
-        "vs",
-        "nassr"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T05:14:56.780Z"
-    },
-    "al hazem vs nassr": {
-      "query": "al hazem vs nassr",
-      "normalized": "al hazem vs nassr",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 1,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-12-01T06:04:47.415Z",
-      "lastError": null,
-      "trendTitle": "al-hazem vs al-nassr",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:50:00 -0800",
-      "trendKeywords": [
-        "al",
-        "hazem",
-        "vs",
-        "nassr"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T06:04:47.415Z"
-    },
-    "licensable picture saudi pro league al hazem v al nassr": {
-      "query": "Licensable picture: Saudi Pro League - Al Hazem v Al Nassr",
-      "normalized": "licensable picture saudi pro league al hazem v al nassr",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-12-01T06:04:47.415Z",
-      "lastError": null,
-      "trendTitle": "al-hazem vs al-nassr",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:50:00 -0800",
-      "trendKeywords": [
-        "al",
-        "hazem",
-        "vs",
-        "nassr"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T06:04:47.415Z"
-    },
-    "شبکه ورزش زنده": {
-      "query": "شبکه ورزش زنده",
-      "normalized": "شبکه ورزش زنده",
-      "nextPage": 18,
-      "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 250,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-12-01T10:00:07.244Z",
-      "lastError": null,
-      "trendTitle": "شبکه ورزش زنده",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 28 Nov 2026 04:00:00 -0800",
-      "trendKeywords": [
-        "شبکه",
-        "ورزش",
-        "زنده"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T10:00:07.244Z"
-    },
-    "فرصت طلایی برای سپاهان در مسیر تمدید صدرنشینی دقیقی بالاخره طلسم شکنی می کند": {
-      "query": "فرصت طلایی برای سپاهان در مسیر تمدید صدرنشینی؛ دقیقی بالاخره طلسم‌شکنی می‌کند؟",
-      "normalized": "فرصت طلایی برای سپاهان در مسیر تمدید صدرنشینی دقیقی بالاخره طلسم شکنی می کند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-12-01T10:00:07.244Z",
-      "lastError": null,
-      "trendTitle": "شبکه ورزش زنده",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 28 Nov 2026 04:00:00 -0800",
-      "trendKeywords": [
-        "شبکه",
-        "ورزش",
-        "زنده"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T10:00:07.244Z"
-    },
-    "سرمربی تیم فوتبال نساجی تیم سپاهان بازار نقل وانتقالات را تحت تأثیر قرار می دهد": {
-      "query": "سرمربی تیم فوتبال نساجی: تیم سپاهان بازار نقل‌وانتقالات را تحت تأثیر قرار می‌دهد",
-      "normalized": "سرمربی تیم فوتبال نساجی تیم سپاهان بازار نقل وانتقالات را تحت تأثیر قرار می دهد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-12-01T10:20:07.791Z",
-      "lastError": null,
-      "trendTitle": "شبکه ورزش زنده",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 28 Nov 2026 04:00:00 -0800",
-      "trendKeywords": [
-        "شبکه",
-        "ورزش",
-        "زنده"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T10:20:07.791Z"
-    },
-    "کامران قاسمپور": {
-      "query": "کامران قاسمپور",
-      "normalized": "کامران قاسمپور",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 242,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-12-01T10:20:07.797Z",
-      "lastError": null,
-      "trendTitle": "کامران قاسمپور",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:40:00 -0800",
-      "trendKeywords": [
-        "کامران",
-        "قاسمپور"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T10:20:07.797Z"
-    },
-    "دوئل نخودی و قاسمپور برای دوبنده تیم ملی امتیاز ویژه نایب قهرمان جهان": {
-      "query": "دوئل نخودی و قاسمپور برای دوبنده تیم ملی؛ امتیاز ویژه نایب‌قهرمان جهان",
-      "normalized": "دوئل نخودی و قاسمپور برای دوبنده تیم ملی امتیاز ویژه نایب قهرمان جهان",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-12-01T10:20:07.797Z",
-      "lastError": null,
-      "trendTitle": "کامران قاسمپور",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:40:00 -0800",
-      "trendKeywords": [
-        "کامران",
-        "قاسمپور"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T10:20:07.797Z"
-    },
-    "اعلام چرخه انتخابی تیم های ملی کشتی آزاد و فرنگی برای جهانی ۲۰۲۷": {
-      "query": "اعلام چرخه انتخابی تیم‌های ملی کشتی آزاد و فرنگی برای جهانی ۲۰۲۷",
-      "normalized": "اعلام چرخه انتخابی تیم های ملی کشتی آزاد و فرنگی برای جهانی ۲۰۲۷",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-12-01T10:20:07.797Z",
-      "lastError": null,
-      "trendTitle": "کامران قاسمپور",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 28 Nov 2026 03:40:00 -0800",
-      "trendKeywords": [
-        "کامران",
-        "قاسمپور"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T10:20:07.797Z"
-    },
-    "ساعت بازی استقلال": {
-      "query": "ساعت بازی استقلال",
-      "normalized": "ساعت بازی استقلال",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 268,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": "2026-12-01T10:20:07.804Z",
-      "lastError": null,
-      "trendTitle": "ساعت بازی استقلال",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sat, 28 Nov 2026 04:30:00 -0800",
-      "trendKeywords": [
-        "ساعت",
-        "بازی",
-        "استقلال"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T10:20:07.804Z"
-    },
-    "ترکیب احتمالی استقلال مقابل صنعت نفت آبی ها با دست های بسته به دنبال طلسم شکنی": {
-      "query": "ترکیب احتمالی استقلال مقابل صنعت نفت؛ آبی‌ها با دست‌های بسته به دنبال طلسم‌شکنی",
-      "normalized": "ترکیب احتمالی استقلال مقابل صنعت نفت آبی ها با دست های بسته به دنبال طلسم شکنی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": null,
-      "lastError": null,
-      "trendTitle": "ساعت بازی استقلال",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sat, 28 Nov 2026 04:30:00 -0800",
-      "trendKeywords": [
-        "ساعت",
-        "بازی",
-        "استقلال"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false
-    },
-    "پورموسوی غیبت آسانی فرصتی است که باید به خوبی از آن استفاده کنیم": {
-      "query": "پورموسوی: غیبت آسانی فرصتی است که باید به‌خوبی از آن استفاده کنیم",
-      "normalized": "پورموسوی غیبت آسانی فرصتی است که باید به خوبی از آن استفاده کنیم",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
-      "createdAt": "2026-11-28T12:54:50.907Z",
-      "lastAttemptAt": null,
-      "lastError": null,
-      "trendTitle": "ساعت بازی استقلال",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sat, 28 Nov 2026 04:30:00 -0800",
-      "trendKeywords": [
-        "ساعت",
-        "بازی",
-        "استقلال"
-      ],
-      "lastTrendSeenAt": "2026-11-28T12:54:50.907Z",
-      "activeInLatestFeed": false
     },
     "رئال مادرید مقابل دپورتیوو آلاوز": {
       "query": "رئال مادرید مقابل دپورتیوو آلاوز",
@@ -935,12 +392,12 @@
     "فوتبال اینتر جنوا گزارش کیارش واحدی": {
       "query": "فوتبال اینتر - جنوا (گزارش کیارش واحدی)",
       "normalized": "فوتبال اینتر جنوا گزارش کیارش واحدی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-11-28T20:28:34.654Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T14:14:56.495Z",
       "lastError": null,
       "trendTitle": "اینتر مقابل جنوا",
       "trendTraffic": 500,
@@ -951,17 +408,19 @@
         "جنوا"
       ],
       "lastTrendSeenAt": "2026-11-28T20:28:34.654Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T14:14:56.495Z"
     },
     "ساعت بازی اینتر و جنوا در سری آ ایتالیا ترکیب و آمار": {
       "query": "ساعت بازی اینتر و جنوا در سری آ ایتالیا + ترکیب و آمار",
       "normalized": "ساعت بازی اینتر و جنوا در سری آ ایتالیا ترکیب و آمار",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-11-28T20:28:34.654Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-01T14:14:56.495Z",
       "lastError": null,
       "trendTitle": "اینتر مقابل جنوا",
       "trendTraffic": 500,
@@ -972,7 +431,9 @@
         "جنوا"
       ],
       "lastTrendSeenAt": "2026-11-28T20:28:34.654Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T14:14:56.495Z"
     },
     "باشگاه فوتبال الوصل": {
       "query": "باشگاه فوتبال الوصل",
@@ -3910,7 +3371,7 @@
         "کنکور"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.321Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:20:07.770Z"
     },
@@ -6126,7 +5587,7 @@
         "سلمانی"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.321Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:00:07.229Z"
     },
@@ -6148,7 +5609,7 @@
         "سلمانی"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.321Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:00:07.229Z"
     },
@@ -6170,7 +5631,7 @@
         "سلمانی"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.321Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:00:07.229Z"
     },
@@ -6191,7 +5652,7 @@
         "فورتنایت"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.321Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:00:07.236Z"
     },
@@ -6212,7 +5673,7 @@
         "فورتنایت"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.321Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:00:07.236Z"
     },
@@ -6233,7 +5694,7 @@
         "فورتنایت"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.321Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:00:07.236Z"
     },
@@ -6399,7 +5860,7 @@
         "ملی"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.321Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:20:07.774Z"
     },
@@ -6423,7 +5884,7 @@
         "ملی"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.321Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:20:07.774Z"
     },
@@ -6447,7 +5908,7 @@
         "ملی"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.321Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:20:07.774Z"
     },
@@ -6468,7 +5929,7 @@
         "کنکور"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.321Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:20:07.779Z"
     },
@@ -6489,7 +5950,7 @@
         "کنکور"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.321Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:20:07.779Z"
     },
@@ -6511,7 +5972,7 @@
         "ریپل"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.322Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:20:07.791Z"
     },
@@ -6533,7 +5994,7 @@
         "ریپل"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.322Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:20:07.791Z"
     },
@@ -6555,9 +6016,642 @@
         "ریپل"
       ],
       "lastTrendSeenAt": "2026-12-01T10:19:04.322Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-01T10:20:07.791Z"
+    },
+    "اذان مغرب": {
+      "query": "اذان مغرب",
+      "normalized": "اذان مغرب",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 263,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": "2026-12-01T14:14:56.489Z",
+      "lastError": null,
+      "trendTitle": "اذان مغرب",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
+      "trendKeywords": [
+        "اذان",
+        "مغرب"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T14:14:56.489Z"
+    },
+    "صلاة المغرب 4 55 جدول مواقیت الصلاة الثلاثاء 1 دیمسبر 2026 فی المنیا ومحافظات مصر": {
+      "query": "«صلاة المغرب 4,55».. جدول مواقيت الصلاة الثلاثاء 1 ديمسبر 2026 في المنيا ومحافظات مصر",
+      "normalized": "صلاة المغرب 4 55 جدول مواقیت الصلاة الثلاثاء 1 دیمسبر 2026 فی المنیا ومحافظات مصر",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": "2026-12-01T14:14:56.489Z",
+      "lastError": null,
+      "trendTitle": "اذان مغرب",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
+      "trendKeywords": [
+        "اذان",
+        "مغرب"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T14:14:56.489Z"
+    },
+    "العشاء 6 11 مساء تعرف علی مواقیت الصلاة الیوم الاثنین فی بورسعید": {
+      "query": "العشاء «6:11 مساء».. تعرف على مواقيت الصلاة اليوم الاثنين في بورسعيد",
+      "normalized": "العشاء 6 11 مساء تعرف علی مواقیت الصلاة الیوم الاثنین فی بورسعید",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": "2026-12-01T14:14:56.489Z",
+      "lastError": null,
+      "trendTitle": "اذان مغرب",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
+      "trendKeywords": [
+        "اذان",
+        "مغرب"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T14:14:56.489Z"
+    },
+    "آیزنکوت": {
+      "query": "آیزنکوت",
+      "normalized": "آیزنکوت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 2,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": "2026-12-01T14:14:56.489Z",
+      "lastError": null,
+      "trendTitle": "آیزنکوت",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "آیزنکوت"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T14:14:56.489Z"
+    },
+    "آیزنکوت با رسیدن به توافق با بنت و لاپید یک گام به نخست وزیری اسرائیل نزدیک تر شد": {
+      "query": "آیزنکوت، با رسیدن به توافق با بنت و لاپید، یک گام به نخست‌وزیری اسرائیل نزدیک‌تر شد",
+      "normalized": "آیزنکوت با رسیدن به توافق با بنت و لاپید یک گام به نخست وزیری اسرائیل نزدیک تر شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": "2026-12-01T14:14:56.489Z",
+      "lastError": null,
+      "trendTitle": "آیزنکوت",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "آیزنکوت"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T14:14:56.489Z"
+    },
+    "توافق آیزنکوت با بنت و لاپید برای تشکیل دولت ائتلافی": {
+      "query": "توافق آیزنکوت با بنت و لاپید برای تشکیل دولت ائتلافی",
+      "normalized": "توافق آیزنکوت با بنت و لاپید برای تشکیل دولت ائتلافی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": "2026-12-01T14:14:56.489Z",
+      "lastError": null,
+      "trendTitle": "آیزنکوت",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "آیزنکوت"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T14:14:56.489Z"
+    },
+    "آنفلوانزا": {
+      "query": "آنفلوانزا",
+      "normalized": "آنفلوانزا",
+      "nextPage": 13,
+      "complete": true,
+      "pagesFetched": 12,
+      "videosSeen": 177,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": "2026-12-01T14:14:56.491Z",
+      "lastError": null,
+      "trendTitle": "آنفلوانزا",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "آنفلوانزا"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T14:14:56.491Z"
+    },
+    "سه شنبه مدارس ابتدایی و چهارشنبه همه مدارس اصفهان غیرحضوری شد": {
+      "query": "سه‌شنبه مدارس ابتدایی و چهارشنبه همه مدارس اصفهان غیرحضوری شد",
+      "normalized": "سه شنبه مدارس ابتدایی و چهارشنبه همه مدارس اصفهان غیرحضوری شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": "2026-12-01T14:14:56.491Z",
+      "lastError": null,
+      "trendTitle": "آنفلوانزا",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "آنفلوانزا"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T14:14:56.491Z"
+    },
+    "تعطیلی مراکز آموزشی به خاطر آنفلوانزا به هفت استان کشیده شد": {
+      "query": "تعطیلی مراکز آموزشی به خاطر آنفلوانزا به هفت استان کشیده شد",
+      "normalized": "تعطیلی مراکز آموزشی به خاطر آنفلوانزا به هفت استان کشیده شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": "2026-12-01T14:14:56.491Z",
+      "lastError": null,
+      "trendTitle": "آنفلوانزا",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "آنفلوانزا"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T14:14:56.491Z"
+    },
+    "مسعود پزشکیان": {
+      "query": "مسعود پزشکیان",
+      "normalized": "مسعود پزشکیان",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 245,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": "2026-12-01T14:14:56.495Z",
+      "lastError": null,
+      "trendTitle": "مسعود پزشکیان",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+      "trendKeywords": [
+        "مسعود",
+        "پزشکیان"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T14:14:56.495Z"
+    },
+    "پزشکیان مجلس باید صدای همه مردم با سلایق مختلف باشد": {
+      "query": "پزشکیان: مجلس باید صدای همه مردم با سلایق مختلف باشد",
+      "normalized": "پزشکیان مجلس باید صدای همه مردم با سلایق مختلف باشد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": "2026-12-01T14:14:56.495Z",
+      "lastError": null,
+      "trendTitle": "مسعود پزشکیان",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+      "trendKeywords": [
+        "مسعود",
+        "پزشکیان"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T14:14:56.495Z"
+    },
+    "پزشکیان مجلس نماد مردم سالاری است": {
+      "query": "پزشکیان: مجلس نماد مردم سالاری است",
+      "normalized": "پزشکیان مجلس نماد مردم سالاری است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": "2026-12-01T14:14:56.495Z",
+      "lastError": null,
+      "trendTitle": "مسعود پزشکیان",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+      "trendKeywords": [
+        "مسعود",
+        "پزشکیان"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-01T14:14:56.495Z"
+    },
+    "ثبت نام سایپا": {
+      "query": "ثبت نام سایپا",
+      "normalized": "ثبت نام سایپا",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "ثبت نام سایپا",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:00:00 -0800",
+      "trendKeywords": [
+        "ثبت",
+        "نام",
+        "سایپا"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true
+    },
+    "طرح فروش کوییک s با قیمت جدید اعلام شد ۱۰ آذر": {
+      "query": "طرح فروش کوییک S با قیمت جدید اعلام شد – ۱۰ آذر",
+      "normalized": "طرح فروش کوییک s با قیمت جدید اعلام شد ۱۰ آذر",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "ثبت نام سایپا",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:00:00 -0800",
+      "trendKeywords": [
+        "ثبت",
+        "نام",
+        "سایپا"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true
+    },
+    "شرایط فروش کوییک s با افزایش بیش از نیم میلیارد اعلام شد آذر ۱۴۰۵": {
+      "query": "شرایط فروش کوییک S با افزایش بیش از نیم میلیارد اعلام شد – آذر ۱۴۰۵",
+      "normalized": "شرایط فروش کوییک s با افزایش بیش از نیم میلیارد اعلام شد آذر ۱۴۰۵",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "ثبت نام سایپا",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:00:00 -0800",
+      "trendKeywords": [
+        "ثبت",
+        "نام",
+        "سایپا"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true
+    },
+    "آیزنکوت اسرائیل": {
+      "query": "آیزنکوت اسرائیل",
+      "normalized": "آیزنکوت اسرائیل",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "آیزنکوت اسرائیل",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:50:00 -0800",
+      "trendKeywords": [
+        "آیزنکوت",
+        "اسرائیل"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true
+    },
+    "مهدی محمودیان در نامه ای بار دیگر از شکنجه خود در بازداشتگاه خبر داد": {
+      "query": "مهدی محمودیان در نامه‌ای بار دیگر از «شکنجه» خود در بازداشتگاه خبر داد",
+      "normalized": "مهدی محمودیان در نامه ای بار دیگر از شکنجه خود در بازداشتگاه خبر داد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "آیزنکوت اسرائیل",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:50:00 -0800",
+      "trendKeywords": [
+        "آیزنکوت",
+        "اسرائیل"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true
+    },
+    "ترامپ با آیزنکوت درباره ایران گفت وگو کرد نتانیاهو هوادارانش را به خیابان فراخواند": {
+      "query": "ترامپ با آیزنکوت درباره ایران گفت‌وگو کرد؛ نتانیاهو هوادارانش را به خیابان فراخواند",
+      "normalized": "ترامپ با آیزنکوت درباره ایران گفت وگو کرد نتانیاهو هوادارانش را به خیابان فراخواند",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "آیزنکوت اسرائیل",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:50:00 -0800",
+      "trendKeywords": [
+        "آیزنکوت",
+        "اسرائیل"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true
+    },
+    "باشگاه فوتبال سپاهان": {
+      "query": "باشگاه فوتبال سپاهان",
+      "normalized": "باشگاه فوتبال سپاهان",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.805Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال سپاهان",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:50:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "سپاهان"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
+      "activeInLatestFeed": true
+    },
+    "خلاصه دیدار سپاهان و نساجی با گزارش مزدک میرزایی": {
+      "query": "خلاصه دیدار سپاهان و نساجی با گزارش مزدک میرزایی",
+      "normalized": "خلاصه دیدار سپاهان و نساجی با گزارش مزدک میرزایی",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.806Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال سپاهان",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:50:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "سپاهان"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
+      "activeInLatestFeed": true
+    },
+    "هفته چهاردم لیگ برتر فوتبال ایران سپاهان نسانجی": {
+      "query": "هفته چهاردم لیگ برتر فوتبال ایران؛ سپاهان - نسانجی",
+      "normalized": "هفته چهاردم لیگ برتر فوتبال ایران سپاهان نسانجی",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.806Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال سپاهان",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:50:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "سپاهان"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
+      "activeInLatestFeed": true
+    },
+    "باشگاه فوتبال النصر عربستان سعودی": {
+      "query": "باشگاه فوتبال النصر عربستان سعودی",
+      "normalized": "باشگاه فوتبال النصر عربستان سعودی",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.806Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال النصر عربستان سعودی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "النصر",
+        "عربستان",
+        "سعودی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
+      "activeInLatestFeed": true
+    },
+    "۳ قانون سخت گیرانه رونالدو برای پسرش": {
+      "query": "۳ قانون سخت گیرانه رونالدو برای پسرش",
+      "normalized": "۳ قانون سخت گیرانه رونالدو برای پسرش",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.806Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال النصر عربستان سعودی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "النصر",
+        "عربستان",
+        "سعودی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
+      "activeInLatestFeed": true
+    },
+    "رونالدو با پسرش همبازی شد دعوت جونیور به تمرین تیم اصلی النصر": {
+      "query": "رونالدو با پسرش همبازی شد؛ دعوت جونیور به تمرین تیم اصلی النصر",
+      "normalized": "رونالدو با پسرش همبازی شد دعوت جونیور به تمرین تیم اصلی النصر",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.806Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال النصر عربستان سعودی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "النصر",
+        "عربستان",
+        "سعودی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
+      "activeInLatestFeed": true
+    },
+    "نیروهای مسلح": {
+      "query": "نیروهای مسلح",
+      "normalized": "نیروهای مسلح",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.806Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "نیروهای مسلح",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "نیروهای",
+        "مسلح"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
+      "activeInLatestFeed": true
+    },
+    "حمله حوثی ها به تاسیسات گازی عربستان هم زمان با تشدید جنگ در یمن": {
+      "query": "حمله حوثی‌ها به تاسیسات گازی عربستان هم‌زمان با تشدید جنگ در یمن",
+      "normalized": "حمله حوثی ها به تاسیسات گازی عربستان هم زمان با تشدید جنگ در یمن",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.806Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "نیروهای مسلح",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "نیروهای",
+        "مسلح"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
+      "activeInLatestFeed": true
+    },
+    "اعلام هلاکت 30 نظامی سعودی در حمله موشکی دقیق ارتش یمن": {
+      "query": "اعلام هلاکت 30 نظامی سعودی در حمله موشکی دقیق ارتش یمن",
+      "normalized": "اعلام هلاکت 30 نظامی سعودی در حمله موشکی دقیق ارتش یمن",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.806Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "نیروهای مسلح",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "نیروهای",
+        "مسلح"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
+      "activeInLatestFeed": true
+    },
+    "آرین سلیمی": {
+      "query": "آرین سلیمی",
+      "normalized": "آرین سلیمی",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.806Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "آرین سلیمی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "آرین",
+        "سلیمی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
+      "activeInLatestFeed": true
+    },
+    "صعود زندی به فینال تکواندوی گرندپری قزاقستان شکست آرین سلیمی در مبارزه تکراری فینال المپیک": {
+      "query": "صعود زندی به فینال تکواندوی گرندپری قزاقستان/شکست آرین سلیمی در مبارزه تکراری فینال المپیک",
+      "normalized": "صعود زندی به فینال تکواندوی گرندپری قزاقستان شکست آرین سلیمی در مبارزه تکراری فینال المپیک",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.806Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "آرین سلیمی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "آرین",
+        "سلیمی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
+      "activeInLatestFeed": true
+    },
+    "رئیس جمهور پزشکیان درخشش تیم ملی تکواندو ایران در رقابت های گرندپری قزاقستان را تبریک گفت": {
+      "query": "رئیس‌جمهور پزشکیان درخشش تیم ملی تکواندو ایران در رقابت‌های گرندپری قزاقستان را تبریک گفت",
+      "normalized": "رئیس جمهور پزشکیان درخشش تیم ملی تکواندو ایران در رقابت های گرندپری قزاقستان را تبریک گفت",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-01T14:14:03.806Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "آرین سلیمی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "آرین",
+        "سلیمی"
+      ],
+      "lastTrendSeenAt": "2026-12-01T14:14:03.806Z",
+      "activeInLatestFeed": true
     }
   },
   "items": {
@@ -26240,34 +26334,6 @@
       "lastTrendMatchedAt": "2026-11-29T09:50:07.058Z",
       "lastMetricsFetchedAt": "2026-11-29T09:49:31.918Z"
     },
-    "tqF9rfB": {
-      "video_code": "tqF9rfB",
-      "title": "دانلود فیلم طنز خنده دار حسن ریوندی جدید-یه باک بنزین دارین...؟ کلیپ طنز",
-      "sender_name": "کاربر فیلو",
-      "category_id": 6,
-      "duration": 614,
-      "visit_count": 32852,
-      "create_date": "7 سال پیش",
-      "styled_create_date": "7 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "حسن حبیبی",
-          "trendTitle": "حسن حبیبی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Mon, 2 Nov 2026 12:50:00 -0800",
-          "trendKeywords": [
-            "حسن",
-            "حبیبی"
-          ],
-          "page": 39
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T21:55:12.052Z"
-    },
     "6m20k27": {
       "video_code": "6m20k27",
       "title": "فینال حسن یزدانی و حریف آمریکایی قهرمانی کشتی جهان مجارستان ۲۰۲۴",
@@ -43219,10 +43285,21 @@
             "وکیل"
           ],
           "page": 8
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.811Z",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:23.418Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.491Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:39.781Z"
     },
     "t1mxLOn": {
       "video_code": "t1mxLOn",
@@ -67771,7 +67848,7 @@
       "sender_name": "علی فلاحی ::::» سلطان پلاسمای خون ایران",
       "category_id": 1,
       "duration": 349,
-      "visit_count": 949388,
+      "visit_count": 949390,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -67798,10 +67875,21 @@
             "وکیل"
           ],
           "page": 6
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.810Z",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:20.805Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.491Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:38.416Z"
     },
     "xcjbajn": {
       "video_code": "xcjbajn",
@@ -72682,7 +72770,7 @@
       "sender_name": "فیلمی",
       "category_id": 30,
       "duration": 349,
-      "visit_count": 222452,
+      "visit_count": 222454,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -72709,10 +72797,21 @@
             "وکیل"
           ],
           "page": 8
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.811Z",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:23.418Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.492Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:39.781Z"
     },
     "cAsQEpU": {
       "video_code": "cAsQEpU",
@@ -78057,34 +78156,6 @@
             "۳۵"
           ],
           "page": 37
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.912Z"
-    },
-    "PnocqLP": {
-      "video_code": "PnocqLP",
-      "title": "سریال ترکی ستاره شمالی فصل 2 قسمت ۳5 دوبله فارسی Kuzey Yildizi",
-      "sender_name": "آماندا",
-      "category_id": 3,
-      "duration": 2903,
-      "visit_count": 32770,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سوخو-۳۵",
-          "trendTitle": "سوخو-۳۵",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 3 Nov 2026 18:20:00 -0800",
-          "trendKeywords": [
-            "سوخو",
-            "۳۵"
-          ],
-          "page": 38
         }
       ],
       "lastTrendMatchedAt": "2026-11-04T03:21:52.912Z"
@@ -88382,35 +88453,6 @@
             "جبلی"
           ],
           "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T16:45:52.276Z"
-    },
-    "QvaWk4X": {
-      "video_code": "QvaWk4X",
-      "title": "بد از مرگ پیمان ادیداس زن اش ویدا ...",
-      "sender_name": "SaBoR",
-      "category_id": 11,
-      "duration": 14,
-      "visit_count": 32756,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T16:45:45.529Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پیمان جبلی",
-          "trendTitle": "پیمان جبلی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 08:10:00 -0800",
-          "trendKeywords": [
-            "پیمان",
-            "جبلی"
-          ],
-          "page": 13
         }
       ],
       "lastTrendMatchedAt": "2026-11-17T16:45:52.276Z"
@@ -109580,34 +109622,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T14:45:23.132Z"
     },
-    "bOi6TOg": {
-      "video_code": "bOi6TOg",
-      "title": "سرقت صرافی در روز روشن.........",
-      "sender_name": "شاهین",
-      "category_id": 1,
-      "duration": 62,
-      "visit_count": 32768,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T03:40:01.726Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "صرافی",
-          "trendTitle": "صرافی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 18:10:00 -0800",
-          "trendKeywords": [
-            "صرافی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T03:40:46.727Z"
-    },
     "DeCbdxw": {
       "video_code": "DeCbdxw",
       "title": "قطعه‌ای استثنایی به نام فیاشیه از سامی یوسف در یکی از کنسرت‌هایش در کشور مراکش",
@@ -110280,10 +110294,10 @@
       "sender_name": "سعید",
       "category_id": 30,
       "duration": 82,
-      "visit_count": 31166,
+      "visit_count": 31168,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:28.702Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:41.238Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -110308,9 +110322,20 @@
             "وکیل"
           ],
           "page": 12
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.813Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.492Z"
     },
     "K9t3DHG": {
       "video_code": "K9t3DHG",
@@ -143228,35 +143253,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T17:05:35.955Z"
     },
-    "343vUHw": {
-      "video_code": "343vUHw",
-      "title": "آهنگ شاد و بینظیر «محسن چاووشی» در برنامه «صداتو»",
-      "sender_name": "Ali✅",
-      "category_id": 9,
-      "duration": 44,
-      "visit_count": 32834,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:05:35.896Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "محسن فخریزاده",
-          "trendTitle": "محسن فخریزاده",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 18 Nov 2026 01:10:00 -0800",
-          "trendKeywords": [
-            "محسن",
-            "فخریزاده"
-          ],
-          "page": 35
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T17:05:35.956Z"
-    },
     "NyXFmTv": {
       "video_code": "NyXFmTv",
       "title": "دانلود فیلم سینمایی سوپر 30 دوبله فارسی",
@@ -145421,34 +145417,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-18T17:25:48.119Z"
-    },
-    "yvDwTr5": {
-      "video_code": "yvDwTr5",
-      "title": "ساخت آسان لانه برای پرنده ها بابطری پلاستیکی",
-      "sender_name": "_khallaghiat_sargarmi ",
-      "category_id": 13,
-      "duration": 237,
-      "visit_count": 32801,
-      "create_date": "6 سال پیش",
-      "styled_create_date": "6 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:24:49.554Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "آدان",
-          "trendTitle": "آدان",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 18 Nov 2026 07:40:00 -0800",
-          "trendKeywords": [
-            "آدان"
-          ],
-          "page": 38
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T17:25:48.120Z"
     },
     "D2OrXk5": {
       "video_code": "D2OrXk5",
@@ -151217,10 +151185,10 @@
       "sender_name": "کانال موفا",
       "category_id": 1,
       "duration": 108,
-      "visit_count": 32905,
+      "visit_count": 32907,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-21T07:49:33.401Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:47.532Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -151235,9 +151203,20 @@
             "دانشگاه"
           ],
           "page": 15
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-21T07:50:04.871Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.493Z"
     },
     "X58OLHt": {
       "video_code": "X58OLHt",
@@ -181330,10 +181309,10 @@
       "sender_name": "انتگرال",
       "category_id": 30,
       "duration": 277,
-      "visit_count": 1112345,
+      "visit_count": 1112346,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:19.592Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:38.416Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -181348,9 +181327,20 @@
             "وکیل"
           ],
           "page": 5
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.809Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.491Z"
     },
     "aGD5HjW": {
       "video_code": "aGD5HjW",
@@ -181358,10 +181348,10 @@
       "sender_name": "علی فلاحی ::::» سلطان پلاسمای خون ایران",
       "category_id": 1,
       "duration": 513,
-      "visit_count": 682802,
+      "visit_count": 682806,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:19.592Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:38.416Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -181376,9 +181366,20 @@
             "وکیل"
           ],
           "page": 5
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.810Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.491Z"
     },
     "5mF1PoM": {
       "video_code": "5mF1PoM",
@@ -181386,10 +181387,10 @@
       "sender_name": "انتگرال",
       "category_id": 30,
       "duration": 513,
-      "visit_count": 240736,
+      "visit_count": 240737,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:19.592Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:38.416Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -181404,9 +181405,20 @@
             "وکیل"
           ],
           "page": 5
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.810Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.491Z"
     },
     "zP3OLnp": {
       "video_code": "zP3OLnp",
@@ -181473,7 +181485,7 @@
       "visit_count": 368311,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T05:14:19.761Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:39.781Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -181498,9 +181510,20 @@
             "گفتوگو"
           ],
           "page": 2
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T05:14:56.749Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.491Z"
     },
     "JAOBzxI": {
       "video_code": "JAOBzxI",
@@ -181539,7 +181562,7 @@
       "visit_count": 74718,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:20.805Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:39.781Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -181554,9 +181577,20 @@
             "وکیل"
           ],
           "page": 6
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.810Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.491Z"
     },
     "UvHjEq8": {
       "video_code": "UvHjEq8",
@@ -181567,7 +181601,7 @@
       "visit_count": 64295,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:20.805Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:39.781Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -181582,9 +181616,20 @@
             "وکیل"
           ],
           "page": 6
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.810Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.491Z"
     },
     "sc2FLfv": {
       "video_code": "sc2FLfv",
@@ -181651,7 +181696,7 @@
       "visit_count": 141619,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:20.805Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:39.781Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -181666,9 +181711,20 @@
             "وکیل"
           ],
           "page": 6
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.810Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.491Z"
     },
     "aJxGDN1": {
       "video_code": "aJxGDN1",
@@ -181676,10 +181732,10 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 277,
-      "visit_count": 49827,
+      "visit_count": 49828,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:20.805Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:39.781Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -181694,9 +181750,20 @@
             "وکیل"
           ],
           "page": 6
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.810Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.491Z"
     },
     "Mp4EUad": {
       "video_code": "Mp4EUad",
@@ -181704,10 +181771,10 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 316,
-      "visit_count": 95531,
+      "visit_count": 95533,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:22.152Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:39.781Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -181722,9 +181789,20 @@
             "وکیل"
           ],
           "page": 7
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.810Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.491Z"
     },
     "tospVIB": {
       "video_code": "tospVIB",
@@ -181732,10 +181810,10 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 277,
-      "visit_count": 57830,
+      "visit_count": 57833,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:22.152Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:39.781Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -181750,9 +181828,20 @@
             "وکیل"
           ],
           "page": 7
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.810Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.491Z"
     },
     "sTOQY2Z": {
       "video_code": "sTOQY2Z",
@@ -181791,7 +181880,7 @@
       "visit_count": 126277,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:22.152Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:38.416Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -181806,9 +181895,20 @@
             "وکیل"
           ],
           "page": 7
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.810Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.491Z"
     },
     "c8z5V7q": {
       "video_code": "c8z5V7q",
@@ -181872,10 +181972,10 @@
       "sender_name": "مریم",
       "category_id": 30,
       "duration": 277,
-      "visit_count": 47616,
+      "visit_count": 47617,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:22.152Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:39.781Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -181890,9 +181990,20 @@
             "وکیل"
           ],
           "page": 7
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.811Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.491Z"
     },
     "kI9ErHk": {
       "video_code": "kI9ErHk",
@@ -181931,7 +182042,7 @@
       "visit_count": 121865,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:22.152Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:39.781Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -181946,9 +182057,20 @@
             "وکیل"
           ],
           "page": 7
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.811Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.492Z"
     },
     "NvjYjfS": {
       "video_code": "NvjYjfS",
@@ -182071,7 +182193,7 @@
       "visit_count": 34390,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:23.418Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:42.487Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -182086,9 +182208,20 @@
             "وکیل"
           ],
           "page": 8
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.811Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.492Z"
     },
     "GpYIqX1": {
       "video_code": "GpYIqX1",
@@ -182099,7 +182232,7 @@
       "visit_count": 107004,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:23.418Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:42.487Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -182114,9 +182247,20 @@
             "وکیل"
           ],
           "page": 8
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.811Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.492Z"
     },
     "0O6qdQu": {
       "video_code": "0O6qdQu",
@@ -182264,10 +182408,10 @@
       "sender_name": "فیلمی",
       "category_id": 1,
       "duration": 52,
-      "visit_count": 55208,
+      "visit_count": 55210,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:24.712Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:42.487Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -182282,9 +182426,20 @@
             "وکیل"
           ],
           "page": 9
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.811Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.492Z"
     },
     "nNV1mOx": {
       "video_code": "nNV1mOx",
@@ -182351,7 +182506,7 @@
       "visit_count": 73962,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:26.192Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:41.238Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -182366,9 +182521,20 @@
             "وکیل"
           ],
           "page": 10
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.811Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.492Z"
     },
     "fd0BPAv": {
       "video_code": "fd0BPAv",
@@ -182379,7 +182545,7 @@
       "visit_count": 187016,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:26.192Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:41.238Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -182394,9 +182560,20 @@
             "وکیل"
           ],
           "page": 10
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.811Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.492Z"
     },
     "Uo4wlse": {
       "video_code": "Uo4wlse",
@@ -182628,10 +182805,10 @@
       "sender_name": "الناز",
       "category_id": 8,
       "duration": 5,
-      "visit_count": 48079,
+      "visit_count": 48080,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:27.438Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:39.781Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -182646,9 +182823,20 @@
             "وکیل"
           ],
           "page": 11
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.812Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.492Z"
     },
     "PwGWPO0": {
       "video_code": "PwGWPO0",
@@ -182771,7 +182959,7 @@
       "visit_count": 124920,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:28.702Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:41.238Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -182786,9 +182974,20 @@
             "وکیل"
           ],
           "page": 12
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.812Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.492Z"
     },
     "3VOfqjA": {
       "video_code": "3VOfqjA",
@@ -182911,7 +183110,7 @@
       "visit_count": 63008,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:30.019Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:44.954Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -182926,9 +183125,20 @@
             "وکیل"
           ],
           "page": 13
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.813Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.492Z"
     },
     "ftNs8vN": {
       "video_code": "ftNs8vN",
@@ -182992,10 +183202,10 @@
       "sender_name": "نسیم سالم",
       "category_id": 30,
       "duration": 349,
-      "visit_count": 75779,
+      "visit_count": 75782,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:32.609Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:44.954Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -183010,9 +183220,20 @@
             "وکیل"
           ],
           "page": 15
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.813Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.493Z"
     },
     "Pl2aiWn": {
       "video_code": "Pl2aiWn",
@@ -183107,7 +183328,7 @@
       "visit_count": 55349,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:33.986Z",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:42.487Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -183122,9 +183343,20 @@
             "وکیل"
           ],
           "page": 16
+        },
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.814Z"
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.492Z"
     },
     "C8km2Fs": {
       "video_code": "C8km2Fs",
@@ -189659,8 +189891,182 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-01T10:20:07.803Z"
+    },
+    "PMXAtjQ": {
+      "video_code": "PMXAtjQ",
+      "title": "آموزش اذان و اقامه برای کودکان و نوجوانان مرحله به مرحله با توضیحات",
+      "sender_name": "خادم الشهدا",
+      "category_id": 7,
+      "duration": 285,
+      "visit_count": 36194,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:28.839Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "اذان مغرب",
+          "trendTitle": "اذان مغرب",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
+          "trendKeywords": [
+            "اذان",
+            "مغرب"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.486Z"
+    },
+    "1gVgmuj": {
+      "video_code": "1gVgmuj",
+      "title": "آموزش (اذان و اقامه)/ آموزش نماز/ اذان و اقامه/کلیپ آموزشی نماز",
+      "sender_name": "خادم الشهدا",
+      "category_id": 7,
+      "duration": 285,
+      "visit_count": 38102,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:30.134Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "اذان مغرب",
+          "trendTitle": "اذان مغرب",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
+          "trendKeywords": [
+            "اذان",
+            "مغرب"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.486Z"
+    },
+    "eu6KyoM": {
+      "video_code": "eu6KyoM",
+      "title": "آموزش اذان با بیان ساده و روان مرحله به مرحله/اموزش ساده اذان گفتن برای کودکان و",
+      "sender_name": "خادم الشهدا",
+      "category_id": 7,
+      "duration": 317,
+      "visit_count": 38078,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:31.333Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "اذان مغرب",
+          "trendTitle": "اذان مغرب",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
+          "trendKeywords": [
+            "اذان",
+            "مغرب"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.486Z"
+    },
+    "rQlO3cY": {
+      "video_code": "rQlO3cY",
+      "title": "حاج سعید طوسی اذان بی نظیری",
+      "sender_name": "para",
+      "category_id": 8,
+      "duration": 414,
+      "visit_count": 33050,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:31.333Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "اذان مغرب",
+          "trendTitle": "اذان مغرب",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
+          "trendKeywords": [
+            "اذان",
+            "مغرب"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.487Z"
+    },
+    "ER5cS5L": {
+      "video_code": "ER5cS5L",
+      "title": "🎥 پاسخ ساده اما عقلانی مسعود پزشکیان به شهروند حامی گشت ارشاد لینک ویدئو در این",
+      "sender_name": "رسانه تصویری کیوسک",
+      "category_id": 1,
+      "duration": 54,
+      "visit_count": 34692,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:44.954Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 6
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.493Z"
+    },
+    "7TgrpfI": {
+      "video_code": "7TgrpfI",
+      "title": "تجمع میلیونی هواداران دکتر مسعود پزشکیان و شعار یا حسین میر حسین",
+      "sender_name": "فیلو فیلم تک",
+      "category_id": 30,
+      "duration": 9,
+      "visit_count": 42759,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-01T14:14:46.345Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مسعود پزشکیان",
+          "trendTitle": "مسعود پزشکیان",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 1 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "مسعود",
+            "پزشکیان"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-01T14:14:56.493Z"
     }
   },
-  "totalPagesFetched": 19633,
-  "totalVideosSeen": 343384
+  "totalPagesFetched": 19701,
+  "totalVideosSeen": 344071
 }
