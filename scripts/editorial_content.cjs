@@ -6,6 +6,7 @@ const GENERIC_TITLE_WORDS = new Set([
   'ویدیو','ویدئو','کلیپ','فیلم','لحظه','از','در','با','به','که','را','های','و'
 ]);
 const TITLE_MAX_CHARS = 52;
+const { buildFiloTitle } = require('./filo_metadata_policy.cjs');
 
 function sourceText(fileTitle, description) {
   return [fileTitle, description].filter(Boolean).join(' ').toLocaleLowerCase('fa');
@@ -265,10 +266,8 @@ function trailingSourceEmoji(value) {
 }
 
 function persianFiloTitle(fileTitle, description = '') {
-  const title = persianFiloTitleBase(fileTitle, description);
-  const emoji = trailingSourceEmoji(fileTitle);
-  if (!title || !emoji || /\p{Extended_Pictographic}\s*$/u.test(title)) return title;
-  return title.trim() + ' ' + emoji;
+  const fallbackTitle = persianFiloTitleBase(fileTitle, description);
+  return buildFiloTitle(fileTitle, description, fallbackTitle, fileTitle, 80);
 }
 
 module.exports = { looksRelevant, persianTitle, persianFiloTitle, fitShortTitle };
