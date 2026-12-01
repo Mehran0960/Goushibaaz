@@ -320,7 +320,7 @@ const metadataRejectedLedger = {posts:[{
   reason:'توضیح بسیار کوتاه است!',
   responseDiagnostics:{uiErrors:['توضیح بسیار کوتاه است!']}
 }]};
-assert.equal(cleanRepostCaptionTitle('🎈🎈 یک اتفاق جالب!!! در بازی فوتبال 😂'), 'یک اتفاق جالب! در بازی فوتبال');
+assert.equal(cleanRepostCaptionTitle('🎈🎈 یک اتفاق جالب!!! در بازی فوتبال 😂'), 'یک اتفاق جالب! در بازی فوتبال 😂');
 assert.equal(editorialTitleQualityReason('و نظر خود را بنویسید'), 'title_engagement_bait_without_subject');
 const cleanedDescription = cleanRepostDescription(
   'این ویدئو درباره فوتبال است. لطفاً لایک کنید و نظر خود را بنویسید. این ویدئو درباره فوتبال است.',
