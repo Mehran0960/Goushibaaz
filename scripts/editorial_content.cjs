@@ -95,8 +95,8 @@ function persianTitle(fileTitle, description = '') {
     if (/freestyle|impossible|skill|parkour|مهارت|حرکت نمایشی/u.test(text)) {
       return /football|soccer|فوتبال/u.test(text) ? 'حرکت مهارتی در فوتبال' : 'اجرای یک مهارت ورزشی';
     }
-    // If the metadata is already a useful conversational headline, keep it.
-    return fitShortTitle(title);
+    return '';
+  }
   if (/\b(science experiment|experiment|optical illusion|brain teaser|puzzle|invention|technology demo)\b|آزمایش علمی|اختراع|فناوری|خطای دید|معما/.test(text)) {
     if (/unexpected|surprise|reveal|result|illusion|puzzle|غیرمنتظره|غافلگیر|نتیجه|خطای دید|معما/.test(text)) return 'نتیجه یا خطای دیدِ یک آزمایش';
     return '';
@@ -208,7 +208,8 @@ function persianFiloTitleBase(fileTitle, description = '') {
     if (/freestyle|impossible|skill|parkour|مهارت|حرکت نمایشی/u.test(text)) {
       return /football|soccer|فوتبال/u.test(text) ? 'حرکت مهارتی در فوتبال' : 'اجرای یک مهارت ورزشی';
     }
-    return '';
+    // Preserve a specific, already-conversational source headline.
+    return fitShortTitle(title);
   }
   if (/\b(optical illusion|brain teaser|puzzle)\b|خطای دید|معما/u.test(text)) {
     if (/optical illusion|illusion|خطای دید/u.test(text)) return 'خطای دید در یک تصویر';
