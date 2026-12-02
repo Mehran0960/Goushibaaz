@@ -284,7 +284,7 @@ function normalizeFiloTitleText(value) {
     .replace(/#[\p{L}\p{N}_-]+/gu, ' ')
     .replace(/@[\p{L}\p{N}_.-]+/gu, ' ')
     .replace(/\p{Extended_Pictographic}(?:\uFE0E|\uFE0F)?(?:\u200D\p{Extended_Pictographic}(?:\uFE0E|\uFE0F)?)*/gu, ' ')
-    .replace(/[\u200B-\u200F\u2060\uFE0E\uFE0F]/gu, '')
+    .replace(/[\u200B\u200D-\u200F\u2060\uFE0E\uFE0F]/gu, '')
     .split(/\s*(?:\||\/|\\\\)\s*/u)[0]
     .replace(/(?:^|[\s،؛–—-])(?:برای کلیپ(?:های)? بیشتر|کانال(?: ما| مارا)? را دنبال کنید|ما را دنبال کنید|لایک کنید|لایک کن|فالو کنید|فالو کن|subscribe|follow us|like and subscribe)[^]*$/iu, ' ')
     .replace(/[\\]+/gu, ' ')
