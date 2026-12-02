@@ -1045,8 +1045,8 @@ const shortMetadata = createRepostMetadata({
   title: 'طرز تهیه خورشت بامیه با مرغ',
   description: 'واکنش کوتاه خانواده'
 }, 'AbC1234');
-assert.equal(shortMetadata.title, 'پخت خورشت بامیه با مرغ',
-  'a concise, semantically equivalent hook should replace a wordier recipe title without emoji');
+assert.equal(shortMetadata.title, 'طرز تهیه خورشت بامیه با مرغ',
+  'a clear, concise source headline should be retained while Filo title emoji are omitted');
 assert.match(shortMetadata.description, /این ویدئو دربارهٔ/);
 assert.match(shortMetadata.description, /واکنش کوتاه خانواده/);
 assert.match(shortMetadata.description, /طرز تهیه خورشت بامیه با مرغ/);
