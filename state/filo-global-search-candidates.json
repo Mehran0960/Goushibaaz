@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-02T00:14:59.032Z",
-  "trendsFetchedAt": "2026-12-02T00:14:01.816Z",
+  "updatedAt": "2026-12-02T00:34:48.333Z",
+  "trendsFetchedAt": "2026-12-02T00:34:01.045Z",
   "trends": [
     {
       "title": "اینتر مقابل جنوا",
@@ -13,7 +13,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Tue, 1 Dec 2026 11:10:00 -0800",
-      "ageHours": 5.1
+      "ageHours": 5.4
     },
     {
       "title": "bayern vs hertha",
@@ -24,7 +24,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Tue, 1 Dec 2026 11:00:00 -0800",
-      "ageHours": 5.2
+      "ageHours": 5.6
     },
     {
       "title": "جواد عزتی",
@@ -34,7 +34,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Tue, 1 Dec 2026 11:50:00 -0800",
-      "ageHours": 4.4
+      "ageHours": 4.7
     },
     {
       "title": "هدیه",
@@ -43,7 +43,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 1 Dec 2026 12:30:00 -0800",
-      "ageHours": 3.7
+      "ageHours": 4.1
     },
     {
       "title": "هیئت علمی",
@@ -53,7 +53,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 1 Dec 2026 12:30:00 -0800",
-      "ageHours": 3.7
+      "ageHours": 4.1
     },
     {
       "title": "مایکل اولیسه",
@@ -63,7 +63,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 1 Dec 2026 12:20:00 -0800",
-      "ageHours": 3.9
+      "ageHours": 4.2
     },
     {
       "title": "۱۴۱",
@@ -72,7 +72,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 1 Dec 2026 12:10:00 -0800",
-      "ageHours": 4.1
+      "ageHours": 4.4
     }
   ],
   "queries": {
@@ -93,7 +93,7 @@
         "جواد",
         "عزتی"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
       "termination": "request_failed",
       "completedAt": "2026-12-01T22:29:54.823Z",
@@ -117,7 +117,7 @@
         "جواد",
         "عزتی"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-02T00:14:58.865Z",
@@ -142,7 +142,7 @@
         "مقابل",
         "جنوا"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-02T00:14:58.867Z",
@@ -538,12 +538,12 @@
     "قتل زن ۵۵ ساله در یکی از محلات شهر ایلام پلیس در تعقیب قاتل یا قاتلان": {
       "query": "قتل زن ۵۵ ساله در یکی از محلات شهر ایلام / پلیس در تعقیب قاتل یا قاتلان",
       "normalized": "قتل زن ۵۵ ساله در یکی از محلات شهر ایلام پلیس در تعقیب قاتل یا قاتلان",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-11-29T09:49:11.047Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-02T00:34:48.081Z",
       "lastError": null,
       "trendTitle": "پلیس",
       "trendTraffic": 100,
@@ -552,17 +552,19 @@
         "پلیس"
       ],
       "lastTrendSeenAt": "2026-11-29T09:49:11.047Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T00:34:48.081Z"
     },
     "برای روز مادر": {
       "query": "برای روز مادر",
       "normalized": "برای روز مادر",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 284,
       "createdAt": "2026-11-29T09:49:11.047Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-02T00:34:48.093Z",
       "lastError": null,
       "trendTitle": "برای روز مادر",
       "trendTraffic": 100,
@@ -572,7 +574,9 @@
         "مادر"
       ],
       "lastTrendSeenAt": "2026-11-29T09:49:11.047Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T00:34:48.093Z"
     },
     "روز مادر": {
       "query": "روز مادر",
@@ -6053,7 +6057,7 @@
         "مقابل",
         "جنوا"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-02T00:14:58.867Z",
@@ -6078,7 +6082,7 @@
         "مقابل",
         "جنوا"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-02T00:14:58.867Z",
@@ -6103,7 +6107,7 @@
         "vs",
         "hertha"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-02T00:14:58.867Z",
@@ -6155,12 +6159,12 @@
     "بورسیه همچنان پیشتاز گیشه است فروش ۲ بلیت برای یک فیلم": {
       "query": "«بورسیه» همچنان پیشتاز گیشه است؛ فروش ۲ بلیت برای یک فیلم!",
       "normalized": "بورسیه همچنان پیشتاز گیشه است فروش ۲ بلیت برای یک فیلم",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-01T22:29:07.518Z",
-      "lastAttemptAt": "2026-12-01T23:25:10.520Z",
+      "lastAttemptAt": "2026-12-02T00:34:48.068Z",
       "lastError": null,
       "trendTitle": "جواد عزتی",
       "trendTraffic": 500,
@@ -6169,20 +6173,22 @@
         "جواد",
         "عزتی"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T23:25:10.520Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-02T00:34:48.068Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-02T00:34:48.068Z"
     },
     "هدیه": {
       "query": "هدیه",
       "normalized": "هدیه",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 239,
+      "pagesFetched": 21,
+      "videosSeen": 326,
       "createdAt": "2026-12-01T22:29:07.519Z",
-      "lastAttemptAt": "2026-12-01T23:25:10.528Z",
+      "lastAttemptAt": "2026-12-02T00:34:48.072Z",
       "lastError": null,
       "trendTitle": "هدیه",
       "trendTraffic": 200,
@@ -6190,20 +6196,22 @@
       "trendKeywords": [
         "هدیه"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T23:25:10.528Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-02T00:34:48.072Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-02T00:34:48.072Z"
     },
     "ارائه کارت هدیه دیجیتال بانک سرمایه به مناسبت روز مادر به صورت غیرحضوری": {
       "query": "ارائه کارت هدیه دیجیتال بانک سرمایه به مناسبت روز مادر به صورت غیرحضوری",
       "normalized": "ارائه کارت هدیه دیجیتال بانک سرمایه به مناسبت روز مادر به صورت غیرحضوری",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-01T22:29:07.519Z",
-      "lastAttemptAt": "2026-12-01T23:25:10.528Z",
+      "lastAttemptAt": "2026-12-02T00:34:48.072Z",
       "lastError": null,
       "trendTitle": "هدیه",
       "trendTraffic": 200,
@@ -6211,20 +6219,22 @@
       "trendKeywords": [
         "هدیه"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T23:25:10.528Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-02T00:34:48.072Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-02T00:34:48.072Z"
     },
     "برای زنانی که زیباترین دلیل لبخند ما هستند فیلم": {
       "query": "برای زنانی که زیباترین دلیل لبخند ما هستند+ فیلم",
       "normalized": "برای زنانی که زیباترین دلیل لبخند ما هستند فیلم",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-01T22:29:07.519Z",
-      "lastAttemptAt": "2026-12-01T23:25:10.528Z",
+      "lastAttemptAt": "2026-12-02T00:34:48.072Z",
       "lastError": null,
       "trendTitle": "هدیه",
       "trendTraffic": 200,
@@ -6232,20 +6242,22 @@
       "trendKeywords": [
         "هدیه"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T23:25:10.528Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-02T00:34:48.072Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-02T00:34:48.072Z"
     },
     "هیئت علمی": {
       "query": "هیئت علمی",
       "normalized": "هیئت علمی",
-      "nextPage": 18,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 263,
+      "pagesFetched": 22,
+      "videosSeen": 349,
       "createdAt": "2026-12-01T22:29:07.519Z",
-      "lastAttemptAt": "2026-12-01T23:25:10.541Z",
+      "lastAttemptAt": "2026-12-02T00:34:48.075Z",
       "lastError": null,
       "trendTitle": "هیئت علمی",
       "trendTraffic": 200,
@@ -6254,20 +6266,22 @@
         "هیئت",
         "علمی"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T23:25:10.541Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-02T00:34:48.075Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-02T00:34:48.075Z"
     },
     "واکنش متقاضیان جذب هیئت علمی به پاسخ وزارت علوم درباه سن جذب": {
       "query": "واکنش متقاضیان جذب هیئت علمی به پاسخ وزارت علوم درباه سن جذب",
       "normalized": "واکنش متقاضیان جذب هیئت علمی به پاسخ وزارت علوم درباه سن جذب",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-01T22:29:07.519Z",
-      "lastAttemptAt": "2026-12-01T23:25:10.541Z",
+      "lastAttemptAt": "2026-12-02T00:34:48.075Z",
       "lastError": null,
       "trendTitle": "هیئت علمی",
       "trendTraffic": 200,
@@ -6276,20 +6290,22 @@
         "هیئت",
         "علمی"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T23:25:10.541Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-02T00:34:48.075Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-02T00:34:48.075Z"
     },
     "سیصد و هفتاد و هشتمین جلسه هیات عالی جذب در دانشگاه آزاد اسلامی برگزار شد": {
       "query": "سیصد و هفتاد و هشتمین جلسه هیات عالی جذب در دانشگاه آزاد اسلامی برگزار شد",
       "normalized": "سیصد و هفتاد و هشتمین جلسه هیات عالی جذب در دانشگاه آزاد اسلامی برگزار شد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-01T22:29:07.519Z",
-      "lastAttemptAt": "2026-12-01T23:25:10.541Z",
+      "lastAttemptAt": "2026-12-02T00:34:48.075Z",
       "lastError": null,
       "trendTitle": "هیئت علمی",
       "trendTraffic": 200,
@@ -6298,20 +6314,22 @@
         "هیئت",
         "علمی"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T23:25:10.541Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-02T00:34:48.075Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-02T00:34:48.075Z"
     },
     "مایکل اولیسه": {
       "query": "مایکل اولیسه",
       "normalized": "مایکل اولیسه",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 243,
+      "pagesFetched": 21,
+      "videosSeen": 331,
       "createdAt": "2026-12-01T22:29:07.519Z",
-      "lastAttemptAt": "2026-12-01T23:25:10.549Z",
+      "lastAttemptAt": "2026-12-02T00:34:48.078Z",
       "lastError": null,
       "trendTitle": "مایکل اولیسه",
       "trendTraffic": 200,
@@ -6320,20 +6338,22 @@
         "مایکل",
         "اولیسه"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T23:25:10.549Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-02T00:34:48.078Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-02T00:34:48.078Z"
     },
     "ابعاد گسترده حواشی موسیالا نگرانی اولیسه از رفتار مونیخی ها": {
       "query": "ابعاد گسترده حواشی موسیالا؛ نگرانی اولیسه از رفتار مونیخی‌ها",
       "normalized": "ابعاد گسترده حواشی موسیالا نگرانی اولیسه از رفتار مونیخی ها",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-01T22:29:07.519Z",
-      "lastAttemptAt": "2026-12-01T23:25:10.549Z",
+      "lastAttemptAt": "2026-12-02T00:34:48.078Z",
       "lastError": null,
       "trendTitle": "مایکل اولیسه",
       "trendTraffic": 200,
@@ -6342,20 +6362,22 @@
         "مایکل",
         "اولیسه"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T23:25:10.549Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-02T00:34:48.078Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-02T00:34:48.078Z"
     },
     "افشاگری مدیرورزشی بایرن مونیخ رئال مادرید دوبار برای اولیسه زنگ زد": {
       "query": "افشاگری مدیرورزشی بایرن مونیخ؛ رئال مادرید دوبار برای اولیسه زنگ زد!",
       "normalized": "افشاگری مدیرورزشی بایرن مونیخ رئال مادرید دوبار برای اولیسه زنگ زد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-01T22:29:07.519Z",
-      "lastAttemptAt": "2026-12-01T23:25:10.549Z",
+      "lastAttemptAt": "2026-12-02T00:34:48.078Z",
       "lastError": null,
       "trendTitle": "مایکل اولیسه",
       "trendTraffic": 200,
@@ -6364,20 +6386,22 @@
         "مایکل",
         "اولیسه"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T23:25:10.549Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-02T00:34:48.078Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-02T00:34:48.078Z"
     },
     "۱۴۱": {
       "query": "۱۴۱",
       "normalized": "۱۴۱",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 278,
+      "pagesFetched": 21,
+      "videosSeen": 373,
       "createdAt": "2026-12-01T22:29:07.519Z",
-      "lastAttemptAt": "2026-12-01T23:25:10.554Z",
+      "lastAttemptAt": "2026-12-02T00:34:48.081Z",
       "lastError": null,
       "trendTitle": "۱۴۱",
       "trendTraffic": 100,
@@ -6385,10 +6409,12 @@
       "trendKeywords": [
         "۱۴۱"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T23:25:10.554Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-02T00:34:48.081Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-02T00:34:48.081Z"
     },
     "نیم سکه در یک قدمی رکورد تاریخی دلار سکوی پرتاب قیمت شد": {
       "query": "نیم‌سکه در یک قدمی رکورد تاریخی؛ دلار سکوی پرتاب قیمت شد",
@@ -6425,7 +6451,7 @@
       "trendKeywords": [
         "۱۴۱"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-02T00:14:58.867Z"
@@ -6433,12 +6459,12 @@
     "fc bayern zwei stars verletzt bei sieg im pokal gegen hertha": {
       "query": "FC Bayern: Zwei Stars verletzt bei Sieg im Pokal gegen Hertha",
       "normalized": "fc bayern zwei stars verletzt bei sieg im pokal gegen hertha",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-01T23:24:10.417Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-02T00:34:48.081Z",
       "lastError": null,
       "trendTitle": "bayern vs hertha",
       "trendTraffic": 1000,
@@ -6448,8 +6474,10 @@
         "vs",
         "hertha"
       ],
-      "lastTrendSeenAt": "2026-12-01T23:24:10.417Z",
-      "activeInLatestFeed": false
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T00:34:48.081Z"
     },
     "wir sind nie zurückgewichen": {
       "query": "„Wir sind nie zurückgewichen“",
@@ -6469,8 +6497,8 @@
         "vs",
         "hertha"
       ],
-      "lastTrendSeenAt": "2026-12-01T23:24:10.417Z",
-      "activeInLatestFeed": false
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
+      "activeInLatestFeed": true
     },
     "aleksandar pavlović der ungewöhnliche matchwinner des fc bayern münchen": {
       "query": "Aleksandar Pavlović: Der ungewöhnliche Matchwinner des FC Bayern München",
@@ -6491,7 +6519,7 @@
         "hertha"
       ],
       "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-02T00:14:58.868Z"
     },
@@ -6514,7 +6542,7 @@
         "hertha"
       ],
       "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-02T00:14:58.868Z"
     },
@@ -6534,7 +6562,7 @@
       "trendKeywords": [
         "۱۴۱"
       ],
-      "lastTrendSeenAt": "2026-12-02T00:14:02.085Z",
+      "lastTrendSeenAt": "2026-12-02T00:34:01.713Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-02T00:14:58.868Z"
@@ -53105,34 +53133,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-03T05:06:09.145Z"
     },
-    "YLA2Glh": {
-      "video_code": "YLA2Glh",
-      "title": "انیمیشن فرشته های مهربان - فصل 1 قسمت 8 - دوبله فارسی",
-      "sender_name": "Mehrshad",
-      "category_id": 21,
-      "duration": 833,
-      "visit_count": 33429,
-      "create_date": "6 سال پیش",
-      "styled_create_date": "6 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "فرشته حسینی",
-          "trendTitle": "فرشته حسینی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 2 Nov 2026 20:30:00 -0800",
-          "trendKeywords": [
-            "فرشته",
-            "حسینی"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T05:06:09.145Z"
-    },
     "k47Q6Ze": {
       "video_code": "k47Q6Ze",
       "title": "انیمیشن فرشته های مهربان - فصل 1 قسمت 2 - دوبله فارسی",
@@ -55975,34 +55975,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-03T10:07:04.995Z"
     },
-    "fMZgjEQ": {
-      "video_code": "fMZgjEQ",
-      "title": "غیرت فردین در فیلم کوچه مردها",
-      "sender_name": "فالو مساوی با فالو",
-      "category_id": 3,
-      "duration": 191,
-      "visit_count": 33437,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "فردین هدایتی",
-          "trendTitle": "فردین هدایتی",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Tue, 3 Nov 2026 01:20:00 -0800",
-          "trendKeywords": [
-            "فردین",
-            "هدایتی"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T10:07:04.995Z"
-    },
     "xMX8NIG": {
       "video_code": "xMX8NIG",
       "title": "محمد علی فردین سوپر استار سینمای ایران",
@@ -56206,34 +56178,6 @@
       "category_id": 3,
       "duration": 60,
       "visit_count": 85769,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "فردین هدایتی",
-          "trendTitle": "فردین هدایتی",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Tue, 3 Nov 2026 01:20:00 -0800",
-          "trendKeywords": [
-            "فردین",
-            "هدایتی"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T10:07:04.996Z"
-    },
-    "SJATw0v": {
-      "video_code": "SJATw0v",
-      "title": "فیلم خوشگل خوشگلا با حضور فردین",
-      "sender_name": "فالو مساوی با فالو",
-      "category_id": 3,
-      "duration": 207,
-      "visit_count": 33393,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -95411,35 +95355,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T17:25:47.882Z"
     },
-    "MbHyIjx": {
-      "video_code": "MbHyIjx",
-      "title": "سریال نجلا فصل ۲ قسمت آخر ۳۶",
-      "sender_name": "🌙Moon clip",
-      "category_id": 3,
-      "duration": 2394,
-      "visit_count": 33424,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T17:25:25.962Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قسمت آخر برنامه شفرونی با حضور الهام اخوان و محمد شعبان‌پور (امشب ۲۵ آبان ۱۴۰۵)",
-          "trendTitle": "محمد شعبانپور",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "شعبانپور"
-          ],
-          "page": 36
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T17:25:47.890Z"
-    },
     "vGHVUca": {
       "video_code": "vGHVUca",
       "title": "قسمت آخر سریال به کجا چنین شتابان قسمت ۴۸",
@@ -106589,34 +106504,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T19:25:53.226Z"
     },
-    "cQSDmsN": {
-      "video_code": "cQSDmsN",
-      "title": "Ep33)دانلود سریال سوگند با دوبلۀ فارسی _ قسمت 33",
-      "sender_name": "Filo Series",
-      "category_id": 3,
-      "duration": 2509,
-      "visit_count": 33467,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T19:25:31.487Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پدر و مدیر مدرسه سوگند صیادی بازداشت شدند",
-          "trendTitle": "بازداشت",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "بازداشت"
-          ],
-          "page": 24
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T19:25:53.226Z"
-    },
     "hnFvhyc": {
       "video_code": "hnFvhyc",
       "title": "Ep132}دانلود سریال سوگند - قسمت ۱۳۲ - دوبله فارسی",
@@ -109981,46 +109868,6 @@
       "category_id": 21,
       "duration": 650,
       "visit_count": 13098,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T06:54:50.650Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "مریلا زارعی، سحر لطفی و حدیث میرامینی در پشت صحنه سریال «کوری» | تصاویر",
-          "trendTitle": "سحر لطفی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 21:40:00 -0800",
-          "trendKeywords": [
-            "سحر",
-            "لطفی"
-          ],
-          "page": 7
-        },
-        {
-          "query": "تصاویر سحر لطفی و حدیث میرامینی در پشت صحنه سریال «کوری»",
-          "trendTitle": "سحر لطفی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 21:40:00 -0800",
-          "trendKeywords": [
-            "سحر",
-            "لطفی"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T06:55:27.379Z"
-    },
-    "3l8vlQd": {
-      "video_code": "3l8vlQd",
-      "title": "انیمیشن برو! برو! کوری کارسون فصل 4 قسمت 6 دوبله فارسی",
-      "sender_name": "مووی باکس `ღ´-",
-      "category_id": 21,
-      "duration": 635,
-      "visit_count": 12286,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
       "lastMetricsFetchedAt": "2026-11-18T06:54:50.650Z",
@@ -132411,34 +132258,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-21T01:35:01.282Z"
     },
-    "ObIuSbi": {
-      "video_code": "ObIuSbi",
-      "title": "فیلم مسابقه تا کوهستان اسرارآمیز Race to Witch Mountain",
-      "sender_name": "moviextc",
-      "category_id": 3,
-      "duration": 5898,
-      "visit_count": 33430,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-21T07:49:47.421Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "twitch",
-          "trendTitle": "twitch",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 18 Nov 2026 02:40:00 -0800",
-          "trendKeywords": [
-            "twitch"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-21T07:50:04.886Z"
-    },
     "jF02nZF": {
       "video_code": "jF02nZF",
       "title": "فیلم ترسناک جادوگر The Witch 2015 - با زیرنویس فارسی",
@@ -150059,7 +149878,7 @@
       "visit_count": 146906,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T23:24:37.937Z",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:25.525Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -150088,7 +149907,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T23:25:10.529Z"
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.074Z"
     },
     "WS5gNiB": {
       "video_code": "WS5gNiB",
@@ -156529,35 +156348,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-23T00:40:06.225Z"
     },
-    "Z98w2SD": {
-      "video_code": "Z98w2SD",
-      "title": "مصدومیت شدید امید عالیشاه",
-      "sender_name": "ترفند خلاقیت لایف هک  ✅️",
-      "category_id": 11,
-      "duration": 21,
-      "visit_count": 33409,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-23T00:39:37.286Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "امید نورافکن",
-          "trendTitle": "امید نورافکن",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 22 Nov 2026 10:00:00 -0800",
-          "trendKeywords": [
-            "امید",
-            "نورافکن"
-          ],
-          "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-23T00:40:06.225Z"
-    },
     "pO2uWmA": {
       "video_code": "pO2uWmA",
       "title": "موزیک ویدیو امید تو محشری",
@@ -160926,10 +160716,10 @@
       "sender_name": "مولتی مدیا [فیلم، سریال، انیمیشن]",
       "category_id": 21,
       "duration": 1434,
-      "visit_count": 54937,
+      "visit_count": 54938,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T23:24:50.371Z",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:28.728Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -160957,7 +160747,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T23:25:10.549Z"
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.078Z"
     },
     "gNlaWDu": {
       "video_code": "gNlaWDu",
@@ -162138,7 +161928,7 @@
       "visit_count": 65204,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T23:24:53.955Z",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:31.120Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -162166,7 +161956,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T23:25:10.550Z"
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.080Z"
     },
     "XmQ7z77": {
       "video_code": "XmQ7z77",
@@ -178695,35 +178485,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-27T18:35:41.609Z"
     },
-    "Yu8v94X": {
-      "video_code": "Yu8v94X",
-      "title": "گوجه پروانه ای برای سالاد",
-      "sender_name": "کلیپ کده",
-      "category_id": 29,
-      "duration": 10,
-      "visit_count": 33439,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-27T18:35:13.035Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پروانه سلحشوری",
-          "trendTitle": "پروانه سلحشوری",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 27 Nov 2026 08:50:00 -0800",
-          "trendKeywords": [
-            "پروانه",
-            "سلحشوری"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-27T18:35:41.609Z"
-    },
     "u1lAnCU": {
       "video_code": "u1lAnCU",
       "title": "آموزش تزیین دیوار اتاق با پروانه های کاغذی(لطفاً یه صلوات بفرست)",
@@ -188642,7 +188403,7 @@
       "visit_count": 379896,
       "create_date": "6 سال پیش",
       "styled_create_date": "6 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T23:24:36.450Z",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:24.176Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -188660,7 +188421,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T23:25:10.529Z"
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.073Z"
     },
     "v7RtzdH": {
       "video_code": "v7RtzdH",
@@ -189048,7 +188809,7 @@
       "visit_count": 125875,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T23:24:40.459Z",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:26.925Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -189066,7 +188827,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T23:25:10.543Z"
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.076Z"
     },
     "eHSgnJ3": {
       "video_code": "eHSgnJ3",
@@ -189106,7 +188867,7 @@
       "visit_count": 39108,
       "create_date": "7 سال پیش",
       "styled_create_date": "7 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T23:24:42.089Z",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:28.263Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -189124,7 +188885,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T23:25:10.543Z"
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.076Z"
     },
     "4Axn7M5": {
       "video_code": "4Axn7M5",
@@ -189222,7 +188983,7 @@
       "visit_count": 69472,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T23:24:50.371Z",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:28.728Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -189239,7 +189000,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T23:25:10.549Z"
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.078Z"
     },
     "dcFZj9h": {
       "video_code": "dcFZj9h",
@@ -189250,7 +189011,7 @@
       "visit_count": 47244,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T23:24:50.371Z",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:28.728Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -189267,7 +189028,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T23:25:10.549Z"
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.078Z"
     },
     "ayYoTQV": {
       "video_code": "ayYoTQV",
@@ -189275,10 +189036,10 @@
       "sender_name": "zar",
       "category_id": 21,
       "duration": 1434,
-      "visit_count": 81647,
+      "visit_count": 81648,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T23:24:50.371Z",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:28.728Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -189295,7 +189056,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T23:25:10.549Z"
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.078Z"
     },
     "gpFxD0G": {
       "video_code": "gpFxD0G",
@@ -189334,7 +189095,7 @@
       "visit_count": 41411,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T23:24:53.955Z",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:31.120Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -189351,7 +189112,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T23:25:10.550Z"
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.079Z"
     },
     "qjAnU5F": {
       "video_code": "qjAnU5F",
@@ -189362,7 +189123,7 @@
       "visit_count": 35400,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T23:24:55.589Z",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:29.845Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -189379,7 +189140,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T23:25:10.550Z"
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.079Z"
     },
     "xkflxxk": {
       "video_code": "xkflxxk",
@@ -189976,8 +189737,265 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-02T00:14:58.877Z"
+    },
+    "u1Ac0A7": {
+      "video_code": "u1Ac0A7",
+      "title": "ابریشمچی زنش (مریم رجوی) رو هدیه میده به مسعود رجوی میگه: بفرما قابل نداره",
+      "sender_name": "اسنیک مامانی (فالو لطفا)",
+      "category_id": 1,
+      "duration": 60,
+      "visit_count": 332959,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:24.739Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "هدیه",
+          "trendTitle": "هدیه",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 1 Dec 2026 12:30:00 -0800",
+          "trendKeywords": [
+            "هدیه"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.071Z"
+    },
+    "XhjBheh": {
+      "video_code": "XhjBheh",
+      "title": "اموزش گرفتن اینترنت رایگان ۴گیگ هدیه همراه اول",
+      "sender_name": "فاطمه",
+      "category_id": 7,
+      "duration": 179,
+      "visit_count": 349268,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:25.710Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "هدیه",
+          "trendTitle": "هدیه",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 1 Dec 2026 12:30:00 -0800",
+          "trendKeywords": [
+            "هدیه"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.072Z"
+    },
+    "Ng5Xs79": {
+      "video_code": "Ng5Xs79",
+      "title": "فیلم | عجیب ترین مکان های دنیا که هیچ توجیه علمی ندارن",
+      "sender_name": "Ali✅",
+      "category_id": 3,
+      "duration": 59,
+      "visit_count": 194728,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:24.176Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "هیئت علمی",
+          "trendTitle": "هیئت علمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 1 Dec 2026 12:30:00 -0800",
+          "trendKeywords": [
+            "هیئت",
+            "علمی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.073Z"
+    },
+    "nA1szog": {
+      "video_code": "nA1szog",
+      "title": "ابرقدرت. صدای آواز فوق العاده. چگونه این کار را انجام می دهند - کانال علمی",
+      "sender_name": "شهر تماشا",
+      "category_id": 9,
+      "duration": 2529,
+      "visit_count": 92802,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:24.176Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "هیئت علمی",
+          "trendTitle": "هیئت علمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 1 Dec 2026 12:30:00 -0800",
+          "trendKeywords": [
+            "هیئت",
+            "علمی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.073Z"
+    },
+    "YkW6Yoy": {
+      "video_code": "YkW6Yoy",
+      "title": "فیلم اکشن و علمی تخیلی سفر : جزیره اسرارآمیز + دوبله فارسی 2012",
+      "sender_name": "فیلمبازان♾",
+      "category_id": 3,
+      "duration": 4298,
+      "visit_count": 240559,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:27.681Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "هیئت علمی",
+          "trendTitle": "هیئت علمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 1 Dec 2026 12:30:00 -0800",
+          "trendKeywords": [
+            "هیئت",
+            "علمی"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.075Z"
+    },
+    "EEtoGQL": {
+      "video_code": "EEtoGQL",
+      "title": "فیلم سینمایی جدید هندی حمله Attack 2022 دوبله فارسی اکشن ، علمی تخیلی",
+      "sender_name": "فیلمرسان",
+      "category_id": 3,
+      "duration": 6969,
+      "visit_count": 108850,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:27.681Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "هیئت علمی",
+          "trendTitle": "هیئت علمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 1 Dec 2026 12:30:00 -0800",
+          "trendKeywords": [
+            "هیئت",
+            "علمی"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.075Z"
+    },
+    "LWP5js6": {
+      "video_code": "LWP5js6",
+      "title": "سریال گودال قسمت ۱۴۱ با دوبله ی فارسی",
+      "sender_name": "اکرم ",
+      "category_id": 3,
+      "duration": 2768,
+      "visit_count": 117058,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:31.120Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "۱۴۱",
+          "trendTitle": "۱۴۱",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "۱۴۱"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.079Z"
+    },
+    "MejwGmL": {
+      "video_code": "MejwGmL",
+      "title": "قسمت 143 سریال هندی یک عشق یک جنون دوبله فارسی",
+      "sender_name": "Apratgram",
+      "category_id": 3,
+      "duration": 2325,
+      "visit_count": 36255,
+      "create_date": "5 سال پیش",
+      "styled_create_date": "5 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:31.120Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "۱۴۱",
+          "trendTitle": "۱۴۱",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "۱۴۱"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.079Z"
+    },
+    "oFKjWFT": {
+      "video_code": "oFKjWFT",
+      "title": "کلیپ کوتاه تبریک روز مادر برای استوری",
+      "sender_name": "Benjamin",
+      "category_id": 28,
+      "duration": 25,
+      "visit_count": 42298,
+      "create_date": "1 سال پیش",
+      "styled_create_date": "1 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-02T00:34:34.254Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "برای روز مادر",
+          "trendTitle": "برای روز مادر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 29 Nov 2026 01:10:00 -0800",
+          "trendKeywords": [
+            "روز",
+            "مادر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-02T00:34:48.082Z"
     }
   },
-  "totalPagesFetched": 19985,
-  "totalVideosSeen": 347338
+  "totalPagesFetched": 20032,
+  "totalVideosSeen": 347978
 }
