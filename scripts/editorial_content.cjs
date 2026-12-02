@@ -259,16 +259,9 @@ function persianFiloTitleBase(fileTitle, description = '') {
   return specific.length >= 2 ? source : '';
 }
 
-function trailingSourceEmoji(value) {
-  const match = String(value || '').trim().match(/(\p{Extended_Pictographic}(?:[\uFE0E\uFE0F\u200D\p{Extended_Pictographic}\p{Emoji_Modifier}]*)*)$/u);
-  return match ? match[1] : '';
-}
-
 function persianFiloTitle(fileTitle, description = '') {
-  const title = persianFiloTitleBase(fileTitle, description);
-  const emoji = trailingSourceEmoji(fileTitle);
-  if (!title || !emoji || /\p{Extended_Pictographic}\s*$/u.test(title)) return title;
-  return title.trim() + ' ' + emoji;
+  // Filo's own publishing guidance recommends avoiding emoji in video titles.
+  return normalizeFiloTitleText(persianFiloTitleBase(fileTitle, description));
 }
 
 
@@ -280,11 +273,6 @@ const FILO_TITLE_STOPWORDS = new Set([
   'و', 'در', 'به', 'با', 'از', 'برای', 'که', 'این', 'آن', 'یک', 'را', 'های', 'ها',
   'ویدئو', 'ویدیو', 'کلیپ', 'فیلم', 'لحظه'
 ]);
-
-function trailingFiloEmoji(value) {
-  const match = String(value || '').trim().match(/(\p{Extended_Pictographic}(?:\uFE0E|\uFE0F)?(?:\u200D\p{Extended_Pictographic}(?:\uFE0E|\uFE0F)?)*)\s*$/u);
-  return match ? match[1] : '';
-}
 
 function normalizeFiloTitleText(value) {
   return String(value || '').normalize('NFKC')
@@ -316,88 +304,112 @@ function filoTitleIsUsable(value) {
   return substantive.length >= 2;
 }
 
-function filoEmojiPool(title, context) {
-  const text = (String(title || '') + ' ' + String(context || '')).toLocaleLowerCase('fa-IR');
-  if (/پیانو|موسیقی|نوازند|آهنگ|ترانه|خوانند|guitar|piano|music|song|sing|dance|رقص/u.test(text)) {
-    return ['🎵', '🎹', '🎤', '🎧'];
-  }
-  if (/فوتبال|بسکتبال|ورزش|گل|شوت|دریبل|اسکیت|پارکور|football|soccer|basketball|sport|goal|dunk/u.test(text)) {
-    return ['⚽', '🏀', '🏆', '🔥'];
-  }
-  if (/آشپز|غذا|خوراک|پخت|کیک|شیرینی|مربا|recipe|cooking|food|baking|kitchen/u.test(text)) {
-    return ['🍳', '🍰', '🥘', '🍽️'];
-  }
-  if (/گربه|سگ|پرنده|طوطی|سنجاب|حیوان|cat|dog|bird|pet|animal|squirrel/u.test(text)) {
-    if (/گربه|cat/u.test(text)) return ['🐱', '🐾', '😺'];
-    if (/سگ|dog/u.test(text)) return ['🐶', '🐾', '🦴'];
-    return ['🐾', '🐦', '🦜'];
-  }
-  if (/باب اسفنجی|کارتون|انیمیشن|فیلم|سریال|طنز|خنده|بامزه|spongebob|cartoon|animation|movie|comedy|funny/u.test(text)) {
-    return ['🎬', '😂', '🍿', '🎭'];
-  }
-  if (/آزمایش|علم|اختراع|فناوری|ربات|هوش مصنوعی|معما|خطای دید|science|experiment|technology|robot|puzzle|invention/u.test(text)) {
-    return ['🔬', '💡', '🤖', '🧠'];
-  }
-  if (/طبیعت|جنگل|دریا|آبشار|کوه|گل|گیاه|nature|forest|ocean|waterfall|mountain|plant/u.test(text)) {
-    return ['🌿', '🌊', '🌳', '🌸'];
-  }
-  if (/سفر|گردش|مسافرت|معماری|فرهنگ|travel|tourism|architecture|culture/u.test(text)) {
-    return ['✈️', '🗺️', '🏞️', '🌍'];
-  }
-  if (/خودرو|ماشین|موتور|اتومبیل|car|vehicle|motorcycle|racing/u.test(text)) {
-    return ['🚗', '🏎️', '🛞', '🚙'];
-  }
-  if (/ساخت|نجاری|کاردستی|سفال|بازسازی|تعمیر|craft|woodwork|pottery|restoration|diy/u.test(text)) {
-    return ['🛠️', '🎨', '✨', '🔧'];
-  }
-  if (/خبر|جهان|رویداد|سیاست|اقتصاد|قانون|جامعه|خبر|news|world|politic|economy|law/u.test(text)) {
-    return ['📰', '🌍', '📌', '💬'];
-  }
-  return ['✨', '👀', '🎯', '💫', '👍', '📌'];
+const FILO_TITLE_QUALITY_WORDS = new Set([
+  'سریال', 'انیمیشن', 'کارتون', 'برنامه', 'کودک', 'قسمت', 'پارت', 'فصل',
+  'دانلود', 'جدید', 'کلیپ', 'ویدیو', 'ویدئو', 'فیلم', 'ترکی'
+]);
+
+function meaningfulFiloTitleTokens(value) {
+  return (normalizeFiloTitleText(value).toLocaleLowerCase('fa-IR').match(/[\p{L}\p{N}]+/gu) || [])
+    .filter(token => token.length > 1 &&
+      !FILO_TITLE_STOPWORDS.has(token) &&
+      !FILO_TITLE_QUALITY_WORDS.has(token));
 }
 
-function stableFiloEmojiIndex(seed, size) {
-  const value = String(seed || '');
-  let hash = 2166136261;
-  for (let i = 0; i < value.length; i++) {
-    hash ^= value.charCodeAt(i);
-    hash = Math.imul(hash, 16777619);
-  }
-  return (hash >>> 0) % Math.max(1, size);
+function filoTitleScore(value) {
+  const title = normalizeFiloTitleText(value);
+  const words = title.match(/[\p{L}\p{N}]+/gu) || [];
+  const meaningful = meaningfulFiloTitleTokens(title);
+  const unique = new Set(meaningful);
+  const separators = (title.match(/[،,؛;|]/gu) || []).length;
+  let score = 0;
+
+  if (words.length >= 3 && words.length <= 5) score += 12;
+  else if (words.length === 2 || words.length === 6) score += 6;
+  else if (words.length === 7) score -= 4;
+  else if (words.length >= 8) score -= 12;
+
+  if (title.length <= 32) score += 9;
+  else if (title.length <= 42) score += 6;
+  else if (title.length <= 52) score += 2;
+  else if (title.length <= 64) score -= 4;
+  else score -= 10;
+
+  score -= Math.max(0, meaningful.length - unique.size) * 8;
+  if (separators >= 2) score -= 8;
+  if (meaningful.length < 2) score -= 20;
+  if (/(?:لایک|فالو|دنبال\s*کن|عضو\s*شو|subscribe|follow\s*us)/iu.test(title)) score -= 40;
+  return score;
 }
 
-function fitFiloSourceTitle(value, emoji) {
+function filoTitleTokenMatches(candidateToken, evidenceToken) {
+  if (candidateToken === evidenceToken) return true;
+  if (Math.min(candidateToken.length, evidenceToken.length) < 4) return false;
+  return candidateToken.startsWith(evidenceToken) || evidenceToken.startsWith(candidateToken);
+}
+
+function fallbackTitleIsSourceSupported(candidate, sourceTitle, sourceContext) {
+  const candidateTokens = meaningfulFiloTitleTokens(candidate);
+  const evidenceTokens = meaningfulFiloTitleTokens(String(sourceTitle || '') + ' ' + String(sourceContext || ''));
+  if (candidateTokens.length < 2 || evidenceTokens.length < 2) return false;
+  const matched = candidateTokens.filter(token =>
+    evidenceTokens.some(evidence => filoTitleTokenMatches(token, evidence))
+  );
+  return matched.length >= Math.min(2, candidateTokens.length) &&
+    matched.length / candidateTokens.length >= 0.6;
+}
+
+function sourceTitleNeedsRewrite(value) {
+  const title = normalizeFiloTitleText(value);
+  const words = title.match(/[\p{L}\p{N}]+/gu) || [];
+  const meaningful = meaningfulFiloTitleTokens(title);
+  const repeated = meaningful.length > new Set(meaningful).size;
+  const separators = (title.match(/[،,؛;|]/gu) || []).length;
+  return title.length > 52 ||
+    words.length > 6 ||
+    repeated ||
+    separators >= 2 ||
+    /(?:سریال|انیمیشن|کارتون)\s+(?:قسمت|پارت)|برنامه\s+کودک/iu.test(title) ||
+    /(?:لایک|فالو|دنبال\s*کن|عضو\s*شو|subscribe|follow\s*us)/iu.test(title);
+}
+
+function preferFactualCompactFallback(sourceTitle, fallbackTitle, sourceContext) {
+  if (!sourceTitle || !fallbackTitle) return false;
+  const source = normalizeFiloTitleText(sourceTitle);
+  const fallback = normalizeFiloTitleText(fallbackTitle);
+  if (!source || !fallback || source === fallback) return false;
+  if (!sourceTitleNeedsRewrite(source)) return false;
+  if (!fallbackTitleIsSourceSupported(fallback, sourceTitle, sourceContext)) return false;
+  return filoTitleScore(fallback) >= filoTitleScore(source);
+}
+
+function fitFiloSourceTitle(value) {
   let title = normalizeFiloTitleText(value);
   if (!title) return '';
-  const suffix = String(emoji || '');
-  const contentLimit = FILO_TITLE_LIMIT - (suffix ? suffix.length + 1 : 0);
-  if (title.length > contentLimit) {
-    const prefix = title.slice(0, contentLimit + 1);
+  if (title.length > FILO_TITLE_LIMIT) {
+    const prefix = title.slice(0, FILO_TITLE_LIMIT + 1);
     const boundary = prefix.lastIndexOf(' ');
     if (boundary < 12) return '';
     title = prefix.slice(0, boundary).trim();
   }
   if (!filoTitleIsUsable(title)) return '';
-  return suffix ? title + ' ' + suffix : title;
+  return title;
 }
 
 /**
- * Keep a clean source headline as the default. Use a project-generated factual
- * fallback only when the source headline is missing, generic or malformed.
- * One topic-relevant emoji is stable per source ID, avoiding random title drift.
+ * Prefer the clean source headline when it is already concise and clear.
+ * For overloaded, repetitive or metadata-stacked titles, use the shorter
+ * factual rewrite only when its subject is supported by source title/description.
+ * Filo titles avoid emoji and put the searchable subject first.
  */
 function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbackTitle = '') {
-  const pool = filoEmojiPool(sourceTitle || fallbackTitle, sourceContext);
-  const seed = String(sourceId || (String(sourceTitle || fallbackTitle || '') + '|' + String(sourceContext || '')));
-  const selectedEmoji = pool[stableFiloEmojiIndex(seed, pool.length)];
-  const build = value => {
-    const raw = String(value || '').trim();
-    const sourceEmoji = trailingFiloEmoji(raw);
-    const cleaned = normalizeFiloTitleText(sourceEmoji ? raw.slice(0, raw.length - sourceEmoji.length) : raw);
-    if (!filoTitleIsUsable(cleaned)) return '';
-    return fitFiloSourceTitle(cleaned, sourceEmoji || selectedEmoji);
-  };
-  return build(sourceTitle) || build(fallbackTitle);
+  const source = fitFiloSourceTitle(sourceTitle);
+  const fallback = fitFiloSourceTitle(fallbackTitle);
+  if (source && fallback &&
+      preferFactualCompactFallback(source, fallback, sourceContext)) {
+    return fallback;
+  }
+  return source || fallback;
 }
 
 function isFiloLikeFollowCta(value) {
