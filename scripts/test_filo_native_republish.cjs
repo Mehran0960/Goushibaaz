@@ -1072,8 +1072,8 @@ assert.equal(createRepostMetadata({
   ...valid,
   title: 'آموزش پخت کیک شکلاتی / آموزش آشپزی / اسمرفود',
   description: 'پخت کیک شکلاتی'
-}, 'Cake001').title.startsWith('آموزش پخت کیک شکلاتی '), true,
-'category suffixes should be removed while a usable source headline is retained');
+}, 'Cake001').title, 'آموزش پخت کیک شکلاتی',
+'category suffixes should be removed and Filo title emoji omitted while retaining the source headline');
 assert.throws(() => createRepostMetadata({
   ...valid,
   title: 'پیغام توهین آمیز به یک بازیکن',
