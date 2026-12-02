@@ -1,27 +1,49 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-02T04:14:48.307Z",
-  "trendsFetchedAt": "2026-12-02T04:14:02.750Z",
+  "updatedAt": "2026-12-02T05:04:41.558Z",
+  "trendsFetchedAt": "2026-12-02T05:03:56.844Z",
   "trends": [
+    {
+      "title": "افزایش قیمت ایران خودرو تایید شد",
+      "keywords": [
+        "افزایش",
+        "قیمت",
+        "ایران",
+        "خودرو",
+        "تایید"
+      ],
+      "traffic": 2000,
+      "publishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+      "ageHours": 0.9
+    },
+    {
+      "title": "نیمکت",
+      "keywords": [
+        "نیمکت"
+      ],
+      "traffic": 2000,
+      "publishedAt": "Tue, 1 Dec 2026 19:50:00 -0800",
+      "ageHours": 1.2
+    },
     {
       "title": "هوای مشهد",
       "keywords": [
         "هوای",
         "مشهد"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Tue, 1 Dec 2026 19:20:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.7
     },
     {
       "title": "نقره",
       "keywords": [
         "نقره"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Tue, 1 Dec 2026 19:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.9
     },
     {
       "title": "آب هوا",
@@ -29,9 +51,40 @@
         "آب",
         "هوا"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Tue, 1 Dec 2026 19:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.9
+    },
+    {
+      "title": "جام حذفی فوتبال ایران",
+      "keywords": [
+        "جام",
+        "حذفی",
+        "فوتبال",
+        "ایران"
+      ],
+      "traffic": 100,
+      "publishedAt": "Tue, 1 Dec 2026 20:40:00 -0800",
+      "ageHours": 0.4
+    },
+    {
+      "title": "کارلوس کیروش",
+      "keywords": [
+        "کارلوس",
+        "کیروش"
+      ],
+      "traffic": 100,
+      "publishedAt": "Tue, 1 Dec 2026 20:20:00 -0800",
+      "ageHours": 0.7
+    },
+    {
+      "title": "همسر",
+      "keywords": [
+        "همسر"
+      ],
+      "traffic": 100,
+      "publishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+      "ageHours": 0.9
     }
   ],
   "queries": {
@@ -1518,12 +1571,12 @@
     "k dortmund schlägt das silbertablett weg": {
       "query": "(k+) Dortmund schlägt das Silbertablett weg",
       "normalized": "k dortmund schlägt das silbertablett weg",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-11-30T00:23:56.380Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-02T05:04:41.404Z",
       "lastError": null,
       "trendTitle": "dortmund vs leverkusen",
       "trendTraffic": 200,
@@ -1534,7 +1587,9 @@
         "leverkusen"
       ],
       "lastTrendSeenAt": "2026-11-30T00:23:56.380Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T05:04:41.404Z"
     },
     "nba": {
       "query": "nba",
@@ -1559,12 +1614,12 @@
     "pregame phoenix suns can get back on track in another must win vs feisty jazz": {
       "query": "PREGAME: Phoenix Suns Can Get BACK ON TRACK In Another MUST WIN vs. Feisty Jazz",
       "normalized": "pregame phoenix suns can get back on track in another must win vs feisty jazz",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-11-30T00:23:56.380Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-02T05:04:41.404Z",
       "lastError": null,
       "trendTitle": "nba",
       "trendTraffic": 100,
@@ -1573,7 +1628,9 @@
         "nba"
       ],
       "lastTrendSeenAt": "2026-11-30T00:23:56.380Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T05:04:41.404Z"
     },
     "suns vs jazz player prop bets tonight nba nov 29": {
       "query": "Suns vs Jazz Player Prop Bets Tonight – NBA, Nov. 29",
@@ -6845,13 +6902,13 @@
       "lastAttemptAt": "2026-12-02T04:14:48.046Z",
       "lastError": null,
       "trendTitle": "هوای مشهد",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 1 Dec 2026 19:20:00 -0800",
       "trendKeywords": [
         "هوای",
         "مشهد"
       ],
-      "lastTrendSeenAt": "2026-12-02T04:14:03.364Z",
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-02T04:14:48.046Z"
@@ -6867,13 +6924,13 @@
       "lastAttemptAt": "2026-12-02T04:14:48.046Z",
       "lastError": null,
       "trendTitle": "هوای مشهد",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 1 Dec 2026 19:20:00 -0800",
       "trendKeywords": [
         "هوای",
         "مشهد"
       ],
-      "lastTrendSeenAt": "2026-12-02T04:14:03.364Z",
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-02T04:14:48.046Z"
@@ -6889,13 +6946,13 @@
       "lastAttemptAt": "2026-12-02T04:14:48.046Z",
       "lastError": null,
       "trendTitle": "هوای مشهد",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 1 Dec 2026 19:20:00 -0800",
       "trendKeywords": [
         "هوای",
         "مشهد"
       ],
-      "lastTrendSeenAt": "2026-12-02T04:14:03.364Z",
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-02T04:14:48.046Z"
@@ -6911,12 +6968,12 @@
       "lastAttemptAt": "2026-12-02T04:14:48.056Z",
       "lastError": null,
       "trendTitle": "نقره",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 1 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "نقره"
       ],
-      "lastTrendSeenAt": "2026-12-02T04:14:03.364Z",
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-02T04:14:48.056Z"
@@ -6932,12 +6989,12 @@
       "lastAttemptAt": "2026-12-02T04:14:48.056Z",
       "lastError": null,
       "trendTitle": "نقره",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 1 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "نقره"
       ],
-      "lastTrendSeenAt": "2026-12-02T04:14:03.364Z",
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-02T04:14:48.056Z"
@@ -6953,12 +7010,12 @@
       "lastAttemptAt": "2026-12-02T04:14:48.057Z",
       "lastError": null,
       "trendTitle": "نقره",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 1 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "نقره"
       ],
-      "lastTrendSeenAt": "2026-12-02T04:14:03.364Z",
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-02T04:14:48.057Z"
@@ -6974,13 +7031,13 @@
       "lastAttemptAt": "2026-12-02T04:14:48.063Z",
       "lastError": null,
       "trendTitle": "آب هوا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 1 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "آب",
         "هوا"
       ],
-      "lastTrendSeenAt": "2026-12-02T04:14:03.364Z",
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-02T04:14:48.063Z"
@@ -6996,13 +7053,13 @@
       "lastAttemptAt": "2026-12-02T04:14:48.063Z",
       "lastError": null,
       "trendTitle": "آب هوا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 1 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "آب",
         "هوا"
       ],
-      "lastTrendSeenAt": "2026-12-02T04:14:03.364Z",
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-02T04:14:48.063Z"
@@ -7018,16 +7075,349 @@
       "lastAttemptAt": "2026-12-02T04:14:48.063Z",
       "lastError": null,
       "trendTitle": "آب هوا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 1 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "آب",
         "هوا"
       ],
-      "lastTrendSeenAt": "2026-12-02T04:14:03.364Z",
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-02T04:14:48.063Z"
+    },
+    "افزایش قیمت ایران خودرو تایید شد": {
+      "query": "افزایش قیمت ایران خودرو تایید شد",
+      "normalized": "افزایش قیمت ایران خودرو تایید شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": "2026-12-02T05:04:41.393Z",
+      "lastError": null,
+      "trendTitle": "افزایش قیمت ایران خودرو تایید شد",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+      "trendKeywords": [
+        "افزایش",
+        "قیمت",
+        "ایران",
+        "خودرو",
+        "تایید"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T05:04:41.393Z"
+    },
+    "افزایش قیمت ایران خودرو تایید": {
+      "query": "افزایش قیمت ایران خودرو تایید",
+      "normalized": "افزایش قیمت ایران خودرو تایید",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 5,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": "2026-12-02T05:04:41.394Z",
+      "lastError": null,
+      "trendTitle": "افزایش قیمت ایران خودرو تایید شد",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+      "trendKeywords": [
+        "افزایش",
+        "قیمت",
+        "ایران",
+        "خودرو",
+        "تایید"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T05:04:41.394Z"
+    },
+    "اختلاف نظر بر سر قیمت های جدید ایران خودرو برای صیانت از منافع سهامداران مکاتبه کرد": {
+      "query": "اختلاف‌نظر بر سر قیمت‌های جدید؛ ایران‌خودرو برای صیانت از منافع سهامداران مکاتبه کرد",
+      "normalized": "اختلاف نظر بر سر قیمت های جدید ایران خودرو برای صیانت از منافع سهامداران مکاتبه کرد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": "2026-12-02T05:04:41.394Z",
+      "lastError": null,
+      "trendTitle": "افزایش قیمت ایران خودرو تایید شد",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+      "trendKeywords": [
+        "افزایش",
+        "قیمت",
+        "ایران",
+        "خودرو",
+        "تایید"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T05:04:41.394Z"
+    },
+    "نیمکت": {
+      "query": "نیمکت",
+      "normalized": "نیمکت",
+      "nextPage": 14,
+      "complete": true,
+      "pagesFetched": 13,
+      "videosSeen": 188,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": "2026-12-02T05:04:41.397Z",
+      "lastError": null,
+      "trendTitle": "نیمکت",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 19:50:00 -0800",
+      "trendKeywords": [
+        "نیمکت"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T05:04:41.397Z"
+    },
+    "چالش های سهراب برای نبرد با ذوب آهن گل بود به سبزه نیز آراسته شد": {
+      "query": "چالش‌های سهراب برای نبرد با ذوب‌آهن؛ «گل بود به سبزه نیز آراسته شد!»",
+      "normalized": "چالش های سهراب برای نبرد با ذوب آهن گل بود به سبزه نیز آراسته شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": "2026-12-02T05:04:41.397Z",
+      "lastError": null,
+      "trendTitle": "نیمکت",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 19:50:00 -0800",
+      "trendKeywords": [
+        "نیمکت"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T05:04:41.397Z"
+    },
+    "محرومان هفته پانزدهم لیگ برتر غیبت ۲ ستاره استقلال و کاپیتان نفت": {
+      "query": "محرومان هفته پانزدهم لیگ برتر؛ غیبت ۲ ستاره استقلال و کاپیتان نفت",
+      "normalized": "محرومان هفته پانزدهم لیگ برتر غیبت ۲ ستاره استقلال و کاپیتان نفت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": "2026-12-02T05:04:41.397Z",
+      "lastError": null,
+      "trendTitle": "نیمکت",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Tue, 1 Dec 2026 19:50:00 -0800",
+      "trendKeywords": [
+        "نیمکت"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T05:04:41.397Z"
+    },
+    "جام حذفی فوتبال ایران": {
+      "query": "جام حذفی فوتبال ایران",
+      "normalized": "جام حذفی فوتبال ایران",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 247,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": "2026-12-02T05:04:41.401Z",
+      "lastError": null,
+      "trendTitle": "جام حذفی فوتبال ایران",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 20:40:00 -0800",
+      "trendKeywords": [
+        "جام",
+        "حذفی",
+        "فوتبال",
+        "ایران"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T05:04:41.401Z"
+    },
+    "حذف وقت های اضافه در جام حذفی": {
+      "query": "حذف وقت‌های اضافه در جام حذفی",
+      "normalized": "حذف وقت های اضافه در جام حذفی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": "2026-12-02T05:04:41.401Z",
+      "lastError": null,
+      "trendTitle": "جام حذفی فوتبال ایران",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 20:40:00 -0800",
+      "trendKeywords": [
+        "جام",
+        "حذفی",
+        "فوتبال",
+        "ایران"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T05:04:41.401Z"
+    },
+    "قرعه کشی مرحله دوم جام حذفی فوتبال برگزار شد": {
+      "query": "قرعه کشی مرحله دوم جام حذفی فوتبال برگزار شد",
+      "normalized": "قرعه کشی مرحله دوم جام حذفی فوتبال برگزار شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": "2026-12-02T05:04:41.401Z",
+      "lastError": null,
+      "trendTitle": "جام حذفی فوتبال ایران",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 20:40:00 -0800",
+      "trendKeywords": [
+        "جام",
+        "حذفی",
+        "فوتبال",
+        "ایران"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T05:04:41.401Z"
+    },
+    "کارلوس کیروش": {
+      "query": "کارلوس کیروش",
+      "normalized": "کارلوس کیروش",
+      "nextPage": 13,
+      "complete": true,
+      "pagesFetched": 12,
+      "videosSeen": 188,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": "2026-12-02T05:04:41.404Z",
+      "lastError": null,
+      "trendTitle": "کارلوس کیروش",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 20:20:00 -0800",
+      "trendKeywords": [
+        "کارلوس",
+        "کیروش"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T05:04:41.404Z"
+    },
+    "تونل زمان کارلوس کیروش مرگ چاره ای جز زنده ماندن نداریم": {
+      "query": "تونل زمان| کارلوس کیروش: مرگ؟ چاره‌ای جز زنده ماندن نداریم!",
+      "normalized": "تونل زمان کارلوس کیروش مرگ چاره ای جز زنده ماندن نداریم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": "2026-12-02T05:04:41.404Z",
+      "lastError": null,
+      "trendTitle": "کارلوس کیروش",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 20:20:00 -0800",
+      "trendKeywords": [
+        "کارلوس",
+        "کیروش"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T05:04:41.404Z"
+    },
+    "تونل زمان پایان افسانه کارلوس کیروش دیگر با این مربی قرارداد نمی بندیم": {
+      "query": "تونل زمان| پایان افسانه کارلوس کیروش؛ دیگر با این مربی قرارداد نمی‌بندیم",
+      "normalized": "تونل زمان پایان افسانه کارلوس کیروش دیگر با این مربی قرارداد نمی بندیم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": "2026-12-02T05:04:41.404Z",
+      "lastError": null,
+      "trendTitle": "کارلوس کیروش",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 20:20:00 -0800",
+      "trendKeywords": [
+        "کارلوس",
+        "کیروش"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-02T05:04:41.404Z"
+    },
+    "همسر": {
+      "query": "همسر",
+      "normalized": "همسر",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "همسر",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+      "trendKeywords": [
+        "همسر"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true
+    },
+    "قاضی شهریاری نمی توان بدون مطالعه جرم شناختی و روان شناختی فقط نسخه تشدید مجازات پیچید": {
+      "query": "قاضی شهریاری: نمی‌توان بدون مطالعه جرم‌شناختی و روان‌شناختی فقط نسخه تشدید مجازات پیچید",
+      "normalized": "قاضی شهریاری نمی توان بدون مطالعه جرم شناختی و روان شناختی فقط نسخه تشدید مجازات پیچید",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "همسر",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+      "trendKeywords": [
+        "همسر"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true
+    },
+    "انتقاد قاضی شهریاری از طرح تشدید مجازات پدر و جدپدری دردی را دوا نمی کند": {
+      "query": "انتقاد قاضی شهریاری از طرح تشدید مجازات پدر و جدپدری؛ دردی را دوا نمی‌کند",
+      "normalized": "انتقاد قاضی شهریاری از طرح تشدید مجازات پدر و جدپدری دردی را دوا نمی کند",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-02T05:03:57.193Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "همسر",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+      "trendKeywords": [
+        "همسر"
+      ],
+      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
+      "activeInLatestFeed": true
     }
   },
   "items": {
@@ -36898,7 +37288,7 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 101,
-      "visit_count": 11026,
+      "visit_count": 11039,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -36949,10 +37339,21 @@
             "پیاتزا"
           ],
           "page": 2
+        },
+        {
+          "query": "کارلوس کیروش",
+          "trendTitle": "کارلوس کیروش",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "کارلوس",
+            "کیروش"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.909Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:55.594Z"
+      "lastTrendMatchedAt": "2026-12-02T05:04:41.401Z",
+      "lastMetricsFetchedAt": "2026-12-02T05:04:27.586Z"
     },
     "qJOq8Rg": {
       "video_code": "qJOq8Rg",
@@ -82152,10 +82553,10 @@
       "sender_name": "سعید",
       "category_id": 11,
       "duration": 101,
-      "visit_count": 559533,
+      "visit_count": 559535,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T20:29:21.959Z",
+      "lastMetricsFetchedAt": "2026-12-02T05:04:27.586Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -82215,9 +82616,20 @@
             "قیطاسی"
           ],
           "page": 17
+        },
+        {
+          "query": "کارلوس کیروش",
+          "trendTitle": "کارلوس کیروش",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "کارلوس",
+            "کیروش"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T20:29:39.302Z"
+      "lastTrendMatchedAt": "2026-12-02T05:04:41.401Z"
     },
     "j6fJe4w": {
       "video_code": "j6fJe4w",
@@ -89446,7 +89858,7 @@
       "visit_count": 89843,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:54.520Z",
+      "lastMetricsFetchedAt": "2026-12-02T05:04:27.586Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -89495,9 +89907,20 @@
             "پیاتزا"
           ],
           "page": 1
+        },
+        {
+          "query": "کارلوس کیروش",
+          "trendTitle": "کارلوس کیروش",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "کارلوس",
+            "کیروش"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.909Z"
+      "lastTrendMatchedAt": "2026-12-02T05:04:41.401Z"
     },
     "I8fFN4Q": {
       "video_code": "I8fFN4Q",
@@ -107205,7 +107628,7 @@
       "visit_count": 7567,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T03:14:42.639Z",
+      "lastMetricsFetchedAt": "2026-12-02T05:04:21.198Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -107253,9 +107676,22 @@
             "قطر"
           ],
           "page": 1
+        },
+        {
+          "query": "جام حذفی فوتبال ایران",
+          "trendTitle": "جام حذفی فوتبال ایران",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:40:00 -0800",
+          "trendKeywords": [
+            "جام",
+            "حذفی",
+            "فوتبال",
+            "ایران"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T03:14:56.512Z"
+      "lastTrendMatchedAt": "2026-12-02T05:04:41.397Z"
     },
     "9Y0rCG0": {
       "video_code": "9Y0rCG0",
@@ -107697,10 +108133,10 @@
       "sender_name": "Amirali",
       "category_id": 11,
       "duration": 19,
-      "visit_count": 89176,
+      "visit_count": 89179,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:54.520Z",
+      "lastMetricsFetchedAt": "2026-12-02T05:04:27.586Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -107737,9 +108173,20 @@
             "پیاتزا"
           ],
           "page": 1
+        },
+        {
+          "query": "کارلوس کیروش",
+          "trendTitle": "کارلوس کیروش",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "کارلوس",
+            "کیروش"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.909Z"
+      "lastTrendMatchedAt": "2026-12-02T05:04:41.401Z"
     },
     "XxRQIae": {
       "video_code": "XxRQIae",
@@ -107747,10 +108194,10 @@
       "sender_name": "Amirali",
       "category_id": 11,
       "duration": 93,
-      "visit_count": 71703,
+      "visit_count": 71708,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:54.520Z",
+      "lastMetricsFetchedAt": "2026-12-02T05:04:27.586Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -107777,9 +108224,20 @@
             "پیاتزا"
           ],
           "page": 1
+        },
+        {
+          "query": "کارلوس کیروش",
+          "trendTitle": "کارلوس کیروش",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "کارلوس",
+            "کیروش"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.909Z"
+      "lastTrendMatchedAt": "2026-12-02T05:04:41.401Z"
     },
     "IubdN0v": {
       "video_code": "IubdN0v",
@@ -107787,10 +108245,10 @@
       "sender_name": "همه چی آزاد",
       "category_id": 11,
       "duration": 61,
-      "visit_count": 28825,
+      "visit_count": 28828,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:54.520Z",
+      "lastMetricsFetchedAt": "2026-12-02T05:04:27.586Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -107817,9 +108275,20 @@
             "پیاتزا"
           ],
           "page": 1
+        },
+        {
+          "query": "کارلوس کیروش",
+          "trendTitle": "کارلوس کیروش",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "کارلوس",
+            "کیروش"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.909Z"
+      "lastTrendMatchedAt": "2026-12-02T05:04:41.401Z"
     },
     "oWwOSaW": {
       "video_code": "oWwOSaW",
@@ -190639,6 +191108,6 @@
       "lastTrendMatchedAt": "2026-12-02T04:14:48.044Z"
     }
   },
-  "totalPagesFetched": 20217,
-  "totalVideosSeen": 350059
+  "totalPagesFetched": 20281,
+  "totalVideosSeen": 350687
 }
