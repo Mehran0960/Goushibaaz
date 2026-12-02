@@ -91,7 +91,7 @@ const MAX_PACING_WAIT_MS = 0;
 const MAX_DETAIL_CHECKS = 90;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 8;
-const TITLE_REWRITE_POLICY_VERSION = 14;
+const TITLE_REWRITE_POLICY_VERSION = 15;
 const FILO_TITLE_MIN_CHARS = 12;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -1781,6 +1781,9 @@ function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCo
   try { cleaned = primaryEditorialTitleSegment(cleanRepostCaptionTitle(sourceTitle)); } catch { cleaned = ''; }
 
   const rules = [
+    [/^ناستیا\s+استیسی\s+ناستیا[\s،,]+ناستیا\s+و\s+بابایی[\s،,]+برنامه\s+کودک\s+ناستیا[\s،,]+چالش$/u,()=>['ناستیا و استیسی چالش با بابایی']],
+    [/^(?:فراگمان|فراغمان|تیزر|تریلر|پیش.?نمایش)\s+(?:اول\s+)?قسمت\s+([0-9۰-۹]+|اول|دوم|سوم|چهارم|پنجم|ششم|هفتم|هشتم|نهم|دهم|یازدهم|دوازدهم)\s+سریال\s+(ترکی\s+)?(.+)$/u,m=>['سریال '+(m[2]||'')+m[3]+' قسمت '+m[1]]],
+    [/^(.+?)\s*[:،]\s*(?:انیمیشن|کارتون|سریال)\s+(?:قسمت|پارت)\s*(.+)$/u,m=>[m[1]+' قسمت '+m[2]]],
     [/^آموزش\s+(?:پخت|پختن)\s+(.+)$/u,m=>['روش پخت '+m[1]]],
     [/^آموزش\s+(?:ساخت|درست کردن)\s+(.+)$/u,m=>['روش ساخت '+m[1]]],
     [/^بلوچی\s+آهنگ\s+بلوچی\s+(.+)$/u,m=>['ترانه بلوچی «'+m[1]+'»']],
