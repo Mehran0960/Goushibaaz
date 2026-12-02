@@ -1045,9 +1045,8 @@ const shortMetadata = createRepostMetadata({
   title: 'طرز تهیه خورشت بامیه با مرغ',
   description: 'واکنش کوتاه خانواده'
 }, 'AbC1234');
-assert.ok(shortMetadata.title.startsWith('طرز تهیه خورشت بامیه با مرغ '),
-  'a suitable source title must be retained instead of replacing it with an editorial rewrite');
-assert.match(shortMetadata.title, /\p{Extended_Pictographic}\s*$/u);
+assert.equal(shortMetadata.title, 'پخت خورشت بامیه با مرغ',
+  'a concise, semantically equivalent hook should replace a wordier recipe title without emoji');
 assert.match(shortMetadata.description, /این ویدئو دربارهٔ/);
 assert.match(shortMetadata.description, /واکنش کوتاه خانواده/);
 assert.match(shortMetadata.description, /طرز تهیه خورشت بامیه با مرغ/);
