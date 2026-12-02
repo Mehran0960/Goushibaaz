@@ -36,11 +36,11 @@ for (const title of [
 }
 
 
-assert.equal(persianFiloTitle("Piano performance for Mother's Day ❤️", ''), 'پیانو نوازی برای روز مادر ❤️',
+assert.equal(persianFiloTitle("Piano performance for Mother's Day ❤️", ''), 'پیانو نوازی برای روز مادر',
   'piano and occasion metadata should produce a specific, concise Persian title and keep source emoji');
 assert.equal(persianFiloTitle('SpongeBob SquarePants animation', ''), 'انیمیشن باب اسفنجی',
   'a named animation should be titled by its subject, not a generic entertainment hook');
-assert.equal(persianFiloTitle('ورزش نکنی سنگین تری 😂', ''), 'ورزش نکنی سنگین تری 😂',
+assert.equal(persianFiloTitle('ورزش نکنی سنگین تری 😂', ''), 'ورزش نکنی سنگین تری',
   'a natural conversational sports title should be retained, including its source emoji');
 
 
@@ -50,10 +50,8 @@ const pianoSource = buildFiloSourceTitle(
   'اجرای موسیقی با پیانو',
   'نوازندگی پیانو'
 );
-assert.ok(pianoSource.startsWith('پیانو نوازی برای روز مادر '),
-  'the cleaned source title must remain primary');
-assert.match(pianoSource, /\p{Extended_Pictographic}\s*$/u,
-  'a relevant emoji must be appended to the source title');
+assert.equal(pianoSource, 'پیانو نوازی برای روز مادر',
+  'the clean source title remains primary when already concise, and Filo title emoji are omitted');
 assert.equal(pianoSource, buildFiloSourceTitle(
   'پیانو نوازی برای روز مادر',
   'piano-source-123',
@@ -62,12 +60,34 @@ assert.equal(pianoSource, buildFiloSourceTitle(
 ), 'the emoji must remain deterministic for the same source');
 assert.equal(
   buildFiloSourceTitle('ورزش نکنی سنگین تری 😂', 'native-emoji-1', 'ورزش', ''),
-  'ورزش نکنی سنگین تری 😂',
-  'a terminal emoji already supplied by the source must be preserved without adding another'
+  'ورزش نکنی سنگین تری',
+  'Filo video titles omit source emoji as recommended by the platform'
 );
 const fallbackWithEmoji = buildFiloSourceTitle('ویدئوی جدید', 'weak-source', '', 'شوت مهارتی در فوتبال');
-assert.ok(fallbackWithEmoji.startsWith('شوت مهارتی در فوتبال '),
-  'generic source titles must use the existing factual fallback');
+assert.equal(fallbackWithEmoji, 'شوت مهارتی در فوتبال',
+  'generic source titles must use a factual fallback without emoji');
+
+assert.equal(
+  buildFiloSourceTitle(
+    'ناستیا استیسی ناستیا، ناستیا و بابایی، برنامه کودک ناستیا، چالش',
+    'nastya-title-1',
+    'چالش ناستیا و استیسی همراه با بابایی',
+    'ناستیا و استیسی چالش با بابایی'
+  ),
+  'ناستیا و استیسی چالش با بابایی',
+  'a repetitive keyword-stuffed source title must yield to a shorter, source-supported hook'
+);
+assert.equal(
+  buildFiloSourceTitle(
+    'دارک ماشین: انیمیشن قسمت هشتم',
+    'dark-machine-8',
+    'انیمیشن دارک ماشین، قسمت هشتم',
+    'دارک ماشین قسمت هشتم'
+  ),
+  'دارک ماشین قسمت هشتم',
+  'a title should retain the named series and episode while dropping redundant metadata labels'
+);
+
 const caption = appendFiloCallToAction([
   'شرح اصلی ویدئو درباره اجرای پیانو و فضای مراسم است.',
   'برای دیدن ویدئوهای بیشتر گوشی‌باز را در فیلو دنبال کنید.',

@@ -725,6 +725,23 @@ assert.equal(editorialTitleQualityReason('پارت ۱۹'), 'title_generic_episod
 assert.equal(editorialTitleQualityReason('روش پخت خورشت بامیه با مرغ'), null,
   'specific subject-driven cooking titles must remain eligible');
 
+
+assert.equal(
+  createDistinctRepostTitle('ناستیا استیسی ناستیا، ناستیا و بابایی، برنامه کودک ناستیا، چالش'),
+  'ناستیا و استیسی چالش با بابایی',
+  'the Nastya source title should drop repeated names and generic category stuffing'
+);
+assert.equal(
+  createDistinctRepostTitle('فراگمان اول قسمت یازدهم سریال ترکی امور اوستا'),
+  'سریال ترکی امور اوستا قسمت یازدهم',
+  'a series title should lead with the actual series and retain its episode number'
+);
+assert.equal(
+  createDistinctRepostTitle('دارک ماشین: انیمیشن قسمت هشتم'),
+  'دارک ماشین قسمت هشتم',
+  'a named animation and its episode number should survive compact rewriting'
+);
+
 assert.equal(compactHookTitle('روش پخت خورشت بامیه با مرغ'), 'پخت خورشت بامیه با مرغ');
 assert.equal(compactHookTitle('روش یزدی ها برای پاک کردن انار'), 'پاک‌کردن انار به سبک یزدی‌ها');
 assert.equal(compactHookTitle('سنجاب در حال خوردن آجیل'), 'سنجاب آجیل می‌خورد');
@@ -942,7 +959,7 @@ cacheCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   'title_without_safe_editorial_rewrite',Date.parse('2026-11-04T12:00:00.000Z'));
 assert.ok(getCachedCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   Date.parse('2026-11-04T13:00:00.000Z')));
-assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 14);
+assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 15);
 assert.equal(isTitleRewriteRejectionReason('title_without_safe_editorial_rewrite'), true);
 assert.equal(isTitleRewriteRejectionReason('title_promotional_or_call_to_action'), true);
 assert.equal(isTitleRewriteRejectionReason('title_generic_episode_label'), true);
@@ -1028,9 +1045,8 @@ const shortMetadata = createRepostMetadata({
   title: 'طرز تهیه خورشت بامیه با مرغ',
   description: 'واکنش کوتاه خانواده'
 }, 'AbC1234');
-assert.ok(shortMetadata.title.startsWith('طرز تهیه خورشت بامیه با مرغ '),
-  'a suitable source title must be retained instead of replacing it with an editorial rewrite');
-assert.match(shortMetadata.title, /\p{Extended_Pictographic}\s*$/u);
+assert.equal(shortMetadata.title, 'طرز تهیه خورشت بامیه با مرغ',
+  'a clear, concise source headline should be retained while Filo title emoji are omitted');
 assert.match(shortMetadata.description, /این ویدئو دربارهٔ/);
 assert.match(shortMetadata.description, /واکنش کوتاه خانواده/);
 assert.match(shortMetadata.description, /طرز تهیه خورشت بامیه با مرغ/);
@@ -1056,8 +1072,8 @@ assert.equal(createRepostMetadata({
   ...valid,
   title: 'آموزش پخت کیک شکلاتی / آموزش آشپزی / اسمرفود',
   description: 'پخت کیک شکلاتی'
-}, 'Cake001').title.startsWith('آموزش پخت کیک شکلاتی '), true,
-'category suffixes should be removed while a usable source headline is retained');
+}, 'Cake001').title, 'آموزش پخت کیک شکلاتی',
+'category suffixes should be removed and Filo title emoji omitted while retaining the source headline');
 assert.throws(() => createRepostMetadata({
   ...valid,
   title: 'پیغام توهین آمیز به یک بازیکن',
