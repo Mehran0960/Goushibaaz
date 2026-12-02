@@ -725,6 +725,23 @@ assert.equal(editorialTitleQualityReason('پارت ۱۹'), 'title_generic_episod
 assert.equal(editorialTitleQualityReason('روش پخت خورشت بامیه با مرغ'), null,
   'specific subject-driven cooking titles must remain eligible');
 
+
+assert.equal(
+  createDistinctRepostTitle('ناستیا استیسی ناستیا، ناستیا و بابایی، برنامه کودک ناستیا، چالش'),
+  'ناستیا و استیسی چالش با بابایی',
+  'the Nastya source title should drop repeated names and generic category stuffing'
+);
+assert.equal(
+  createDistinctRepostTitle('فراگمان اول قسمت یازدهم سریال ترکی امور اوستا'),
+  'سریال ترکی امور اوستا قسمت یازدهم',
+  'a series title should lead with the actual series and retain its episode number'
+);
+assert.equal(
+  createDistinctRepostTitle('دارک ماشین: انیمیشن قسمت هشتم'),
+  'دارک ماشین قسمت هشتم',
+  'a named animation and its episode number should survive compact rewriting'
+);
+
 assert.equal(compactHookTitle('روش پخت خورشت بامیه با مرغ'), 'پخت خورشت بامیه با مرغ');
 assert.equal(compactHookTitle('روش یزدی ها برای پاک کردن انار'), 'پاک‌کردن انار به سبک یزدی‌ها');
 assert.equal(compactHookTitle('سنجاب در حال خوردن آجیل'), 'سنجاب آجیل می‌خورد');
