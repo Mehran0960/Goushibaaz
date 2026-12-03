@@ -1,26 +1,16 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-03T04:54:48.984Z",
-  "trendsFetchedAt": "2026-12-03T04:54:02.013Z",
+  "updatedAt": "2026-12-03T05:55:14.474Z",
+  "trendsFetchedAt": "2026-12-03T05:54:24.380Z",
   "trends": [
     {
       "title": "سایپا",
       "keywords": [
         "سایپا"
       ],
-      "traffic": 2000,
+      "traffic": 5000,
       "publishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
-      "ageHours": 0.6
-    },
-    {
-      "title": "مسعود پزشکیان",
-      "keywords": [
-        "مسعود",
-        "پزشکیان"
-      ],
-      "traffic": 500,
-      "publishedAt": "Wed, 2 Dec 2026 19:20:00 -0800",
       "ageHours": 1.6
     },
     {
@@ -31,9 +21,19 @@
         "معدن",
         "تجارت"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Wed, 2 Dec 2026 20:30:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 1.4
+    },
+    {
+      "title": "هوای مشهد",
+      "keywords": [
+        "هوای",
+        "مشهد"
+      ],
+      "traffic": 200,
+      "publishedAt": "Wed, 2 Dec 2026 21:10:00 -0800",
+      "ageHours": 0.7
     },
     {
       "title": "تپسی",
@@ -42,16 +42,36 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 2 Dec 2026 20:00:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.9
     },
     {
-      "title": "سیدنی",
+      "title": "هوای قم",
       "keywords": [
-        "سیدنی"
+        "هوای",
+        "قم"
       ],
-      "traffic": 200,
-      "publishedAt": "Wed, 2 Dec 2026 19:30:00 -0800",
-      "ageHours": 1.4
+      "traffic": 100,
+      "publishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
+      "ageHours": 1.6
+    },
+    {
+      "title": "hava durumu",
+      "keywords": [
+        "hava",
+        "durumu"
+      ],
+      "traffic": 100,
+      "publishedAt": "Wed, 2 Dec 2026 20:00:00 -0800",
+      "ageHours": 1.9
+    },
+    {
+      "title": "погода",
+      "keywords": [
+        "погода"
+      ],
+      "traffic": 100,
+      "publishedAt": "Wed, 2 Dec 2026 20:00:00 -0800",
+      "ageHours": 1.9
     }
   ],
   "queries": {
@@ -1099,12 +1119,12 @@
     "بهتاش فریبا": {
       "query": "بهتاش فریبا",
       "normalized": "بهتاش فریبا",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 254,
       "createdAt": "2026-11-30T09:34:03.611Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T05:55:14.315Z",
       "lastError": null,
       "trendTitle": "بهتاش فریبا",
       "trendTraffic": 200,
@@ -1114,17 +1134,19 @@
         "فریبا"
       ],
       "lastTrendSeenAt": "2026-11-30T09:34:03.611Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T05:55:14.315Z"
     },
     "رمزگشایی از دعوای غیرمنتظره سهراب و بهتاش تضاد سنت و مدرنیته": {
       "query": "رمزگشایی از دعوای غیرمنتظره سهراب و بهتاش؛ تضاد سنت و مدرنیته!",
       "normalized": "رمزگشایی از دعوای غیرمنتظره سهراب و بهتاش تضاد سنت و مدرنیته",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-11-30T09:34:03.611Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T05:55:14.315Z",
       "lastError": null,
       "trendTitle": "بهتاش فریبا",
       "trendTraffic": 200,
@@ -1134,7 +1156,9 @@
         "فریبا"
       ],
       "lastTrendSeenAt": "2026-11-30T09:34:03.611Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T05:55:14.315Z"
     },
     "فکر نمی کنم کیفیت زمین تمرین استقلال ارتباطی به این آقایان داشته باشد سهراب بختیاری زاده نباید به حرف کمیته فنی گوش کند": {
       "query": "فکر نمی‌کنم کیفیت زمین تمرین استقلال ارتباطی به این آقایان داشته باشد/ سهراب بختیاری‌زاده نباید به حرف کمیته فنی گوش کند",
@@ -2217,22 +2241,24 @@
     "hava durumu": {
       "query": "hava durumu",
       "normalized": "hava durumu",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 13,
       "createdAt": "2026-12-01T05:13:59.227Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T05:55:14.303Z",
       "lastError": null,
       "trendTitle": "hava durumu",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 30 Nov 2026 19:30:00 -0800",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 20:00:00 -0800",
       "trendKeywords": [
         "hava",
         "durumu"
       ],
-      "lastTrendSeenAt": "2026-12-01T05:13:59.227Z",
-      "activeInLatestFeed": false
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T05:55:14.303Z"
     },
     "soğuk hava ne kadar sürecek": {
       "query": "Soğuk hava ne kadar sürecek?",
@@ -3523,7 +3549,7 @@
         "پزشکیان"
       ],
       "lastTrendSeenAt": "2026-12-03T04:54:02.354Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-03T03:59:49.730Z",
       "refreshOnly": false,
@@ -5252,24 +5278,26 @@
     "هوای مشهد": {
       "query": "هوای مشهد",
       "normalized": "هوای مشهد",
-      "nextPage": 18,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 262,
+      "pagesFetched": 22,
+      "videosSeen": 361,
       "createdAt": "2026-12-02T04:14:03.364Z",
-      "lastAttemptAt": "2026-12-02T04:14:48.046Z",
+      "lastAttemptAt": "2026-12-03T05:55:14.305Z",
       "lastError": null,
       "trendTitle": "هوای مشهد",
       "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 1 Dec 2026 19:20:00 -0800",
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
         "هوای",
         "مشهد"
       ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T04:14:48.046Z"
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-03T05:55:14.305Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-03T05:55:14.305Z"
     },
     "کیفیت هوای شهر مشهد ناسالم است": {
       "query": "کیفیت هوای شهر مشهد «ناسالم» است",
@@ -5296,24 +5324,26 @@
     "هوای کلانشهر مشهد برای دومین روز پیاپی آلوده است": {
       "query": "هوای کلانشهر مشهد برای دومین روز پیاپی آلوده است",
       "normalized": "هوای کلانشهر مشهد برای دومین روز پیاپی آلوده است",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-02T04:14:03.364Z",
-      "lastAttemptAt": "2026-12-02T04:14:48.046Z",
+      "lastAttemptAt": "2026-12-03T05:55:14.305Z",
       "lastError": null,
       "trendTitle": "هوای مشهد",
       "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 1 Dec 2026 19:20:00 -0800",
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
         "هوای",
         "مشهد"
       ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T04:14:48.046Z"
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-03T05:55:14.305Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-03T05:55:14.305Z"
     },
     "نقره": {
       "query": "نقره",
@@ -11786,7 +11816,7 @@
         "سیدنی"
       ],
       "lastTrendSeenAt": "2026-12-03T04:54:02.354Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T03:59:49.743Z"
     },
@@ -11801,12 +11831,12 @@
       "lastAttemptAt": "2026-12-03T04:54:48.730Z",
       "lastError": null,
       "trendTitle": "سایپا",
-      "trendTraffic": 2000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "سایپا"
       ],
-      "lastTrendSeenAt": "2026-12-03T04:54:02.354Z",
+      "lastTrendSeenAt": "2026-12-03T05:54:24.701Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.730Z"
@@ -11822,12 +11852,12 @@
       "lastAttemptAt": "2026-12-03T04:54:48.730Z",
       "lastError": null,
       "trendTitle": "سایپا",
-      "trendTraffic": 2000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "سایپا"
       ],
-      "lastTrendSeenAt": "2026-12-03T04:54:02.354Z",
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.730Z"
@@ -11843,12 +11873,12 @@
       "lastAttemptAt": "2026-12-03T04:54:48.730Z",
       "lastError": null,
       "trendTitle": "سایپا",
-      "trendTraffic": 2000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "سایپا"
       ],
-      "lastTrendSeenAt": "2026-12-03T04:54:02.354Z",
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.730Z"
@@ -11871,7 +11901,7 @@
         "پزشکیان"
       ],
       "lastTrendSeenAt": "2026-12-03T04:54:02.354Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.730Z"
     },
@@ -11893,7 +11923,7 @@
         "پزشکیان"
       ],
       "lastTrendSeenAt": "2026-12-03T04:54:02.354Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.730Z"
     },
@@ -11908,7 +11938,7 @@
       "lastAttemptAt": "2026-12-03T04:54:48.730Z",
       "lastError": null,
       "trendTitle": "وزیر صنعت، معدن و تجارت",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Wed, 2 Dec 2026 20:30:00 -0800",
       "trendKeywords": [
         "وزیر",
@@ -11916,7 +11946,7 @@
         "معدن",
         "تجارت"
       ],
-      "lastTrendSeenAt": "2026-12-03T04:54:02.354Z",
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.730Z"
@@ -11932,7 +11962,7 @@
       "lastAttemptAt": "2026-12-03T04:54:48.730Z",
       "lastError": null,
       "trendTitle": "وزیر صنعت، معدن و تجارت",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Wed, 2 Dec 2026 20:30:00 -0800",
       "trendKeywords": [
         "وزیر",
@@ -11940,7 +11970,7 @@
         "معدن",
         "تجارت"
       ],
-      "lastTrendSeenAt": "2026-12-03T04:54:02.354Z",
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.730Z"
@@ -11956,7 +11986,7 @@
       "lastAttemptAt": "2026-12-03T04:54:48.730Z",
       "lastError": null,
       "trendTitle": "وزیر صنعت، معدن و تجارت",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Wed, 2 Dec 2026 20:30:00 -0800",
       "trendKeywords": [
         "وزیر",
@@ -11964,7 +11994,7 @@
         "معدن",
         "تجارت"
       ],
-      "lastTrendSeenAt": "2026-12-03T04:54:02.354Z",
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.730Z"
@@ -11985,7 +12015,7 @@
       "trendKeywords": [
         "تپسی"
       ],
-      "lastTrendSeenAt": "2026-12-03T04:54:02.354Z",
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.737Z"
@@ -12006,7 +12036,7 @@
       "trendKeywords": [
         "تپسی"
       ],
-      "lastTrendSeenAt": "2026-12-03T04:54:02.354Z",
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.737Z"
@@ -12027,10 +12057,205 @@
       "trendKeywords": [
         "تپسی"
       ],
-      "lastTrendSeenAt": "2026-12-03T04:54:02.354Z",
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.737Z"
+    },
+    "کیفیت هوای ۲ منطقه مشهد در وضعیت قرمز است": {
+      "query": "کیفیت هوای ۲ منطقه مشهد در وضعیت قرمز است",
+      "normalized": "کیفیت هوای ۲ منطقه مشهد در وضعیت قرمز است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T05:54:24.702Z",
+      "lastAttemptAt": "2026-12-03T05:55:14.305Z",
+      "lastError": null,
+      "trendTitle": "هوای مشهد",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "هوای",
+        "مشهد"
+      ],
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T05:55:14.305Z"
+    },
+    "هوای قم": {
+      "query": "هوای قم",
+      "normalized": "هوای قم",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 260,
+      "createdAt": "2026-12-03T05:54:24.702Z",
+      "lastAttemptAt": "2026-12-03T05:55:14.311Z",
+      "lastError": null,
+      "trendTitle": "هوای قم",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
+      "trendKeywords": [
+        "هوای",
+        "قم"
+      ],
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T05:55:14.311Z"
+    },
+    "بارش باران و برف در ارتفاعات قم طی دو روز آینده": {
+      "query": "بارش باران و برف در ارتفاعات قم طی دو روز آینده",
+      "normalized": "بارش باران و برف در ارتفاعات قم طی دو روز آینده",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T05:54:24.702Z",
+      "lastAttemptAt": "2026-12-03T05:55:14.311Z",
+      "lastError": null,
+      "trendTitle": "هوای قم",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
+      "trendKeywords": [
+        "هوای",
+        "قم"
+      ],
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T05:55:14.311Z"
+    },
+    "هشدار نارنجی هواشناسی در قم بارش باران و برف در راه است": {
+      "query": "هشدار نارنجی هواشناسی در قم؛ بارش باران و برف در راه است",
+      "normalized": "هشدار نارنجی هواشناسی در قم بارش باران و برف در راه است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T05:54:24.702Z",
+      "lastAttemptAt": "2026-12-03T05:55:14.311Z",
+      "lastError": null,
+      "trendTitle": "هوای قم",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
+      "trendKeywords": [
+        "هوای",
+        "قم"
+      ],
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T05:55:14.311Z"
+    },
+    "samsun da hava durumu 3 aralık perşembe": {
+      "query": "Samsun'da hava durumu 3 Aralık Perşembe",
+      "normalized": "samsun da hava durumu 3 aralık perşembe",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T05:54:24.702Z",
+      "lastAttemptAt": "2026-12-03T05:55:14.311Z",
+      "lastError": null,
+      "trendTitle": "hava durumu",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 20:00:00 -0800",
+      "trendKeywords": [
+        "hava",
+        "durumu"
+      ],
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T05:55:14.311Z"
+    },
+    "meteoroloji den samsun i çi n kuvvetli yağiş uyarisi": {
+      "query": "METEOROLOJİ’DEN SAMSUN İÇİN KUVVETLİ YAĞIŞ UYARISI!",
+      "normalized": "meteoroloji den samsun i çi n kuvvetli yağiş uyarisi",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T05:54:24.702Z",
+      "lastAttemptAt": "2026-12-03T05:55:14.311Z",
+      "lastError": null,
+      "trendTitle": "hava durumu",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 20:00:00 -0800",
+      "trendKeywords": [
+        "hava",
+        "durumu"
+      ],
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T05:55:14.311Z"
+    },
+    "погода": {
+      "query": "погода",
+      "normalized": "погода",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T05:54:24.702Z",
+      "lastAttemptAt": "2026-12-03T05:55:14.311Z",
+      "lastError": null,
+      "trendTitle": "погода",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 20:00:00 -0800",
+      "trendKeywords": [
+        "погода"
+      ],
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T05:55:14.311Z"
+    },
+    "осадки утром и днем местами сильные что готовит нам погода": {
+      "query": "Осадки, утром и днем местами сильные. Что готовит нам погода",
+      "normalized": "осадки утром и днем местами сильные что готовит нам погода",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T05:54:24.702Z",
+      "lastAttemptAt": "2026-12-03T05:55:14.311Z",
+      "lastError": null,
+      "trendTitle": "погода",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 20:00:00 -0800",
+      "trendKeywords": [
+        "погода"
+      ],
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T05:55:14.311Z"
+    },
+    "теплый фронт превратит дороги в каток какая погода ждет петербуржцев 2 декабря": {
+      "query": "Теплый фронт превратит дороги в каток: какая погода ждет петербуржцев 2 декабря",
+      "normalized": "теплый фронт превратит дороги в каток какая погода ждет петербуржцев 2 декабря",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T05:54:24.702Z",
+      "lastAttemptAt": "2026-12-03T05:55:14.311Z",
+      "lastError": null,
+      "trendTitle": "погода",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 20:00:00 -0800",
+      "trendKeywords": [
+        "погода"
+      ],
+      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T05:55:14.311Z"
     }
   },
   "items": {
@@ -30676,10 +30901,21 @@
             "مشهد"
           ],
           "page": 4
+        },
+        {
+          "query": "هوای قم",
+          "trendTitle": "هوای قم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "هوای",
+            "قم"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T04:14:48.039Z",
-      "lastMetricsFetchedAt": "2026-12-02T04:14:27.054Z"
+      "lastTrendMatchedAt": "2026-12-03T05:55:14.308Z",
+      "lastMetricsFetchedAt": "2026-12-03T05:54:54.784Z"
     },
     "05wG0MH": {
       "video_code": "05wG0MH",
@@ -40987,7 +41223,7 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 293,
-      "visit_count": 165495,
+      "visit_count": 165496,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -41018,8 +41254,8 @@
           "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T04:14:48.043Z",
-      "lastMetricsFetchedAt": "2026-12-02T04:14:32.682Z"
+      "lastTrendMatchedAt": "2026-12-03T05:55:14.305Z",
+      "lastMetricsFetchedAt": "2026-12-03T05:54:49.003Z"
     },
     "ZTZLnWX": {
       "video_code": "ZTZLnWX",
@@ -43723,10 +43959,21 @@
             "مشهد"
           ],
           "page": 16
+        },
+        {
+          "query": "هوای قم",
+          "trendTitle": "هوای قم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "هوای",
+            "قم"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T04:14:48.046Z",
-      "lastMetricsFetchedAt": "2026-12-02T04:14:40.284Z"
+      "lastTrendMatchedAt": "2026-12-03T05:55:14.309Z",
+      "lastMetricsFetchedAt": "2026-12-03T05:54:59.259Z"
     },
     "W7H6ose": {
       "video_code": "W7H6ose",
@@ -47257,10 +47504,21 @@
             "اصفهان"
           ],
           "page": 9
+        },
+        {
+          "query": "هوای قم",
+          "trendTitle": "هوای قم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "هوای",
+            "قم"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T02:24:37.783Z",
-      "lastMetricsFetchedAt": "2026-12-03T02:24:31.312Z"
+      "lastTrendMatchedAt": "2026-12-03T05:55:14.308Z",
+      "lastMetricsFetchedAt": "2026-12-03T05:54:53.453Z"
     },
     "hjwyzKC": {
       "video_code": "hjwyzKC",
@@ -69018,7 +69276,7 @@
       "sender_name": "hamidrezahassan3",
       "category_id": 6,
       "duration": 469,
-      "visit_count": 28466,
+      "visit_count": 28481,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -69045,10 +69303,21 @@
             "gta"
           ],
           "page": 5
+        },
+        {
+          "query": "هوای قم",
+          "trendTitle": "هوای قم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "هوای",
+            "قم"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:39.654Z"
+      "lastTrendMatchedAt": "2026-12-03T05:55:14.308Z",
+      "lastMetricsFetchedAt": "2026-12-03T05:54:53.453Z"
     },
     "a4wi4im": {
       "video_code": "a4wi4im",
@@ -81403,34 +81672,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-04T03:21:52.909Z"
     },
-    "PXRJ3JM": {
-      "video_code": "PXRJ3JM",
-      "title": "سریال ترکی تردید قسمت 235 دوبله فارسی",
-      "sender_name": "سریال جدید",
-      "category_id": 3,
-      "duration": 2892,
-      "visit_count": 35063,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سوخو-۳۵",
-          "trendTitle": "سوخو-۳۵",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 3 Nov 2026 18:20:00 -0800",
-          "trendKeywords": [
-            "سوخو",
-            "۳۵"
-          ],
-          "page": 30
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.910Z"
-    },
     "rq7hWeu": {
       "video_code": "rq7hWeu",
       "title": "سریال ترکی نفوذی قسمت 35 دوبله فارسی",
@@ -84874,7 +85115,7 @@
       "sender_name": "یسنا",
       "category_id": 1,
       "duration": 89,
-      "visit_count": 74535,
+      "visit_count": 74538,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -84903,10 +85144,21 @@
             "خودرو"
           ],
           "page": 14
+        },
+        {
+          "query": "هوای قم",
+          "trendTitle": "هوای قم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "هوای",
+            "قم"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T14:25:37.971Z",
-      "lastMetricsFetchedAt": "2026-11-18T14:24:37.655Z"
+      "lastTrendMatchedAt": "2026-12-03T05:55:14.308Z",
+      "lastMetricsFetchedAt": "2026-12-03T05:54:54.784Z"
     },
     "SM4BZXR": {
       "video_code": "SM4BZXR",
@@ -112016,35 +112268,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T14:45:23.132Z"
     },
-    "DeCbdxw": {
-      "video_code": "DeCbdxw",
-      "title": "قطعه‌ای استثنایی به نام فیاشیه از سامی یوسف در یکی از کنسرت‌هایش در کشور مراکش",
-      "sender_name": "آرامش",
-      "category_id": 9,
-      "duration": 491,
-      "visit_count": 35056,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T05:29:47.676Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سامی الجابر",
-          "trendTitle": "سامی الجابر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 17 Nov 2026 19:10:00 -0800",
-          "trendKeywords": [
-            "سامی",
-            "الجابر"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T05:30:32.424Z"
-    },
     "ACfBr0T": {
       "video_code": "ACfBr0T",
       "title": "اولین تصاویر از توقیف نفتکش توسط تکاوران نیروی دریایی ارتش",
@@ -134314,36 +134537,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-18T11:15:32.364Z"
-    },
-    "6gkPWh2": {
-      "video_code": "6gkPWh2",
-      "title": "چطور در جی تی ای سن اندرس دوست دختر پیدا کنیم",
-      "sender_name": "a1388",
-      "category_id": 4,
-      "duration": 313,
-      "visit_count": 35058,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T11:14:48.503Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "جی تی ای",
-          "trendTitle": "جی تی ای ۶",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 18 Nov 2026 02:20:00 -0800",
-          "trendKeywords": [
-            "جی",
-            "تی",
-            "ای"
-          ],
-          "page": 17
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T11:15:32.365Z"
     },
     "OW94J2j": {
       "video_code": "OW94J2j",
@@ -156955,36 +157148,6 @@
             "ایران"
           ],
           "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.903Z"
-    },
-    "klH5kid": {
-      "video_code": "klH5kid",
-      "title": "خلاصه بازی ایران 2 ژاپن 1 | برد تاریخی ایران | جام ملت های آسیا 2024",
-      "sender_name": "✅️دنبال=دنبال|فالو=فالو✅️",
-      "category_id": 11,
-      "duration": 600,
-      "visit_count": 35033,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-22T09:30:01.346Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "حرکت نفتکش های ایران",
-          "trendTitle": "حرکت نفتکش های ایران",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 21 Nov 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "حرکت",
-            "نفتکش",
-            "ایران"
-          ],
-          "page": 12
         }
       ],
       "lastTrendMatchedAt": "2026-11-22T09:30:20.903Z"
@@ -196253,34 +196416,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-03T03:59:49.732Z"
     },
-    "P5vSwUW": {
-      "video_code": "P5vSwUW",
-      "title": "تصادف شدید کامیون",
-      "sender_name": "clip",
-      "category_id": 1,
-      "duration": 17,
-      "visit_count": 35045,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T03:59:30.029Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "کامیون",
-          "trendTitle": "کامیون",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 2 Dec 2026 18:20:00 -0800",
-          "trendKeywords": [
-            "کامیون"
-          ],
-          "page": 9
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-03T03:59:49.732Z"
-    },
     "KJtbv0c": {
       "video_code": "KJtbv0c",
       "title": "ماشین بازی کودکانه _ ماشین پلیس کامیون آتشنشانی ماشینهای سنگین و نیمه سنگین",
@@ -196593,8 +196728,153 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-03T04:54:48.731Z"
+    },
+    "QbjLBtH": {
+      "video_code": "QbjLBtH",
+      "title": "تمسخر وقیحانه رییس جمهور کشور توسط زینب موسوی .دادستان قم کجایی جواب بدی",
+      "sender_name": "اسنیک مامانی (فالو لطفا)",
+      "category_id": 1,
+      "duration": 86,
+      "visit_count": 112502,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T05:54:54.784Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "هوای قم",
+          "trendTitle": "هوای قم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "هوای",
+            "قم"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T05:55:14.308Z"
+    },
+    "77fy5uG": {
+      "video_code": "77fy5uG",
+      "title": "نوای غم لرستان... مویه لری غمگین",
+      "sender_name": "نوای غم لرستان",
+      "category_id": 9,
+      "duration": 60,
+      "visit_count": 39913,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T05:54:54.784Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "هوای قم",
+          "trendTitle": "هوای قم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "هوای",
+            "قم"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T05:55:14.308Z"
+    },
+    "v9IeEe5": {
+      "video_code": "v9IeEe5",
+      "title": "تمسخر وقیح زینب موسوی به رییس جمهور .دادستان قم کجایی جواب بدی",
+      "sender_name": "سعید",
+      "category_id": 1,
+      "duration": 86,
+      "visit_count": 39104,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T05:54:54.784Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "هوای قم",
+          "trendTitle": "هوای قم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "هوای",
+            "قم"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T05:55:14.308Z"
+    },
+    "IPMfiKK": {
+      "video_code": "IPMfiKK",
+      "title": "فیلم از تیراندازی و توقیف خودروی حامل مواد مخدر در استان قم",
+      "sender_name": "military news",
+      "category_id": 1,
+      "duration": 36,
+      "visit_count": 62866,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T05:54:59.259Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "هوای قم",
+          "trendTitle": "هوای قم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "هوای",
+            "قم"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T05:55:14.310Z"
+    },
+    "fYVFR6y": {
+      "video_code": "fYVFR6y",
+      "title": "سلطان فنا دادن خانواده😂 سکانس خنده دار پایتخت ۵ بهتاش/نقی معمولی",
+      "sender_name": "تیکه فیلم | سرگرمی",
+      "category_id": 6,
+      "duration": 183,
+      "visit_count": 45747,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T05:55:02.030Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهتاش فریبا",
+          "trendTitle": "بهتاش فریبا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 29 Nov 2026 23:40:00 -0800",
+          "trendKeywords": [
+            "بهتاش",
+            "فریبا"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T05:55:14.312Z"
     }
   },
-  "totalPagesFetched": 21495,
-  "totalVideosSeen": 364271
+  "totalPagesFetched": 21554,
+  "totalVideosSeen": 364897
 }
