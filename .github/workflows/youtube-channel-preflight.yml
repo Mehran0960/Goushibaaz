@@ -1,0 +1,40 @@
+name: Verify Gushibaaz YouTube Connection (No Upload)
+
+on:
+  pull_request:
+    paths:
+      - "scripts/youtube_oauth_preflight.cjs"
+      - "scripts/test_youtube_oauth_preflight.cjs"
+      - ".github/workflows/youtube-channel-preflight.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: goushibaaz-youtube-channel-preflight
+  cancel-in-progress: false
+
+jobs:
+  verify-channel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+
+      - name: Validate preflight code
+        run: |
+          node --check scripts/youtube_oauth_preflight.cjs
+          node scripts/test_youtube_oauth_preflight.cjs
+
+      - name: Verify the authorized Google account manages @gushibaaz
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          YOUTUBE_EXPECTED_HANDLE: "@gushibaaz"
+        run: node scripts/youtube_oauth_preflight.cjs
