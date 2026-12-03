@@ -1,20 +1,19 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-03T12:20:02.162Z",
-  "trendsFetchedAt": "2026-12-03T12:19:05.109Z",
+  "updatedAt": "2026-12-03T12:40:05.875Z",
+  "trendsFetchedAt": "2026-12-03T12:39:09.000Z",
   "trends": [
     {
-      "title": "zob ahan vs esteghlal",
+      "title": "ذوبآهن مقابل استقلال",
       "keywords": [
-        "zob",
-        "ahan",
-        "vs",
-        "esteghlal"
+        "ذوبآهن",
+        "مقابل",
+        "استقلال"
       ],
       "traffic": 2000,
-      "publishedAt": "Thu, 3 Dec 2026 03:50:00 -0800",
-      "ageHours": 0.5
+      "publishedAt": "Thu, 3 Dec 2026 04:20:00 -0800",
+      "ageHours": 0.3
     },
     {
       "title": "قاچاق",
@@ -23,7 +22,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Thu, 3 Dec 2026 03:10:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.5
     },
     {
       "title": "اشرف حکیمی",
@@ -33,17 +32,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Thu, 3 Dec 2026 01:40:00 -0800",
-      "ageHours": 2.7
-    },
-    {
-      "title": "محمود صادقی",
-      "keywords": [
-        "محمود",
-        "صادقی"
-      ],
-      "traffic": 500,
-      "publishedAt": "Thu, 3 Dec 2026 01:00:00 -0800",
-      "ageHours": 3.3
+      "ageHours": 3
     },
     {
       "title": "بازی rayman legends retold",
@@ -53,8 +42,18 @@
         "legends",
         "retold"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Thu, 3 Dec 2026 03:50:00 -0800",
+      "ageHours": 0.8
+    },
+    {
+      "title": "موعود بنیادیفر",
+      "keywords": [
+        "موعود",
+        "بنیادیفر"
+      ],
+      "traffic": 100,
+      "publishedAt": "Thu, 3 Dec 2026 04:10:00 -0800",
       "ageHours": 0.5
     },
     {
@@ -64,7 +63,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 3 Dec 2026 03:40:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1
     },
     {
       "title": "پژمان جمشیدی",
@@ -74,7 +73,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 3 Dec 2026 01:50:00 -0800",
-      "ageHours": 2.5
+      "ageHours": 2.8
     }
   ],
   "queries": {
@@ -664,12 +663,12 @@
     "پایان کار ساپینتو در قبرس": {
       "query": "پایان کار ساپینتو در قبرس",
       "normalized": "پایان کار ساپینتو در قبرس",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-01T02:09:01.030Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T12:40:05.625Z",
       "lastError": null,
       "trendTitle": "ساپینتو",
       "trendTraffic": 200,
@@ -678,17 +677,19 @@
         "ساپینتو"
       ],
       "lastTrendSeenAt": "2026-12-01T02:09:01.030Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T12:40:05.625Z"
     },
     "گالاتاسرای": {
       "query": "گالاتاسرای",
       "normalized": "گالاتاسرای",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 10,
+      "complete": true,
+      "pagesFetched": 9,
+      "videosSeen": 140,
       "createdAt": "2026-12-01T02:09:01.030Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T12:40:05.629Z",
       "lastError": null,
       "trendTitle": "گالاتاسرای",
       "trendTraffic": 200,
@@ -697,7 +698,9 @@
         "گالاتاسرای"
       ],
       "lastTrendSeenAt": "2026-12-01T02:09:01.030Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T12:40:05.629Z"
     },
     "خلاصه بازی بشیکتاش ۱ ۱ گالاتاسرای گلزنی ولاهوویچ پاس گلی برای تیم صلاح": {
       "query": "خلاصه بازی بشیکتاش ۱-۱ گالاتاسرای؛ گلزنی ولاهوویچ، پاس گلی برای تیم صلاح!",
@@ -12217,7 +12220,7 @@
         "esteghlal"
       ],
       "lastTrendSeenAt": "2026-12-03T12:19:05.451Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T12:20:01.955Z"
     },
@@ -12241,7 +12244,7 @@
         "esteghlal"
       ],
       "lastTrendSeenAt": "2026-12-03T12:19:05.451Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T12:20:01.955Z"
     },
@@ -12265,7 +12268,7 @@
         "esteghlal"
       ],
       "lastTrendSeenAt": "2026-12-03T12:19:05.451Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T12:20:01.955Z"
     },
@@ -12285,7 +12288,7 @@
       "trendKeywords": [
         "قاچاق"
       ],
-      "lastTrendSeenAt": "2026-12-03T12:19:05.451Z",
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T12:20:01.962Z"
@@ -12306,7 +12309,7 @@
       "trendKeywords": [
         "قاچاق"
       ],
-      "lastTrendSeenAt": "2026-12-03T12:19:05.451Z",
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T12:20:01.962Z"
@@ -12328,7 +12331,7 @@
         "قاچاق"
       ],
       "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T12:20:01.962Z"
     },
@@ -12349,7 +12352,7 @@
         "اشرف",
         "حکیمی"
       ],
-      "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T12:20:01.968Z"
@@ -12371,7 +12374,7 @@
         "اشرف",
         "حکیمی"
       ],
-      "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T12:20:01.968Z"
@@ -12393,7 +12396,7 @@
         "اشرف",
         "حکیمی"
       ],
-      "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T12:20:01.968Z"
@@ -12416,7 +12419,7 @@
         "صادقی"
       ],
       "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T12:20:01.974Z"
     },
@@ -12438,7 +12441,7 @@
         "صادقی"
       ],
       "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T12:20:01.974Z"
     },
@@ -12460,22 +12463,22 @@
         "صادقی"
       ],
       "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T12:20:01.974Z"
     },
     "بازی rayman legends retold": {
       "query": "بازی rayman legends retold",
       "normalized": "بازی rayman legends retold",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 3,
       "createdAt": "2026-12-03T12:19:05.452Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T12:40:05.593Z",
       "lastError": null,
       "trendTitle": "بازی rayman legends retold",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 3 Dec 2026 03:50:00 -0800",
       "trendKeywords": [
         "بازی",
@@ -12483,21 +12486,23 @@
         "legends",
         "retold"
       ],
-      "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T12:40:05.593Z"
     },
     "مقایسه گرافیکی rayman legends retold با نسخه اصلی تغییرات بصری گسترده آن را نشان می دهد": {
       "query": "مقایسه گرافیکی Rayman Legends Retold با نسخه اصلی، تغییرات بصری گسترده آن را نشان می‌دهد",
       "normalized": "مقایسه گرافیکی rayman legends retold با نسخه اصلی تغییرات بصری گسترده آن را نشان می دهد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T12:19:05.452Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T12:40:05.594Z",
       "lastError": null,
       "trendTitle": "بازی rayman legends retold",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 3 Dec 2026 03:50:00 -0800",
       "trendKeywords": [
         "بازی",
@@ -12505,21 +12510,23 @@
         "legends",
         "retold"
       ],
-      "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T12:40:05.594Z"
     },
     "نقد بازی rayman legends retold گرافیک بهتر یا گیم پلی ضعیف تر": {
       "query": "نقد بازی Rayman Legends Retold؛ گرافیک بهتر یا گیم‌پلی ضعیف‌تر؟",
       "normalized": "نقد بازی rayman legends retold گرافیک بهتر یا گیم پلی ضعیف تر",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T12:19:05.452Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T12:40:05.594Z",
       "lastError": null,
       "trendTitle": "بازی rayman legends retold",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 3 Dec 2026 03:50:00 -0800",
       "trendKeywords": [
         "بازی",
@@ -12527,18 +12534,20 @@
         "legends",
         "retold"
       ],
-      "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T12:40:05.594Z"
     },
     "سانتوس": {
       "query": "سانتوس",
       "normalized": "سانتوس",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 270,
       "createdAt": "2026-12-03T12:19:05.452Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T12:40:05.602Z",
       "lastError": null,
       "trendTitle": "سانتوس",
       "trendTraffic": 100,
@@ -12546,8 +12555,10 @@
       "trendKeywords": [
         "سانتوس"
       ],
-      "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T12:40:05.602Z"
     },
     "اعتزال أم تجدید نیمار یخالف التوقعات بخطوة مفاجئة تخص مستقبله کووورة": {
       "query": "اعتزال أم تجديد؟.. نيمار يخالف التوقعات بخطوة مفاجئة تخص مستقبله | كووورة",
@@ -12566,7 +12577,7 @@
         "سانتوس"
       ],
       "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "نیمار یقترب من تجدید عقده مع سانتوس": {
       "query": "نيمار يقترب من تجديد عقده مع سانتوس",
@@ -12585,17 +12596,17 @@
         "سانتوس"
       ],
       "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "پژمان جمشیدی": {
       "query": "پژمان جمشیدی",
       "normalized": "پژمان جمشیدی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 276,
       "createdAt": "2026-12-03T12:19:05.452Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T12:40:05.611Z",
       "lastError": null,
       "trendTitle": "پژمان جمشیدی",
       "trendTraffic": 100,
@@ -12604,18 +12615,20 @@
         "پژمان",
         "جمشیدی"
       ],
-      "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T12:40:05.611Z"
     },
     "مسلمان به پژمان جمشیدی تبریک گفت": {
       "query": "مسلمان به پژمان جمشیدی تبریک گفت",
       "normalized": "مسلمان به پژمان جمشیدی تبریک گفت",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T12:19:05.452Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T12:40:05.611Z",
       "lastError": null,
       "trendTitle": "پژمان جمشیدی",
       "trendTraffic": 100,
@@ -12624,18 +12637,20 @@
         "پژمان",
         "جمشیدی"
       ],
-      "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T12:40:05.611Z"
     },
     "رضا نیکخواه با سومری ها در سینما": {
       "query": "رضا نیکخواه با «سومری‌ها» در سینما",
       "normalized": "رضا نیکخواه با سومری ها در سینما",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T12:19:05.452Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T12:40:05.611Z",
       "lastError": null,
       "trendTitle": "پژمان جمشیدی",
       "trendTraffic": 100,
@@ -12644,7 +12659,199 @@
         "پژمان",
         "جمشیدی"
       ],
-      "lastTrendSeenAt": "2026-12-03T12:19:05.452Z",
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T12:40:05.611Z"
+    },
+    "ذوبآهن مقابل استقلال": {
+      "query": "ذوبآهن مقابل استقلال",
+      "normalized": "ذوبآهن مقابل استقلال",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 290,
+      "createdAt": "2026-12-03T12:39:09.478Z",
+      "lastAttemptAt": "2026-12-03T12:40:05.620Z",
+      "lastError": null,
+      "trendTitle": "ذوبآهن مقابل استقلال",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Thu, 3 Dec 2026 04:20:00 -0800",
+      "trendKeywords": [
+        "ذوبآهن",
+        "مقابل",
+        "استقلال"
+      ],
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T12:40:05.620Z"
+    },
+    "آسمان اصفهان بهانه را از هوادار استقلال گرفت": {
+      "query": "آسمان اصفهان بهانه را از هوادار استقلال گرفت!",
+      "normalized": "آسمان اصفهان بهانه را از هوادار استقلال گرفت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T12:39:09.478Z",
+      "lastAttemptAt": "2026-12-03T12:40:05.620Z",
+      "lastError": null,
+      "trendTitle": "ذوبآهن مقابل استقلال",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Thu, 3 Dec 2026 04:20:00 -0800",
+      "trendKeywords": [
+        "ذوبآهن",
+        "مقابل",
+        "استقلال"
+      ],
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T12:40:05.620Z"
+    },
+    "ترکیب احتمالی استقلال مقابل ذوب آهن بازگشت یک بازیکن و معضل سمت راست": {
+      "query": "ترکیب احتمالی استقلال مقابل ذوب‌آهن؛ بازگشت یک بازیکن و معضل سمت راست",
+      "normalized": "ترکیب احتمالی استقلال مقابل ذوب آهن بازگشت یک بازیکن و معضل سمت راست",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T12:39:09.478Z",
+      "lastAttemptAt": "2026-12-03T12:40:05.620Z",
+      "lastError": null,
+      "trendTitle": "ذوبآهن مقابل استقلال",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Thu, 3 Dec 2026 04:20:00 -0800",
+      "trendKeywords": [
+        "ذوبآهن",
+        "مقابل",
+        "استقلال"
+      ],
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T12:40:05.620Z"
+    },
+    "قاچاق روزانه 20 میلیون لیتر سوخت و اتلاف 9 میلیارد دلاری": {
+      "query": "قاچاق روزانه 20 میلیون لیتر سوخت و اتلاف 9 میلیارد دلاری",
+      "normalized": "قاچاق روزانه 20 میلیون لیتر سوخت و اتلاف 9 میلیارد دلاری",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T12:39:09.478Z",
+      "lastAttemptAt": "2026-12-03T12:40:05.620Z",
+      "lastError": null,
+      "trendTitle": "قاچاق",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Thu, 3 Dec 2026 03:10:00 -0800",
+      "trendKeywords": [
+        "قاچاق"
+      ],
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T12:40:05.620Z"
+    },
+    "موعود بنیادیفر": {
+      "query": "موعود بنیادیفر",
+      "normalized": "موعود بنیادیفر",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 278,
+      "createdAt": "2026-12-03T12:39:09.478Z",
+      "lastAttemptAt": "2026-12-03T12:40:05.625Z",
+      "lastError": null,
+      "trendTitle": "موعود بنیادیفر",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 3 Dec 2026 04:10:00 -0800",
+      "trendKeywords": [
+        "موعود",
+        "بنیادیفر"
+      ],
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T12:40:05.625Z"
+    },
+    "چهارمین قضاوت موعود در ال کلاسیکوی ایرانی بنیادی فر و سومین ماموریت بزرگ فصل": {
+      "query": "چهارمین قضاوت موعود در ال‌کلاسیکوی ایرانی؛ بنیادی‌فر و سومین ماموریت بزرگ فصل",
+      "normalized": "چهارمین قضاوت موعود در ال کلاسیکوی ایرانی بنیادی فر و سومین ماموریت بزرگ فصل",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T12:39:09.478Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "موعود بنیادیفر",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 3 Dec 2026 04:10:00 -0800",
+      "trendKeywords": [
+        "موعود",
+        "بنیادیفر"
+      ],
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true
+    },
+    "داوران هفته پانزدهم لیگ برتر بنیادی فر داور پرسپولیس سپاهان": {
+      "query": "داوران هفته پانزدهم لیگ برتر/ بنیادی‌فر داور پرسپولیس - سپاهان",
+      "normalized": "داوران هفته پانزدهم لیگ برتر بنیادی فر داور پرسپولیس سپاهان",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T12:39:09.478Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "موعود بنیادیفر",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 3 Dec 2026 04:10:00 -0800",
+      "trendKeywords": [
+        "موعود",
+        "بنیادیفر"
+      ],
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true
+    },
+    "چرخش غیرمنتظره در تصمیم نیمار بازنشستگی منتفی شد تمدید قرارداد در راه است": {
+      "query": "چرخش غیرمنتظره در تصمیم نیمار؛ بازنشستگی منتفی شد، تمدید قرارداد در راه است",
+      "normalized": "چرخش غیرمنتظره در تصمیم نیمار بازنشستگی منتفی شد تمدید قرارداد در راه است",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T12:39:09.478Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "سانتوس",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 3 Dec 2026 03:40:00 -0800",
+      "trendKeywords": [
+        "سانتوس"
+      ],
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
+      "activeInLatestFeed": true
+    },
+    "بیوگرافی نیمار از بارسلونا و پاری سن ژرمن تا بازگشت به سانتوس": {
+      "query": "بیوگرافی نیمار؛ از بارسلونا و پاری‌سن‌ژرمن تا بازگشت به سانتوس",
+      "normalized": "بیوگرافی نیمار از بارسلونا و پاری سن ژرمن تا بازگشت به سانتوس",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T12:39:09.478Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "سانتوس",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 3 Dec 2026 03:40:00 -0800",
+      "trendKeywords": [
+        "سانتوس"
+      ],
+      "lastTrendSeenAt": "2026-12-03T12:39:09.478Z",
       "activeInLatestFeed": true
     }
   },
@@ -15790,43 +15997,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-02T20:35:59.738Z"
     },
-    "Y3sarvI": {
-      "video_code": "Y3sarvI",
-      "title": "ریمیکس آهنگ هری پاتر برای مهمونی ، جشن و پارتی های پاتری",
-      "sender_name": "آماندا",
-      "category_id": 9,
-      "duration": 201,
-      "visit_count": 13150,
-      "create_date": "7 سال پیش",
-      "styled_create_date": "7 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "ستاره اصلی Harry Potter به بازیگر جایگزین خود در سریال HBO هشدار داد",
-          "trendTitle": "اچبیاو",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 2 Nov 2026 11:20:00 -0800",
-          "trendKeywords": [
-            "اچبیاو"
-          ],
-          "page": 4
-        },
-        {
-          "query": "پدر و مادر «هری پاتر» معرفی شدند",
-          "trendTitle": "اچبیاو",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 2 Nov 2026 11:20:00 -0800",
-          "trendKeywords": [
-            "اچبیاو"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T20:35:59.738Z"
-    },
     "ucZhIAU": {
       "video_code": "ucZhIAU",
       "title": "فیلم سینمایی هری پاتر و شاهزاده دورگه دوبله فارسی",
@@ -17735,44 +17905,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T15:05:53.001Z",
       "lastMetricsFetchedAt": "2026-11-18T15:05:14.304Z"
-    },
-    "OAOvqBq": {
-      "video_code": "OAOvqBq",
-      "title": "کلیپ خنده دار از سروش رضایی",
-      "sender_name": "کلیپ کده",
-      "category_id": 6,
-      "duration": 305,
-      "visit_count": 13152,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "دوگانه‌ای که شکل نگرفت؛ قالیباف و رضایی در یک جبهه",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 2 Nov 2026 12:30:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 7
-        },
-        {
-          "query": "سرلشکر رضایی: پاسخ آمریکا به مطالبات ایران قانع‌کننده نبود",
-          "trendTitle": "اخبار",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 3 Nov 2026 18:50:00 -0800",
-          "trendKeywords": [
-            "اخبار"
-          ],
-          "page": 6
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.923Z"
     },
     "OcniFnR": {
       "video_code": "OcniFnR",
@@ -58997,7 +59129,7 @@
       "sender_name": "تاپ ترین ها?",
       "category_id": 11,
       "duration": 183,
-      "visit_count": 43488,
+      "visit_count": 43491,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -59037,10 +59169,22 @@
             "خام"
           ],
           "page": 9
+        },
+        {
+          "query": "ذوبآهن مقابل استقلال",
+          "trendTitle": "ذوبآهن مقابل استقلال",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 04:20:00 -0800",
+          "trendKeywords": [
+            "ذوبآهن",
+            "مقابل",
+            "استقلال"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T14:05:35.860Z",
-      "lastMetricsFetchedAt": "2026-11-18T14:05:06.216Z"
+      "lastTrendMatchedAt": "2026-12-03T12:40:05.612Z",
+      "lastMetricsFetchedAt": "2026-12-03T12:39:37.058Z"
     },
     "FUEFffJ": {
       "video_code": "FUEFffJ",
@@ -66232,33 +66376,6 @@
       "category_id": 21,
       "duration": 1369,
       "visit_count": 45305,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "تیم",
-          "trendTitle": "تیم",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 3 Nov 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "تیم"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T10:51:08.346Z"
-    },
-    "P9yc1HH": {
-      "video_code": "P9yc1HH",
-      "title": "انیمیشن تیم اومی زومی قسمت 4 فصل چهارم دوبله فارسی",
-      "sender_name": "✅کافه فیلم✅",
-      "category_id": 21,
-      "duration": 1361,
-      "visit_count": 35764,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -81556,34 +81673,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-04T03:21:52.910Z"
     },
-    "RxqzsNg": {
-      "video_code": "RxqzsNg",
-      "title": "سریال ترکی خواهران و برادران قسمت ۳۵ دوبله فارسی",
-      "sender_name": "مهدی عزتی",
-      "category_id": 3,
-      "duration": 2747,
-      "visit_count": 35769,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سوخو-۳۵",
-          "trendTitle": "سوخو-۳۵",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 3 Nov 2026 18:20:00 -0800",
-          "trendKeywords": [
-            "سوخو",
-            "۳۵"
-          ],
-          "page": 30
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.910Z"
-    },
     "pAbFHwL": {
       "video_code": "pAbFHwL",
       "title": "قهوه تلخ قسمت 35",
@@ -82024,34 +82113,6 @@
       "visit_count": 52717,
       "create_date": "6 سال پیش",
       "styled_create_date": "6 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سوخو-۳۵",
-          "trendTitle": "سوخو-۳۵",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 3 Nov 2026 18:20:00 -0800",
-          "trendKeywords": [
-            "سوخو",
-            "۳۵"
-          ],
-          "page": 32
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.910Z"
-    },
-    "Hyq7IRr": {
-      "video_code": "Hyq7IRr",
-      "title": "سریال گودال قسمت ۲۳۵ با دوبله ی فارسی",
-      "sender_name": "علی",
-      "category_id": 3,
-      "duration": 2785,
-      "visit_count": 35729,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -98236,35 +98297,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T17:05:51.947Z"
     },
-    "dojdjxm": {
-      "video_code": "dojdjxm",
-      "title": "قسمت ۵۶(قسمت آخر)سریال عشق کهکشانی دوبله فارسی",
-      "sender_name": "محمدرضا",
-      "category_id": 2,
-      "duration": 2596,
-      "visit_count": 35733,
-      "create_date": "5 ماه پیش",
-      "styled_create_date": "5 ماه پیش",
-      "lastMetricsFetchedAt": "2026-11-17T17:05:47.793Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قسمت آخر برنامه شفرونی با حضور الهام اخوان و محمد شعبان‌پور (امشب ۲۵ آبان ۱۴۰۵)",
-          "trendTitle": "محمد شعبانپور",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "شعبانپور"
-          ],
-          "page": 32
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T17:05:51.947Z"
-    },
     "rhxXXeE": {
       "video_code": "rhxXXeE",
       "title": "کارتون پهلوانان قسمت23 قسمت آخر",
@@ -109481,34 +109513,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T19:07:45.407Z"
     },
-    "XWyY2NS": {
-      "video_code": "XWyY2NS",
-      "title": "سریال سوگند قسمت 48 زیرنویس فارسی سانسورشده",
-      "sender_name": "Mehrshad",
-      "category_id": 3,
-      "duration": 3638,
-      "visit_count": 35746,
-      "create_date": "6 سال پیش",
-      "styled_create_date": "6 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T19:07:23.727Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پدر و مدیر مدرسه سوگند صیادی بازداشت شدند",
-          "trendTitle": "بازداشت",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "بازداشت"
-          ],
-          "page": 20
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T19:07:45.407Z"
-    },
     "REsSh0B": {
       "video_code": "REsSh0B",
       "title": "Ep133}دانلود سریال سوگند - قسمت ۱۳۳ - دوبله فارسی",
@@ -114601,34 +114605,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-18T08:07:23.247Z"
-    },
-    "vMKIk6n": {
-      "video_code": "vMKIk6n",
-      "title": "قسمت دوم مینی سریال شالاپ شولوپ عشق با زیرنویس فارسیSplash Splash LOVE 2015",
-      "sender_name": "🌙Moon clip",
-      "category_id": 3,
-      "duration": 4253,
-      "visit_count": 35733,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T07:35:32.200Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "صابر ابر و هانیه توسلی در سریال «مینی‌سیتی»؛ داستانی از خالق «کنکل»",
-          "trendTitle": "کنکل",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 17 Nov 2026 22:40:00 -0800",
-          "trendKeywords": [
-            "کنکل"
-          ],
-          "page": 9
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T07:35:53.646Z"
     },
     "NBjICIk": {
       "video_code": "NBjICIk",
@@ -147904,35 +147880,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-19T19:26:18.593Z"
     },
-    "bcfKYVf": {
-      "video_code": "bcfKYVf",
-      "title": "آغاز واریز سود سهام عدالت ازامروز",
-      "sender_name": "فالو کردم فالو کن لایک کردم لایک کن",
-      "category_id": 1,
-      "duration": 141,
-      "visit_count": 35769,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-19T19:24:58.703Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سهام عدالت",
-          "trendTitle": "سهام عدالت",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 19 Nov 2026 09:10:00 -0800",
-          "trendKeywords": [
-            "سهام",
-            "عدالت"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-19T19:26:18.593Z"
-    },
     "NOpQd3b": {
       "video_code": "NOpQd3b",
       "title": "واریز سود سهام عدالت 1402 دو مرحله ای است",
@@ -153025,46 +152972,6 @@
       "lastMetricsFetchedAt": "2026-11-21T22:05:01.696Z",
       "active": 1,
       "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "وحید صابری",
-          "trendTitle": "وحید صابری",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sat, 21 Nov 2026 12:20:00 -0800",
-          "trendKeywords": [
-            "وحید",
-            "صابری"
-          ],
-          "page": 11
-        },
-        {
-          "query": "وحید صابری، آوازخوان نام‌آشنای افغانستان، در تاشکند درگذشت",
-          "trendTitle": "وحید صابری",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sat, 21 Nov 2026 12:20:00 -0800",
-          "trendKeywords": [
-            "وحید",
-            "صابری"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-21T22:05:18.016Z"
-    },
-    "RcprtLv": {
-      "video_code": "RcprtLv",
-      "title": "اجرای وحید موسوی در عصر جدید فصل ۳",
-      "sender_name": "⭐ کلیپ آنلاین ⭐",
-      "category_id": 9,
-      "duration": 339,
-      "visit_count": 13146,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-21T22:05:01.696Z",
-      "active": 1,
-      "can_republish": 0,
       "is_publish_able": 1,
       "status_id": 1,
       "globalTrendSearchMatches": [
@@ -172873,46 +172780,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-24T10:25:47.669Z"
     },
-    "HzKolwO": {
-      "video_code": "HzKolwO",
-      "title": "سریال بانوی سردار - قسمت هشتم",
-      "sender_name": "سبد ویدیو ✅",
-      "category_id": 3,
-      "duration": 2054,
-      "visit_count": 13149,
-      "create_date": "6 سال پیش",
-      "styled_create_date": "6 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T10:25:18.256Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سردار شادمانی",
-          "trendTitle": "سردار شادمانی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 24 Nov 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "سردار",
-            "شادمانی"
-          ],
-          "page": 10
-        },
-        {
-          "query": "یک روحانی: اسرائیل با استفاده از «جن»، سردار شادمانی را ترور کرد!",
-          "trendTitle": "سردار شادمانی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 24 Nov 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "سردار",
-            "شادمانی"
-          ],
-          "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-24T10:25:47.669Z"
-    },
     "3CLKaSc": {
       "video_code": "3CLKaSc",
       "title": "زندگینامه سردار رادان و انتخاب ایشان به منصب فرماندهی کل نیروی انتظامی ایران",
@@ -176286,34 +176153,6 @@
             "لیبی"
           ],
           "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-25T21:56:59.045Z"
-    },
-    "Xm2Pez4": {
-      "video_code": "Xm2Pez4",
-      "title": "دختر کفشدوزکی | میراکلس لیدی باگ | انیمیشن دختر کفشدوزکی",
-      "sender_name": "✡کافه کلیپ✡",
-      "category_id": 21,
-      "duration": 1267,
-      "visit_count": 35734,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-25T21:56:04.740Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "لیبی",
-          "trendTitle": "لیبی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 22 Nov 2026 11:40:00 -0800",
-          "trendKeywords": [
-            "لیبی"
-          ],
-          "page": 11
         }
       ],
       "lastTrendMatchedAt": "2026-11-25T21:56:59.045Z"
@@ -185612,10 +185451,10 @@
       "sender_name": "سعید",
       "category_id": 11,
       "duration": 68,
-      "visit_count": 61705,
+      "visit_count": 61711,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-30T07:19:31.693Z",
+      "lastMetricsFetchedAt": "2026-12-03T12:39:34.441Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -185631,9 +185470,20 @@
             "ملی"
           ],
           "page": 6
+        },
+        {
+          "query": "پژمان جمشیدی",
+          "trendTitle": "پژمان جمشیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 01:50:00 -0800",
+          "trendKeywords": [
+            "پژمان",
+            "جمشیدی"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z"
+      "lastTrendMatchedAt": "2026-12-03T12:40:05.603Z"
     },
     "8PwLhYp": {
       "video_code": "8PwLhYp",
@@ -197569,8 +197419,356 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-03T12:20:01.974Z"
+    },
+    "CaWDJNc": {
+      "video_code": "CaWDJNc",
+      "title": "فیلم سینمایی کمدی ناجورها با بازی پژمان جمشیدی",
+      "sender_name": "عاشقان فیلم و سریال✅",
+      "category_id": 3,
+      "duration": 34,
+      "visit_count": 64251,
+      "create_date": "1 سال پیش",
+      "styled_create_date": "1 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T12:39:33.176Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "پژمان جمشیدی",
+          "trendTitle": "پژمان جمشیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 01:50:00 -0800",
+          "trendKeywords": [
+            "پژمان",
+            "جمشیدی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T12:40:05.602Z"
+    },
+    "wHMlbLQ": {
+      "video_code": "wHMlbLQ",
+      "title": "سکانس کوتاه | فیلم سینمایی ایرانی هتل کمدی با حضور پژمان جمشیدی",
+      "sender_name": "زکریا ایرندگانی",
+      "category_id": 3,
+      "duration": 120,
+      "visit_count": 220133,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T12:39:34.441Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 21,
+      "globalTrendSearchMatches": [
+        {
+          "query": "پژمان جمشیدی",
+          "trendTitle": "پژمان جمشیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 01:50:00 -0800",
+          "trendKeywords": [
+            "پژمان",
+            "جمشیدی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T12:40:05.602Z"
+    },
+    "Pnjoacn": {
+      "video_code": "Pnjoacn",
+      "title": "سکانس کوتاه | فیلم سینمایی ایرانی جدید بنام هتل با بازی پژمان جمشیدی",
+      "sender_name": "حسینی   فالو=فالو",
+      "category_id": 3,
+      "duration": 120,
+      "visit_count": 44082,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T12:39:34.441Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 21,
+      "globalTrendSearchMatches": [
+        {
+          "query": "پژمان جمشیدی",
+          "trendTitle": "پژمان جمشیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 01:50:00 -0800",
+          "trendKeywords": [
+            "پژمان",
+            "جمشیدی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T12:40:05.602Z"
+    },
+    "PWI16mt": {
+      "video_code": "PWI16mt",
+      "title": "سؤال بی‌ادبانه یک خبرنگار و جواب محترمانه همراه با بغض پژمان جمشیدی",
+      "sender_name": "FilmKadeh",
+      "category_id": 1,
+      "duration": 206,
+      "visit_count": 324246,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T12:39:34.441Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "پژمان جمشیدی",
+          "trendTitle": "پژمان جمشیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 01:50:00 -0800",
+          "trendKeywords": [
+            "پژمان",
+            "جمشیدی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T12:40:05.602Z"
+    },
+    "f0zZJv4": {
+      "video_code": "f0zZJv4",
+      "title": "سکانس کوتاه | فیلم سینمایی ایرانی کمدی تگزاس ۱ با هنرمندی پژمان جمشیدی و سام درخشانی",
+      "sender_name": "زکریا ایرندگانی",
+      "category_id": 3,
+      "duration": 120,
+      "visit_count": 63469,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T12:39:34.441Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 21,
+      "globalTrendSearchMatches": [
+        {
+          "query": "پژمان جمشیدی",
+          "trendTitle": "پژمان جمشیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 01:50:00 -0800",
+          "trendKeywords": [
+            "پژمان",
+            "جمشیدی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T12:40:05.602Z"
+    },
+    "DSLnEyR": {
+      "video_code": "DSLnEyR",
+      "title": "سکانس کوتاه | فیلم سینمایی جدید شهر هرت.پژمان جمشیدی",
+      "sender_name": "معصومه",
+      "category_id": 3,
+      "duration": 120,
+      "visit_count": 131283,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T12:39:34.441Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 21,
+      "globalTrendSearchMatches": [
+        {
+          "query": "پژمان جمشیدی",
+          "trendTitle": "پژمان جمشیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 01:50:00 -0800",
+          "trendKeywords": [
+            "پژمان",
+            "جمشیدی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T12:40:05.603Z"
+    },
+    "6xod15Q": {
+      "video_code": "6xod15Q",
+      "title": "سؤال بی ادبانه یک خبرنگار و جواب محترمانه همراه با بغض پژمان جمشیدی",
+      "sender_name": "نبض تو",
+      "category_id": 1,
+      "duration": 206,
+      "visit_count": 63075,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T12:39:34.441Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "پژمان جمشیدی",
+          "trendTitle": "پژمان جمشیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 01:50:00 -0800",
+          "trendKeywords": [
+            "پژمان",
+            "جمشیدی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T12:40:05.603Z"
+    },
+    "FaN4OTs": {
+      "video_code": "FaN4OTs",
+      "title": "فیلم/ لحظه جالب روبرو شدن پژمان جمشیدی با صدام حسین",
+      "sender_name": "سعید",
+      "category_id": 1,
+      "duration": 115,
+      "visit_count": 44606,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T12:39:35.658Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "پژمان جمشیدی",
+          "trendTitle": "پژمان جمشیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 01:50:00 -0800",
+          "trendKeywords": [
+            "پژمان",
+            "جمشیدی"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T12:40:05.603Z"
+    },
+    "wua61vh": {
+      "video_code": "wua61vh",
+      "title": "فیلم خط فرضی‌باهنرمندی‌پژمان‌جمشیدی",
+      "sender_name": "yousef63",
+      "category_id": 3,
+      "duration": 4987,
+      "visit_count": 46288,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T12:39:35.658Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "پژمان جمشیدی",
+          "trendTitle": "پژمان جمشیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 01:50:00 -0800",
+          "trendKeywords": [
+            "پژمان",
+            "جمشیدی"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T12:40:05.603Z"
+    },
+    "7uNw9pR": {
+      "video_code": "7uNw9pR",
+      "title": "انیمه نورلند موعود فصل ۲ قسمت ۱ دوبله فارسی",
+      "sender_name": "Animation city",
+      "category_id": 21,
+      "duration": 1356,
+      "visit_count": 45420,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T12:39:49.852Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "موعود بنیادیفر",
+          "trendTitle": "موعود بنیادیفر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 04:10:00 -0800",
+          "trendKeywords": [
+            "موعود",
+            "بنیادیفر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T12:40:05.620Z"
+    },
+    "ivc6Cbf": {
+      "video_code": "ivc6Cbf",
+      "title": "انیمه نورلند موعود فصل 2 قسمت 8 دوبله فارسی",
+      "sender_name": "Animation city",
+      "category_id": 21,
+      "duration": 1331,
+      "visit_count": 41858,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T12:39:49.852Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "موعود بنیادیفر",
+          "trendTitle": "موعود بنیادیفر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 04:10:00 -0800",
+          "trendKeywords": [
+            "موعود",
+            "بنیادیفر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T12:40:05.620Z"
+    },
+    "5CMKnFq": {
+      "video_code": "5CMKnFq",
+      "title": "انیمه نورلند موعود فصل 2 قسمت 10 دوبله فارسی",
+      "sender_name": "Animation city",
+      "category_id": 21,
+      "duration": 1347,
+      "visit_count": 35906,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T12:39:49.852Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "موعود بنیادیفر",
+          "trendTitle": "موعود بنیادیفر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 04:10:00 -0800",
+          "trendKeywords": [
+            "موعود",
+            "بنیادیفر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T12:40:05.620Z"
     }
   },
-  "totalPagesFetched": 21867,
-  "totalVideosSeen": 368474
+  "totalPagesFetched": 21960,
+  "totalVideosSeen": 369731
 }
