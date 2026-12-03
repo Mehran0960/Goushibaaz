@@ -1,17 +1,26 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-03T05:55:14.474Z",
-  "trendsFetchedAt": "2026-12-03T05:54:24.380Z",
+  "updatedAt": "2026-12-03T06:55:54.610Z",
+  "trendsFetchedAt": "2026-12-03T06:55:19.476Z",
   "trends": [
     {
       "title": "سایپا",
       "keywords": [
         "سایپا"
       ],
-      "traffic": 5000,
+      "traffic": 10000,
       "publishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 2.6
+    },
+    {
+      "title": "آنفلوانزا",
+      "keywords": [
+        "آنفلوانزا"
+      ],
+      "traffic": 500,
+      "publishedAt": "Wed, 2 Dec 2026 21:50:00 -0800",
+      "ageHours": 1.1
     },
     {
       "title": "وزیر صنعت، معدن و تجارت",
@@ -23,7 +32,34 @@
       ],
       "traffic": 500,
       "publishedAt": "Wed, 2 Dec 2026 20:30:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 2.4
+    },
+    {
+      "title": "لیبی",
+      "keywords": [
+        "لیبی"
+      ],
+      "traffic": 200,
+      "publishedAt": "Wed, 2 Dec 2026 22:20:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "دریادار",
+      "keywords": [
+        "دریادار"
+      ],
+      "traffic": 200,
+      "publishedAt": "Wed, 2 Dec 2026 22:20:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "مجلس",
+      "keywords": [
+        "مجلس"
+      ],
+      "traffic": 200,
+      "publishedAt": "Wed, 2 Dec 2026 21:10:00 -0800",
+      "ageHours": 1.8
     },
     {
       "title": "هوای مشهد",
@@ -33,16 +69,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 2 Dec 2026 21:10:00 -0800",
-      "ageHours": 0.7
-    },
-    {
-      "title": "تپسی",
-      "keywords": [
-        "تپسی"
-      ],
-      "traffic": 200,
-      "publishedAt": "Wed, 2 Dec 2026 20:00:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 1.8
     },
     {
       "title": "هوای قم",
@@ -50,28 +77,31 @@
         "هوای",
         "قم"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 2.6
     },
     {
-      "title": "hava durumu",
+      "title": "ریکاردو سا پینتو",
       "keywords": [
-        "hava",
-        "durumu"
+        "ریکاردو",
+        "سا",
+        "پینتو"
       ],
       "traffic": 100,
-      "publishedAt": "Wed, 2 Dec 2026 20:00:00 -0800",
-      "ageHours": 1.9
+      "publishedAt": "Wed, 2 Dec 2026 21:30:00 -0800",
+      "ageHours": 1.4
     },
     {
-      "title": "погода",
+      "title": "سفیر ارمنستان در آمریکا",
       "keywords": [
-        "погода"
+        "سفیر",
+        "ارمنستان",
+        "آمریکا"
       ],
       "traffic": 100,
-      "publishedAt": "Wed, 2 Dec 2026 20:00:00 -0800",
-      "ageHours": 1.9
+      "publishedAt": "Wed, 2 Dec 2026 21:10:00 -0800",
+      "ageHours": 1.8
     }
   ],
   "queries": {
@@ -1163,12 +1193,12 @@
     "فکر نمی کنم کیفیت زمین تمرین استقلال ارتباطی به این آقایان داشته باشد سهراب بختیاری زاده نباید به حرف کمیته فنی گوش کند": {
       "query": "فکر نمی‌کنم کیفیت زمین تمرین استقلال ارتباطی به این آقایان داشته باشد/ سهراب بختیاری‌زاده نباید به حرف کمیته فنی گوش کند",
       "normalized": "فکر نمی کنم کیفیت زمین تمرین استقلال ارتباطی به این آقایان داشته باشد سهراب بختیاری زاده نباید به حرف کمیته فنی گوش کند",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-11-30T09:34:03.611Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T06:55:54.385Z",
       "lastError": null,
       "trendTitle": "بهتاش فریبا",
       "trendTraffic": 200,
@@ -1178,17 +1208,19 @@
         "فریبا"
       ],
       "lastTrendSeenAt": "2026-11-30T09:34:03.611Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T06:55:54.385Z"
     },
     "باشگاه فوتبال خیبر خرمآباد": {
       "query": "باشگاه فوتبال خیبر خرمآباد",
       "normalized": "باشگاه فوتبال خیبر خرمآباد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 1,
       "createdAt": "2026-11-30T09:34:03.611Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T06:55:54.385Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال خیبر خرمآباد",
       "trendTraffic": 200,
@@ -1200,7 +1232,9 @@
         "خرمآباد"
       ],
       "lastTrendSeenAt": "2026-11-30T09:34:03.611Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T06:55:54.385Z"
     },
     "چشم پرسپولیسی ها به دنبال نیمار خیبر توافق بزرگ نهایی شد": {
       "query": "چشم پرسپولیسی‌ها به دنبال «نیمارِ» خیبر؛ توافق بزرگ نهایی شد؟",
@@ -1653,21 +1687,25 @@
     "پایان کار ساپینتو در پافوس اخراج سرمربی پیشین استقلال با وجود کسب دو جام": {
       "query": "پایان کار ساپینتو در پافوس؛ اخراج سرمربی پیشین استقلال با وجود کسب دو جام",
       "normalized": "پایان کار ساپینتو در پافوس اخراج سرمربی پیشین استقلال با وجود کسب دو جام",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-01T02:09:01.030Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T06:55:54.378Z",
       "lastError": null,
-      "trendTitle": "ساپینتو",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 30 Nov 2026 11:40:00 -0800",
+      "trendTitle": "ریکاردو سا پینتو",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:30:00 -0800",
       "trendKeywords": [
-        "ساپینتو"
+        "ریکاردو",
+        "سا",
+        "پینتو"
       ],
-      "lastTrendSeenAt": "2026-12-01T02:09:01.030Z",
-      "activeInLatestFeed": false
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T06:55:54.378Z"
     },
     "پایان کار ساپینتو در قبرس": {
       "query": "پایان کار ساپینتو در قبرس",
@@ -2256,7 +2294,7 @@
         "durumu"
       ],
       "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T05:55:14.303Z"
     },
@@ -3471,23 +3509,25 @@
     "آنفلوانزا": {
       "query": "آنفلوانزا",
       "normalized": "آنفلوانزا",
-      "nextPage": 13,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 12,
-      "videosSeen": 177,
+      "pagesFetched": 17,
+      "videosSeen": 261,
       "createdAt": "2026-12-01T14:14:03.805Z",
-      "lastAttemptAt": "2026-12-01T14:14:56.491Z",
+      "lastAttemptAt": "2026-12-03T06:55:54.380Z",
       "lastError": null,
       "trendTitle": "آنفلوانزا",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Tue, 1 Dec 2026 05:10:00 -0800",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:50:00 -0800",
       "trendKeywords": [
         "آنفلوانزا"
       ],
-      "lastTrendSeenAt": "2026-12-01T14:14:03.805Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-01T14:14:56.491Z"
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-03T06:55:54.380Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-03T06:55:54.380Z"
     },
     "سه شنبه مدارس ابتدایی و چهارشنبه همه مدارس اصفهان غیرحضوری شد": {
       "query": "سه‌شنبه مدارس ابتدایی و چهارشنبه همه مدارس اصفهان غیرحضوری شد",
@@ -5280,10 +5320,10 @@
       "normalized": "هوای مشهد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 22,
-      "videosSeen": 361,
+      "pagesFetched": 27,
+      "videosSeen": 457,
       "createdAt": "2026-12-02T04:14:03.364Z",
-      "lastAttemptAt": "2026-12-03T05:55:14.305Z",
+      "lastAttemptAt": "2026-12-03T06:55:54.382Z",
       "lastError": null,
       "trendTitle": "هوای مشهد",
       "trendTraffic": 200,
@@ -5292,12 +5332,12 @@
         "هوای",
         "مشهد"
       ],
-      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-03T05:55:14.305Z",
+      "completedAt": "2026-12-03T06:55:54.382Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-03T05:55:14.305Z"
+      "lastRefreshAt": "2026-12-03T06:55:54.382Z"
     },
     "کیفیت هوای شهر مشهد ناسالم است": {
       "query": "کیفیت هوای شهر مشهد «ناسالم» است",
@@ -5326,10 +5366,10 @@
       "normalized": "هوای کلانشهر مشهد برای دومین روز پیاپی آلوده است",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-02T04:14:03.364Z",
-      "lastAttemptAt": "2026-12-03T05:55:14.305Z",
+      "lastAttemptAt": "2026-12-03T06:55:54.382Z",
       "lastError": null,
       "trendTitle": "هوای مشهد",
       "trendTraffic": 200,
@@ -5338,12 +5378,12 @@
         "هوای",
         "مشهد"
       ],
-      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-03T05:55:14.305Z",
+      "completedAt": "2026-12-03T06:55:54.382Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-03T05:55:14.305Z"
+      "lastRefreshAt": "2026-12-03T06:55:54.382Z"
     },
     "نقره": {
       "query": "نقره",
@@ -11823,65 +11863,71 @@
     "سایپا": {
       "query": "سایپا",
       "normalized": "سایپا",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 237,
+      "pagesFetched": 21,
+      "videosSeen": 332,
       "createdAt": "2026-12-03T04:54:02.354Z",
-      "lastAttemptAt": "2026-12-03T04:54:48.730Z",
+      "lastAttemptAt": "2026-12-03T06:55:54.383Z",
       "lastError": null,
       "trendTitle": "سایپا",
-      "trendTraffic": 5000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "سایپا"
       ],
-      "lastTrendSeenAt": "2026-12-03T05:54:24.701Z",
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T04:54:48.730Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-03T06:55:54.383Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-03T06:55:54.383Z"
     },
     "ثبت نام سایپا برای فروش فوق العاده کوییک s قیمت شرایط و زمان ثبت نام دیجی کالا مگ": {
       "query": "ثبت نام سایپا برای فروش فوق‌العاده کوییک S؛ قیمت، شرایط و زمان ثبت‌نام • دیجی‌کالا مگ",
       "normalized": "ثبت نام سایپا برای فروش فوق العاده کوییک s قیمت شرایط و زمان ثبت نام دیجی کالا مگ",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-03T04:54:02.354Z",
-      "lastAttemptAt": "2026-12-03T04:54:48.730Z",
+      "lastAttemptAt": "2026-12-03T06:55:54.383Z",
       "lastError": null,
       "trendTitle": "سایپا",
-      "trendTraffic": 5000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "سایپا"
       ],
-      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T04:54:48.730Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-03T06:55:54.383Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-03T06:55:54.383Z"
     },
     "قیمت جدید ۱۱ محصول سایپا اعلام شد جدول قیمت": {
       "query": "قیمت جدید ۱۱ محصول سایپا اعلام شد + جدول قیمت",
       "normalized": "قیمت جدید ۱۱ محصول سایپا اعلام شد جدول قیمت",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-03T04:54:02.354Z",
-      "lastAttemptAt": "2026-12-03T04:54:48.730Z",
+      "lastAttemptAt": "2026-12-03T06:55:54.383Z",
       "lastError": null,
       "trendTitle": "سایپا",
-      "trendTraffic": 5000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "سایپا"
       ],
-      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T04:54:48.730Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-03T06:55:54.383Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-03T06:55:54.383Z"
     },
     "دعوت پزشکیان از نخست وزیر عراق برای شرکت در اجلاس اکو در تهران": {
       "query": "دعوت پزشکیان از نخست‌وزیر عراق برای شرکت در اجلاس اکو در تهران",
@@ -11930,12 +11976,12 @@
     "وزیر صنعت معدن و تجارت": {
       "query": "وزیر صنعت، معدن و تجارت",
       "normalized": "وزیر صنعت معدن و تجارت",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 2,
+      "pagesFetched": 5,
+      "videosSeen": 4,
       "createdAt": "2026-12-03T04:54:02.354Z",
-      "lastAttemptAt": "2026-12-03T04:54:48.730Z",
+      "lastAttemptAt": "2026-12-03T06:55:54.383Z",
       "lastError": null,
       "trendTitle": "وزیر صنعت، معدن و تجارت",
       "trendTraffic": 500,
@@ -11946,20 +11992,22 @@
         "معدن",
         "تجارت"
       ],
-      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T04:54:48.730Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-03T06:55:54.383Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-03T06:55:54.383Z"
     },
     "وزیر صنعت معدن تجارت": {
       "query": "وزیر صنعت معدن تجارت",
       "normalized": "وزیر صنعت معدن تجارت",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 3,
+      "pagesFetched": 5,
+      "videosSeen": 6,
       "createdAt": "2026-12-03T04:54:02.354Z",
-      "lastAttemptAt": "2026-12-03T04:54:48.730Z",
+      "lastAttemptAt": "2026-12-03T06:55:54.383Z",
       "lastError": null,
       "trendTitle": "وزیر صنعت، معدن و تجارت",
       "trendTraffic": 500,
@@ -11970,10 +12018,12 @@
         "معدن",
         "تجارت"
       ],
-      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T04:54:48.730Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-03T06:55:54.383Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-03T06:55:54.383Z"
     },
     "پیام تسلیت رئیس جمهور به وزیر صنعت معدن و تجارت": {
       "query": "پیام تسلیت رئیس‌جمهور به وزیر صنعت، معدن و تجارت",
@@ -11995,7 +12045,7 @@
         "تجارت"
       ],
       "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.730Z"
     },
@@ -12016,7 +12066,7 @@
         "تپسی"
       ],
       "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.737Z"
     },
@@ -12037,7 +12087,7 @@
         "تپسی"
       ],
       "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.737Z"
     },
@@ -12058,19 +12108,19 @@
         "تپسی"
       ],
       "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T04:54:48.737Z"
     },
     "کیفیت هوای ۲ منطقه مشهد در وضعیت قرمز است": {
       "query": "کیفیت هوای ۲ منطقه مشهد در وضعیت قرمز است",
       "normalized": "کیفیت هوای ۲ منطقه مشهد در وضعیت قرمز است",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-03T05:54:24.702Z",
-      "lastAttemptAt": "2026-12-03T05:55:14.305Z",
+      "lastAttemptAt": "2026-12-03T06:55:54.383Z",
       "lastError": null,
       "trendTitle": "هوای مشهد",
       "trendTraffic": 200,
@@ -12079,76 +12129,83 @@
         "هوای",
         "مشهد"
       ],
-      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T05:55:14.305Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-03T06:55:54.383Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-03T06:55:54.383Z"
     },
     "هوای قم": {
       "query": "هوای قم",
       "normalized": "هوای قم",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 260,
+      "pagesFetched": 21,
+      "videosSeen": 360,
       "createdAt": "2026-12-03T05:54:24.702Z",
-      "lastAttemptAt": "2026-12-03T05:55:14.311Z",
+      "lastAttemptAt": "2026-12-03T06:55:54.385Z",
       "lastError": null,
       "trendTitle": "هوای قم",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "هوای",
         "قم"
       ],
-      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T05:55:14.311Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-03T06:55:54.385Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-03T06:55:54.385Z"
     },
     "بارش باران و برف در ارتفاعات قم طی دو روز آینده": {
       "query": "بارش باران و برف در ارتفاعات قم طی دو روز آینده",
       "normalized": "بارش باران و برف در ارتفاعات قم طی دو روز آینده",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-03T05:54:24.702Z",
-      "lastAttemptAt": "2026-12-03T05:55:14.311Z",
+      "lastAttemptAt": "2026-12-03T06:55:54.385Z",
       "lastError": null,
       "trendTitle": "هوای قم",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "هوای",
         "قم"
       ],
-      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T05:55:14.311Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-03T06:55:54.385Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-03T06:55:54.385Z"
     },
     "هشدار نارنجی هواشناسی در قم بارش باران و برف در راه است": {
       "query": "هشدار نارنجی هواشناسی در قم؛ بارش باران و برف در راه است",
       "normalized": "هشدار نارنجی هواشناسی در قم بارش باران و برف در راه است",
-      "nextPage": 7,
-      "complete": true,
+      "nextPage": 1,
+      "complete": false,
       "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T05:54:24.702Z",
-      "lastAttemptAt": "2026-12-03T05:55:14.311Z",
+      "lastAttemptAt": null,
       "lastError": null,
       "trendTitle": "هوای قم",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "هوای",
         "قم"
       ],
-      "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
-      "completedAt": "2026-12-03T05:55:14.311Z"
+      "completedAt": "2026-12-03T05:55:14.311Z",
+      "refreshOnly": true
     },
     "samsun da hava durumu 3 aralık perşembe": {
       "query": "Samsun'da hava durumu 3 Aralık Perşembe",
@@ -12168,7 +12225,7 @@
         "durumu"
       ],
       "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T05:55:14.311Z"
     },
@@ -12190,7 +12247,7 @@
         "durumu"
       ],
       "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T05:55:14.311Z"
     },
@@ -12211,7 +12268,7 @@
         "погода"
       ],
       "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T05:55:14.311Z"
     },
@@ -12232,7 +12289,7 @@
         "погода"
       ],
       "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T05:55:14.311Z"
     },
@@ -12253,9 +12310,323 @@
         "погода"
       ],
       "lastTrendSeenAt": "2026-12-03T05:54:24.702Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T05:55:14.311Z"
+    },
+    "چگونه از ابتلا و عوارض شدید آنفولانزا پیشگیری کنیم گفت وگو با مازیار صدری": {
+      "query": "چگونه از ابتلا و عوارض شدید آنفولانزا پیشگیری کنیم؟ گفت‌وگو با مازیار صدری",
+      "normalized": "چگونه از ابتلا و عوارض شدید آنفولانزا پیشگیری کنیم گفت وگو با مازیار صدری",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "آنفلوانزا",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:50:00 -0800",
+      "trendKeywords": [
+        "آنفلوانزا"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "این علائم یعنی به آنفلوانزا مبتلا شدید": {
+      "query": "این علائم یعنی به آنفلوانزا مبتلا شدید",
+      "normalized": "این علائم یعنی به آنفلوانزا مبتلا شدید",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "آنفلوانزا",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:50:00 -0800",
+      "trendKeywords": [
+        "آنفلوانزا"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "لیبی": {
+      "query": "لیبی",
+      "normalized": "لیبی",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "لیبی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 2 Dec 2026 22:20:00 -0800",
+      "trendKeywords": [
+        "لیبی"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "ارتش لیبی نتایج تحقیقات درباره حمله به کشتی روسی در بندر بنغازی را اعلام کرد": {
+      "query": "ارتش لیبی نتایج تحقیقات درباره حمله به کشتی روسی در بندر بنغازی را اعلام کرد",
+      "normalized": "ارتش لیبی نتایج تحقیقات درباره حمله به کشتی روسی در بندر بنغازی را اعلام کرد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "لیبی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 2 Dec 2026 22:20:00 -0800",
+      "trendKeywords": [
+        "لیبی"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "روسیه درباره حادثه بنغازی از آلبانی و لیبی توضیح خواست": {
+      "query": "روسیه درباره حادثه بنغازی، از آلبانی و لیبی توضیح خواست",
+      "normalized": "روسیه درباره حادثه بنغازی از آلبانی و لیبی توضیح خواست",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "لیبی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 2 Dec 2026 22:20:00 -0800",
+      "trendKeywords": [
+        "لیبی"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "دریادار": {
+      "query": "دریادار",
+      "normalized": "دریادار",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "دریادار",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 2 Dec 2026 22:20:00 -0800",
+      "trendKeywords": [
+        "دریادار"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "ناو هواپیمابر آبراهام لینکلن را هدف قرار دادیم": {
+      "query": "ناو هواپیمابر آبراهام لینکلن را هدف قرار دادیم",
+      "normalized": "ناو هواپیمابر آبراهام لینکلن را هدف قرار دادیم",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "دریادار",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 2 Dec 2026 22:20:00 -0800",
+      "trendKeywords": [
+        "دریادار"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "ماجرای دزدیده شدن دو نفتکش ایرانی توسط آمریکا چه بود": {
+      "query": "ماجرای دزدیده شدن دو نفتکش ایرانی توسط آمریکا چه بود؟",
+      "normalized": "ماجرای دزدیده شدن دو نفتکش ایرانی توسط آمریکا چه بود",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "دریادار",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 2 Dec 2026 22:20:00 -0800",
+      "trendKeywords": [
+        "دریادار"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "مجلس": {
+      "query": "مجلس",
+      "normalized": "مجلس",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "مجلس",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "مجلس"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "عضو هیات رییسه مجلس سراسر جهان می تواند عرصه عملیات نظامی جمهوری اسلامی باشد": {
+      "query": "عضو هیات‌رییسه مجلس: سراسر جهان می‌تواند عرصه عملیات نظامی جمهوری اسلامی باشد",
+      "normalized": "عضو هیات رییسه مجلس سراسر جهان می تواند عرصه عملیات نظامی جمهوری اسلامی باشد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "مجلس",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "مجلس"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "دریچه تنفسی اقتصاد ایران گروگان جنگ برای خروج از این بن بست کاری کنید": {
+      "query": "دریچه تنفسی اقتصاد ایران گروگان جنگ/ برای خروج از این بن‌بست کاری کنید!",
+      "normalized": "دریچه تنفسی اقتصاد ایران گروگان جنگ برای خروج از این بن بست کاری کنید",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "مجلس",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "مجلس"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "ریکاردو سا پینتو": {
+      "query": "ریکاردو سا پینتو",
+      "normalized": "ریکاردو سا پینتو",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "ریکاردو سا پینتو",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:30:00 -0800",
+      "trendKeywords": [
+        "ریکاردو",
+        "سا",
+        "پینتو"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "ویدیو ساپینتو سکانس جنجالی درگیری با هواداران در دربی را تکرار کرد و اخراج شد": {
+      "query": "ویدیو| ساپینتو سکانس جنجالی درگیری با هواداران در دربی را تکرار کرد و اخراج شد!",
+      "normalized": "ویدیو ساپینتو سکانس جنجالی درگیری با هواداران در دربی را تکرار کرد و اخراج شد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "ریکاردو سا پینتو",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:30:00 -0800",
+      "trendKeywords": [
+        "ریکاردو",
+        "سا",
+        "پینتو"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "سفیر ارمنستان در آمریکا": {
+      "query": "سفیر ارمنستان در آمریکا",
+      "normalized": "سفیر ارمنستان در آمریکا",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "سفیر ارمنستان در آمریکا",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "سفیر",
+        "ارمنستان",
+        "آمریکا"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "سفیر ارمنستان آمریکا": {
+      "query": "سفیر ارمنستان آمریکا",
+      "normalized": "سفیر ارمنستان آمریکا",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "سفیر ارمنستان در آمریکا",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "سفیر",
+        "ارمنستان",
+        "آمریکا"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
+    },
+    "ادعای سفیر ارمنستان در آمریکا درباره پروژه مسیر ترامپ به ایران گفته ایم که از مزایای آن بهره مند می شود آنها به ما اعتماد دارند": {
+      "query": "ادعای سفیر ارمنستان در آمریکا درباره پروژه «مسیر ترامپ»/ به ایران گفته‌ایم که از مزایای آن بهره‌مند می‌شود/ آنها به ما اعتماد دارند",
+      "normalized": "ادعای سفیر ارمنستان در آمریکا درباره پروژه مسیر ترامپ به ایران گفته ایم که از مزایای آن بهره مند می شود آنها به ما اعتماد دارند",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T06:55:20.001Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "سفیر ارمنستان در آمریکا",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 2 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "سفیر",
+        "ارمنستان",
+        "آمریکا"
+      ],
+      "lastTrendSeenAt": "2026-12-03T06:55:20.001Z",
+      "activeInLatestFeed": true
     }
   },
   "items": {
@@ -13649,8 +14020,8 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T04:54:48.724Z",
-      "lastMetricsFetchedAt": "2026-12-03T04:54:22.046Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.382Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:43.659Z"
     },
     "b9m5wdI": {
       "video_code": "b9m5wdI",
@@ -13860,8 +14231,8 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T04:54:48.727Z",
-      "lastMetricsFetchedAt": "2026-12-03T04:54:28.381Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.383Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:47.256Z"
     },
     "MvCjW5F": {
       "video_code": "MvCjW5F",
@@ -48234,10 +48605,32 @@
             "اصفهان"
           ],
           "page": 12
+        },
+        {
+          "query": "هوای مشهد",
+          "trendTitle": "هوای مشهد",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Wed, 2 Dec 2026 21:10:00 -0800",
+          "trendKeywords": [
+            "هوای",
+            "مشهد"
+          ],
+          "page": 4
+        },
+        {
+          "query": "هوای قم",
+          "trendTitle": "هوای قم",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
+          "trendKeywords": [
+            "هوای",
+            "قم"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T02:24:37.784Z",
-      "lastMetricsFetchedAt": "2026-12-03T02:24:34.193Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.384Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:53.278Z"
     },
     "URGHyBj": {
       "video_code": "URGHyBj",
@@ -66990,7 +67383,7 @@
       "sender_name": "محمد جواد",
       "category_id": 1,
       "duration": 28,
-      "visit_count": 102299,
+      "visit_count": 102300,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -67041,8 +67434,8 @@
           "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T04:14:48.042Z",
-      "lastMetricsFetchedAt": "2026-12-02T04:14:32.682Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.381Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:44.509Z"
     },
     "MK109sf": {
       "video_code": "MK109sf",
@@ -70620,8 +71013,8 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T04:54:48.723Z",
-      "lastMetricsFetchedAt": "2026-12-03T04:54:22.046Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.382Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:42.272Z"
     },
     "mH7FSt9": {
       "video_code": "mH7FSt9",
@@ -103422,7 +103815,7 @@
       "visit_count": 40000,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T04:54:23.530Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:43.659Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -103460,7 +103853,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T04:54:48.724Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.382Z"
     },
     "SArOhLg": {
       "video_code": "SArOhLg",
@@ -113018,7 +113411,7 @@
       "visit_count": 89717,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T04:54:22.046Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:43.659Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -113046,7 +113439,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T04:54:48.724Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.382Z"
     },
     "ulbhyPE": {
       "video_code": "ulbhyPE",
@@ -113057,7 +113450,7 @@
       "visit_count": 33382,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T04:54:22.046Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:42.272Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -113096,7 +113489,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T04:54:48.723Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.382Z"
     },
     "JKpz8kP": {
       "video_code": "JKpz8kP",
@@ -113136,7 +113529,7 @@
       "visit_count": 67461,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T04:54:23.530Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:43.659Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -113164,7 +113557,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T04:54:48.724Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.382Z"
     },
     "qX85p7u": {
       "video_code": "qX85p7u",
@@ -113175,7 +113568,7 @@
       "visit_count": 54170,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T04:54:23.530Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:42.272Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -113203,7 +113596,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T04:54:48.725Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.382Z"
     },
     "h6FIBM9": {
       "video_code": "h6FIBM9",
@@ -152550,7 +152943,7 @@
       "visit_count": 121349,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T04:14:29.259Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:45.647Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -152578,7 +152971,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T04:14:48.040Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.382Z"
     },
     "yhctwC0": {
       "video_code": "yhctwC0",
@@ -191906,10 +192299,10 @@
       "sender_name": "بهترین میکس وکلیپ",
       "category_id": 1,
       "duration": 67,
-      "visit_count": 1142779,
+      "visit_count": 1142780,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T04:14:29.259Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:45.647Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -191927,7 +192320,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T04:14:48.040Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.382Z"
     },
     "RU4iUDT": {
       "video_code": "RU4iUDT",
@@ -191938,7 +192331,7 @@
       "visit_count": 60973,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T04:14:31.435Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:45.647Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -191956,7 +192349,7 @@
           "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T04:14:48.040Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.382Z"
     },
     "JYOsMcr": {
       "video_code": "JYOsMcr",
@@ -191964,10 +192357,10 @@
       "sender_name": "نبض تو",
       "category_id": 0,
       "duration": 27,
-      "visit_count": 390310,
+      "visit_count": 390311,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T04:14:31.435Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:45.647Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -191985,7 +192378,7 @@
           "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T04:14:48.040Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.382Z"
     },
     "ycJH4fR": {
       "video_code": "ycJH4fR",
@@ -192167,10 +192560,10 @@
       "sender_name": "Ali✅",
       "category_id": 1,
       "duration": 72,
-      "visit_count": 238069,
+      "visit_count": 238071,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T04:14:34.981Z",
+      "lastMetricsFetchedAt": "2026-12-03T06:55:44.509Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -192188,7 +192581,7 @@
           "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T04:14:48.043Z"
+      "lastTrendMatchedAt": "2026-12-03T06:55:54.381Z"
     },
     "q1gxoa3": {
       "video_code": "q1gxoa3",
@@ -196875,6 +197268,6 @@
       "lastTrendMatchedAt": "2026-12-03T05:55:14.312Z"
     }
   },
-  "totalPagesFetched": 21554,
-  "totalVideosSeen": 364897
+  "totalPagesFetched": 21590,
+  "totalVideosSeen": 365278
 }
