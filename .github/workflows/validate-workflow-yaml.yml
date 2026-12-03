@@ -4,10 +4,14 @@ on:
   pull_request:
     paths:
       - ".github/workflows/**"
+      - "scripts/youtube_oauth_preflight.cjs"
+      - "scripts/test_youtube_oauth_preflight.cjs"
   push:
     branches: [main]
     paths:
       - ".github/workflows/**"
+      - "scripts/youtube_oauth_preflight.cjs"
+      - "scripts/test_youtube_oauth_preflight.cjs"
   workflow_dispatch:
 
 permissions:
@@ -41,3 +45,12 @@ jobs:
             puts "WORKFLOW_YAML_OK #{path}"
           end
           RUBY
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Test the read-only YouTube OAuth channel preflight
+        run: |
+          node --check scripts/youtube_oauth_preflight.cjs
+          node scripts/test_youtube_oauth_preflight.cjs
