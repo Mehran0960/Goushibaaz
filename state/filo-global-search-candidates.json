@@ -1,20 +1,9 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-03T22:10:17.475Z",
-  "trendsFetchedAt": "2026-12-03T22:09:22.947Z",
+  "updatedAt": "2026-12-03T22:29:50.041Z",
+  "trendsFetchedAt": "2026-12-03T22:28:57.916Z",
   "trends": [
-    {
-      "title": "تاتنهام مقابل فولام",
-      "keywords": [
-        "تاتنهام",
-        "مقابل",
-        "فولام"
-      ],
-      "traffic": 2000,
-      "publishedAt": "Thu, 3 Dec 2026 11:20:00 -0800",
-      "ageHours": 2.8
-    },
     {
       "title": "یوونتوس مقابل ساسوئولو",
       "keywords": [
@@ -24,28 +13,18 @@
       ],
       "traffic": 1000,
       "publishedAt": "Thu, 3 Dec 2026 11:20:00 -0800",
-      "ageHours": 2.8
+      "ageHours": 3.1
     },
     {
-      "title": "juventus vs sassuolo",
+      "title": "تاتنهام مقابل فولام",
       "keywords": [
-        "juventus",
-        "vs",
-        "sassuolo"
+        "تاتنهام",
+        "مقابل",
+        "فولام"
       ],
-      "traffic": 500,
-      "publishedAt": "Thu, 3 Dec 2026 11:50:00 -0800",
-      "ageHours": 2.3
-    },
-    {
-      "title": "وریا غفوری",
-      "keywords": [
-        "وریا",
-        "غفوری"
-      ],
-      "traffic": 500,
-      "publishedAt": "Thu, 3 Dec 2026 10:40:00 -0800",
-      "ageHours": 3.5
+      "traffic": 1000,
+      "publishedAt": "Thu, 3 Dec 2026 11:20:00 -0800",
+      "ageHours": 3.1
     },
     {
       "title": "واریز سود سهام عدالت ۱۴۰۵",
@@ -56,9 +35,40 @@
         "عدالت",
         "۱۴۰۵"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Thu, 3 Dec 2026 13:20:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.1
+    },
+    {
+      "title": "juventus vs sassuolo",
+      "keywords": [
+        "juventus",
+        "vs",
+        "sassuolo"
+      ],
+      "traffic": 500,
+      "publishedAt": "Thu, 3 Dec 2026 11:50:00 -0800",
+      "ageHours": 2.6
+    },
+    {
+      "title": "وریا غفوری",
+      "keywords": [
+        "وریا",
+        "غفوری"
+      ],
+      "traffic": 500,
+      "publishedAt": "Thu, 3 Dec 2026 10:40:00 -0800",
+      "ageHours": 3.8
+    },
+    {
+      "title": "ایرج طهماسب",
+      "keywords": [
+        "ایرج",
+        "طهماسب"
+      ],
+      "traffic": 200,
+      "publishedAt": "Thu, 3 Dec 2026 13:00:00 -0800",
+      "ageHours": 1.5
     },
     {
       "title": "مارین لوپن",
@@ -68,7 +78,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 3 Dec 2026 12:40:00 -0800",
-      "ageHours": 1.5
+      "ageHours": 1.8
     },
     {
       "title": "سود سهام عدالت",
@@ -79,7 +89,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 3 Dec 2026 13:40:00 -0800",
-      "ageHours": 0.5
+      "ageHours": 0.8
     },
     {
       "title": "استاد جدید هنرهای رزمی",
@@ -91,17 +101,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 3 Dec 2026 13:20:00 -0800",
-      "ageHours": 0.8
-    },
-    {
-      "title": "ایرج طهماسب",
-      "keywords": [
-        "ایرج",
-        "طهماسب"
-      ],
-      "traffic": 100,
-      "publishedAt": "Thu, 3 Dec 2026 13:00:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.1
     },
     {
       "title": "spurs vs fulham",
@@ -112,7 +112,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 3 Dec 2026 12:40:00 -0800",
-      "ageHours": 1.5
+      "ageHours": 1.8
     }
   ],
   "queries": {
@@ -1638,12 +1638,12 @@
     "توافق ایران و آمریکا": {
       "query": "توافق ایران و آمریکا",
       "normalized": "توافق ایران و آمریکا",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 258,
       "createdAt": "2026-12-01T06:04:01.053Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T22:29:49.902Z",
       "lastError": null,
       "trendTitle": "توافق ایران و آمریکا",
       "trendTraffic": 200,
@@ -1654,17 +1654,19 @@
         "آمریکا"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T22:29:49.902Z"
     },
     "توافق ایران آمریکا": {
       "query": "توافق ایران آمریکا",
       "normalized": "توافق ایران آمریکا",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 243,
       "createdAt": "2026-12-01T06:04:01.053Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T22:29:49.909Z",
       "lastError": null,
       "trendTitle": "توافق ایران و آمریکا",
       "trendTraffic": 200,
@@ -1675,7 +1677,9 @@
         "آمریکا"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T22:29:49.909Z"
     },
     "سه مسیر پیش روی جنگ ایران و آمریکا بن بست فرسایشی توافق محدود یا تشدید دوباره": {
       "query": "سه مسیر پیش روی جنگ ایران و آمریکا؛ بن‌بست فرسایشی، توافق محدود یا تشدید دوباره؟",
@@ -3579,7 +3583,7 @@
         "ساسوئولو"
       ],
       "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-03T21:10:35.231Z",
       "refreshOnly": false,
@@ -14638,12 +14642,12 @@
     "وریا غفوری": {
       "query": "وریا غفوری",
       "normalized": "وریا غفوری",
-      "nextPage": 12,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 11,
-      "videosSeen": 176,
+      "pagesFetched": 16,
+      "videosSeen": 276,
       "createdAt": "2026-12-03T19:19:18.607Z",
-      "lastAttemptAt": "2026-12-03T21:10:35.238Z",
+      "lastAttemptAt": "2026-12-03T22:29:49.895Z",
       "lastError": null,
       "trendTitle": "وریا غفوری",
       "trendTraffic": 500,
@@ -14652,20 +14656,22 @@
         "وریا",
         "غفوری"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T21:10:35.238Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-03T22:29:49.895Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-03T22:29:49.895Z"
     },
     "سورپرایز استقلال برای وریا غفوری": {
       "query": "سورپرایز استقلال برای وریا غفوری",
       "normalized": "سورپرایز استقلال برای وریا غفوری",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-03T19:19:18.607Z",
-      "lastAttemptAt": "2026-12-03T21:10:35.238Z",
+      "lastAttemptAt": "2026-12-03T22:29:49.895Z",
       "lastError": null,
       "trendTitle": "وریا غفوری",
       "trendTraffic": 500,
@@ -14674,10 +14680,12 @@
         "وریا",
         "غفوری"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T21:10:35.238Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-03T22:29:49.895Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-03T22:29:49.895Z"
     },
     "مازیار لرستانی": {
       "query": "مازیار لرستانی",
@@ -14962,12 +14970,12 @@
     "یوونتوس مقابل ساسوئولو": {
       "query": "یوونتوس مقابل ساسوئولو",
       "normalized": "یوونتوس مقابل ساسوئولو",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 44,
+      "pagesFetched": 9,
+      "videosSeen": 88,
       "createdAt": "2026-12-03T21:09:51.291Z",
-      "lastAttemptAt": "2026-12-03T21:10:35.240Z",
+      "lastAttemptAt": "2026-12-03T22:29:49.896Z",
       "lastError": null,
       "trendTitle": "یوونتوس مقابل ساسوئولو",
       "trendTraffic": 1000,
@@ -14977,10 +14985,12 @@
         "مقابل",
         "ساسوئولو"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T21:10:35.240Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-03T22:29:49.896Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-03T22:29:49.896Z"
     },
     "عادت اینتر به حضور در جمع 8 تیم برتر راه نجات یوونتوس": {
       "query": "عادت اینتر به حضور در جمع 8 تیم برتر؛ راه نجات یوونتوس",
@@ -15001,7 +15011,7 @@
         "ساسوئولو"
       ],
       "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T21:10:35.240Z"
     },
@@ -15016,14 +15026,14 @@
       "lastAttemptAt": "2026-12-03T21:29:47.049Z",
       "lastError": null,
       "trendTitle": "تاتنهام مقابل فولام",
-      "trendTraffic": 2000,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 3 Dec 2026 11:20:00 -0800",
       "trendKeywords": [
         "تاتنهام",
         "مقابل",
         "فولام"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T21:29:47.049Z"
@@ -15047,7 +15057,7 @@
         "فولام"
       ],
       "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T21:29:47.049Z"
     },
@@ -15114,7 +15124,7 @@
         "vs",
         "sassuolo"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T21:29:47.050Z"
@@ -15137,7 +15147,7 @@
         "vs",
         "sassuolo"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T21:29:47.050Z"
@@ -15160,7 +15170,7 @@
         "vs",
         "sassuolo"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T21:29:47.050Z"
@@ -15293,7 +15303,7 @@
         "vs",
         "fulham"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T21:29:47.052Z"
@@ -15317,7 +15327,7 @@
         "fulham"
       ],
       "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T22:10:17.214Z"
     },
@@ -15340,7 +15350,7 @@
         "fulham"
       ],
       "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T22:10:17.214Z"
     },
@@ -15361,7 +15371,7 @@
         "مارین",
         "لوپن"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T22:10:17.219Z"
@@ -15403,7 +15413,7 @@
         "مارین",
         "لوپن"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T22:10:17.219Z"
@@ -15439,13 +15449,13 @@
       "lastAttemptAt": "2026-12-03T22:10:17.225Z",
       "lastError": null,
       "trendTitle": "ایرج طهماسب",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 3 Dec 2026 13:00:00 -0800",
       "trendKeywords": [
         "ایرج",
         "طهماسب"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T22:10:17.225Z"
@@ -15467,7 +15477,7 @@
         "مارین",
         "لوپن"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T22:10:17.225Z"
@@ -15483,14 +15493,14 @@
       "lastAttemptAt": "2026-12-03T22:10:17.225Z",
       "lastError": null,
       "trendTitle": "تاتنهام مقابل فولام",
-      "trendTraffic": 2000,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 3 Dec 2026 11:20:00 -0800",
       "trendKeywords": [
         "تاتنهام",
         "مقابل",
         "فولام"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T22:10:17.225Z"
@@ -15506,7 +15516,7 @@
       "lastAttemptAt": "2026-12-03T22:10:17.228Z",
       "lastError": null,
       "trendTitle": "واریز سود سهام عدالت ۱۴۰۵",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Thu, 3 Dec 2026 13:20:00 -0800",
       "trendKeywords": [
         "واریز",
@@ -15515,7 +15525,7 @@
         "عدالت",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T22:10:17.228Z"
@@ -15531,7 +15541,7 @@
       "lastAttemptAt": "2026-12-03T22:10:17.228Z",
       "lastError": null,
       "trendTitle": "واریز سود سهام عدالت ۱۴۰۵",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Thu, 3 Dec 2026 13:20:00 -0800",
       "trendKeywords": [
         "واریز",
@@ -15540,7 +15550,7 @@
         "عدالت",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T22:10:17.228Z"
@@ -15556,7 +15566,7 @@
       "lastAttemptAt": "2026-12-03T22:10:17.228Z",
       "lastError": null,
       "trendTitle": "واریز سود سهام عدالت ۱۴۰۵",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Thu, 3 Dec 2026 13:20:00 -0800",
       "trendKeywords": [
         "واریز",
@@ -15565,7 +15575,7 @@
         "عدالت",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T22:10:17.228Z"
@@ -15588,7 +15598,7 @@
         "سهام",
         "عدالت"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T22:10:17.237Z"
@@ -15611,7 +15621,7 @@
         "سهام",
         "عدالت"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-03T22:10:17.237Z"
@@ -15619,12 +15629,12 @@
     "ارزش سهام عدالت اعلام شد جزئیات ارزش برگه های ۴۳۹ ۵۳۲ هزار و یک میلیون تومانی": {
       "query": "ارزش سهام عدالت اعلام شد؛ جزئیات ارزش برگه‌های ۴۳۹، ۵۳۲ هزار و یک‌میلیون‌تومانی",
       "normalized": "ارزش سهام عدالت اعلام شد جزئیات ارزش برگه های ۴۳۹ ۵۳۲ هزار و یک میلیون تومانی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T22:09:23.341Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T22:29:49.896Z",
       "lastError": null,
       "trendTitle": "سود سهام عدالت",
       "trendTraffic": 100,
@@ -15634,18 +15644,20 @@
         "سهام",
         "عدالت"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T22:29:49.896Z"
     },
     "استاد جدید هنرهای رزمی": {
       "query": "استاد جدید هنرهای رزمی",
       "normalized": "استاد جدید هنرهای رزمی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 4,
+      "videosSeen": 25,
       "createdAt": "2026-12-03T22:09:23.341Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T22:29:49.896Z",
       "lastError": null,
       "trendTitle": "استاد جدید هنرهای رزمی",
       "trendTraffic": 100,
@@ -15656,18 +15668,20 @@
         "هنرهای",
         "رزمی"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T22:29:49.896Z"
     },
     "فیلم استاد جدید هنرهای رزمی متناسب سازی شده برای نابینایان و ناشنوایان": {
       "query": "فیلم «استاد جدید هنرهای رزمی» متناسب سازی شده برای نابینایان و ناشنوایان",
       "normalized": "فیلم استاد جدید هنرهای رزمی متناسب سازی شده برای نابینایان و ناشنوایان",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T22:09:23.341Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T22:29:49.896Z",
       "lastError": null,
       "trendTitle": "استاد جدید هنرهای رزمی",
       "trendTraffic": 100,
@@ -15678,18 +15692,20 @@
         "هنرهای",
         "رزمی"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T22:29:49.896Z"
     },
     "جینگ وانگ پس از ۲۹ سال به سراغ داستان جت لی رفت نقد و بررسی استاد جدید هنر های رزمی": {
       "query": "جینگ وانگ پس از ۲۹ سال به سراغ داستان جت لی رفت؛ نقد و بررسی «استاد جدید هنر‌های رزمی»",
       "normalized": "جینگ وانگ پس از ۲۹ سال به سراغ داستان جت لی رفت نقد و بررسی استاد جدید هنر های رزمی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T22:09:23.341Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-03T22:29:49.896Z",
       "lastError": null,
       "trendTitle": "استاد جدید هنرهای رزمی",
       "trendTraffic": 100,
@@ -15700,8 +15716,125 @@
         "هنرهای",
         "رزمی"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:09:23.341Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T22:29:49.896Z"
+    },
+    "فوتبال یوونتوس ساسولو گزارش سهراب امینی": {
+      "query": "فوتبال یوونتوس - ساسولو (گزارش سهراب امینی)",
+      "normalized": "فوتبال یوونتوس ساسولو گزارش سهراب امینی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T22:28:58.305Z",
+      "lastAttemptAt": "2026-12-03T22:29:49.896Z",
+      "lastError": null,
+      "trendTitle": "یوونتوس مقابل ساسوئولو",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Thu, 3 Dec 2026 11:20:00 -0800",
+      "trendKeywords": [
+        "یوونتوس",
+        "مقابل",
+        "ساسوئولو"
+      ],
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T22:29:49.896Z"
+    },
+    "یوونتوس ۲ ۱ ساسولو صعود بیانکونری به یک چهارم نهایی جام حذفی ایتالیا": {
+      "query": "یوونتوس ۲ - ۱ ساسولو؛ صعود بیانکونری به یک‌چهارم نهایی جام حذفی ایتالیا",
+      "normalized": "یوونتوس ۲ ۱ ساسولو صعود بیانکونری به یک چهارم نهایی جام حذفی ایتالیا",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T22:28:58.305Z",
+      "lastAttemptAt": "2026-12-03T22:29:49.896Z",
+      "lastError": null,
+      "trendTitle": "یوونتوس مقابل ساسوئولو",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Thu, 3 Dec 2026 11:20:00 -0800",
+      "trendKeywords": [
+        "یوونتوس",
+        "مقابل",
+        "ساسوئولو"
+      ],
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T22:29:49.896Z"
+    },
+    "تاتنهام ۱ ۱ فولام تکرار نتیجه محبوب آربلوا در دربی لندن": {
+      "query": "تاتنهام ۱ - ۱ فولام؛ تکرار نتیجه محبوب آربلوا در دربی لندن",
+      "normalized": "تاتنهام ۱ ۱ فولام تکرار نتیجه محبوب آربلوا در دربی لندن",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T22:28:58.305Z",
+      "lastAttemptAt": "2026-12-03T22:29:49.896Z",
+      "lastError": null,
+      "trendTitle": "تاتنهام مقابل فولام",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Thu, 3 Dec 2026 11:20:00 -0800",
+      "trendKeywords": [
+        "تاتنهام",
+        "مقابل",
+        "فولام"
+      ],
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T22:29:49.896Z"
+    },
+    "tottenham 1 1 fulham lucas bergvall levels after rodrigo muniz finish but spurs miss rested james maddison": {
+      "query": "Tottenham 1-1 Fulham: Lucas Bergvall levels after Rodrigo Muniz finish but Spurs miss rested James Maddison",
+      "normalized": "tottenham 1 1 fulham lucas bergvall levels after rodrigo muniz finish but spurs miss rested james maddison",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T22:28:58.305Z",
+      "lastAttemptAt": "2026-12-03T22:29:49.896Z",
+      "lastError": null,
+      "trendTitle": "spurs vs fulham",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 3 Dec 2026 12:40:00 -0800",
+      "trendKeywords": [
+        "spurs",
+        "vs",
+        "fulham"
+      ],
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T22:29:49.896Z"
+    },
+    "licensable picture premier league tottenham hotspur v fulham": {
+      "query": "Licensable picture: Premier League - Tottenham Hotspur v Fulham",
+      "normalized": "licensable picture premier league tottenham hotspur v fulham",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-03T22:28:58.305Z",
+      "lastAttemptAt": "2026-12-03T22:29:49.896Z",
+      "lastError": null,
+      "trendTitle": "spurs vs fulham",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 3 Dec 2026 12:40:00 -0800",
+      "trendKeywords": [
+        "spurs",
+        "vs",
+        "fulham"
+      ],
+      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-03T22:29:49.896Z"
     }
   },
   "items": {
@@ -24990,7 +25123,7 @@
       "sender_name": "مهدی",
       "category_id": 1,
       "duration": 1383,
-      "visit_count": 14862,
+      "visit_count": 14871,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -25034,9 +25167,22 @@
             "فارس"
           ],
           "page": 5
+        },
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T22:01:25.367Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.898Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:36.730Z"
     },
     "XRfKh4l": {
       "video_code": "XRfKh4l",
@@ -35582,10 +35728,34 @@
             "ایران"
           ],
           "page": 13
+        },
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 8
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
-      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.907Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:38.440Z"
     },
     "yiX1IzV": {
       "video_code": "yiX1IzV",
@@ -42861,10 +43031,22 @@
             "ایران"
           ],
           "page": 1
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T09:35:18.791Z",
-      "lastMetricsFetchedAt": "2026-11-30T09:35:01.306Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.907Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:38.440Z"
     },
     "xOG58V6": {
       "video_code": "xOG58V6",
@@ -46848,33 +47030,6 @@
             "قشم"
           ],
           "page": 58
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T22:01:25.345Z"
-    },
-    "uwNuU1c": {
-      "video_code": "uwNuU1c",
-      "title": "سریال : تین ولف Teen Wolf فصل ششم قسمت 4",
-      "sender_name": "امیر",
-      "category_id": 3,
-      "duration": 2314,
-      "visit_count": 36194,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قشم",
-          "trendTitle": "قشم",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Mon, 2 Nov 2026 13:00:00 -0800",
-          "trendKeywords": [
-            "قشم"
-          ],
-          "page": 59
         }
       ],
       "lastTrendMatchedAt": "2026-11-02T22:01:25.345Z"
@@ -76409,7 +76564,7 @@
       "sender_name": "قلم تی وی",
       "category_id": 1,
       "duration": 725,
-      "visit_count": 75220,
+      "visit_count": 75221,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -76437,10 +76592,22 @@
             "ایران"
           ],
           "page": 12
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
-      "lastMetricsFetchedAt": "2026-11-30T07:19:48.495Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:43.162Z"
     },
     "b993xfd": {
       "video_code": "b993xfd",
@@ -77020,10 +77187,22 @@
             "ایران"
           ],
           "page": 13
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T07:20:10.647Z",
-      "lastMetricsFetchedAt": "2026-11-30T07:19:49.359Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:43.162Z"
     },
     "MRDGftR": {
       "video_code": "MRDGftR",
@@ -77475,7 +77654,7 @@
       "sender_name": "الناز",
       "category_id": 1,
       "duration": 862,
-      "visit_count": 260125,
+      "visit_count": 260133,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -77492,9 +77671,22 @@
             "ایرنا"
           ],
           "page": 66
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.887Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:43.162Z"
     },
     "h5RVzB5": {
       "video_code": "h5RVzB5",
@@ -77628,7 +77820,7 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 524,
-      "visit_count": 61433,
+      "visit_count": 61436,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -77680,10 +77872,34 @@
             "ایران"
           ],
           "page": 1
+        },
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 4
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.905Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:46.912Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:40.722Z"
     },
     "KlPlGvt": {
       "video_code": "KlPlGvt",
@@ -77988,7 +78204,7 @@
       "sender_name": "علی",
       "category_id": 1,
       "duration": 332,
-      "visit_count": 67575,
+      "visit_count": 67582,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -78005,9 +78221,34 @@
             "ایرنا"
           ],
           "page": 68
+        },
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.887Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:43.162Z"
     },
     "dC3NMo5": {
       "video_code": "dC3NMo5",
@@ -78130,7 +78371,7 @@
       "sender_name": "کلیپ روز (فالو=فالو)",
       "category_id": 1,
       "duration": 862,
-      "visit_count": 149406,
+      "visit_count": 149409,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -78147,9 +78388,22 @@
             "ایرنا"
           ],
           "page": 68
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.888Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:43.162Z"
     },
     "MyAvymA": {
       "video_code": "MyAvymA",
@@ -78485,7 +78739,7 @@
       "sender_name": "FC",
       "category_id": 1,
       "duration": 188,
-      "visit_count": 81997,
+      "visit_count": 82002,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -78502,9 +78756,34 @@
             "ایرنا"
           ],
           "page": 69
+        },
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.888Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:43.162Z"
     },
     "ea4hY53": {
       "video_code": "ea4hY53",
@@ -78748,7 +79027,7 @@
       "sender_name": "Ali✅",
       "category_id": 1,
       "duration": 504,
-      "visit_count": 52812,
+      "visit_count": 52818,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -78765,9 +79044,22 @@
             "ایرنا"
           ],
           "page": 70
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.888Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:43.162Z"
     },
     "7kMG9lJ": {
       "video_code": "7kMG9lJ",
@@ -79133,10 +79425,22 @@
             "زنده"
           ],
           "page": 2
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T14:15:34.814Z",
-      "lastMetricsFetchedAt": "2026-12-03T14:15:00.120Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:43.162Z"
     },
     "J6dcW08": {
       "video_code": "J6dcW08",
@@ -79503,7 +79807,7 @@
       "sender_name": "احمد علی - 1",
       "category_id": 1,
       "duration": 602,
-      "visit_count": 80333,
+      "visit_count": 80334,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -79541,10 +79845,34 @@
             "روسیه"
           ],
           "page": 5
+        },
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T05:14:56.756Z",
-      "lastMetricsFetchedAt": "2026-12-01T05:14:23.563Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:43.162Z"
     },
     "ukhMNnU": {
       "video_code": "ukhMNnU",
@@ -79552,7 +79880,7 @@
       "sender_name": "احمد علی - 1",
       "category_id": 1,
       "duration": 524,
-      "visit_count": 29111,
+      "visit_count": 29133,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -79604,10 +79932,34 @@
             "ایران"
           ],
           "page": 1
+        },
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.906Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:46.912Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:43.162Z"
     },
     "Um7e70X": {
       "video_code": "Um7e70X",
@@ -79761,10 +80113,22 @@
             "ایران"
           ],
           "page": 15
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
-      "lastMetricsFetchedAt": "2026-11-30T07:19:51.191Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:44.425Z"
     },
     "X0HG53W": {
       "video_code": "X0HG53W",
@@ -79975,7 +80339,7 @@
       "sender_name": "مهدی",
       "category_id": 1,
       "duration": 1275,
-      "visit_count": 70800,
+      "visit_count": 70803,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -80004,10 +80368,34 @@
             "ایران"
           ],
           "page": 7
+        },
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 8
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.902Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:55.586Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.907Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:38.440Z"
     },
     "rM0jsrR": {
       "video_code": "rM0jsrR",
@@ -80170,7 +80558,7 @@
       "sender_name": "Soniya",
       "category_id": 21,
       "duration": 491,
-      "visit_count": 55953,
+      "visit_count": 55954,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -80198,10 +80586,34 @@
             "ایران"
           ],
           "page": 16
+        },
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
-      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:44.425Z"
     },
     "bETl2JF": {
       "video_code": "bETl2JF",
@@ -80310,10 +80722,34 @@
             "ایران"
           ],
           "page": 16
+        },
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T07:20:10.648Z",
-      "lastMetricsFetchedAt": "2026-11-30T07:19:52.173Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:44.425Z"
     },
     "u8LE7gj": {
       "video_code": "u8LE7gj",
@@ -80361,7 +80797,7 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 673,
-      "visit_count": 26640,
+      "visit_count": 26643,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -80413,10 +80849,22 @@
             "ایران"
           ],
           "page": 1
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.906Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:46.912Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.907Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:38.440Z"
     },
     "gVTMo0T": {
       "video_code": "gVTMo0T",
@@ -80728,10 +81176,22 @@
             "ایران"
           ],
           "page": 1
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T09:35:18.791Z",
-      "lastMetricsFetchedAt": "2026-11-30T09:35:01.306Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.907Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:38.440Z"
     },
     "NFljZym": {
       "video_code": "NFljZym",
@@ -80982,7 +81442,7 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 548,
-      "visit_count": 53895,
+      "visit_count": 53910,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -80999,9 +81459,34 @@
             "ایرنا"
           ],
           "page": 78
+        },
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.890Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:44.425Z"
     },
     "wU9vE5M": {
       "video_code": "wU9vE5M",
@@ -94470,35 +94955,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T18:26:31.299Z"
     },
-    "yRGlvwx": {
-      "video_code": "yRGlvwx",
-      "title": "پیمان ادیداس.....",
-      "sender_name": "abolfazl",
-      "category_id": 11,
-      "duration": 49,
-      "visit_count": 36184,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T18:25:06.295Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پیمان جبلی",
-          "trendTitle": "پیمان جبلی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 08:10:00 -0800",
-          "trendKeywords": [
-            "پیمان",
-            "جبلی"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T18:26:31.299Z"
-    },
     "8SlSbhu": {
       "video_code": "8SlSbhu",
       "title": "پیمان و غزل (آخرین سلاح زن)",
@@ -100354,35 +100810,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T17:05:51.946Z"
     },
-    "v1ck7So": {
-      "video_code": "v1ck7So",
-      "title": "سریال رامو قسمت ۱۱۷ ( آخر) دوبله فارسی",
-      "sender_name": "قبرستون",
-      "category_id": 3,
-      "duration": 2918,
-      "visit_count": 36183,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T17:05:43.683Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قسمت آخر برنامه شفرونی با حضور الهام اخوان و محمد شعبان‌پور (امشب ۲۵ آبان ۱۴۰۵)",
-          "trendTitle": "محمد شعبانپور",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "شعبانپور"
-          ],
-          "page": 29
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T17:05:51.946Z"
-    },
     "arLnWNX": {
       "video_code": "arLnWNX",
       "title": "کارتون گیسو کمند قسمت ۱۷ (آخر) فصل ۳ دوبله فارسی",
@@ -106126,7 +106553,7 @@
       "visit_count": 45518,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-30T07:19:55.974Z",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:44.425Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -106152,9 +106579,21 @@
             "ایران"
           ],
           "page": 20
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z"
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z"
     },
     "SyjqVqe": {
       "video_code": "SyjqVqe",
@@ -167803,35 +168242,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-23T16:30:57.963Z"
     },
-    "XnczyaO": {
-      "video_code": "XnczyaO",
-      "title": "سریال عشق سیاه و سفید قسمت 5 دوبله فارسی",
-      "sender_name": "سریال کده | نیم بها ببین",
-      "category_id": 3,
-      "duration": 4211,
-      "visit_count": 36199,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-23T16:30:52.867Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "تصاویر کمتر دیده شده علی شادمان در سریال سرخ و سیاه",
-          "trendTitle": "علی شادمان",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 20 Nov 2026 13:00:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "شادمان"
-          ],
-          "page": 18
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-23T16:30:57.963Z"
-    },
     "y1hIpGu": {
       "video_code": "y1hIpGu",
       "title": "انیمه شبدر سیاه Black Clover قسمت 156 زیرنویس فارسی چسبیده",
@@ -173317,36 +173727,6 @@
       "visit_count": 75672,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T10:24:40.523Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "عرضه اولیه به آب رسید",
-          "trendTitle": "عرضه اولیه سهام",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 24 Nov 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "عرضه",
-            "اولیه",
-            "سهام"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-24T10:25:47.659Z"
-    },
-    "dhCxlGw": {
-      "video_code": "dhCxlGw",
-      "title": "انیمیشن انسان اولیه قسمت 11",
-      "sender_name": "محمد لرستان",
-      "category_id": 21,
-      "duration": 1347,
-      "visit_count": 36153,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
       "lastMetricsFetchedAt": "2026-11-24T10:24:40.523Z",
       "active": 1,
       "can_republish": 1,
@@ -184950,34 +185330,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-28T12:56:01.813Z"
     },
-    "grStQSG": {
-      "video_code": "grStQSG",
-      "title": "مخالفت پزشکیان با گرانی بنزین در تلویزیون",
-      "sender_name": "سعید",
-      "category_id": 1,
-      "duration": 139,
-      "visit_count": 36174,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:33.986Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پزشکیان: جنایت دشمن در میناب را هرگز فراموش نخواهیم کرد",
-          "trendTitle": "وکیل",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Sat, 28 Nov 2026 04:00:00 -0800",
-          "trendKeywords": [
-            "وکیل"
-          ],
-          "page": 16
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.814Z"
-    },
     "481kgJr": {
       "video_code": "481kgJr",
       "title": "لحظه ترور اسماعیل هنیه در کنار دکتر مسعود پزشکیان",
@@ -191220,35 +191572,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-01T10:20:07.803Z"
     },
-    "PMXAtjQ": {
-      "video_code": "PMXAtjQ",
-      "title": "آموزش اذان و اقامه برای کودکان و نوجوانان مرحله به مرحله با توضیحات",
-      "sender_name": "خادم الشهدا",
-      "category_id": 7,
-      "duration": 285,
-      "visit_count": 36194,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T14:14:28.839Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "اذان مغرب",
-          "trendTitle": "اذان مغرب",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
-          "trendKeywords": [
-            "اذان",
-            "مغرب"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-01T14:14:56.486Z"
-    },
     "1gVgmuj": {
       "video_code": "1gVgmuj",
       "title": "آموزش (اذان و اقامه)/ آموزش نماز/ اذان و اقامه/کلیپ آموزشی نماز",
@@ -193055,35 +193378,6 @@
             "مادر"
           ],
           "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-02T00:54:42.002Z"
-    },
-    "Mrc8ygf": {
-      "video_code": "Mrc8ygf",
-      "title": "آموزش نقاشی روز مادر",
-      "sender_name": "سبد ویدیو ✅",
-      "category_id": 7,
-      "duration": 657,
-      "visit_count": 36180,
-      "create_date": "6 سال پیش",
-      "styled_create_date": "6 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T00:54:37.078Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "روز مادر",
-          "trendTitle": "برای روز مادر",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 29 Nov 2026 01:10:00 -0800",
-          "trendKeywords": [
-            "روز",
-            "مادر"
-          ],
-          "page": 14
         }
       ],
       "lastTrendMatchedAt": "2026-12-02T00:54:42.002Z"
@@ -201902,8 +202196,297 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-03T22:10:17.230Z"
+    },
+    "9IVMsDt": {
+      "video_code": "9IVMsDt",
+      "title": "فیلم اکشن و رزمی استاد جدید کونگ پو 2022 با دوبله فارسی",
+      "sender_name": "Alireza",
+      "category_id": 3,
+      "duration": 4377,
+      "visit_count": 55327,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:19.759Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "استاد جدید هنرهای رزمی",
+          "trendTitle": "استاد جدید هنرهای رزمی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 13:20:00 -0800",
+          "trendKeywords": [
+            "استاد",
+            "جدید",
+            "هنرهای",
+            "رزمی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.896Z"
+    },
+    "pdC47Nu": {
+      "video_code": "pdC47Nu",
+      "title": "پیشبینی سیمپسون ها در مورد جنگ ایران و آمریکا!",
+      "sender_name": " (فالو=فالو)",
+      "category_id": 1,
+      "duration": 350,
+      "visit_count": 29077,
+      "create_date": "5 سال پیش",
+      "styled_create_date": "5 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:43.162Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z"
+    },
+    "JjxK33N": {
+      "video_code": "JjxK33N",
+      "title": "مقایسه قدرت نظامی ایران و آمریکا!",
+      "sender_name": "سعید",
+      "category_id": 1,
+      "duration": 708,
+      "visit_count": 13388,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:44.425Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 12
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z"
+    },
+    "giIt06u": {
+      "video_code": "giIt06u",
+      "title": "بازی آمریکا نتوانست نمایش قدرت ناوگروه 86 ارتش ایران را خنثی کند",
+      "sender_name": "alimohammadifg",
+      "category_id": 1,
+      "duration": 80,
+      "visit_count": 42337,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:38.440Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 8
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.907Z"
+    },
+    "VV9mEZA": {
+      "video_code": "VV9mEZA",
+      "title": "چرا آمریکا و اسرائیل جرات حمله به ایران را ندارند!!!!",
+      "sender_name": "Tactical_News",
+      "category_id": 1,
+      "duration": 589,
+      "visit_count": 29559,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:38.440Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "توافق ایران و آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 8
+        },
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.906Z"
+    },
+    "6ezPqKU": {
+      "video_code": "6ezPqKU",
+      "title": "فرمانده نیروی دریایی سپاه امروز به آمریکا بابت دست‌درازی به محموله نفتی ایران هش",
+      "sender_name": "نبض تو",
+      "category_id": 1,
+      "duration": 512,
+      "visit_count": 73531,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:38.440Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.907Z"
+    },
+    "h3aO7uk": {
+      "video_code": "h3aO7uk",
+      "title": "مقایسه قدرت نظامی ایران با آمریکا با احتساب سپاه پاسداران",
+      "sender_name": "سعید",
+      "category_id": 1,
+      "duration": 298,
+      "visit_count": 66699,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:43.162Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z"
+    },
+    "qStM5Io": {
+      "video_code": "qStM5Io",
+      "title": "دستگیری تفنگداران دریایی آمریکا با تمام تجهیزات توسط نیرویی دریایی ایران!",
+      "sender_name": "سعید",
+      "category_id": 1,
+      "duration": 481,
+      "visit_count": 37234,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-03T22:29:44.425Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "توافق ایران آمریکا",
+          "trendTitle": "توافق ایران و آمریکا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "توافق",
+            "ایران",
+            "آمریکا"
+          ],
+          "page": 12
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z"
     }
   },
-  "totalPagesFetched": 22381,
-  "totalVideosSeen": 374307
+  "totalPagesFetched": 22444,
+  "totalVideosSeen": 374977
 }
