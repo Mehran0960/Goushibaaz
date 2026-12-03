@@ -162,14 +162,25 @@
       "retentionStatus": "outside_api_window",
       "retentionFailure": "platform_bot_api_cannot_delete_messages_at_or_after_48_hours",
       "retentionCheckedAt": "2026-12-02T22:14:07.136Z"
+    },
+    {
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kin_Wikipedia_25_30%22_Humanity_9x16_Caption.webm",
+      "title": "Kin Wikipedia 25 30\" Humanity 9x16 Caption",
+      "sha256": "80599021e86cfcad288616a3c1be0883c94a2918b5681ad98a5aa042f28a6204",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "preparedAt": "2026-12-03T18:35:07.441Z",
+      "status": "failed_retryable",
+      "attemptedAt": "2026-12-03T18:35:34.340Z",
+      "failure": "fetch failed",
+      "failedAt": "2026-12-03T18:35:34.682Z"
     }
   ],
   "lastOutcome": {
-    "status": "published",
-    "checkedAt": "2026-11-30T12:32:30.752Z",
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kin_Wikipedia_25_30%22_Humanity_9x16.webm",
-    "messageId": "12",
-    "sha256": "f46fa1a4b39bf873b01a64ec37ca190422e77249b68cff38e939090a511b1454"
+    "status": "failed_retryable",
+    "checkedAt": "2026-12-03T18:35:34.682Z",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kin_Wikipedia_25_30%22_Humanity_9x16_Caption.webm",
+    "error": "fetch failed"
   },
   "lastRetentionRun": {
     "checkedAt": "2026-12-02T22:14:07.136Z",
