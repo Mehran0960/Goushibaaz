@@ -31,6 +31,6 @@ jobs:
 
       - name: Verify the authorized Google account manages @gushibaaz
         env:
-          YOUTUBE_OAUTH_JSON: \${{ secrets.YOUTUBE_OAUTH_JSON }}
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
           YOUTUBE_EXPECTED_HANDLE: "@gushibaaz"
         run: node scripts/youtube_oauth_preflight.cjs
