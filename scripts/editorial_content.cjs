@@ -261,9 +261,12 @@ function persianFiloTitleBase(fileTitle, description = '') {
 
 function persianFiloTitle(fileTitle, description = '') {
   // Filo's own publishing guidance recommends avoiding emoji in video titles.
-  // Remove variation selectors too; they can otherwise survive after an emoji is stripped.
-  return normalizeFiloTitleText(persianFiloTitleBase(fileTitle, description))
+  // Apply the same 20–80 character floor to the licensed-source publisher too.
+  // Prefer a usable generated Persian title; otherwise retain a safe source title.
+  const generated = normalizeFiloTitleText(persianFiloTitleBase(fileTitle, description))
     .replace(/[\uFE0E\uFE0F]/gu, '').trim();
+  if (filoTitleIsUsable(generated)) return generated;
+  return fitFiloSourceTitle(fileTitle);
 }
 
 
