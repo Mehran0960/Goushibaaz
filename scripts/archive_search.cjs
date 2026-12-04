@@ -1,6 +1,7 @@
 const LICENSE_QUERY_FILTERS = Object.freeze([
   'licenseurl:http*zero*1.0*',
-  'licenseurl:http*by*4.0*'
+  'licenseurl:http*by*4.0*',
+  'licenseurl:http*by-sa*4.0*'
 ]);
 
 const LICENSE_QUERY_EXCLUSIONS = Object.freeze([
