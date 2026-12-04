@@ -811,8 +811,8 @@ assert.equal(
 );
 assert.equal(
   createDistinctRepostTitle('طنر بازی کردن با غذا'),
-  '',
-  'a short comedy title without enough source detail must not be padded with invented wording'
+  'طنر بازی کردن با غذا',
+  'a complete 20-character source title should be retained rather than shortened below the platform-safe floor'
 );
 assert.equal(
   createDistinctRepostTitle('طنز بهترین رفیق ها'),
