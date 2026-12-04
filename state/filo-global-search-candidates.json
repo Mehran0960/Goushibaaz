@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-04T10:45:34.878Z",
-  "trendsFetchedAt": "2026-12-04T10:44:53.296Z",
+  "updatedAt": "2026-12-04T11:05:41.341Z",
+  "trendsFetchedAt": "2026-12-04T11:04:56.794Z",
   "trends": [
     {
       "title": "ساعت بازی پرسپولیس سپاهان",
@@ -14,7 +14,7 @@
       ],
       "traffic": 10000,
       "publishedAt": "Fri, 4 Dec 2026 02:10:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "نیروی هوایی اسرائیل",
@@ -25,7 +25,17 @@
       ],
       "traffic": 2000,
       "publishedAt": "Fri, 4 Dec 2026 01:50:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
+    },
+    {
+      "title": "سران اکو",
+      "keywords": [
+        "سران",
+        "اکو"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Fri, 4 Dec 2026 02:30:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "ماموریت آقای شادی",
@@ -36,7 +46,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 4 Dec 2026 02:10:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "ابلاغ",
@@ -45,17 +55,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 4 Dec 2026 01:20:00 -0800",
-      "ageHours": 1.4
-    },
-    {
-      "title": "اعضای اکو",
-      "keywords": [
-        "اعضای",
-        "اکو"
-      ],
-      "traffic": 500,
-      "publishedAt": "Fri, 4 Dec 2026 02:10:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 1.7
     },
     {
       "title": "ریکاردو سا پینتو",
@@ -66,17 +66,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 4 Dec 2026 01:50:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "سرخیو راموس",
-      "keywords": [
-        "سرخیو",
-        "راموس"
-      ],
-      "traffic": 200,
-      "publishedAt": "Fri, 4 Dec 2026 01:20:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.2
     },
     {
       "title": "کنسرت موسیقی",
@@ -84,9 +74,19 @@
         "کنسرت",
         "موسیقی"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 02:00:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
+    },
+    {
+      "title": "یوزپلنگ آسیایی",
+      "keywords": [
+        "یوزپلنگ",
+        "آسیایی"
+      ],
+      "traffic": 100,
+      "publishedAt": "Fri, 4 Dec 2026 02:40:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "تورم",
@@ -95,7 +95,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 02:00:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     },
     {
       "title": "مصطفی زمانی",
@@ -105,7 +105,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 01:50:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
     }
   ],
   "queries": {
@@ -4345,12 +4345,12 @@
     "سرپرست راه و شهرسازی ساخت ۱۱ هزار خانه در طرح نهضت ملی مسکن چابهار تثبیت شده است": {
       "query": "سرپرست راه و شهرسازی: ساخت ۱۱ هزار خانه در طرح نهضت ملی مسکن چابهار تثبیت شده است",
       "normalized": "سرپرست راه و شهرسازی ساخت ۱۱ هزار خانه در طرح نهضت ملی مسکن چابهار تثبیت شده است",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T08:14:05.382Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T11:05:41.109Z",
       "lastError": null,
       "trendTitle": "شهرسازی",
       "trendTraffic": 100,
@@ -4359,17 +4359,19 @@
         "شهرسازی"
       ],
       "lastTrendSeenAt": "2026-12-02T08:14:05.382Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T11:05:41.109Z"
     },
     "ساخت ۱۱ هزار خانه در طرح نهضت ملی مسکن چابهار تثبیت شده است": {
       "query": "ساخت ۱۱ هزار خانه در طرح نهضت ملی مسکن چابهار تثبیت شده است",
       "normalized": "ساخت ۱۱ هزار خانه در طرح نهضت ملی مسکن چابهار تثبیت شده است",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T08:14:05.382Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T11:05:41.109Z",
       "lastError": null,
       "trendTitle": "شهرسازی",
       "trendTraffic": 100,
@@ -4378,7 +4380,9 @@
         "شهرسازی"
       ],
       "lastTrendSeenAt": "2026-12-02T08:14:05.382Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T11:05:41.109Z"
     },
     "افزایش قیمت محصولات ایران خودرو": {
       "query": "افزایش قیمت محصولات ایران خودرو",
@@ -9760,7 +9764,7 @@
         "سا",
         "پینتو"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T10:25:40.113Z",
@@ -12687,7 +12691,7 @@
         "آقای",
         "شادی"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T10:45:34.724Z",
@@ -12712,7 +12716,7 @@
         "آقای",
         "شادی"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T10:45:34.724Z",
@@ -12737,7 +12741,7 @@
         "آقای",
         "شادی"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T10:45:34.724Z",
@@ -15145,23 +15149,28 @@
     "الکلاسیکوی ایران ۳ طلسم عجیب و یک بحران احتمالی": {
       "query": "الکلاسیکوی ایران؛ ۳ طلسم عجیب و یک بحران احتمالی!",
       "normalized": "الکلاسیکوی ایران ۳ طلسم عجیب و یک بحران احتمالی",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-04T05:34:08.274Z",
-      "lastAttemptAt": "2026-12-04T05:34:56.302Z",
+      "lastAttemptAt": "2026-12-04T11:05:41.091Z",
       "lastError": null,
-      "trendTitle": "فوتبال",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+      "trendTitle": "ساعت بازی پرسپولیس سپاهان",
+      "trendTraffic": 10000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 02:10:00 -0800",
       "trendKeywords": [
-        "فوتبال"
+        "ساعت",
+        "بازی",
+        "پرسپولیس",
+        "سپاهان"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T05:34:56.302Z"
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-04T11:05:41.091Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T11:05:41.091Z"
     },
     "قائم پناه نقشه شوم آمریکا برای ایجاد بحران ناشی از کمبود بنزین نقش برآب شد": {
       "query": "قائم پناه: نقشه شوم آمریکا برای ایجاد بحران ناشی از کمبود بنزین نقش برآب شد",
@@ -15392,10 +15401,10 @@
       "normalized": "در روز صد و سی و دوم نه جنگ نه صلح چه گذشت ۱۲ آذر ۱۴۰۵ ادعای جنسن هوانگ رئیس شرکت انویدیا نمی دانم تراشه های شرکت ما چگونه به دست ایران رسیده اند سی ان ان کاخ سفید و رهبران جمهوری خواه و دموکرات کنگره در حال مذاکره جدی درباره لایحه ای هستند که قرار است شامل",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 10,
+      "pagesFetched": 12,
       "videosSeen": 0,
       "createdAt": "2026-12-04T06:24:02.981Z",
-      "lastAttemptAt": "2026-12-04T10:45:34.729Z",
+      "lastAttemptAt": "2026-12-04T11:05:41.095Z",
       "lastError": "http_error",
       "trendTitle": "نیروی هوایی اسرائیل",
       "trendTraffic": 2000,
@@ -15405,7 +15414,7 @@
         "هوایی",
         "اسرائیل"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "http_500"
     },
@@ -15505,14 +15514,14 @@
       "createdAt": "2026-12-04T06:24:02.981Z",
       "lastAttemptAt": "2026-12-04T10:45:34.724Z",
       "lastError": null,
-      "trendTitle": "اعضای اکو",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Fri, 4 Dec 2026 02:10:00 -0800",
+      "trendTitle": "سران اکو",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 02:30:00 -0800",
       "trendKeywords": [
-        "اعضای",
+        "سران",
         "اکو"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:45:34.724Z"
@@ -16472,12 +16481,12 @@
     "ابلاغ": {
       "query": "ابلاغ",
       "normalized": "ابلاغ",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 270,
+      "pagesFetched": 21,
+      "videosSeen": 362,
       "createdAt": "2026-12-04T09:45:09.923Z",
-      "lastAttemptAt": "2026-12-04T09:45:59.918Z",
+      "lastAttemptAt": "2026-12-04T11:05:41.095Z",
       "lastError": null,
       "trendTitle": "ابلاغ",
       "trendTraffic": 1000,
@@ -16485,20 +16494,22 @@
       "trendKeywords": [
         "ابلاغ"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T09:45:59.918Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-04T11:05:41.095Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T11:05:41.095Z"
     },
     "ابلاغ جدید رئیس قوه قضائیه به مراجع قضایی": {
       "query": "ابلاغ جدید رئیس قوه قضائیه به مراجع قضایی",
       "normalized": "ابلاغ جدید رئیس قوه قضائیه به مراجع قضایی",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-04T09:45:09.923Z",
-      "lastAttemptAt": "2026-12-04T09:45:59.918Z",
+      "lastAttemptAt": "2026-12-04T11:05:41.095Z",
       "lastError": null,
       "trendTitle": "ابلاغ",
       "trendTraffic": 1000,
@@ -16506,20 +16517,22 @@
       "trendKeywords": [
         "ابلاغ"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T09:45:59.918Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-04T11:05:41.095Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T11:05:41.095Z"
     },
     "وثیقه گذاری بدون مراجعه حضوری دستور تازه رئیس قوه قضاییه درباره ضمانت الکترونیک": {
       "query": "وثیقه‌گذاری بدون مراجعه حضوری؛ دستور تازه رئیس قوه قضاییه درباره ضمانت الکترونیک",
       "normalized": "وثیقه گذاری بدون مراجعه حضوری دستور تازه رئیس قوه قضاییه درباره ضمانت الکترونیک",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-04T09:45:09.923Z",
-      "lastAttemptAt": "2026-12-04T09:45:59.918Z",
+      "lastAttemptAt": "2026-12-04T11:05:41.095Z",
       "lastError": null,
       "trendTitle": "ابلاغ",
       "trendTraffic": 1000,
@@ -16527,10 +16540,12 @@
       "trendKeywords": [
         "ابلاغ"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T09:45:59.918Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-04T11:05:41.095Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T11:05:41.095Z"
     },
     "سورپرایز جدید قلعه نویی فهرست اهداف حذف شد": {
       "query": "سورپرایز جدید قلعه‌نویی؛ فهرست اهداف حذف شد؟!",
@@ -16618,7 +16633,7 @@
         "راموس"
       ],
       "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T09:45:59.923Z"
     },
@@ -16684,7 +16699,7 @@
         "هوایی",
         "اسرائیل"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:25:40.119Z"
@@ -16730,7 +16745,7 @@
         "سا",
         "پینتو"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:25:40.119Z"
@@ -16769,13 +16784,13 @@
       "lastAttemptAt": "2026-12-04T10:25:40.128Z",
       "lastError": null,
       "trendTitle": "کنسرت موسیقی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Fri, 4 Dec 2026 02:00:00 -0800",
       "trendKeywords": [
         "کنسرت",
         "موسیقی"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:25:40.128Z"
@@ -16791,13 +16806,13 @@
       "lastAttemptAt": "2026-12-04T10:25:40.128Z",
       "lastError": null,
       "trendTitle": "کنسرت موسیقی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Fri, 4 Dec 2026 02:00:00 -0800",
       "trendKeywords": [
         "کنسرت",
         "موسیقی"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:25:40.128Z"
@@ -16813,13 +16828,13 @@
       "lastAttemptAt": "2026-12-04T10:25:40.128Z",
       "lastError": null,
       "trendTitle": "کنسرت موسیقی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Fri, 4 Dec 2026 02:00:00 -0800",
       "trendKeywords": [
         "کنسرت",
         "موسیقی"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:25:40.128Z"
@@ -16840,7 +16855,7 @@
       "trendKeywords": [
         "تورم"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:25:40.136Z"
@@ -16904,7 +16919,7 @@
         "مصطفی",
         "زمانی"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:45:34.729Z"
@@ -16926,7 +16941,7 @@
         "مصطفی",
         "زمانی"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:45:34.729Z"
@@ -16949,7 +16964,7 @@
         "زمانی"
       ],
       "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:45:34.729Z"
     },
@@ -16972,7 +16987,7 @@
         "پرسپولیس",
         "سپاهان"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:45:34.732Z"
@@ -16996,7 +17011,7 @@
         "پرسپولیس",
         "سپاهان"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:45:34.732Z"
@@ -17021,7 +17036,7 @@
         "سپاهان"
       ],
       "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:45:34.732Z"
     },
@@ -17043,7 +17058,7 @@
         "هوایی",
         "اسرائیل"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:45:34.732Z"
@@ -17066,37 +17081,39 @@
         "اکو"
       ],
       "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "استقبال پزشکیان از سران اکو در سعدآباد تهران": {
       "query": "استقبال پزشکیان از سران اکو در سعدآباد تهران",
       "normalized": "استقبال پزشکیان از سران اکو در سعدآباد تهران",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T10:44:53.551Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T11:05:41.095Z",
       "lastError": null,
-      "trendTitle": "اعضای اکو",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Fri, 4 Dec 2026 02:10:00 -0800",
+      "trendTitle": "سران اکو",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 02:30:00 -0800",
       "trendKeywords": [
-        "اعضای",
+        "سران",
         "اکو"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T11:05:41.095Z"
     },
     "اطلاعیه باشگاه استقلال درباره بسته شدن پنجره نقل وانتقالات": {
       "query": "اطلاعیه باشگاه استقلال درباره بسته شدن پنجره نقل‌وانتقالات",
       "normalized": "اطلاعیه باشگاه استقلال درباره بسته شدن پنجره نقل وانتقالات",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T10:44:53.551Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T11:05:41.095Z",
       "lastError": null,
       "trendTitle": "ریکاردو سا پینتو",
       "trendTraffic": 500,
@@ -17106,8 +17123,10 @@
         "سا",
         "پینتو"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T11:05:41.095Z"
     },
     "سرخیو راموس در رادار آتالانتا": {
       "query": "سرخیو راموس در رادار آتالانتا!",
@@ -17127,7 +17146,7 @@
         "راموس"
       ],
       "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "بازگشت سرخیو راموس به فوتبال اروپا با پیشنهاد غیرمنتظره آتالانتا": {
       "query": "بازگشت سرخیو راموس به فوتبال اروپا با پیشنهاد غیرمنتظره آتالانتا؟",
@@ -17147,17 +17166,17 @@
         "راموس"
       ],
       "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "مطهری اصل سوءمدیریت را نمی توان در گرانی و تورم نادیده گرفت": {
       "query": "مطهری‌اصل: سوءمدیریت را نمی‌توان در گرانی و تورم نادیده گرفت",
       "normalized": "مطهری اصل سوءمدیریت را نمی توان در گرانی و تورم نادیده گرفت",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T10:44:53.551Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T11:05:41.095Z",
       "lastError": null,
       "trendTitle": "تورم",
       "trendTraffic": 100,
@@ -17165,18 +17184,20 @@
       "trendKeywords": [
         "تورم"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T11:05:41.095Z"
     },
     "امام جمعه تبریز می توانید ایران را تحریم کنید اما منزوی نه": {
       "query": "امام جمعه تبریز: می‌توانید ایران را تحریم کنید اما منزوی نه",
       "normalized": "امام جمعه تبریز می توانید ایران را تحریم کنید اما منزوی نه",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T10:44:53.551Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T11:05:41.095Z",
       "lastError": null,
       "trendTitle": "تورم",
       "trendTraffic": 100,
@@ -17184,7 +17205,115 @@
       "trendKeywords": [
         "تورم"
       ],
-      "lastTrendSeenAt": "2026-12-04T10:44:53.551Z",
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T11:05:41.095Z"
+    },
+    "سران اکو": {
+      "query": "سران اکو",
+      "normalized": "سران اکو",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 277,
+      "createdAt": "2026-12-04T11:04:57.170Z",
+      "lastAttemptAt": "2026-12-04T11:05:41.102Z",
+      "lastError": null,
+      "trendTitle": "سران اکو",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 02:30:00 -0800",
+      "trendKeywords": [
+        "سران",
+        "اکو"
+      ],
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T11:05:41.102Z"
+    },
+    "یوزپلنگ آسیایی": {
+      "query": "یوزپلنگ آسیایی",
+      "normalized": "یوزپلنگ آسیایی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 240,
+      "createdAt": "2026-12-04T11:04:57.170Z",
+      "lastAttemptAt": "2026-12-04T11:05:41.109Z",
+      "lastError": null,
+      "trendTitle": "یوزپلنگ آسیایی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 02:40:00 -0800",
+      "trendKeywords": [
+        "یوزپلنگ",
+        "آسیایی"
+      ],
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T11:05:41.109Z"
+    },
+    "۳۷ یوز در سرزمین مادری آخرین امیدها برای بقا": {
+      "query": "۳۷ یوز در سرزمین مادری؛ آخرین امیدها برای بقا",
+      "normalized": "۳۷ یوز در سرزمین مادری آخرین امیدها برای بقا",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T11:04:57.170Z",
+      "lastAttemptAt": "2026-12-04T11:05:41.109Z",
+      "lastError": null,
+      "trendTitle": "یوزپلنگ آسیایی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 02:40:00 -0800",
+      "trendKeywords": [
+        "یوزپلنگ",
+        "آسیایی"
+      ],
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T11:05:41.109Z"
+    },
+    "موشن گرافیک یوزپلنگ را بشناسیم و برای بقایش تلاش کنیم": {
+      "query": "موشن‌گرافیک | «یوزپلنگ» را بشناسیم و برای بقایش تلاش کنیم",
+      "normalized": "موشن گرافیک یوزپلنگ را بشناسیم و برای بقایش تلاش کنیم",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T11:04:57.170Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "یوزپلنگ آسیایی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 02:40:00 -0800",
+      "trendKeywords": [
+        "یوزپلنگ",
+        "آسیایی"
+      ],
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
+      "activeInLatestFeed": true
+    },
+    "تبرک کردن دست بازیگر ایرانی در کشورها عربی ویدئو فکر می کردند او پیامبر است": {
+      "query": "تبرک کردن دست بازیگر ایرانی در کشورها عربی + ویدئو | فکر می‌کردند او پیامبر است",
+      "normalized": "تبرک کردن دست بازیگر ایرانی در کشورها عربی ویدئو فکر می کردند او پیامبر است",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T11:04:57.170Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "مصطفی زمانی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 01:50:00 -0800",
+      "trendKeywords": [
+        "مصطفی",
+        "زمانی"
+      ],
+      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
       "activeInLatestFeed": true
     }
   },
@@ -178313,34 +178442,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-25T21:56:59.045Z"
     },
-    "NnWys8j": {
-      "video_code": "NnWys8j",
-      "title": "فود اسمر لیلی بو - چالش فود اسمر بزرگ یا کوچک",
-      "sender_name": "zar",
-      "category_id": 29,
-      "duration": 504,
-      "visit_count": 37905,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-25T21:56:05.578Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "لیبی",
-          "trendTitle": "لیبی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 22 Nov 2026 11:40:00 -0800",
-          "trendKeywords": [
-            "لیبی"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-25T21:56:59.045Z"
-    },
     "2FXsN4c": {
       "video_code": "2FXsN4c",
       "title": "ماجراهای لیدی باگ و گربه سیاه با دوبله فارسی قسمت 4 | فصل 4",
@@ -185994,34 +186095,6 @@
             "اعدام"
           ],
           "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-29T23:29:44.938Z"
-    },
-    "vujWMiw": {
-      "video_code": "vujWMiw",
-      "title": "فیلم زنده شدن صدام حسین پس از اعدام",
-      "sender_name": "نبض تو",
-      "category_id": 1,
-      "duration": 17,
-      "visit_count": 37907,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-29T23:29:25.347Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "اعدام",
-          "trendTitle": "اعدام",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 29 Nov 2026 11:20:00 -0800",
-          "trendKeywords": [
-            "اعدام"
-          ],
-          "page": 9
         }
       ],
       "lastTrendMatchedAt": "2026-11-29T23:29:44.938Z"
@@ -194298,34 +194371,6 @@
       "category_id": 6,
       "duration": 132,
       "visit_count": 85783,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T00:29:30.421Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "کومو",
-          "trendTitle": "کومو",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 29 Nov 2026 12:20:00 -0800",
-          "trendKeywords": [
-            "کومو"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-03T00:29:54.870Z"
-    },
-    "8UCyYSM": {
-      "video_code": "8UCyYSM",
-      "title": "مومو ترسناک /برای ترساندن بچه های شیطون",
-      "sender_name": "علیرضا",
-      "category_id": 4,
-      "duration": 117,
-      "visit_count": 37880,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "lastMetricsFetchedAt": "2026-12-03T00:29:30.421Z",
@@ -202690,46 +202735,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-04T04:54:57.034Z"
     },
-    "NGBjXR9": {
-      "video_code": "NGBjXR9",
-      "title": "سریال کره ای پیش بینی عشق و آب و هوا قسمت شانزدهم 16",
-      "sender_name": "تماشای آنلاین با ترافیک نیم بها",
-      "category_id": 3,
-      "duration": 4944,
-      "visit_count": 13955,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T04:54:41.562Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "اب و هوا",
-          "trendTitle": "اب و هوا",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 1 Dec 2026 18:50:00 -0800",
-          "trendKeywords": [
-            "اب",
-            "هوا"
-          ],
-          "page": 2
-        },
-        {
-          "query": "اب هوا",
-          "trendTitle": "اب و هوا",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 1 Dec 2026 18:50:00 -0800",
-          "trendKeywords": [
-            "اب",
-            "هوا"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-04T04:54:57.034Z"
-    },
     "TKIWBGa": {
       "video_code": "TKIWBGa",
       "title": "سریال پیش بینی عشق و آب و هوا فصل 1 قسمت 1 با زیرنویس فارسی",
@@ -205555,8 +205560,124 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-04T10:25:40.115Z"
+    },
+    "dz824T0": {
+      "video_code": "dz824T0",
+      "title": "اکو دار کردن صدای علی طولابی",
+      "sender_name": "Mr",
+      "category_id": 9,
+      "duration": 59,
+      "visit_count": 74376,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T11:05:23.294Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سران اکو",
+          "trendTitle": "سران اکو",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Fri, 4 Dec 2026 02:30:00 -0800",
+          "trendKeywords": [
+            "سران",
+            "اکو"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T11:05:41.096Z"
+    },
+    "Gw7AIw1": {
+      "video_code": "Gw7AIw1",
+      "title": "غذا خوردن پیروز یوزپلنگ ایرانی قبل از مرگ",
+      "sender_name": "کافه سینما✅",
+      "category_id": 29,
+      "duration": 142,
+      "visit_count": 89470,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T11:05:25.062Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "یوزپلنگ آسیایی",
+          "trendTitle": "یوزپلنگ آسیایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 02:40:00 -0800",
+          "trendKeywords": [
+            "یوزپلنگ",
+            "آسیایی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T11:05:41.103Z"
+    },
+    "x8VWVBi": {
+      "video_code": "x8VWVBi",
+      "title": "مادر پیروز یوزپلنگ ایرانی دوباره باردار است.!",
+      "sender_name": "کافه سینما✅",
+      "category_id": 13,
+      "duration": 59,
+      "visit_count": 79334,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T11:05:25.062Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "یوزپلنگ آسیایی",
+          "trendTitle": "یوزپلنگ آسیایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 02:40:00 -0800",
+          "trendKeywords": [
+            "یوزپلنگ",
+            "آسیایی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T11:05:41.103Z"
+    },
+    "qdn3yjv": {
+      "video_code": "qdn3yjv",
+      "title": "حمله کفتار شغال یوزپلنگ در مقابل سگ های وحشی مبارزه برای طعمه باورنکردنی ترین",
+      "sender_name": "نبض تو",
+      "category_id": 13,
+      "duration": 108,
+      "visit_count": 42050,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T11:05:26.876Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "یوزپلنگ آسیایی",
+          "trendTitle": "یوزپلنگ آسیایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 02:40:00 -0800",
+          "trendKeywords": [
+            "یوزپلنگ",
+            "آسیایی"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T11:05:41.103Z"
     }
   },
-  "totalPagesFetched": 23699,
-  "totalVideosSeen": 389214
+  "totalPagesFetched": 23755,
+  "totalVideosSeen": 389823
 }
