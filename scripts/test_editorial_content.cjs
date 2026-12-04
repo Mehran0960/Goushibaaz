@@ -60,8 +60,8 @@ assert.equal(pianoSource, buildFiloSourceTitle(
 ), 'the emoji must remain deterministic for the same source');
 assert.equal(
   buildFiloSourceTitle('ورزش نکنی سنگین تری 😂', 'native-emoji-1', 'ورزش', ''),
-  'ورزش نکنی سنگین تری',
-  'Filo video titles omit source emoji as recommended by the platform'
+  '',
+  'a source title below the 20-character platform-safe floor must not be submitted without factual expansion'
 );
 const fallbackWithEmoji = buildFiloSourceTitle('ویدئوی جدید', 'weak-source', '', 'شوت مهارتی در فوتبال');
 assert.equal(fallbackWithEmoji, 'شوت مهارتی در فوتبال',
