@@ -53,11 +53,12 @@ function evaluateExternalIngestDue({
   ].map(value => Date.parse(value || '')).filter(Number.isFinite);
   const priorAt = priorCandidates.length ? Math.max(...priorCandidates) : Number.NaN;
   if (Number.isFinite(priorAt) && priorAt > nowMs) {
-    return { due: false, reason: 'external_scan_timestamp_in_future', lastAttemptAt: new Date(priorAt).toISOString() };
+    return { due: false, publishDue: false, reason: 'external_scan_timestamp_in_future', lastAttemptAt: new Date(priorAt).toISOString() };
   }
   if (Number.isFinite(priorAt) && nowMs - priorAt < intervalMs) {
     return {
       due: false,
+      publishDue: false,
       reason: 'external_scan_interval_not_elapsed',
       lastAttemptAt: new Date(priorAt).toISOString(),
       nextDueAt: new Date(priorAt + intervalMs).toISOString()
