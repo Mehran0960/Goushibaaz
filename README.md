@@ -4,7 +4,7 @@ Goushibaaz is focused on one job: discover videos that are gaining momentum **be
 
 ## Current architecture
 
-- **Cross-project priority:** see [PROJECT_PRIORITY.md](PROJECT_PRIORITY.md). This repository remains operational; noncritical feature work may be deferred while the trading project receives first engineering priority. Existing publishing schedules must remain intact.
+- **Cross-project priority:** see [PROJECT_PRIORITY.md](PROJECT_PRIORITY.md). Goushibaaz/Filo is the top priority for shared resources and quotas; Tabdeal AI Trader is second and OfferChin third when resources compete. Preserve the Filo native publishing cadence and its rolling 36-operation/24-hour cap.
 
 - **Cloudflare Workers + Cron:** scheduled scans.
 - **Cloudflare D1:** candidates, timestamped public-stat snapshots, trend scores, scan history, verified reuse authorization, and per-destination delivery state.
