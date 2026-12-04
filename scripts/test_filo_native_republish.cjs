@@ -86,8 +86,40 @@ const {
   hookTitleScore,
   descriptionBasedTitleCandidate,
   topicDuplicateMatch,
-  isCandidateLevelFiloRejection
+  isCandidateLevelFiloRejection,
+  buildFiloRejectionAuditRecord
 } = require('./filo_native_republish.cjs');
+
+const rejectionAudit = buildFiloRejectionAuditRecord({
+  sourceCode:'AbC1234',
+  sourceTitle:'عنوان اصلی منبع',
+  score:87.5,
+  attemptResult:{
+    status:'rejected_by_filo',
+    reason:'طول عنوان ویدیو بسیار کم است!',
+    httpStatus:200,
+    responseDiagnostics:{bodyKeys:['r'],r:'طول عنوان ویدیو بسیار کم است!'},
+    publishPayload:{title:'عنوان واقعی ارسال‌شده برای فیلو',description:'شرح آزمایشی'}
+  },
+  attemptedAt:'2026-12-04T10:00:00.000Z'
+});
+assert.equal(rejectionAudit.sourceCode,'AbC1234');
+assert.equal(rejectionAudit.sourceTitle,'عنوان اصلی منبع');
+assert.equal(rejectionAudit.attemptedTitle,'عنوان واقعی ارسال‌شده برای فیلو');
+assert.equal(rejectionAudit.attemptedTitleLength,'عنوان واقعی ارسال‌شده برای فیلو'.length);
+assert.equal(rejectionAudit.score,87.5);
+assert.equal(rejectionAudit.reason,'طول عنوان ویدیو بسیار کم است!');
+assert.equal(rejectionAudit.httpStatus,200);
+assert.equal(rejectionAudit.attemptedAt,'2026-12-04T10:00:00.000Z');
+assert.deepEqual(rejectionAudit.responseDiagnostics,{bodyKeys:['r'],r:'طول عنوان ویدیو بسیار کم است!'});
+
+const missingAttemptTitle = buildFiloRejectionAuditRecord({
+  sourceCode:'Source01',
+  attemptResult:{reason:'unknown rejection'}
+});
+assert.equal(missingAttemptTitle.attemptedTitle,null);
+assert.equal(missingAttemptTitle.attemptedTitleLength,0,
+  'older or incomplete rejection responses must remain auditable without inventing a title');
 
 const valid = {
   video_code: 'AbC1234',
