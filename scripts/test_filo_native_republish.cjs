@@ -1080,6 +1080,13 @@ assert.ok(expandedShortSource.title.length >= 20 && expandedShortSource.title.le
   'a short source title may be expanded only from factual details in its description');
 assert.match(expandedShortSource.title, /چای/u,
   'the expanded title must preserve the source subject');
+const sanitizedSourceMetadata = createRepostMetadata({
+  ...valid,
+  title: 'آموزش کامل آشپزی § و تهیه غذای خانگی',
+  description: 'آموزش کامل آشپزی و تهیه غذای خانگی با چند مرحله ساده.'
+}, 'SafeTitle01');
+assert.doesNotMatch(sanitizedSourceMetadata.title, /§/u,
+  'the final title selected from source metadata must pass through the unsupported-character sanitizer');
 const fittedLongTitle = fitFiloTitleLength('ترانهٔ بسیار زیبا و شنیدنی از خوانندهٔ محبوب و پرطرفدار برای یک شب بارانی در شهر و کوچه‌های قدیمی با صدای گرم و دلنشین');
 assert.equal(fittedLongTitle, '',
   'long titles without a natural sentence boundary must be rejected instead of being cut mid-sentence');
