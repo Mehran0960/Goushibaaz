@@ -1,40 +1,37 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-04T16:36:23.819Z",
-  "trendsFetchedAt": "2026-12-04T16:35:10.994Z",
+  "updatedAt": "2026-12-04T17:05:42.430Z",
+  "trendsFetchedAt": "2026-12-04T17:04:48.950Z",
   "trends": [
     {
-      "title": "النصر مقابل شباب الاهلی",
+      "title": "رئیسجمهور ایران",
       "keywords": [
-        "النصر",
-        "مقابل",
-        "شباب",
-        "الاهلی"
+        "رئیسجمهور",
+        "ایران"
       ],
       "traffic": 2000,
-      "publishedAt": "Fri, 4 Dec 2026 07:10:00 -0800",
-      "ageHours": 1.4
+      "publishedAt": "Fri, 4 Dec 2026 08:40:00 -0800",
+      "ageHours": 0.4
     },
     {
-      "title": "خبرگزاری فارس",
+      "title": "ضربه پنالتی",
       "keywords": [
-        "خبرگزاری",
-        "فارس"
+        "ضربه",
+        "پنالتی"
       ],
       "traffic": 500,
-      "publishedAt": "Fri, 4 Dec 2026 07:00:00 -0800",
-      "ageHours": 1.6
+      "publishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+      "ageHours": 0.6
     },
     {
-      "title": "سید حسین حسینی",
+      "title": "برد پیت",
       "keywords": [
-        "سید",
-        "حسین",
-        "حسینی"
+        "برد",
+        "پیت"
       ],
       "traffic": 200,
-      "publishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
+      "publishedAt": "Fri, 4 Dec 2026 08:40:00 -0800",
       "ageHours": 0.4
     },
     {
@@ -44,7 +41,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 08:00:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 1.1
     },
     {
       "title": "کریم آدیمی",
@@ -54,27 +51,18 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 08:00:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 1.1
     },
     {
-      "title": "تعطیلی دانشگاه های تهران",
+      "title": "سید حسین حسینی",
       "keywords": [
-        "تعطیلی",
-        "دانشگاه",
-        "تهران"
+        "سید",
+        "حسین",
+        "حسینی"
       ],
-      "traffic": 200,
-      "publishedAt": "Fri, 4 Dec 2026 07:40:00 -0800",
+      "traffic": 100,
+      "publishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
       "ageHours": 0.9
-    },
-    {
-      "title": "مدارس",
-      "keywords": [
-        "مدارس"
-      ],
-      "traffic": 200,
-      "publishedAt": "Fri, 4 Dec 2026 07:00:00 -0800",
-      "ageHours": 1.6
     },
     {
       "title": "نوبیا",
@@ -83,7 +71,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.9
     },
     {
       "title": "میلیاردر",
@@ -92,7 +80,16 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 07:50:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.2
+    },
+    {
+      "title": "فردا تعطیله",
+      "keywords": [
+        "تعطیله"
+      ],
+      "traffic": 100,
+      "publishedAt": "Fri, 4 Dec 2026 07:50:00 -0800",
+      "ageHours": 1.2
     }
   ],
   "queries": {
@@ -5603,12 +5600,12 @@
     "دومین جایزه متوالی آقای گل لالیگا برای کیلیان امباپه": {
       "query": "دومین جایزه متوالی آقای گل لالیگا برای کیلیان امباپه",
       "normalized": "دومین جایزه متوالی آقای گل لالیگا برای کیلیان امباپه",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T20:14:12.188Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T17:05:42.178Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال رئال مادرید",
       "trendTraffic": 500,
@@ -5620,17 +5617,19 @@
         "مادرید"
       ],
       "lastTrendSeenAt": "2026-12-02T20:14:12.188Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T17:05:42.178Z"
     },
     "برنتفورد مقابل آرسنال": {
       "query": "برنتفورد مقابل آرسنال",
       "normalized": "برنتفورد مقابل آرسنال",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 8,
+      "complete": true,
+      "pagesFetched": 7,
+      "videosSeen": 106,
       "createdAt": "2026-12-02T20:14:12.188Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T17:05:42.179Z",
       "lastError": null,
       "trendTitle": "برنتفورد مقابل آرسنال",
       "trendTraffic": 500,
@@ -5641,7 +5640,9 @@
         "آرسنال"
       ],
       "lastTrendSeenAt": "2026-12-02T20:14:12.188Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T17:05:42.179Z"
     },
     "فوتبال برنتفورد آرسنال گزارش رضا محمدعلی": {
       "query": "فوتبال برنتفورد - آرسنال (گزارش رضا محمدعلی)",
@@ -18564,7 +18565,7 @@
         "الاهلی"
       ],
       "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T15:56:09.438Z"
     },
@@ -18588,7 +18589,7 @@
         "الاهلی"
       ],
       "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T15:56:09.438Z"
     },
@@ -18612,7 +18613,7 @@
         "الاهلی"
       ],
       "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T15:56:09.438Z"
     },
@@ -18634,7 +18635,7 @@
         "فارس"
       ],
       "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T15:56:09.448Z"
     },
@@ -18656,7 +18657,7 @@
         "فارس"
       ],
       "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T15:56:09.448Z"
     },
@@ -18678,7 +18679,7 @@
         "فارس"
       ],
       "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T15:56:09.448Z"
     },
@@ -18964,7 +18965,7 @@
         "مدارس"
       ],
       "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:15:55.785Z"
     },
@@ -18985,7 +18986,7 @@
         "مدارس"
       ],
       "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:15:55.785Z"
     },
@@ -19006,7 +19007,7 @@
         "مدارس"
       ],
       "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:15:55.785Z"
     },
@@ -19123,7 +19124,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:36:23.539Z"
     },
@@ -19146,7 +19147,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:36:23.544Z"
     },
@@ -19169,7 +19170,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:36:23.544Z"
     },
@@ -19189,7 +19190,7 @@
       "trendKeywords": [
         "میلیاردر"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:36:23.551Z"
@@ -19210,7 +19211,7 @@
       "trendKeywords": [
         "میلیاردر"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:36:23.551Z"
@@ -19231,7 +19232,7 @@
       "trendKeywords": [
         "میلیاردر"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:36:23.551Z"
@@ -19283,24 +19284,23 @@
     "۵۰ درصد مبتلایان به آنفلوآنزا کودکان هستند دستورالعمل تعطیلی مدارس ابلاغ شده است": {
       "query": "۵۰ درصد مبتلایان به آنفلوآنزا کودکان هستند؛ دستورالعمل تعطیلی مدارس ابلاغ شده است",
       "normalized": "۵۰ درصد مبتلایان به آنفلوآنزا کودکان هستند دستورالعمل تعطیلی مدارس ابلاغ شده است",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T16:15:09.819Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T17:05:42.149Z",
       "lastError": null,
-      "trendTitle": "آیا مدارس تهران فردا تعطیل است",
+      "trendTitle": "فردا تعطیله",
       "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 4 Dec 2026 07:20:00 -0800",
+      "trendPublishedAt": "Fri, 4 Dec 2026 07:50:00 -0800",
       "trendKeywords": [
-        "آیا",
-        "مدارس",
-        "تهران",
-        "تعطیل"
+        "تعطیله"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:15:09.819Z",
-      "activeInLatestFeed": false
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T17:05:42.149Z"
     },
     "سید حسین حسینی": {
       "query": "سید حسین حسینی",
@@ -19313,14 +19313,14 @@
       "lastAttemptAt": "2026-12-04T16:36:23.558Z",
       "lastError": null,
       "trendTitle": "سید حسین حسینی",
-      "trendTraffic": 200,
+      "trendTraffic": 100,
       "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
       "trendKeywords": [
         "سید",
         "حسین",
         "حسینی"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:36:23.558Z"
@@ -19336,14 +19336,14 @@
       "lastAttemptAt": "2026-12-04T16:36:23.558Z",
       "lastError": null,
       "trendTitle": "سید حسین حسینی",
-      "trendTraffic": 200,
+      "trendTraffic": 100,
       "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
       "trendKeywords": [
         "سید",
         "حسین",
         "حسینی"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:36:23.558Z"
@@ -19359,14 +19359,14 @@
       "lastAttemptAt": "2026-12-04T16:36:23.558Z",
       "lastError": null,
       "trendTitle": "سید حسین حسینی",
-      "trendTraffic": 200,
+      "trendTraffic": 100,
       "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
       "trendKeywords": [
         "سید",
         "حسین",
         "حسینی"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:36:23.558Z"
@@ -19387,7 +19387,7 @@
       "trendKeywords": [
         "واردات"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:36:23.563Z"
@@ -19408,7 +19408,7 @@
       "trendKeywords": [
         "واردات"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:36:23.563Z"
@@ -19429,7 +19429,7 @@
       "trendKeywords": [
         "واردات"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T16:36:23.563Z"
@@ -19437,12 +19437,12 @@
     "کریم آدیمی": {
       "query": "کریم آدیمی",
       "normalized": "کریم آدیمی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 266,
       "createdAt": "2026-12-04T16:35:11.603Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T17:05:42.158Z",
       "lastError": null,
       "trendTitle": "کریم آدیمی",
       "trendTraffic": 200,
@@ -19451,18 +19451,20 @@
         "کریم",
         "آدیمی"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T17:05:42.158Z"
     },
     "پاسخ بارسلونا به پیشنهاد پاری سن ژرمن برای کریم آدیمی فاش شد": {
       "query": "پاسخ بارسلونا به پیشنهاد پاری سن ژرمن برای کریم آدیمی فاش شد!",
       "normalized": "پاسخ بارسلونا به پیشنهاد پاری سن ژرمن برای کریم آدیمی فاش شد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T16:35:11.603Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T17:05:42.158Z",
       "lastError": null,
       "trendTitle": "کریم آدیمی",
       "trendTraffic": 200,
@@ -19471,18 +19473,20 @@
         "کریم",
         "آدیمی"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T17:05:42.158Z"
     },
     "گزینه های جدید قهرمان اروپا جوانان کارآمد": {
       "query": "گزینه‌های جدید قهرمان اروپا؛ جوانان کارآمد",
       "normalized": "گزینه های جدید قهرمان اروپا جوانان کارآمد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T16:35:11.603Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T17:05:42.158Z",
       "lastError": null,
       "trendTitle": "کریم آدیمی",
       "trendTraffic": 200,
@@ -19491,18 +19495,20 @@
         "کریم",
         "آدیمی"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T17:05:42.158Z"
     },
     "نوبیا": {
       "query": "نوبیا",
       "normalized": "نوبیا",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 241,
       "createdAt": "2026-12-04T16:35:11.603Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T17:05:42.166Z",
       "lastError": null,
       "trendTitle": "نوبیا",
       "trendTraffic": 100,
@@ -19510,18 +19516,20 @@
       "trendKeywords": [
         "نوبیا"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T17:05:42.166Z"
     },
     "گوشی اقتصادی نوبیا s3 با قابلیت ضبط مکالمه هوشمند و نمایشگر ۱۲۰ هرتزی معرفی شد": {
       "query": "گوشی اقتصادی نوبیا S3 با قابلیت ضبط مکالمه هوشمند و نمایشگر ۱۲۰ هرتزی معرفی شد",
       "normalized": "گوشی اقتصادی نوبیا s3 با قابلیت ضبط مکالمه هوشمند و نمایشگر ۱۲۰ هرتزی معرفی شد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T16:35:11.603Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T17:05:42.166Z",
       "lastError": null,
       "trendTitle": "نوبیا",
       "trendTraffic": 100,
@@ -19529,7 +19537,239 @@
       "trendKeywords": [
         "نوبیا"
       ],
-      "lastTrendSeenAt": "2026-12-04T16:35:11.603Z",
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T17:05:42.166Z"
+    },
+    "رئیسجمهور ایران": {
+      "query": "رئیسجمهور ایران",
+      "normalized": "رئیسجمهور ایران",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 263,
+      "createdAt": "2026-12-04T17:04:49.376Z",
+      "lastAttemptAt": "2026-12-04T17:05:42.172Z",
+      "lastError": null,
+      "trendTitle": "رئیسجمهور ایران",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 08:40:00 -0800",
+      "trendKeywords": [
+        "رئیسجمهور",
+        "ایران"
+      ],
+      "lastTrendSeenAt": "2026-12-04T17:04:49.376Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T17:05:42.172Z"
+    },
+    "بیانیه پایانی اجلاس اکو به میزبانی تهران صادر شد": {
+      "query": "بیانیه پایانی اجلاس اکو به میزبانی تهران صادر شد",
+      "normalized": "بیانیه پایانی اجلاس اکو به میزبانی تهران صادر شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T17:04:49.376Z",
+      "lastAttemptAt": "2026-12-04T17:05:42.172Z",
+      "lastError": null,
+      "trendTitle": "رئیسجمهور ایران",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 08:40:00 -0800",
+      "trendKeywords": [
+        "رئیسجمهور",
+        "ایران"
+      ],
+      "lastTrendSeenAt": "2026-12-04T17:04:49.376Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T17:05:42.172Z"
+    },
+    "پزشکیان در اجلاس اکو خواستار حل مسالمت آمیز اختلاف با آمریکا شد": {
+      "query": "پزشکیان در اجلاس اکو خواستار «حل مسالمت‌آمیز اختلاف» با آمریکا شد",
+      "normalized": "پزشکیان در اجلاس اکو خواستار حل مسالمت آمیز اختلاف با آمریکا شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T17:04:49.377Z",
+      "lastAttemptAt": "2026-12-04T17:05:42.172Z",
+      "lastError": null,
+      "trendTitle": "رئیسجمهور ایران",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 08:40:00 -0800",
+      "trendKeywords": [
+        "رئیسجمهور",
+        "ایران"
+      ],
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T17:05:42.172Z"
+    },
+    "ضربه پنالتی": {
+      "query": "ضربه پنالتی",
+      "normalized": "ضربه پنالتی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 255,
+      "createdAt": "2026-12-04T17:04:49.377Z",
+      "lastAttemptAt": "2026-12-04T17:05:42.178Z",
+      "lastError": null,
+      "trendTitle": "ضربه پنالتی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+      "trendKeywords": [
+        "ضربه",
+        "پنالتی"
+      ],
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T17:05:42.178Z"
+    },
+    "نویدکیا پس از شکست مقابل پرسپولیس یک پنالتی شیرازه تیم ما را بهم زده": {
+      "query": "نویدکیا پس از شکست مقابل پرسپولیس؛ «یک پنالتی شیرازه تیم ما را بهم زده!»",
+      "normalized": "نویدکیا پس از شکست مقابل پرسپولیس یک پنالتی شیرازه تیم ما را بهم زده",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T17:04:49.377Z",
+      "lastAttemptAt": "2026-12-04T17:05:42.178Z",
+      "lastError": null,
+      "trendTitle": "ضربه پنالتی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+      "trendKeywords": [
+        "ضربه",
+        "پنالتی"
+      ],
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T17:05:42.178Z"
+    },
+    "کارشناسی داوری پرسپولیس سپاهان پنالتی و تکرار پنالتی درست بود قبل از گل سوم خطا شد": {
+      "query": "کارشناسی داوری پرسپولیس - سپاهان/ پنالتی و تکرار پنالتی درست بود؟/ قبل از گل سوم خطا شد؟",
+      "normalized": "کارشناسی داوری پرسپولیس سپاهان پنالتی و تکرار پنالتی درست بود قبل از گل سوم خطا شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T17:04:49.377Z",
+      "lastAttemptAt": "2026-12-04T17:05:42.178Z",
+      "lastError": null,
+      "trendTitle": "ضربه پنالتی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+      "trendKeywords": [
+        "ضربه",
+        "پنالتی"
+      ],
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T17:05:42.178Z"
+    },
+    "برد پیت": {
+      "query": "برد پیت",
+      "normalized": "برد پیت",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T17:04:49.377Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "برد پیت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 08:40:00 -0800",
+      "trendKeywords": [
+        "برد",
+        "پیت"
+      ],
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
+      "activeInLatestFeed": true
+    },
+    "دلیل اینکه برد پیت و آنجلینا جولی اختلاف مالکیت خود را متوقف کردند": {
+      "query": "دلیل اینکه برد پیت و آنجلینا جولی اختلاف مالکیت خود را متوقف کردند.",
+      "normalized": "دلیل اینکه برد پیت و آنجلینا جولی اختلاف مالکیت خود را متوقف کردند",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T17:04:49.377Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "برد پیت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 08:40:00 -0800",
+      "trendKeywords": [
+        "برد",
+        "پیت"
+      ],
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
+      "activeInLatestFeed": true
+    },
+    "دیوید فینچر دلیل غیبت لئوناردو دی کاپریو در فیلم جدید cliff booth را فاش کرد": {
+      "query": "دیوید فینچر دلیل غیبت لئوناردو دی‌کاپریو در فیلم جدید Cliff Booth را فاش کرد",
+      "normalized": "دیوید فینچر دلیل غیبت لئوناردو دی کاپریو در فیلم جدید cliff booth را فاش کرد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T17:04:49.377Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "برد پیت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 08:40:00 -0800",
+      "trendKeywords": [
+        "برد",
+        "پیت"
+      ],
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
+      "activeInLatestFeed": true
+    },
+    "فردا تعطیله": {
+      "query": "فردا تعطیله",
+      "normalized": "فردا تعطیله",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T17:04:49.377Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "فردا تعطیله",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 07:50:00 -0800",
+      "trendKeywords": [
+        "تعطیله"
+      ],
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
+      "activeInLatestFeed": true
+    },
+    "تعطیله": {
+      "query": "تعطیله",
+      "normalized": "تعطیله",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T17:04:49.377Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "فردا تعطیله",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 07:50:00 -0800",
+      "trendKeywords": [
+        "تعطیله"
+      ],
+      "lastTrendSeenAt": "2026-12-04T17:04:49.377Z",
       "activeInLatestFeed": true
     }
   },
@@ -23990,46 +24230,6 @@
       "lastTrendMatchedAt": "2026-11-25T03:54:53.954Z",
       "lastMetricsFetchedAt": "2026-11-25T03:54:35.968Z"
     },
-    "GXeCGmr": {
-      "video_code": "GXeCGmr",
-      "title": "پناهیان در طرفداری از قالیباف",
-      "sender_name": "عشق فيلم",
-      "category_id": 1,
-      "duration": 24,
-      "visit_count": 14372,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمدباقر قالیباف",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 2 Nov 2026 12:30:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 5
-        },
-        {
-          "query": "دوگانه‌ای که شکل نگرفت؛ قالیباف و رضایی در یک جبهه",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 2 Nov 2026 12:30:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-25T03:54:53.955Z",
-      "lastMetricsFetchedAt": "2026-11-25T03:54:35.968Z"
-    },
     "ZgpO8Z3": {
       "video_code": "ZgpO8Z3",
       "title": "دیدار قالیباف و پزشکیان پس از پیروزی پزشکیان در انتخابات",
@@ -27276,34 +27476,6 @@
       "lastTrendMatchedAt": "2026-12-02T00:54:42.008Z",
       "lastMetricsFetchedAt": "2026-12-02T00:54:33.897Z"
     },
-    "KVMo0wE": {
-      "video_code": "KVMo0wE",
-      "title": "جدیدترین ویدیو ترسناک از حسن بربر _ معرکه بین من و جن",
-      "sender_name": "دنیای انیمیشن و سینما",
-      "category_id": 4,
-      "duration": 1170,
-      "visit_count": 38984,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "حسن حبیبی",
-          "trendTitle": "حسن حبیبی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 2 Nov 2026 12:50:00 -0800",
-          "trendKeywords": [
-            "حسن",
-            "حبیبی"
-          ],
-          "page": 16
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T21:30:01.338Z"
-    },
     "oaHvc9x": {
       "video_code": "oaHvc9x",
       "title": "طنز حسن ریوندی جدید جدید۳",
@@ -27399,34 +27571,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-02T21:30:01.338Z"
     },
-    "96QoJNx": {
-      "video_code": "96QoJNx",
-      "title": "طنز،حسن ریوندی😂😂😂😂😂😂😂😂",
-      "sender_name": "احمد رکسا",
-      "category_id": 6,
-      "duration": 59,
-      "visit_count": 39000,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "حسن حبیبی",
-          "trendTitle": "حسن حبیبی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 2 Nov 2026 12:50:00 -0800",
-          "trendKeywords": [
-            "حسن",
-            "حبیبی"
-          ],
-          "page": 17
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T21:30:01.339Z"
-    },
     "vehjuvL": {
       "video_code": "vehjuvL",
       "title": "طنز حسن ریوندی / این قسمت : مراسم ازدواج",
@@ -27461,7 +27605,7 @@
       "sender_name": "اسنیک مامانی (فالو لطفا)",
       "category_id": 11,
       "duration": 191,
-      "visit_count": 91899,
+      "visit_count": 91904,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -27500,10 +27644,21 @@
             "یزدانی"
           ],
           "page": 2
+        },
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T00:54:42.007Z",
-      "lastMetricsFetchedAt": "2026-12-02T00:54:32.726Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.176Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:32.460Z"
     },
     "NdyLTLR": {
       "video_code": "NdyLTLR",
@@ -36923,33 +37078,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-02T21:55:12.047Z"
     },
-    "44b646j": {
-      "video_code": "44b646j",
-      "title": "فیلم سینمایی خشم تایتان ها دوبله فارسی ۲۰۱۲",
-      "sender_name": "دنیای انیمیشن و سینما",
-      "category_id": 3,
-      "duration": 5934,
-      "visit_count": 38937,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قشم",
-          "trendTitle": "قشم",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 2 Nov 2026 13:00:00 -0800",
-          "trendKeywords": [
-            "قشم"
-          ],
-          "page": 40
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T21:55:12.047Z"
-    },
     "QveRne2": {
       "video_code": "QveRne2",
       "title": "فیلم سینمایی( خشم مردانه 2022)دوبله فارسی(بازیگر جیسون استتهام",
@@ -37011,7 +37139,7 @@
       "sender_name": "علیرضا",
       "category_id": 11,
       "duration": 97,
-      "visit_count": 89573,
+      "visit_count": 89576,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -37071,10 +37199,21 @@
             "یزدانی"
           ],
           "page": 2
+        },
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T00:54:42.007Z",
-      "lastMetricsFetchedAt": "2026-12-02T00:54:32.726Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.176Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:33.425Z"
     },
     "fz3jnyu": {
       "video_code": "fz3jnyu",
@@ -56030,34 +56169,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-02T22:16:57.083Z"
     },
-    "71RctOy": {
-      "video_code": "71RctOy",
-      "title": "مریم رجوی به تهران منتقل میشود؛پیگیری دولت برای استردادمنافقین/فالو:فالو",
-      "sender_name": "سعید",
-      "category_id": 1,
-      "duration": 1504,
-      "visit_count": 39133,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "هوای تهران",
-          "trendTitle": "هوای تهران",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 2 Nov 2026 13:30:00 -0800",
-          "trendKeywords": [
-            "هوای",
-            "تهران"
-          ],
-          "page": 37
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T22:16:57.083Z"
-    },
     "649Ec5n": {
       "video_code": "649Ec5n",
       "title": "فیلم | استایل رضا گلزار و همسرش آیسان آقاخانی در خیابان های تهران",
@@ -59299,33 +59410,6 @@
             "پهپاد"
           ],
           "page": 18
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T04:05:15.883Z"
-    },
-    "s3XMwoM": {
-      "video_code": "s3XMwoM",
-      "title": "سریال خواهران و برادران قسمت 172 دوبله فارسی",
-      "sender_name": "سریال کده | نیم بها ببین",
-      "category_id": 3,
-      "duration": 2760,
-      "visit_count": 38976,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "شکار دو فروند پهپاد شناسایی آمریکایی از نوع MQM-170 در آسمان جنوب",
-          "trendTitle": "پهپاد",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 2 Nov 2026 18:10:00 -0800",
-          "trendKeywords": [
-            "پهپاد"
-          ],
-          "page": 19
         }
       ],
       "lastTrendMatchedAt": "2026-11-03T04:05:15.883Z"
@@ -71778,7 +71862,7 @@
       "sender_name": "مسعود",
       "category_id": 11,
       "duration": 32,
-      "visit_count": 53904,
+      "visit_count": 53909,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -71795,9 +71879,21 @@
             "تیم"
           ],
           "page": 11
+        },
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-03T10:51:08.345Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.176Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:32.460Z"
     },
     "rgOblcL": {
       "video_code": "rgOblcL",
@@ -72169,10 +72265,21 @@
             "نیمار"
           ],
           "page": 2
+        },
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T08:14:53.650Z",
-      "lastMetricsFetchedAt": "2026-12-02T08:14:36.860Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.176Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:32.460Z"
     },
     "bgZVBzl": {
       "video_code": "bgZVBzl",
@@ -87875,34 +87982,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-23T16:30:57.962Z",
       "lastMetricsFetchedAt": "2026-11-23T16:30:43.184Z"
-    },
-    "a479cFy": {
-      "video_code": "a479cFy",
-      "title": "انیمیشن آمفیبیا فصل 2 قسمت 35 دوبله فارسی",
-      "sender_name": "میثم حسین بر          فالو=فال",
-      "category_id": 21,
-      "duration": 670,
-      "visit_count": 39121,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سوخو-۳۵",
-          "trendTitle": "سوخو-۳۵",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 3 Nov 2026 18:20:00 -0800",
-          "trendKeywords": [
-            "سوخو",
-            "۳۵"
-          ],
-          "page": 28
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.909Z"
     },
     "DCffrAw": {
       "video_code": "DCffrAw",
@@ -103972,35 +104051,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-02T12:20:12.415Z"
     },
-    "pLk8bys": {
-      "video_code": "pLk8bys",
-      "title": "سریال داستان یک پری - قسمت آخر",
-      "sender_name": "گودزیلا",
-      "category_id": 3,
-      "duration": 168,
-      "visit_count": 39034,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T17:05:46.514Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قسمت آخر برنامه شفرونی با حضور الهام اخوان و محمد شعبان‌پور (امشب ۲۵ آبان ۱۴۰۵)",
-          "trendTitle": "محمد شعبانپور",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "شعبانپور"
-          ],
-          "page": 31
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T17:05:51.947Z"
-    },
     "sl4i4Oo": {
       "video_code": "sl4i4Oo",
       "title": "سریال گلجمال قسمت آخر",
@@ -105537,10 +105587,10 @@
       "sender_name": "⭐ کلیپ آنلاین ⭐",
       "category_id": 4,
       "duration": 60,
-      "visit_count": 25640,
+      "visit_count": 25643,
       "create_date": "7 سال پیش",
       "styled_create_date": "7 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-20T22:29:46.877Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:18.400Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -105567,9 +105617,20 @@
             "باقری"
           ],
           "page": 12
+        },
+        {
+          "query": "کریم آدیمی",
+          "trendTitle": "کریم آدیمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "کریم",
+            "آدیمی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-20T22:30:03.243Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.155Z"
     },
     "Q0XMUsY": {
       "video_code": "Q0XMUsY",
@@ -107489,35 +107550,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T17:25:47.892Z"
     },
-    "lpD2XHM": {
-      "video_code": "lpD2XHM",
-      "title": "سریال طنز مرد هزار چهره قسمت 13 (قسمت آخر)",
-      "sender_name": "آماندا",
-      "category_id": 6,
-      "duration": 2630,
-      "visit_count": 39065,
-      "create_date": "7 سال پیش",
-      "styled_create_date": "7 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T17:25:41.993Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قسمت آخر برنامه شفرونی با حضور الهام اخوان و محمد شعبان‌پور (امشب ۲۵ آبان ۱۴۰۵)",
-          "trendTitle": "محمد شعبانپور",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "شعبانپور"
-          ],
-          "page": 46
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T17:25:47.893Z"
-    },
     "J4Zfoze": {
       "video_code": "J4Zfoze",
       "title": "سریال کره ای افسانه خورشید و ماه قسمت20 قسمت آخر",
@@ -107888,35 +107920,6 @@
       "lastMetricsFetchedAt": "2026-11-17T17:25:47.861Z",
       "active": 1,
       "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قسمت آخر برنامه شفرونی با حضور الهام اخوان و محمد شعبان‌پور (امشب ۲۵ آبان ۱۴۰۵)",
-          "trendTitle": "محمد شعبانپور",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "شعبانپور"
-          ],
-          "page": 50
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T17:25:47.893Z"
-    },
-    "0Ci2dm7": {
-      "video_code": "0Ci2dm7",
-      "title": "انیمیشن طلسم شدگان فصل ۴ قسمت ۱۰ (آخر) دوبله فارسی",
-      "sender_name": "پرشین فیلم",
-      "category_id": 21,
-      "duration": 1862,
-      "visit_count": 39071,
-      "create_date": "1 سال پیش",
-      "styled_create_date": "1 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T17:25:47.861Z",
-      "active": 1,
-      "can_republish": 0,
       "is_publish_able": 1,
       "status_id": 1,
       "globalTrendSearchMatches": [
@@ -109449,35 +109452,6 @@
             "شعبانپور"
           ],
           "page": 61
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T18:05:35.136Z"
-    },
-    "zL8TNS3": {
-      "video_code": "zL8TNS3",
-      "title": "سریال پوست شیر فصل ۲ قسمت ۸ (آخر)/ پوست شیر فصل دوم قسمت آخر/تیزر",
-      "sender_name": "🌙Moon clip",
-      "category_id": 3,
-      "duration": 35,
-      "visit_count": 39087,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T18:05:29.049Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قسمت آخر برنامه شفرونی با حضور الهام اخوان و محمد شعبان‌پور (امشب ۲۵ آبان ۱۴۰۵)",
-          "trendTitle": "محمد شعبانپور",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "شعبانپور"
-          ],
-          "page": 62
         }
       ],
       "lastTrendMatchedAt": "2026-11-17T18:05:35.136Z"
@@ -111595,10 +111569,10 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 174,
-      "visit_count": 33785,
+      "visit_count": 33790,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-20T22:29:47.694Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:18.400Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -111624,9 +111598,20 @@
             "باقری"
           ],
           "page": 13
+        },
+        {
+          "query": "کریم آدیمی",
+          "trendTitle": "کریم آدیمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "کریم",
+            "آدیمی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-20T22:30:03.243Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.155Z"
     },
     "B1mudZK": {
       "video_code": "B1mudZK",
@@ -114351,34 +114336,6 @@
             "بازداشت"
           ],
           "page": 19
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T19:07:45.407Z"
-    },
-    "BMeWZeT": {
-      "video_code": "BMeWZeT",
-      "title": "Ep21)دانلود سریال سوگند با دوبلۀ فارسی _ قسمت 21",
-      "sender_name": "Filo Series",
-      "category_id": 3,
-      "duration": 2533,
-      "visit_count": 39028,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T19:07:23.727Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پدر و مدیر مدرسه سوگند صیادی بازداشت شدند",
-          "trendTitle": "بازداشت",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "بازداشت"
-          ],
-          "page": 20
         }
       ],
       "lastTrendMatchedAt": "2026-11-17T19:07:45.407Z"
@@ -126404,10 +126361,10 @@
       "sender_name": "فیلی فیلم",
       "category_id": 11,
       "duration": 715,
-      "visit_count": 53162,
+      "visit_count": 53186,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-26T23:05:19.661Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:23.916Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -126445,9 +126402,20 @@
             "پی"
           ],
           "page": 10
+        },
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-26T23:05:47.858Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.172Z"
     },
     "Vsq3XBN": {
       "video_code": "Vsq3XBN",
@@ -126809,10 +126777,10 @@
       "sender_name": "فیلی فیلم",
       "category_id": 11,
       "duration": 901,
-      "visit_count": 24937,
+      "visit_count": 24950,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-26T23:05:21.794Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:33.425Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -126850,9 +126818,20 @@
             "پی"
           ],
           "page": 12
+        },
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-26T23:05:47.859Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.176Z"
     },
     "KN2VWxX": {
       "video_code": "KN2VWxX",
@@ -131180,10 +131159,10 @@
       "sender_name": "نیلا",
       "category_id": 1,
       "duration": 309,
-      "visit_count": 52232,
+      "visit_count": 52286,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-21T22:04:53.453Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:19.386Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -131234,9 +131213,20 @@
             "صابری"
           ],
           "page": 4
+        },
+        {
+          "query": "کریم آدیمی",
+          "trendTitle": "کریم آدیمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "کریم",
+            "آدیمی"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-21T22:05:18.012Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.155Z"
     },
     "y2OIjxL": {
       "video_code": "y2OIjxL",
@@ -139879,46 +139869,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-26T23:05:47.861Z"
     },
-    "PW9ergs": {
-      "video_code": "PW9ergs",
-      "title": "سریال : ذهن خوان ( روانکاو ) The Mentalist فصل پنجم قسمت 22",
-      "sender_name": "امیر",
-      "category_id": 3,
-      "duration": 2409,
-      "visit_count": 14366,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-19T18:46:04.667Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "خوان ماتا",
-          "trendTitle": "خوان ماتا",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 18 Nov 2026 02:20:00 -0800",
-          "trendKeywords": [
-            "خوان",
-            "ماتا"
-          ],
-          "page": 4
-        },
-        {
-          "query": "ماتا بطل العالم 2010 يعلن اعتزاله في سن 38 عاما",
-          "trendTitle": "خوان ماتا",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 18 Nov 2026 02:20:00 -0800",
-          "trendKeywords": [
-            "خوان",
-            "ماتا"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-19T18:47:09.710Z"
-    },
     "cY7Ka2n": {
       "video_code": "cY7Ka2n",
       "title": "فیلم جیمز باند روز دیگر بمیر 2002",
@@ -140247,36 +140197,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-18T12:25:28.830Z"
-    },
-    "biz41TW": {
-      "video_code": "biz41TW",
-      "title": "گشت پنجه ای سگهای نگهبان فصل 6 قسمت ۹",
-      "sender_name": "پیج کودکان",
-      "category_id": 13,
-      "duration": 1396,
-      "visit_count": 38929,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T12:24:40.372Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "جی تی ای ۶",
-          "trendTitle": "جی تی ای ۶",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Wed, 18 Nov 2026 02:20:00 -0800",
-          "trendKeywords": [
-            "جی",
-            "تی",
-            "ای"
-          ],
-          "page": 44
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T12:25:28.831Z"
     },
     "NYYH79a": {
       "video_code": "NYYH79a",
@@ -140822,10 +140742,10 @@
       "sender_name": "فوتبال برتر",
       "category_id": 11,
       "duration": 61,
-      "visit_count": 131818,
+      "visit_count": 131825,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T12:44:37.359Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:31.317Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -140893,9 +140813,20 @@
             "بیرانوند"
           ],
           "page": 2
+        },
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T12:45:30.878Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.175Z"
     },
     "3NKPEs0": {
       "video_code": "3NKPEs0",
@@ -141436,7 +141367,7 @@
       "visit_count": 34067,
       "create_date": "7 سال پیش",
       "styled_create_date": "7 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T05:34:37.274Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:32.460Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -141525,9 +141456,20 @@
             "فوتبال"
           ],
           "page": 10
+        },
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T05:34:56.300Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.176Z"
     },
     "5zzUTma": {
       "video_code": "5zzUTma",
@@ -143208,34 +143150,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-25T02:20:23.347Z"
-    },
-    "IpyGInU": {
-      "video_code": "IpyGInU",
-      "title": "فیلم | تجهیزات نظامی چین که با دیدنشان حیرت‌زده می‌شوید",
-      "sender_name": "Ali✅",
-      "category_id": 3,
-      "duration": 657,
-      "visit_count": 39115,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T16:04:27.861Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "چین",
-          "trendTitle": "چین",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 18 Nov 2026 05:20:00 -0800",
-          "trendKeywords": [
-            "چین"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T16:05:22.655Z"
     },
     "foLfLUR": {
       "video_code": "foLfLUR",
@@ -150621,34 +150535,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T17:25:48.121Z"
     },
-    "2JoIEcB": {
-      "video_code": "2JoIEcB",
-      "title": "حلوای گردو رو توخونه به این خوشمزگی درست کن بااشپزی آسان",
-      "sender_name": "آشپزی آسان واهنگهای دلنشین",
-      "category_id": 29,
-      "duration": 97,
-      "visit_count": 39124,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:24:53.041Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "آدان",
-          "trendTitle": "آدان",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 18 Nov 2026 07:40:00 -0800",
-          "trendKeywords": [
-            "آدان"
-          ],
-          "page": 41
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T17:25:48.121Z"
-    },
     "S1vDNoY": {
       "video_code": "S1vDNoY",
       "title": "شیوه کشت و برداشت هندوانه در شنزارهای کویری آران و بیدگل",
@@ -152040,44 +151926,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-03T22:10:17.236Z"
-    },
-    "jbEuMVY": {
-      "video_code": "jbEuMVY",
-      "title": "سکانس کوتاه | سریال طنز پاورچین قسمت 42",
-      "sender_name": "ایمان عبدالهی شهرستانه",
-      "category_id": 6,
-      "duration": 120,
-      "visit_count": 14327,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-19T19:25:01.895Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 21,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پاورچین",
-          "trendTitle": "پاورچین",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 19 Nov 2026 08:40:00 -0800",
-          "trendKeywords": [
-            "پاورچین"
-          ],
-          "page": 1
-        },
-        {
-          "query": "پخش سریال «پاورچین» از شبکه آی‌فیلم",
-          "trendTitle": "پاورچین",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 19 Nov 2026 08:40:00 -0800",
-          "trendKeywords": [
-            "پاورچین"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-19T19:26:18.599Z"
     },
     "voU2rAy": {
       "video_code": "voU2rAy",
@@ -153829,10 +153677,10 @@
       "sender_name": "Ali✅",
       "category_id": 11,
       "duration": 31,
-      "visit_count": 80451,
+      "visit_count": 80454,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-20T22:29:20.018Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:31.317Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -153847,9 +153695,20 @@
             "النصر"
           ],
           "page": 1
+        },
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-20T22:30:03.213Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.175Z"
     },
     "b07dqJ4": {
       "video_code": "b07dqJ4",
@@ -154143,10 +154002,10 @@
       "sender_name": "آماندا",
       "category_id": 11,
       "duration": 468,
-      "visit_count": 44035,
+      "visit_count": 44043,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T22:55:09.507Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:18.400Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -154175,9 +154034,20 @@
             "امشب"
           ],
           "page": 3
+        },
+        {
+          "query": "کریم آدیمی",
+          "trendTitle": "کریم آدیمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "کریم",
+            "آدیمی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T22:55:33.898Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.155Z"
     },
     "urnMr49": {
       "video_code": "urnMr49",
@@ -159644,35 +159514,6 @@
       "lastMetricsFetchedAt": "2026-11-22T18:29:54.812Z",
       "active": 1,
       "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پرداخت مستقیم",
-          "trendTitle": "پرداخت مستقیم",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Sun, 22 Nov 2026 09:10:00 -0800",
-          "trendKeywords": [
-            "پرداخت",
-            "مستقیم"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-22T18:31:22.523Z"
-    },
-    "VO7N8BH": {
-      "video_code": "VO7N8BH",
-      "title": "فیلم نگار با لینک مستقیم و کیفیت عالی",
-      "sender_name": "آماندا",
-      "category_id": 3,
-      "duration": 5590,
-      "visit_count": 38958,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-22T18:29:54.812Z",
-      "active": 1,
-      "can_republish": 0,
       "is_publish_able": 1,
       "status_id": 1,
       "globalTrendSearchMatches": [
@@ -168546,35 +168387,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-23T16:30:57.964Z"
     },
-    "39EmHkS": {
-      "video_code": "39EmHkS",
-      "title": "انیمه Black Clover شبدر سیاه قسمت 129 دوبله فارسی",
-      "sender_name": "مولتی مدیا [فیلم، سریال، انیمیشن]",
-      "category_id": 21,
-      "duration": 1434,
-      "visit_count": 39141,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-23T16:30:57.925Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "تصاویر کمتر دیده شده علی شادمان در سریال سرخ و سیاه",
-          "trendTitle": "علی شادمان",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 20 Nov 2026 13:00:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "شادمان"
-          ],
-          "page": 20
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-23T16:30:57.964Z"
-    },
     "oI6GnwM": {
       "video_code": "oI6GnwM",
       "title": "انیمه شبدر سیاه قسمت 23 فصل 1 با دوبله فارسی Black Clover",
@@ -168966,10 +168778,10 @@
       "sender_name": "d1400",
       "category_id": 11,
       "duration": 321,
-      "visit_count": 13967,
+      "visit_count": 13972,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T12:44:38.494Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:33.425Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -169016,9 +168828,20 @@
             "بیرانوند"
           ],
           "page": 3
+        },
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T12:45:30.879Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.176Z"
     },
     "ogPu2qn": {
       "video_code": "ogPu2qn",
@@ -169655,10 +169478,10 @@
       "sender_name": "SCANIA",
       "category_id": 9,
       "duration": 319,
-      "visit_count": 36853,
+      "visit_count": 36860,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T04:09:22.305Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:10.503Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -169685,9 +169508,20 @@
             "علیپور"
           ],
           "page": 1
+        },
+        {
+          "query": "کریم آدیمی",
+          "trendTitle": "کریم آدیمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "کریم",
+            "آدیمی"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T04:09:46.779Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.152Z"
     },
     "tCEdQJc": {
       "video_code": "tCEdQJc",
@@ -177131,34 +176965,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-24T10:25:47.677Z"
     },
-    "eGqVodf": {
-      "video_code": "eGqVodf",
-      "title": "کشف پنج‌تا موجود تک شاخ در واقعیت +اسب تک شاخ واقعی !!!؟",
-      "sender_name": "Saleh",
-      "category_id": 13,
-      "duration": 245,
-      "visit_count": 39062,
-      "create_date": "6 سال پیش",
-      "styled_create_date": "6 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T10:25:36.183Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "اسبدوانی",
-          "trendTitle": "اسبدوانی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sat, 21 Nov 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "اسبدوانی"
-          ],
-          "page": 9
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-24T10:25:47.677Z"
-    },
     "yW3pkgd": {
       "video_code": "yW3pkgd",
       "title": "دانلود انیمیشن سوار کار اسب آزاد قسمت ۵",
@@ -177439,34 +177245,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-24T10:25:47.678Z"
     },
-    "YcuFnXt": {
-      "video_code": "YcuFnXt",
-      "title": "کارتون باربی و خواهرانش در افسانه اسب کوچولو 2013",
-      "sender_name": "گودزیلا",
-      "category_id": 21,
-      "duration": 4451,
-      "visit_count": 39133,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T10:25:39.225Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "اسبدوانی",
-          "trendTitle": "اسبدوانی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sat, 21 Nov 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "اسبدوانی"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-24T10:25:47.678Z"
-    },
     "4hv2rE3": {
       "video_code": "4hv2rE3",
       "title": "فیلم جنگی و اکشن ( اسب جنگی تنها ) ۲۰۲۲ دوبله فارسی",
@@ -177681,10 +177459,10 @@
       "sender_name": "Funland",
       "category_id": 11,
       "duration": 63,
-      "visit_count": 20016,
+      "visit_count": 20018,
       "create_date": "7 سال پیش",
       "styled_create_date": "7 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T12:44:38.494Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:32.460Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -177709,9 +177487,20 @@
             "بیرانوند"
           ],
           "page": 3
+        },
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T12:45:30.879Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.176Z"
     },
     "vkUAA1e": {
       "video_code": "vkUAA1e",
@@ -177719,10 +177508,10 @@
       "sender_name": "Ali",
       "category_id": 11,
       "duration": 75,
-      "visit_count": 20380,
+      "visit_count": 20386,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T12:44:38.494Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:33.425Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -177747,9 +177536,20 @@
             "بیرانوند"
           ],
           "page": 3
+        },
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T12:45:30.879Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.176Z"
     },
     "uTbZU9q": {
       "video_code": "uTbZU9q",
@@ -186123,34 +185923,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-29T23:29:44.936Z"
     },
-    "IC9NN6T": {
-      "video_code": "IC9NN6T",
-      "title": "واکنش صدام پس از شنیدن حکم اعدام",
-      "sender_name": "کلیپ روز (فالو=فالو)",
-      "category_id": 1,
-      "duration": 279,
-      "visit_count": 39130,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-29T23:29:22.396Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "اعدام",
-          "trendTitle": "اعدام",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 29 Nov 2026 11:20:00 -0800",
-          "trendKeywords": [
-            "اعدام"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-29T23:29:44.936Z"
-    },
     "j4VIJCu": {
       "video_code": "j4VIJCu",
       "title": "فیلم/ اعدام سلطان کوکائین ایران",
@@ -186857,10 +186629,10 @@
       "sender_name": "عقاب سرخ قلعه تل",
       "category_id": 3,
       "duration": 6628,
-      "visit_count": 119802,
+      "visit_count": 119812,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:29.072Z",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:32.460Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -186889,9 +186661,20 @@
             "مرگ"
           ],
           "page": 3
+        },
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.541Z"
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.175Z"
     },
     "IJ8IPHo": {
       "video_code": "IJ8IPHo",
@@ -190730,35 +190513,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-01T23:25:10.543Z"
-    },
-    "nVeSzD0": {
-      "video_code": "nVeSzD0",
-      "title": "فیلم واقعی لحظه تبادل جیسون رضاییان جاسوس/ مایکل هاشمیان",
-      "sender_name": "رزآتی",
-      "category_id": 3,
-      "duration": 128,
-      "visit_count": 39108,
-      "create_date": "7 سال پیش",
-      "styled_create_date": "7 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T03:14:38.673Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "مایکل اولیسه",
-          "trendTitle": "مایکل اولیسه",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 1 Dec 2026 12:20:00 -0800",
-          "trendKeywords": [
-            "مایکل",
-            "اولیسه"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-02T03:14:56.511Z"
     },
     "UH5c2i5": {
       "video_code": "UH5c2i5",
@@ -196320,35 +196074,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-03T05:55:14.308Z"
     },
-    "v9IeEe5": {
-      "video_code": "v9IeEe5",
-      "title": "تمسخر وقیح زینب موسوی به رییس جمهور .دادستان قم کجایی جواب بدی",
-      "sender_name": "سعید",
-      "category_id": 1,
-      "duration": 86,
-      "visit_count": 39104,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T05:54:54.784Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "هوای قم",
-          "trendTitle": "هوای قم",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 2 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "هوای",
-            "قم"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-03T05:55:14.308Z"
-    },
     "IPMfiKK": {
       "video_code": "IPMfiKK",
       "title": "فیلم از تیراندازی و توقیف خودروی حامل مواد مخدر در استان قم",
@@ -197532,35 +197257,6 @@
       "category_id": 9,
       "duration": 339,
       "visit_count": 39814,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T09:15:44.292Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "جواد نکونام",
-          "trendTitle": "جواد نکونام",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 3 Dec 2026 00:30:00 -0800",
-          "trendKeywords": [
-            "جواد",
-            "نکونام"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-03T09:15:57.820Z"
-    },
-    "3czgkZM": {
-      "video_code": "3czgkZM",
-      "title": "یکی از بهترین آهنگ های جواد یساری",
-      "sender_name": "حسین جیریایی",
-      "category_id": 9,
-      "duration": 228,
-      "visit_count": 38959,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "lastMetricsFetchedAt": "2026-12-03T09:15:44.292Z",
@@ -203534,35 +203230,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-04T09:25:43.044Z"
     },
-    "3eODIuo": {
-      "video_code": "3eODIuo",
-      "title": "سعید والکور عضو ایلومیناتی شودم/سعید والکور",
-      "sender_name": "amir",
-      "category_id": 9,
-      "duration": 1260,
-      "visit_count": 39031,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T09:25:18.019Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سعید عزتاللهی",
-          "trendTitle": "سعید عزتاللهی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 4 Dec 2026 00:50:00 -0800",
-          "trendKeywords": [
-            "سعید",
-            "عزتاللهی"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-04T09:25:43.044Z"
-    },
     "EPPeosJ": {
       "video_code": "EPPeosJ",
       "title": "سعید والکور ترسناک طولانی",
@@ -208335,8 +208002,750 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-04T16:36:23.551Z"
+    },
+    "i46Gx9y": {
+      "video_code": "i46Gx9y",
+      "title": "تلاوت آیاتی از قرآن کریم با صدای یاسر الدوسری",
+      "sender_name": "آکادمی آمال",
+      "category_id": 8,
+      "duration": 130,
+      "visit_count": 58838,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:15.947Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کریم آدیمی",
+          "trendTitle": "کریم آدیمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "کریم",
+            "آدیمی"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.154Z"
+    },
+    "dz7s00M": {
+      "video_code": "dz7s00M",
+      "title": "جوک گویی بامزه سید کریم",
+      "sender_name": "ایران سریال",
+      "category_id": 6,
+      "duration": 1026,
+      "visit_count": 45334,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:15.947Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کریم آدیمی",
+          "trendTitle": "کریم آدیمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "کریم",
+            "آدیمی"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.154Z"
+    },
+    "qT4Dmnk": {
+      "video_code": "qT4Dmnk",
+      "title": "اتفاق خنده دار در سرقت مسلحانه از طلافروشی در رباط کریم💢 سارقان غافلگیر شدند",
+      "sender_name": "نبض تو",
+      "category_id": 6,
+      "duration": 42,
+      "visit_count": 284902,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:15.947Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کریم آدیمی",
+          "trendTitle": "کریم آدیمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "کریم",
+            "آدیمی"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.154Z"
+    },
+    "lJeLpAm": {
+      "video_code": "lJeLpAm",
+      "title": "طولانی ترین نفس در تلاوت قرآن کریم.،،، احسنت.،،،",
+      "sender_name": "آرامش",
+      "category_id": 8,
+      "duration": 69,
+      "visit_count": 95926,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:19.386Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کریم آدیمی",
+          "trendTitle": "کریم آدیمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "کریم",
+            "آدیمی"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.155Z"
+    },
+    "CUQ2Kgr": {
+      "video_code": "CUQ2Kgr",
+      "title": "آهنگ اوستا کریم از بانو عهدیه",
+      "sender_name": "⭐Negin⭐asghari⭐",
+      "category_id": 9,
+      "duration": 59,
+      "visit_count": 98951,
+      "create_date": "5 سال پیش",
+      "styled_create_date": "5 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:19.386Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کریم آدیمی",
+          "trendTitle": "کریم آدیمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "کریم",
+            "آدیمی"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.155Z"
+    },
+    "oJkEdsK": {
+      "video_code": "oJkEdsK",
+      "title": "معجزه قرآن کریم و جسد سالم فرعون",
+      "sender_name": "سعید",
+      "category_id": 8,
+      "duration": 231,
+      "visit_count": 142742,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:19.386Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کریم آدیمی",
+          "trendTitle": "کریم آدیمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "کریم",
+            "آدیمی"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.155Z"
+    },
+    "TaDdokA": {
+      "video_code": "TaDdokA",
+      "title": "اتفاق خنده دار در سرقت مسلحانه از طلا فروشی در رباط کریم .سارقان غافلگیر شدند!",
+      "sender_name": "الناز",
+      "category_id": 6,
+      "duration": 43,
+      "visit_count": 195442,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:20.348Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کریم آدیمی",
+          "trendTitle": "کریم آدیمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "کریم",
+            "آدیمی"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.156Z"
+    },
+    "olGvztl": {
+      "video_code": "olGvztl",
+      "title": "سالاد لوبیا خوشمزه و کم هزینه | آموزش آشپزی ایرانی | غذای گیاهی",
+      "sender_name": "سیم خاردار❤️",
+      "category_id": 7,
+      "duration": 148,
+      "visit_count": 45257,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:15.675Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "نوبیا",
+          "trendTitle": "نوبیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
+          "trendKeywords": [
+            "نوبیا"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.160Z"
+    },
+    "StKjCDC": {
+      "video_code": "StKjCDC",
+      "title": "انیمیشن کافه لوبیا فصل۲ قسمت اخر دوبله فارسی",
+      "sender_name": "جهان ویدیو",
+      "category_id": 21,
+      "duration": 688,
+      "visit_count": 69575,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:15.675Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "نوبیا",
+          "trendTitle": "نوبیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
+          "trendKeywords": [
+            "نوبیا"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.160Z"
+    },
+    "gtConJx": {
+      "video_code": "gtConJx",
+      "title": "انیمیشن کافه لوبیا فصل۱ قسمت۳ دوبله فارسی",
+      "sender_name": "جهان ویدیو",
+      "category_id": 21,
+      "duration": 705,
+      "visit_count": 62374,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:15.675Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "نوبیا",
+          "trendTitle": "نوبیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
+          "trendKeywords": [
+            "نوبیا"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.160Z"
+    },
+    "i06k39D": {
+      "video_code": "i06k39D",
+      "title": "انیمیشن کافه لوبیا فصل ۱ قسمت ۲ دوبله فارسی",
+      "sender_name": "جهان ویدیو",
+      "category_id": 21,
+      "duration": 705,
+      "visit_count": 66382,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:15.675Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "نوبیا",
+          "trendTitle": "نوبیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
+          "trendKeywords": [
+            "نوبیا"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.160Z"
+    },
+    "a9qxsHU": {
+      "video_code": "a9qxsHU",
+      "title": "انیمیشن کافه لوبیا فصل۲ قسمت ۱۳ دوبله فارسی",
+      "sender_name": "جهان ویدیو",
+      "category_id": 21,
+      "duration": 677,
+      "visit_count": 44247,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:15.675Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "نوبیا",
+          "trendTitle": "نوبیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
+          "trendKeywords": [
+            "نوبیا"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.160Z"
+    },
+    "TMuztJD": {
+      "video_code": "TMuztJD",
+      "title": "خوراک لوبیا به سبک محلی در طبیعت زیبا",
+      "sender_name": "فیلو فیلم تک",
+      "category_id": 22,
+      "duration": 534,
+      "visit_count": 43544,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:15.675Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "نوبیا",
+          "trendTitle": "نوبیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
+          "trendKeywords": [
+            "نوبیا"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.160Z"
+    },
+    "1XNZzmr": {
+      "video_code": "1XNZzmr",
+      "title": "فصل 2 قسمت 26 انیمیشن کافه لوبیا Butterbeans Cafe با دوبله فارسی",
+      "sender_name": "سیم خاردار❤️",
+      "category_id": 21,
+      "duration": 689,
+      "visit_count": 107808,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:15.675Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "نوبیا",
+          "trendTitle": "نوبیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
+          "trendKeywords": [
+            "نوبیا"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.160Z"
+    },
+    "6pAwTqy": {
+      "video_code": "6pAwTqy",
+      "title": "فصل 2 قسمت 31 انیمیشن کافه لوبیا Butterbeans Cafe با دوبله فارسی",
+      "sender_name": "سیم خاردار❤️",
+      "category_id": 21,
+      "duration": 689,
+      "visit_count": 117996,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:15.675Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "نوبیا",
+          "trendTitle": "نوبیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
+          "trendKeywords": [
+            "نوبیا"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.160Z"
+    },
+    "9AKTagE": {
+      "video_code": "9AKTagE",
+      "title": "فصل 2 قسمت 36 انیمیشن کافه لوبیا Butterbeans Cafe با دوبله فارسی",
+      "sender_name": "سیم خاردار❤️",
+      "category_id": 21,
+      "duration": 689,
+      "visit_count": 71644,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:16.884Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "نوبیا",
+          "trendTitle": "نوبیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
+          "trendKeywords": [
+            "نوبیا"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.160Z"
+    },
+    "R6DqkzS": {
+      "video_code": "R6DqkzS",
+      "title": "برنامه اینستا در گوشی نوکیا البته به سیمکارت نگاه کن",
+      "sender_name": "MMNNDD",
+      "category_id": 2,
+      "duration": 28,
+      "visit_count": 43542,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:16.884Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "نوبیا",
+          "trendTitle": "نوبیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
+          "trendKeywords": [
+            "نوبیا"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.160Z"
+    },
+    "be4Cl9o": {
+      "video_code": "be4Cl9o",
+      "title": "فصل 1 قسمت 10 انیمیشن کافه لوبیا Butterbeans Cafe با دوبله فارسی",
+      "sender_name": "سیم خاردار❤️",
+      "category_id": 21,
+      "duration": 704,
+      "visit_count": 46117,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:17.785Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "نوبیا",
+          "trendTitle": "نوبیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
+          "trendKeywords": [
+            "نوبیا"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.161Z"
+    },
+    "DILr33m": {
+      "video_code": "DILr33m",
+      "title": "دانلود انیمه دورامون: نوبیتا و وقایع اکتشافی در ماه زبان اصلی | دورامون 2019",
+      "sender_name": "انیمه | Anime",
+      "category_id": 21,
+      "duration": 6640,
+      "visit_count": 39550,
+      "create_date": "5 سال پیش",
+      "styled_create_date": "5 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:17.785Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "نوبیا",
+          "trendTitle": "نوبیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:10:00 -0800",
+          "trendKeywords": [
+            "نوبیا"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.161Z"
+    },
+    "gAP9odk": {
+      "video_code": "gAP9odk",
+      "title": "ملیس و مجتبی?ضربه مغزی شدم",
+      "sender_name": "زینو",
+      "category_id": 6,
+      "duration": 89,
+      "visit_count": 89038,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:27.723Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.175Z"
+    },
+    "U13IaMr": {
+      "video_code": "U13IaMr",
+      "title": "گل ضربه ایستگاهی رونالدو",
+      "sender_name": "متین",
+      "category_id": 11,
+      "duration": 71,
+      "visit_count": 43163,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:31.317Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.175Z"
+    },
+    "kUlfhfh": {
+      "video_code": "kUlfhfh",
+      "title": "فیلم سینمایی ضربه پنهان دوبله فارسی",
+      "sender_name": "مسلم حیدری",
+      "category_id": 3,
+      "duration": 133,
+      "visit_count": 92447,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:32.460Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.175Z"
+    },
+    "M2a0tdW": {
+      "video_code": "M2a0tdW",
+      "title": "فیلم سینمایی اکشن ضربه پنهان دوبله فارسی",
+      "sender_name": "Filo film فالو=فالو",
+      "category_id": 3,
+      "duration": 6171,
+      "visit_count": 40360,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:32.460Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.176Z"
+    },
+    "gLdwNQ1": {
+      "video_code": "gLdwNQ1",
+      "title": "فیلم سینمایی هفت ضربه مرگبار جکی چان",
+      "sender_name": "badboy",
+      "category_id": 3,
+      "duration": 5218,
+      "visit_count": 46322,
+      "create_date": "5 سال پیش",
+      "styled_create_date": "5 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:32.460Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.176Z"
+    },
+    "m33M5Sz": {
+      "video_code": "m33M5Sz",
+      "title": "دانلود فیلم جدید هندی دوبله فارسی 2023 ضربه فنی فیلم سینمایی هندی",
+      "sender_name": "Starmedia",
+      "category_id": 3,
+      "duration": 6896,
+      "visit_count": 138142,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:32.460Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.176Z"
+    },
+    "0w7cpZz": {
+      "video_code": "0w7cpZz",
+      "title": "فیلم پنالتی زدن حرفه ای و شگفت انگیز یک دروازه بان",
+      "sender_name": "بابایی ترین دختر دنیا",
+      "category_id": 11,
+      "duration": 7,
+      "visit_count": 120998,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T17:05:33.425Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "ضربه پنالتی",
+          "trendTitle": "ضربه پنالتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 08:30:00 -0800",
+          "trendKeywords": [
+            "ضربه",
+            "پنالتی"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T17:05:42.176Z"
     }
   },
-  "totalPagesFetched": 24494,
-  "totalVideosSeen": 397649
+  "totalPagesFetched": 24585,
+  "totalVideosSeen": 398780
 }
