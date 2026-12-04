@@ -97,13 +97,69 @@ jobs:
           ref: main
           persist-credentials: true
 
+      - name: Gate native Filo discovery before browser setup
+        id: cadence
+        env:
+          MIN_CYCLE_INTERVAL_SECONDS: "900"
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import json
+          import os
+          from pathlib import Path
+
+          state_path = Path("state/filo-native-republished.json")
+          now = datetime.datetime.now(datetime.timezone.utc)
+          due = True
+          reason = "state_missing_or_unreadable_fail_open"
+          last_started_at = None
+
+          try:
+              if state_path.is_file():
+                  state = json.loads(state_path.read_text(encoding="utf-8"))
+                  raw = state.get("lastCycleStartedAt")
+                  if raw:
+                      last_started_at = datetime.datetime.fromisoformat(
+                          str(raw).replace("Z", "+00:00")
+                      )
+                      if last_started_at.tzinfo is None:
+                          last_started_at = last_started_at.replace(tzinfo=datetime.timezone.utc)
+                      elapsed = (now - last_started_at.astimezone(datetime.timezone.utc)).total_seconds()
+                      due = elapsed >= int(os.environ["MIN_CYCLE_INTERVAL_SECONDS"])
+                      reason = "interval_elapsed" if due else "minimum_cycle_interval_not_elapsed"
+          except Exception as error:
+              due = True
+              reason = "state_parse_error_fail_open:" + type(error).__name__
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write("due=" + str(due).lower() + "\\n")
+              output.write("reason=" + reason + "\\n")
+
+          age = None if last_started_at is None else round((now - last_started_at.astimezone(datetime.timezone.utc)).total_seconds(), 1)
+          print("FILO_DISCOVERY_PREFLIGHT " + json.dumps({
+              "due": due,
+              "reason": reason,
+              "lastCycleStartedAt": None if last_started_at is None else last_started_at.isoformat(),
+              "ageSeconds": age,
+              "minimumIntervalSeconds": int(os.environ["MIN_CYCLE_INTERVAL_SECONDS"])
+          }))
+          PY
+
+      - name: Skip duplicate dispatch before browser setup
+        if: steps.cadence.outputs.due != 'true'
+        run: echo "FILO_DISCOVERY_SKIPPED reason=$REASON"
+        env:
+          REASON: ${{ steps.cadence.outputs.reason }}
+
       - uses: actions/setup-node@v7
+        if: steps.cadence.outputs.due == 'true'
         with:
           node-version: 22
           package-manager-cache: false
 
       # Reuse browser assets so each dispatched scan starts quickly.
       - name: Restore publisher tool caches
+        if: steps.cadence.outputs.due == 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -114,6 +170,7 @@ jobs:
             ${{ runner.os }}-filo-native-tools-v2-
 
       - name: Install browser and validate the Filo publisher
+        if: steps.cadence.outputs.due == 'true'
         run: |
           npm init -y >/dev/null
           npm install --no-save playwright >/dev/null
@@ -128,6 +185,7 @@ jobs:
           node scripts/test_filo_publication_cadence.cjs
           node scripts/test_filo_external_ingest_due.cjs
       - name: Record native Filo scheduler trigger diagnostics
+        if: steps.cadence.outputs.due == 'true'
         env:
           WORKFLOW_ACTOR: ${{ github.actor }}
           TRIGGERING_ACTOR: ${{ github.triggering_actor }}
@@ -144,6 +202,7 @@ jobs:
           echo "runner_utc=$(date -u +%FT%TZ)"
 
       - name: Discover Filo videos with native repost permission and publish one
+        if: steps.cadence.outputs.due == 'true'
         id: republish
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
@@ -192,10 +251,10 @@ jobs:
         run: bash scripts/persist_state_file.sh state/filo-published.json "Record Filo licensed external publication state [skip ci]"
 
       - name: Persist idempotency ledger after a submission
-        if: always()
+        if: always() && steps.cadence.outputs.due == 'true'
         run: bash scripts/persist_state_file.sh state/filo-native-republished.json "Record Filo native republish state [skip ci]"
       - name: Save execution report
-        if: always()
+        if: always() && steps.cadence.outputs.due == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: filo-native-republish-${{ github.run_id }}
