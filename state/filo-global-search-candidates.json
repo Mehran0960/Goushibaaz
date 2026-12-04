@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-04T11:45:37.521Z",
-  "trendsFetchedAt": "2026-12-04T11:44:55.688Z",
+  "updatedAt": "2026-12-04T12:06:03.384Z",
+  "trendsFetchedAt": "2026-12-04T12:05:06.785Z",
   "trends": [
     {
       "title": "ساعت بازی پرسپولیس سپاهان",
@@ -12,19 +12,8 @@
         "پرسپولیس",
         "سپاهان"
       ],
-      "traffic": 5000,
+      "traffic": 10000,
       "publishedAt": "Fri, 4 Dec 2026 02:10:00 -0800",
-      "ageHours": 1.6
-    },
-    {
-      "title": "نیروی هوایی اسرائیل",
-      "keywords": [
-        "نیروی",
-        "هوایی",
-        "اسرائیل"
-      ],
-      "traffic": 5000,
-      "publishedAt": "Fri, 4 Dec 2026 01:50:00 -0800",
       "ageHours": 1.9
     },
     {
@@ -35,18 +24,16 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 4 Dec 2026 02:30:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
-      "title": "ماموریت آقای شادی",
+      "title": "دختر",
       "keywords": [
-        "ماموریت",
-        "آقای",
-        "شادی"
+        "دختر"
       ],
-      "traffic": 1000,
-      "publishedAt": "Fri, 4 Dec 2026 02:10:00 -0800",
-      "ageHours": 1.6
+      "traffic": 500,
+      "publishedAt": "Fri, 4 Dec 2026 02:50:00 -0800",
+      "ageHours": 1.3
     },
     {
       "title": "ابرقدرت",
@@ -55,17 +42,27 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 03:10:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
-      "title": "کنسرت موسیقی",
+      "title": "کشتی مروارید دریا",
       "keywords": [
-        "کنسرت",
-        "موسیقی"
+        "کشتی",
+        "مروارید",
+        "دریا"
       ],
-      "traffic": 200,
-      "publishedAt": "Fri, 4 Dec 2026 02:00:00 -0800",
-      "ageHours": 1.7
+      "traffic": 100,
+      "publishedAt": "Fri, 4 Dec 2026 03:40:00 -0800",
+      "ageHours": 0.4
+    },
+    {
+      "title": "پلیاستیشن ۵",
+      "keywords": [
+        "پلیاستیشن"
+      ],
+      "traffic": 100,
+      "publishedAt": "Fri, 4 Dec 2026 03:30:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "تعطیلی مدارس فارس",
@@ -76,7 +73,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 03:10:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "یوزپلنگ آسیایی",
@@ -86,16 +83,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 02:40:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "تورم",
-      "keywords": [
-        "تورم"
-      ],
-      "traffic": 100,
-      "publishedAt": "Fri, 4 Dec 2026 02:00:00 -0800",
-      "ageHours": 1.7
+      "ageHours": 1.4
     }
   ],
   "queries": {
@@ -5457,12 +5445,12 @@
     "گوشی آنر پاور ۳ احتمالا باتری ۱۴ هزار میلی آمپرساعتی دارد دیجی کالا مگ": {
       "query": "گوشی آنر پاور ۳ احتمالاً باتری ۱۴ هزار میلی‌آمپرساعتی دارد • دیجی‌کالا مگ",
       "normalized": "گوشی آنر پاور ۳ احتمالا باتری ۱۴ هزار میلی آمپرساعتی دارد دیجی کالا مگ",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T13:14:04.527Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T12:06:03.224Z",
       "lastError": null,
       "trendTitle": "آنر x90 پرو مکس",
       "trendTraffic": 200,
@@ -5474,17 +5462,19 @@
         "مکس"
       ],
       "lastTrendSeenAt": "2026-12-02T13:14:04.527Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:06:03.224Z"
     },
     "رونمایی رسمی از دستیار خارجی مهدی تارتار کوکو پرسپولیسی شد": {
       "query": "رونمایی رسمی از دستیار خارجی مهدی تارتار؛ «کوکو» پرسپولیسی شد",
       "normalized": "رونمایی رسمی از دستیار خارجی مهدی تارتار کوکو پرسپولیسی شد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T13:14:04.527Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T12:06:03.224Z",
       "lastError": null,
       "trendTitle": "مربی",
       "trendTraffic": 200,
@@ -5493,17 +5483,19 @@
         "مربی"
       ],
       "lastTrendSeenAt": "2026-12-02T13:14:04.527Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:06:03.224Z"
     },
     "جدایی ژوزه موریرا از چادرملو مربی پرتغالی به پرسپولیس می رود": {
       "query": "جدایی ژوزه موریرا از چادرملو؛ مربی پرتغالی به پرسپولیس می‌رود",
       "normalized": "جدایی ژوزه موریرا از چادرملو مربی پرتغالی به پرسپولیس می رود",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T13:14:04.527Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T12:06:03.224Z",
       "lastError": null,
       "trendTitle": "مربی",
       "trendTraffic": 200,
@@ -5512,7 +5504,9 @@
         "مربی"
       ],
       "lastTrendSeenAt": "2026-12-02T13:14:04.527Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:06:03.224Z"
     },
     "کمیته امداد امام خمینی ره": {
       "query": "کمیته امداد امام خمینی(ره)",
@@ -12704,7 +12698,7 @@
         "شادی"
       ],
       "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T10:45:34.724Z",
       "refreshOnly": false,
@@ -12729,7 +12723,7 @@
         "شادی"
       ],
       "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T10:45:34.724Z",
       "refreshOnly": false,
@@ -12754,7 +12748,7 @@
         "شادی"
       ],
       "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T10:45:34.724Z",
       "refreshOnly": false,
@@ -15427,7 +15421,7 @@
         "اسرائیل"
       ],
       "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "http_500"
     },
     "حزب لیکود با حمایت از نتانیاهو خواستار اقدام فوری علیه جمهوری اسلامی با همکاری آمریکا شد": {
@@ -15534,7 +15528,7 @@
         "اکو"
       ],
       "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:45:34.724Z"
     },
@@ -16712,7 +16706,7 @@
         "اسرائیل"
       ],
       "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T11:45:37.323Z",
       "refreshOnly": false,
@@ -16805,7 +16799,7 @@
         "موسیقی"
       ],
       "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T11:45:37.325Z",
       "refreshOnly": false,
@@ -16829,7 +16823,7 @@
         "موسیقی"
       ],
       "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T11:45:37.325Z",
       "refreshOnly": false,
@@ -16853,7 +16847,7 @@
         "موسیقی"
       ],
       "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T11:45:37.325Z",
       "refreshOnly": false,
@@ -16876,7 +16870,7 @@
         "تورم"
       ],
       "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T11:45:37.327Z",
       "refreshOnly": false,
@@ -16993,15 +16987,15 @@
     "ساعت بازی پرسپولیس سپاهان": {
       "query": "ساعت بازی پرسپولیس سپاهان",
       "normalized": "ساعت بازی پرسپولیس سپاهان",
-      "nextPage": 14,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 13,
-      "videosSeen": 212,
+      "pagesFetched": 18,
+      "videosSeen": 302,
       "createdAt": "2026-12-04T10:44:53.551Z",
-      "lastAttemptAt": "2026-12-04T10:45:34.732Z",
+      "lastAttemptAt": "2026-12-04T12:06:03.211Z",
       "lastError": null,
       "trendTitle": "ساعت بازی پرسپولیس سپاهان",
-      "trendTraffic": 5000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Fri, 4 Dec 2026 02:10:00 -0800",
       "trendKeywords": [
         "ساعت",
@@ -17009,10 +17003,12 @@
         "پرسپولیس",
         "سپاهان"
       ],
-      "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T10:45:34.732Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-04T12:06:03.211Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T12:06:03.211Z"
     },
     "تارتار به دنبال تغییر چهره پرسپولیس در ال کلاسیکو معمای آقای گل": {
       "query": "تارتار به دنبال تغییر چهره پرسپولیس در ال‌کلاسیکو؛ معمای آقای گل",
@@ -17081,7 +17077,7 @@
         "اسرائیل"
       ],
       "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T10:45:34.732Z"
     },
@@ -17122,8 +17118,8 @@
         "سران",
         "اکو"
       ],
-      "lastTrendSeenAt": "2026-12-04T11:04:57.170Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:05:41.095Z"
     },
@@ -17207,7 +17203,7 @@
         "تورم"
       ],
       "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:05:41.095Z"
     },
@@ -17228,7 +17224,7 @@
         "تورم"
       ],
       "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:05:41.095Z"
     },
@@ -17249,7 +17245,7 @@
         "سران",
         "اکو"
       ],
-      "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:05:41.102Z"
@@ -17271,7 +17267,7 @@
         "یوزپلنگ",
         "آسیایی"
       ],
-      "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:05:41.109Z"
@@ -17293,7 +17289,7 @@
         "یوزپلنگ",
         "آسیایی"
       ],
-      "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:05:41.109Z"
@@ -17315,7 +17311,7 @@
         "یوزپلنگ",
         "آسیایی"
       ],
-      "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:25:30.221Z"
@@ -17359,7 +17355,7 @@
         "سران",
         "اکو"
       ],
-      "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:25:30.221Z"
@@ -17398,7 +17394,7 @@
       "lastAttemptAt": "2026-12-04T11:45:37.327Z",
       "lastError": null,
       "trendTitle": "ساعت بازی پرسپولیس سپاهان",
-      "trendTraffic": 5000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Fri, 4 Dec 2026 02:10:00 -0800",
       "trendKeywords": [
         "ساعت",
@@ -17406,7 +17402,7 @@
         "پرسپولیس",
         "سپاهان"
       ],
-      "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:45:37.327Z"
@@ -17431,7 +17427,7 @@
         "سپاهان"
       ],
       "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:45:37.327Z"
     },
@@ -17451,7 +17447,7 @@
       "trendKeywords": [
         "ابرقدرت"
       ],
-      "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:45:37.329Z"
@@ -17472,7 +17468,7 @@
       "trendKeywords": [
         "ابرقدرت"
       ],
-      "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:45:37.329Z"
@@ -17493,7 +17489,7 @@
       "trendKeywords": [
         "ابرقدرت"
       ],
-      "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:45:37.330Z"
@@ -17516,7 +17512,7 @@
         "مدارس",
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:45:37.333Z"
@@ -17524,12 +17520,12 @@
     "فعالیت حضوری مدارس فارس از شنبه ۱۴ آذر": {
       "query": "فعالیت حضوری مدارس فارس از شنبه ۱۴ آذر",
       "normalized": "فعالیت حضوری مدارس فارس از شنبه ۱۴ آذر",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T11:44:56.152Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T12:06:03.211Z",
       "lastError": null,
       "trendTitle": "تعطیلی مدارس فارس",
       "trendTraffic": 100,
@@ -17539,18 +17535,20 @@
         "مدارس",
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:06:03.211Z"
     },
     "مدارس فارس در روزهای دهم و یازدهم آذر ۱۴۰۵ مجازی شد": {
       "query": "مدارس فارس در روزهای دهم و یازدهم آذر ۱۴۰۵ مجازی شد",
       "normalized": "مدارس فارس در روزهای دهم و یازدهم آذر ۱۴۰۵ مجازی شد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T11:44:56.152Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T12:06:03.211Z",
       "lastError": null,
       "trendTitle": "تعطیلی مدارس فارس",
       "trendTraffic": 100,
@@ -17560,8 +17558,187 @@
         "مدارس",
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-04T11:44:56.152Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:06:03.211Z"
+    },
+    "ترکیب پرسپولیس مقابل سپاهان احتیاط شرط عقل است": {
+      "query": "ترکیب پرسپولیس مقابل سپاهان؛ احتیاط، شرط عقل است!",
+      "normalized": "ترکیب پرسپولیس مقابل سپاهان احتیاط شرط عقل است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T12:05:07.103Z",
+      "lastAttemptAt": "2026-12-04T12:06:03.211Z",
+      "lastError": null,
+      "trendTitle": "ساعت بازی پرسپولیس سپاهان",
+      "trendTraffic": 10000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 02:10:00 -0800",
+      "trendKeywords": [
+        "ساعت",
+        "بازی",
+        "پرسپولیس",
+        "سپاهان"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:06:03.211Z"
+    },
+    "دختر": {
+      "query": "دختر",
+      "normalized": "دختر",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 231,
+      "createdAt": "2026-12-04T12:05:07.103Z",
+      "lastAttemptAt": "2026-12-04T12:06:03.216Z",
+      "lastError": null,
+      "trendTitle": "دختر",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 4 Dec 2026 02:50:00 -0800",
+      "trendKeywords": [
+        "دختر"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:06:03.216Z"
+    },
+    "کشتی مروارید دریا": {
+      "query": "کشتی مروارید دریا",
+      "normalized": "کشتی مروارید دریا",
+      "nextPage": 8,
+      "complete": true,
+      "pagesFetched": 7,
+      "videosSeen": 104,
+      "createdAt": "2026-12-04T12:05:07.103Z",
+      "lastAttemptAt": "2026-12-04T12:06:03.218Z",
+      "lastError": null,
+      "trendTitle": "کشتی مروارید دریا",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:40:00 -0800",
+      "trendKeywords": [
+        "کشتی",
+        "مروارید",
+        "دریا"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:06:03.218Z"
+    },
+    "تداوم عملیات ۳۴ ساعته جست وجو و نجات کشتی مروارید در دریای خزر با مشارکت ۱۶ تیم امدادی": {
+      "query": "تداوم عملیات ۳۴ ساعته جست‌وجو و نجات کشتی مروارید در دریای خزر با مشارکت ۱۶ تیم امدادی",
+      "normalized": "تداوم عملیات ۳۴ ساعته جست وجو و نجات کشتی مروارید در دریای خزر با مشارکت ۱۶ تیم امدادی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T12:05:07.103Z",
+      "lastAttemptAt": "2026-12-04T12:06:03.218Z",
+      "lastError": null,
+      "trendTitle": "کشتی مروارید دریا",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:40:00 -0800",
+      "trendKeywords": [
+        "کشتی",
+        "مروارید",
+        "دریا"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:06:03.218Z"
+    },
+    "ادامه عملیات جستجو برای خدمه کشتی غرق شده در بندر انزلی": {
+      "query": "ادامه عملیات جستجو برای خدمه کشتی غرق شده در بندر انزلی",
+      "normalized": "ادامه عملیات جستجو برای خدمه کشتی غرق شده در بندر انزلی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T12:05:07.103Z",
+      "lastAttemptAt": "2026-12-04T12:06:03.218Z",
+      "lastError": null,
+      "trendTitle": "کشتی مروارید دریا",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:40:00 -0800",
+      "trendKeywords": [
+        "کشتی",
+        "مروارید",
+        "دریا"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:06:03.218Z"
+    },
+    "پلیاستیشن ۵": {
+      "query": "پلیاستیشن ۵",
+      "normalized": "پلیاستیشن ۵",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 286,
+      "createdAt": "2026-12-04T12:05:07.103Z",
+      "lastAttemptAt": "2026-12-04T12:06:03.224Z",
+      "lastError": null,
+      "trendTitle": "پلیاستیشن ۵",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:30:00 -0800",
+      "trendKeywords": [
+        "پلیاستیشن"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:06:03.224Z"
+    },
+    "پلیاستیشن": {
+      "query": "پلیاستیشن",
+      "normalized": "پلیاستیشن",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 13,
+      "createdAt": "2026-12-04T12:05:07.103Z",
+      "lastAttemptAt": "2026-12-04T12:06:03.224Z",
+      "lastError": null,
+      "trendTitle": "پلیاستیشن ۵",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:30:00 -0800",
+      "trendKeywords": [
+        "پلیاستیشن"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:06:03.224Z"
+    },
+    "پیش فروش مدل های ارزان تر ps5 شروع شد": {
+      "query": "پیش‌فروش مدل‌های ارزان‌تر PS5 شروع شد",
+      "normalized": "پیش فروش مدل های ارزان تر ps5 شروع شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T12:05:07.103Z",
+      "lastAttemptAt": "2026-12-04T12:06:03.224Z",
+      "lastError": null,
+      "trendTitle": "پلیاستیشن ۵",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:30:00 -0800",
+      "trendKeywords": [
+        "پلیاستیشن"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:06:03.224Z"
     }
   },
   "items": {
@@ -205969,6 +206146,6 @@
       "lastTrendMatchedAt": "2026-12-04T11:05:41.103Z"
     }
   },
-  "totalPagesFetched": 23846,
-  "totalVideosSeen": 390632
+  "totalPagesFetched": 23911,
+  "totalVideosSeen": 391356
 }
