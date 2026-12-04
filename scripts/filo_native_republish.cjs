@@ -2177,6 +2177,36 @@ function isCandidateLevelFiloRejection(result) {
     (Array.isArray(diagnostics.uiErrors) && diagnostics.uiErrors.length > 0);
 }
 
+function buildFiloRejectionAuditRecord({
+  sourceCode,
+  sourceTitle,
+  score,
+  attemptResult,
+  attemptedAt = new Date().toISOString()
+} = {}) {
+  const publishPayload = attemptResult && attemptResult.publishPayload &&
+    typeof attemptResult.publishPayload === 'object'
+    ? attemptResult.publishPayload : {};
+  const attemptedTitle = String(publishPayload.title || '').trim();
+  const diagnostics = attemptResult && attemptResult.responseDiagnostics &&
+    typeof attemptResult.responseDiagnostics === 'object'
+    ? attemptResult.responseDiagnostics : null;
+  const numericScore = Number(score);
+  const numericStatus = Number(attemptResult && attemptResult.httpStatus);
+
+  return {
+    sourceCode: String(sourceCode || '').trim(),
+    sourceTitle: String(sourceTitle || '').trim().slice(0, 180) || null,
+    attemptedTitle: attemptedTitle.slice(0, 180) || null,
+    attemptedTitleLength: attemptedTitle.length,
+    score: Number.isFinite(numericScore) ? numericScore : null,
+    reason: String(attemptResult && attemptResult.reason || 'filo_publish_not_accepted').slice(0, 500),
+    httpStatus: Number.isFinite(numericStatus) ? numericStatus : null,
+    responseDiagnostics: diagnostics,
+    attemptedAt: String(attemptedAt || new Date().toISOString())
+  };
+}
+
 function imageDimensionsFromDataUrl(value) {
  const match=/^data:image\/(png|jpe?g);base64,([A-Za-z0-9+/=\s]+)$/i.exec(String(value||''));
  if(!match)return null;
@@ -4325,14 +4355,16 @@ async function main() {
         const validationMessage = (attemptResult.responseDiagnostics &&
           Array.isArray(attemptResult.responseDiagnostics.uiErrors)
           ? attemptResult.responseDiagnostics.uiErrors : []).find(isMetadataValidationRejectionReason);
-        const rejection={
+        const rejection=buildFiloRejectionAuditRecord({
           sourceCode:candidate.video_code,
+          sourceTitle:candidate.detail && candidate.detail.video && candidate.detail.video.title || candidate.title,
           score:candidate.editorialScore,
-          reason:validationMessage || attemptResult.reason||'filo_publish_not_accepted',
-          httpStatus:attemptResult.httpStatus,
-          responseDiagnostics:attemptResult.responseDiagnostics||null,
+          attemptResult:{
+            ...attemptResult,
+            reason:validationMessage || attemptResult.reason || 'filo_publish_not_accepted'
+          },
           attemptedAt:new Date().toISOString()
-        };
+        });
         filoRejections.push(rejection);
         cacheCandidateRejection(state,candidate.video_code,candidate.detail.video,rejection.reason,Date.parse(report.createdAt));
         check.publishAttempt='rejected_by_filo_candidate_level';
@@ -4351,12 +4383,8 @@ async function main() {
     report.discovery.filoRejections = filoRejections;
     for(const rejected of filoRejections){
       state.posts.push({
-        sourceCode:rejected.sourceCode,
-        status:'rejected_by_filo',
-        reason:rejected.reason,
-        httpStatus:rejected.httpStatus,
-        responseDiagnostics:rejected.responseDiagnostics,
-        attemptedAt:rejected.attemptedAt
+        ...rejected,
+        status:'rejected_by_filo'
       });
     }
     state.posts=state.posts.slice(-1200);
@@ -4438,14 +4466,15 @@ async function main() {
       fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n', 'utf8');
     } else if (result.status === 'rejected_by_filo') {
       state.posts.push({
-        sourceCode: selected.video_code,
-        sourceTitle: report.selected.title,
-        status: 'rejected_by_filo',
-        categoryId: selected.detail.video.category_id || selected.category_id || null,
-        reason: result.reason || '',
-        httpStatus: result.httpStatus || null,
-        responseDiagnostics: result.responseDiagnostics || null,
-        attemptedAt: new Date().toISOString()
+        ...buildFiloRejectionAuditRecord({
+          sourceCode:selected.video_code,
+          sourceTitle:report.selected && report.selected.title || selected.detail.video.title,
+          score:selected.editorialScore,
+          attemptResult:result,
+          attemptedAt:new Date().toISOString()
+        }),
+        status:'rejected_by_filo',
+        categoryId:selected.detail.video.category_id || selected.category_id || null
       });
       state.posts = state.posts.slice(-1200);
       state.updatedAt = new Date().toISOString();
@@ -4577,5 +4606,6 @@ module.exports = {
   hookTitleScore,
   descriptionBasedTitleCandidate,
   topicDuplicateMatch,
-  isCandidateLevelFiloRejection
+  isCandidateLevelFiloRejection,
+  buildFiloRejectionAuditRecord
 };
