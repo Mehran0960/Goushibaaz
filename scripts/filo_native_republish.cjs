@@ -1552,7 +1552,7 @@ function fitFiloTitleLength(value) {
   // and with unsupported symbols. Normalize to a conservative, readable character set
   // before applying the 20–80 character publication bounds.
   let title = String(value || '').normalize('NFKC')
-    .replace(/[\u0000-\u001F\u007F-\u009F\u200B-\u200F\u2060\uFEFF]/gu, ' ')
+    .replace(/[\u0000-\u001F\u007F-\u009F\u200B\u200D-\u200F\u2060\uFEFF]/gu, ' ')
     .replace(/[^\p{L}\p{N}\p{M}\s،؛:,.!?؟()«»'’\-–—_]/gu, ' ')
     .replace(/\s+/g, ' ').trim();
   if (title.length > FILO_TITLE_MAX_CHARS) {
