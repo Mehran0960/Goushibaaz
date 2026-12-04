@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-04T05:14:48.040Z",
-  "trendsFetchedAt": "2026-12-04T05:14:00.432Z",
+  "updatedAt": "2026-12-04T05:34:56.467Z",
+  "trendsFetchedAt": "2026-12-04T05:34:07.931Z",
   "trends": [
     {
       "title": "لامین یامال",
@@ -12,25 +12,25 @@
       ],
       "traffic": 20000,
       "publishedAt": "Thu, 3 Dec 2026 19:50:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.7
     },
     {
-      "title": "شهید",
+      "title": "فوتبال",
       "keywords": [
-        "شهید"
+        "فوتبال"
       ],
-      "traffic": 1000,
-      "publishedAt": "Thu, 3 Dec 2026 19:30:00 -0800",
-      "ageHours": 1.7
+      "traffic": 5000,
+      "publishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+      "ageHours": 1.9
     },
     {
       "title": "بنزین",
       "keywords": [
         "بنزین"
       ],
-      "traffic": 500,
+      "traffic": 1000,
       "publishedAt": "Thu, 3 Dec 2026 20:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     },
     {
       "title": "کنگره ایالات متحده آمریکا",
@@ -42,7 +42,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 3 Dec 2026 20:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "مجلس",
@@ -51,7 +51,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 3 Dec 2026 20:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     },
     {
       "title": "والیبال",
@@ -60,16 +60,16 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 3 Dec 2026 20:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
-      "title": "hava durumu",
+      "title": "اسکات بسنت",
       "keywords": [
-        "hava",
-        "durumu"
+        "اسکات",
+        "بسنت"
       ],
       "traffic": 100,
-      "publishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+      "publishedAt": "Thu, 3 Dec 2026 20:00:00 -0800",
       "ageHours": 1.6
     },
     {
@@ -79,7 +79,17 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
+    },
+    {
+      "title": "hava durumu",
+      "keywords": [
+        "hava",
+        "durumu"
+      ],
+      "traffic": 100,
+      "publishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+      "ageHours": 1.9
     }
   ],
   "queries": {
@@ -552,7 +562,7 @@
         "hava",
         "durumu"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T05:14:47.764Z",
@@ -3632,12 +3642,12 @@
     "تقویم روز و اوقات شرعی گیلان ۱۱ آذر ۱۴۰۵": {
       "query": "تقویم روز و اوقات شرعی گیلان، ۱۱ آذر ۱۴۰۵",
       "normalized": "تقویم روز و اوقات شرعی گیلان ۱۱ آذر ۱۴۰۵",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T03:14:14.912Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T05:34:56.307Z",
       "lastError": null,
       "trendTitle": "اوقات شرعی قم",
       "trendTraffic": 100,
@@ -3648,7 +3658,9 @@
         "قم"
       ],
       "lastTrendSeenAt": "2026-12-02T03:14:14.912Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T05:34:56.307Z"
     },
     "هوای مشهد": {
       "query": "هوای مشهد",
@@ -4132,12 +4144,12 @@
     "همسر": {
       "query": "همسر",
       "normalized": "همسر",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 266,
       "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T05:34:56.312Z",
       "lastError": null,
       "trendTitle": "همسر",
       "trendTraffic": 100,
@@ -4146,17 +4158,19 @@
         "همسر"
       ],
       "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T05:34:56.312Z"
     },
     "قاضی شهریاری نمی توان بدون مطالعه جرم شناختی و روان شناختی فقط نسخه تشدید مجازات پیچید": {
       "query": "قاضی شهریاری: نمی‌توان بدون مطالعه جرم‌شناختی و روان‌شناختی فقط نسخه تشدید مجازات پیچید",
       "normalized": "قاضی شهریاری نمی توان بدون مطالعه جرم شناختی و روان شناختی فقط نسخه تشدید مجازات پیچید",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T05:34:56.312Z",
       "lastError": null,
       "trendTitle": "همسر",
       "trendTraffic": 100,
@@ -4165,17 +4179,19 @@
         "همسر"
       ],
       "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T05:34:56.312Z"
     },
     "انتقاد قاضی شهریاری از طرح تشدید مجازات پدر و جدپدری دردی را دوا نمی کند": {
       "query": "انتقاد قاضی شهریاری از طرح تشدید مجازات پدر و جدپدری؛ دردی را دوا نمی‌کند",
       "normalized": "انتقاد قاضی شهریاری از طرح تشدید مجازات پدر و جدپدری دردی را دوا نمی کند",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T05:34:56.312Z",
       "lastError": null,
       "trendTitle": "همسر",
       "trendTraffic": 100,
@@ -4184,7 +4200,9 @@
         "همسر"
       ],
       "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T05:34:56.312Z"
     },
     "الهام علیاف": {
       "query": "الهام علیاف",
@@ -4494,12 +4512,12 @@
     "رییس مرکز تحقیقات راه مسکن و شهرسازی منصوب شد": {
       "query": "رییس مرکز تحقیقات راه، مسکن و شهرسازی منصوب شد",
       "normalized": "رییس مرکز تحقیقات راه مسکن و شهرسازی منصوب شد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T06:09:00.424Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T05:34:56.312Z",
       "lastError": null,
       "trendTitle": "شهرسازی",
       "trendTraffic": 100,
@@ -4508,17 +4526,19 @@
         "شهرسازی"
       ],
       "lastTrendSeenAt": "2026-12-02T06:09:00.424Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T05:34:56.312Z"
     },
     "توسعه صنعتی سازی ساختمان نیازمند استفاده از ظرفیت شرکت های دانش بنیان است": {
       "query": "توسعه صنعتی‌سازی ساختمان نیازمند استفاده از ظرفیت شرکت‌های دانش‌بنیان است",
       "normalized": "توسعه صنعتی سازی ساختمان نیازمند استفاده از ظرفیت شرکت های دانش بنیان است",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T06:09:00.424Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T05:34:56.312Z",
       "lastError": null,
       "trendTitle": "شهرسازی",
       "trendTraffic": 100,
@@ -4527,7 +4547,9 @@
         "شهرسازی"
       ],
       "lastTrendSeenAt": "2026-12-02T06:09:00.424Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T05:34:56.312Z"
     },
     "کسری بودجه": {
       "query": "کسری بودجه",
@@ -9625,10 +9647,10 @@
       "normalized": "لامین یامال",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 26,
-      "videosSeen": 416,
+      "pagesFetched": 31,
+      "videosSeen": 509,
       "createdAt": "2026-12-03T00:29:04.847Z",
-      "lastAttemptAt": "2026-12-04T04:14:51.629Z",
+      "lastAttemptAt": "2026-12-04T05:34:56.298Z",
       "lastError": null,
       "trendTitle": "لامین یامال",
       "trendTraffic": 20000,
@@ -9637,12 +9659,12 @@
         "لامین",
         "یامال"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T04:14:51.629Z",
+      "completedAt": "2026-12-04T05:34:56.298Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T04:14:51.629Z"
+      "lastRefreshAt": "2026-12-04T05:34:56.298Z"
     },
     "اولین جزئیات از مصدومیت لامین یامال مقابل اتلتیکومادرید بروز می شود": {
       "query": "اولین جزئیات از مصدومیت لامین یامال مقابل اتلتیکومادرید +بروز می‌شود",
@@ -10864,7 +10886,7 @@
       "trendKeywords": [
         "مجلس"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T04:54:57.027Z"
@@ -13669,7 +13691,7 @@
         "شهید"
       ],
       "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T05:14:47.764Z",
       "refreshOnly": false,
@@ -15844,7 +15866,7 @@
         "شهید"
       ],
       "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T05:14:47.767Z",
       "refreshOnly": false,
@@ -15867,7 +15889,7 @@
         "شهید"
       ],
       "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T05:14:47.767Z",
       "refreshOnly": false,
@@ -15890,7 +15912,7 @@
         "لامین",
         "یامال"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T04:34:52.285Z"
@@ -15912,7 +15934,7 @@
         "لامین",
         "یامال"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T04:34:52.285Z"
@@ -15928,12 +15950,12 @@
       "lastAttemptAt": "2026-12-04T04:34:52.289Z",
       "lastError": null,
       "trendTitle": "بنزین",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 3 Dec 2026 20:10:00 -0800",
       "trendKeywords": [
         "بنزین"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T04:34:52.289Z"
@@ -15955,7 +15977,7 @@
         "بنزین"
       ],
       "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T04:34:52.289Z"
     },
@@ -15970,12 +15992,12 @@
       "lastAttemptAt": "2026-12-04T04:34:52.289Z",
       "lastError": null,
       "trendTitle": "بنزین",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 3 Dec 2026 20:10:00 -0800",
       "trendKeywords": [
         "بنزین"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T04:34:52.289Z"
@@ -16040,7 +16062,7 @@
       "trendKeywords": [
         "مجلس"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T04:54:57.027Z"
@@ -16061,7 +16083,7 @@
       "trendKeywords": [
         "مجلس"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T04:54:57.027Z"
@@ -16109,7 +16131,7 @@
         "متحده",
         "آمریکا"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T05:14:47.771Z"
@@ -16130,7 +16152,7 @@
       "trendKeywords": [
         "والیبال"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T05:14:47.781Z"
@@ -16151,7 +16173,7 @@
       "trendKeywords": [
         "والیبال"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T05:14:47.781Z"
@@ -16172,7 +16194,7 @@
       "trendKeywords": [
         "والیبال"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T05:14:47.781Z"
@@ -16194,7 +16216,7 @@
         "hava",
         "durumu"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T05:14:47.781Z"
@@ -16216,7 +16238,7 @@
         "hava",
         "durumu"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T05:14:47.781Z"
@@ -16237,10 +16259,160 @@
       "trendKeywords": [
         "ایرنا"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T05:14:47.790Z"
+    },
+    "فوتبال": {
+      "query": "فوتبال",
+      "normalized": "فوتبال",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 277,
+      "createdAt": "2026-12-04T05:34:08.274Z",
+      "lastAttemptAt": "2026-12-04T05:34:56.302Z",
+      "lastError": null,
+      "trendTitle": "فوتبال",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+      "trendKeywords": [
+        "فوتبال"
+      ],
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T05:34:56.302Z"
+    },
+    "تیم منتخب 50 تقابل پرسپولیس سپاهان پرافتخارترین های تاریخ لیگ برتر": {
+      "query": "تیم منتخب 50 تقابل پرسپولیس - سپاهان؛ پرافتخارترین‌های تاریخ لیگ برتر",
+      "normalized": "تیم منتخب 50 تقابل پرسپولیس سپاهان پرافتخارترین های تاریخ لیگ برتر",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T05:34:08.274Z",
+      "lastAttemptAt": "2026-12-04T05:34:56.302Z",
+      "lastError": null,
+      "trendTitle": "فوتبال",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+      "trendKeywords": [
+        "فوتبال"
+      ],
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T05:34:56.302Z"
+    },
+    "الکلاسیکوی ایران ۳ طلسم عجیب و یک بحران احتمالی": {
+      "query": "الکلاسیکوی ایران؛ ۳ طلسم عجیب و یک بحران احتمالی!",
+      "normalized": "الکلاسیکوی ایران ۳ طلسم عجیب و یک بحران احتمالی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T05:34:08.274Z",
+      "lastAttemptAt": "2026-12-04T05:34:56.302Z",
+      "lastError": null,
+      "trendTitle": "فوتبال",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+      "trendKeywords": [
+        "فوتبال"
+      ],
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T05:34:56.302Z"
+    },
+    "قائم پناه نقشه شوم آمریکا برای ایجاد بحران ناشی از کمبود بنزین نقش برآب شد": {
+      "query": "قائم پناه: نقشه شوم آمریکا برای ایجاد بحران ناشی از کمبود بنزین نقش برآب شد",
+      "normalized": "قائم پناه نقشه شوم آمریکا برای ایجاد بحران ناشی از کمبود بنزین نقش برآب شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T05:34:08.274Z",
+      "lastAttemptAt": "2026-12-04T05:34:56.302Z",
+      "lastError": null,
+      "trendTitle": "بنزین",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Thu, 3 Dec 2026 20:10:00 -0800",
+      "trendKeywords": [
+        "بنزین"
+      ],
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T05:34:56.302Z"
+    },
+    "اسکات بسنت": {
+      "query": "اسکات بسنت",
+      "normalized": "اسکات بسنت",
+      "nextPage": 16,
+      "complete": true,
+      "pagesFetched": 15,
+      "videosSeen": 256,
+      "createdAt": "2026-12-04T05:34:08.274Z",
+      "lastAttemptAt": "2026-12-04T05:34:56.307Z",
+      "lastError": null,
+      "trendTitle": "اسکات بسنت",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 3 Dec 2026 20:00:00 -0800",
+      "trendKeywords": [
+        "اسکات",
+        "بسنت"
+      ],
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T05:34:56.307Z"
+    },
+    "گزارش آمریکا از یکصدمین روز طرد اقتصادی ایران تجارت نفت متوقف ارزش ریال در پایین ترین سطح": {
+      "query": "گزارش آمریکا از یکصدمین روز «طرد اقتصادی ایران»: تجارت نفت متوقف، ارزش ریال در پایین‌ترین سطح",
+      "normalized": "گزارش آمریکا از یکصدمین روز طرد اقتصادی ایران تجارت نفت متوقف ارزش ریال در پایین ترین سطح",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T05:34:08.274Z",
+      "lastAttemptAt": "2026-12-04T05:34:56.307Z",
+      "lastError": null,
+      "trendTitle": "اسکات بسنت",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 3 Dec 2026 20:00:00 -0800",
+      "trendKeywords": [
+        "اسکات",
+        "بسنت"
+      ],
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T05:34:56.307Z"
+    },
+    "واکنش بسنت به اظهارات بقایی در مورد مقایسه عملکرد آمریکا با حکومت نازی": {
+      "query": "واکنش بسنت به اظهارات بقایی در مورد مقایسه عملکرد آمریکا با حکومت نازی",
+      "normalized": "واکنش بسنت به اظهارات بقایی در مورد مقایسه عملکرد آمریکا با حکومت نازی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T05:34:08.274Z",
+      "lastAttemptAt": "2026-12-04T05:34:56.307Z",
+      "lastError": null,
+      "trendTitle": "اسکات بسنت",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 3 Dec 2026 20:00:00 -0800",
+      "trendKeywords": [
+        "اسکات",
+        "بسنت"
+      ],
+      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T05:34:56.307Z"
     }
   },
   "items": {
@@ -16822,33 +16994,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-28T00:55:29.666Z",
       "lastMetricsFetchedAt": "2026-11-28T00:55:16.835Z"
-    },
-    "qOgB2kw": {
-      "video_code": "qOgB2kw",
-      "title": "انیمیشن پهلوانان ۱۴۰۱-قسمت ۵",
-      "sender_name": "فرا مووی",
-      "category_id": 21,
-      "duration": 1795,
-      "visit_count": 37093,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "زمان اعلام نتایج نهایی کنکور ۱۴۰۵ مشخص شد",
-          "trendTitle": "کنکور",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 2 Nov 2026 12:10:00 -0800",
-          "trendKeywords": [
-            "کنکور"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T20:28:38.667Z"
     },
     "OOv6N9G": {
       "video_code": "OOv6N9G",
@@ -52323,10 +52468,20 @@
             "وحیدی"
           ],
           "page": 7
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
-      "lastMetricsFetchedAt": "2026-12-04T04:14:42.352Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.311Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:54.512Z"
     },
     "URGHyBj": {
       "video_code": "URGHyBj",
@@ -69513,7 +69668,7 @@
       "sender_name": "خدیجه",
       "category_id": 11,
       "duration": 879,
-      "visit_count": 20303,
+      "visit_count": 20333,
       "create_date": "1 سال پیش",
       "styled_create_date": "1 سال پیش",
       "active": 1,
@@ -69554,10 +69709,20 @@
             "ای"
           ],
           "page": 25
+        },
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T11:45:28.874Z",
-      "lastMetricsFetchedAt": "2026-11-18T11:45:08.709Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.300Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:37.274Z"
     },
     "0QB9VTO": {
       "video_code": "0QB9VTO",
@@ -70267,7 +70432,7 @@
       "sender_name": "فیلو کلوپ",
       "category_id": 6,
       "duration": 59,
-      "visit_count": 40030,
+      "visit_count": 40031,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -70306,10 +70471,20 @@
             "ماتا"
           ],
           "page": 2
+        },
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-19T18:47:09.710Z",
-      "lastMetricsFetchedAt": "2026-11-19T18:45:59.191Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.302Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:42.608Z"
     },
     "DZzia1j": {
       "video_code": "DZzia1j",
@@ -71315,33 +71490,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-03T16:10:32.618Z"
-    },
-    "bRacEb2": {
-      "video_code": "bRacEb2",
-      "title": "دوربین مخفی خارجی تاثیر گذار",
-      "sender_name": "Moklip",
-      "category_id": 2,
-      "duration": 255,
-      "visit_count": 37144,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "تایر",
-          "trendTitle": "تایر",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 3 Nov 2026 07:40:00 -0800",
-          "trendKeywords": [
-            "تایر"
-          ],
-          "page": 16
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T16:10:32.619Z"
     },
     "yPHHED6": {
       "video_code": "yPHHED6",
@@ -91017,10 +91165,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 47,
-      "visit_count": 349522,
+      "visit_count": 349529,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T20:29:22.840Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:47.146Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -91078,9 +91226,19 @@
             "قیطاسی"
           ],
           "page": 18
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T20:29:39.304Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.309Z"
     },
     "BfR7mk0": {
       "video_code": "BfR7mk0",
@@ -91623,10 +91781,10 @@
       "sender_name": "نبض تو",
       "category_id": 3,
       "duration": 88,
-      "visit_count": 160686,
+      "visit_count": 160690,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-19T19:05:42.866Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:47.146Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -91653,9 +91811,19 @@
             "خردادیان"
           ],
           "page": 20
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-19T19:06:07.171Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.309Z"
     },
     "g6OlHOK": {
       "video_code": "g6OlHOK",
@@ -93121,10 +93289,10 @@
       "sender_name": " (فالو=فالو)",
       "category_id": 11,
       "duration": 263,
-      "visit_count": 47476,
+      "visit_count": 47496,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T16:23:01.720Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:36.196Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -93140,9 +93308,19 @@
             "دوستانه"
           ],
           "page": 8
+        },
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-17T16:23:43.661Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.300Z"
     },
     "PUmZfCU": {
       "video_code": "PUmZfCU",
@@ -96301,10 +96479,10 @@
       "sender_name": "رویا",
       "category_id": 0,
       "duration": 15,
-      "visit_count": 58670,
+      "visit_count": 58676,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T16:45:35.887Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:49.142Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -96320,9 +96498,19 @@
             "جبلی"
           ],
           "page": 8
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-17T16:45:52.274Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.309Z"
     },
     "3etc77n": {
       "video_code": "3etc77n",
@@ -96389,35 +96577,6 @@
       "category_id": 3,
       "duration": 41,
       "visit_count": 39869,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T16:45:43.124Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پیمان جبلی",
-          "trendTitle": "پیمان جبلی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 08:10:00 -0800",
-          "trendKeywords": [
-            "پیمان",
-            "جبلی"
-          ],
-          "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T16:45:52.275Z"
-    },
-    "4aOJlwR": {
-      "video_code": "4aOJlwR",
-      "title": "زمان و مکان مراسم خاکسپاری پیمان آدیداس",
-      "sender_name": "تام",
-      "category_id": 1,
-      "duration": 78,
-      "visit_count": 37093,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "lastMetricsFetchedAt": "2026-11-17T16:45:43.124Z",
@@ -97822,10 +97981,10 @@
       "sender_name": "رسانه تصویری کیوسک",
       "category_id": 11,
       "duration": 224,
-      "visit_count": 39579,
+      "visit_count": 39584,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-19T19:25:38.078Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:53.382Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -97852,9 +98011,19 @@
             "خردادیان"
           ],
           "page": 31
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-19T19:26:18.635Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.311Z"
     },
     "1bakL1O": {
       "video_code": "1bakL1O",
@@ -98273,10 +98442,10 @@
       "sender_name": "Radin فالو مساوی فالو",
       "category_id": 3,
       "duration": 182,
-      "visit_count": 31875,
+      "visit_count": 31896,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-19T19:25:39.676Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:54.512Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -98303,9 +98472,19 @@
             "خردادیان"
           ],
           "page": 33
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-19T19:26:18.636Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.311Z"
     },
     "XcwCq0x": {
       "video_code": "XcwCq0x",
@@ -111848,34 +112027,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T19:07:45.402Z"
     },
-    "z2t6Uyy": {
-      "video_code": "z2t6Uyy",
-      "title": "قسمت 126 به عشق تو سوگند دوبله فارسی",
-      "sender_name": "⭐ کلیپ آنلاین ⭐",
-      "category_id": 3,
-      "duration": 2530,
-      "visit_count": 36996,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T19:06:55.848Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پدر و مدیر مدرسه سوگند صیادی بازداشت شدند",
-          "trendTitle": "بازداشت",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "بازداشت"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T19:07:45.402Z"
-    },
     "JvvXfRW": {
       "video_code": "JvvXfRW",
       "title": "دانلود فیلم جدید هندی دوبله فارسی اکشن جنگی سوگند فیلم سینمایی هندی",
@@ -112700,34 +112851,6 @@
       "lastMetricsFetchedAt": "2026-11-17T19:07:12.911Z",
       "active": 1,
       "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پدر و مدیر مدرسه سوگند صیادی بازداشت شدند",
-          "trendTitle": "بازداشت",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "بازداشت"
-          ],
-          "page": 15
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T19:07:45.405Z"
-    },
-    "4FSRuXt": {
-      "video_code": "4FSRuXt",
-      "title": "سریال سوگند قسمت 58 زیرنویس فارسی سانسورشده",
-      "sender_name": "Mehrshad",
-      "category_id": 3,
-      "duration": 3761,
-      "visit_count": 37160,
-      "create_date": "6 سال پیش",
-      "styled_create_date": "6 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T19:07:12.911Z",
-      "active": 1,
-      "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "globalTrendSearchMatches": [
@@ -116939,10 +117062,10 @@
       "sender_name": "FC",
       "category_id": 11,
       "duration": 651,
-      "visit_count": 39914,
+      "visit_count": 39916,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T15:05:28.261Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:41.759Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -116958,9 +117081,19 @@
             "فوتبال"
           ],
           "page": 1
+        },
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T15:05:53.009Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.301Z"
     },
     "JJrs9hd": {
       "video_code": "JJrs9hd",
@@ -120274,10 +120407,10 @@
       "sender_name": "فیلی فیلم",
       "category_id": 11,
       "duration": 858,
-      "visit_count": 25542,
+      "visit_count": 25563,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-26T23:05:21.794Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:40.736Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -120350,9 +120483,19 @@
             "پی"
           ],
           "page": 12
+        },
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-26T23:05:47.859Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.301Z"
     },
     "ItUSSV5": {
       "video_code": "ItUSSV5",
@@ -120360,10 +120503,10 @@
       "sender_name": "بازدید لایک کامنت دنبال",
       "category_id": 21,
       "duration": 24,
-      "visit_count": 32719,
+      "visit_count": 32954,
       "create_date": "12 ماه پیش",
       "styled_create_date": "12 ماه پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:24:57.630Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:40.736Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -120389,9 +120532,19 @@
             "آدان"
           ],
           "page": 45
+        },
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T17:25:48.123Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.301Z"
     },
     "8DdVYao": {
       "video_code": "8DdVYao",
@@ -121715,10 +121868,10 @@
       "sender_name": "علی",
       "category_id": 28,
       "duration": 15,
-      "visit_count": 54102,
-      "create_date": "10 ماه پیش",
-      "styled_create_date": "10 ماه پیش",
-      "lastMetricsFetchedAt": "2026-11-18T10:54:56.283Z",
+      "visit_count": 54180,
+      "create_date": "11 ماه پیش",
+      "styled_create_date": "11 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:44.067Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -121734,9 +121887,19 @@
             "پدر"
           ],
           "page": 3
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T10:56:03.485Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.308Z"
     },
     "WwwRXLc": {
       "video_code": "WwwRXLc",
@@ -125010,10 +125173,10 @@
       "sender_name": "فیلی فیلم",
       "category_id": 11,
       "duration": 892,
-      "visit_count": 22689,
+      "visit_count": 22700,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-26T23:05:19.661Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:35.271Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -125063,9 +125226,19 @@
             "پی"
           ],
           "page": 10
+        },
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-26T23:05:47.858Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.300Z"
     },
     "qRKLKHX": {
       "video_code": "qRKLKHX",
@@ -125073,10 +125246,10 @@
       "sender_name": "فیلی فیلم",
       "category_id": 11,
       "duration": 1089,
-      "visit_count": 42409,
+      "visit_count": 42445,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-26T23:05:19.661Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:38.413Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -125126,9 +125299,19 @@
             "پی"
           ],
           "page": 10
+        },
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-26T23:05:47.858Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.301Z"
     },
     "hzPAnLh": {
       "video_code": "hzPAnLh",
@@ -134510,35 +134693,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T10:26:15.475Z"
     },
-    "gpJRhS0": {
-      "video_code": "gpJRhS0",
-      "title": "کتک زدن سحر قریشی به دست امیر تتلو؟",
-      "sender_name": "سعید",
-      "category_id": 1,
-      "duration": 12,
-      "visit_count": 37080,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T10:26:03.305Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سحر لطفی",
-          "trendTitle": "سحر لطفی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 21:40:00 -0800",
-          "trendKeywords": [
-            "سحر",
-            "لطفی"
-          ],
-          "page": 37
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T10:26:15.475Z"
-    },
     "QEI0Nks": {
       "video_code": "QEI0Nks",
       "title": "فیلم تیپ متفاوت سحر قریشی در دبی",
@@ -140361,10 +140515,10 @@
       "sender_name": "k",
       "category_id": 11,
       "duration": 43,
-      "visit_count": 34062,
+      "visit_count": 34067,
       "create_date": "7 سال پیش",
       "styled_create_date": "7 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T12:44:38.494Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:37.274Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -140443,9 +140597,19 @@
             "بیرانوند"
           ],
           "page": 3
+        },
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T12:45:30.879Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.300Z"
     },
     "5zzUTma": {
       "video_code": "5zzUTma",
@@ -144448,10 +144612,10 @@
       "sender_name": "فیلمدوانه",
       "category_id": 28,
       "duration": 250,
-      "visit_count": 104485,
+      "visit_count": 104495,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T14:44:53.535Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:52.245Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -144466,9 +144630,19 @@
             "کنست"
           ],
           "page": 15
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T14:45:23.132Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.310Z"
     },
     "kLOlAyO": {
       "video_code": "kLOlAyO",
@@ -144601,34 +144775,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-01T23:25:10.524Z"
-    },
-    "6zHaVw4": {
-      "video_code": "6zHaVw4",
-      "title": "بیژن مرتضوی و پشت صحنه کنسرت تیلس سنتر در نیویورک بعد از فوت همسرش",
-      "sender_name": "DinarTavalod",
-      "category_id": 9,
-      "duration": 179,
-      "visit_count": 37134,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T15:05:21.392Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "کنست",
-          "trendTitle": "کنست",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 18 Nov 2026 06:10:00 -0800",
-          "trendKeywords": [
-            "کنست"
-          ],
-          "page": 30
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T15:05:53.005Z"
     },
     "NZhMT3c": {
       "video_code": "NZhMT3c",
@@ -145820,10 +145966,10 @@
       "sender_name": "فیلمدوانه",
       "category_id": 3,
       "duration": 168,
-      "visit_count": 102875,
+      "visit_count": 102884,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T16:24:45.916Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:54.512Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -145839,9 +145985,19 @@
             "اطلاعات"
           ],
           "page": 8
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T16:26:23.155Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.311Z"
     },
     "O2T4JlZ": {
       "video_code": "O2T4JlZ",
@@ -147951,10 +148107,10 @@
       "sender_name": "Ali✅",
       "category_id": 11,
       "duration": 83,
-      "visit_count": 52181,
+      "visit_count": 52184,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:24:49.553Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:36.196Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -147969,9 +148125,19 @@
             "کوپر"
           ],
           "page": 9
+        },
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T17:25:48.109Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.300Z"
     },
     "CjY2u3m": {
       "video_code": "CjY2u3m",
@@ -149434,34 +149600,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T17:25:48.119Z"
     },
-    "mzcHB9T": {
-      "video_code": "mzcHB9T",
-      "title": "آموزش نقاشی آسان شخصیت کرومی برای کودکان",
-      "sender_name": "رنگارنگ",
-      "category_id": 7,
-      "duration": 317,
-      "visit_count": 37119,
-      "create_date": "1 سال پیش",
-      "styled_create_date": "1 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:24:47.968Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "آدان",
-          "trendTitle": "آدان",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 18 Nov 2026 07:40:00 -0800",
-          "trendKeywords": [
-            "آدان"
-          ],
-          "page": 37
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T17:25:48.119Z"
-    },
     "njT89xI": {
       "video_code": "njT89xI",
       "title": "آموزش نقاشی آسان برای کودکان / آموزش نقاشی پاتریک",
@@ -149920,34 +150058,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-18T17:25:48.123Z"
-    },
-    "Hlf6shG": {
-      "video_code": "Hlf6shG",
-      "title": "دانلود فیلم اکشن و جذاب پروژه آدام دوبله فارسی The Adam Project 2022",
-      "sender_name": "آماندا",
-      "category_id": 3,
-      "duration": 6241,
-      "visit_count": 37063,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:25:00.319Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "آدان",
-          "trendTitle": "آدان",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 18 Nov 2026 07:40:00 -0800",
-          "trendKeywords": [
-            "آدان"
-          ],
-          "page": 47
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T17:25:48.124Z"
     },
     "3Wr9DMv": {
       "video_code": "3Wr9DMv",
@@ -153187,10 +153297,10 @@
       "sender_name": "متین",
       "category_id": 11,
       "duration": 95,
-      "visit_count": 22935,
+      "visit_count": 22939,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-20T22:29:27.115Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:35.271Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -153216,9 +153326,19 @@
             "النصر"
           ],
           "page": 1
+        },
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-20T22:30:03.236Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.300Z"
     },
     "nt92Ak7": {
       "video_code": "nt92Ak7",
@@ -168875,10 +168995,10 @@
       "sender_name": "فاطمه عبدی",
       "category_id": 17,
       "duration": 45,
-      "visit_count": 12507,
+      "visit_count": 12512,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T12:44:39.688Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:55.434Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -168925,9 +169045,19 @@
             "بیرانوند"
           ],
           "page": 4
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T12:45:30.879Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.311Z"
     },
     "S7AJ2Rt": {
       "video_code": "S7AJ2Rt",
@@ -174723,46 +174853,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-24T10:25:47.668Z"
     },
-    "NaWJ2h1": {
-      "video_code": "NaWJ2h1",
-      "title": "سریال بانوی سردار - قسمت پنجم",
-      "sender_name": "سبد ویدیو ✅",
-      "category_id": 3,
-      "duration": 1956,
-      "visit_count": 13655,
-      "create_date": "6 سال پیش",
-      "styled_create_date": "6 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T10:25:14.155Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سردار شادمانی",
-          "trendTitle": "سردار شادمانی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 24 Nov 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "سردار",
-            "شادمانی"
-          ],
-          "page": 7
-        },
-        {
-          "query": "یک روحانی: اسرائیل با استفاده از «جن»، سردار شادمانی را ترور کرد!",
-          "trendTitle": "سردار شادمانی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 24 Nov 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "سردار",
-            "شادمانی"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-24T10:25:47.668Z"
-    },
     "FpvDNXg": {
       "video_code": "FpvDNXg",
       "title": "(ویدئو) دیدار پوتین با سردار سلیمانی!",
@@ -178341,34 +178431,6 @@
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "lastMetricsFetchedAt": "2026-11-28T12:55:12.630Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سوخت",
-          "trendTitle": "سوخت",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Tue, 24 Nov 2026 18:20:00 -0800",
-          "trendKeywords": [
-            "سوخت"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.804Z"
-    },
-    "YTKxnR5": {
-      "video_code": "YTKxnR5",
-      "title": "(ویژه طنز) |دختر وقتی با مامانشه سوخت نمیده😂🔥",
-      "sender_name": "کانال‌آیلین‌خانمʕっ•ᴥ•ʔっ⁩⁦",
-      "category_id": 6,
-      "duration": 20,
-      "visit_count": 37127,
-      "create_date": "1 سال پیش",
-      "styled_create_date": "1 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:14.091Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -185007,10 +185069,10 @@
       "sender_name": "فیلمدوانه",
       "category_id": 3,
       "duration": 483,
-      "visit_count": 113899,
+      "visit_count": 113903,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T20:29:24.658Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:48.242Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -185026,9 +185088,19 @@
             "قیطاسی"
           ],
           "page": 20
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T20:29:39.304Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.309Z"
     },
     "iC6kJql": {
       "video_code": "iC6kJql",
@@ -188415,35 +188487,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z"
     },
-    "U6H8yxR": {
-      "video_code": "U6H8yxR",
-      "title": "خلاصه بازی زیبا و پرگل ایران 14 - 0 کامبوج (گلباران برای حضور بانوان در آزادی)",
-      "sender_name": "آماندا",
-      "category_id": 11,
-      "duration": 903,
-      "visit_count": 37151,
-      "create_date": "7 سال پیش",
-      "styled_create_date": "7 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-30T07:19:55.974Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "تورم در ایران",
-          "trendTitle": "تورم در ایران",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
-          "trendKeywords": [
-            "تورم",
-            "ایران"
-          ],
-          "page": 20
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-30T07:20:10.650Z"
-    },
     "XvHag1R": {
       "video_code": "XvHag1R",
       "title": "مقاومت مسکن ملی ترکیه در مقابل زلزله ۷/۸ ریشتری",
@@ -188771,46 +188814,6 @@
       "category_id": 9,
       "duration": 245,
       "visit_count": 22902,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-30T09:34:55.551Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "صدا و سیما",
-          "trendTitle": "صدا و سیما",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 30 Nov 2026 00:10:00 -0800",
-          "trendKeywords": [
-            "صدا",
-            "سیما"
-          ],
-          "page": 1
-        },
-        {
-          "query": "صدا سیما",
-          "trendTitle": "صدا و سیما",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 30 Nov 2026 00:10:00 -0800",
-          "trendKeywords": [
-            "صدا",
-            "سیما"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-30T09:35:18.781Z"
-    },
-    "EuYg0Dg": {
-      "video_code": "EuYg0Dg",
-      "title": "سوتی های صدا و سیما...خخخخخخخ",
-      "sender_name": "Filo Series",
-      "category_id": 9,
-      "duration": 832,
-      "visit_count": 13621,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "lastMetricsFetchedAt": "2026-11-30T09:34:55.551Z",
@@ -189472,10 +189475,10 @@
       "sender_name": "فوتبال و غیره",
       "category_id": 3,
       "duration": 49,
-      "visit_count": 202965,
+      "visit_count": 202966,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T05:14:19.761Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:47.146Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -189490,9 +189493,19 @@
             "گفتوگو"
           ],
           "page": 2
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T05:14:56.750Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.309Z"
     },
     "kzRtBbf": {
       "video_code": "kzRtBbf",
@@ -190782,10 +190795,10 @@
       "sender_name": "بازدید لایک کامنت دنبال",
       "category_id": 21,
       "duration": 71,
-      "visit_count": 48997,
+      "visit_count": 48998,
       "create_date": "1 سال پیش",
       "styled_create_date": "1 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T15:14:37.424Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:36.196Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -190800,9 +190813,19 @@
             "ترامپ"
           ],
           "page": 9
+        },
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T15:14:50.978Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.300Z"
     },
     "xfPCxe6": {
       "video_code": "xfPCxe6",
@@ -191084,35 +191107,6 @@
             "علمی"
           ],
           "page": 9
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-01T23:25:10.530Z"
-    },
-    "5Zg69Ev": {
-      "video_code": "5Zg69Ev",
-      "title": "فیلم سینمایی دوبله فارسی انتقام جویان ۱ اکشن علمی تخیلی",
-      "sender_name": "دنیای فیلم",
-      "category_id": 3,
-      "duration": 8574,
-      "visit_count": 37097,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T23:24:41.864Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "هیئت علمی",
-          "trendTitle": "هیئت علمی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 1 Dec 2026 12:30:00 -0800",
-          "trendKeywords": [
-            "هیئت",
-            "علمی"
-          ],
-          "page": 6
         }
       ],
       "lastTrendMatchedAt": "2026-12-01T23:25:10.530Z"
@@ -193595,35 +193589,6 @@
       "visit_count": 80501,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T06:09:36.004Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سعیده عرب",
-          "trendTitle": "سعیده عرب",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 1 Dec 2026 21:30:00 -0800",
-          "trendKeywords": [
-            "سعیده",
-            "عرب"
-          ],
-          "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-02T06:09:50.886Z"
-    },
-    "VZCxvzx": {
-      "video_code": "VZCxvzx",
-      "title": "اهنگ عید سعید فطر مبارک عربی",
-      "sender_name": "اسماعیل",
-      "category_id": 28,
-      "duration": 30,
-      "visit_count": 37133,
-      "create_date": "7 سال پیش",
-      "styled_create_date": "7 سال پیش",
       "lastMetricsFetchedAt": "2026-12-02T06:09:36.004Z",
       "active": 1,
       "can_republish": 1,
@@ -196409,35 +196374,6 @@
       "category_id": 1,
       "duration": 234,
       "visit_count": 71626,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T02:24:34.193Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "هوای اصفهان",
-          "trendTitle": "هوای اصفهان",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 2 Dec 2026 15:30:00 -0800",
-          "trendKeywords": [
-            "هوای",
-            "اصفهان"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-03T02:24:37.784Z"
-    },
-    "tuhSJag": {
-      "video_code": "tuhSJag",
-      "title": "دستگیری سارقان قاپ زن اصفهان در خواب",
-      "sender_name": "یسنا",
-      "category_id": 1,
-      "duration": 168,
-      "visit_count": 37039,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "lastMetricsFetchedAt": "2026-12-03T02:24:34.193Z",
@@ -202145,7 +202081,7 @@
       "visit_count": 184354,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T03:54:35.034Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:47.146Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202160,9 +202096,19 @@
             "شهید"
           ],
           "page": 9
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T03:54:41.372Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.309Z"
     },
     "3ynr2YV": {
       "video_code": "3ynr2YV",
@@ -202229,7 +202175,7 @@
       "visit_count": 393686,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T03:54:35.925Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:47.146Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202244,9 +202190,19 @@
             "شهید"
           ],
           "page": 10
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T03:54:41.373Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.309Z"
     },
     "oeY95v2": {
       "video_code": "oeY95v2",
@@ -202369,7 +202325,7 @@
       "visit_count": 133372,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T03:54:35.925Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:54.512Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202384,9 +202340,19 @@
             "شهید"
           ],
           "page": 10
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T03:54:41.373Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.311Z"
     },
     "23sdHwk": {
       "video_code": "23sdHwk",
@@ -202649,7 +202615,7 @@
       "visit_count": 51439,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T03:54:36.932Z",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:49.142Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202664,9 +202630,19 @@
             "شهید"
           ],
           "page": 11
+        },
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T03:54:41.374Z"
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.310Z"
     },
     "nh8CL9w": {
       "video_code": "nh8CL9w",
@@ -203906,8 +203882,456 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-04T04:54:57.035Z"
+    },
+    "Ec7NYva": {
+      "video_code": "Ec7NYva",
+      "title": "اتفاقات کمیاب و تکرار نشدنی در زمین فوتبال",
+      "sender_name": "سعید",
+      "category_id": 11,
+      "duration": 482,
+      "visit_count": 251530,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:35.271Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.300Z"
+    },
+    "TWVGfle": {
+      "video_code": "TWVGfle",
+      "title": "فیلم سینمایی فوتبال شائولین - دوبله فارسی سانسور شده",
+      "sender_name": "ارسلان",
+      "category_id": 3,
+      "duration": 4815,
+      "visit_count": 90513,
+      "create_date": "5 سال پیش",
+      "styled_create_date": "5 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:35.271Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.300Z"
+    },
+    "U5YYZ6x": {
+      "video_code": "U5YYZ6x",
+      "title": "فیلم فوتبال شائولین با دوبله فارسی???",
+      "sender_name": "♥️",
+      "category_id": 11,
+      "duration": 6742,
+      "visit_count": 57595,
+      "create_date": "5 سال پیش",
+      "styled_create_date": "5 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:35.271Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.300Z"
+    },
+    "LDEq6KH": {
+      "video_code": "LDEq6KH",
+      "title": "انیمیشن آخرین بازی فوتبال",
+      "sender_name": "lashini2022",
+      "category_id": 21,
+      "duration": 2157,
+      "visit_count": 47431,
+      "create_date": "7 سال پیش",
+      "styled_create_date": "7 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:35.271Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.300Z"
+    },
+    "Ub1qGod": {
+      "video_code": "Ub1qGod",
+      "title": "انیمیشن سینمایی فوتبال دستی - دوبله فارسی سانسور شده",
+      "sender_name": "ارسلان",
+      "category_id": 21,
+      "duration": 6398,
+      "visit_count": 51219,
+      "create_date": "5 سال پیش",
+      "styled_create_date": "5 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:36.196Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "فوتبال",
+          "trendTitle": "فوتبال",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+          "trendKeywords": [
+            "فوتبال"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.300Z"
+    },
+    "F7flkCa": {
+      "video_code": "F7flkCa",
+      "title": "فیلم عروسی و اولین تصاویر همسر محمدرضا گلزار",
+      "sender_name": "فیلمدوانه",
+      "category_id": 3,
+      "duration": 182,
+      "visit_count": 567319,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:46.154Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 6
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.309Z"
+    },
+    "lUcGEck": {
+      "video_code": "lUcGEck",
+      "title": "آیسان آقاخانی همسر محمدرضا گلزار",
+      "sender_name": "علیرضا",
+      "category_id": 3,
+      "duration": 47,
+      "visit_count": 173791,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:47.146Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.309Z"
+    },
+    "Yu6mixp": {
+      "video_code": "Yu6mixp",
+      "title": "ناگفته های شخصی و بیوگرافی کامل آیسان آقاخانی همسر گلزار",
+      "sender_name": "فیلمدوانه",
+      "category_id": 3,
+      "duration": 224,
+      "visit_count": 218759,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:47.146Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.309Z"
+    },
+    "TVk0RYM": {
+      "video_code": "TVk0RYM",
+      "title": "جزئیات وحشتناک پرونده جنایی فائزه منصوری؛ همسر عبدالحمید ریگی",
+      "sender_name": "سعید",
+      "category_id": 1,
+      "duration": 1057,
+      "visit_count": 66546,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:49.142Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.310Z"
+    },
+    "JfnRXxy": {
+      "video_code": "JfnRXxy",
+      "title": "ویدیوی جهزیه و اثاثیه آیسان همسر رضا گلزار برای اولین بار",
+      "sender_name": "اسنیک مامانی (فالو لطفا)",
+      "category_id": 9,
+      "duration": 37,
+      "visit_count": 270138,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:50.389Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.310Z"
+    },
+    "8QHLebz": {
+      "video_code": "8QHLebz",
+      "title": "حرفهای طلبکارانه همسر حسین ماهینی فوتبالیست در فضای مجازی",
+      "sender_name": "خدیجه",
+      "category_id": 11,
+      "duration": 62,
+      "visit_count": 97556,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:51.290Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.310Z"
+    },
+    "pbbuZIf": {
+      "video_code": "pbbuZIf",
+      "title": "سکانس کوتاه | فیلم «همسر دات کام»",
+      "sender_name": "جهان فیلم ✅",
+      "category_id": 3,
+      "duration": 120,
+      "visit_count": 52101,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:51.290Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 21,
+      "globalTrendSearchMatches": [
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.310Z"
+    },
+    "7hCXDbh": {
+      "video_code": "7hCXDbh",
+      "title": "مصاحبه با همسر رضا داوود نژاد قبل از فوت",
+      "sender_name": "رضا ۱۵۵",
+      "category_id": 1,
+      "duration": 39,
+      "visit_count": 76925,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:52.245Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 12
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.310Z"
+    },
+    "fBOYWK9": {
+      "video_code": "fBOYWK9",
+      "title": "مراسم خاکسپاری همسر حمید رخشنده با مداحی خود حمید رخشنده و میثم یاربیگی",
+      "sender_name": "آوا ‌",
+      "category_id": 8,
+      "duration": 471,
+      "visit_count": 39319,
+      "create_date": "1 سال پیش",
+      "styled_create_date": "1 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:52.245Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 12
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.310Z"
+    },
+    "mwoeilu": {
+      "video_code": "mwoeilu",
+      "title": "فیلم آیسان آقاخانی همسر رضا گلزار با تور و تاج و لباس عروس در تالار/چه دسته گل عروسی!",
+      "sender_name": "فیلمدوانه",
+      "category_id": 3,
+      "duration": 27,
+      "visit_count": 301175,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:54.512Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 14
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.311Z"
+    },
+    "2BtjhQS": {
+      "video_code": "2BtjhQS",
+      "title": "پخش فیلمی از همسر میر حسین موسوی در تلویزیون",
+      "sender_name": "DinarTavalod",
+      "category_id": 1,
+      "duration": 327,
+      "visit_count": 46032,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T05:34:55.434Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "همسر",
+          "trendTitle": "همسر",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "همسر"
+          ],
+          "page": 15
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T05:34:56.312Z"
     }
   },
-  "totalPagesFetched": 23114,
-  "totalVideosSeen": 382732
+  "totalPagesFetched": 23187,
+  "totalVideosSeen": 383624
 }
