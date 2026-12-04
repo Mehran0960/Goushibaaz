@@ -1,9 +1,19 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-04T03:54:41.611Z",
-  "trendsFetchedAt": "2026-12-04T03:53:58.945Z",
+  "updatedAt": "2026-12-04T04:14:51.818Z",
+  "trendsFetchedAt": "2026-12-04T04:14:02.412Z",
   "trends": [
+    {
+      "title": "لامین یامال",
+      "keywords": [
+        "لامین",
+        "یامال"
+      ],
+      "traffic": 20000,
+      "publishedAt": "Thu, 3 Dec 2026 19:50:00 -0800",
+      "ageHours": 0.4
+    },
     {
       "title": "انویدیا",
       "keywords": [
@@ -11,7 +21,7 @@
       ],
       "traffic": 5000,
       "publishedAt": "Thu, 3 Dec 2026 14:30:00 -0800",
-      "ageHours": 5.4
+      "ageHours": 5.7
     },
     {
       "title": "واریز سود سهام عدالت ۱۴۰۵",
@@ -24,29 +34,7 @@
       ],
       "traffic": 5000,
       "publishedAt": "Thu, 3 Dec 2026 13:20:00 -0800",
-      "ageHours": 6.6
-    },
-    {
-      "title": "یوونتوس مقابل ساسوئولو",
-      "keywords": [
-        "یوونتوس",
-        "مقابل",
-        "ساسوئولو"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Thu, 3 Dec 2026 11:20:00 -0800",
-      "ageHours": 8.6
-    },
-    {
-      "title": "تاتنهام مقابل فولام",
-      "keywords": [
-        "تاتنهام",
-        "مقابل",
-        "فولام"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Thu, 3 Dec 2026 11:20:00 -0800",
-      "ageHours": 8.6
+      "ageHours": 6.9
     },
     {
       "title": "شهید",
@@ -55,7 +43,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Thu, 3 Dec 2026 19:30:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "juventus vs sassuolo",
@@ -66,7 +54,19 @@
       ],
       "traffic": 500,
       "publishedAt": "Thu, 3 Dec 2026 11:50:00 -0800",
-      "ageHours": 8.1
+      "ageHours": 8.4
+    },
+    {
+      "title": "استاد جدید هنرهای رزمی",
+      "keywords": [
+        "استاد",
+        "جدید",
+        "هنرهای",
+        "رزمی"
+      ],
+      "traffic": 200,
+      "publishedAt": "Thu, 3 Dec 2026 13:20:00 -0800",
+      "ageHours": 6.9
     },
     {
       "title": "ایرج طهماسب",
@@ -76,7 +76,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 3 Dec 2026 13:00:00 -0800",
-      "ageHours": 6.9
+      "ageHours": 7.2
     },
     {
       "title": "مارین لوپن",
@@ -86,7 +86,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 3 Dec 2026 12:40:00 -0800",
-      "ageHours": 7.2
+      "ageHours": 7.6
     },
     {
       "title": "spurs vs fulham",
@@ -97,7 +97,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 3 Dec 2026 12:40:00 -0800",
-      "ageHours": 7.2
+      "ageHours": 7.6
     },
     {
       "title": "اسماعیل قلیزاده",
@@ -107,7 +107,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 3 Dec 2026 12:10:00 -0800",
-      "ageHours": 7.7
+      "ageHours": 8.1
     }
   ],
   "queries": {
@@ -2828,12 +2828,12 @@
     "توافق آیزنکوت بنت و لاپید برای تشکیل دولت جدید اسرائیل": {
       "query": "توافق آیزنکوت، بنت و لاپید برای تشکیل دولت جدید اسرائیل",
       "normalized": "توافق آیزنکوت بنت و لاپید برای تشکیل دولت جدید اسرائیل",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-01T15:14:02.507Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T04:14:51.632Z",
       "lastError": null,
       "trendTitle": "آیزنکوت",
       "trendTraffic": 200,
@@ -2842,17 +2842,19 @@
         "آیزنکوت"
       ],
       "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T04:14:51.632Z"
     },
     "احمد وحیدی": {
       "query": "احمد وحیدی",
       "normalized": "احمد وحیدی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 286,
       "createdAt": "2026-12-01T15:14:02.507Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T04:14:51.638Z",
       "lastError": null,
       "trendTitle": "احمد وحیدی",
       "trendTraffic": 100,
@@ -2862,7 +2864,9 @@
         "وحیدی"
       ],
       "lastTrendSeenAt": "2026-12-01T15:14:02.507Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T04:14:51.638Z"
     },
     "حضور رئیس قوه قضاییه در منزل والده شهیدان حسن و محمدحسین باقری": {
       "query": "حضور رئیس قوه قضاییه در منزل والده‌ شهیدان حسن و محمدحسین باقری",
@@ -9896,24 +9900,24 @@
       "normalized": "لامین یامال",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 323,
+      "pagesFetched": 26,
+      "videosSeen": 416,
       "createdAt": "2026-12-03T00:29:04.847Z",
-      "lastAttemptAt": "2026-12-03T02:24:37.778Z",
+      "lastAttemptAt": "2026-12-04T04:14:51.629Z",
       "lastError": null,
       "trendTitle": "لامین یامال",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Wed, 2 Dec 2026 13:20:00 -0800",
+      "trendTraffic": 20000,
+      "trendPublishedAt": "Thu, 3 Dec 2026 19:50:00 -0800",
       "trendKeywords": [
         "لامین",
         "یامال"
       ],
-      "lastTrendSeenAt": "2026-12-03T02:24:00.308Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-04T04:14:02.745Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-03T02:24:37.778Z",
+      "completedAt": "2026-12-04T04:14:51.629Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-03T02:24:37.778Z"
+      "lastRefreshAt": "2026-12-04T04:14:51.629Z"
     },
     "اولین جزئیات از مصدومیت لامین یامال مقابل اتلتیکومادرید بروز می شود": {
       "query": "اولین جزئیات از مصدومیت لامین یامال مقابل اتلتیکومادرید +بروز می‌شود",
@@ -12857,40 +12861,50 @@
     "تلویزیون آخر هفته چه فیلم هایی پخش می کند": {
       "query": "تلویزیون آخر هفته چه فیلم‌هایی پخش می‌کند؟",
       "normalized": "تلویزیون آخر هفته چه فیلم هایی پخش می کند",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T14:14:39.394Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T04:14:51.629Z",
       "lastError": null,
-      "trendTitle": "تلویزیون",
+      "trendTitle": "استاد جدید هنرهای رزمی",
       "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 3 Dec 2026 05:00:00 -0800",
+      "trendPublishedAt": "Thu, 3 Dec 2026 13:20:00 -0800",
       "trendKeywords": [
-        "تلویزیون"
+        "استاد",
+        "جدید",
+        "هنرهای",
+        "رزمی"
       ],
-      "lastTrendSeenAt": "2026-12-03T14:14:39.394Z",
-      "activeInLatestFeed": false
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T04:14:51.629Z"
     },
     "همراه با فیلم های آخر هفته تلویزیون از بید مجنون و شعله تا لئون": {
       "query": "همراه با فیلم‌های آخر هفته تلویزیون؛ از «بید مجنون» و «شعله» تا «لئون»",
       "normalized": "همراه با فیلم های آخر هفته تلویزیون از بید مجنون و شعله تا لئون",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T14:14:39.394Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T04:14:51.629Z",
       "lastError": null,
-      "trendTitle": "تلویزیون",
+      "trendTitle": "استاد جدید هنرهای رزمی",
       "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 3 Dec 2026 05:00:00 -0800",
+      "trendPublishedAt": "Thu, 3 Dec 2026 13:20:00 -0800",
       "trendKeywords": [
-        "تلویزیون"
+        "استاد",
+        "جدید",
+        "هنرهای",
+        "رزمی"
       ],
-      "lastTrendSeenAt": "2026-12-03T14:14:39.394Z",
-      "activeInLatestFeed": false
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T04:14:51.629Z"
     },
     "مسعود بارزانی": {
       "query": "مسعود بارزانی",
@@ -13927,7 +13941,7 @@
       "trendKeywords": [
         "شهید"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T03:54:41.359Z"
@@ -14566,7 +14580,7 @@
         "ساسوئولو"
       ],
       "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T03:54:41.362Z",
       "refreshOnly": false,
@@ -14614,7 +14628,7 @@
         "فولام"
       ],
       "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T03:54:41.365Z",
       "refreshOnly": false,
@@ -14708,7 +14722,7 @@
         "vs",
         "sassuolo"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T03:54:41.365Z",
@@ -14896,7 +14910,7 @@
         "vs",
         "fulham"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T03:54:41.365Z",
@@ -14966,7 +14980,7 @@
         "مارین",
         "لوپن"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T03:54:41.368Z",
@@ -15010,7 +15024,7 @@
         "مارین",
         "لوپن"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T03:54:41.368Z",
@@ -15042,10 +15056,10 @@
       "normalized": "ایرج طهماسب",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 32,
-      "videosSeen": 593,
+      "pagesFetched": 37,
+      "videosSeen": 693,
       "createdAt": "2026-12-03T21:29:10.857Z",
-      "lastAttemptAt": "2026-12-04T02:54:31.325Z",
+      "lastAttemptAt": "2026-12-04T04:14:51.631Z",
       "lastError": null,
       "trendTitle": "ایرج طهماسب",
       "trendTraffic": 200,
@@ -15054,22 +15068,22 @@
         "ایرج",
         "طهماسب"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T02:54:31.325Z",
+      "completedAt": "2026-12-04T04:14:51.631Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T02:54:31.325Z"
+      "lastRefreshAt": "2026-12-04T04:14:51.631Z"
     },
     "مارین لوپن می گوید در صورت پیروزی در ۲۰۲۷ فرانسه برسمیت شناختن دولت فلسطین را لغو می کند": {
       "query": "مارین لوپن می‌گوید در صورت پیروزی در ۲۰۲۷ فرانسه برسمیت شناختن دولت فلسطین را لغو می‌کند",
       "normalized": "مارین لوپن می گوید در صورت پیروزی در ۲۰۲۷ فرانسه برسمیت شناختن دولت فلسطین را لغو می کند",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
+      "pagesFetched": 6,
       "videosSeen": 0,
       "createdAt": "2026-12-03T21:29:10.857Z",
-      "lastAttemptAt": "2026-12-04T02:54:31.325Z",
+      "lastAttemptAt": "2026-12-04T04:14:51.631Z",
       "lastError": null,
       "trendTitle": "مارین لوپن",
       "trendTraffic": 200,
@@ -15078,12 +15092,12 @@
         "مارین",
         "لوپن"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T02:54:31.325Z",
+      "completedAt": "2026-12-04T04:14:51.631Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T02:54:31.325Z"
+      "lastRefreshAt": "2026-12-04T04:14:51.631Z"
     },
     "فوتبال تاتنهام فولام گزارش رضا محمدعلی": {
       "query": "فوتبال تاتنهام - فولام (گزارش رضا محمدعلی)",
@@ -15104,7 +15118,7 @@
         "فولام"
       ],
       "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T02:54:31.325Z",
       "refreshOnly": false,
@@ -15115,10 +15129,10 @@
       "normalized": "واریز سود سهام عدالت ۱۴۰۵",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 18,
-      "videosSeen": 263,
+      "pagesFetched": 22,
+      "videosSeen": 323,
       "createdAt": "2026-12-03T22:09:23.341Z",
-      "lastAttemptAt": "2026-12-04T02:54:31.326Z",
+      "lastAttemptAt": "2026-12-04T04:14:51.632Z",
       "lastError": null,
       "trendTitle": "واریز سود سهام عدالت ۱۴۰۵",
       "trendTraffic": 5000,
@@ -15130,22 +15144,22 @@
         "عدالت",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T02:54:31.326Z",
+      "completedAt": "2026-12-04T04:14:51.632Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T02:54:31.326Z"
+      "lastRefreshAt": "2026-12-04T04:14:51.632Z"
     },
     "سود سهام عدالت از مرز ۶ میلیون تومان عبور کرد زمان دقیق واریز مرحله جدید تا پایان آذر مشخص شد": {
       "query": "سود سهام عدالت از مرز ۶ میلیون تومان عبور کرد؛ زمان دقیق واریز مرحله جدید تا پایان آذر مشخص شد",
       "normalized": "سود سهام عدالت از مرز ۶ میلیون تومان عبور کرد زمان دقیق واریز مرحله جدید تا پایان آذر مشخص شد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
+      "pagesFetched": 6,
       "videosSeen": 0,
       "createdAt": "2026-12-03T22:09:23.341Z",
-      "lastAttemptAt": "2026-12-04T02:54:31.326Z",
+      "lastAttemptAt": "2026-12-04T04:14:51.632Z",
       "lastError": null,
       "trendTitle": "واریز سود سهام عدالت ۱۴۰۵",
       "trendTraffic": 5000,
@@ -15157,22 +15171,22 @@
         "عدالت",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T02:54:31.326Z",
+      "completedAt": "2026-12-04T04:14:51.632Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T02:54:31.326Z"
+      "lastRefreshAt": "2026-12-04T04:14:51.632Z"
     },
     "عضو کمیسیون اقتصادی مجلس در گفت و گو با صنعت مالی هشدار داد رسوب وجوه سود سهام عدالت به شرکت سپرده گذاری مرکزی و تسویه وجوه تخلف است به زودی سراغ شورای عالی بورس می رویم": {
       "query": "عضو کمیسیون اقتصادی مجلس در گفت‌و‌گو با صنعت مالی هشدار داد: رسوب وجوه سود سهام عدالت به شرکت سپرده گذاری مرکزی و تسویه وجوه تخلف است/ به زودی سراغ شورای عالی بورس می رویم",
       "normalized": "عضو کمیسیون اقتصادی مجلس در گفت و گو با صنعت مالی هشدار داد رسوب وجوه سود سهام عدالت به شرکت سپرده گذاری مرکزی و تسویه وجوه تخلف است به زودی سراغ شورای عالی بورس می رویم",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
+      "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-03T22:09:23.341Z",
-      "lastAttemptAt": "2026-12-04T02:54:31.326Z",
+      "lastAttemptAt": "2026-12-04T04:14:51.632Z",
       "lastError": null,
       "trendTitle": "واریز سود سهام عدالت ۱۴۰۵",
       "trendTraffic": 5000,
@@ -15184,12 +15198,12 @@
         "عدالت",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T02:54:31.326Z",
+      "completedAt": "2026-12-04T04:14:51.632Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T02:54:31.326Z"
+      "lastRefreshAt": "2026-12-04T04:14:51.632Z"
     },
     "سود سهام عدالت": {
       "query": "سود سهام عدالت",
@@ -15265,13 +15279,13 @@
       "normalized": "استاد جدید هنرهای رزمی",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 7,
-      "videosSeen": 50,
+      "pagesFetched": 10,
+      "videosSeen": 75,
       "createdAt": "2026-12-03T22:09:23.341Z",
-      "lastAttemptAt": "2026-12-04T00:24:55.005Z",
+      "lastAttemptAt": "2026-12-04T04:14:51.632Z",
       "lastError": null,
       "trendTitle": "استاد جدید هنرهای رزمی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 3 Dec 2026 13:20:00 -0800",
       "trendKeywords": [
         "استاد",
@@ -15279,12 +15293,12 @@
         "هنرهای",
         "رزمی"
       ],
-      "lastTrendSeenAt": "2026-12-04T00:24:22.542Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T00:24:55.005Z",
+      "completedAt": "2026-12-04T04:14:51.632Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T00:24:55.005Z"
+      "lastRefreshAt": "2026-12-04T04:14:51.632Z"
     },
     "فیلم استاد جدید هنرهای رزمی متناسب سازی شده برای نابینایان و ناشنوایان": {
       "query": "فیلم «استاد جدید هنرهای رزمی» متناسب سازی شده برای نابینایان و ناشنوایان",
@@ -15380,7 +15394,7 @@
         "ساسوئولو"
       ],
       "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T02:54:31.326Z",
       "refreshOnly": false,
@@ -15437,10 +15451,10 @@
       "normalized": "licensable picture premier league tottenham hotspur v fulham",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
+      "pagesFetched": 6,
       "videosSeen": 0,
       "createdAt": "2026-12-03T22:28:58.305Z",
-      "lastAttemptAt": "2026-12-04T02:54:31.326Z",
+      "lastAttemptAt": "2026-12-04T04:14:51.632Z",
       "lastError": null,
       "trendTitle": "spurs vs fulham",
       "trendTraffic": 100,
@@ -15450,12 +15464,12 @@
         "vs",
         "fulham"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T02:54:31.326Z",
+      "completedAt": "2026-12-04T04:14:51.632Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T02:54:31.326Z"
+      "lastRefreshAt": "2026-12-04T04:14:51.632Z"
     },
     "اخبار تازه از زمان واریز سود سهام عدالت": {
       "query": "اخبار تازه از زمان واریز سود سهام عدالت",
@@ -15502,7 +15516,7 @@
         "sassuolo"
       ],
       "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T03:14:52.355Z",
       "refreshOnly": false,
@@ -15594,7 +15608,7 @@
         "ساسوئولو"
       ],
       "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T02:54:31.326Z",
       "refreshOnly": false,
@@ -15640,7 +15654,7 @@
         "sassuolo"
       ],
       "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T03:54:41.368Z"
     },
@@ -15663,7 +15677,7 @@
         "فولام"
       ],
       "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T03:14:52.358Z",
       "refreshOnly": false,
@@ -15708,7 +15722,7 @@
       "trendKeywords": [
         "انویدیا"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T03:14:52.358Z",
@@ -15731,7 +15745,7 @@
       "trendKeywords": [
         "انویدیا"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T03:54:41.368Z",
@@ -15741,33 +15755,35 @@
     "سی ان بی سی تراشه های انویدیا در آموزش هوش مصنوعی ماهواره مورد استفاده سپاه نقش داشتند": {
       "query": "سی‌ان‌بی‌سی: تراشه‌های انویدیا در آموزش هوش مصنوعی ماهواره مورد استفاده سپاه نقش داشتند",
       "normalized": "سی ان بی سی تراشه های انویدیا در آموزش هوش مصنوعی ماهواره مورد استفاده سپاه نقش داشتند",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-04T01:29:04.785Z",
-      "lastAttemptAt": "2026-12-04T02:34:33.622Z",
+      "lastAttemptAt": "2026-12-04T04:14:51.632Z",
       "lastError": null,
       "trendTitle": "انویدیا",
-      "trendTraffic": 500,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Thu, 3 Dec 2026 14:30:00 -0800",
       "trendKeywords": [
         "انویدیا"
       ],
-      "lastTrendSeenAt": "2026-12-04T02:54:00.234Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T02:34:33.622Z"
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-04T04:14:51.632Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T04:14:51.632Z"
     },
     "arkadiusz milik returns to juventus squad after 241 days out": {
       "query": "Arkadiusz Milik returns to Juventus squad after 241 days out",
       "normalized": "arkadiusz milik returns to juventus squad after 241 days out",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-04T01:29:04.785Z",
-      "lastAttemptAt": "2026-12-04T02:34:33.622Z",
+      "lastAttemptAt": "2026-12-04T04:14:51.632Z",
       "lastError": null,
       "trendTitle": "juventus vs sassuolo",
       "trendTraffic": 500,
@@ -15777,10 +15793,12 @@
         "vs",
         "sassuolo"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:34:04.319Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T02:34:33.622Z"
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-04T04:14:51.632Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T04:14:51.632Z"
     },
     "every word roberto de zerbi said on which tottenham player needs to improve": {
       "query": "Every word Roberto De Zerbi said on which Tottenham player needs to improve",
@@ -15920,8 +15938,8 @@
         "vs",
         "sassuolo"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:34:04.319Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T03:34:57.062Z"
     },
@@ -15964,7 +15982,7 @@
         "vs",
         "fulham"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T03:14:52.358Z"
@@ -16008,7 +16026,7 @@
         "انویدیا"
       ],
       "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T03:14:52.362Z"
     },
@@ -16029,7 +16047,7 @@
         "اسماعیل",
         "قلیزاده"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T03:34:57.067Z"
@@ -16051,7 +16069,7 @@
         "اسماعیل",
         "قلیزاده"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T03:34:57.067Z"
@@ -16073,7 +16091,7 @@
         "اسماعیل",
         "قلیزاده"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T03:34:57.067Z"
@@ -16094,7 +16112,7 @@
       "trendKeywords": [
         "شهید"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T03:54:41.377Z"
@@ -16115,10 +16133,50 @@
       "trendKeywords": [
         "شهید"
       ],
-      "lastTrendSeenAt": "2026-12-04T03:53:59.354Z",
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T03:54:41.377Z"
+    },
+    "خلاصه بازی رئال بارسلونا اتلتیکو مادرید ۲ ۱ هفته بیست وسوم لالیگا اسپانیا دیجی کالا مگ": {
+      "query": "خلاصه بازی رئال بارسلونا – اتلتیکو مادرید؛ ۲ – ۱ (هفته بیست‌وسوم لالیگا اسپانیا) • دیجی‌کالا مگ",
+      "normalized": "خلاصه بازی رئال بارسلونا اتلتیکو مادرید ۲ ۱ هفته بیست وسوم لالیگا اسپانیا دیجی کالا مگ",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T04:14:02.745Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "لامین یامال",
+      "trendTraffic": 20000,
+      "trendPublishedAt": "Thu, 3 Dec 2026 19:50:00 -0800",
+      "trendKeywords": [
+        "لامین",
+        "یامال"
+      ],
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
+      "activeInLatestFeed": true
+    },
+    "چه بخواید چه نخواید بهترین ترکیب در نبود بازیکنان کلیدی همینه ولی فلیک با لجبازی تمام تیمو اینجوری نمیچینه": {
+      "query": "چه بخواید چه نخواید بهترین ترکیب در نبود بازیکنان کلیدی همینه ولی فلیک با لجبازی تمام تیمو اینجوری نمیچینه😡",
+      "normalized": "چه بخواید چه نخواید بهترین ترکیب در نبود بازیکنان کلیدی همینه ولی فلیک با لجبازی تمام تیمو اینجوری نمیچینه",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T04:14:02.746Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "لامین یامال",
+      "trendTraffic": 20000,
+      "trendPublishedAt": "Thu, 3 Dec 2026 19:50:00 -0800",
+      "trendKeywords": [
+        "لامین",
+        "یامال"
+      ],
+      "lastTrendSeenAt": "2026-12-04T04:14:02.746Z",
+      "activeInLatestFeed": true
     }
   },
   "items": {
@@ -34244,7 +34302,7 @@
       "sender_name": "خدیجه",
       "category_id": 1,
       "duration": 112,
-      "visit_count": 112924,
+      "visit_count": 112927,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -34272,10 +34330,21 @@
             "سرلشکر"
           ],
           "page": 1
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-17T16:45:52.281Z",
-      "lastMetricsFetchedAt": "2026-11-17T16:45:33.371Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:42.352Z"
     },
     "ERtvl9B": {
       "video_code": "ERtvl9B",
@@ -34718,10 +34787,21 @@
             "قم"
           ],
           "page": 7
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T05:55:14.308Z",
-      "lastMetricsFetchedAt": "2026-12-03T05:54:54.784Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:43.428Z"
     },
     "05wG0MH": {
       "video_code": "05wG0MH",
@@ -35236,10 +35316,21 @@
             "مشهد"
           ],
           "page": 11
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T04:14:48.044Z",
-      "lastMetricsFetchedAt": "2026-12-02T04:14:34.981Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:44.408Z"
     },
     "n5y00Wa": {
       "video_code": "n5y00Wa",
@@ -47778,7 +47869,7 @@
       "sender_name": "الناز",
       "category_id": 8,
       "duration": 60,
-      "visit_count": 15482,
+      "visit_count": 15483,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -47849,10 +47940,21 @@
             "قم"
           ],
           "page": 11
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T05:55:14.309Z",
-      "lastMetricsFetchedAt": "2026-12-03T05:54:59.259Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.636Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:47.464Z"
     },
     "W7H6ose": {
       "video_code": "W7H6ose",
@@ -49214,7 +49316,7 @@
       "sender_name": "MEHDI",
       "category_id": 22,
       "duration": 1244,
-      "visit_count": 76509,
+      "visit_count": 76524,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -49251,10 +49353,21 @@
             "gta"
           ],
           "page": 7
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:41.178Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:42.352Z"
     },
     "S57b34q": {
       "video_code": "S57b34q",
@@ -52135,10 +52248,21 @@
             "قم"
           ],
           "page": 4
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T06:55:54.384Z",
-      "lastMetricsFetchedAt": "2026-12-03T06:55:53.278Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:42.352Z"
     },
     "URGHyBj": {
       "video_code": "URGHyBj",
@@ -52385,34 +52509,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-02T03:14:56.510Z",
       "lastMetricsFetchedAt": "2026-12-02T03:14:38.728Z"
-    },
-    "XmkYt2J": {
-      "video_code": "XmkYt2J",
-      "title": "نماهنگ فرشته های زمینی - گروه سرود شمیم یاس مسعودیه تهران",
-      "sender_name": "محمد",
-      "category_id": 9,
-      "duration": 249,
-      "visit_count": 36834,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "هوای تهران",
-          "trendTitle": "هوای تهران",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 2 Nov 2026 13:30:00 -0800",
-          "trendKeywords": [
-            "هوای",
-            "تهران"
-          ],
-          "page": 26
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T22:16:57.081Z"
     },
     "yP4DpB1": {
       "video_code": "yP4DpB1",
@@ -56202,33 +56298,6 @@
       "category_id": 3,
       "duration": 2847,
       "visit_count": 49360,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "شکار دو فروند پهپاد شناسایی آمریکایی از نوع MQM-170 در آسمان جنوب",
-          "trendTitle": "پهپاد",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 2 Nov 2026 18:10:00 -0800",
-          "trendKeywords": [
-            "پهپاد"
-          ],
-          "page": 17
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T04:05:15.883Z"
-    },
-    "qsFpXq8": {
-      "video_code": "qsFpXq8",
-      "title": "سریال تازه عروس قسمت 173 دوبله فارسی",
-      "sender_name": "سریال نما",
-      "category_id": 3,
-      "duration": 2691,
-      "visit_count": 36828,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -62377,34 +62446,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-03T05:06:09.144Z"
     },
-    "MsjZ08Q": {
-      "video_code": "MsjZ08Q",
-      "title": "فیلم سینمایی عروس خیابان فرشته",
-      "sender_name": "سینما",
-      "category_id": 3,
-      "duration": 63,
-      "visit_count": 36902,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "فرشته حسینی",
-          "trendTitle": "فرشته حسینی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 2 Nov 2026 20:30:00 -0800",
-          "trendKeywords": [
-            "فرشته",
-            "حسینی"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T05:06:09.144Z"
-    },
     "59TJa8W": {
       "video_code": "59TJa8W",
       "title": "بهروز وثوقی شهاب حسینی را به گریه انداخت",
@@ -64441,7 +64482,7 @@
       "sender_name": "فالو مساوی با فالو",
       "category_id": 8,
       "duration": 448,
-      "visit_count": 43908,
+      "visit_count": 43913,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -64459,9 +64500,21 @@
             "هدایتی"
           ],
           "page": 5
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-11-03T10:07:04.994Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.636Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:48.612Z"
     },
     "p7HwPrv": {
       "video_code": "p7HwPrv",
@@ -71320,7 +71373,7 @@
       "sender_name": "MEHDI",
       "category_id": 2,
       "duration": 1258,
-      "visit_count": 86632,
+      "visit_count": 86687,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -71347,10 +71400,21 @@
             "gta"
           ],
           "page": 3
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:37.773Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:42.352Z"
     },
     "cZKCJmV": {
       "video_code": "cZKCJmV",
@@ -71358,7 +71422,7 @@
       "sender_name": "MEHDI",
       "category_id": 11,
       "duration": 1527,
-      "visit_count": 116050,
+      "visit_count": 116078,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -71385,10 +71449,21 @@
             "gta"
           ],
           "page": 3
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:37.773Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:42.352Z"
     },
     "LXVwLrS": {
       "video_code": "LXVwLrS",
@@ -71396,7 +71471,7 @@
       "sender_name": "MEHDI",
       "category_id": 17,
       "duration": 1257,
-      "visit_count": 78429,
+      "visit_count": 78467,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -71423,10 +71498,21 @@
             "gta"
           ],
           "page": 3
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:37.773Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:42.352Z"
     },
     "WsSnTvA": {
       "video_code": "WsSnTvA",
@@ -71434,7 +71520,7 @@
       "sender_name": "MEHDI",
       "category_id": 17,
       "duration": 1809,
-      "visit_count": 97632,
+      "visit_count": 97673,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -71461,10 +71547,21 @@
             "gta"
           ],
           "page": 3
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:37.773Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:43.428Z"
     },
     "2rninfJ": {
       "video_code": "2rninfJ",
@@ -71472,7 +71569,7 @@
       "sender_name": "MEHDI",
       "category_id": 2,
       "duration": 827,
-      "visit_count": 95771,
+      "visit_count": 95855,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -71499,10 +71596,21 @@
             "gta"
           ],
           "page": 3
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:37.773Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:43.428Z"
     },
     "3dmCJHO": {
       "video_code": "3dmCJHO",
@@ -71510,7 +71618,7 @@
       "sender_name": "MEHDI",
       "category_id": 17,
       "duration": 1181,
-      "visit_count": 117676,
+      "visit_count": 117696,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -71537,10 +71645,21 @@
             "gta"
           ],
           "page": 3
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:37.773Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:43.428Z"
     },
     "xpXPL56": {
       "video_code": "xpXPL56",
@@ -71548,7 +71667,7 @@
       "sender_name": "MEHDI",
       "category_id": 22,
       "duration": 1217,
-      "visit_count": 67989,
+      "visit_count": 68008,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -71575,10 +71694,21 @@
             "gta"
           ],
           "page": 4
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:38.727Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:43.428Z"
     },
     "xu1ZoTl": {
       "video_code": "xu1ZoTl",
@@ -71586,7 +71716,7 @@
       "sender_name": "MEHDI",
       "category_id": 17,
       "duration": 1071,
-      "visit_count": 96383,
+      "visit_count": 96400,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -71613,10 +71743,21 @@
             "gta"
           ],
           "page": 4
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:38.727Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:43.428Z"
     },
     "o7piazo": {
       "video_code": "o7piazo",
@@ -71663,10 +71804,21 @@
             "vi"
           ],
           "page": 4
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T21:10:35.234Z",
-      "lastMetricsFetchedAt": "2026-12-03T21:10:20.766Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:43.428Z"
     },
     "zrKIOWI": {
       "video_code": "zrKIOWI",
@@ -71832,7 +71984,7 @@
       "sender_name": "MEHDI",
       "category_id": 17,
       "duration": 1295,
-      "visit_count": 80496,
+      "visit_count": 80541,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -71859,10 +72011,21 @@
             "gta"
           ],
           "page": 4
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:38.727Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:44.408Z"
     },
     "QwCVK0D": {
       "video_code": "QwCVK0D",
@@ -71870,7 +72033,7 @@
       "sender_name": "MEHDI",
       "category_id": 2,
       "duration": 1332,
-      "visit_count": 76296,
+      "visit_count": 76331,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -71897,10 +72060,21 @@
             "gta"
           ],
           "page": 4
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:38.727Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:43.428Z"
     },
     "5QC3yCL": {
       "video_code": "5QC3yCL",
@@ -71908,7 +72082,7 @@
       "sender_name": "MEHDI",
       "category_id": 11,
       "duration": 250,
-      "visit_count": 67765,
+      "visit_count": 67777,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -71935,10 +72109,21 @@
             "gta"
           ],
           "page": 4
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:38.727Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:44.408Z"
     },
     "9MiQfv6": {
       "video_code": "9MiQfv6",
@@ -71946,7 +72131,7 @@
       "sender_name": "MEHDI",
       "category_id": 17,
       "duration": 107,
-      "visit_count": 51152,
+      "visit_count": 51207,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -71973,10 +72158,21 @@
             "gta"
           ],
           "page": 4
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:38.727Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:44.408Z"
     },
     "kja3y2s": {
       "video_code": "kja3y2s",
@@ -71984,7 +72180,7 @@
       "sender_name": "MEHDI",
       "category_id": 29,
       "duration": 159,
-      "visit_count": 56636,
+      "visit_count": 56652,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -72011,10 +72207,21 @@
             "gta"
           ],
           "page": 4
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:38.727Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:44.408Z"
     },
     "Wg4VTb0": {
       "video_code": "Wg4VTb0",
@@ -72022,7 +72229,7 @@
       "sender_name": "MEHDI",
       "category_id": 17,
       "duration": 152,
-      "visit_count": 47683,
+      "visit_count": 47689,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -72049,10 +72256,21 @@
             "gta"
           ],
           "page": 4
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:38.727Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:44.408Z"
     },
     "Wu3GG1m": {
       "video_code": "Wu3GG1m",
@@ -72110,7 +72328,7 @@
       "sender_name": "MEHDI",
       "category_id": 1,
       "duration": 1045,
-      "visit_count": 48526,
+      "visit_count": 48554,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -72137,10 +72355,21 @@
             "gta"
           ],
           "page": 4
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:38.727Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:44.408Z"
     },
     "rurP9NH": {
       "video_code": "rurP9NH",
@@ -72148,7 +72377,7 @@
       "sender_name": "MEHDI",
       "category_id": 17,
       "duration": 1016,
-      "visit_count": 51944,
+      "visit_count": 51956,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -72175,10 +72404,21 @@
             "gta"
           ],
           "page": 4
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.297Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:38.727Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:44.408Z"
     },
     "WZEhqEu": {
       "video_code": "WZEhqEu",
@@ -72384,7 +72624,7 @@
       "sender_name": "MEHDI",
       "category_id": 11,
       "duration": 1226,
-      "visit_count": 65785,
+      "visit_count": 65829,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -72411,10 +72651,21 @@
             "gta"
           ],
           "page": 5
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:39.654Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:44.408Z"
     },
     "BzQnL6e": {
       "video_code": "BzQnL6e",
@@ -72422,7 +72673,7 @@
       "sender_name": "MEHDI",
       "category_id": 11,
       "duration": 887,
-      "visit_count": 38766,
+      "visit_count": 38782,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -72449,10 +72700,21 @@
             "gta"
           ],
           "page": 5
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:39.654Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:45.448Z"
     },
     "R2gaKaZ": {
       "video_code": "R2gaKaZ",
@@ -72572,7 +72834,7 @@
       "sender_name": "MEHDI",
       "category_id": 17,
       "duration": 1099,
-      "visit_count": 30496,
+      "visit_count": 30518,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -72599,10 +72861,21 @@
             "gta"
           ],
           "page": 5
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:39.654Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:45.448Z"
     },
     "pW2jqUI": {
       "video_code": "pW2jqUI",
@@ -72686,7 +72959,7 @@
       "sender_name": "MEHDI",
       "category_id": 11,
       "duration": 266,
-      "visit_count": 33320,
+      "visit_count": 33331,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -72713,10 +72986,21 @@
             "gta"
           ],
           "page": 5
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:39.654Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:45.448Z"
     },
     "2r9aS6Z": {
       "video_code": "2r9aS6Z",
@@ -72724,7 +73008,7 @@
       "sender_name": "MEHDI",
       "category_id": 11,
       "duration": 125,
-      "visit_count": 49081,
+      "visit_count": 49096,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -72751,10 +73035,21 @@
             "gta"
           ],
           "page": 5
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:39.654Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:45.448Z"
     },
     "oNZ8ftD": {
       "video_code": "oNZ8ftD",
@@ -72762,7 +73057,7 @@
       "sender_name": "MEHDI",
       "category_id": 17,
       "duration": 141,
-      "visit_count": 56722,
+      "visit_count": 56734,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -72789,10 +73084,21 @@
             "gta"
           ],
           "page": 5
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:39.654Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:46.462Z"
     },
     "67MDnFq": {
       "video_code": "67MDnFq",
@@ -72849,7 +73155,7 @@
       "sender_name": "MEHDI",
       "category_id": 4,
       "duration": 1097,
-      "visit_count": 38992,
+      "visit_count": 38994,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -72887,10 +73193,21 @@
             "اولیسه"
           ],
           "page": 3
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-12-01T23:25:10.543Z",
-      "lastMetricsFetchedAt": "2026-12-01T23:24:42.089Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:46.462Z"
     },
     "NA2OmFf": {
       "video_code": "NA2OmFf",
@@ -72936,7 +73253,7 @@
       "sender_name": "MEHDI",
       "category_id": 13,
       "duration": 154,
-      "visit_count": 39848,
+      "visit_count": 39858,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -72963,10 +73280,21 @@
             "gta"
           ],
           "page": 5
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:39.654Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:46.462Z"
     },
     "s8HnIJ8": {
       "video_code": "s8HnIJ8",
@@ -72974,7 +73302,7 @@
       "sender_name": "MEHDI",
       "category_id": 1,
       "duration": 1180,
-      "visit_count": 45385,
+      "visit_count": 45409,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -73001,10 +73329,21 @@
             "gta"
           ],
           "page": 6
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:40.419Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:46.462Z"
     },
     "XdxcAZG": {
       "video_code": "XdxcAZG",
@@ -73012,7 +73351,7 @@
       "sender_name": "MEHDI",
       "category_id": 1,
       "duration": 326,
-      "visit_count": 47683,
+      "visit_count": 47699,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -73039,10 +73378,21 @@
             "gta"
           ],
           "page": 6
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:40.419Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:44.408Z"
     },
     "EumYkRb": {
       "video_code": "EumYkRb",
@@ -73109,7 +73459,7 @@
       "sender_name": "MEHDI",
       "category_id": 17,
       "duration": 1173,
-      "visit_count": 37474,
+      "visit_count": 37504,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -73160,10 +73510,21 @@
             "gta"
           ],
           "page": 6
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:40.419Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.636Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:47.464Z"
     },
     "hLlQZmf": {
       "video_code": "hLlQZmf",
@@ -73457,7 +73818,7 @@
       "sender_name": "MEHDI",
       "category_id": 4,
       "duration": 783,
-      "visit_count": 34330,
+      "visit_count": 34338,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -73484,10 +73845,21 @@
             "gta"
           ],
           "page": 8
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:41.880Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:43.428Z"
     },
     "sd2bNRr": {
       "video_code": "sd2bNRr",
@@ -74845,7 +75217,7 @@
       "sender_name": "FilmKadeh",
       "category_id": 1,
       "duration": 112,
-      "visit_count": 23308,
+      "visit_count": 23315,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -74873,10 +75245,21 @@
             "سرلشکر"
           ],
           "page": 2
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-17T16:45:52.282Z",
-      "lastMetricsFetchedAt": "2026-11-17T16:45:34.321Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.638Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:50.722Z"
     },
     "7OUmbRg": {
       "video_code": "7OUmbRg",
@@ -84499,34 +84882,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-04T03:21:52.908Z"
     },
-    "bRbzA13": {
-      "video_code": "bRbzA13",
-      "title": "انیمه وان پیس قسمت 435 دوبله فارسی",
-      "sender_name": "انیمه فقط دوبله",
-      "category_id": 21,
-      "duration": 1435,
-      "visit_count": 36909,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سوخو-۳۵",
-          "trendTitle": "سوخو-۳۵",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 3 Nov 2026 18:20:00 -0800",
-          "trendKeywords": [
-            "سوخو",
-            "۳۵"
-          ],
-          "page": 25
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.908Z"
-    },
     "u3OArGo": {
       "video_code": "u3OArGo",
       "title": "سریال گودال قسمت 135 دوبله فارسی",
@@ -85203,34 +85558,6 @@
       "visit_count": 120017,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سوخو-۳۵",
-          "trendTitle": "سوخو-۳۵",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 3 Nov 2026 18:20:00 -0800",
-          "trendKeywords": [
-            "سوخو",
-            "۳۵"
-          ],
-          "page": 28
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.909Z"
-    },
-    "iWRjV28": {
-      "video_code": "iWRjV28",
-      "title": "ستاره شمالی قسمت 35 دوبله فارسی",
-      "sender_name": "( دنیای فیلم و سریال )",
-      "category_id": 3,
-      "duration": 3788,
-      "visit_count": 36870,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -89048,7 +89375,7 @@
       "visit_count": 49272,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T03:54:39.627Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:42.352Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -89073,9 +89400,20 @@
             "شهید"
           ],
           "page": 14
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T03:54:41.376Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z"
     },
     "0gQRRBC": {
       "video_code": "0gQRRBC",
@@ -105762,35 +106100,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T17:25:47.893Z"
     },
-    "fh2kAVz": {
-      "video_code": "fh2kAVz",
-      "title": "سریال افسانه فی Legend of Fei فصل 1 قسمت 50 ( آخر ) دوبله فارسی",
-      "sender_name": "Mehrshad",
-      "category_id": 3,
-      "duration": 2774,
-      "visit_count": 36938,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T17:25:47.861Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قسمت آخر برنامه شفرونی با حضور الهام اخوان و محمد شعبان‌پور (امشب ۲۵ آبان ۱۴۰۵)",
-          "trendTitle": "محمد شعبانپور",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "شعبانپور"
-          ],
-          "page": 50
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T17:25:47.893Z"
-    },
     "U3Yaqzz": {
       "video_code": "U3Yaqzz",
       "title": "سریال بازگشت ایلجیما قسمت ۲۴ (آخر) دوبله فارسی",
@@ -106480,34 +106789,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-29T23:29:44.937Z"
-    },
-    "c8tDZRM": {
-      "video_code": "c8tDZRM",
-      "title": "فیلم جنگی و اکشن مبارزه روسها با داعش در سوریه",
-      "sender_name": "Ali✅",
-      "category_id": 3,
-      "duration": 5943,
-      "visit_count": 36893,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:25:24.888Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سوریه",
-          "trendTitle": "سوریه",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 17 Nov 2026 09:30:00 -0800",
-          "trendKeywords": [
-            "سوریه"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T17:25:48.146Z"
     },
     "Gau8t1I": {
       "video_code": "Gau8t1I",
@@ -120659,34 +120940,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T08:07:23.248Z"
     },
-    "o0IsfqV": {
-      "video_code": "o0IsfqV",
-      "title": "آموزش آشپزی مینیاتوری // کیک دو طبقه مینیاتوری // کیک خامه شکلاتی رنگارنگ //",
-      "sender_name": "‫سید حمید حوائجی",
-      "category_id": 7,
-      "duration": 235,
-      "visit_count": 36833,
-      "create_date": "1 سال پیش",
-      "styled_create_date": "1 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T08:06:55.633Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "آشپزی",
-          "trendTitle": "آشپزی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 17 Nov 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "آشپزی"
-          ],
-          "page": 45
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T08:07:23.248Z"
-    },
     "dTyPBBU": {
       "video_code": "dTyPBBU",
       "title": "کمدی مرد عنکبوتی در دنیای واقعی ، آشپزی و شنا و بازی با تیم مرد عنکبوتی",
@@ -121000,35 +121253,6 @@
             "پدر"
           ],
           "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T16:05:22.699Z"
-    },
-    "kOWYEBE": {
-      "video_code": "kOWYEBE",
-      "title": "استوری روز پدر فوت شده از طرف دختر/ پدر آسمانی روزت مبارک",
-      "sender_name": "فیلو فیلم تک",
-      "category_id": 28,
-      "duration": 24,
-      "visit_count": 36899,
-      "create_date": "10 ماه پیش",
-      "styled_create_date": "10 ماه پیش",
-      "lastMetricsFetchedAt": "2026-11-18T16:05:03.524Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "روز پدر",
-          "trendTitle": "روز پدر",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 18 Nov 2026 00:40:00 -0800",
-          "trendKeywords": [
-            "روز",
-            "پدر"
-          ],
-          "page": 4
         }
       ],
       "lastTrendMatchedAt": "2026-11-18T16:05:22.699Z"
@@ -135894,10 +136118,10 @@
       "sender_name": "MEHDI",
       "category_id": 1,
       "duration": 991,
-      "visit_count": 45985,
+      "visit_count": 46016,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T11:14:43.196Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:45.448Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -135926,9 +136150,20 @@
             "ای"
           ],
           "page": 10
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T11:15:32.363Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z"
     },
     "SAk4x4C": {
       "video_code": "SAk4x4C",
@@ -135977,10 +136212,10 @@
       "sender_name": "علی ایکس شات",
       "category_id": 9,
       "duration": 1181,
-      "visit_count": 68624,
+      "visit_count": 68655,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T11:14:40.965Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:42.352Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -135997,9 +136232,20 @@
             "ای"
           ],
           "page": 7
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T11:15:32.362Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z"
     },
     "KSWGfso": {
       "video_code": "KSWGfso",
@@ -136108,10 +136354,10 @@
       "sender_name": "kurdking",
       "category_id": 9,
       "duration": 1165,
-      "visit_count": 52109,
+      "visit_count": 52122,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T11:14:41.648Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:42.352Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -136128,9 +136374,20 @@
             "ای"
           ],
           "page": 8
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T11:15:32.362Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z"
     },
     "cGrOclm": {
       "video_code": "cGrOclm",
@@ -136138,10 +136395,10 @@
       "sender_name": "خدیجه",
       "category_id": 21,
       "duration": 1199,
-      "visit_count": 40260,
+      "visit_count": 40318,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T11:14:41.648Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:42.352Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -136158,9 +136415,20 @@
             "ای"
           ],
           "page": 8
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T11:15:32.362Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z"
     },
     "oyhVanz": {
       "video_code": "oyhVanz",
@@ -136280,10 +136548,10 @@
       "sender_name": "MEHDI",
       "category_id": 1,
       "duration": 1063,
-      "visit_count": 45484,
+      "visit_count": 45519,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T11:14:42.455Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:43.428Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -136300,9 +136568,20 @@
             "ای"
           ],
           "page": 9
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T11:15:32.362Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z"
     },
     "w4BXio1": {
       "video_code": "w4BXio1",
@@ -136310,10 +136589,10 @@
       "sender_name": "MEHDI",
       "category_id": 8,
       "duration": 1146,
-      "visit_count": 121274,
+      "visit_count": 121339,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T11:14:42.455Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:41.271Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -136330,9 +136609,20 @@
             "ای"
           ],
           "page": 9
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T11:15:32.362Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.633Z"
     },
     "c7nriW7": {
       "video_code": "c7nriW7",
@@ -136495,46 +136785,16 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T11:15:32.362Z"
     },
-    "fGOVRYl": {
-      "video_code": "fGOVRYl",
-      "title": "دستگاه چاپ پول جی تی ای وی ..علی ایکس شات گیم",
-      "sender_name": "علی ‌ایکس شات گیم",
-      "category_id": 17,
-      "duration": 760,
-      "visit_count": 36905,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T11:14:43.196Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "جی تی ای",
-          "trendTitle": "جی تی ای ۶",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 18 Nov 2026 02:20:00 -0800",
-          "trendKeywords": [
-            "جی",
-            "تی",
-            "ای"
-          ],
-          "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T11:15:32.362Z"
-    },
     "s7ZUQVQ": {
       "video_code": "s7ZUQVQ",
       "title": "احمد رکسا،دزدی از خونه ترور بزرگ ترین دزدی جی تی ای",
       "sender_name": "MEHDI",
       "category_id": 1,
       "duration": 785,
-      "visit_count": 52693,
+      "visit_count": 52733,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T11:14:43.196Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:45.448Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -136551,9 +136811,20 @@
             "ای"
           ],
           "page": 10
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T11:15:32.363Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z"
     },
     "eORRIYb": {
       "video_code": "eORRIYb",
@@ -136561,10 +136832,10 @@
       "sender_name": "kurdking",
       "category_id": 1,
       "duration": 753,
-      "visit_count": 65775,
+      "visit_count": 65788,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T11:14:43.196Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:45.448Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -136581,9 +136852,20 @@
             "ای"
           ],
           "page": 10
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T11:15:32.363Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z"
     },
     "c2x0xAH": {
       "video_code": "c2x0xAH",
@@ -136782,10 +137064,10 @@
       "sender_name": "MEHDI",
       "category_id": 1,
       "duration": 1483,
-      "visit_count": 38313,
+      "visit_count": 38402,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T11:45:06.436Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:46.462Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -136814,9 +137096,20 @@
             "ای"
           ],
           "page": 23
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T11:45:28.874Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z"
     },
     "DTu4JQU": {
       "video_code": "DTu4JQU",
@@ -136854,10 +137147,10 @@
       "sender_name": "MEHDI",
       "category_id": 1,
       "duration": 1466,
-      "visit_count": 35803,
-      "create_date": "1 سال پیش",
-      "styled_create_date": "1 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T11:45:06.436Z",
+      "visit_count": 35897,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:47.464Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -136886,9 +137179,20 @@
             "ای"
           ],
           "page": 23
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T11:45:28.874Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.636Z"
     },
     "u2mM2zx": {
       "video_code": "u2mM2zx",
@@ -138931,36 +139235,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-18T12:25:28.830Z"
-    },
-    "v64Rzha": {
-      "video_code": "v64Rzha",
-      "title": "سریال کره ای راننده تاکسی قسمت 6 دوبله فارسی Taxi Driver",
-      "sender_name": "آماندا",
-      "category_id": 3,
-      "duration": 3559,
-      "visit_count": 36820,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T12:24:40.372Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "جی تی ای ۶",
-          "trendTitle": "جی تی ای ۶",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Wed, 18 Nov 2026 02:20:00 -0800",
-          "trendKeywords": [
-            "جی",
-            "تی",
-            "ای"
-          ],
-          "page": 44
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T12:25:28.831Z"
     },
     "biz41TW": {
       "video_code": "biz41TW",
@@ -150688,10 +150962,10 @@
       "sender_name": "حمید",
       "category_id": 1,
       "duration": 168,
-      "visit_count": 141501,
+      "visit_count": 141502,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:24.968Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:27.516Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -150735,7 +151009,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.326Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.631Z"
     },
     "nwc044B": {
       "video_code": "nwc044B",
@@ -150787,7 +151061,7 @@
       "visit_count": 44239,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:24.968Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:29.072Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -150831,7 +151105,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.326Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.631Z"
     },
     "GDeBw5D": {
       "video_code": "GDeBw5D",
@@ -150842,7 +151116,7 @@
       "visit_count": 65913,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:26.212Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:29.072Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -150886,7 +151160,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.326Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.631Z"
     },
     "NOpQd3b": {
       "video_code": "NOpQd3b",
@@ -150897,7 +151171,7 @@
       "visit_count": 109177,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:24.968Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:27.516Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -150941,7 +151215,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.325Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.631Z"
     },
     "aSAN2IP": {
       "video_code": "aSAN2IP",
@@ -150952,7 +151226,7 @@
       "visit_count": 75917,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:24.968Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:29.072Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -150996,7 +151270,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.325Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.631Z"
     },
     "Jth1kKd": {
       "video_code": "Jth1kKd",
@@ -151170,10 +151444,10 @@
       "sender_name": "فیلم و سریال ایرانی #سریال_نما",
       "category_id": 8,
       "duration": 847,
-      "visit_count": 50853,
+      "visit_count": 50892,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-19T19:25:34.028Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:44.408Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -151188,9 +151462,20 @@
             "ریاض"
           ],
           "page": 1
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-19T19:26:18.637Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z"
     },
     "ttvXyAh": {
       "video_code": "ttvXyAh",
@@ -152495,10 +152780,10 @@
       "sender_name": "یوتیوب فارسی",
       "category_id": 11,
       "duration": 639,
-      "visit_count": 92306,
+      "visit_count": 92374,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-19T19:25:31.997Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:41.271Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -152514,9 +152799,20 @@
             "تاجرنیا"
           ],
           "page": 34
+        },
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-11-19T19:26:18.628Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.633Z"
     },
     "06MRGbM": {
       "video_code": "06MRGbM",
@@ -181395,35 +181691,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-27T18:35:41.609Z"
     },
-    "u1lAnCU": {
-      "video_code": "u1lAnCU",
-      "title": "آموزش تزیین دیوار اتاق با پروانه های کاغذی(لطفاً یه صلوات بفرست)",
-      "sender_name": "❤لبیک یامهدی❤لبیک یاخامنه ای❤",
-      "category_id": 7,
-      "duration": 336,
-      "visit_count": 36884,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-27T18:35:15.329Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پروانه سلحشوری",
-          "trendTitle": "پروانه سلحشوری",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 27 Nov 2026 08:50:00 -0800",
-          "trendKeywords": [
-            "پروانه",
-            "سلحشوری"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-27T18:35:41.610Z"
-    },
     "L79ERXm": {
       "video_code": "L79ERXm",
       "title": "فيلم لورفته \"تجاوز جنسى\" مدير بيمه به منشى دختر !",
@@ -188029,35 +188296,6 @@
       "category_id": 1,
       "duration": 509,
       "visit_count": 55367,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-30T07:19:53.942Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "تورم در ایران",
-          "trendTitle": "تورم در ایران",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 29 Nov 2026 22:40:00 -0800",
-          "trendKeywords": [
-            "تورم",
-            "ایران"
-          ],
-          "page": 18
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-30T07:20:10.649Z"
-    },
-    "bSPRCi8": {
-      "video_code": "bSPRCi8",
-      "title": "سرقت مسلحانه طلا فروشی در ایران!",
-      "sender_name": "سعید",
-      "category_id": 1,
-      "duration": 304,
-      "visit_count": 36897,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "lastMetricsFetchedAt": "2026-11-30T07:19:53.942Z",
@@ -195569,35 +195807,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-02T23:45:01.514Z"
     },
-    "n91ZY9N": {
-      "video_code": "n91ZY9N",
-      "title": "فیلم توضیح لحظه مسمومیت دانش آموزان و معلم اصفهانی",
-      "sender_name": "آرامش",
-      "category_id": 1,
-      "duration": 142,
-      "visit_count": 36820,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T23:44:55.147Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "دانشجو معلم",
-          "trendTitle": "دانشجو معلم",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 29 Nov 2026 21:10:00 -0800",
-          "trendKeywords": [
-            "دانشجو",
-            "معلم"
-          ],
-          "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-02T23:45:01.514Z"
-    },
     "BCTEEUl": {
       "video_code": "BCTEEUl",
       "title": "حمله تروریستی به معلم انرژی اتمی ( توضیح رو بخوانید )",
@@ -195998,34 +196207,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-03T00:29:54.882Z"
-    },
-    "r3tPV5R": {
-      "video_code": "r3tPV5R",
-      "title": "آموزش دانلود ترسناک ترین بازی دنیا/بازی مومو",
-      "sender_name": "ژیار گیم✔",
-      "category_id": 7,
-      "duration": 26,
-      "visit_count": 36823,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T02:04:18.822Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "کومو",
-          "trendTitle": "کومو",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 2 Dec 2026 13:20:00 -0800",
-          "trendKeywords": [
-            "کومو"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-03T02:04:28.543Z"
     },
     "xZMrsIa": {
       "video_code": "xZMrsIa",
@@ -200276,10 +200457,10 @@
       "sender_name": "مووی لند",
       "category_id": 4,
       "duration": 82,
-      "visit_count": 40432,
+      "visit_count": 40433,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:20.325Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:23.621Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -200297,7 +200478,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.325Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.630Z"
     },
     "b5W1nB3": {
       "video_code": "b5W1nB3",
@@ -200308,7 +200489,7 @@
       "visit_count": 54224,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:20.325Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:23.621Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -200326,7 +200507,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.325Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.630Z"
     },
     "L3tR2hV": {
       "video_code": "L3tR2hV",
@@ -200337,7 +200518,7 @@
       "visit_count": 66347,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:20.325Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:23.621Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -200355,7 +200536,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.324Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.630Z"
     },
     "1cr9s43": {
       "video_code": "1cr9s43",
@@ -200366,7 +200547,7 @@
       "visit_count": 41529,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:21.631Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:23.621Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -200384,7 +200565,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.325Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.630Z"
     },
     "ZiPqP5V": {
       "video_code": "ZiPqP5V",
@@ -200395,7 +200576,7 @@
       "visit_count": 38674,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:22.820Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:25.954Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -200413,7 +200594,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.325Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.630Z"
     },
     "eNcohrD": {
       "video_code": "eNcohrD",
@@ -200424,7 +200605,7 @@
       "visit_count": 22941,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:24.968Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:27.516Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -200457,7 +200638,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.325Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.631Z"
     },
     "597tyST": {
       "video_code": "597tyST",
@@ -200468,7 +200649,7 @@
       "visit_count": 24011,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:24.968Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:27.516Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -200501,7 +200682,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.325Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.631Z"
     },
     "5QZhnL5": {
       "video_code": "5QZhnL5",
@@ -200512,7 +200693,7 @@
       "visit_count": 16746,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:24.968Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:27.516Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -200545,7 +200726,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.325Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.631Z"
     },
     "bcfKYVf": {
       "video_code": "bcfKYVf",
@@ -200556,7 +200737,7 @@
       "visit_count": 35771,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:26.212Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:29.072Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -200589,7 +200770,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.326Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.631Z"
     },
     "SXVSJzU": {
       "video_code": "SXVSJzU",
@@ -200600,7 +200781,7 @@
       "visit_count": 20592,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:26.212Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:29.072Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -200633,7 +200814,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.326Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.631Z"
     },
     "PAPOdTv": {
       "video_code": "PAPOdTv",
@@ -200644,7 +200825,7 @@
       "visit_count": 14505,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:26.212Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:29.072Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -200677,7 +200858,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.326Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.631Z"
     },
     "sBnJBbi": {
       "video_code": "sBnJBbi",
@@ -200688,7 +200869,7 @@
       "visit_count": 15405,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:26.212Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:29.072Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -200721,7 +200902,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.326Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.631Z"
     },
     "7svCdYk": {
       "video_code": "7svCdYk",
@@ -200732,7 +200913,7 @@
       "visit_count": 32001,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T02:54:26.212Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:29.072Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -200765,7 +200946,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T02:54:31.326Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.631Z"
     },
     "9IVMsDt": {
       "video_code": "9IVMsDt",
@@ -200776,7 +200957,7 @@
       "visit_count": 55327,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:47.544Z",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:31.033Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -200796,7 +200977,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.005Z"
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.632Z"
     },
     "pdC47Nu": {
       "video_code": "pdC47Nu",
@@ -203124,8 +203305,443 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-04T03:54:41.377Z"
+    },
+    "v9MqSsL": {
+      "video_code": "v9MqSsL",
+      "title": "احمد رکسا،سگ فرانکلین نفرین شده آخرین ویدیو چاپ",
+      "sender_name": "MEHDI",
+      "category_id": 13,
+      "duration": 900,
+      "visit_count": 65186,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:36.339Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.633Z"
+    },
+    "yCefuYA": {
+      "video_code": "yCefuYA",
+      "title": "احمد قلی ترسناک",
+      "sender_name": "ویدیو کده",
+      "category_id": 6,
+      "duration": 31,
+      "visit_count": 1000242,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:41.271Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 6
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.633Z"
+    },
+    "qsiorEL": {
+      "video_code": "qsiorEL",
+      "title": "احمد قلی ترسناک ممد قلی",
+      "sender_name": "رضا ۱۵۵",
+      "category_id": 6,
+      "duration": 31,
+      "visit_count": 304010,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:39.203Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.633Z"
+    },
+    "5QS0AwQ": {
+      "video_code": "5QS0AwQ",
+      "title": "احمد رکسا،فرانکلین تبدیل به ونوم شد! خیانت به همه",
+      "sender_name": "MEHDI",
+      "category_id": 2,
+      "duration": 1327,
+      "visit_count": 60824,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:40.256Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.633Z"
+    },
+    "J53zIym": {
+      "video_code": "J53zIym",
+      "title": "ویدئو احمد رکسا",
+      "sender_name": "AmirGamer89",
+      "category_id": 9,
+      "duration": 1037,
+      "visit_count": 55123,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:42.352Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z"
+    },
+    "r5baaSi": {
+      "video_code": "r5baaSi",
+      "title": "ویدئو احمد رکسا",
+      "sender_name": "AmirGamer89",
+      "category_id": 9,
+      "duration": 881,
+      "visit_count": 42888,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:42.352Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z"
+    },
+    "35hfcKB": {
+      "video_code": "35hfcKB",
+      "title": "اجرای زنده افتضاح احمد ایراندوست درخیابان که مورد انتقادشدید تماشاگران قرار گرفت",
+      "sender_name": "اسنیک مامانی (فالو لطفا)",
+      "category_id": 9,
+      "duration": 87,
+      "visit_count": 282965,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:43.428Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z"
+    },
+    "2A4m7qB": {
+      "video_code": "2A4m7qB",
+      "title": "مرگ احمد به دست عمر سریال خواهران و برادران قسمت جدید",
+      "sender_name": "نبض تو",
+      "category_id": 3,
+      "duration": 176,
+      "visit_count": 276549,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:44.408Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z"
+    },
+    "EXK7Aw3": {
+      "video_code": "EXK7Aw3",
+      "title": "احمد رکسا چالش ۲۴ ساعت زندگی با ۵ دلار",
+      "sender_name": "یوتیوب فارسی",
+      "category_id": 6,
+      "duration": 803,
+      "visit_count": 40719,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:45.448Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z"
+    },
+    "dY8bhYN": {
+      "video_code": "dY8bhYN",
+      "title": "مرگ عمر توسط احمد سریال خواهران و برادران",
+      "sender_name": "نبض تو",
+      "category_id": 3,
+      "duration": 201,
+      "visit_count": 81252,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:45.448Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z"
+    },
+    "r6wYJDe": {
+      "video_code": "r6wYJDe",
+      "title": "علی گریزی و ایکس شات با احمد رکسا دوستیمون تموم شد",
+      "sender_name": "یوتیوب فارسی",
+      "category_id": 17,
+      "duration": 682,
+      "visit_count": 38908,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:45.448Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z"
+    },
+    "ti4itwu": {
+      "video_code": "ti4itwu",
+      "title": "احمد رکسا،فرانکلین و سگش با هم ناپدید شدن پایان مخفی",
+      "sender_name": "MEHDI",
+      "category_id": 13,
+      "duration": 936,
+      "visit_count": 37372,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:46.462Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z"
+    },
+    "0fH80pk": {
+      "video_code": "0fH80pk",
+      "title": "عروسی عاشقانه سوزان و احمد - سریال خواهران و برادران",
+      "sender_name": "نبض تو",
+      "category_id": 3,
+      "duration": 148,
+      "visit_count": 57146,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:47.464Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 12
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.636Z"
+    },
+    "l8lrSc9": {
+      "video_code": "l8lrSc9",
+      "title": "تماس با احمد قلی ترسناک",
+      "sender_name": "Karton tv",
+      "category_id": 8,
+      "duration": 31,
+      "visit_count": 58977,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:49.676Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 14
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.637Z"
+    },
+    "fX6WOFZ": {
+      "video_code": "fX6WOFZ",
+      "title": "مرگ احمد به دست عاکف/سریال خواهران و برادران",
+      "sender_name": "فیلو فیلم تک",
+      "category_id": 3,
+      "duration": 178,
+      "visit_count": 38039,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T04:14:49.676Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "احمد وحیدی",
+          "trendTitle": "احمد وحیدی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "احمد",
+            "وحیدی"
+          ],
+          "page": 14
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T04:14:51.637Z"
     }
   },
-  "totalPagesFetched": 22881,
-  "totalVideosSeen": 380052
+  "totalPagesFetched": 22926,
+  "totalVideosSeen": 380616
 }
