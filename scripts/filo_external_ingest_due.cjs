@@ -42,16 +42,9 @@ function evaluateExternalIngestDue({
   const quotaRetryAt = Date.parse(
     nativeState.accountRepublishQuotaCooldown && nativeState.accountRepublishQuotaCooldown.retryAfterAt || ''
   );
-  if (Number.isFinite(quotaRetryAt) && quotaRetryAt > nowMs) {
-    return {
-      due: false,
-      reason: 'filo_account_republish_quota_cooldown',
-      retryAfterAt: new Date(quotaRetryAt).toISOString(),
-      nextAllowedAt: new Date(quotaRetryAt).toISOString()
-    };
-  }
+  const accountQuotaCooldownActive = Number.isFinite(quotaRetryAt) && quotaRetryAt > nowMs;
   if (!nativeReport || !NATIVE_REPORT_STATUSES.has(String(nativeReport.status || ''))) {
-    return { due: false, reason: 'native_cycle_report_missing_or_unrecognized' };
+    return { due: false, publishDue: false, reason: 'native_cycle_report_missing_or_unrecognized' };
   }
 
   const priorCandidates = [
@@ -78,20 +71,23 @@ function evaluateExternalIngestDue({
     minGapMs,
     maxDaily: DEFAULT_MAX_DAILY_PUBLICATIONS
   });
-  if (!cadence.allowed) {
-    return {
-      due: false,
-      reason: cadence.status,
-      lastOperationAt: cadence.lastOperationAt,
-      nextAllowedAt: cadence.nextAllowedAt
-    };
-  }
+  const publishDue = cadence.allowed && !accountQuotaCooldownActive;
+  const publicationReason = accountQuotaCooldownActive
+    ? 'filo_account_republish_quota_cooldown'
+    : cadence.allowed ? 'publication_slot_open' : cadence.status;
 
+  // Discovery runs on its own 15-minute clock. Publication pacing is reported
+  // separately so callers can gather fresh candidates without sending.
   return {
     due: true,
-    reason: 'independent_licensed_external_scan_is_due',
+    publishDue,
+    reason: 'independent_filo_discovery_scan_is_due',
+    publicationReason,
     lastAttemptAt: Number.isFinite(priorAt) ? new Date(priorAt).toISOString() : null,
     nextDueAt: new Date(nowMs + intervalMs).toISOString(),
+    nextAllowedAt: accountQuotaCooldownActive
+      ? new Date(quotaRetryAt).toISOString()
+      : cadence.nextAllowedAt,
     cadence
   };
 }
@@ -115,14 +111,16 @@ function main() {
     fs.writeFileSync(SCHEDULE_STATE_PATH, JSON.stringify({
       schemaVersion: 1,
       lastAttemptAt: now.toISOString(),
-      trigger: 'independent_15_minute_licensed_scan',
+      trigger: 'independent_15_minute_filo_discovery',
       intervalMs: EXTERNAL_SCAN_INTERVAL_MS
     }, null, 2) + '\n', 'utf8');
   }
 
   if (process.env.GITHUB_OUTPUT) {
     fs.appendFileSync(process.env.GITHUB_OUTPUT, 'due=' + String(decision.due) + '\n');
+    fs.appendFileSync(process.env.GITHUB_OUTPUT, 'publish_due=' + String(decision.publishDue === true) + '\n');
     fs.appendFileSync(process.env.GITHUB_OUTPUT, 'reason=' + String(decision.reason || 'unknown') + '\n');
+    fs.appendFileSync(process.env.GITHUB_OUTPUT, 'publish_reason=' + String(decision.publicationReason || 'publication_not_due') + '\n');
   }
   console.log('FILO_EXTERNAL_INGEST_DUE ' + JSON.stringify({
     ...decision,
