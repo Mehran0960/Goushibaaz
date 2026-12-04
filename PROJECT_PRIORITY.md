@@ -1,16 +1,24 @@
 # Cross-project execution priority
 
-Owner instruction, 2026-11-20.
+Owner instruction, 2026-12-04. This instruction supersedes the 2026-11-20 priority order below.
 
-This repository remains an active project and its existing automated operation must be preserved. The separate **Nobitex AI Trader** project has priority for shared discretionary engineering time.
+**Goushibaaz / Filo is the highest-priority project for shared resource and quota allocation.** When projects compete for scarce execution capacity, quotas, API budgets or engineering attention, prioritize Filo first. The remaining priority order is Tabdeal AI Trader second and OfferChin third. This ordering governs allocation; it does not authorize bypassing provider limits or disabling unrelated workflows when there is no actual resource conflict.
+
+## Filo operating objectives
+
+- Preserve continuous, reliable native Filo discovery and publishing. Use the available capacity efficiently and make a qualified publication whenever a slot is available and a candidate clears every required gate.
+- The active native workflow in `.github/workflows/filo-native-republish.yml` uses two staggered UTC schedules that create **36 scheduled opportunities per day**, one every 40 minutes. This is the intended maximum operating cadence, not a promise that 36 videos will be published.
+- The shared native/licensed-source publication ledger enforces a hard maximum of **36 publication operations in every rolling 24-hour window** and a minimum 40-minute gap. Rejected, pending, ambiguous and unconfirmed attempts count conservatively. Filo's own quota/cooldown is authoritative.
+- Do not weaken explicit reuse permission, audio, monetization, content safety, editorial quality, freshness/velocity evidence, final detail checks, idempotency or public-verification requirements to fill unused slots. If no qualified candidate exists, do not force a publication.
+- Preserve enough independent metric sampling to assess candidate velocity promptly. Avoid duplicate full scans that add no new independent observations, but do not slow or disable a trigger until its caller and its role in the sampling pipeline are identified.
+- Protect Filo's required GitHub Actions concurrency and API capacity before allocating discretionary shared capacity to the other projects. Use available free/paid quotas efficiently; never assume a quota is available without checking its actual provider limit and remaining balance.
+- Treat Cloudflare resources as a Filo dependency only where the deployed Filo path actually uses them. Do not alter a shared Worker or another project's cron merely because it shares the account; first verify that the Worker dispatches or materially supports native Filo publishing.
 
 ## Required behavior
 
-- Keep this repository's existing scheduled workflows, Cloudflare triggers, credentials, publishing destinations and state stores intact.
-- Do not disable, slow down, repurpose or remove an existing automation merely to free time or capacity for another project.
-- Noncritical new features, experiments, refactors and cosmetic improvements may be deferred while the higher-priority trading project is advanced.
-- Continue basic monitoring. Fix the smallest safe change needed for a critical incident that stops this repository's core operation, risks account safety, causes data loss, breaks publishing, or compromises rights/affiliate attribution.
-- Never copy secrets or private account data into another repository.
-- Record material changes and any agreed deferral in this repository's changelog/handover documentation.
-
-When work competes for shared engineering attention, the trading project comes first; this repository's existing autonomous workflows must continue unless the owner explicitly authorizes a change.
+- Keep this repository's existing authorized publishing destinations, credentials, state stores, deduplication and recovery protections intact.
+- Keep the 40-minute / 36-opportunity schedule and rolling 36-operation guard aligned. Any schedule change must preserve the rolling cap, minimum gap, candidate-sampling quality and reliable operation.
+- Keep monitoring failures, stalled workflows, rate limits, quota exhaustion, delayed state persistence and uncertain submissions. Distinguish a green workflow from a real `public_verified` publication.
+- When a resource conflict exists, allocate to Goushibaaz/Filo first, Tabdeal AI Trader second, and OfferChin third. Do not consume Filo's reserved capacity for lower-priority experiments or avoidable duplicate work.
+- Never expose, copy or transfer secrets or private account data between repositories.
+- Record material priority, cadence or operational changes in this repository's changelog and handover documentation.
