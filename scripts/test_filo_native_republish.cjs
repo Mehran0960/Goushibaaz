@@ -765,8 +765,8 @@ assert.equal(
   'ورزش نکنی سنگین تری 😂',
   'a clean source headline should outrank an alternate description-based hook'
 );
-assert.equal(createDistinctRepostTitle('انیمیشن باب اسفنجی'), 'انیمیشن باب اسفنجی',
-  'a clear subject label is preferable to an unnecessary rewritten hook');
+assert.equal(createDistinctRepostTitle('انیمیشن باب اسفنجی'), '',
+  'a clear but too-short subject label must be expanded from source facts or withheld');
 assert.equal(compactHookTitle('آب خوردن پرنده از در بطری'), 'پرنده از در بطری آب می‌خورد');
 assert.equal(compactHookTitle('این اتفاق بسیار جذاب برای یک سنجاب افتاد'), 'این اتفاق برای یک سنجاب افتاد',
   'generic praise should be removed even when the source title is not longer than the title target');
@@ -786,8 +786,8 @@ assert.equal(
 );
 assert.equal(
   createDistinctRepostTitle('پاک کردن انار به سبک یزدی ها'),
-  'پاک‌کردن انار به سبک یزدی‌ها',
-  'a safe style-based title rewrite should keep the original claim and vary its wording'
+  'پاک کردن انار به سبک یزدی ها',
+  'a clear source title should be retained when a rewrite does not materially improve it'
 );
 assert.equal(
   createDistinctRepostTitle('کلیپ بلوچی آهنگ بلوچی ورنهایه'),
@@ -811,13 +811,13 @@ assert.equal(
 );
 assert.equal(
   createDistinctRepostTitle('طنر بازی کردن با غذا'),
-  'بازی طنز با غذا',
-  'a common typo in a comedy title should be corrected without inventing a subject'
+  'طنر بازی کردن با غذا',
+  'a complete 20-character source title should be retained rather than shortened below the platform-safe floor'
 );
 assert.equal(
   createDistinctRepostTitle('طنز بهترین رفیق ها'),
-  'طنز بهترین رفیق ها',
-  'an already concise, topic-specific source title should be kept instead of a near-duplicate rewrite'
+  '',
+  'a short source title must not be submitted below the platform-safe floor without factual expansion'
 );
 assert.equal(
   createDistinctRepostTitle('طنز دیدار پاریس ژرمن و بارسلونا'),
@@ -965,7 +965,7 @@ cacheCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   'title_without_safe_editorial_rewrite',Date.parse('2026-11-04T12:00:00.000Z'));
 assert.ok(getCachedCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   Date.parse('2026-11-04T13:00:00.000Z')));
-assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 15);
+assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 16);
 assert.equal(isTitleRewriteRejectionReason('title_without_safe_editorial_rewrite'), true);
 assert.equal(isTitleRewriteRejectionReason('title_promotional_or_call_to_action'), true);
 assert.equal(isTitleRewriteRejectionReason('title_generic_episode_label'), true);
@@ -1060,15 +1060,33 @@ assert.doesNotMatch(shortMetadata.description, /روش پخت خورشت بام�
   'description fallback must refer to the original source wording rather than the editorial rewrite');
 assert.ok(shortMetadata.description.length >= 30,
   'short captions must be expanded only with a neutral sentence grounded in the source title');
-assert.ok(shortMetadata.title.length >= 12 && shortMetadata.title.length <= 80,
+assert.ok(shortMetadata.title.length >= 20 && shortMetadata.title.length <= 80,
   'generated titles must remain within the current 80-character Filo field limit');
 const shortTitle = createDistinctRepostTitle('طرز تهیه چای', '');
-assert.equal(shortTitle, 'طرز تهیه چای',
-  'when an editorial rewrite would be shorter than the local Filo floor, retain the factual source title');
+assert.equal(shortTitle, '',
+  'a source title below the observed platform-safe floor must not be submitted without factual expansion');
 assert.equal(createDistinctRepostTitle('چای', ''), '',
   'titles too short for the conservative local floor must fail closed, not be submitted as-is');
 assert.equal(fitFiloTitleLength('خیلی کوتاه'), '',
-  'the local title fitter must not pass titles under the conservative 12-character floor');
+  'the local title fitter must reject titles under the conservative 20-character floor');
+assert.equal(fitFiloTitleLength('آموزش کامل آشپزی § و تهیه غذای خانگی').includes('§'), false,
+  'unsupported symbols are stripped before the title is submitted');
+const expandedShortSource = createRepostMetadata({
+  ...valid,
+  title: 'چای',
+  description: 'طرز تهیه چای با هل و دارچین در خانه برای یک نوشیدنی گرم و خوش‌عطر.'
+}, 'Tea001');
+assert.ok(expandedShortSource.title.length >= 20 && expandedShortSource.title.length <= 80,
+  'a short source title may be expanded only from factual details in its description');
+assert.match(expandedShortSource.title, /چای/u,
+  'the expanded title must preserve the source subject');
+const sanitizedSourceMetadata = createRepostMetadata({
+  ...valid,
+  title: 'آموزش کامل آشپزی § و تهیه غذای خانگی',
+  description: 'آموزش کامل آشپزی و تهیه غذای خانگی با چند مرحله ساده.'
+}, 'SafeTitle01');
+assert.doesNotMatch(sanitizedSourceMetadata.title, /§/u,
+  'the final title selected from source metadata must pass through the unsupported-character sanitizer');
 const fittedLongTitle = fitFiloTitleLength('ترانهٔ بسیار زیبا و شنیدنی از خوانندهٔ محبوب و پرطرفدار برای یک شب بارانی در شهر و کوچه‌های قدیمی با صدای گرم و دلنشین');
 assert.equal(fittedLongTitle, '',
   'long titles without a natural sentence boundary must be rejected instead of being cut mid-sentence');

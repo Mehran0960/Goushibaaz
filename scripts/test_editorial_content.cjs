@@ -16,12 +16,12 @@ assert.equal(looksRelevant('Iranian political protest', 'A street demonstration'
 assert.equal(persianFiloTitle('Iranian political protest', 'A street demonstration'), 'Iranian political protest',
   'unknown topics may use a concise factual source title');
 
-assert.equal(persianFiloTitle('Cat Jumpscare', ''), 'واکنش ناگهانی گربه');
-assert.equal(persianFiloTitle('Cat Playing with a Ball', ''), 'بازی گربه با توپ');
-assert.equal(persianFiloTitle('Squirrel eating a nut', ''), 'سنجاب آجیل می‌خورد');
+assert.equal(persianFiloTitle('Cat Jumpscare', ''), '', 'a short generated title without a safe 20-character source fallback must be withheld');
+assert.equal(persianFiloTitle('Cat Playing with a Ball', ''), 'Cat Playing with a Ball', 'retain a factual source title when the Persian rewrite is too short');
+assert.equal(persianFiloTitle('Squirrel eating a nut', ''), 'Squirrel eating a nut', 'retain a usable source title when the generated Persian version is too short');
 assert.equal(persianFiloTitle('Unexpected football trick shot', ''), 'شوت مهارتی در فوتبال');
-assert.equal(persianFiloTitle('Basketball trick shot', ''), 'شوت مهارتی بسکتبال');
-assert.equal(persianFiloTitle('Trick shot', ''), 'شوت مهارتی ورزشی');
+assert.equal(persianFiloTitle('Basketball trick shot', ''), 'Basketball trick shot');
+assert.equal(persianFiloTitle('Trick shot', ''), '', 'short generic source and generated titles must not be submitted');
 assert.equal(persianFiloTitle('Bird Drinking Water from Bottle Cap', ''), 'پرنده از در بطری آب می‌خورد');
 assert.equal(persianFiloTitle('Wood restoration before and after', 'A damaged chair is transformed'), 'بازسازی صندلی آسیب‌دیده');
 assert.equal(persianFiloTitle('Cooking food art', ''), '', 'generic cooking metadata must not generate a generic caption');
@@ -38,10 +38,10 @@ for (const title of [
 
 assert.equal(persianFiloTitle("Piano performance for Mother's Day ❤️", ''), 'پیانو نوازی برای روز مادر',
   'piano and occasion metadata should produce a specific, concise Persian title and keep source emoji');
-assert.equal(persianFiloTitle('SpongeBob SquarePants animation', ''), 'انیمیشن باب اسفنجی',
-  'a named animation should be titled by its subject, not a generic entertainment hook');
-assert.equal(persianFiloTitle('ورزش نکنی سنگین تری 😂', ''), 'ورزش نکنی سنگین تری',
-  'a natural conversational sports title should be retained, including its source emoji');
+assert.equal(persianFiloTitle('SpongeBob SquarePants animation', ''), 'SpongeBob SquarePants animation',
+  'when the Persian subject label is below the minimum, retain the longer factual source title');
+assert.equal(persianFiloTitle('ورزش نکنی سنگین تری 😂', ''), '',
+  'a source title below the minimum must not be submitted just because it is conversational');
 
 
 const pianoSource = buildFiloSourceTitle(
@@ -60,8 +60,8 @@ assert.equal(pianoSource, buildFiloSourceTitle(
 ), 'the emoji must remain deterministic for the same source');
 assert.equal(
   buildFiloSourceTitle('ورزش نکنی سنگین تری 😂', 'native-emoji-1', 'ورزش', ''),
-  'ورزش نکنی سنگین تری',
-  'Filo video titles omit source emoji as recommended by the platform'
+  '',
+  'a source title below the 20-character platform-safe floor must not be submitted without factual expansion'
 );
 const fallbackWithEmoji = buildFiloSourceTitle('ویدئوی جدید', 'weak-source', '', 'شوت مهارتی در فوتبال');
 assert.equal(fallbackWithEmoji, 'شوت مهارتی در فوتبال',
