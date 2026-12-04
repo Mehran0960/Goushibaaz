@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-04T08:45:56.730Z",
-  "trendsFetchedAt": "2026-12-04T08:45:03.581Z",
+  "updatedAt": "2026-12-04T09:05:48.541Z",
+  "trendsFetchedAt": "2026-12-04T09:05:02.871Z",
   "trends": [
+    {
+      "title": "اسرائیل",
+      "keywords": [
+        "اسرائیل"
+      ],
+      "traffic": 2000,
+      "publishedAt": "Thu, 3 Dec 2026 22:00:00 -0800",
+      "ageHours": 3.1
+    },
     {
       "title": "بازی gta vi pc",
       "keywords": [
@@ -12,18 +21,9 @@
         "vi",
         "pc"
       ],
-      "traffic": 2000,
+      "traffic": 1000,
       "publishedAt": "Thu, 3 Dec 2026 22:40:00 -0800",
-      "ageHours": 2.1
-    },
-    {
-      "title": "اسرائیل",
-      "keywords": [
-        "اسرائیل"
-      ],
-      "traffic": 2000,
-      "publishedAt": "Thu, 3 Dec 2026 22:00:00 -0800",
-      "ageHours": 2.8
+      "ageHours": 2.4
     },
     {
       "title": "کشتیگیر",
@@ -32,7 +32,17 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 00:00:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.1
+    },
+    {
+      "title": "شهرداری تهران",
+      "keywords": [
+        "شهرداری",
+        "تهران"
+      ],
+      "traffic": 200,
+      "publishedAt": "Thu, 3 Dec 2026 23:30:00 -0800",
+      "ageHours": 1.6
     },
     {
       "title": "کیم جونگ-اون",
@@ -43,7 +53,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 3 Dec 2026 23:00:00 -0800",
-      "ageHours": 1.8
+      "ageHours": 2.1
     },
     {
       "title": "متناسب سازی حقوق بازنشستگان کشوری",
@@ -56,7 +66,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 3 Dec 2026 22:50:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.3
     },
     {
       "title": "هری کین",
@@ -66,27 +76,29 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 3 Dec 2026 22:10:00 -0800",
-      "ageHours": 2.6
-    },
-    {
-      "title": "lhc",
-      "keywords": [
-        "lhc"
-      ],
-      "traffic": 200,
-      "publishedAt": "Thu, 3 Dec 2026 21:50:00 -0800",
       "ageHours": 2.9
     },
     {
-      "title": "اتحادیه میهنی کردستان",
+      "title": "قیمت درهم امارات",
       "keywords": [
-        "اتحادیه",
-        "میهنی",
-        "کردستان"
+        "قیمت",
+        "درهم",
+        "امارات"
       ],
-      "traffic": 200,
-      "publishedAt": "Thu, 3 Dec 2026 21:40:00 -0800",
-      "ageHours": 3.1
+      "traffic": 100,
+      "publishedAt": "Fri, 4 Dec 2026 00:30:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "تعطیلی مدارس مشهد",
+      "keywords": [
+        "تعطیلی",
+        "مدارس",
+        "مشهد"
+      ],
+      "traffic": 100,
+      "publishedAt": "Thu, 3 Dec 2026 23:50:00 -0800",
+      "ageHours": 1.3
     },
     {
       "title": "تونی استارک",
@@ -96,17 +108,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 3 Dec 2026 23:40:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "شهرداری تهران",
-      "keywords": [
-        "شهرداری",
-        "تهران"
-      ],
-      "traffic": 100,
-      "publishedAt": "Thu, 3 Dec 2026 23:30:00 -0800",
-      "ageHours": 1.3
+      "ageHours": 1.4
     }
   ],
   "queries": {
@@ -4102,12 +4104,12 @@
     "شمسی فضل اللهی در روز تولدش رادیو خانه اول و آخر من است": {
       "query": "شمسی فضل‌اللهی در روز تولدش: رادیو خانه اول و آخر من است",
       "normalized": "شمسی فضل اللهی در روز تولدش رادیو خانه اول و آخر من است",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T06:09:00.424Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T09:05:48.359Z",
       "lastError": null,
       "trendTitle": "بیوگرافی",
       "trendTraffic": 100,
@@ -4116,17 +4118,19 @@
         "بیوگرافی"
       ],
       "lastTrendSeenAt": "2026-12-02T06:09:00.424Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T09:05:48.359Z"
     },
     "برای ۸۵ سالگی شمسی فضل اللهی": {
       "query": "برای ۸۵ سالگی شمسی فضل‌اللهی",
       "normalized": "برای ۸۵ سالگی شمسی فضل اللهی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T06:09:00.424Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T09:05:48.359Z",
       "lastError": null,
       "trendTitle": "بیوگرافی",
       "trendTraffic": 100,
@@ -4135,7 +4139,9 @@
         "بیوگرافی"
       ],
       "lastTrendSeenAt": "2026-12-02T06:09:00.424Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T09:05:48.359Z"
     },
     "کیم جونگ اون": {
       "query": "کیم جونگ-اون",
@@ -4155,7 +4161,7 @@
         "جونگ",
         "اون"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T08:45:56.479Z"
@@ -15928,7 +15934,7 @@
       "trendKeywords": [
         "اسرائیل"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
+      "lastTrendSeenAt": "2026-12-04T09:05:03.261Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T08:45:56.482Z",
@@ -15940,10 +15946,10 @@
       "normalized": "در روز صد و سی و دوم نه جنگ نه صلح چه گذشت ۱۲ آذر ۱۴۰۵ ادعای جنسن هوانگ رئیس شرکت انویدیا نمی دانم تراشه های شرکت ما چگونه به دست ایران رسیده اند سی ان ان کاخ سفید و رهبران جمهوری خواه و دموکرات کنگره در حال مذاکره جدی درباره لایحه ای هستند که قرار است شامل",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 4,
+      "pagesFetched": 6,
       "videosSeen": 0,
       "createdAt": "2026-12-04T06:24:02.981Z",
-      "lastAttemptAt": "2026-12-04T08:45:56.482Z",
+      "lastAttemptAt": "2026-12-04T09:05:48.359Z",
       "lastError": "http_error",
       "trendTitle": "اسرائیل",
       "trendTraffic": 2000,
@@ -15951,7 +15957,7 @@
       "trendKeywords": [
         "اسرائیل"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
+      "lastTrendSeenAt": "2026-12-04T09:05:03.261Z",
       "activeInLatestFeed": true,
       "termination": "http_500"
     },
@@ -15971,7 +15977,7 @@
       "trendKeywords": [
         "اسرائیل"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T08:45:56.482Z"
@@ -15995,7 +16001,7 @@
         "کردستان"
       ],
       "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T08:45:56.482Z"
     },
@@ -16242,7 +16248,7 @@
       "lastAttemptAt": "2026-12-04T08:45:56.483Z",
       "lastError": null,
       "trendTitle": "بازی gta vi pc",
-      "trendTraffic": 2000,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 3 Dec 2026 22:40:00 -0800",
       "trendKeywords": [
         "بازی",
@@ -16250,7 +16256,7 @@
         "vi",
         "pc"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T08:45:56.483Z"
@@ -16266,7 +16272,7 @@
       "lastAttemptAt": "2026-12-04T08:45:56.483Z",
       "lastError": null,
       "trendTitle": "بازی gta vi pc",
-      "trendTraffic": 2000,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 3 Dec 2026 22:40:00 -0800",
       "trendKeywords": [
         "بازی",
@@ -16274,7 +16280,7 @@
         "vi",
         "pc"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T08:45:56.483Z"
@@ -16290,7 +16296,7 @@
       "lastAttemptAt": "2026-12-04T08:45:56.483Z",
       "lastError": null,
       "trendTitle": "بازی gta vi pc",
-      "trendTraffic": 2000,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 3 Dec 2026 22:40:00 -0800",
       "trendKeywords": [
         "بازی",
@@ -16298,7 +16304,7 @@
         "vi",
         "pc"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T08:45:56.483Z"
@@ -16319,7 +16325,7 @@
       "trendKeywords": [
         "کشتیگیر"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T08:45:56.484Z"
@@ -16340,7 +16346,7 @@
       "trendKeywords": [
         "کشتیگیر"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T08:45:56.484Z"
@@ -16361,7 +16367,7 @@
       "trendKeywords": [
         "کشتیگیر"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T08:45:56.484Z"
@@ -16384,7 +16390,7 @@
         "جونگ",
         "اون"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T08:45:56.484Z"
@@ -16392,12 +16398,12 @@
     "ویدیوها چین کیم جونگ اون سفر رسمی اش را با بازدید اقتصادی از تیانجین به پایان رساند": {
       "query": "ویدیوها. چین؛ کیم جونگ‌اون سفر رسمی‌اش را با بازدید اقتصادی از تیانجین به پایان رساند",
       "normalized": "ویدیوها چین کیم جونگ اون سفر رسمی اش را با بازدید اقتصادی از تیانجین به پایان رساند",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T08:45:03.883Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T09:05:48.337Z",
       "lastError": null,
       "trendTitle": "کیم جونگ-اون",
       "trendTraffic": 200,
@@ -16407,18 +16413,20 @@
         "جونگ",
         "اون"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T09:05:48.337Z"
     },
     "متناسب سازی حقوق بازنشستگان کشوری": {
       "query": "متناسب سازی حقوق بازنشستگان کشوری",
       "normalized": "متناسب سازی حقوق بازنشستگان کشوری",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 17,
       "createdAt": "2026-12-04T08:45:03.883Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T09:05:48.338Z",
       "lastError": null,
       "trendTitle": "متناسب سازی حقوق بازنشستگان کشوری",
       "trendTraffic": 200,
@@ -16430,18 +16438,20 @@
         "بازنشستگان",
         "کشوری"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T09:05:48.338Z"
     },
     "۶۳۰ هزار بازنشسته مشمول متناسب سازی حقوق نشدند قرار است تا ۲ سال آسنده درباره رفع مشکل آنها تصمیم گیری شود": {
       "query": "۶۳۰ هزار بازنشسته مشمول متناسب‌سازی حقوق نشدند/ قرار است تا ۲ سال آسنده درباره رفع مشکل آنها تصمیم‌گیری شود",
       "normalized": "۶۳۰ هزار بازنشسته مشمول متناسب سازی حقوق نشدند قرار است تا ۲ سال آسنده درباره رفع مشکل آنها تصمیم گیری شود",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T08:45:03.883Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T09:05:48.338Z",
       "lastError": null,
       "trendTitle": "متناسب سازی حقوق بازنشستگان کشوری",
       "trendTraffic": 200,
@@ -16453,18 +16463,20 @@
         "بازنشستگان",
         "کشوری"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T09:05:48.338Z"
     },
     "میانگین حقوق بازنشستگان کشوری ۳۰ میلیون تومان است": {
       "query": "میانگین حقوق بازنشستگان کشوری ۳۰ میلیون تومان است",
       "normalized": "میانگین حقوق بازنشستگان کشوری ۳۰ میلیون تومان است",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T08:45:03.883Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T09:05:48.338Z",
       "lastError": null,
       "trendTitle": "متناسب سازی حقوق بازنشستگان کشوری",
       "trendTraffic": 200,
@@ -16476,18 +16488,20 @@
         "بازنشستگان",
         "کشوری"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T09:05:48.338Z"
     },
     "هری کین": {
       "query": "هری کین",
       "normalized": "هری کین",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 266,
       "createdAt": "2026-12-04T08:45:03.883Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T09:05:48.346Z",
       "lastError": null,
       "trendTitle": "هری کین",
       "trendTraffic": 200,
@@ -16496,18 +16510,20 @@
         "هری",
         "کین"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T09:05:48.346Z"
     },
     "ولاهوویچ گزینه جدید مونیخی ها مهاجمی در اوج آمادگی": {
       "query": "ولاهوویچ، گزینه جدید مونیخی‌ها؛ مهاجمی در اوج آمادگی",
       "normalized": "ولاهوویچ گزینه جدید مونیخی ها مهاجمی در اوج آمادگی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T08:45:03.883Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T09:05:48.346Z",
       "lastError": null,
       "trendTitle": "هری کین",
       "trendTraffic": 200,
@@ -16516,18 +16532,20 @@
         "هری",
         "کین"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T09:05:48.346Z"
     },
     "طارمی نه بایرن به دنبال ایکاردی": {
       "query": "طارمی نه، بایرن به دنبال ایکاردی!",
       "normalized": "طارمی نه بایرن به دنبال ایکاردی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T08:45:03.883Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T09:05:48.346Z",
       "lastError": null,
       "trendTitle": "هری کین",
       "trendTraffic": 200,
@@ -16536,8 +16554,10 @@
         "هری",
         "کین"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T09:05:48.346Z"
     },
     "lhc": {
       "query": "lhc",
@@ -16556,7 +16576,7 @@
         "lhc"
       ],
       "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "ishockey linköping besegrar tabellettan chockade färjestad": {
       "query": "Ishockey: Linköping besegrar tabellettan – chockade Färjestad",
@@ -16575,7 +16595,7 @@
         "lhc"
       ],
       "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "efter den tysta bussresan vranas stora hyllning till nybeck": {
       "query": "Efter den tysta bussresan: Vranas stora hyllning till Nybeck",
@@ -16594,7 +16614,7 @@
         "lhc"
       ],
       "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "الفیاض پیشنهاد اتحادیه میهنی برای تشکیل اقلیم جایگزین رد شد": {
       "query": "الفیاض: پیشنهاد اتحادیه میهنی برای تشکیل اقلیم جایگزین رد شد",
@@ -16615,7 +16635,7 @@
         "کردستان"
       ],
       "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "جدیدترین موضع گیری رئیس سازمان حشد شعبی درباره تحولات عراق": {
       "query": "جدیدترین موضع گیری رئیس سازمان حشد شعبی درباره تحولات عراق",
@@ -16636,17 +16656,17 @@
         "کردستان"
       ],
       "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "تونی استارک": {
       "query": "تونی استارک",
       "normalized": "تونی استارک",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 262,
       "createdAt": "2026-12-04T08:45:03.883Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T09:05:48.356Z",
       "lastError": null,
       "trendTitle": "تونی استارک",
       "trendTraffic": 100,
@@ -16655,67 +16675,159 @@
         "تونی",
         "استارک"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T09:05:48.356Z"
     },
     "شهرداری تهران": {
       "query": "شهرداری تهران",
       "normalized": "شهرداری تهران",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 237,
       "createdAt": "2026-12-04T08:45:03.883Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T09:05:48.359Z",
       "lastError": null,
       "trendTitle": "شهرداری تهران",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 3 Dec 2026 23:30:00 -0800",
       "trendKeywords": [
         "شهرداری",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T09:05:48.359Z"
     },
     "سال ۱۳۹۹ در شهرداری تهران چه اتفاقی افتاد سهمیه ۱۲ هزار و ۴۰۰ نفری نصیب چه کسانی شد": {
       "query": "سال ۱۳۹۹ در شهرداری تهران چه اتفاقی افتاد ؟ /​سهمیه ۱۲ هزار و ۴۰۰ نفری نصیب چه کسانی شد؟",
       "normalized": "سال ۱۳۹۹ در شهرداری تهران چه اتفاقی افتاد سهمیه ۱۲ هزار و ۴۰۰ نفری نصیب چه کسانی شد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T08:45:03.883Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T09:05:48.359Z",
       "lastError": null,
       "trendTitle": "شهرداری تهران",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 3 Dec 2026 23:30:00 -0800",
       "trendKeywords": [
         "شهرداری",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T09:05:48.359Z"
     },
     "مجوز به کارگیری ۱۲۴۰۰ نفر در شهرداری ها بازبینی می شود جزئیات نامه رئیس سازمان اداری و استخدامی": {
       "query": "مجوز به‌کارگیری ۱۲۴۰۰ نفر در شهرداری‌ها بازبینی می‌شود؛ جزئیات نامه رئیس سازمان اداری و استخدامی",
       "normalized": "مجوز به کارگیری ۱۲۴۰۰ نفر در شهرداری ها بازبینی می شود جزئیات نامه رئیس سازمان اداری و استخدامی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T08:45:03.883Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T09:05:48.359Z",
       "lastError": null,
       "trendTitle": "شهرداری تهران",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 3 Dec 2026 23:30:00 -0800",
       "trendKeywords": [
         "شهرداری",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-04T08:45:03.883Z",
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T09:05:48.359Z"
+    },
+    "قیمت درهم امارات": {
+      "query": "قیمت درهم امارات",
+      "normalized": "قیمت درهم امارات",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T09:05:03.262Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "قیمت درهم امارات",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 00:30:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "درهم",
+        "امارات"
+      ],
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
+      "activeInLatestFeed": true
+    },
+    "قیمت درهم امارات امروز پنجشنبه ۱۲ آذر ۱۴۰۵": {
+      "query": "قیمت درهم امارات، امروز پنجشنبه ۱۲ آذر ۱۴۰۵",
+      "normalized": "قیمت درهم امارات امروز پنجشنبه ۱۲ آذر ۱۴۰۵",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T09:05:03.262Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "قیمت درهم امارات",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 00:30:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "درهم",
+        "امارات"
+      ],
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
+      "activeInLatestFeed": true
+    },
+    "قیمت درهم امروز چهارشنبه ۱۱ آذر ۱۴۰۵ افزایش قیمت درهم": {
+      "query": "قیمت درهم امروز چهارشنبه ۱۱ آذر ۱۴۰۵/ افزایش قیمت درهم",
+      "normalized": "قیمت درهم امروز چهارشنبه ۱۱ آذر ۱۴۰۵ افزایش قیمت درهم",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T09:05:03.262Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "قیمت درهم امارات",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 00:30:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "درهم",
+        "امارات"
+      ],
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
+      "activeInLatestFeed": true
+    },
+    "تعطیلی مدارس مشهد": {
+      "query": "تعطیلی مدارس مشهد",
+      "normalized": "تعطیلی مدارس مشهد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T09:05:03.262Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "تعطیلی مدارس مشهد",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 3 Dec 2026 23:50:00 -0800",
+      "trendKeywords": [
+        "تعطیلی",
+        "مدارس",
+        "مشهد"
+      ],
+      "lastTrendSeenAt": "2026-12-04T09:05:03.262Z",
       "activeInLatestFeed": true
     }
   },
@@ -45228,7 +45340,7 @@
       "sender_name": "Ali✅",
       "category_id": 3,
       "duration": 378,
-      "visit_count": 180807,
+      "visit_count": 180813,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -45292,10 +45404,21 @@
             "صابری"
           ],
           "page": 4
+        },
+        {
+          "query": "شهرداری تهران",
+          "trendTitle": "شهرداری تهران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 23:30:00 -0800",
+          "trendKeywords": [
+            "شهرداری",
+            "تهران"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-21T22:05:18.011Z",
-      "lastMetricsFetchedAt": "2026-11-21T22:04:53.453Z"
+      "lastTrendMatchedAt": "2026-12-04T09:05:48.359Z",
+      "lastMetricsFetchedAt": "2026-12-04T09:05:47.451Z"
     },
     "8OAmZjI": {
       "video_code": "8OAmZjI",
@@ -52512,7 +52635,7 @@
       "sender_name": "دهکده عاشقان",
       "category_id": 1,
       "duration": 81,
-      "visit_count": 181101,
+      "visit_count": 181181,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -52530,9 +52653,21 @@
             "تهران"
           ],
           "page": 24
+        },
+        {
+          "query": "شهرداری تهران",
+          "trendTitle": "شهرداری تهران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 23:30:00 -0800",
+          "trendKeywords": [
+            "شهرداری",
+            "تهران"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T22:16:57.081Z"
+      "lastTrendMatchedAt": "2026-12-04T09:05:48.356Z",
+      "lastMetricsFetchedAt": "2026-12-04T09:05:30.797Z"
     },
     "UDWR2Be": {
       "video_code": "UDWR2Be",
@@ -79071,7 +79206,7 @@
       "sender_name": "مهدی",
       "category_id": 1,
       "duration": 572,
-      "visit_count": 52423,
+      "visit_count": 52425,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -79110,10 +79245,21 @@
             "ایران"
           ],
           "page": 6
+        },
+        {
+          "query": "هری کین",
+          "trendTitle": "هری کین",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 22:10:00 -0800",
+          "trendKeywords": [
+            "هری",
+            "کین"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.901Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:54.403Z"
+      "lastTrendMatchedAt": "2026-12-04T09:05:48.343Z",
+      "lastMetricsFetchedAt": "2026-12-04T09:05:35.476Z"
     },
     "eN9H6o8": {
       "video_code": "eN9H6o8",
@@ -89369,7 +89515,7 @@
       "sender_name": "نسیم سالم",
       "category_id": 1,
       "duration": 104,
-      "visit_count": 14752,
+      "visit_count": 14755,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -89397,10 +89543,21 @@
             "کارزار"
           ],
           "page": 1
+        },
+        {
+          "query": "شهرداری تهران",
+          "trendTitle": "شهرداری تهران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 23:30:00 -0800",
+          "trendKeywords": [
+            "شهرداری",
+            "تهران"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-17T17:46:18.020Z",
-      "lastMetricsFetchedAt": "2026-11-17T17:45:27.592Z"
+      "lastTrendMatchedAt": "2026-12-04T09:05:48.356Z",
+      "lastMetricsFetchedAt": "2026-12-04T09:05:30.797Z"
     },
     "w5wbQ1i": {
       "video_code": "w5wbQ1i",
@@ -89662,7 +89819,7 @@
       "sender_name": "رضا ۱۵۵",
       "category_id": 1,
       "duration": 104,
-      "visit_count": 15780,
+      "visit_count": 15782,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -89690,10 +89847,21 @@
             "کارزار"
           ],
           "page": 1
+        },
+        {
+          "query": "شهرداری تهران",
+          "trendTitle": "شهرداری تهران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 23:30:00 -0800",
+          "trendKeywords": [
+            "شهرداری",
+            "تهران"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-17T17:46:18.020Z",
-      "lastMetricsFetchedAt": "2026-11-17T17:45:27.592Z"
+      "lastTrendMatchedAt": "2026-12-04T09:05:48.356Z",
+      "lastMetricsFetchedAt": "2026-12-04T09:05:30.797Z"
     },
     "wrLrJRM": {
       "video_code": "wrLrJRM",
@@ -113120,34 +113288,6 @@
             "بازداشت"
           ],
           "page": 15
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T19:07:45.405Z"
-    },
-    "8vIAII8": {
-      "video_code": "8vIAII8",
-      "title": "Ep50)دانلود سریال سوگند با دوبلۀ فارسی _ قسمت 50",
-      "sender_name": "Filo Series",
-      "category_id": 3,
-      "duration": 2684,
-      "visit_count": 37227,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T19:07:15.003Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پدر و مدیر مدرسه سوگند صیادی بازداشت شدند",
-          "trendTitle": "بازداشت",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "بازداشت"
-          ],
-          "page": 16
         }
       ],
       "lastTrendMatchedAt": "2026-11-17T19:07:45.405Z"
@@ -156853,46 +156993,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-21T22:05:18.017Z"
     },
-    "pYehpER": {
-      "video_code": "pYehpER",
-      "title": "فیلم وحید مرادی جذاب ترین گنده لات ایران",
-      "sender_name": "بابایی ترین دختر دنیا",
-      "category_id": 3,
-      "duration": 499,
-      "visit_count": 13693,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-21T22:05:01.696Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "وحید صابری",
-          "trendTitle": "وحید صابری",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sat, 21 Nov 2026 12:20:00 -0800",
-          "trendKeywords": [
-            "وحید",
-            "صابری"
-          ],
-          "page": 11
-        },
-        {
-          "query": "وحید صابری، آوازخوان نام‌آشنای افغانستان، در تاشکند درگذشت",
-          "trendTitle": "وحید صابری",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sat, 21 Nov 2026 12:20:00 -0800",
-          "trendKeywords": [
-            "وحید",
-            "صابری"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-21T22:05:18.017Z"
-    },
     "eg5VNeK": {
       "video_code": "eg5VNeK",
       "title": "دوربین مخفی دختره چقدر هول بود وحید سر دختره دعوا کرد اساسی",
@@ -182805,35 +182905,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-28T02:05:21.181Z"
     },
-    "GdxW5qH": {
-      "video_code": "GdxW5qH",
-      "title": "حفره عظیم ۱۴۰۰ متری در ترکیه پس از زلزله اخیر",
-      "sender_name": "filmchi",
-      "category_id": 1,
-      "duration": 124,
-      "visit_count": 37227,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T02:05:10.994Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "دردسرهای عظیم",
-          "trendTitle": "دردسرهای عظیم",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 27 Nov 2026 12:10:00 -0800",
-          "trendKeywords": [
-            "دردسرهای",
-            "عظیم"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-28T02:05:21.181Z"
-    },
     "r2e9jyz": {
       "video_code": "r2e9jyz",
       "title": "خانه دکتر مسعود پزشکیان کجاست؟",
@@ -185521,10 +185592,10 @@
       "sender_name": "farham",
       "category_id": 3,
       "duration": 6009,
-      "visit_count": 69192,
+      "visit_count": 69198,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T22:55:04.909Z",
+      "lastMetricsFetchedAt": "2026-12-04T09:05:29.930Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -185540,9 +185611,20 @@
             "مارتینز"
           ],
           "page": 1
+        },
+        {
+          "query": "تونی استارک",
+          "trendTitle": "تونی استارک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 3 Dec 2026 23:40:00 -0800",
+          "trendKeywords": [
+            "تونی",
+            "استارک"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T22:55:33.888Z"
+      "lastTrendMatchedAt": "2026-12-04T09:05:48.347Z"
     },
     "ttBKApg": {
       "video_code": "ttBKApg",
@@ -201319,10 +201401,10 @@
       "sender_name": "zamanip763",
       "category_id": 1,
       "duration": 1260,
-      "visit_count": 46574,
+      "visit_count": 46575,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T01:29:48.403Z",
+      "lastMetricsFetchedAt": "2026-12-04T09:05:41.278Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -201340,7 +201422,7 @@
           "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T01:29:49.331Z"
+      "lastTrendMatchedAt": "2026-12-04T09:05:48.346Z"
     },
     "eYPfjFO": {
       "video_code": "eYPfjFO",
@@ -204720,8 +204802,95 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-04T08:45:56.486Z"
+    },
+    "1Ijul6r": {
+      "video_code": "1Ijul6r",
+      "title": "بچه آهوی نگون بخت بین آب وشغال های وحشی گیر کرده",
+      "sender_name": "فاطمه عبدی",
+      "category_id": 13,
+      "duration": 226,
+      "visit_count": 61896,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T09:05:37.762Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "هری کین",
+          "trendTitle": "هری کین",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 22:10:00 -0800",
+          "trendKeywords": [
+            "هری",
+            "کین"
+          ],
+          "page": 12
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T09:05:48.344Z"
+    },
+    "gbRwDPI": {
+      "video_code": "gbRwDPI",
+      "title": "فیلم | این پسر در سری جدید صداتو ترکوند !| داوران به وجد آمدند",
+      "sender_name": "نبض تو",
+      "category_id": 3,
+      "duration": 39,
+      "visit_count": 43250,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T09:05:37.762Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "هری کین",
+          "trendTitle": "هری کین",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 22:10:00 -0800",
+          "trendKeywords": [
+            "هری",
+            "کین"
+          ],
+          "page": 12
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T09:05:48.344Z"
+    },
+    "WD3WKYx": {
+      "video_code": "WD3WKYx",
+      "title": "حمله عوامل سدمعبر شهرداری به بساط یک میوه‌فروشی",
+      "sender_name": "بهترین میکس وکلیپ",
+      "category_id": 1,
+      "duration": 40,
+      "visit_count": 47506,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T09:05:47.451Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "شهرداری تهران",
+          "trendTitle": "شهرداری تهران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 23:30:00 -0800",
+          "trendKeywords": [
+            "شهرداری",
+            "تهران"
+          ],
+          "page": 15
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T09:05:48.359Z"
     }
   },
-  "totalPagesFetched": 23301,
-  "totalVideosSeen": 384908
+  "totalPagesFetched": 23372,
+  "totalVideosSeen": 385690
 }
