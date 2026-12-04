@@ -214,6 +214,7 @@ jobs:
         if: steps.republish.outcome == 'success'
         run: node scripts/filo_external_ingest_due.cjs
 
+      # Keep metadata discovery independent of the publication slot.
       - name: Search Filo global catalog using current Iranian trends
         id: global_filo_search
         if: steps.external_due.outputs.due == 'true'
@@ -228,13 +229,13 @@ jobs:
         run: bash scripts/persist_state_file.sh state/filo-global-search-candidates.json "Record global Filo trend-search observations [skip ci]"
 
       - name: Install FFmpeg and fonts for external video preparation
-        if: steps.external_due.outputs.due == 'true'
+        if: steps.external_due.outputs.publish_due == 'true'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-core
 
       - name: Independently search Persian trend-led open-license sources and publish one eligible video
-        if: steps.external_due.outputs.due == 'true'
+        if: steps.external_due.outputs.publish_due == 'true'
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
@@ -247,7 +248,7 @@ jobs:
         run: bash scripts/persist_state_file.sh state/filo-external-ingest-schedule.json "Record Filo external ingestion scan cadence [skip ci]"
 
       - name: Persist licensed external publication ledger
-        if: always() && steps.external_due.outputs.due == 'true'
+        if: always() && steps.external_due.outputs.publish_due == 'true'
         run: bash scripts/persist_state_file.sh state/filo-published.json "Record Filo licensed external publication state [skip ci]"
 
       - name: Persist idempotency ledger after a submission

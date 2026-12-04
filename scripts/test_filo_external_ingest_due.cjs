@@ -10,8 +10,11 @@ assert.equal(evaluateExternalIngestDue({ nativeReport: null, now }).due, false);
 assert.equal(evaluateExternalIngestDue({ nativeReport: { status: 'unrecognized_or_missing_status' }, now }).due, false);
 for (const status of ['public_verified','no_candidate_passed_measured_velocity_gate','no_recent_feed_candidates',
   'no_feed_candidates_after_safety_filters','no_candidate_published_this_cycle']) {
-  assert.equal(evaluateExternalIngestDue({ nativeReport:{status}, now }).due, true,
-    `the licensed source scan is independent of native status (${status})`);
+  const decision = evaluateExternalIngestDue({ nativeReport:{status}, now });
+  assert.equal(decision.due, true,
+    `discovery remains independent of publication results (${status})`);
+  assert.equal(decision.publishDue, true,
+    `publication is allowed when no shared operations/cooldowns exist (${status})`);
 }
 
 const tooSoon = evaluateExternalIngestDue({
@@ -20,6 +23,7 @@ const tooSoon = evaluateExternalIngestDue({
   now
 });
 assert.equal(tooSoon.due, false);
+assert.equal(tooSoon.publishDue, false);
 assert.equal(tooSoon.reason, 'external_scan_interval_not_elapsed',
   'the external scan interval should be 15 minutes, not a two-hour blind window');
 
@@ -29,9 +33,12 @@ const crossPathNoLocalGap = evaluateExternalIngestDue({
   scheduleState: { lastAttemptAt: new Date(now - EXTERNAL_SCAN_INTERVAL_MS).toISOString() },
   now
 });
-assert.equal(crossPathNoLocalGap.due, false);
-assert.equal(crossPathNoLocalGap.reason, 'publication_cooldown',
-  'the shared 40-minute spacing applies to every Filo publication path');
+assert.equal(crossPathNoLocalGap.due, true,
+  'discovery remains due while the shared publication window is closed');
+assert.equal(crossPathNoLocalGap.publishDue, false);
+assert.equal(crossPathNoLocalGap.reason, 'independent_filo_discovery_scan_is_due');
+assert.equal(crossPathNoLocalGap.publicationReason, 'publication_cooldown',
+  'the shared 40-minute spacing blocks sending, not discovery');
 
 const due = evaluateExternalIngestDue({
   nativeReport,
@@ -40,7 +47,8 @@ const due = evaluateExternalIngestDue({
   now
 });
 assert.equal(due.due, true);
-assert.equal(due.reason, 'independent_licensed_external_scan_is_due');
+assert.equal(due.reason, 'independent_filo_discovery_scan_is_due');
+assert.equal(due.publishDue, true);
 
 const atSharedCap = evaluateExternalIngestDue({
   nativeReport,
@@ -55,9 +63,11 @@ const atSharedCap = evaluateExternalIngestDue({
   scheduleState: { lastAttemptAt: new Date(now - EXTERNAL_SCAN_INTERVAL_MS).toISOString() },
   now
 });
-assert.equal(atSharedCap.due, false);
-assert.equal(atSharedCap.reason, 'daily_limit_reached',
-  'external discovery must not dispatch a publish operation after the shared cap is reached');
+assert.equal(atSharedCap.due, true,
+  'discovery remains active after the rolling publication cap is reached');
+assert.equal(atSharedCap.publishDue, false);
+assert.equal(atSharedCap.publicationReason, 'daily_limit_reached',
+  'the external publisher must remain blocked at the shared rolling cap');
 
 const activeAccountCooldown = evaluateExternalIngestDue({
   nativeReport,
@@ -70,6 +80,8 @@ const activeAccountCooldown = evaluateExternalIngestDue({
   scheduleState: { lastAttemptAt: new Date(now - EXTERNAL_SCAN_INTERVAL_MS).toISOString() },
   now
 });
-assert.equal(activeAccountCooldown.due, false);
-assert.equal(activeAccountCooldown.reason, 'filo_account_republish_quota_cooldown');
+assert.equal(activeAccountCooldown.due, true,
+  'trend discovery continues during the Filo account quota cooldown');
+assert.equal(activeAccountCooldown.publishDue, false);
+assert.equal(activeAccountCooldown.publicationReason, 'filo_account_republish_quota_cooldown');
 console.log('FILO_EXTERNAL_INGEST_DUE_TESTS_OK');
