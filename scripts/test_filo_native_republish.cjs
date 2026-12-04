@@ -765,8 +765,8 @@ assert.equal(
   'ورزش نکنی سنگین تری 😂',
   'a clean source headline should outrank an alternate description-based hook'
 );
-assert.equal(createDistinctRepostTitle('انیمیشن باب اسفنجی'), 'انیمیشن باب اسفنجی',
-  'a clear subject label is preferable to an unnecessary rewritten hook');
+assert.equal(createDistinctRepostTitle('انیمیشن باب اسفنجی'), '',
+  'a clear but too-short subject label must be expanded from source facts or withheld');
 assert.equal(compactHookTitle('آب خوردن پرنده از در بطری'), 'پرنده از در بطری آب می‌خورد');
 assert.equal(compactHookTitle('این اتفاق بسیار جذاب برای یک سنجاب افتاد'), 'این اتفاق برای یک سنجاب افتاد',
   'generic praise should be removed even when the source title is not longer than the title target');
@@ -811,13 +811,13 @@ assert.equal(
 );
 assert.equal(
   createDistinctRepostTitle('طنر بازی کردن با غذا'),
-  'بازی طنز با غذا',
-  'a common typo in a comedy title should be corrected without inventing a subject'
+  '',
+  'a short comedy title without enough source detail must not be padded with invented wording'
 );
 assert.equal(
   createDistinctRepostTitle('طنز بهترین رفیق ها'),
-  'طنز بهترین رفیق ها',
-  'an already concise, topic-specific source title should be kept instead of a near-duplicate rewrite'
+  '',
+  'a short source title must not be submitted below the platform-safe floor without factual expansion'
 );
 assert.equal(
   createDistinctRepostTitle('طنز دیدار پاریس ژرمن و بارسلونا'),
