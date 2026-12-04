@@ -1,49 +1,28 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-04T18:56:14.038Z",
-  "trendsFetchedAt": "2026-12-04T18:55:08.820Z",
+  "updatedAt": "2026-12-04T19:15:33.113Z",
+  "trendsFetchedAt": "2026-12-04T19:14:52.837Z",
   "trends": [
-    {
-      "title": "محمد نخودی",
-      "keywords": [
-        "محمد",
-        "نخودی"
-      ],
-      "traffic": 2000,
-      "publishedAt": "Fri, 4 Dec 2026 09:00:00 -0800",
-      "ageHours": 1.9
-    },
     {
       "title": "بازی النصر",
       "keywords": [
         "بازی",
         "النصر"
       ],
-      "traffic": 1000,
+      "traffic": 2000,
       "publishedAt": "Fri, 4 Dec 2026 09:50:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     },
     {
-      "title": "al-nassr vs al qadsiah",
+      "title": "سرزمین مادری",
       "keywords": [
-        "al",
-        "nassr",
-        "vs",
-        "qadsiah"
+        "سرزمین",
+        "مادری"
       ],
       "traffic": 1000,
-      "publishedAt": "Fri, 4 Dec 2026 08:50:00 -0800",
-      "ageHours": 2.1
-    },
-    {
-      "title": "النصر",
-      "keywords": [
-        "النصر"
-      ],
-      "traffic": 500,
-      "publishedAt": "Fri, 4 Dec 2026 10:00:00 -0800",
-      "ageHours": 0.9
+      "publishedAt": "Fri, 4 Dec 2026 10:40:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "بایرن مقابل پادربورن",
@@ -52,9 +31,29 @@
         "مقابل",
         "پادربورن"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Fri, 4 Dec 2026 10:30:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
+    },
+    {
+      "title": "النصر",
+      "keywords": [
+        "النصر"
+      ],
+      "traffic": 500,
+      "publishedAt": "Fri, 4 Dec 2026 10:00:00 -0800",
+      "ageHours": 1.2
+    },
+    {
+      "title": "bayern vs paderborn",
+      "keywords": [
+        "bayern",
+        "vs",
+        "paderborn"
+      ],
+      "traffic": 200,
+      "publishedAt": "Fri, 4 Dec 2026 10:40:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "پنتاگون",
@@ -63,7 +62,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 10:30:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "سامانه بارشی جدید",
@@ -74,7 +73,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 10:10:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.1
     },
     {
       "title": "مهران مدیری",
@@ -84,7 +83,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 09:10:00 -0800",
-      "ageHours": 1.8
+      "ageHours": 2.1
     },
     {
       "title": "مقبره اسکندر مقدونی",
@@ -95,7 +94,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 10:00:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
     }
   ],
   "queries": {
@@ -5375,13 +5374,13 @@
     "تلاش مشروط مورینیو برای احیای وینیسیوس در رئال مادرید": {
       "query": "تلاش مشروط مورینیو برای احیای وینیسیوس در رئال مادرید",
       "normalized": "تلاش مشروط مورینیو برای احیای وینیسیوس در رئال مادرید",
-      "nextPage": 6,
-      "complete": false,
-      "pagesFetched": 2,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-02T20:14:12.188Z",
-      "lastAttemptAt": "2026-12-02T20:15:41.049Z",
-      "lastError": "page.evaluate: TimeoutError: signal timed out",
+      "lastAttemptAt": "2026-12-04T19:15:32.934Z",
+      "lastError": null,
       "trendTitle": "وینیسیوس جونیور",
       "trendTraffic": 1000,
       "trendPublishedAt": "Wed, 2 Dec 2026 11:30:00 -0800",
@@ -5391,7 +5390,8 @@
       ],
       "lastTrendSeenAt": "2026-12-02T20:14:12.188Z",
       "activeInLatestFeed": false,
-      "termination": "request_failed"
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T19:15:32.934Z"
     },
     "آمار نگران کننده وینیسیوس چرا هواداران رئال علیه وینیسیوس شدند": {
       "query": "آمار نگران کننده وینیسیوس؛ چرا هواداران رئال علیه وینیسیوس شدند؟",
@@ -5948,12 +5948,12 @@
     "licensable picture premier league chelsea v crystal palace": {
       "query": "Licensable picture: Premier League - Chelsea v Crystal Palace",
       "normalized": "licensable picture premier league chelsea v crystal palace",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T20:14:12.188Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T19:15:32.934Z",
       "lastError": null,
       "trendTitle": "chelsea vs palace",
       "trendTraffic": 200,
@@ -5964,7 +5964,9 @@
         "palace"
       ],
       "lastTrendSeenAt": "2026-12-02T20:14:12.188Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T19:15:32.934Z"
     },
     "real sociedad vs real madrid standings": {
       "query": "real sociedad vs real madrid standings",
@@ -10317,7 +10319,7 @@
         "مهران",
         "مدیری"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T18:56:13.770Z",
@@ -14929,7 +14931,7 @@
         "نخودی"
       ],
       "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T18:56:13.770Z",
       "refreshOnly": false,
@@ -15493,24 +15495,26 @@
     "اطلاعیه شهرداری تهران درباره صداهای نورافشانی فردا در میدان انقلاب": {
       "query": "اطلاعیه شهرداری تهران درباره صداهای نورافشانی فردا در میدان انقلاب",
       "normalized": "اطلاعیه شهرداری تهران درباره صداهای نورافشانی فردا در میدان انقلاب",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-04T09:24:51.196Z",
-      "lastAttemptAt": "2026-12-04T09:25:43.047Z",
+      "lastAttemptAt": "2026-12-04T19:15:32.928Z",
       "lastError": null,
-      "trendTitle": "شهرداری تهران",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 3 Dec 2026 23:30:00 -0800",
+      "trendTitle": "سرزمین مادری",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 10:40:00 -0800",
       "trendKeywords": [
-        "شهرداری",
-        "تهران"
+        "سرزمین",
+        "مادری"
       ],
-      "lastTrendSeenAt": "2026-12-04T09:24:51.196Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T09:25:43.047Z"
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-04T19:15:32.928Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T19:15:32.928Z"
     },
     "شهرداری صدا هایی که فردا در اطراف میدان انقلاب شنیده می شود مربوط به نورافشانی مراسم سرزمین مادری است": {
       "query": "شهرداری: صدا‌هایی که فردا در اطراف میدان انقلاب شنیده می‌شود، مربوط به نورافشانی مراسم «سرزمین مادری» است",
@@ -19903,7 +19907,7 @@
         "qadsiah"
       ],
       "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T18:56:13.770Z",
       "refreshOnly": false,
@@ -19929,7 +19933,7 @@
         "qadsiah"
       ],
       "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T18:56:13.771Z",
       "refreshOnly": false,
@@ -19955,7 +19959,7 @@
         "qadsiah"
       ],
       "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T18:56:13.771Z",
       "refreshOnly": false,
@@ -20066,7 +20070,7 @@
         "مهران",
         "مدیری"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T18:56:13.776Z",
@@ -20091,7 +20095,7 @@
         "نخودی"
       ],
       "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T18:56:13.785Z"
     },
@@ -20113,7 +20117,7 @@
         "نخودی"
       ],
       "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T18:56:13.785Z"
     },
@@ -20128,13 +20132,13 @@
       "lastAttemptAt": "2026-12-04T18:56:13.797Z",
       "lastError": null,
       "trendTitle": "بازی النصر",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Fri, 4 Dec 2026 09:50:00 -0800",
       "trendKeywords": [
         "بازی",
         "النصر"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T18:56:13.797Z"
@@ -20150,13 +20154,13 @@
       "lastAttemptAt": "2026-12-04T18:56:13.797Z",
       "lastError": null,
       "trendTitle": "بازی النصر",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Fri, 4 Dec 2026 09:50:00 -0800",
       "trendKeywords": [
         "بازی",
         "النصر"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T18:56:13.797Z"
@@ -20172,13 +20176,13 @@
       "lastAttemptAt": "2026-12-04T18:56:13.797Z",
       "lastError": null,
       "trendTitle": "بازی النصر",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Fri, 4 Dec 2026 09:50:00 -0800",
       "trendKeywords": [
         "بازی",
         "النصر"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T18:56:13.797Z"
@@ -20199,7 +20203,7 @@
       "trendKeywords": [
         "النصر"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T18:56:13.803Z"
@@ -20207,12 +20211,12 @@
     "بدون الأجنبی الثامن رونالدو یقود تشکیل النصر فی قمة القادسیة": {
       "query": "بدون الأجنبي الثامن.. رونالدو يقود تشكيل النصر في قمة القادسية",
       "normalized": "بدون الأجنبی الثامن رونالدو یقود تشکیل النصر فی قمة القادسیة",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T18:55:09.202Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T19:15:32.928Z",
       "lastError": null,
       "trendTitle": "النصر",
       "trendTraffic": 500,
@@ -20220,18 +20224,20 @@
       "trendKeywords": [
         "النصر"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T19:15:32.928Z"
     },
     "مصطفی حجی هذا اللاعب أفضل من جواو فیلیکس": {
       "query": "مصطفى حجي: هذا اللاعب أفضل من جواو فيليكس",
       "normalized": "مصطفی حجی هذا اللاعب أفضل من جواو فیلیکس",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T18:55:09.202Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T19:15:32.928Z",
       "lastError": null,
       "trendTitle": "النصر",
       "trendTraffic": 500,
@@ -20239,81 +20245,89 @@
       "trendKeywords": [
         "النصر"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T19:15:32.928Z"
     },
     "بایرن مقابل پادربورن": {
       "query": "بایرن مقابل پادربورن",
       "normalized": "بایرن مقابل پادربورن",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 5,
+      "videosSeen": 49,
       "createdAt": "2026-12-04T18:55:09.202Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T19:15:32.929Z",
       "lastError": null,
       "trendTitle": "بایرن مقابل پادربورن",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 4 Dec 2026 10:30:00 -0800",
       "trendKeywords": [
         "بایرن",
         "مقابل",
         "پادربورن"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T19:15:32.929Z"
     },
     "فوتبال بایرن مونیخ پادربورن گزارش رضا محمدعلی": {
       "query": "فوتبال بایرن مونیخ - پادربورن (گزارش رضا محمدعلی)",
       "normalized": "فوتبال بایرن مونیخ پادربورن گزارش رضا محمدعلی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T18:55:09.202Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T19:15:32.929Z",
       "lastError": null,
       "trendTitle": "بایرن مقابل پادربورن",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 4 Dec 2026 10:30:00 -0800",
       "trendKeywords": [
         "بایرن",
         "مقابل",
         "پادربورن"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T19:15:32.929Z"
     },
     "غیبت نویر کیمیش و کین بایرن مونیخ در انتخاب کاپیتان مقابل پادربورن با چالش روبه رو شد": {
       "query": "غیبت نویر، کیمیش و کین؛ بایرن مونیخ در انتخاب کاپیتان مقابل پادربورن با چالش روبه‌رو شد",
       "normalized": "غیبت نویر کیمیش و کین بایرن مونیخ در انتخاب کاپیتان مقابل پادربورن با چالش روبه رو شد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T18:55:09.202Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T19:15:32.929Z",
       "lastError": null,
       "trendTitle": "بایرن مقابل پادربورن",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 4 Dec 2026 10:30:00 -0800",
       "trendKeywords": [
         "بایرن",
         "مقابل",
         "پادربورن"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T19:15:32.929Z"
     },
     "پنتاگون": {
       "query": "پنتاگون",
       "normalized": "پنتاگون",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 9,
+      "complete": true,
+      "pagesFetched": 8,
+      "videosSeen": 119,
       "createdAt": "2026-12-04T18:55:09.202Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T19:15:32.931Z",
       "lastError": null,
       "trendTitle": "پنتاگون",
       "trendTraffic": 200,
@@ -20321,18 +20335,20 @@
       "trendKeywords": [
         "پنتاگون"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T19:15:32.931Z"
     },
     "پنتاگون به صدای آمریکا چین در حال توسعه تسلیحات فضایی تهدیدکننده امنیت ملی آمریکا است": {
       "query": "پنتاگون به صدای آمریکا: چین در حال توسعه «تسلیحات فضایی» تهدیدکننده امنیت ملی آمریکا است",
       "normalized": "پنتاگون به صدای آمریکا چین در حال توسعه تسلیحات فضایی تهدیدکننده امنیت ملی آمریکا است",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T18:55:09.202Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T19:15:32.931Z",
       "lastError": null,
       "trendTitle": "پنتاگون",
       "trendTraffic": 200,
@@ -20340,18 +20356,20 @@
       "trendKeywords": [
         "پنتاگون"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T19:15:32.931Z"
     },
     "پنتاگون چین یک سلاح فضایی جدید را آزمایش کرد": {
       "query": "پنتاگون: چین یک سلاح فضایی جدید را آزمایش کرد",
       "normalized": "پنتاگون چین یک سلاح فضایی جدید را آزمایش کرد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T18:55:09.202Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T19:15:32.931Z",
       "lastError": null,
       "trendTitle": "پنتاگون",
       "trendTraffic": 200,
@@ -20359,18 +20377,20 @@
       "trendKeywords": [
         "پنتاگون"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T19:15:32.931Z"
     },
     "سامانه بارشی جدید": {
       "query": "سامانه بارشی جدید",
       "normalized": "سامانه بارشی جدید",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 11,
+      "complete": true,
+      "pagesFetched": 10,
+      "videosSeen": 131,
       "createdAt": "2026-12-04T18:55:09.202Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T19:15:32.934Z",
       "lastError": null,
       "trendTitle": "سامانه بارشی جدید",
       "trendTraffic": 200,
@@ -20380,8 +20400,10 @@
         "بارشی",
         "جدید"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T19:15:32.934Z"
     },
     "میانگین بارش فارس به ۵۷ ۷ میلی متر رسید": {
       "query": "میانگین بارش فارس به ۵۷.۷ میلی‌متر رسید",
@@ -20402,7 +20424,7 @@
         "جدید"
       ],
       "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "کاهش بارندگی در فارس از عصر امروز نورآباد ممسنی در صدر بارش های اخیر قرار گرفت": {
       "query": "کاهش بارندگی در فارس از عصر امروز/ نورآباد ممسنی در صدر بارش‌های اخیر قرار گرفت",
@@ -20423,17 +20445,17 @@
         "جدید"
       ],
       "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "شوخی با مذاکره و دیپلماسی از زبان مرد سه هزار چهره فیلم": {
       "query": "شوخی با مذاکره و دیپلماسی از زبان «مرد سه هزار چهره» + فیلم",
       "normalized": "شوخی با مذاکره و دیپلماسی از زبان مرد سه هزار چهره فیلم",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T18:55:09.202Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T19:15:32.934Z",
       "lastError": null,
       "trendTitle": "مهران مدیری",
       "trendTraffic": 200,
@@ -20442,18 +20464,20 @@
         "مهران",
         "مدیری"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T19:15:32.934Z"
     },
     "مقبره اسکندر مقدونی": {
       "query": "مقبره اسکندر مقدونی",
       "normalized": "مقبره اسکندر مقدونی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 4,
+      "videosSeen": 29,
       "createdAt": "2026-12-04T18:55:09.202Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T19:15:32.934Z",
       "lastError": null,
       "trendTitle": "مقبره اسکندر مقدونی",
       "trendTraffic": 100,
@@ -20463,8 +20487,10 @@
         "اسکندر",
         "مقدونی"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T19:15:32.934Z"
     },
     "باستان شناسان ادعا می کنند مقبره اسکندر مقدونی را در اسکندریه مصر پیدا کرده اند": {
       "query": "باستان‌شناسان ادعا می‌کنند مقبره اسکندر مقدونی را در اسکندریه مصر پیدا کرده‌اند",
@@ -20484,7 +20510,7 @@
         "اسکندر",
         "مقدونی"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
       "activeInLatestFeed": true
     },
     "ادعای کشف مقبره اسکندر مقدونی پس از بیش از ۲۲۰۰ سال": {
@@ -20505,7 +20531,152 @@
         "اسکندر",
         "مقدونی"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true
+    },
+    "سرزمین مادری": {
+      "query": "سرزمین مادری",
+      "normalized": "سرزمین مادری",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T19:14:53.234Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "سرزمین مادری",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 10:40:00 -0800",
+      "trendKeywords": [
+        "سرزمین",
+        "مادری"
+      ],
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true
+    },
+    "جشن خانوادگی سرزمین مادری": {
+      "query": "جشن خانوادگی «سرزمین مادری»",
+      "normalized": "جشن خانوادگی سرزمین مادری",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T19:14:53.234Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "سرزمین مادری",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 10:40:00 -0800",
+      "trendKeywords": [
+        "سرزمین",
+        "مادری"
+      ],
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true
+    },
+    "bayern vs paderborn": {
+      "query": "bayern vs paderborn",
+      "normalized": "bayern vs paderborn",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T19:14:53.234Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "bayern vs paderborn",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 10:40:00 -0800",
+      "trendKeywords": [
+        "bayern",
+        "vs",
+        "paderborn"
+      ],
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true
+    },
+    "diaz auf der bank bayern empfängt paderborn ohne kane": {
+      "query": "Diaz auf der Bank: Bayern empfängt Paderborn ohne Kane",
+      "normalized": "diaz auf der bank bayern empfängt paderborn ohne kane",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T19:14:53.234Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "bayern vs paderborn",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 10:40:00 -0800",
+      "trendKeywords": [
+        "bayern",
+        "vs",
+        "paderborn"
+      ],
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true
+    },
+    "bundesliga live kommt bayern gegen paderborn wieder in die spur": {
+      "query": "Bundesliga live: Kommt Bayern gegen Paderborn wieder in die Spur?",
+      "normalized": "bundesliga live kommt bayern gegen paderborn wieder in die spur",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T19:14:53.234Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "bayern vs paderborn",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 10:40:00 -0800",
+      "trendKeywords": [
+        "bayern",
+        "vs",
+        "paderborn"
+      ],
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true
+    },
+    "تداوم فعالیت سامانه بارشی در بیشتر مناطق کاهش تدریجی دما تا روز شنبه": {
+      "query": "تداوم فعالیت سامانه بارشی در بیشتر مناطق/ کاهش تدریجی دما تا روز شنبه",
+      "normalized": "تداوم فعالیت سامانه بارشی در بیشتر مناطق کاهش تدریجی دما تا روز شنبه",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T19:14:53.234Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "سامانه بارشی جدید",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 10:10:00 -0800",
+      "trendKeywords": [
+        "سامانه",
+        "بارشی",
+        "جدید"
+      ],
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
+      "activeInLatestFeed": true
+    },
+    "هشدار هواشناسی ایران درباره بارش شدید برف و باران و خطر وقوع سیلاب در برخی مناطق": {
+      "query": "هشدار هواشناسی ایران درباره بارش شدید برف و باران و خطر وقوع سیلاب در برخی مناطق",
+      "normalized": "هشدار هواشناسی ایران درباره بارش شدید برف و باران و خطر وقوع سیلاب در برخی مناطق",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T19:14:53.234Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "سامانه بارشی جدید",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 10:10:00 -0800",
+      "trendKeywords": [
+        "سامانه",
+        "بارشی",
+        "جدید"
+      ],
+      "lastTrendSeenAt": "2026-12-04T19:14:53.234Z",
       "activeInLatestFeed": true
     }
   },
@@ -80251,7 +80422,7 @@
       "sender_name": "مهدی",
       "category_id": 1,
       "duration": 558,
-      "visit_count": 29624,
+      "visit_count": 29627,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -80280,10 +80451,20 @@
             "ایران"
           ],
           "page": 8
+        },
+        {
+          "query": "پنتاگون",
+          "trendTitle": "پنتاگون",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 10:30:00 -0800",
+          "trendKeywords": [
+            "پنتاگون"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-22T09:30:20.902Z",
-      "lastMetricsFetchedAt": "2026-11-22T09:29:56.757Z"
+      "lastTrendMatchedAt": "2026-12-04T19:15:32.930Z",
+      "lastMetricsFetchedAt": "2026-12-04T19:15:20.923Z"
     },
     "RIAXHf4": {
       "video_code": "RIAXHf4",
@@ -105999,35 +106180,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-02T04:14:48.069Z"
-    },
-    "bY0Rv0o": {
-      "video_code": "bY0Rv0o",
-      "title": "عروسی مجلل و شاهانه محمد رضا گلزار و آیسان آقاخانی",
-      "sender_name": "GizMiz",
-      "category_id": 9,
-      "duration": 63,
-      "visit_count": 39219,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T17:05:36.057Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمد شعبانپور",
-          "trendTitle": "محمد شعبانپور",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "شعبانپور"
-          ],
-          "page": 38
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T17:05:51.952Z"
     },
     "SRG3l63": {
       "video_code": "SRG3l63",
@@ -209601,8 +209753,36 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-04T18:56:13.779Z"
+    },
+    "HuFC837": {
+      "video_code": "HuFC837",
+      "title": "فوری_ سربازان علی اف وارد خاک ارمنستان شدن_اعتراف سخت پنتاگون_ سرخط",
+      "sender_name": "مهدی",
+      "category_id": 1,
+      "duration": 720,
+      "visit_count": 69343,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T19:15:20.923Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "پنتاگون",
+          "trendTitle": "پنتاگون",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 10:30:00 -0800",
+          "trendKeywords": [
+            "پنتاگون"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T19:15:32.929Z"
     }
   },
-  "totalPagesFetched": 24777,
-  "totalVideosSeen": 400964
+  "totalPagesFetched": 24823,
+  "totalVideosSeen": 401292
 }
