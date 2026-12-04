@@ -1923,7 +1923,10 @@ function createRepostMetadata(video, sourceCode) {
   const risk = policyTextRiskReason(video);
   if (risk) throw new Error('filo_policy_text_risk:' + risk);
   const fallbackTitle = createDistinctRepostTitle(sourceTitle, sourceDescription, sourceCode);
-  const title = fitFiloTitleLength(buildFiloSourceTitle(sourceTitle, sourceCode, sourceDescription, fallbackTitle));
+  const title = fitFiloTitleLength(
+    buildFiloSourceTitle(sourceTitle, sourceCode, sourceDescription, fallbackTitle)
+      .replace(/[\p{Extended_Pictographic}\u200D\uFE0E\uFE0F]/gu, '')
+  );
   const titleIssue = editorialTitleQualityReason(title) ||
     (title.length < FILO_TITLE_MIN_CHARS || title.length > FILO_TITLE_MAX_CHARS
       ? 'title_length_out_of_policy' : null);
