@@ -47,7 +47,8 @@ const due = evaluateExternalIngestDue({
   now
 });
 assert.equal(due.due, true);
-assert.equal(due.reason, 'independent_licensed_external_scan_is_due');
+assert.equal(due.reason, 'independent_filo_discovery_scan_is_due');
+assert.equal(due.publishDue, true);
 
 const atSharedCap = evaluateExternalIngestDue({
   nativeReport,
