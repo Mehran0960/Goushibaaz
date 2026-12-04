@@ -1,3 +1,13 @@
+## 2026-12-04 — استقرار Cron ده‌دقیقه‌ای مستقل برای نمونه‌برداری Filo
+
+- **مشاهده:** حذف dispatch قدیمی Filo از Worker مشترک OfferChin در commit `1bef4e235a447d3bb9ab88358a531c00f4491ed3` باعث شد workflow بومی Goushibaaz عمدتاً به Cron ۴۰دقیقه‌ای و اجرای دستی متکی شود؛ در پنجرهٔ بررسی‌شدهٔ ۲۴ساعته، ۲۶۴ `workflow_dispatch` در کنار فقط سه `schedule` ثبت شده بود.
+- **تغییر/اقدام:** PR #272 در مخزن `Mehran0960/ai_news_bot` ادغام شد. Worker اکنون Cron مجزای `3,13,23,33,43,53 * * * *` دارد که فقط `filo-native-republish.yml` را با binding مستقل `FILO_GITHUB_TOKEN` dispatch می‌کند و بلافاصله پیش از هر پردازش OfferChin بازمی‌گردد.
+- **تأیید استقرار:** GitHub Actions deploy run #47298201121 موفق شد. Cloudflare API در ۴ دسامبر ۲۰۲۶ نسخهٔ فعال Worker را `9ce3b2ab-0ee4-4391-b2c2-2d04e0772ba7` با ۱۰۰٪ ترافیک و deployment `b5475607-1d47-4d63-9ca4-f7723767bd7a` ثبت کرد؛ Cron مستقل ده‌دقیقه‌ای در فهرست runtime و bindingهای نام‌دار `FILO_GITHUB_TOKEN` و `GITHUB_TOKEN` تأیید شدند. هیچ مقدار محرمانه‌ای خوانده/نمایش داده نشد.
+- **مرزهای محافظتی:** دو Cron بومی Goushibaaz همچنان ۳۶ فرصت انتشار در روز با فاصلهٔ ۴۰ دقیقه می‌سازند؛ گیت چهار‌دقیقه‌ای نمونهٔ مستقل حفظ شد. Worker فقط اسکن/نمونه‌برداری را dispatch می‌کند؛ سقف rolling 36 عملیات/۲۴ ساعت، فاصلهٔ ۴۰ دقیقه، دفتر مشترک native/external، مجوز صاحب اثر، صدا، درآمدزایی، ایمنی و cooldown فیلو بدون تغییرند. Cronهای OfferChin نیز در Cloudflare باقی ماندند: polling دو‌دقیقه‌ای، اسکن کاتالوگ بیست‌دقیقه‌ای و ممیزی پنج‌دقیقه‌ای.
+- **نتیجهٔ محتوایی:** این trigger ظرفیت نمونه‌برداری را افزایش می‌دهد، نه سهمیهٔ انتشار را. اجرای سبز، dispatch پذیرفته‌شده یا نامزد مشاهده‌شده معادل انتشار عمومی نیست؛ فقط `public_verified` با نشانی عمومی قابل‌تطبیق انتشار محسوب می‌شود.
+- **شواهد/شناسه:** [PR #272](https://github.com/Mehran0960/ai_news_bot/pull/272)؛ merge commit `dcf58c08166cb2037137ebbf2c851bf212f00a2b`؛ deploy run [#47298201121](https://github.com/Mehran0960/ai_news_bot/actions/runs/47298201121).
+- **ریسک/بازگشت:** اگر binding اختصاصی Filo یا دسترسی GitHub از کار بیفتد، dispatch این مسیر شکست می‌خورد اما state و Cronهای OfferChin را تغییر نمی‌دهد. rollback با revert PR #272 و حذف Cron مستقل از `wrangler.toml` انجام می‌شود؛ ledgerهای Goushibaaz/OfferChin یا شمارنده‌های سهمیه نباید reset شوند.
+
 ## 2026-12-04 — حذف اجرای تکراری زیر فاصلهٔ نمونه‌برداری فیلو
 
 - **مشاهده:** در ۲۴ ساعت منتهی به ۴ دسامبر ۲۰۲۶ ساعت ۰۸:۱۷:۵۱ UTC، تعداد ۲۶۴ اجرای `workflow_dispatch`، سه اجرای زمان‌بندی‌شده و سه اجرای اعتبارسنجی PR برای workflow بومی فیلو ثبت شد. از dispatchها ۲۶۳ اجرای workflow سبز و یک اجرا ناموفق بود؛ سبز بودن اجراها به معنی انتشار نیست.
