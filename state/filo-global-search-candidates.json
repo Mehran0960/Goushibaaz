@@ -1,19 +1,18 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-04T19:55:59.384Z",
-  "trendsFetchedAt": "2026-12-04T19:55:08.597Z",
+  "updatedAt": "2026-12-04T20:16:54.012Z",
+  "trendsFetchedAt": "2026-12-04T20:14:58.344Z",
   "trends": [
     {
-      "title": "سامانه بارشی جدید",
+      "title": "اوستون اورونوف",
       "keywords": [
-        "سامانه",
-        "بارشی",
-        "جدید"
+        "اوستون",
+        "اورونوف"
       ],
-      "traffic": 2000,
-      "publishedAt": "Fri, 4 Dec 2026 10:10:00 -0800",
-      "ageHours": 1.8
+      "traffic": 5000,
+      "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "تولوز مقابل پیاسجی",
@@ -24,7 +23,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 4 Dec 2026 11:10:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.1
     },
     {
       "title": "کریستیانو رونالدو",
@@ -34,7 +33,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 4 Dec 2026 11:00:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
     },
     {
       "title": "سرزمین مادری",
@@ -44,18 +43,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 4 Dec 2026 10:40:00 -0800",
-      "ageHours": 1.3
-    },
-    {
-      "title": "بایرن مقابل پادربورن",
-      "keywords": [
-        "بایرن",
-        "مقابل",
-        "پادربورن"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Fri, 4 Dec 2026 10:30:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.6
     },
     {
       "title": "bayern vs paderborn",
@@ -66,27 +54,28 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 4 Dec 2026 10:40:00 -0800",
-      "ageHours": 1.3
-    },
-    {
-      "title": "پنتاگون",
-      "keywords": [
-        "پنتاگون"
-      ],
-      "traffic": 500,
-      "publishedAt": "Fri, 4 Dec 2026 10:30:00 -0800",
-      "ageHours": 1.4
-    },
-    {
-      "title": "لیگ حرفهای عربستان",
-      "keywords": [
-        "لیگ",
-        "حرفهای",
-        "عربستان"
-      ],
-      "traffic": 500,
-      "publishedAt": "Fri, 4 Dec 2026 10:20:00 -0800",
       "ageHours": 1.6
+    },
+    {
+      "title": "بولونیا مقابل آ س رم",
+      "keywords": [
+        "بولونیا",
+        "مقابل",
+        "رم"
+      ],
+      "traffic": 200,
+      "publishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "اخبار فارس",
+      "keywords": [
+        "اخبار",
+        "فارس"
+      ],
+      "traffic": 200,
+      "publishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "toulouse vs psg",
@@ -97,17 +86,26 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 11:20:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
-      "title": "النصر عربستان",
+      "title": "جان بولتون",
       "keywords": [
-        "النصر",
-        "عربستان"
+        "جان",
+        "بولتون"
       ],
       "traffic": 100,
-      "publishedAt": "Fri, 4 Dec 2026 11:00:00 -0800",
-      "ageHours": 0.9
+      "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "ageHours": 0.4
+    },
+    {
+      "title": "والورده",
+      "keywords": [
+        "والورده"
+      ],
+      "traffic": 100,
+      "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "ageHours": 0.4
     }
   ],
   "queries": {
@@ -6399,12 +6397,12 @@
     "شجاع خلیلزاده": {
       "query": "شجاع خلیلزاده",
       "normalized": "شجاع خلیلزاده",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 272,
       "createdAt": "2026-12-02T21:09:14.857Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T20:16:53.831Z",
       "lastError": null,
       "trendTitle": "شجاع خلیلزاده",
       "trendTraffic": 100,
@@ -6414,17 +6412,19 @@
         "خلیلزاده"
       ],
       "lastTrendSeenAt": "2026-12-02T21:09:14.857Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:16:53.831Z"
     },
     "شجاع خلیل زاده از داور عذرخواهی می کنم": {
       "query": "شجاع خلیل‌زاده: از داور عذرخواهی می‌کنم",
       "normalized": "شجاع خلیل زاده از داور عذرخواهی می کنم",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T21:09:14.857Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T20:16:53.831Z",
       "lastError": null,
       "trendTitle": "شجاع خلیلزاده",
       "trendTraffic": 100,
@@ -6434,7 +6434,9 @@
         "خلیلزاده"
       ],
       "lastTrendSeenAt": "2026-12-02T21:09:14.857Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:16:53.831Z"
     },
     "ویدیو فریادهای باورنکردنی مطهری و نکونام بر سر داور شجاع جمع کن با این داوریت": {
       "query": "ویدیو| فریادهای باورنکردنی مطهری و نکونام بر سر داور/ شجاع: جمع کن با این داوریت!",
@@ -15532,7 +15534,7 @@
         "سرزمین",
         "مادری"
       ],
-      "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T19:15:32.928Z",
@@ -20185,7 +20187,7 @@
         "عربستان"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T18:56:13.797Z"
     },
@@ -20293,7 +20295,7 @@
         "پادربورن"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:15:32.929Z"
     },
@@ -20316,7 +20318,7 @@
         "پادربورن"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:15:32.929Z"
     },
@@ -20360,7 +20362,7 @@
         "پنتاگون"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:15:32.931Z"
     },
@@ -20381,7 +20383,7 @@
         "پنتاگون"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:15:32.931Z"
     },
@@ -20402,7 +20404,7 @@
         "پنتاگون"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:15:32.931Z"
     },
@@ -20425,30 +20427,31 @@
         "جدید"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.846Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:15:32.934Z"
     },
     "میانگین بارش فارس به ۵۷ ۷ میلی متر رسید": {
       "query": "میانگین بارش فارس به ۵۷.۷ میلی‌متر رسید",
       "normalized": "میانگین بارش فارس به ۵۷ ۷ میلی متر رسید",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T18:55:09.202Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T20:16:53.811Z",
       "lastError": null,
-      "trendTitle": "سامانه بارشی جدید",
+      "trendTitle": "اخبار فارس",
       "trendTraffic": 200,
-      "trendPublishedAt": "Fri, 4 Dec 2026 10:10:00 -0800",
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
       "trendKeywords": [
-        "سامانه",
-        "بارشی",
-        "جدید"
+        "اخبار",
+        "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-04T18:55:09.202Z",
-      "activeInLatestFeed": false
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:16:53.811Z"
     },
     "کاهش بارندگی در فارس از عصر امروز نورآباد ممسنی در صدر بارش های اخیر قرار گرفت": {
       "query": "کاهش بارندگی در فارس از عصر امروز/ نورآباد ممسنی در صدر بارش‌های اخیر قرار گرفت",
@@ -20575,7 +20578,7 @@
         "سرزمین",
         "مادری"
       ],
-      "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.942Z"
@@ -20597,7 +20600,7 @@
         "سرزمین",
         "مادری"
       ],
-      "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.942Z"
@@ -20620,7 +20623,7 @@
         "vs",
         "paderborn"
       ],
-      "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.942Z"
@@ -20664,7 +20667,7 @@
         "vs",
         "paderborn"
       ],
-      "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.942Z"
@@ -20688,7 +20691,7 @@
         "جدید"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.846Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.942Z"
     },
@@ -20711,7 +20714,7 @@
         "جدید"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.846Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.942Z"
     },
@@ -20732,7 +20735,7 @@
         "کریستیانو",
         "رونالدو"
       ],
-      "lastTrendSeenAt": "2026-12-04T19:55:08.846Z",
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.952Z"
@@ -20754,7 +20757,7 @@
         "کریستیانو",
         "رونالدو"
       ],
-      "lastTrendSeenAt": "2026-12-04T19:55:08.846Z",
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.952Z"
@@ -20776,7 +20779,7 @@
         "کریستیانو",
         "رونالدو"
       ],
-      "lastTrendSeenAt": "2026-12-04T19:55:08.846Z",
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.952Z"
@@ -20800,7 +20803,7 @@
         "پادربورن"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.952Z"
     },
@@ -20822,7 +20825,7 @@
         "مقابل",
         "پیاسجی"
       ],
-      "lastTrendSeenAt": "2026-12-04T19:55:08.846Z",
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.952Z"
@@ -20845,7 +20848,7 @@
         "مقابل",
         "پیاسجی"
       ],
-      "lastTrendSeenAt": "2026-12-04T19:55:08.846Z",
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.952Z"
@@ -20868,7 +20871,7 @@
         "مقابل",
         "پیاسجی"
       ],
-      "lastTrendSeenAt": "2026-12-04T19:55:08.846Z",
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:55:59.121Z"
@@ -20913,7 +20916,7 @@
         "عربستان"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:55:59.128Z"
     },
@@ -20936,7 +20939,7 @@
         "عربستان"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:55:59.128Z"
     },
@@ -20958,7 +20961,7 @@
         "عربستان"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:55:59.139Z"
     },
@@ -21001,7 +21004,7 @@
         "paderborn"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:55:59.139Z"
     },
@@ -21023,7 +21026,7 @@
         "vs",
         "psg"
       ],
-      "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:55:59.139Z"
@@ -21047,7 +21050,7 @@
         "psg"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:55:59.139Z"
     },
@@ -21069,7 +21072,7 @@
         "vs",
         "psg"
       ],
-      "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:55:59.139Z"
@@ -21092,7 +21095,7 @@
         "عربستان"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:55:59.139Z"
     },
@@ -21114,9 +21117,352 @@
         "عربستان"
       ],
       "lastTrendSeenAt": "2026-12-04T19:55:08.847Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:55:59.139Z"
+    },
+    "اوستون اورونوف": {
+      "query": "اوستون اورونوف",
+      "normalized": "اوستون اورونوف",
+      "nextPage": 8,
+      "complete": true,
+      "pagesFetched": 5,
+      "videosSeen": 47,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": "2026-12-04T20:16:53.813Z",
+      "lastError": null,
+      "trendTitle": "اوستون اورونوف",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "trendKeywords": [
+        "اوستون",
+        "اورونوف"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:16:53.813Z"
+    },
+    "استوری اورونوف با بوی جدایی از پرسپولیس عکس": {
+      "query": "استوری اورونوف با بوی جدایی از پرسپولیس! (عکس)",
+      "normalized": "استوری اورونوف با بوی جدایی از پرسپولیس عکس",
+      "nextPage": 6,
+      "complete": false,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": "2026-12-04T20:16:53.813Z",
+      "lastError": "page.evaluate: TimeoutError: signal timed out",
+      "trendTitle": "اوستون اورونوف",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "trendKeywords": [
+        "اوستون",
+        "اورونوف"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true,
+      "termination": "request_failed"
+    },
+    "واکنش اینستاگرامی اورونوف به تشویق هواداران پرسپولیس": {
+      "query": "واکنش اینستاگرامی اورونوف به تشویق هواداران پرسپولیس",
+      "normalized": "واکنش اینستاگرامی اورونوف به تشویق هواداران پرسپولیس",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": "2026-12-04T20:16:53.813Z",
+      "lastError": null,
+      "trendTitle": "اوستون اورونوف",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "trendKeywords": [
+        "اوستون",
+        "اورونوف"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:16:53.813Z"
+    },
+    "fc bayern sc paderborn live ulreich muss im tor ran bayern mit nur 13 profis im kader": {
+      "query": "FC Bayern - SC Paderborn live: Ulreich muss im Tor ran – Bayern mit nur 13 Profis im Kader",
+      "normalized": "fc bayern sc paderborn live ulreich muss im tor ran bayern mit nur 13 profis im kader",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": "2026-12-04T20:16:53.813Z",
+      "lastError": null,
+      "trendTitle": "bayern vs paderborn",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 4 Dec 2026 10:40:00 -0800",
+      "trendKeywords": [
+        "bayern",
+        "vs",
+        "paderborn"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:16:53.813Z"
+    },
+    "بولونیا مقابل آ س رم": {
+      "query": "بولونیا مقابل آ س رم",
+      "normalized": "بولونیا مقابل آ س رم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": "2026-12-04T20:16:53.813Z",
+      "lastError": null,
+      "trendTitle": "بولونیا مقابل آ س رم",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+      "trendKeywords": [
+        "بولونیا",
+        "مقابل",
+        "رم"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:16:53.813Z"
+    },
+    "بولونیا مقابل رم": {
+      "query": "بولونیا مقابل رم",
+      "normalized": "بولونیا مقابل رم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 6,
+      "videosSeen": 69,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": "2026-12-04T20:16:53.815Z",
+      "lastError": null,
+      "trendTitle": "بولونیا مقابل آ س رم",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+      "trendKeywords": [
+        "بولونیا",
+        "مقابل",
+        "رم"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:16:53.815Z"
+    },
+    "college football schedule": {
+      "query": "College Football Schedule",
+      "normalized": "college football schedule",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": "2026-12-04T20:16:53.815Z",
+      "lastError": null,
+      "trendTitle": "بولونیا مقابل آ س رم",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+      "trendKeywords": [
+        "بولونیا",
+        "مقابل",
+        "رم"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:16:53.815Z"
+    },
+    "اخبار فارس": {
+      "query": "اخبار فارس",
+      "normalized": "اخبار فارس",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 283,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": "2026-12-04T20:16:53.821Z",
+      "lastError": null,
+      "trendTitle": "اخبار فارس",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+      "trendKeywords": [
+        "اخبار",
+        "فارس"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:16:53.821Z"
+    },
+    "سامانه بارشی جدید یکشنبه وارد فارس می شود کاهش دما از جمعه شب": {
+      "query": "سامانه بارشی جدید یکشنبه وارد فارس می‌شود/ کاهش دما از جمعه‌شب",
+      "normalized": "سامانه بارشی جدید یکشنبه وارد فارس می شود کاهش دما از جمعه شب",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": "2026-12-04T20:16:53.821Z",
+      "lastError": null,
+      "trendTitle": "اخبار فارس",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+      "trendKeywords": [
+        "اخبار",
+        "فارس"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:16:53.821Z"
+    },
+    "toulouse vs paris saint germain confirmed lineups": {
+      "query": "Toulouse vs Paris Saint-Germain Confirmed Lineups",
+      "normalized": "toulouse vs paris saint germain confirmed lineups",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": "2026-12-04T20:16:53.821Z",
+      "lastError": null,
+      "trendTitle": "toulouse vs psg",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:20:00 -0800",
+      "trendKeywords": [
+        "toulouse",
+        "vs",
+        "psg"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:16:53.821Z"
+    },
+    "جان بولتون": {
+      "query": "جان بولتون",
+      "normalized": "جان بولتون",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 227,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": "2026-12-04T20:16:53.827Z",
+      "lastError": null,
+      "trendTitle": "جان بولتون",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "trendKeywords": [
+        "جان",
+        "بولتون"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:16:53.827Z"
+    },
+    "جان بولتون به ۶ ماه زندان و پرداخت ۲ میلیون و ۲۵۰ هزار دلار جریمه محکوم شد": {
+      "query": "جان بولتون به ۶ ماه زندان و پرداخت ۲ میلیون و ۲۵۰ هزار دلار جریمه محکوم شد",
+      "normalized": "جان بولتون به ۶ ماه زندان و پرداخت ۲ میلیون و ۲۵۰ هزار دلار جریمه محکوم شد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "جان بولتون",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "trendKeywords": [
+        "جان",
+        "بولتون"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true
+    },
+    "دادستانی آمریکا خواستار ۵ سال زندان برای جان بولتون در پرونده افشای اطلاعات محرمانه شد": {
+      "query": "دادستانی آمریکا خواستار ۵ سال زندان برای جان بولتون در پرونده افشای اطلاعات محرمانه شد",
+      "normalized": "دادستانی آمریکا خواستار ۵ سال زندان برای جان بولتون در پرونده افشای اطلاعات محرمانه شد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "جان بولتون",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "trendKeywords": [
+        "جان",
+        "بولتون"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true
+    },
+    "والورده": {
+      "query": "والورده",
+      "normalized": "والورده",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "والورده",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "trendKeywords": [
+        "والورده"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true
+    },
+    "قرارداد والورده تمدید شد اقامت طولانی مدت": {
+      "query": "قرارداد والورده تمدید شد؛ اقامت طولانی‌مدت",
+      "normalized": "قرارداد والورده تمدید شد اقامت طولانی مدت",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "والورده",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "trendKeywords": [
+        "والورده"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true
+    },
+    "رئال مادرید قرارداد کاپیتان خود را برای پنج سال آینده تمدید کرد": {
+      "query": "رئال مادرید قرارداد کاپیتان خود را برای پنج سال آینده تمدید کرد",
+      "normalized": "رئال مادرید قرارداد کاپیتان خود را برای پنج سال آینده تمدید کرد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:14:58.756Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "والورده",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "trendKeywords": [
+        "والورده"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "activeInLatestFeed": true
     }
   },
   "items": {
@@ -33865,7 +34211,7 @@
       "sender_name": "(خواهران و برادران) فیلم و سریال",
       "category_id": 1,
       "duration": 38,
-      "visit_count": 46817,
+      "visit_count": 46825,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -33905,10 +34251,21 @@
             "عراق"
           ],
           "page": 4
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.557Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:50.351Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:32.976Z"
     },
     "tJtROUe": {
       "video_code": "tJtROUe",
@@ -34194,10 +34551,21 @@
             "عراق"
           ],
           "page": 5
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T22:04:58.614Z",
-      "lastMetricsFetchedAt": "2026-12-02T22:04:52.291Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:32.976Z"
     },
     "YIXSVKd": {
       "video_code": "YIXSVKd",
@@ -46425,10 +46793,21 @@
             "فارس"
           ],
           "page": 3
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.449Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:53.372Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:29.912Z"
     },
     "RErXnui": {
       "video_code": "RErXnui",
@@ -46464,10 +46843,21 @@
             "فارس"
           ],
           "page": 4
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.449Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:53.372Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:29.912Z"
     },
     "PkVW10v": {
       "video_code": "PkVW10v",
@@ -46503,10 +46893,21 @@
             "فارس"
           ],
           "page": 4
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.450Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:53.372Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:29.912Z"
     },
     "jCYK9GC": {
       "video_code": "jCYK9GC",
@@ -46710,10 +47111,21 @@
             "فارس"
           ],
           "page": 4
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.448Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:49.529Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.816Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:22.022Z"
     },
     "5H2IrFs": {
       "video_code": "5H2IrFs",
@@ -46866,10 +47278,21 @@
             "فارس"
           ],
           "page": 5
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.450Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:53.372Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:32.976Z"
     },
     "gDlya0D": {
       "video_code": "gDlya0D",
@@ -46905,10 +47328,21 @@
             "فارس"
           ],
           "page": 5
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.449Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:51.108Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:27.810Z"
     },
     "U9hjhfA": {
       "video_code": "U9hjhfA",
@@ -46955,7 +47389,7 @@
       "sender_name": "منتخب فیلو¹✅",
       "category_id": 3,
       "duration": 2637,
-      "visit_count": 33184,
+      "visit_count": 33187,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -46983,10 +47417,21 @@
             "فارس"
           ],
           "page": 5
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.449Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:51.108Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:29.912Z"
     },
     "29weRPe": {
       "video_code": "29weRPe",
@@ -47022,10 +47467,21 @@
             "فارس"
           ],
           "page": 5
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.450Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:54.680Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:32.976Z"
     },
     "Rr90SKd": {
       "video_code": "Rr90SKd",
@@ -47033,7 +47489,7 @@
       "sender_name": "منتخب فیلو¹✅",
       "category_id": 3,
       "duration": 2613,
-      "visit_count": 30305,
+      "visit_count": 30308,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -47061,10 +47517,21 @@
             "فارس"
           ],
           "page": 5
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.450Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:56.041Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:32.976Z"
     },
     "eSeixqA": {
       "video_code": "eSeixqA",
@@ -47072,7 +47539,7 @@
       "sender_name": "منتخب فیلو¹✅",
       "category_id": 3,
       "duration": 2478,
-      "visit_count": 27662,
+      "visit_count": 27665,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -47100,10 +47567,21 @@
             "فارس"
           ],
           "page": 5
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.449Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:51.108Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:27.810Z"
     },
     "yg5M4in": {
       "video_code": "yg5M4in",
@@ -47111,7 +47589,7 @@
       "sender_name": "منتخب فیلو¹✅",
       "category_id": 3,
       "duration": 2640,
-      "visit_count": 36834,
+      "visit_count": 36836,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -47139,10 +47617,21 @@
             "فارس"
           ],
           "page": 5
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.449Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:51.108Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:27.810Z"
     },
     "U3A9Swy": {
       "video_code": "U3A9Swy",
@@ -47201,10 +47690,21 @@
             "فارس"
           ],
           "page": 9
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.450Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:56.041Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:35.331Z"
     },
     "qzJVDi0": {
       "video_code": "qzJVDi0",
@@ -47212,7 +47712,7 @@
       "sender_name": "منتخب فیلو¹✅",
       "category_id": 3,
       "duration": 2656,
-      "visit_count": 25101,
+      "visit_count": 25103,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -47240,10 +47740,21 @@
             "فارس"
           ],
           "page": 5
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.449Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:51.108Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:29.912Z"
     },
     "k5cNKZs": {
       "video_code": "k5cNKZs",
@@ -47291,10 +47802,21 @@
             "فارس"
           ],
           "page": 9
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.450Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:56.041Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:32.976Z"
     },
     "zvjmOwf": {
       "video_code": "zvjmOwf",
@@ -47342,10 +47864,21 @@
             "فارس"
           ],
           "page": 9
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.451Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:56.041Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:35.331Z"
     },
     "soNs0KO": {
       "video_code": "soNs0KO",
@@ -47381,10 +47914,21 @@
             "فارس"
           ],
           "page": 6
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.451Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:56.041Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:35.331Z"
     },
     "HecBzBO": {
       "video_code": "HecBzBO",
@@ -47431,7 +47975,7 @@
       "sender_name": "منتخب فیلو¹✅",
       "category_id": 3,
       "duration": 2572,
-      "visit_count": 28278,
+      "visit_count": 28281,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -47459,10 +48003,21 @@
             "فارس"
           ],
           "page": 6
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.451Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:56.041Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:29.912Z"
     },
     "efb2WfM": {
       "video_code": "efb2WfM",
@@ -47470,7 +48025,7 @@
       "sender_name": "منتخب فیلو¹✅",
       "category_id": 3,
       "duration": 2613,
-      "visit_count": 27712,
+      "visit_count": 27714,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -47498,10 +48053,21 @@
             "فارس"
           ],
           "page": 6
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.450Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:54.680Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:32.976Z"
     },
     "UiL1ykP": {
       "video_code": "UiL1ykP",
@@ -47537,10 +48103,21 @@
             "فارس"
           ],
           "page": 6
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.451Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:56.041Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:35.331Z"
     },
     "qgeZmLb": {
       "video_code": "qgeZmLb",
@@ -47644,10 +48221,21 @@
             "آمریکا"
           ],
           "page": 7
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.451Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:56.041Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.820Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:35.331Z"
     },
     "xOG58V6": {
       "video_code": "xOG58V6",
@@ -47741,10 +48329,21 @@
             "فارس"
           ],
           "page": 9
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.451Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:56.041Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.817Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:25.133Z"
     },
     "znHM03v": {
       "video_code": "znHM03v",
@@ -47752,7 +48351,7 @@
       "sender_name": "Moviegram",
       "category_id": 3,
       "duration": 2877,
-      "visit_count": 16611,
+      "visit_count": 16612,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
       "active": 1,
@@ -47780,10 +48379,21 @@
             "فارس"
           ],
           "page": 6
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.440Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:49.977Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.817Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:25.133Z"
     },
     "1Q7SH19": {
       "video_code": "1Q7SH19",
@@ -47791,7 +48401,7 @@
       "sender_name": "منتخب فیلو¹✅",
       "category_id": 3,
       "duration": 2500,
-      "visit_count": 17928,
+      "visit_count": 17930,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -47819,10 +48429,21 @@
             "فارس"
           ],
           "page": 6
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.450Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:54.680Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.817Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:25.133Z"
     },
     "aqe5j3g": {
       "video_code": "aqe5j3g",
@@ -47870,10 +48491,21 @@
             "فارس"
           ],
           "page": 9
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.451Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:57.206Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.817Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:25.133Z"
     },
     "wqFKMve": {
       "video_code": "wqFKMve",
@@ -47881,7 +48513,7 @@
       "sender_name": "منتخب فیلو¹✅",
       "category_id": 3,
       "duration": 2470,
-      "visit_count": 30122,
+      "visit_count": 30123,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -47909,10 +48541,21 @@
             "فارس"
           ],
           "page": 6
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.451Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:57.206Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.817Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:25.133Z"
     },
     "kP9WLU1": {
       "video_code": "kP9WLU1",
@@ -47970,10 +48613,21 @@
             "شادمانی"
           ],
           "page": 8
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.453Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:57.206Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.820Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:38.716Z"
     },
     "HxJd6mo": {
       "video_code": "HxJd6mo",
@@ -47981,7 +48635,7 @@
       "sender_name": "ناب مووی",
       "category_id": 3,
       "duration": 8689,
-      "visit_count": 21047,
+      "visit_count": 21048,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -48009,10 +48663,21 @@
             "فارس"
           ],
           "page": 7
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.451Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:57.206Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.820Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:38.716Z"
     },
     "jDWmGJ2": {
       "video_code": "jDWmGJ2",
@@ -48048,10 +48713,21 @@
             "فارس"
           ],
           "page": 7
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.442Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:52.685Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.820Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:38.716Z"
     },
     "jJSLEx8": {
       "video_code": "jJSLEx8",
@@ -48087,10 +48763,21 @@
             "فارس"
           ],
           "page": 7
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.442Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:52.685Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.820Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:38.716Z"
     },
     "SCbrAdk": {
       "video_code": "SCbrAdk",
@@ -48138,10 +48825,21 @@
             "ایران"
           ],
           "page": 13
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.442Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:52.685Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.820Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:38.716Z"
     },
     "bDphgRW": {
       "video_code": "bDphgRW",
@@ -48177,10 +48875,21 @@
             "فارس"
           ],
           "page": 7
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.442Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:52.685Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.820Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:38.716Z"
     },
     "JqP8RQH": {
       "video_code": "JqP8RQH",
@@ -48216,10 +48925,21 @@
             "فارس"
           ],
           "page": 8
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T15:56:09.453Z",
-      "lastMetricsFetchedAt": "2026-12-04T15:55:58.536Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.821Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:40.667Z"
     },
     "LrDPWUV": {
       "video_code": "LrDPWUV",
@@ -48403,10 +49123,21 @@
             "فارس"
           ],
           "page": 1
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T16:15:55.777Z",
-      "lastMetricsFetchedAt": "2026-12-04T16:15:30.873Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.820Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:37.359Z"
     },
     "rmS18x5": {
       "video_code": "rmS18x5",
@@ -52959,10 +53690,21 @@
             "عراق"
           ],
           "page": 2
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T22:04:58.613Z",
-      "lastMetricsFetchedAt": "2026-12-02T22:04:49.811Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:29.912Z"
     },
     "IDE3KXS": {
       "video_code": "IDE3KXS",
@@ -54163,10 +54905,21 @@
             "قلعهنویی"
           ],
           "page": 6
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T09:45:59.911Z",
-      "lastMetricsFetchedAt": "2026-12-04T09:45:37.310Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:29.912Z"
     },
     "A5mfqrU": {
       "video_code": "A5mfqrU",
@@ -67367,10 +68120,21 @@
             "عراق"
           ],
           "page": 8
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T03:35:21.558Z",
-      "lastMetricsFetchedAt": "2026-11-30T03:34:53.854Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:31.457Z"
     },
     "h6sQUaD": {
       "video_code": "h6sQUaD",
@@ -69620,7 +70384,7 @@
       "sender_name": "Ali✅",
       "category_id": 3,
       "duration": 59,
-      "visit_count": 145729,
+      "visit_count": 145730,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -69681,10 +70445,21 @@
             "ملی"
           ],
           "page": 8
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z",
-      "lastMetricsFetchedAt": "2026-11-30T07:19:33.542Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:32.976Z"
     },
     "YZI19mf": {
       "video_code": "YZI19mf",
@@ -79978,7 +80753,7 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 51,
-      "visit_count": 486342,
+      "visit_count": 486356,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -80005,9 +80780,21 @@
             "اخبار"
           ],
           "page": 1
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.913Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:29.912Z"
     },
     "rZo5FRl": {
       "video_code": "rZo5FRl",
@@ -90501,7 +91288,7 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 620,
-      "visit_count": 121567,
+      "visit_count": 121584,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -90518,9 +91305,21 @@
             "اخبار"
           ],
           "page": 2
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.913Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:29.912Z"
     },
     "tLQvfT0": {
       "video_code": "tLQvfT0",
@@ -90528,7 +91327,7 @@
       "sender_name": "سعید",
       "category_id": 6,
       "duration": 143,
-      "visit_count": 70989,
+      "visit_count": 70996,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -90545,9 +91344,21 @@
             "اخبار"
           ],
           "page": 2
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.913Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:27.810Z"
     },
     "GFVDXPt": {
       "video_code": "GFVDXPt",
@@ -90555,7 +91366,7 @@
       "sender_name": "اسنیک مامانی (فالو لطفا)",
       "category_id": 1,
       "duration": 508,
-      "visit_count": 28806,
+      "visit_count": 28807,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -90594,10 +91405,21 @@
             "شادمانی"
           ],
           "page": 4
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T10:25:47.668Z",
-      "lastMetricsFetchedAt": "2026-11-24T10:25:10.032Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.818Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:29.912Z"
     },
     "bkOssKz": {
       "video_code": "bkOssKz",
@@ -90605,7 +91427,7 @@
       "sender_name": "فیلو فیلم تک",
       "category_id": 1,
       "duration": 109,
-      "visit_count": 117002,
+      "visit_count": 117003,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -90633,10 +91455,21 @@
             "ملی"
           ],
           "page": 6
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z",
-      "lastMetricsFetchedAt": "2026-11-30T07:19:31.693Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:32.976Z"
     },
     "pKSDIJv": {
       "video_code": "pKSDIJv",
@@ -90644,7 +91477,7 @@
       "sender_name": "دنیای فیلم و سریال(فالو=فالو)",
       "category_id": 1,
       "duration": 187,
-      "visit_count": 45847,
+      "visit_count": 45853,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -90661,9 +91494,21 @@
             "اخبار"
           ],
           "page": 3
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.913Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:35.331Z"
     },
     "wT8pnEG": {
       "video_code": "wT8pnEG",
@@ -90723,10 +91568,21 @@
             "ایران"
           ],
           "page": 21
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T03:59:49.744Z",
-      "lastMetricsFetchedAt": "2026-12-03T03:59:41.095Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.819Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:35.331Z"
     },
     "rMwcAbQ": {
       "video_code": "rMwcAbQ",
@@ -90734,7 +91590,7 @@
       "sender_name": "اشکان",
       "category_id": 1,
       "duration": 452,
-      "visit_count": 53558,
+      "visit_count": 53564,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -90751,9 +91607,21 @@
             "اخبار"
           ],
           "page": 3
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.913Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.820Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:35.331Z"
     },
     "xmqpUvl": {
       "video_code": "xmqpUvl",
@@ -90761,7 +91629,7 @@
       "sender_name": "آخرین خبر",
       "category_id": 1,
       "duration": 44,
-      "visit_count": 86049,
+      "visit_count": 86051,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -90778,9 +91646,21 @@
             "اخبار"
           ],
           "page": 4
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.913Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.817Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:25.133Z"
     },
     "2NRVMSw": {
       "video_code": "2NRVMSw",
@@ -90788,7 +91668,7 @@
       "sender_name": "اسنیک مامانی (فالو لطفا)",
       "category_id": 1,
       "duration": 44,
-      "visit_count": 82670,
+      "visit_count": 82682,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -90816,9 +91696,21 @@
             "تهران"
           ],
           "page": 44
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.928Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.817Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:25.133Z"
     },
     "7RPk6jL": {
       "video_code": "7RPk6jL",
@@ -90826,7 +91718,7 @@
       "sender_name": "آرامش",
       "category_id": 1,
       "duration": 53,
-      "visit_count": 53109,
+      "visit_count": 53115,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -90843,9 +91735,21 @@
             "اخبار"
           ],
           "page": 4
+        },
+        {
+          "query": "اخبار فارس",
+          "trendTitle": "اخبار فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "فارس"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.913Z"
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.817Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:25.133Z"
     },
     "lF0R3z3": {
       "video_code": "lF0R3z3",
@@ -114986,34 +115890,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T19:07:45.403Z"
     },
-    "Yy4f9b8": {
-      "video_code": "Yy4f9b8",
-      "title": "سریال سوگند قسمت 40 زیرنویس فارسی سانسورشده",
-      "sender_name": "Mehrshad",
-      "category_id": 3,
-      "duration": 3611,
-      "visit_count": 39308,
-      "create_date": "6 سال پیش",
-      "styled_create_date": "6 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T19:07:04.072Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پدر و مدیر مدرسه سوگند صیادی بازداشت شدند",
-          "trendTitle": "بازداشت",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "بازداشت"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T19:07:45.404Z"
-    },
     "BLISFHz": {
       "video_code": "BLISFHz",
       "title": "سریال سوگند قسمت 43 زیرنویس فارسی سانسورشده",
@@ -115273,34 +116149,6 @@
       "category_id": 3,
       "duration": 3637,
       "visit_count": 40716,
-      "create_date": "6 سال پیش",
-      "styled_create_date": "6 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T19:07:09.103Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پدر و مدیر مدرسه سوگند صیادی بازداشت شدند",
-          "trendTitle": "بازداشت",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "بازداشت"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T19:07:45.405Z"
-    },
-    "hP4Ou45": {
-      "video_code": "hP4Ou45",
-      "title": "سریال سوگند قسمت 56 زیرنویس فارسی سانسورشده",
-      "sender_name": "Mehrshad",
-      "category_id": 3,
-      "duration": 3823,
-      "visit_count": 39288,
       "create_date": "6 سال پیش",
       "styled_create_date": "6 سال پیش",
       "lastMetricsFetchedAt": "2026-11-17T19:07:09.103Z",
@@ -146817,34 +147665,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-24T04:09:46.779Z"
-    },
-    "5FUukbH": {
-      "video_code": "5FUukbH",
-      "title": "کلیپ عمو کمال کنسرت",
-      "sender_name": "Reza ",
-      "category_id": 9,
-      "duration": 150,
-      "visit_count": 39290,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T15:05:23.290Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "کنست",
-          "trendTitle": "کنست",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 18 Nov 2026 06:10:00 -0800",
-          "trendKeywords": [
-            "کنست"
-          ],
-          "page": 32
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T15:05:53.006Z"
     },
     "B6TRpgr": {
       "video_code": "B6TRpgr",
@@ -205633,35 +206453,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-04T09:45:59.913Z"
     },
-    "6DJojC6": {
-      "video_code": "6DJojC6",
-      "title": "امیر تتلو آزاد شد؟؟",
-      "sender_name": "mahdi",
-      "category_id": 9,
-      "duration": 74,
-      "visit_count": 39294,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T09:45:44.407Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "امیر قلعهنویی",
-          "trendTitle": "امیر قلعهنویی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 4 Dec 2026 01:10:00 -0800",
-          "trendKeywords": [
-            "امیر",
-            "قلعهنویی"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-04T09:45:59.913Z"
-    },
     "DVv5wm2": {
       "video_code": "DVv5wm2",
       "title": "صحبت های امیر تتلو بعد از دستگیری در ترکیه",
@@ -210293,8 +211084,124 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-04T19:35:55.942Z"
+    },
+    "mz6VXIP": {
+      "video_code": "mz6VXIP",
+      "title": "فیلم سینمایی شجاع دل زیرنویس فارسی",
+      "sender_name": "دنیای انیمیشن و سینما",
+      "category_id": 3,
+      "duration": 10102,
+      "visit_count": 42266,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:21.961Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "شجاع خلیلزاده",
+          "trendTitle": "شجاع خلیلزاده",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "شجاع",
+            "خلیلزاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.827Z"
+    },
+    "pswwrQL": {
+      "video_code": "pswwrQL",
+      "title": "توله یوز پلنگ شجاع",
+      "sender_name": "رآوی نو",
+      "category_id": 13,
+      "duration": 88,
+      "visit_count": 68548,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:23.780Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "شجاع خلیلزاده",
+          "trendTitle": "شجاع خلیلزاده",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "شجاع",
+            "خلیلزاده"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.828Z"
+    },
+    "jMvgJDk": {
+      "video_code": "jMvgJDk",
+      "title": "فیلم سینمایی شجاع دل دوبله فارسی",
+      "sender_name": "عباس ",
+      "category_id": 3,
+      "duration": 10081,
+      "visit_count": 50666,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:23.780Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "شجاع خلیلزاده",
+          "trendTitle": "شجاع خلیلزاده",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "شجاع",
+            "خلیلزاده"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.828Z"
+    },
+    "rE5gk1Z": {
+      "video_code": "rE5gk1Z",
+      "title": "کارتون پسر شجاع دوبله فارسی سری کامل .دانلود قسمت 15",
+      "sender_name": "Starmedia",
+      "category_id": 21,
+      "duration": 1289,
+      "visit_count": 48071,
+      "create_date": "7 سال پیش",
+      "styled_create_date": "7 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T20:16:27.082Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "شجاع خلیلزاده",
+          "trendTitle": "شجاع خلیلزاده",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "شجاع",
+            "خلیلزاده"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T20:16:53.828Z"
     }
   },
-  "totalPagesFetched": 24951,
-  "totalVideosSeen": 402613
+  "totalPagesFetched": 25029,
+  "totalVideosSeen": 403511
 }
