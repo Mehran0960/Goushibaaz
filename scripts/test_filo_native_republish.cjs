@@ -291,11 +291,11 @@ assert.equal(shouldStartPublishingCycle('2026-11-05T04:17:00.000Z',
   Date.parse('2026-11-05T04:17:01.000Z')), false,
   'a duplicate dispatch one second later must not start another expensive discovery cycle');
 assert.equal(shouldStartPublishingCycle('2026-11-05T04:17:00.000Z',
-  Date.parse('2026-11-05T04:31:59.999Z')), false,
-  'the 15-minute discovery gate remains closed immediately before the boundary');
+  Date.parse('2026-11-05T04:20:59.999Z')), false,
+  'the duplicate-start gate remains closed immediately before the 4-minute sample boundary');
 assert.equal(shouldStartPublishingCycle('2026-11-05T04:17:00.000Z',
-  Date.parse('2026-11-05T04:32:00.000Z')), true,
-  'a new discovery cycle becomes eligible after 15 minutes, allowing three 4-minute-spaced samples before the next 40-minute publication slot');
+  Date.parse('2026-11-05T04:21:00.000Z')), true,
+  'a new scan is eligible after the 4-minute sample boundary, preserving intended 5-minute discovery cycles');
 assert.equal(shouldStartPublishingCycle('2026-11-05T04:18:00.000Z',
   Date.parse('2026-11-05T04:17:59.000Z')), false,
   'a future prior-cycle timestamp is rejected to guard against clock skew');

@@ -100,7 +100,7 @@ jobs:
       - name: Gate native Filo discovery before browser setup
         id: cadence
         env:
-          MIN_CYCLE_INTERVAL_SECONDS: "900"
+          MIN_CYCLE_INTERVAL_SECONDS: "240"
         run: |
           python3 - <<'PY'
           import datetime

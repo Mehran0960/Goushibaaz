@@ -74,8 +74,8 @@ const CATEGORY_PAGE_CONCURRENCY = 4;
 const CATEGORY_SCAN_BUDGET_MS = 4 * 60 * 1000;
 // Retained only for age diagnostics; it is no longer an admission or pagination cutoff.
 const CATEGORY_LOOKBACK_HOURS = 72;
-// Keep metric sampling frequent enough for 3 independent observations before a 40-minute publication slot.
-const MIN_CYCLE_INTERVAL_MS = 15 * 60 * 1000;
+// Suppress only duplicate starts inside the independent-sample interval; preserve the intended ~5-minute discovery cadence.
+const MIN_CYCLE_INTERVAL_MS = 4 * 60 * 1000;
 const DEPTH_CATEGORIES_PER_CYCLE = 21;
 const DEPTH_PAGES_PER_CATEGORY_PER_CYCLE = 2;
 const TOPIC_DUPLICATE_WINDOW_MS = 48 * 60 * 60 * 1000;
