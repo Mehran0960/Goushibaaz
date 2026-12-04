@@ -297,7 +297,7 @@ function normalizeFiloTitleText(value) {
 
 function filoTitleIsUsable(value) {
   const normalized = normalizeFiloTitleText(value);
-  if (normalized.length < 12) return false;
+  if (normalized.length < 20) return false;
   if (/^(?:video|footage|clip|untitled|file|part|episode|کلیپ|ویدئو|ویدیو|فیلم|قسمت|پارت|طنز|خنده|لحظه|بدون عنوان)(?:[\s_-]*\d+)?$/iu.test(normalized)) return false;
   const tokens = normalized.toLocaleLowerCase('fa-IR').match(/[\p{L}\p{N}]+/gu) || [];
   const substantive = tokens.filter(token => token.length > 1 && !FILO_TITLE_STOPWORDS.has(token));
@@ -400,7 +400,8 @@ function fitFiloSourceTitle(value) {
  * Prefer the clean source headline when it is already concise and clear.
  * For overloaded, repetitive or metadata-stacked titles, use the shorter
  * factual rewrite only when its subject is supported by source title/description.
- * Filo titles avoid emoji and put the searchable subject first.
+ * Filo titles avoid emoji and put the searchable subject first. The local 20-character
+ * floor is deliberately conservative after repeated platform-side short-title rejections.
  */
 function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbackTitle = '') {
   const source = fitFiloSourceTitle(sourceTitle);
