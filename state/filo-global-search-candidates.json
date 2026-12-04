@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-04T01:29:49.503Z",
-  "trendsFetchedAt": "2026-12-04T01:29:04.208Z",
+  "updatedAt": "2026-12-04T01:49:52.027Z",
+  "trendsFetchedAt": "2026-12-04T01:49:04.547Z",
   "trends": [
     {
       "title": "واریز سود سهام عدالت ۱۴۰۵",
@@ -15,7 +15,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Thu, 3 Dec 2026 13:20:00 -0800",
-      "ageHours": 4.2
+      "ageHours": 4.5
     },
     {
       "title": "یوونتوس مقابل ساسوئولو",
@@ -26,7 +26,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Thu, 3 Dec 2026 11:20:00 -0800",
-      "ageHours": 6.2
+      "ageHours": 6.5
     },
     {
       "title": "تاتنهام مقابل فولام",
@@ -37,7 +37,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Thu, 3 Dec 2026 11:20:00 -0800",
-      "ageHours": 6.2
+      "ageHours": 6.5
     },
     {
       "title": "انویدیا",
@@ -46,7 +46,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Thu, 3 Dec 2026 14:30:00 -0800",
-      "ageHours": 3
+      "ageHours": 3.3
     },
     {
       "title": "juventus vs sassuolo",
@@ -57,7 +57,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Thu, 3 Dec 2026 11:50:00 -0800",
-      "ageHours": 5.7
+      "ageHours": 6
     },
     {
       "title": "وریا غفوری",
@@ -67,7 +67,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Thu, 3 Dec 2026 10:40:00 -0800",
-      "ageHours": 6.8
+      "ageHours": 7.2
     },
     {
       "title": "ایرج طهماسب",
@@ -77,7 +77,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 3 Dec 2026 13:00:00 -0800",
-      "ageHours": 4.5
+      "ageHours": 4.8
     },
     {
       "title": "مارین لوپن",
@@ -87,7 +87,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 3 Dec 2026 12:40:00 -0800",
-      "ageHours": 4.8
+      "ageHours": 5.2
     },
     {
       "title": "تعطیلی مدارس آنفلوانزا",
@@ -98,7 +98,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 3 Dec 2026 11:40:00 -0800",
-      "ageHours": 5.8
+      "ageHours": 6.2
     },
     {
       "title": "spurs vs fulham",
@@ -109,7 +109,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 3 Dec 2026 12:40:00 -0800",
-      "ageHours": 4.8
+      "ageHours": 5.2
     }
   ],
   "queries": {
@@ -1814,12 +1814,12 @@
     "گزینه غیرمنتظره بایرن مونیخ برای جانشینی هری کین": {
       "query": "گزینه غیرمنتظره بایرن‌مونیخ برای جانشینی هری کین",
       "normalized": "گزینه غیرمنتظره بایرن مونیخ برای جانشینی هری کین",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-01T06:04:01.053Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T01:49:51.839Z",
       "lastError": null,
       "trendTitle": "هری کین",
       "trendTraffic": 100,
@@ -1829,17 +1829,19 @@
         "کین"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T01:49:51.839Z"
     },
     "کلاس": {
       "query": "کلاس",
       "normalized": "کلاس",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 255,
       "createdAt": "2026-12-01T06:04:01.053Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T01:49:51.846Z",
       "lastError": null,
       "trendTitle": "کلاس",
       "trendTraffic": 100,
@@ -1848,7 +1850,9 @@
         "کلاس"
       ],
       "lastTrendSeenAt": "2026-12-01T06:04:01.053Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T01:49:51.846Z"
     },
     "اعلام شرایط تعطیلی 5 روزه آنفلوآنزا در مدارس همه گیری در تهران نداریم": {
       "query": "اعلام شرایط تعطیلی 5 روزه آنفلوآنزا در مدارس؛ همه‌گیری در تهران نداریم",
@@ -14665,7 +14669,7 @@
         "وریا",
         "غفوری"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T01:29:49.318Z",
@@ -14689,7 +14693,7 @@
         "وریا",
         "غفوری"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T01:29:49.318Z",
@@ -14994,7 +14998,7 @@
         "مقابل",
         "ساسوئولو"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.784Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T01:29:49.319Z",
@@ -15042,7 +15046,7 @@
         "مقابل",
         "فولام"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.784Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T01:29:49.321Z",
@@ -15112,7 +15116,7 @@
         "وریا",
         "غفوری"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T01:29:49.321Z",
@@ -15137,7 +15141,7 @@
         "vs",
         "sassuolo"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T01:29:49.321Z",
@@ -15208,7 +15212,7 @@
         "مدارس",
         "آنفلوانزا"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T01:29:49.322Z",
@@ -15233,7 +15237,7 @@
         "مدارس",
         "آنفلوانزا"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T01:29:49.323Z",
@@ -15258,7 +15262,7 @@
         "مدارس",
         "آنفلوانزا"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T01:29:49.323Z",
@@ -15325,7 +15329,7 @@
         "vs",
         "fulham"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T01:29:49.323Z",
@@ -15395,7 +15399,7 @@
         "مارین",
         "لوپن"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T01:29:49.324Z",
@@ -15439,7 +15443,7 @@
         "مارین",
         "لوپن"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T01:29:49.324Z",
@@ -15470,11 +15474,11 @@
       "query": "ایرج طهماسب",
       "normalized": "ایرج طهماسب",
       "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 22,
-      "videosSeen": 393,
+      "complete": true,
+      "pagesFetched": 27,
+      "videosSeen": 493,
       "createdAt": "2026-12-03T21:29:10.857Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T01:49:51.833Z",
       "lastError": null,
       "trendTitle": "ایرج طهماسب",
       "trendTraffic": 200,
@@ -15483,22 +15487,22 @@
         "ایرج",
         "طهماسب"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-03T23:30:17.581Z",
-      "refreshOnly": true,
-      "lastRefreshAt": "2026-12-03T23:30:17.581Z"
+      "completedAt": "2026-12-04T01:49:51.833Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T01:49:51.833Z"
     },
     "مارین لوپن می گوید در صورت پیروزی در ۲۰۲۷ فرانسه برسمیت شناختن دولت فلسطین را لغو می کند": {
       "query": "مارین لوپن می‌گوید در صورت پیروزی در ۲۰۲۷ فرانسه برسمیت شناختن دولت فلسطین را لغو می‌کند",
       "normalized": "مارین لوپن می گوید در صورت پیروزی در ۲۰۲۷ فرانسه برسمیت شناختن دولت فلسطین را لغو می کند",
       "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 3,
+      "complete": true,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-03T21:29:10.857Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T01:49:51.833Z",
       "lastError": null,
       "trendTitle": "مارین لوپن",
       "trendTraffic": 200,
@@ -15507,12 +15511,12 @@
         "مارین",
         "لوپن"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-03T23:30:17.581Z",
-      "refreshOnly": true,
-      "lastRefreshAt": "2026-12-03T23:30:17.581Z"
+      "completedAt": "2026-12-04T01:49:51.833Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T01:49:51.833Z"
     },
     "فوتبال تاتنهام فولام گزارش رضا محمدعلی": {
       "query": "فوتبال تاتنهام - فولام (گزارش رضا محمدعلی)",
@@ -15543,11 +15547,11 @@
       "query": "واریز سود سهام عدالت ۱۴۰۵",
       "normalized": "واریز سود سهام عدالت ۱۴۰۵",
       "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 10,
-      "videosSeen": 143,
+      "complete": true,
+      "pagesFetched": 14,
+      "videosSeen": 203,
       "createdAt": "2026-12-03T22:09:23.341Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T01:49:51.834Z",
       "lastError": null,
       "trendTitle": "واریز سود سهام عدالت ۱۴۰۵",
       "trendTraffic": 2000,
@@ -15559,22 +15563,22 @@
         "عدالت",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.784Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T00:24:55.005Z",
-      "refreshOnly": true,
-      "lastRefreshAt": "2026-12-04T00:24:55.005Z"
+      "completedAt": "2026-12-04T01:49:51.834Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T01:49:51.834Z"
     },
     "سود سهام عدالت از مرز ۶ میلیون تومان عبور کرد زمان دقیق واریز مرحله جدید تا پایان آذر مشخص شد": {
       "query": "سود سهام عدالت از مرز ۶ میلیون تومان عبور کرد؛ زمان دقیق واریز مرحله جدید تا پایان آذر مشخص شد",
       "normalized": "سود سهام عدالت از مرز ۶ میلیون تومان عبور کرد زمان دقیق واریز مرحله جدید تا پایان آذر مشخص شد",
       "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 3,
+      "complete": true,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-03T22:09:23.341Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T01:49:51.834Z",
       "lastError": null,
       "trendTitle": "واریز سود سهام عدالت ۱۴۰۵",
       "trendTraffic": 2000,
@@ -15586,25 +15590,25 @@
         "عدالت",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.784Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T00:24:55.005Z",
-      "refreshOnly": true,
-      "lastRefreshAt": "2026-12-04T00:24:55.005Z"
+      "completedAt": "2026-12-04T01:49:51.834Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T01:49:51.834Z"
     },
     "عضو کمیسیون اقتصادی مجلس در گفت و گو با صنعت مالی هشدار داد رسوب وجوه سود سهام عدالت به شرکت سپرده گذاری مرکزی و تسویه وجوه تخلف است به زودی سراغ شورای عالی بورس می رویم": {
       "query": "عضو کمیسیون اقتصادی مجلس در گفت‌و‌گو با صنعت مالی هشدار داد: رسوب وجوه سود سهام عدالت به شرکت سپرده گذاری مرکزی و تسویه وجوه تخلف است/ به زودی سراغ شورای عالی بورس می رویم",
       "normalized": "عضو کمیسیون اقتصادی مجلس در گفت و گو با صنعت مالی هشدار داد رسوب وجوه سود سهام عدالت به شرکت سپرده گذاری مرکزی و تسویه وجوه تخلف است به زودی سراغ شورای عالی بورس می رویم",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-03T22:09:23.341Z",
-      "lastAttemptAt": "2026-12-03T22:10:17.228Z",
+      "lastAttemptAt": "2026-12-04T01:49:51.834Z",
       "lastError": null,
       "trendTitle": "واریز سود سهام عدالت ۱۴۰۵",
-      "trendTraffic": 500,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Thu, 3 Dec 2026 13:20:00 -0800",
       "trendKeywords": [
         "واریز",
@@ -15613,10 +15617,12 @@
         "عدالت",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-03T22:28:58.305Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T22:10:17.228Z"
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-04T01:49:51.834Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T01:49:51.834Z"
     },
     "سود سهام عدالت": {
       "query": "سود سهام عدالت",
@@ -15792,11 +15798,11 @@
       "query": "یوونتوس ۲ - ۱ ساسولو؛ صعود بیانکونری به یک‌چهارم نهایی جام حذفی ایتالیا",
       "normalized": "یوونتوس ۲ ۱ ساسولو صعود بیانکونری به یک چهارم نهایی جام حذفی ایتالیا",
       "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 3,
+      "complete": true,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-03T22:28:58.305Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T01:49:51.834Z",
       "lastError": null,
       "trendTitle": "یوونتوس مقابل ساسوئولو",
       "trendTraffic": 1000,
@@ -15806,12 +15812,12 @@
         "مقابل",
         "ساسوئولو"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.784Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T00:24:55.005Z",
-      "refreshOnly": true,
-      "lastRefreshAt": "2026-12-04T00:24:55.005Z"
+      "completedAt": "2026-12-04T01:49:51.834Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T01:49:51.834Z"
     },
     "تاتنهام ۱ ۱ فولام تکرار نتیجه محبوب آربلوا در دربی لندن": {
       "query": "تاتنهام ۱ - ۱ فولام؛ تکرار نتیجه محبوب آربلوا در دربی لندن",
@@ -15864,10 +15870,10 @@
       "normalized": "licensable picture premier league tottenham hotspur v fulham",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-03T22:28:58.305Z",
-      "lastAttemptAt": "2026-12-04T00:24:55.005Z",
+      "lastAttemptAt": "2026-12-04T01:49:51.834Z",
       "lastError": null,
       "trendTitle": "spurs vs fulham",
       "trendTraffic": 100,
@@ -15877,12 +15883,12 @@
         "vs",
         "fulham"
       ],
-      "lastTrendSeenAt": "2026-12-04T00:24:22.542Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T00:24:55.005Z",
+      "completedAt": "2026-12-04T01:49:51.834Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T00:24:55.005Z"
+      "lastRefreshAt": "2026-12-04T01:49:51.834Z"
     },
     "اخبار تازه از زمان واریز سود سهام عدالت": {
       "query": "اخبار تازه از زمان واریز سود سهام عدالت",
@@ -15905,7 +15911,7 @@
         "۱۴۰۵"
       ],
       "lastTrendSeenAt": "2026-12-04T01:29:04.784Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T00:24:55.005Z",
       "refreshOnly": true
@@ -15936,12 +15942,12 @@
     "juventus spalletti forgave kolo muani": {
       "query": "Juventus: Spalletti forgave Kolo Muani",
       "normalized": "juventus spalletti forgave kolo muani",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T23:29:29.795Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T01:49:51.834Z",
       "lastError": null,
       "trendTitle": "juventus vs sassuolo",
       "trendTraffic": 500,
@@ -15951,8 +15957,10 @@
         "vs",
         "sassuolo"
       ],
-      "lastTrendSeenAt": "2026-12-03T23:29:29.795Z",
-      "activeInLatestFeed": false
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T01:49:51.834Z"
     },
     "bergvall s slice of luck salvages point for tottenham against wasteful fulham": {
       "query": "Bergvall’s slice of luck salvages point for Tottenham against wasteful Fulham",
@@ -15999,12 +16007,12 @@
     "یوونتوس در مسیر ثبت یک رکورد جاودانه": {
       "query": "یوونتوس در مسیر ثبت یک رکورد جاودانه",
       "normalized": "یوونتوس در مسیر ثبت یک رکورد جاودانه",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T00:24:22.542Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T01:49:51.834Z",
       "lastError": null,
       "trendTitle": "یوونتوس مقابل ساسوئولو",
       "trendTraffic": 1000,
@@ -16014,8 +16022,10 @@
         "مقابل",
         "ساسوئولو"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.784Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T01:49:51.834Z"
     },
     "گل اول فولام به تاتنهام رودریگو مونیز": {
       "query": "گل اول فولام به تاتنهام (رودریگو مونیز)",
@@ -16057,17 +16067,17 @@
         "sassuolo"
       ],
       "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "خلاصه بازی تاتنهام 1 1 فولام": {
       "query": "خلاصه بازی تاتنهام 1-1 فولام",
       "normalized": "خلاصه بازی تاتنهام 1 1 فولام",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 13,
+      "complete": true,
+      "pagesFetched": 12,
+      "videosSeen": 193,
       "createdAt": "2026-12-04T01:29:04.785Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T01:49:51.838Z",
       "lastError": null,
       "trendTitle": "تاتنهام مقابل فولام",
       "trendTraffic": 1000,
@@ -16077,18 +16087,20 @@
         "مقابل",
         "فولام"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T01:49:51.838Z"
     },
     "گل اول فولام به تاتنهام مونیز": {
       "query": "گل اول فولام به تاتنهام (مونیز)",
       "normalized": "گل اول فولام به تاتنهام مونیز",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 1,
       "createdAt": "2026-12-04T01:29:04.785Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T01:49:51.838Z",
       "lastError": null,
       "trendTitle": "تاتنهام مقابل فولام",
       "trendTraffic": 1000,
@@ -16098,18 +16110,20 @@
         "مقابل",
         "فولام"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T01:49:51.838Z"
     },
     "انویدیا": {
       "query": "انویدیا",
       "normalized": "انویدیا",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 4,
+      "videosSeen": 34,
       "createdAt": "2026-12-04T01:29:04.785Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T01:49:51.839Z",
       "lastError": null,
       "trendTitle": "انویدیا",
       "trendTraffic": 500,
@@ -16117,8 +16131,10 @@
       "trendKeywords": [
         "انویدیا"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T01:49:51.839Z"
     },
     "آنچه گذشت بازخواست مدیرعامل انویدیا درباره گزارش استفاده ایران از فناوری این شرکت علیه نیروهای آمریکایی": {
       "query": "آنچه گذشت؛ بازخواست مدیرعامل انویدیا درباره گزارش استفاده ایران از فناوری این شرکت علیه نیروهای آمریکایی",
@@ -16136,7 +16152,7 @@
       "trendKeywords": [
         "انویدیا"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true
     },
     "سی ان بی سی تراشه های انویدیا در آموزش هوش مصنوعی ماهواره مورد استفاده سپاه نقش داشتند": {
@@ -16155,7 +16171,7 @@
       "trendKeywords": [
         "انویدیا"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true
     },
     "arkadiusz milik returns to juventus squad after 241 days out": {
@@ -16177,7 +16193,7 @@
         "sassuolo"
       ],
       "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
-      "activeInLatestFeed": true
+      "activeInLatestFeed": false
     },
     "every word roberto de zerbi said on which tottenham player needs to improve": {
       "query": "Every word Roberto De Zerbi said on which Tottenham player needs to improve",
@@ -16197,7 +16213,7 @@
         "vs",
         "fulham"
       ],
-      "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true
     },
     "spurs v fulham team news no maddison": {
@@ -16219,6 +16235,27 @@
         "fulham"
       ],
       "lastTrendSeenAt": "2026-12-04T01:29:04.785Z",
+      "activeInLatestFeed": false
+    },
+    "milik back in juventus squad for sassuolo coppa italia tie": {
+      "query": "Milik back in Juventus squad for Sassuolo Coppa Italia tie",
+      "normalized": "milik back in juventus squad for sassuolo coppa italia tie",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T01:49:04.921Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "juventus vs sassuolo",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Thu, 3 Dec 2026 11:50:00 -0800",
+      "trendKeywords": [
+        "juventus",
+        "vs",
+        "sassuolo"
+      ],
+      "lastTrendSeenAt": "2026-12-04T01:49:04.921Z",
       "activeInLatestFeed": true
     }
   },
@@ -29798,34 +29835,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-02T21:31:42.828Z"
     },
-    "cf0WEUk": {
-      "video_code": "cf0WEUk",
-      "title": "اهنگ افغانی /بسیار زیبا /استاد ساربان / محل قا",
-      "sender_name": "سید",
-      "category_id": 9,
-      "duration": 606,
-      "visit_count": 36349,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "افغانی افغانستان",
-          "trendTitle": "افغانی افغانستان",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 2 Nov 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "افغانی",
-            "افغانستان"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T21:31:42.828Z"
-    },
     "eSd5Yw7": {
       "video_code": "eSd5Yw7",
       "title": "فوری جدید ترین فیلم از درگیری در مرز ایران و افغانستان",
@@ -32011,45 +32020,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-03T05:06:09.151Z"
-    },
-    "fmyWQOp": {
-      "video_code": "fmyWQOp",
-      "title": "شکنجه وحشتناک مرد افغانی به اتهام جاسوسی در ملأ عام",
-      "sender_name": "شاهین",
-      "category_id": 1,
-      "duration": 177,
-      "visit_count": 13333,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قیمت افغانی به تومان امروز دوشنبه ۱۱ آبان/ عقرب ۱۴۰۵ | آخرین نرخ دلار، یورو و تومـان در افغانستان",
-          "trendTitle": "افغانی افغانستان",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 2 Nov 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "افغانی",
-            "افغانستان"
-          ],
-          "page": 3
-        },
-        {
-          "query": "افغانی افغانستان",
-          "trendTitle": "افغانی افغانستان",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 2 Nov 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "افغانی",
-            "افغانستان"
-          ],
-          "page": 39
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T05:06:09.152Z"
     },
     "Owqa6hR": {
       "video_code": "Owqa6hR",
@@ -62754,34 +62724,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-03T05:06:09.145Z"
     },
-    "k47Q6Ze": {
-      "video_code": "k47Q6Ze",
-      "title": "انیمیشن فرشته های مهربان - فصل 1 قسمت 2 - دوبله فارسی",
-      "sender_name": "Mehrshad",
-      "category_id": 21,
-      "duration": 828,
-      "visit_count": 36303,
-      "create_date": "6 سال پیش",
-      "styled_create_date": "6 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "فرشته حسینی",
-          "trendTitle": "فرشته حسینی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 2 Nov 2026 20:30:00 -0800",
-          "trendKeywords": [
-            "فرشته",
-            "حسینی"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T05:06:09.145Z"
-    },
     "FgXp6g6": {
       "video_code": "FgXp6g6",
       "title": "سریال گناه فرشته قسمت 1 / گناه فرشته قسمت اول کامل",
@@ -74764,33 +74706,6 @@
             "قشم"
           ],
           "page": 61
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T17:41:43.093Z"
-    },
-    "yonzJJ3": {
-      "video_code": "yonzJJ3",
-      "title": "سریال عروسکی شهرک کلیله و دمنه قسمت ششم _آسانسور",
-      "sender_name": "اکرم جوکار",
-      "category_id": 3,
-      "duration": 2313,
-      "visit_count": 36316,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قشم",
-          "trendTitle": "قشم",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Mon, 2 Nov 2026 13:00:00 -0800",
-          "trendKeywords": [
-            "قشم"
-          ],
-          "page": 62
         }
       ],
       "lastTrendMatchedAt": "2026-11-03T17:41:43.093Z"
@@ -103236,10 +103151,10 @@
       "sender_name": "شیرخدا",
       "category_id": 7,
       "duration": 692,
-      "visit_count": 42003,
+      "visit_count": 42006,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T17:05:51.880Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:45.180Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -103255,9 +103170,19 @@
             "شعبانپور"
           ],
           "page": 35
+        },
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-17T17:05:51.948Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.844Z"
     },
     "HspAM9f": {
       "video_code": "HspAM9f",
@@ -104264,10 +104189,10 @@
       "sender_name": "شیرخدا",
       "category_id": 7,
       "duration": 543,
-      "visit_count": 29673,
+      "visit_count": 29679,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-19T19:05:38.690Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:45.180Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -104293,9 +104218,19 @@
             "ریاض"
           ],
           "page": 12
+        },
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-19T19:06:07.174Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.844Z"
     },
     "Aww0NcZ": {
       "video_code": "Aww0NcZ",
@@ -112881,34 +112816,6 @@
       "category_id": 3,
       "duration": 3823,
       "visit_count": 39288,
-      "create_date": "6 سال پیش",
-      "styled_create_date": "6 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T19:07:09.103Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پدر و مدیر مدرسه سوگند صیادی بازداشت شدند",
-          "trendTitle": "بازداشت",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "بازداشت"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T19:07:45.405Z"
-    },
-    "NptryXy": {
-      "video_code": "NptryXy",
-      "title": "سریال سوگند قسمت 65 زیرنویس فارسی سانسورشده",
-      "sender_name": "Mehrshad",
-      "category_id": 3,
-      "duration": 4353,
-      "visit_count": 36299,
       "create_date": "6 سال پیش",
       "styled_create_date": "6 سال پیش",
       "lastMetricsFetchedAt": "2026-11-17T19:07:09.103Z",
@@ -137763,36 +137670,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T11:45:28.874Z"
     },
-    "DXM1fuU": {
-      "video_code": "DXM1fuU",
-      "title": "علی ایکس شات لامار تو جی تی ای وی عضو ایلومیناتی بود به فرانکلین خیانت کرد جدید",
-      "sender_name": "MEHDI",
-      "category_id": 1,
-      "duration": 1285,
-      "visit_count": 36354,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T11:14:47.760Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "جی تی ای",
-          "trendTitle": "جی تی ای ۶",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 18 Nov 2026 02:20:00 -0800",
-          "trendKeywords": [
-            "جی",
-            "تی",
-            "ای"
-          ],
-          "page": 16
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T11:15:32.364Z"
-    },
     "OW94J2j": {
       "video_code": "OW94J2j",
       "title": "آموزش ریختن مود در جی تی ای سن آندرس اندروید",
@@ -137822,35 +137699,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-18T11:15:32.365Z"
-    },
-    "wBR1pvi": {
-      "video_code": "wBR1pvi",
-      "title": "کارتون ماشا و میشا / این قسمت : می خوام بخوابم",
-      "sender_name": "َََAli",
-      "category_id": 21,
-      "duration": 369,
-      "visit_count": 36322,
-      "create_date": "7 سال پیش",
-      "styled_create_date": "7 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-19T18:45:53.425Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "خوان ماتا",
-          "trendTitle": "خوان ماتا",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 18 Nov 2026 02:20:00 -0800",
-          "trendKeywords": [
-            "خوان",
-            "ماتا"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-19T18:47:09.703Z"
     },
     "sMIBlCp": {
       "video_code": "sMIBlCp",
@@ -145683,35 +145531,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T15:45:35.539Z"
     },
-    "T1QQCcl": {
-      "video_code": "T1QQCcl",
-      "title": "فیلم سینمایی مه خیلی باحالیم کمدی اجتماعی",
-      "sender_name": "خادم",
-      "category_id": 3,
-      "duration": 5665,
-      "visit_count": 36321,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T15:45:09.356Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "تامین اجتماعی",
-          "trendTitle": "تامین اجتماعی",
-          "trendTraffic": 10000,
-          "trendPublishedAt": "Wed, 18 Nov 2026 05:10:00 -0800",
-          "trendKeywords": [
-            "تامین",
-            "اجتماعی"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T15:45:35.539Z"
-    },
     "RWSf3O2": {
       "video_code": "RWSf3O2",
       "title": "فیلم سینمایی کوتاه ایرانی ( هِیَ هُوَ ) اجتماعی درام عاشقانه",
@@ -150601,34 +150420,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T17:25:48.121Z"
     },
-    "0vba07A": {
-      "video_code": "0vba07A",
-      "title": "اوریگامی دسته گل کاغذی | دسته گل کاغذی آسان و جذاب",
-      "sender_name": "aparatgram",
-      "category_id": 0,
-      "duration": 246,
-      "visit_count": 36300,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:24:54.025Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "آدان",
-          "trendTitle": "آدان",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 18 Nov 2026 07:40:00 -0800",
-          "trendKeywords": [
-            "آدان"
-          ],
-          "page": 42
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T17:25:48.121Z"
-    },
     "LS2zUjk": {
       "video_code": "LS2zUjk",
       "title": "فیلم بلک آدام دوبله فارسی Black Adam 2022",
@@ -151673,7 +151464,7 @@
       "visit_count": 141501,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:42.208Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:25.174Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -151717,7 +151508,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.004Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.833Z"
     },
     "nwc044B": {
       "video_code": "nwc044B",
@@ -151769,7 +151560,7 @@
       "visit_count": 44239,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:42.208Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:25.174Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -151813,7 +151604,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.004Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.833Z"
     },
     "GDeBw5D": {
       "video_code": "GDeBw5D",
@@ -151824,7 +151615,7 @@
       "visit_count": 65913,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:43.649Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:26.486Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -151868,7 +151659,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.004Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.833Z"
     },
     "NOpQd3b": {
       "video_code": "NOpQd3b",
@@ -151879,7 +151670,7 @@
       "visit_count": 109177,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:42.208Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:25.174Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -151923,7 +151714,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.004Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.833Z"
     },
     "aSAN2IP": {
       "video_code": "aSAN2IP",
@@ -151934,7 +151725,7 @@
       "visit_count": 75917,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:43.649Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:26.486Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -151978,7 +151769,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.004Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.833Z"
     },
     "Jth1kKd": {
       "video_code": "Jth1kKd",
@@ -178816,35 +178607,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-24T12:45:30.873Z"
     },
-    "WksG6gq": {
-      "video_code": "WksG6gq",
-      "title": "قسمت 8 گل جمال زیرنویس فارسی /قسمتGulcemal 8 / سریال گلجمال قسمت 8",
-      "sender_name": "LEVI",
-      "category_id": 3,
-      "duration": 9600,
-      "visit_count": 36239,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T12:44:31.088Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "تشنج دوباره موسیالا؛ جمال بی‌رخ",
-          "trendTitle": "جمال موسیالا",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 24 Nov 2026 03:40:00 -0800",
-          "trendKeywords": [
-            "جمال",
-            "موسیالا"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-24T12:45:30.873Z"
-    },
     "fEcNCSO": {
       "video_code": "fEcNCSO",
       "title": "مهار پنالتی رونالدو توسط بیرانوند",
@@ -190093,46 +189855,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-30T09:35:18.781Z"
     },
-    "P9FRiHL": {
-      "video_code": "P9FRiHL",
-      "title": "مایا سوتی_های_صدا_و_سیما_-_نوحه_به_سبک_الناز_گلرخ!!_",
-      "sender_name": "filmmix",
-      "category_id": 9,
-      "duration": 758,
-      "visit_count": 13377,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-30T09:34:55.551Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "صدا و سیما",
-          "trendTitle": "صدا و سیما",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 30 Nov 2026 00:10:00 -0800",
-          "trendKeywords": [
-            "صدا",
-            "سیما"
-          ],
-          "page": 2
-        },
-        {
-          "query": "صدا سیما",
-          "trendTitle": "صدا و سیما",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 30 Nov 2026 00:10:00 -0800",
-          "trendKeywords": [
-            "صدا",
-            "سیما"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-30T09:35:18.781Z"
-    },
     "9ywGudn": {
       "video_code": "9ywGudn",
       "title": "اجرای سیاوش قمیشی در ایران با مجوز صدا و سیما",
@@ -193606,34 +193328,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-02T00:34:48.079Z"
     },
-    "MejwGmL": {
-      "video_code": "MejwGmL",
-      "title": "قسمت 143 سریال هندی یک عشق یک جنون دوبله فارسی",
-      "sender_name": "Apratgram",
-      "category_id": 3,
-      "duration": 2325,
-      "visit_count": 36255,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T00:34:31.120Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "۱۴۱",
-          "trendTitle": "۱۴۱",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 1 Dec 2026 12:10:00 -0800",
-          "trendKeywords": [
-            "۱۴۱"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-02T00:34:48.079Z"
-    },
     "oFKjWFT": {
       "video_code": "oFKjWFT",
       "title": "کلیپ کوتاه تبریک روز مادر برای استوری",
@@ -193699,35 +193393,6 @@
             "مادر"
           ],
           "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-02T00:54:42.002Z"
-    },
-    "B4Wn8Tc": {
-      "video_code": "B4Wn8Tc",
-      "title": "نقاشی مادر و دختر مخصوص روز مادر",
-      "sender_name": "علی",
-      "category_id": 15,
-      "duration": 46,
-      "visit_count": 36273,
-      "create_date": "1 سال پیش",
-      "styled_create_date": "1 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T00:54:37.078Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "روز مادر",
-          "trendTitle": "برای روز مادر",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 29 Nov 2026 01:10:00 -0800",
-          "trendKeywords": [
-            "روز",
-            "مادر"
-          ],
-          "page": 14
         }
       ],
       "lastTrendMatchedAt": "2026-12-02T00:54:42.002Z"
@@ -200470,34 +200135,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-03T09:15:57.822Z"
     },
-    "dnvD4wA": {
-      "video_code": "dnvD4wA",
-      "title": "فیلم روایت واقعی از سفر قاچاق یک زن افغان به ایران",
-      "sender_name": "military news",
-      "category_id": 1,
-      "duration": 900,
-      "visit_count": 36272,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T12:19:30.077Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قاچاق",
-          "trendTitle": "قاچاق",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 3 Dec 2026 03:10:00 -0800",
-          "trendKeywords": [
-            "قاچاق"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-03T12:20:01.956Z"
-    },
     "KWC0COH": {
       "video_code": "KWC0COH",
       "title": "سریال اشرف رویا قسمت 6 دوبله فارسی",
@@ -201570,35 +201207,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-03T21:10:35.235Z"
     },
-    "d50BCGl": {
-      "video_code": "d50BCGl",
-      "title": "فصل 2 قسمت 4 سریال آلیس در سرزمین مرزی Alice in Borderland با زیرنویس فارسی",
-      "sender_name": "سیم خاردار❤️",
-      "category_id": 3,
-      "duration": 2871,
-      "visit_count": 36342,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T19:19:53.665Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "آلیس هوانگ",
-          "trendTitle": "آلیس هوانگ",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 3 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "آلیس",
-            "هوانگ"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-03T19:20:07.645Z"
-    },
     "BUorbIN": {
       "video_code": "BUorbIN",
       "title": "فیلم سینمایی آلیس در سرزمین عجایب",
@@ -201986,7 +201594,7 @@
       "visit_count": 40432,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T23:29:54.456Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:24.414Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202004,7 +201612,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T23:30:17.578Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.830Z"
     },
     "b5W1nB3": {
       "video_code": "b5W1nB3",
@@ -202015,7 +201623,7 @@
       "visit_count": 54224,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T23:29:54.456Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:24.414Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202033,7 +201641,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T23:30:17.578Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.830Z"
     },
     "L3tR2hV": {
       "video_code": "L3tR2hV",
@@ -202041,10 +201649,10 @@
       "sender_name": "Headphone boy",
       "category_id": 3,
       "duration": 5438,
-      "visit_count": 66346,
+      "visit_count": 66347,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T23:29:54.456Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:24.414Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -202062,7 +201670,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T23:30:17.578Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.830Z"
     },
     "1cr9s43": {
       "video_code": "1cr9s43",
@@ -202073,7 +201681,7 @@
       "visit_count": 41529,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T23:29:54.456Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:24.414Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202091,7 +201699,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T23:30:17.579Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.830Z"
     },
     "ZiPqP5V": {
       "video_code": "ZiPqP5V",
@@ -202102,7 +201710,7 @@
       "visit_count": 38674,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T23:29:56.991Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:27.008Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202120,7 +201728,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T23:30:17.579Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.831Z"
     },
     "eNcohrD": {
       "video_code": "eNcohrD",
@@ -202131,7 +201739,7 @@
       "visit_count": 22941,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:42.208Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:25.174Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202164,7 +201772,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.004Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.833Z"
     },
     "597tyST": {
       "video_code": "597tyST",
@@ -202175,7 +201783,7 @@
       "visit_count": 24011,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:42.208Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:25.174Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -202208,7 +201816,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.004Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.833Z"
     },
     "5QZhnL5": {
       "video_code": "5QZhnL5",
@@ -202219,7 +201827,7 @@
       "visit_count": 16746,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:42.208Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:25.174Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202252,7 +201860,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.004Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.833Z"
     },
     "bcfKYVf": {
       "video_code": "bcfKYVf",
@@ -202263,7 +201871,7 @@
       "visit_count": 35771,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:43.649Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:26.486Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202296,7 +201904,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.004Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.833Z"
     },
     "SXVSJzU": {
       "video_code": "SXVSJzU",
@@ -202307,7 +201915,7 @@
       "visit_count": 20592,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:43.649Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:26.486Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202340,7 +201948,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.005Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.833Z"
     },
     "PAPOdTv": {
       "video_code": "PAPOdTv",
@@ -202351,7 +201959,7 @@
       "visit_count": 14505,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:43.649Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:26.486Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202384,7 +201992,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.005Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.834Z"
     },
     "sBnJBbi": {
       "video_code": "sBnJBbi",
@@ -202395,7 +202003,7 @@
       "visit_count": 15405,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:43.649Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:26.486Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202428,7 +202036,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.005Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.834Z"
     },
     "kwpoh3v": {
       "video_code": "kwpoh3v",
@@ -202439,7 +202047,7 @@
       "visit_count": 13446,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:43.649Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:26.486Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202472,7 +202080,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.005Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.834Z"
     },
     "7svCdYk": {
       "video_code": "7svCdYk",
@@ -202483,7 +202091,7 @@
       "visit_count": 32001,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T00:24:43.649Z",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:25.174Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -202516,7 +202124,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T00:24:55.005Z"
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.833Z"
     },
     "9IVMsDt": {
       "video_code": "9IVMsDt",
@@ -202893,8 +202501,428 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-04T01:29:49.331Z"
+    },
+    "eYPfjFO": {
+      "video_code": "eYPfjFO",
+      "title": "انیمه ژاپنی مبصر کلاس ما پیشخدمته قسمت 18 بازیرنویس چسبیده",
+      "sender_name": "ARMY ♥ BTS",
+      "category_id": 21,
+      "duration": 1449,
+      "visit_count": 37321,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:44.170Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.842Z"
+    },
+    "fDpzRbS": {
+      "video_code": "fDpzRbS",
+      "title": "کلاس گذاشتن ماده سگها برای جفت گیری",
+      "sender_name": "مجتبی",
+      "category_id": 13,
+      "duration": 251,
+      "visit_count": 251383,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:44.170Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.842Z"
+    },
+    "aIKamCR": {
+      "video_code": "aIKamCR",
+      "title": "جفت گیری/کلاس گذاشتن ماده سگها",
+      "sender_name": "@yade.garamm",
+      "category_id": 1,
+      "duration": 251,
+      "visit_count": 183207,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:45.180Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.843Z"
+    },
+    "ViTzLx4": {
+      "video_code": "ViTzLx4",
+      "title": "سریال کلاس ایته وون قسمت 1 دوبله فارسی",
+      "sender_name": "( دنیای فیلم و سریال )",
+      "category_id": 3,
+      "duration": 4419,
+      "visit_count": 42340,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:45.180Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.844Z"
+    },
+    "wBo1dfA": {
+      "video_code": "wBo1dfA",
+      "title": "کلاس گذاشتن ماده سگها برای جفت گیری",
+      "sender_name": "همه چی سرا",
+      "category_id": 13,
+      "duration": 251,
+      "visit_count": 95368,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:45.180Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.844Z"
+    },
+    "bd2oSX9": {
+      "video_code": "bd2oSX9",
+      "title": "انیمه ژاپنی مبصر کلاس ما پیشخدمته قسمت 15 بازیرنویس چسبیده",
+      "sender_name": "ARMY ♥ BTS",
+      "category_id": 21,
+      "duration": 1449,
+      "visit_count": 61036,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:46.168Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.844Z"
+    },
+    "kIc6Nve": {
+      "video_code": "kIc6Nve",
+      "title": "سوتی های کلاس آنلاین | گلچینی از بهترین و خنده دار ترین سوتی ها",
+      "sender_name": "تیکه فیلم | سرگرمی",
+      "category_id": 6,
+      "duration": 424,
+      "visit_count": 89684,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:46.168Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.844Z"
+    },
+    "UYFSoI8": {
+      "video_code": "UYFSoI8",
+      "title": "کلیپ بسیار زیبا عاشقانه .وقتی که یه دختر خوشگل تو ی کلاس باشه",
+      "sender_name": "erfan",
+      "category_id": 4,
+      "duration": 323,
+      "visit_count": 50224,
+      "create_date": "7 سال پیش",
+      "styled_create_date": "7 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:47.107Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.844Z"
+    },
+    "vZkFnAS": {
+      "video_code": "vZkFnAS",
+      "title": "فیلم سینمایی هندی جدید کلاس دهم 2022 دوبله فارسی",
+      "sender_name": "فیلمرسان",
+      "category_id": 3,
+      "duration": 7518,
+      "visit_count": 107585,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:47.107Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.844Z"
+    },
+    "00rNSok": {
+      "video_code": "00rNSok",
+      "title": "صوت لورفته کلاس آموزش سکس",
+      "sender_name": "قاطی پاتی",
+      "category_id": 7,
+      "duration": 128,
+      "visit_count": 39446,
+      "create_date": "6 سال پیش",
+      "styled_create_date": "6 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:48.065Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 12
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.845Z"
+    },
+    "GDWeNuK": {
+      "video_code": "GDWeNuK",
+      "title": "کلاس گذاشتن ماده سگ برای جفت گیری",
+      "sender_name": "کافه فیلم",
+      "category_id": 13,
+      "duration": 251,
+      "visit_count": 122622,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:48.065Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 12
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.845Z"
+    },
+    "OpoP4xi": {
+      "video_code": "OpoP4xi",
+      "title": "آموزش ساخت ساعت همراه با دقیقه شمار (کلاس دوم دبستان)",
+      "sender_name": "حقیقت فکت",
+      "category_id": 7,
+      "duration": 374,
+      "visit_count": 88838,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:49.058Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 13
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.845Z"
+    },
+    "NNQEmz8": {
+      "video_code": "NNQEmz8",
+      "title": "کلاس گذاشتن مرغ عشق ماده وقت جفت گیری",
+      "sender_name": "مجتبی",
+      "category_id": 7,
+      "duration": 17,
+      "visit_count": 116396,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:49.058Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 13
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.845Z"
+    },
+    "aixY4Uz": {
+      "video_code": "aixY4Uz",
+      "title": "کلاس گذاشتن ماده سگ برای جفت گیری",
+      "sender_name": "فیلم بازان",
+      "category_id": 13,
+      "duration": 251,
+      "visit_count": 81425,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:49.058Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 13
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.845Z"
+    },
+    "BQmILwR": {
+      "video_code": "BQmILwR",
+      "title": "کلاس گذاشتن شیر ماده برای جفت گیری",
+      "sender_name": "همه چی سرا",
+      "category_id": 8,
+      "duration": 19,
+      "visit_count": 58727,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T01:49:51.000Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "کلاس",
+          "trendTitle": "کلاس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "trendKeywords": [
+            "کلاس"
+          ],
+          "page": 15
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T01:49:51.846Z"
     }
   },
-  "totalPagesFetched": 22572,
-  "totalVideosSeen": 376550
+  "totalPagesFetched": 22627,
+  "totalVideosSeen": 377193
 }
