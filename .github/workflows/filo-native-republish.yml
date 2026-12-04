@@ -132,8 +132,8 @@ jobs:
               reason = "state_parse_error_fail_open:" + type(error).__name__
 
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-              output.write("due=" + str(due).lower() + "\\n")
-              output.write("reason=" + reason + "\\n")
+              print("due=" + str(due).lower(), file=output)
+              print("reason=" + reason, file=output)
 
           age = None if last_started_at is None else round((now - last_started_at.astimezone(datetime.timezone.utc)).total_seconds(), 1)
           print("FILO_DISCOVERY_PREFLIGHT " + json.dumps({
