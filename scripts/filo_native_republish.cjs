@@ -92,8 +92,8 @@ const MAX_PACING_WAIT_MS = 0;
 const MAX_DETAIL_CHECKS = 90;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 8;
-const TITLE_REWRITE_POLICY_VERSION = 15;
-const FILO_TITLE_MIN_CHARS = 12;
+const TITLE_REWRITE_POLICY_VERSION = 16;
+const FILO_TITLE_MIN_CHARS = 20;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
 const CANDIDATE_METRIC_HISTORY_TTL_MS = 3 * 60 * 60 * 1000;
@@ -458,7 +458,7 @@ function policyTextRiskReason(item){
 function isMetadataValidationRejectionReason(value) {
   const text = String(value || '').replace(/\s+/g, ' ').trim();
   if (!text) return false;
-  return /(?:توضیح|شرح).{0,40}(?:بسیار\s+)?(?:کوتاه|کم)|(?:description).{0,30}(?:too\s+short|too\s+brief)|(?:طول\s+عنوان|عنوان).{0,70}(?:کمتر\s+از|بیشتر\s+از|حداکثر|بسیار\s+کم|خیلی\s+کوتاه|بسیار\s+کوتاه|۱۰۰|100)|(?:title).{0,50}(?:too\s+short|100\s+characters|maximum)/iu.test(text);
+  return /(?:توضیح|شرح).{0,40}(?:بسیار\s+)?(?:کوتاه|کم)|(?:description).{0,30}(?:too\s+short|too\s+brief)|(?:طول\s+عنوان|عنوان).{0,70}(?:کمتر\s+از|بیشتر\s+از|حداکثر|بسیار\s+کم|خیلی\s+کوتاه|بسیار\s+کوتاه|۱۰۰|100)|(?:عنوان|title).{0,70}(?:حروف\s+نامعتبر|کاراکتر(?:های)?\s+نامعتبر|invalid\s+characters|unsupported\s+characters)|(?:title).{0,50}(?:too\s+short|100\s+characters|maximum)/iu.test(text);
 }
 
 function metadataValidationReasonFromPost(post) {
@@ -1548,7 +1548,13 @@ function hasIncompleteEditorialTitle(value) {
 }
 
 function fitFiloTitleLength(value) {
-  let title = String(value || '').replace(/\s+/g, ' ').trim();
+  // Filo has repeatedly rejected otherwise-valid submissions with a very short title
+  // and with unsupported symbols. Normalize to a conservative, readable character set
+  // before applying the 20–80 character publication bounds.
+  let title = String(value || '').normalize('NFKC')
+    .replace(/[\u0000-\u001F\u007F-\u009F\u200B-\u200F\u2060\uFEFF]/gu, ' ')
+    .replace(/[^\p{L}\p{N}\p{M}\s،؛:,.!?؟()«»'’\-–—_]/gu, ' ')
+    .replace(/\s+/g, ' ').trim();
   if (title.length > FILO_TITLE_MAX_CHARS) {
     // Never cut a sentence in the middle just to satisfy the UI limit.
     // Keep a complete clause only when a natural terminal boundary exists.
