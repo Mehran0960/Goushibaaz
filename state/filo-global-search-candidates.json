@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-04T20:16:54.012Z",
-  "trendsFetchedAt": "2026-12-04T20:14:58.344Z",
+  "updatedAt": "2026-12-04T20:35:39.628Z",
+  "trendsFetchedAt": "2026-12-04T20:34:50.042Z",
   "trends": [
     {
       "title": "اوستون اورونوف",
@@ -12,7 +12,7 @@
       ],
       "traffic": 5000,
       "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "تولوز مقابل پیاسجی",
@@ -23,7 +23,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 4 Dec 2026 11:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     },
     {
       "title": "کریستیانو رونالدو",
@@ -33,7 +33,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 4 Dec 2026 11:00:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
       "title": "سرزمین مادری",
@@ -43,7 +43,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 4 Dec 2026 10:40:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "bayern vs paderborn",
@@ -54,7 +54,27 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 4 Dec 2026 10:40:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
+    },
+    {
+      "title": "مهدی هاشمی",
+      "keywords": [
+        "مهدی",
+        "هاشمی"
+      ],
+      "traffic": 200,
+      "publishedAt": "Fri, 4 Dec 2026 12:00:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "جان بولتون",
+      "keywords": [
+        "جان",
+        "بولتون"
+      ],
+      "traffic": 200,
+      "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "ageHours": 0.7
     },
     {
       "title": "بولونیا مقابل آ س رم",
@@ -65,17 +85,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
-      "ageHours": 0.6
-    },
-    {
-      "title": "اخبار فارس",
-      "keywords": [
-        "اخبار",
-        "فارس"
-      ],
-      "traffic": 200,
-      "publishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "toulouse vs psg",
@@ -86,17 +96,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 11:20:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "جان بولتون",
-      "keywords": [
-        "جان",
-        "بولتون"
-      ],
-      "traffic": 100,
-      "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 1.2
     },
     {
       "title": "والورده",
@@ -105,7 +105,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     }
   ],
   "queries": {
@@ -6441,12 +6441,12 @@
     "ویدیو فریادهای باورنکردنی مطهری و نکونام بر سر داور شجاع جمع کن با این داوریت": {
       "query": "ویدیو| فریادهای باورنکردنی مطهری و نکونام بر سر داور/ شجاع: جمع کن با این داوریت!",
       "normalized": "ویدیو فریادهای باورنکردنی مطهری و نکونام بر سر داور شجاع جمع کن با این داوریت",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T21:09:14.857Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T20:35:39.448Z",
       "lastError": null,
       "trendTitle": "شجاع خلیلزاده",
       "trendTraffic": 100,
@@ -6456,17 +6456,19 @@
         "خلیلزاده"
       ],
       "lastTrendSeenAt": "2026-12-02T21:09:14.857Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:35:39.448Z"
     },
     "اینتراخت فرانکفورت مقابل بروسیا دورتموند": {
       "query": "اینتراخت فرانکفورت مقابل بروسیا دورتموند",
       "normalized": "اینتراخت فرانکفورت مقابل بروسیا دورتموند",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 1,
       "createdAt": "2026-12-02T21:09:14.857Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T20:35:39.448Z",
       "lastError": null,
       "trendTitle": "اینتراخت فرانکفورت مقابل بروسیا دورتموند",
       "trendTraffic": 100,
@@ -6479,7 +6481,9 @@
         "دورتموند"
       ],
       "lastTrendSeenAt": "2026-12-02T21:09:14.857Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:35:39.448Z"
     },
     "confirmed lineups eintracht frankfurt vs borussia dortmund": {
       "query": "Confirmed lineups: Eintracht Frankfurt vs. Borussia Dortmund",
@@ -15522,10 +15526,10 @@
       "normalized": "اطلاعیه شهرداری تهران درباره صداهای نورافشانی فردا در میدان انقلاب",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-04T09:24:51.196Z",
-      "lastAttemptAt": "2026-12-04T19:15:32.928Z",
+      "lastAttemptAt": "2026-12-04T20:35:39.440Z",
       "lastError": null,
       "trendTitle": "سرزمین مادری",
       "trendTraffic": 1000,
@@ -15534,12 +15538,12 @@
         "سرزمین",
         "مادری"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T19:15:32.928Z",
+      "completedAt": "2026-12-04T20:35:39.440Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T19:15:32.928Z"
+      "lastRefreshAt": "2026-12-04T20:35:39.440Z"
     },
     "شهرداری صدا هایی که فردا در اطراف میدان انقلاب شنیده می شود مربوط به نورافشانی مراسم سرزمین مادری است": {
       "query": "شهرداری: صدا‌هایی که فردا در اطراف میدان انقلاب شنیده می‌شود، مربوط به نورافشانی مراسم «سرزمین مادری» است",
@@ -20449,7 +20453,7 @@
         "فارس"
       ],
       "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:16:53.811Z"
     },
@@ -20578,7 +20582,7 @@
         "سرزمین",
         "مادری"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.942Z"
@@ -20600,7 +20604,7 @@
         "سرزمین",
         "مادری"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.942Z"
@@ -20623,7 +20627,7 @@
         "vs",
         "paderborn"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.942Z"
@@ -20667,7 +20671,7 @@
         "vs",
         "paderborn"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.942Z"
@@ -20735,7 +20739,7 @@
         "کریستیانو",
         "رونالدو"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.952Z"
@@ -20757,7 +20761,7 @@
         "کریستیانو",
         "رونالدو"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.952Z"
@@ -20779,7 +20783,7 @@
         "کریستیانو",
         "رونالدو"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.952Z"
@@ -20825,7 +20829,7 @@
         "مقابل",
         "پیاسجی"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.952Z"
@@ -20848,7 +20852,7 @@
         "مقابل",
         "پیاسجی"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:35:55.952Z"
@@ -20871,7 +20875,7 @@
         "مقابل",
         "پیاسجی"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:55:59.121Z"
@@ -21026,7 +21030,7 @@
         "vs",
         "psg"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:55:59.139Z"
@@ -21073,7 +21077,7 @@
         "psg"
       ],
       "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T19:55:59.139Z"
     },
@@ -21138,7 +21142,7 @@
         "اوستون",
         "اورونوف"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.355Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:16:53.813Z"
@@ -21146,13 +21150,13 @@
     "استوری اورونوف با بوی جدایی از پرسپولیس عکس": {
       "query": "استوری اورونوف با بوی جدایی از پرسپولیس! (عکس)",
       "normalized": "استوری اورونوف با بوی جدایی از پرسپولیس عکس",
-      "nextPage": 6,
-      "complete": false,
-      "pagesFetched": 2,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-04T20:14:58.756Z",
-      "lastAttemptAt": "2026-12-04T20:16:53.813Z",
-      "lastError": "page.evaluate: TimeoutError: signal timed out",
+      "lastAttemptAt": "2026-12-04T20:35:39.443Z",
+      "lastError": null,
       "trendTitle": "اوستون اورونوف",
       "trendTraffic": 5000,
       "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
@@ -21160,9 +21164,10 @@
         "اوستون",
         "اورونوف"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
-      "termination": "request_failed"
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:35:39.443Z"
     },
     "واکنش اینستاگرامی اورونوف به تشویق هواداران پرسپولیس": {
       "query": "واکنش اینستاگرامی اورونوف به تشویق هواداران پرسپولیس",
@@ -21182,7 +21187,7 @@
         "اورونوف"
       ],
       "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:16:53.813Z"
     },
@@ -21205,7 +21210,7 @@
         "paderborn"
       ],
       "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:16:53.813Z"
     },
@@ -21227,7 +21232,7 @@
         "مقابل",
         "رم"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:16:53.813Z"
@@ -21250,7 +21255,7 @@
         "مقابل",
         "رم"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:16:53.815Z"
@@ -21274,7 +21279,7 @@
         "رم"
       ],
       "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:16:53.815Z"
     },
@@ -21296,7 +21301,7 @@
         "فارس"
       ],
       "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:16:53.821Z"
     },
@@ -21318,7 +21323,7 @@
         "فارس"
       ],
       "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:16:53.821Z"
     },
@@ -21341,7 +21346,7 @@
         "psg"
       ],
       "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:16:53.821Z"
     },
@@ -21356,13 +21361,13 @@
       "lastAttemptAt": "2026-12-04T20:16:53.827Z",
       "lastError": null,
       "trendTitle": "جان بولتون",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
       "trendKeywords": [
         "جان",
         "بولتون"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:16:53.827Z"
@@ -21370,52 +21375,56 @@
     "جان بولتون به ۶ ماه زندان و پرداخت ۲ میلیون و ۲۵۰ هزار دلار جریمه محکوم شد": {
       "query": "جان بولتون به ۶ ماه زندان و پرداخت ۲ میلیون و ۲۵۰ هزار دلار جریمه محکوم شد",
       "normalized": "جان بولتون به ۶ ماه زندان و پرداخت ۲ میلیون و ۲۵۰ هزار دلار جریمه محکوم شد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T20:14:58.756Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T20:35:39.441Z",
       "lastError": null,
       "trendTitle": "جان بولتون",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
       "trendKeywords": [
         "جان",
         "بولتون"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:35:39.441Z"
     },
     "دادستانی آمریکا خواستار ۵ سال زندان برای جان بولتون در پرونده افشای اطلاعات محرمانه شد": {
       "query": "دادستانی آمریکا خواستار ۵ سال زندان برای جان بولتون در پرونده افشای اطلاعات محرمانه شد",
       "normalized": "دادستانی آمریکا خواستار ۵ سال زندان برای جان بولتون در پرونده افشای اطلاعات محرمانه شد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T20:14:58.756Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T20:35:39.441Z",
       "lastError": null,
       "trendTitle": "جان بولتون",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
       "trendKeywords": [
         "جان",
         "بولتون"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:35:39.441Z"
     },
     "والورده": {
       "query": "والورده",
       "normalized": "والورده",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 6,
+      "videosSeen": 71,
       "createdAt": "2026-12-04T20:14:58.756Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T20:35:39.443Z",
       "lastError": null,
       "trendTitle": "والورده",
       "trendTraffic": 100,
@@ -21423,18 +21432,20 @@
       "trendKeywords": [
         "والورده"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:35:39.443Z"
     },
     "قرارداد والورده تمدید شد اقامت طولانی مدت": {
       "query": "قرارداد والورده تمدید شد؛ اقامت طولانی‌مدت",
       "normalized": "قرارداد والورده تمدید شد اقامت طولانی مدت",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T20:14:58.756Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T20:35:39.443Z",
       "lastError": null,
       "trendTitle": "والورده",
       "trendTraffic": 100,
@@ -21442,18 +21453,20 @@
       "trendKeywords": [
         "والورده"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
-      "activeInLatestFeed": true
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:35:39.443Z"
     },
     "رئال مادرید قرارداد کاپیتان خود را برای پنج سال آینده تمدید کرد": {
       "query": "رئال مادرید قرارداد کاپیتان خود را برای پنج سال آینده تمدید کرد",
       "normalized": "رئال مادرید قرارداد کاپیتان خود را برای پنج سال آینده تمدید کرد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T20:14:58.756Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T20:35:39.443Z",
       "lastError": null,
       "trendTitle": "والورده",
       "trendTraffic": 100,
@@ -21461,7 +21474,183 @@
       "trendKeywords": [
         "والورده"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:35:39.443Z"
+    },
+    "پیام اورونوف به هواداران پرسپولیس خداحافظی ستاره ازبک تشکر بابت همه چیز عکس": {
+      "query": "پیام اورونوف به هواداران پرسپولیس/ خداحافظی ستاره ازبک؟ تشکر بابت همه‌چیز +عکس",
+      "normalized": "پیام اورونوف به هواداران پرسپولیس خداحافظی ستاره ازبک تشکر بابت همه چیز عکس",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:34:50.356Z",
+      "lastAttemptAt": "2026-12-04T20:35:39.443Z",
+      "lastError": null,
+      "trendTitle": "اوستون اورونوف",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "trendKeywords": [
+        "اوستون",
+        "اورونوف"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:35:39.443Z"
+    },
+    "fc bayern sc paderborn aufstellung da vincent kompany nimmt star raus": {
+      "query": "FC Bayern – SC Paderborn: Aufstellung da! Vincent Kompany nimmt Star raus",
+      "normalized": "fc bayern sc paderborn aufstellung da vincent kompany nimmt star raus",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:34:50.356Z",
+      "lastAttemptAt": "2026-12-04T20:35:39.443Z",
+      "lastError": null,
+      "trendTitle": "bayern vs paderborn",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 4 Dec 2026 10:40:00 -0800",
+      "trendKeywords": [
+        "bayern",
+        "vs",
+        "paderborn"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:35:39.443Z"
+    },
+    "مهدی هاشمی": {
+      "query": "مهدی هاشمی",
+      "normalized": "مهدی هاشمی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 261,
+      "createdAt": "2026-12-04T20:34:50.356Z",
+      "lastAttemptAt": "2026-12-04T20:35:39.448Z",
+      "lastError": null,
+      "trendTitle": "مهدی هاشمی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 12:00:00 -0800",
+      "trendKeywords": [
+        "مهدی",
+        "هاشمی"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:35:39.448Z"
+    },
+    "عکس سفر زمان مهدی هاشمی و داریوش فرهنگ در نمایی از فیلم دو فیلم با یک بلیت سال ۶٩": {
+      "query": "عکس| سفر زمان؛ «مهدی هاشمی و داریوش فرهنگ در نمایی از فیلم دو فیلم با یک بلیت؛ سال ۶٩",
+      "normalized": "عکس سفر زمان مهدی هاشمی و داریوش فرهنگ در نمایی از فیلم دو فیلم با یک بلیت سال ۶٩",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:34:50.356Z",
+      "lastAttemptAt": "2026-12-04T20:35:39.448Z",
+      "lastError": null,
+      "trendTitle": "مهدی هاشمی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 12:00:00 -0800",
+      "trendKeywords": [
+        "مهدی",
+        "هاشمی"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:35:39.448Z"
+    },
+    "روایتی تازه از تنش لفظی میان مهدی هاشمی و مجتبی خامنه ای درباره مرگ رفسنجانی": {
+      "query": "روایتی تازه از تنش لفظی میان مهدی هاشمی و مجتبی خامنه‌ای درباره مرگ رفسنجانی",
+      "normalized": "روایتی تازه از تنش لفظی میان مهدی هاشمی و مجتبی خامنه ای درباره مرگ رفسنجانی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:34:50.356Z",
+      "lastAttemptAt": "2026-12-04T20:35:39.448Z",
+      "lastError": null,
+      "trendTitle": "مهدی هاشمی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 12:00:00 -0800",
+      "trendKeywords": [
+        "مهدی",
+        "هاشمی"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T20:35:39.448Z"
+    },
+    "bologna vs roma italian serie a stats head to head": {
+      "query": "Bologna vs Roma: Italian Serie A stats & head-to-head",
+      "normalized": "bologna vs roma italian serie a stats head to head",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:34:50.356Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "بولونیا مقابل آ س رم",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
+      "trendKeywords": [
+        "بولونیا",
+        "مقابل",
+        "رم"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
+      "activeInLatestFeed": true
+    },
+    "licensable picture ligue 1 toulouse v paris st germain": {
+      "query": "Licensable picture: Ligue 1 - Toulouse v Paris St Germain",
+      "normalized": "licensable picture ligue 1 toulouse v paris st germain",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:34:50.356Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "toulouse vs psg",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:20:00 -0800",
+      "trendKeywords": [
+        "toulouse",
+        "vs",
+        "psg"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
+      "activeInLatestFeed": true
+    },
+    "nuno mendes back in psg squad for toulouse after injury": {
+      "query": "Nuno Mendes back in PSG squad for Toulouse after injury",
+      "normalized": "nuno mendes back in psg squad for toulouse after injury",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T20:34:50.356Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "toulouse vs psg",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:20:00 -0800",
+      "trendKeywords": [
+        "toulouse",
+        "vs",
+        "psg"
+      ],
+      "lastTrendSeenAt": "2026-12-04T20:34:50.356Z",
       "activeInLatestFeed": true
     }
   },
@@ -126182,7 +126371,7 @@
       "visit_count": 487564,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T17:01:14.082Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:35:19.937Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -126242,9 +126431,20 @@
             "محمودیان"
           ],
           "page": 15
+        },
+        {
+          "query": "مهدی هاشمی",
+          "trendTitle": "مهدی هاشمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 12:00:00 -0800",
+          "trendKeywords": [
+            "مهدی",
+            "هاشمی"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.803Z"
+      "lastTrendMatchedAt": "2026-12-04T20:35:39.443Z"
     },
     "DuEviyb": {
       "video_code": "DuEviyb",
@@ -128961,10 +129161,10 @@
       "sender_name": "Ali✅",
       "category_id": 1,
       "duration": 260,
-      "visit_count": 42342,
+      "visit_count": 42372,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T18:05:34.965Z",
+      "lastMetricsFetchedAt": "2026-12-04T20:35:19.937Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -128991,9 +129191,20 @@
             "اربابی"
           ],
           "page": 35
+        },
+        {
+          "query": "مهدی هاشمی",
+          "trendTitle": "مهدی هاشمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 12:00:00 -0800",
+          "trendKeywords": [
+            "مهدی",
+            "هاشمی"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T18:05:35.026Z"
+      "lastTrendMatchedAt": "2026-12-04T20:35:39.443Z"
     },
     "47Dkz4G": {
       "video_code": "47Dkz4G",
@@ -152120,34 +152331,6 @@
             "آدان"
           ],
           "page": 36
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T17:25:48.119Z"
-    },
-    "fohnoxe": {
-      "video_code": "fohnoxe",
-      "title": "آموزش ساخت کاردستی - کاردستی کیوت و آسان - کاردستی کاغذی",
-      "sender_name": "[آرم کلیپ]",
-      "category_id": 7,
-      "duration": 275,
-      "visit_count": 39308,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:24:47.968Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "آدان",
-          "trendTitle": "آدان",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 18 Nov 2026 07:40:00 -0800",
-          "trendKeywords": [
-            "آدان"
-          ],
-          "page": 37
         }
       ],
       "lastTrendMatchedAt": "2026-11-18T17:25:48.119Z"
@@ -204622,34 +204805,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-04T05:34:56.310Z"
     },
-    "fBOYWK9": {
-      "video_code": "fBOYWK9",
-      "title": "مراسم خاکسپاری همسر حمید رخشنده با مداحی خود حمید رخشنده و میثم یاربیگی",
-      "sender_name": "آوا ‌",
-      "category_id": 8,
-      "duration": 471,
-      "visit_count": 39319,
-      "create_date": "1 سال پیش",
-      "styled_create_date": "1 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T05:34:52.245Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "همسر",
-          "trendTitle": "همسر",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
-          "trendKeywords": [
-            "همسر"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-04T05:34:56.310Z"
-    },
     "mwoeilu": {
       "video_code": "mwoeilu",
       "title": "فیلم آیسان آقاخانی همسر رضا گلزار با تور و تاج و لباس عروس در تالار/چه دسته گل عروسی!",
@@ -211200,8 +211355,66 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-04T20:16:53.828Z"
+    },
+    "RPzsbnE": {
+      "video_code": "RPzsbnE",
+      "title": "مزاحم تلفنی آقای هاشمی | طنز",
+      "sender_name": "Amir Hossein abbasi | life style",
+      "category_id": 6,
+      "duration": 24,
+      "visit_count": 688889,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T20:35:38.473Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مهدی هاشمی",
+          "trendTitle": "مهدی هاشمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 12:00:00 -0800",
+          "trendKeywords": [
+            "مهدی",
+            "هاشمی"
+          ],
+          "page": 15
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T20:35:39.448Z"
+    },
+    "DHzB461": {
+      "video_code": "DHzB461",
+      "title": "مزاحم تلفنی آقای هاشمی/ آقای هاشمی ؟",
+      "sender_name": "Amir Hossein abbasi | life style",
+      "category_id": 1,
+      "duration": 61,
+      "visit_count": 66524,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T20:35:38.473Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مهدی هاشمی",
+          "trendTitle": "مهدی هاشمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 12:00:00 -0800",
+          "trendKeywords": [
+            "مهدی",
+            "هاشمی"
+          ],
+          "page": 15
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T20:35:39.448Z"
     }
   },
-  "totalPagesFetched": 25029,
-  "totalVideosSeen": 403511
+  "totalPagesFetched": 25075,
+  "totalVideosSeen": 403844
 }
