@@ -1,48 +1,50 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-04T12:06:03.384Z",
-  "trendsFetchedAt": "2026-12-04T12:05:06.785Z",
+  "updatedAt": "2026-12-04T12:25:40.016Z",
+  "trendsFetchedAt": "2026-12-04T12:24:52.571Z",
   "trends": [
     {
-      "title": "ساعت بازی پرسپولیس سپاهان",
+      "title": "persepolis vs sepahan",
       "keywords": [
-        "ساعت",
-        "بازی",
-        "پرسپولیس",
-        "سپاهان"
+        "persepolis",
+        "vs",
+        "sepahan"
       ],
       "traffic": 10000,
-      "publishedAt": "Fri, 4 Dec 2026 02:10:00 -0800",
-      "ageHours": 1.9
-    },
-    {
-      "title": "سران اکو",
-      "keywords": [
-        "سران",
-        "اکو"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Fri, 4 Dec 2026 02:30:00 -0800",
-      "ageHours": 1.6
+      "publishedAt": "Fri, 4 Dec 2026 03:50:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "دختر",
       "keywords": [
         "دختر"
       ],
-      "traffic": 500,
+      "traffic": 1000,
       "publishedAt": "Fri, 4 Dec 2026 02:50:00 -0800",
-      "ageHours": 1.3
+      "ageHours": 1.6
     },
     {
       "title": "ابرقدرت",
       "keywords": [
         "ابرقدرت"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Fri, 4 Dec 2026 03:10:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
+    },
+    {
+      "title": "خبر فوری تعطیلی مدارس تهران",
+      "keywords": [
+        "خبر",
+        "فوری",
+        "تعطیلی",
+        "مدارس",
+        "تهران"
+      ],
+      "traffic": 100,
+      "publishedAt": "Fri, 4 Dec 2026 03:40:00 -0800",
+      "ageHours": 0.7
     },
     {
       "title": "کشتی مروارید دریا",
@@ -53,7 +55,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 03:40:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "پلیاستیشن ۵",
@@ -62,7 +64,17 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 03:30:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
+    },
+    {
+      "title": "محرم نویدکیا",
+      "keywords": [
+        "محرم",
+        "نویدکیا"
+      ],
+      "traffic": 100,
+      "publishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+      "ageHours": 1.1
     },
     {
       "title": "تعطیلی مدارس فارس",
@@ -73,17 +85,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 03:10:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "یوزپلنگ آسیایی",
-      "keywords": [
-        "یوزپلنگ",
-        "آسیایی"
-      ],
-      "traffic": 100,
-      "publishedAt": "Fri, 4 Dec 2026 02:40:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.2
     }
   ],
   "queries": {
@@ -5511,12 +5513,12 @@
     "کمیته امداد امام خمینی ره": {
       "query": "کمیته امداد امام خمینی(ره)",
       "normalized": "کمیته امداد امام خمینی ره",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 2,
       "createdAt": "2026-12-02T13:14:04.527Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T12:25:39.859Z",
       "lastError": null,
       "trendTitle": "کمیته امداد امام خمینی(ره)",
       "trendTraffic": 100,
@@ -5529,7 +5531,9 @@
         "ره"
       ],
       "lastTrendSeenAt": "2026-12-02T13:14:04.527Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:25:39.859Z"
     },
     "اعزام ۵ هزار مددجوی کمیته امداد آذربایجان شرقی به مشهد مقدس در قالب طرح شوق زیارت": {
       "query": "اعزام ۵ هزار مددجوی کمیته امداد آذربایجان شرقی به مشهد مقدس در قالب طرح شوق زیارت",
@@ -5582,12 +5586,12 @@
     "سریال سلمان فارسی": {
       "query": "سریال سلمان فارسی",
       "normalized": "سریال سلمان فارسی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 260,
       "createdAt": "2026-12-02T13:14:04.527Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T12:25:39.864Z",
       "lastError": null,
       "trendTitle": "سریال سلمان فارسی",
       "trendTraffic": 100,
@@ -5598,17 +5602,19 @@
         "فارسی"
       ],
       "lastTrendSeenAt": "2026-12-02T13:14:04.527Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:25:39.864Z"
     },
     "سلمان فارسی امسال آماده پخش می شود": {
       "query": "«سلمان فارسی» امسال آماده پخش می‌شود",
       "normalized": "سلمان فارسی امسال آماده پخش می شود",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T13:14:04.527Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T12:25:39.864Z",
       "lastError": null,
       "trendTitle": "سریال سلمان فارسی",
       "trendTraffic": 100,
@@ -5619,7 +5625,9 @@
         "فارسی"
       ],
       "lastTrendSeenAt": "2026-12-02T13:14:04.527Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:25:39.864Z"
     },
     "سلمان فارسی قطعا امسال آماده می شود": {
       "query": "«سلمان فارسی» قطعاً امسال آماده می‌شود",
@@ -17004,7 +17012,7 @@
         "سپاهان"
       ],
       "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T12:06:03.211Z",
       "refreshOnly": false,
@@ -17119,7 +17127,7 @@
         "اکو"
       ],
       "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:05:41.095Z"
     },
@@ -17246,7 +17254,7 @@
         "اکو"
       ],
       "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:05:41.102Z"
     },
@@ -17268,7 +17276,7 @@
         "آسیایی"
       ],
       "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:05:41.109Z"
     },
@@ -17290,7 +17298,7 @@
         "آسیایی"
       ],
       "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:05:41.109Z"
     },
@@ -17312,7 +17320,7 @@
         "آسیایی"
       ],
       "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:25:30.221Z"
     },
@@ -17356,7 +17364,7 @@
         "اکو"
       ],
       "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:25:30.221Z"
     },
@@ -17403,7 +17411,7 @@
         "سپاهان"
       ],
       "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:45:37.327Z"
     },
@@ -17442,12 +17450,12 @@
       "lastAttemptAt": "2026-12-04T11:45:37.329Z",
       "lastError": null,
       "trendTitle": "ابرقدرت",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 4 Dec 2026 03:10:00 -0800",
       "trendKeywords": [
         "ابرقدرت"
       ],
-      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:45:37.329Z"
@@ -17463,12 +17471,12 @@
       "lastAttemptAt": "2026-12-04T11:45:37.329Z",
       "lastError": null,
       "trendTitle": "ابرقدرت",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 4 Dec 2026 03:10:00 -0800",
       "trendKeywords": [
         "ابرقدرت"
       ],
-      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:45:37.329Z"
@@ -17484,12 +17492,12 @@
       "lastAttemptAt": "2026-12-04T11:45:37.330Z",
       "lastError": null,
       "trendTitle": "ابرقدرت",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 4 Dec 2026 03:10:00 -0800",
       "trendKeywords": [
         "ابرقدرت"
       ],
-      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:45:37.330Z"
@@ -17512,7 +17520,7 @@
         "مدارس",
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T11:45:37.333Z"
@@ -17535,7 +17543,7 @@
         "مدارس",
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T12:06:03.211Z"
@@ -17558,7 +17566,7 @@
         "مدارس",
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T12:06:03.211Z"
@@ -17583,7 +17591,7 @@
         "سپاهان"
       ],
       "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T12:06:03.211Z"
     },
@@ -17598,12 +17606,12 @@
       "lastAttemptAt": "2026-12-04T12:06:03.216Z",
       "lastError": null,
       "trendTitle": "دختر",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Fri, 4 Dec 2026 02:50:00 -0800",
       "trendKeywords": [
         "دختر"
       ],
-      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T12:06:03.216Z"
@@ -17626,7 +17634,7 @@
         "مروارید",
         "دریا"
       ],
-      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T12:06:03.218Z"
@@ -17649,7 +17657,7 @@
         "مروارید",
         "دریا"
       ],
-      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T12:06:03.218Z"
@@ -17672,7 +17680,7 @@
         "مروارید",
         "دریا"
       ],
-      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T12:06:03.218Z"
@@ -17693,7 +17701,7 @@
       "trendKeywords": [
         "پلیاستیشن"
       ],
-      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T12:06:03.224Z"
@@ -17714,7 +17722,7 @@
       "trendKeywords": [
         "پلیاستیشن"
       ],
-      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T12:06:03.224Z"
@@ -17735,10 +17743,262 @@
       "trendKeywords": [
         "پلیاستیشن"
       ],
-      "lastTrendSeenAt": "2026-12-04T12:05:07.103Z",
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T12:06:03.224Z"
+    },
+    "persepolis vs sepahan": {
+      "query": "persepolis vs sepahan",
+      "normalized": "persepolis vs sepahan",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 1,
+      "createdAt": "2026-12-04T12:24:52.958Z",
+      "lastAttemptAt": "2026-12-04T12:25:39.854Z",
+      "lastError": null,
+      "trendTitle": "persepolis vs sepahan",
+      "trendTraffic": 10000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:50:00 -0800",
+      "trendKeywords": [
+        "persepolis",
+        "vs",
+        "sepahan"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:25:39.854Z"
+    },
+    "رونمایی از ترکیب پرسپولیس و سپاهان": {
+      "query": "رونمایی از ترکیب پرسپولیس و سپاهان",
+      "normalized": "رونمایی از ترکیب پرسپولیس و سپاهان",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T12:24:52.958Z",
+      "lastAttemptAt": "2026-12-04T12:25:39.854Z",
+      "lastError": null,
+      "trendTitle": "persepolis vs sepahan",
+      "trendTraffic": 10000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:50:00 -0800",
+      "trendKeywords": [
+        "persepolis",
+        "vs",
+        "sepahan"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:25:39.854Z"
+    },
+    "ترکیب اصلی پرسپولیس برای ال کلاسیکو اعلام شد عکس": {
+      "query": "ترکیب اصلی پرسپولیس برای ال‌کلاسیکو اعلام شد +عکس",
+      "normalized": "ترکیب اصلی پرسپولیس برای ال کلاسیکو اعلام شد عکس",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T12:24:52.958Z",
+      "lastAttemptAt": "2026-12-04T12:25:39.854Z",
+      "lastError": null,
+      "trendTitle": "persepolis vs sepahan",
+      "trendTraffic": 10000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:50:00 -0800",
+      "trendKeywords": [
+        "persepolis",
+        "vs",
+        "sepahan"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:25:39.854Z"
+    },
+    "عایزه دختر شش ساله ای که شبیه زنی ۸۰ ساله است و آرزو دارد پزشک شود": {
+      "query": "عایزه؛ دختر شش‌ساله‌ای که شبیه زنی ۸۰ ساله است و آرزو دارد پزشک شود",
+      "normalized": "عایزه دختر شش ساله ای که شبیه زنی ۸۰ ساله است و آرزو دارد پزشک شود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T12:24:52.958Z",
+      "lastAttemptAt": "2026-12-04T12:25:39.854Z",
+      "lastError": null,
+      "trendTitle": "دختر",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 02:50:00 -0800",
+      "trendKeywords": [
+        "دختر"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:25:39.854Z"
+    },
+    "دختر پرویز فلاحی پور پزشکان پدرم را به خواب مصنوعی برده اند": {
+      "query": "دختر پرویز فلاحی‌پور: پزشکان پدرم را به خواب مصنوعی برده‌اند",
+      "normalized": "دختر پرویز فلاحی پور پزشکان پدرم را به خواب مصنوعی برده اند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T12:24:52.958Z",
+      "lastAttemptAt": "2026-12-04T12:25:39.854Z",
+      "lastError": null,
+      "trendTitle": "دختر",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Fri, 4 Dec 2026 02:50:00 -0800",
+      "trendKeywords": [
+        "دختر"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:25:39.854Z"
+    },
+    "خبر فوری تعطیلی مدارس تهران": {
+      "query": "خبر فوری تعطیلی مدارس تهران",
+      "normalized": "خبر فوری تعطیلی مدارس تهران",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 4,
+      "createdAt": "2026-12-04T12:24:52.958Z",
+      "lastAttemptAt": "2026-12-04T12:25:39.854Z",
+      "lastError": null,
+      "trendTitle": "خبر فوری تعطیلی مدارس تهران",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:40:00 -0800",
+      "trendKeywords": [
+        "خبر",
+        "فوری",
+        "تعطیلی",
+        "مدارس",
+        "تهران"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:25:39.854Z"
+    },
+    "اطلاعیه دانشگاه آزاد اسلامی در خصوص فعالیت واحدهای شهر تهران و واحد یادگار امام خمینی ره در روز چهارشنبه": {
+      "query": "اطلاعیه دانشگاه آزاد اسلامی در خصوص فعالیت واحدهای شهر تهران و واحد یادگار امام خمینی (ره) در روز چهارشنبه",
+      "normalized": "اطلاعیه دانشگاه آزاد اسلامی در خصوص فعالیت واحدهای شهر تهران و واحد یادگار امام خمینی ره در روز چهارشنبه",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T12:24:52.958Z",
+      "lastAttemptAt": "2026-12-04T12:25:39.854Z",
+      "lastError": null,
+      "trendTitle": "خبر فوری تعطیلی مدارس تهران",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:40:00 -0800",
+      "trendKeywords": [
+        "خبر",
+        "فوری",
+        "تعطیلی",
+        "مدارس",
+        "تهران"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:25:39.854Z"
+    },
+    "تعطیلی چهارشنبه ۱۱ آذر ۱۴۰۵ مدارس بانک ها و بورس تهران تعطیل هستند دیجی کالا مگ": {
+      "query": "تعطیلی چهارشنبه ۱۱ آذر ۱۴۰۵؛ مدارس، بانک‌ها و بورس تهران تعطیل هستند؟ • دیجی‌کالا مگ",
+      "normalized": "تعطیلی چهارشنبه ۱۱ آذر ۱۴۰۵ مدارس بانک ها و بورس تهران تعطیل هستند دیجی کالا مگ",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T12:24:52.958Z",
+      "lastAttemptAt": "2026-12-04T12:25:39.854Z",
+      "lastError": null,
+      "trendTitle": "خبر فوری تعطیلی مدارس تهران",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:40:00 -0800",
+      "trendKeywords": [
+        "خبر",
+        "فوری",
+        "تعطیلی",
+        "مدارس",
+        "تهران"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:25:39.854Z"
+    },
+    "محرم نویدکیا": {
+      "query": "محرم نویدکیا",
+      "normalized": "محرم نویدکیا",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 285,
+      "createdAt": "2026-12-04T12:24:52.958Z",
+      "lastAttemptAt": "2026-12-04T12:25:39.859Z",
+      "lastError": null,
+      "trendTitle": "محرم نویدکیا",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+      "trendKeywords": [
+        "محرم",
+        "نویدکیا"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:25:39.859Z"
+    },
+    "معادلات ترکیب سپاهان و 2 معمای بزرگ محرم ریسک می کند": {
+      "query": "معادلات ترکیب سپاهان و 2 معمای بزرگ؛ محرم ریسک می‌کند؟",
+      "normalized": "معادلات ترکیب سپاهان و 2 معمای بزرگ محرم ریسک می کند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T12:24:52.958Z",
+      "lastAttemptAt": "2026-12-04T12:25:39.859Z",
+      "lastError": null,
+      "trendTitle": "محرم نویدکیا",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+      "trendKeywords": [
+        "محرم",
+        "نویدکیا"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:25:39.859Z"
+    },
+    "گزارش آماری سپاهان از گور برخاسته لیگ برتر": {
+      "query": "گزارش آماری؛ سپاهان، از گور برخاسته لیگ برتر!",
+      "normalized": "گزارش آماری سپاهان از گور برخاسته لیگ برتر",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T12:24:52.958Z",
+      "lastAttemptAt": "2026-12-04T12:25:39.859Z",
+      "lastError": null,
+      "trendTitle": "محرم نویدکیا",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+      "trendKeywords": [
+        "محرم",
+        "نویدکیا"
+      ],
+      "lastTrendSeenAt": "2026-12-04T12:24:52.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T12:25:39.859Z"
     }
   },
   "items": {
@@ -18288,7 +18548,7 @@
       "sender_name": "اهواز تی وی",
       "category_id": 8,
       "duration": 410,
-      "visit_count": 32335,
+      "visit_count": 32338,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -18316,10 +18576,21 @@
             "عباس"
           ],
           "page": 5
+        },
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-28T00:55:29.666Z",
-      "lastMetricsFetchedAt": "2026-11-28T00:55:16.835Z"
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.855Z",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:19.799Z"
     },
     "OOv6N9G": {
       "video_code": "OOv6N9G",
@@ -18431,7 +18702,7 @@
       "sender_name": "اهواز تی وی",
       "category_id": 8,
       "duration": 1178,
-      "visit_count": 18387,
+      "visit_count": 18391,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -18459,10 +18730,21 @@
             "شعبانپور"
           ],
           "page": 40
+        },
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-17T17:05:51.953Z",
-      "lastMetricsFetchedAt": "2026-11-17T17:05:37.809Z"
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.857Z",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:26.954Z"
     },
     "lxxdQVN": {
       "video_code": "lxxdQVN",
@@ -21841,55 +22123,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T00:00:19.716Z",
       "lastMetricsFetchedAt": "2026-11-17T23:59:51.595Z"
-    },
-    "WxOEszU": {
-      "video_code": "WxOEszU",
-      "title": "قسمت اول سریال هری پاتر:مسابقات گروهی هاگوارتز Harry Potter:Hogwar ۲۰۲۲+با دوبله فارسی",
-      "sender_name": "🎬 سینمافیلم تی‌وی | CinemaFilm TV",
-      "category_id": 3,
-      "duration": 2635,
-      "visit_count": 5138,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "ستاره اصلی Harry Potter به بازیگر جایگزین خود در سریال HBO هشدار داد",
-          "trendTitle": "اچبیاو",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 2 Nov 2026 11:20:00 -0800",
-          "trendKeywords": [
-            "اچبیاو"
-          ],
-          "page": 23
-        },
-        {
-          "query": "پدر و مادر «هری پاتر» معرفی شدند",
-          "trendTitle": "اچبیاو",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 2 Nov 2026 11:20:00 -0800",
-          "trendKeywords": [
-            "اچبیاو"
-          ],
-          "page": 23
-        },
-        {
-          "query": "مسابقات دوستانه",
-          "trendTitle": "مسابقات دوستانه",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "مسابقات",
-            "دوستانه"
-          ],
-          "page": 67
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T17:46:18.063Z",
-      "lastMetricsFetchedAt": "2026-11-17T17:45:47.415Z"
     },
     "KDv5rVh": {
       "video_code": "KDv5rVh",
@@ -31216,34 +31449,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-02T22:04:58.614Z",
       "lastMetricsFetchedAt": "2026-12-02T22:04:52.291Z"
-    },
-    "hCqZHAa": {
-      "video_code": "hCqZHAa",
-      "title": "آهنگ افغانی پشتو ــ شاد عاشقانه ــ آواز: نازیه اقبال",
-      "sender_name": "ولیعهد12345",
-      "category_id": 9,
-      "duration": 344,
-      "visit_count": 38069,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "افغانی افغانستان",
-          "trendTitle": "افغانی افغانستان",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 2 Nov 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "افغانی",
-            "افغانستان"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T21:31:42.828Z"
     },
     "kW52XRv": {
       "video_code": "kW52XRv",
@@ -57698,33 +57903,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-03T04:05:15.883Z"
     },
-    "gvXxisb": {
-      "video_code": "gvXxisb",
-      "title": "خواهران و برادران قسمت ۱۷۹ دوبله فارسی",
-      "sender_name": "🌙Moon clip",
-      "category_id": 3,
-      "duration": 2975,
-      "visit_count": 38034,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "شکار دو فروند پهپاد شناسایی آمریکایی از نوع MQM-170 در آسمان جنوب",
-          "trendTitle": "پهپاد",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 2 Nov 2026 18:10:00 -0800",
-          "trendKeywords": [
-            "پهپاد"
-          ],
-          "page": 18
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T04:05:15.883Z"
-    },
     "tvjvyOs": {
       "video_code": "tvjvyOs",
       "title": "Ep170}دانلود سریال سوگند - قسمت ۱۷۰ - دوبله فارسی",
@@ -64370,46 +64548,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-03T05:06:09.147Z"
     },
-    "Y6LMQPp": {
-      "video_code": "Y6LMQPp",
-      "title": "ماشین ساخت افغانستان در نمایشگاه جهانی قطر جنجالی شد",
-      "sender_name": "funolx",
-      "category_id": 25,
-      "duration": 12,
-      "visit_count": 14015,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "افغانی افغانستان",
-          "trendTitle": "افغانی افغانستان",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 2 Nov 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "افغانی",
-            "افغانستان"
-          ],
-          "page": 23
-        },
-        {
-          "query": "نمایشگاه سیتکس",
-          "trendTitle": "نمایشگاه سیتکس",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:20:00 -0800",
-          "trendKeywords": [
-            "نمایشگاه",
-            "سیتکس"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T18:26:31.296Z",
-      "lastMetricsFetchedAt": "2026-11-17T18:25:08.149Z"
-    },
     "IK6ynwX": {
       "video_code": "IK6ynwX",
       "title": "له شدن مردم افغانستان زیر چرخ‌های هواپیمای نیروی هوایی ارتش آمریکا",
@@ -66683,34 +66821,6 @@
       "lastTrendMatchedAt": "2026-11-19T19:26:18.634Z",
       "lastMetricsFetchedAt": "2026-11-19T19:25:37.232Z"
     },
-    "24X9UwX": {
-      "video_code": "24X9UwX",
-      "title": "روایت فرزند محمدعلی فردین از آخرین دقایق زندگی پدرش حقایق شنیده نشده ز",
-      "sender_name": "فالو مساوی با فالو",
-      "category_id": 1,
-      "duration": 609,
-      "visit_count": 38134,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "فردین هدایتی",
-          "trendTitle": "فردین هدایتی",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Tue, 3 Nov 2026 01:20:00 -0800",
-          "trendKeywords": [
-            "فردین",
-            "هدایتی"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T10:07:04.996Z"
-    },
     "62d4hsH": {
       "video_code": "62d4hsH",
       "title": "فیلم قدیمی کوچه مردها با بازی فردین و ایرج قادری",
@@ -67777,34 +67887,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T16:45:52.292Z",
       "lastMetricsFetchedAt": "2026-11-17T16:45:51.346Z"
-    },
-    "I0nVJ9o": {
-      "video_code": "I0nVJ9o",
-      "title": "اهنگ فیلم قدیمی گنچ قارون محمدعلی فردین در خالتور",
-      "sender_name": "اسماعیل",
-      "category_id": 9,
-      "duration": 59,
-      "visit_count": 38005,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "فردین هدایتی",
-          "trendTitle": "فردین هدایتی",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Tue, 3 Nov 2026 01:20:00 -0800",
-          "trendKeywords": [
-            "فردین",
-            "هدایتی"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T10:07:04.998Z"
     },
     "Kv7Vld9": {
       "video_code": "Kv7Vld9",
@@ -74719,7 +74801,7 @@
       "sender_name": "فیلی فیلم",
       "category_id": 6,
       "duration": 509,
-      "visit_count": 23558,
+      "visit_count": 23566,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -74758,10 +74840,21 @@
             "gta"
           ],
           "page": 6
+        },
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:40.419Z"
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.855Z",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:19.799Z"
     },
     "hEaayl7": {
       "video_code": "hEaayl7",
@@ -74956,7 +75049,7 @@
       "sender_name": "hamidrezahassan3",
       "category_id": 6,
       "duration": 509,
-      "visit_count": 14206,
+      "visit_count": 14212,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -74994,10 +75087,21 @@
             "gta"
           ],
           "page": 8
+        },
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-11-24T08:50:03.298Z",
-      "lastMetricsFetchedAt": "2026-11-24T08:49:41.880Z"
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.856Z",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:22.384Z"
     },
     "WgBOxj1": {
       "video_code": "WgBOxj1",
@@ -76481,33 +76585,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-24T04:09:46.781Z",
       "lastMetricsFetchedAt": "2026-11-24T04:09:34.254Z"
-    },
-    "mITy8va": {
-      "video_code": "mITy8va",
-      "title": "سرقت مسلحانه از بانک مسکن در کرج",
-      "sender_name": "سعید",
-      "category_id": 1,
-      "duration": 584,
-      "visit_count": 38074,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "مسکن",
-          "trendTitle": "مسکن",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 3 Nov 2026 12:40:00 -0800",
-          "trendKeywords": [
-            "مسکن"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-04T01:46:24.239Z"
     },
     "5X4cdfH": {
       "video_code": "5X4cdfH",
@@ -112272,34 +112349,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T19:07:45.402Z"
     },
-    "fh36DYL": {
-      "video_code": "fh36DYL",
-      "title": "قسمت 97 سریال به عشق تو سوگند دوبله فارسی",
-      "sender_name": "🌙Moon clip",
-      "category_id": 3,
-      "duration": 2652,
-      "visit_count": 37989,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T19:06:51.718Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پدر و مدیر مدرسه سوگند صیادی بازداشت شدند",
-          "trendTitle": "بازداشت",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "بازداشت"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T19:07:45.402Z"
-    },
     "nVj9Bfe": {
       "video_code": "nVj9Bfe",
       "title": "سریال سوگند قسمت 66 زیرنویس فارسی سانسورشده",
@@ -114937,35 +114986,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-03T21:10:35.231Z"
-    },
-    "oWwOSaW": {
-      "video_code": "oWwOSaW",
-      "title": "فیلم لیگ عدالت Justice League 2017 دوبله فارسی و سانسور شده",
-      "sender_name": "کاربر فیلو",
-      "category_id": 3,
-      "duration": 7002,
-      "visit_count": 37991,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T01:19:42.960Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "nations league",
-          "trendTitle": "nations league",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 13:40:00 -0800",
-          "trendKeywords": [
-            "nations",
-            "league"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T01:20:30.811Z"
     },
     "FQlTkf0": {
       "video_code": "FQlTkf0",
@@ -121124,34 +121144,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T09:25:34.259Z"
     },
-    "CmfGpYG": {
-      "video_code": "CmfGpYG",
-      "title": "فیلم سینمایی آشپزی با عشق (Cook Up a Storm",
-      "sender_name": "منتخب فیلو✅",
-      "category_id": 3,
-      "duration": 5814,
-      "visit_count": 38130,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T08:06:48.328Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "آشپزی",
-          "trendTitle": "آشپزی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 17 Nov 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "آشپزی"
-          ],
-          "page": 38
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T08:07:23.246Z"
-    },
     "kfEDfaB": {
       "video_code": "kfEDfaB",
       "title": "آموزش آشپزی مینیاتوری / کیک کوچولوی دست ساز / آشپز خانه مینیاتوری",
@@ -122296,35 +122288,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-18T13:25:12.522Z"
-    },
-    "5vl8NV9": {
-      "video_code": "5vl8NV9",
-      "title": "کلیپ آهنگ تبریک روز مرد",
-      "sender_name": "🍿فری تایم | freetime 🎬🎧",
-      "category_id": 28,
-      "duration": 43,
-      "visit_count": 38130,
-      "create_date": "12 ماه پیش",
-      "styled_create_date": "12 ماه پیش",
-      "lastMetricsFetchedAt": "2026-11-18T10:54:56.283Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "مردها امسال دو بار «روز مرد» دارند",
-          "trendTitle": "روز پدر",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Wed, 18 Nov 2026 00:40:00 -0800",
-          "trendKeywords": [
-            "روز",
-            "پدر"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T10:56:03.485Z"
     },
     "k0Sajv7": {
       "video_code": "k0Sajv7",
@@ -125597,10 +125560,10 @@
       "sender_name": "علیرضا",
       "category_id": 8,
       "duration": 162,
-      "visit_count": 29014,
+      "visit_count": 29050,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T18:05:20.514Z",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:23.450Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -125627,9 +125590,20 @@
             "اربابی"
           ],
           "page": 26
+        },
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T18:05:35.022Z"
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.856Z"
     },
     "go1SUw0": {
       "video_code": "go1SUw0",
@@ -139655,36 +139629,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T12:25:28.829Z"
     },
-    "XuYFc1R": {
-      "video_code": "XuYFc1R",
-      "title": "انیمیشن دختر کفشدوزکی و پسر گربه ای قسمت 66 دوبله فارسی",
-      "sender_name": "آماندا",
-      "category_id": 21,
-      "duration": 1260,
-      "visit_count": 38076,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T12:24:36.360Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "جی تی ای ۶",
-          "trendTitle": "جی تی ای ۶",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Wed, 18 Nov 2026 02:20:00 -0800",
-          "trendKeywords": [
-            "جی",
-            "تی",
-            "ای"
-          ],
-          "page": 40
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T12:25:28.830Z"
-    },
     "iqoXQK8": {
       "video_code": "iqoXQK8",
       "title": "فیلم کره ای ترسناک شب هشتم دوبله فارسی 2021",
@@ -146742,34 +146686,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T17:05:35.909Z"
     },
-    "GjtzTv7": {
-      "video_code": "GjtzTv7",
-      "title": "سریال آبان قسمت ۱۷ حرفهای پایانی آبان و فریبرز",
-      "sender_name": "فیلم انیمیشن کارتون",
-      "category_id": 3,
-      "duration": 64,
-      "visit_count": 38126,
-      "create_date": "1 سال پیش",
-      "styled_create_date": "1 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:04:50.964Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "آدان",
-          "trendTitle": "آدان",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 18 Nov 2026 07:40:00 -0800",
-          "trendKeywords": [
-            "آدان"
-          ],
-          "page": 33
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T17:05:35.909Z"
-    },
     "NEOxeC9": {
       "video_code": "NEOxeC9",
       "title": "یادگیری آسان حفظ جدول ضرب",
@@ -148839,34 +148755,6 @@
       "lastMetricsFetchedAt": "2026-11-18T17:24:52.358Z",
       "active": 1,
       "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "کوپر",
-          "trendTitle": "کوپر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 18 Nov 2026 08:30:00 -0800",
-          "trendKeywords": [
-            "کوپر"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T17:25:48.110Z"
-    },
-    "qjUw3iD": {
-      "video_code": "qjUw3iD",
-      "title": "سریال پایتخت ۷ قسمت ۲۰ - سکانس کامل ورود خرس به کمپر ارسطو",
-      "sender_name": "⭐ کلیپ آنلاین ⭐",
-      "category_id": 3,
-      "duration": 329,
-      "visit_count": 38142,
-      "create_date": "1 سال پیش",
-      "styled_create_date": "1 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:24:52.358Z",
-      "active": 1,
-      "can_republish": 0,
       "is_publish_able": 1,
       "status_id": 1,
       "globalTrendSearchMatches": [
@@ -157897,34 +157785,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-22T06:25:24.196Z"
     },
-    "rNJL3xF": {
-      "video_code": "rNJL3xF",
-      "title": "اسمر فود _ چالش خوردن سریع آهسته معمولی",
-      "sender_name": "رنگارنگ",
-      "category_id": 29,
-      "duration": 369,
-      "visit_count": 37976,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-22T06:25:08.701Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "یحیی سریع: 2 مرکز بسیار مهم دشمن سعودی مورد اصابت قرار گرفت",
-          "trendTitle": "ریاض",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 19 Nov 2026 10:00:00 -0800",
-          "trendKeywords": [
-            "ریاض"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-22T06:25:24.196Z"
-    },
     "UZbanAe": {
       "video_code": "UZbanAe",
       "title": "فیلم سینمایی قطار سریع السیر جذاب و اکشن با بازی برد پیت",
@@ -158105,34 +157965,6 @@
       "lastMetricsFetchedAt": "2026-11-22T06:25:09.915Z",
       "active": 1,
       "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "یحیی سریع: 2 مرکز بسیار مهم دشمن سعودی مورد اصابت قرار گرفت",
-          "trendTitle": "ریاض",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 19 Nov 2026 10:00:00 -0800",
-          "trendKeywords": [
-            "ریاض"
-          ],
-          "page": 9
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-22T06:25:24.196Z"
-    },
-    "ThgKsIT": {
-      "video_code": "ThgKsIT",
-      "title": "سریع و خشن 1 دوبله فارسی",
-      "sender_name": "مسعود",
-      "category_id": 3,
-      "duration": 4876,
-      "visit_count": 38098,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-22T06:25:09.915Z",
-      "active": 1,
-      "can_republish": 0,
       "is_publish_able": 1,
       "status_id": 1,
       "globalTrendSearchMatches": [
@@ -158824,34 +158656,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-22T06:25:24.199Z"
-    },
-    "F4taL6W": {
-      "video_code": "F4taL6W",
-      "title": "فیلم سریع و خشن : هابز و شاو دوبله فارسی Fast & Furious Presents: Hobbs & Shaw",
-      "sender_name": "دنیای انیمیشن و سینما",
-      "category_id": 3,
-      "duration": 8094,
-      "visit_count": 37969,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-22T06:25:24.175Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "یحیی سریع: 2 مرکز بسیار مهم دشمن سعودی مورد اصابت قرار گرفت",
-          "trendTitle": "ریاض",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 19 Nov 2026 10:00:00 -0800",
-          "trendKeywords": [
-            "ریاض"
-          ],
-          "page": 20
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-22T06:25:24.200Z"
     },
     "xr3AJfk": {
       "video_code": "xr3AJfk",
@@ -167733,35 +167537,6 @@
       "lastMetricsFetchedAt": "2026-11-23T16:30:52.867Z",
       "active": 1,
       "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "تصاویر کمتر دیده شده علی شادمان در سریال سرخ و سیاه",
-          "trendTitle": "علی شادمان",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 20 Nov 2026 13:00:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "شادمان"
-          ],
-          "page": 18
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-23T16:30:57.963Z"
-    },
-    "UBw3DrI": {
-      "video_code": "UBw3DrI",
-      "title": "انیمه Black Clover شبدر سیاه قسمت 121 دوبله فارسی",
-      "sender_name": "مولتی مدیا [فیلم، سریال، انیمیشن]",
-      "category_id": 21,
-      "duration": 1434,
-      "visit_count": 38012,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-23T16:30:52.867Z",
-      "active": 1,
-      "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "globalTrendSearchMatches": [
@@ -183987,34 +183762,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-28T12:56:01.813Z"
     },
-    "ayBTYPo": {
-      "video_code": "ayBTYPo",
-      "title": "درگیری شدید لفظی مشاور پزشکیان با کارشناس برنامه و ترک برنامه توسط مشاور پزشکیان",
-      "sender_name": "علیرضا",
-      "category_id": 1,
-      "duration": 58,
-      "visit_count": 38140,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-28T12:55:30.019Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "پزشکیان: جنایت دشمن در میناب را هرگز فراموش نخواهیم کرد",
-          "trendTitle": "وکیل",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Sat, 28 Nov 2026 04:00:00 -0800",
-          "trendKeywords": [
-            "وکیل"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-28T12:56:01.813Z"
-    },
     "N6I2oWr": {
       "video_code": "N6I2oWr",
       "title": "افراد لیست کابینه پزشکیان رئیس جمهور منتخب.",
@@ -190303,64 +190050,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-01T10:20:07.803Z"
     },
-    "1gVgmuj": {
-      "video_code": "1gVgmuj",
-      "title": "آموزش (اذان و اقامه)/ آموزش نماز/ اذان و اقامه/کلیپ آموزشی نماز",
-      "sender_name": "خادم الشهدا",
-      "category_id": 7,
-      "duration": 285,
-      "visit_count": 38102,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T14:14:30.134Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "اذان مغرب",
-          "trendTitle": "اذان مغرب",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
-          "trendKeywords": [
-            "اذان",
-            "مغرب"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-01T14:14:56.486Z"
-    },
-    "eu6KyoM": {
-      "video_code": "eu6KyoM",
-      "title": "آموزش اذان با بیان ساده و روان مرحله به مرحله/اموزش ساده اذان گفتن برای کودکان و",
-      "sender_name": "خادم الشهدا",
-      "category_id": 7,
-      "duration": 317,
-      "visit_count": 38078,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-01T14:14:31.333Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "اذان مغرب",
-          "trendTitle": "اذان مغرب",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Tue, 1 Dec 2026 05:30:00 -0800",
-          "trendKeywords": [
-            "اذان",
-            "مغرب"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-01T14:14:56.486Z"
-    },
     "7TgrpfI": {
       "video_code": "7TgrpfI",
       "title": "تجمع میلیونی هواداران دکتر مسعود پزشکیان و شعار یا حسین میر حسین",
@@ -192613,35 +192302,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-04T10:05:46.692Z"
     },
-    "czGPYun": {
-      "video_code": "czGPYun",
-      "title": "ویدیو از سارا و سعیده و نسی که سعیده را عنکبوت نیش میزنه",
-      "sender_name": "محسن",
-      "category_id": 13,
-      "duration": 759,
-      "visit_count": 37961,
-      "create_date": "1 سال پیش",
-      "styled_create_date": "1 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T06:09:26.662Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سعیده عرب",
-          "trendTitle": "سعیده عرب",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 1 Dec 2026 21:30:00 -0800",
-          "trendKeywords": [
-            "سعیده",
-            "عرب"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-02T06:09:50.883Z"
-    },
     "bUYjvqK": {
       "video_code": "bUYjvqK",
       "title": "ویدیو از سارا و سعیده و نسی (دلوین یک روز رئیس میشه)",
@@ -193316,35 +192976,6 @@
       "category_id": 1,
       "duration": 6,
       "visit_count": 118090,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T07:24:32.394Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "جاده چالوس",
-          "trendTitle": "جاده چالوس",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 1 Dec 2026 21:20:00 -0800",
-          "trendKeywords": [
-            "جاده",
-            "چالوس"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-02T07:24:54.747Z"
-    },
-    "Yq9R9Lz": {
-      "video_code": "Yq9R9Lz",
-      "title": "دیده شدن یوز پلنگ در جاده چالوس",
-      "sender_name": "نبض تو",
-      "category_id": 13,
-      "duration": 155,
-      "visit_count": 37990,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "lastMetricsFetchedAt": "2026-12-02T07:24:32.394Z",
@@ -197004,34 +196635,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-03T09:15:57.812Z"
     },
-    "zyV0ZsG": {
-      "video_code": "zyV0ZsG",
-      "title": "سرقت مسلحانه در اهواز روز روشن",
-      "sender_name": "شاهین",
-      "category_id": 1,
-      "duration": 122,
-      "visit_count": 37956,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T09:15:29.343Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "اهواز",
-          "trendTitle": "اهواز",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Wed, 2 Dec 2026 23:10:00 -0800",
-          "trendKeywords": [
-            "اهواز"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-03T09:15:57.812Z"
-    },
     "WyswoNF": {
       "video_code": "WyswoNF",
       "title": "سرقت در روز روشن از گیم‌نت در اهواز",
@@ -199383,35 +198986,6 @@
       "visit_count": 109864,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T21:10:21.610Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "آلیس هوانگ",
-          "trendTitle": "آلیس هوانگ",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 3 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "آلیس",
-            "هوانگ"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-03T21:10:35.235Z"
-    },
-    "BUorbIN": {
-      "video_code": "BUorbIN",
-      "title": "فیلم سینمایی آلیس در سرزمین عجایب",
-      "sender_name": "آپ تماشا",
-      "category_id": 3,
-      "duration": 5331,
-      "visit_count": 37981,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
       "lastMetricsFetchedAt": "2026-12-03T21:10:21.610Z",
       "active": 1,
       "can_republish": 0,
@@ -203022,35 +202596,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-04T04:14:51.637Z"
     },
-    "fX6WOFZ": {
-      "video_code": "fX6WOFZ",
-      "title": "مرگ احمد به دست عاکف/سریال خواهران و برادران",
-      "sender_name": "فیلو فیلم تک",
-      "category_id": 3,
-      "duration": 178,
-      "visit_count": 38039,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T04:14:49.676Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "احمد وحیدی",
-          "trendTitle": "احمد وحیدی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "احمد",
-            "وحیدی"
-          ],
-          "page": 14
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-04T04:14:51.637Z"
-    },
     "c1zJR66": {
       "video_code": "c1zJR66",
       "title": "تست ترقه توی تانکر بنزین",
@@ -206144,8 +205689,777 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-04T11:05:41.103Z"
+    },
+    "I1rJ030": {
+      "video_code": "I1rJ030",
+      "title": "فیلم کوتاه / محرم / امام حسین ع",
+      "sender_name": "کلیپ اینستا و فیلم کوتاه",
+      "category_id": 3,
+      "duration": 88,
+      "visit_count": 39146,
+      "create_date": "1 سال پیش",
+      "styled_create_date": "1 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:18.592Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.855Z"
+    },
+    "HGD8t8z": {
+      "video_code": "HGD8t8z",
+      "title": "روضه خوانی محشر یک نوجوان آذری زبان/حسینیه معلی شب پنجم محرم",
+      "sender_name": "فیلو فیلم تک",
+      "category_id": 8,
+      "duration": 97,
+      "visit_count": 247110,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:19.799Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.855Z"
+    },
+    "NUbtZOr": {
+      "video_code": "NUbtZOr",
+      "title": "صاحب الزمان | ملا ذوالفقار الكعبي | ما طاحت الخيم | محرم الحرام1446هـ",
+      "sender_name": "اهواز تی وی",
+      "category_id": 8,
+      "duration": 553,
+      "visit_count": 65002,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:19.799Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.855Z"
+    },
+    "u475hsb": {
+      "video_code": "u475hsb",
+      "title": "مداحی زیبای «راغب»| محرم 1402",
+      "sender_name": "Ali✅",
+      "category_id": 8,
+      "duration": 418,
+      "visit_count": 43010,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:19.799Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.855Z"
+    },
+    "hcqEoQE": {
+      "video_code": "hcqEoQE",
+      "title": "صدایی مانند موذن زاده اردبیلی/ شب چهارم محرم حسینیه معلی(۱۹ تیر۱۴۰۳)",
+      "sender_name": "علیرضا",
+      "category_id": 8,
+      "duration": 144,
+      "visit_count": 325200,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:19.799Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.855Z"
+    },
+    "KMrQK9t": {
+      "video_code": "KMrQK9t",
+      "title": "قربانی کردن شتر در محرم",
+      "sender_name": "مجتبی",
+      "category_id": 8,
+      "duration": 107,
+      "visit_count": 64086,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:19.799Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.855Z"
+    },
+    "9SGGxZp": {
+      "video_code": "9SGGxZp",
+      "title": "روضه خوانی محشر یک نوجوان آذری زبان/حسینیه معلی شب پنجم محرم",
+      "sender_name": "سعید",
+      "category_id": 8,
+      "duration": 470,
+      "visit_count": 71281,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:19.799Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.855Z"
+    },
+    "JXHkVHp": {
+      "video_code": "JXHkVHp",
+      "title": "روضه خوانی محشر یک نوجوان آذری زبان _ حسینیه معلی شب پنجم محرم",
+      "sender_name": "سعید",
+      "category_id": 8,
+      "duration": 97,
+      "visit_count": 69312,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:19.799Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.855Z"
+    },
+    "69G8wfA": {
+      "video_code": "69G8wfA",
+      "title": "صدایی مانند موذن زاده اردبیلی - شب چهارم محرم حسینیه معلی(۱۹ تیر۱۴۰۳)",
+      "sender_name": "رضا ۱۵۵",
+      "category_id": 8,
+      "duration": 144,
+      "visit_count": 89970,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:21.156Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.855Z"
+    },
+    "ypiQkjO": {
+      "video_code": "ypiQkjO",
+      "title": "لالایی «دختر بچه آذری» از زبان «حضرت رقیه (س)» | محرم 1403",
+      "sender_name": "Ali✅",
+      "category_id": 8,
+      "duration": 383,
+      "visit_count": 43341,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:21.156Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.856Z"
+    },
+    "nI3rVGJ": {
+      "video_code": "nI3rVGJ",
+      "title": "لالایی دختر بچه آذری از زبان حضرت رقیه ع/ شب سوم محرم/ حسینیه معلی (۱۸ تیر ۱۴۰۳)",
+      "sender_name": "علیرضا",
+      "category_id": 8,
+      "duration": 383,
+      "visit_count": 73686,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:24.540Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "محرم نویدکیا",
+          "trendTitle": "محرم نویدکیا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 03:20:00 -0800",
+          "trendKeywords": [
+            "محرم",
+            "نویدکیا"
+          ],
+          "page": 6
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.856Z"
+    },
+    "myKXadq": {
+      "video_code": "myKXadq",
+      "title": "فیلم هندی پایان: حقیقت نهایی (2023) دوبله فارسی | فیلم سلمان خان",
+      "sender_name": "Starmedia",
+      "category_id": 3,
+      "duration": 7108,
+      "visit_count": 158848,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:23.062Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.859Z"
+    },
+    "FNNpOvL": {
+      "video_code": "FNNpOvL",
+      "title": "فیلم هندی پاتان 2023 شاهرخ خان، سلمان خان دوبله فارسی جدید",
+      "sender_name": "تماشای آنلاین با ترافیک نیم بها",
+      "category_id": 3,
+      "duration": 8042,
+      "visit_count": 100038,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:23.062Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.859Z"
+    },
+    "j5G9eID": {
+      "video_code": "j5G9eID",
+      "title": "فیلم هندی سینمایی سلمان خان دوبله فارسی جذاب اکشن سین",
+      "sender_name": "Gaffar Majroo",
+      "category_id": 3,
+      "duration": 365,
+      "visit_count": 74233,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:23.062Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.859Z"
+    },
+    "ntenZ8d": {
+      "video_code": "ntenZ8d",
+      "title": "فیلم هندی سلمان خان دوبله فارسی",
+      "sender_name": "فیلمرسان",
+      "category_id": 3,
+      "duration": 7685,
+      "visit_count": 398383,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:23.062Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.859Z"
+    },
+    "oyB8m6D": {
+      "video_code": "oyB8m6D",
+      "title": "فیلم هندی پاتان Pathan 2023 دوبله فارسی / شاهرخ خان / سلمان خان",
+      "sender_name": "Zahid",
+      "category_id": 3,
+      "duration": 6795,
+      "visit_count": 51679,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:23.062Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.859Z"
+    },
+    "amsLmTs": {
+      "video_code": "amsLmTs",
+      "title": "فیلم هندی رادهه 2021 (سلمان خان) دوبله فارسی",
+      "sender_name": "تماشای آنلاین با ترافیک نیم بها",
+      "category_id": 3,
+      "duration": 5390,
+      "visit_count": 82078,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:23.062Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.859Z"
+    },
+    "70UBTVk": {
+      "video_code": "70UBTVk",
+      "title": "فیلم هندی سلمان خان دوبله فارسی سانسور شده عاشقانه",
+      "sender_name": "فیلمرسان",
+      "category_id": 3,
+      "duration": 7177,
+      "visit_count": 222708,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:23.062Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.859Z"
+    },
+    "DZ9oj9L": {
+      "video_code": "DZ9oj9L",
+      "title": "فیلم اکشن جنایی (رادهه) Radhe 2021 با بازی سلمان خان + زیرنویس فارسی",
+      "sender_name": "فیلمبازان♾",
+      "category_id": 3,
+      "duration": 5088,
+      "visit_count": 53404,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:23.062Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.859Z"
+    },
+    "e8xjAqr": {
+      "video_code": "e8xjAqr",
+      "title": "فیلم هندی لگد دوبله فارسی سلمان خان",
+      "sender_name": "فیلم رسان ۱۰۲۰",
+      "category_id": 3,
+      "duration": 6016,
+      "visit_count": 53332,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:23.062Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.859Z"
+    },
+    "fROeiHm": {
+      "video_code": "fROeiHm",
+      "title": "فیلم جدید سینمایی هندي سلمان خان دوبله فارسی 2021",
+      "sender_name": "Fazludin",
+      "category_id": 3,
+      "duration": 7177,
+      "visit_count": 42265,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:23.062Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.859Z"
+    },
+    "YLbejWc": {
+      "video_code": "YLbejWc",
+      "title": "فیلم هندی سلمان تایگر دوبله فارسی فیلم هندی اکشن",
+      "sender_name": "فاطمه",
+      "category_id": 3,
+      "duration": 5511,
+      "visit_count": 103391,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:23.062Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.859Z"
+    },
+    "S5qEKZG": {
+      "video_code": "S5qEKZG",
+      "title": "فیلم هندی جدید سلمان خان 2022 دوبله فارسی",
+      "sender_name": "فیلمرسان",
+      "category_id": 3,
+      "duration": 6463,
+      "visit_count": 90986,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:24.350Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.859Z"
+    },
+    "8PRsYTl": {
+      "video_code": "8PRsYTl",
+      "title": "فیلم سینمایی هندی دوبله فارسی سلمان خان",
+      "sender_name": "کلیپ خنددار و حوادث و دانستنی",
+      "category_id": 3,
+      "duration": 6974,
+      "visit_count": 53748,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:24.350Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.860Z"
+    },
+    "7vD8oLz": {
+      "video_code": "7vD8oLz",
+      "title": "فیلم هندی کمدی سلام برادر Hello Brother - دوبله فارسی / سلمان خان",
+      "sender_name": "َََAli",
+      "category_id": 3,
+      "duration": 5196,
+      "visit_count": 55289,
+      "create_date": "7 سال پیش",
+      "styled_create_date": "7 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:24.350Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.860Z"
+    },
+    "9PXoGQb": {
+      "video_code": "9PXoGQb",
+      "title": "فیلم جنگی و اکشن سلطان شمشیر ها«دوبله فارسی»۲۰۲۴",
+      "sender_name": "✅کافه فیلم✅",
+      "category_id": 3,
+      "duration": 4435,
+      "visit_count": 40638,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T12:25:38.926Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال سلمان فارسی",
+          "trendTitle": "سریال سلمان فارسی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "سلمان",
+            "فارسی"
+          ],
+          "page": 15
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T12:25:39.864Z"
     }
   },
-  "totalPagesFetched": 23911,
-  "totalVideosSeen": 391356
+  "totalPagesFetched": 23971,
+  "totalVideosSeen": 391908
 }
