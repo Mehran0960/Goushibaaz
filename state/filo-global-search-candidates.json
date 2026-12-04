@@ -1,9 +1,29 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-04T21:15:47.690Z",
-  "trendsFetchedAt": "2026-12-04T21:14:50.409Z",
+  "updatedAt": "2026-12-04T21:35:57.973Z",
+  "trendsFetchedAt": "2026-12-04T21:35:10.470Z",
   "trends": [
+    {
+      "title": "اوستون اورونوف",
+      "keywords": [
+        "اوستون",
+        "اورونوف"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "ageHours": 1.8
+    },
+    {
+      "title": "جان بولتون",
+      "keywords": [
+        "جان",
+        "بولتون"
+      ],
+      "traffic": 500,
+      "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "ageHours": 1.8
+    },
     {
       "title": "al-nassr vs al-qadsiah fc standings",
       "keywords": [
@@ -14,29 +34,9 @@
         "fc",
         "standings"
       ],
-      "traffic": 2000,
-      "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
-      "ageHours": 1.4
-    },
-    {
-      "title": "افشین قطبی",
-      "keywords": [
-        "افشین",
-        "قطبی"
-      ],
-      "traffic": 2000,
-      "publishedAt": "Fri, 4 Dec 2026 11:40:00 -0800",
-      "ageHours": 1.6
-    },
-    {
-      "title": "اوستون اورونوف",
-      "keywords": [
-        "اوستون",
-        "اورونوف"
-      ],
       "traffic": 500,
       "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.8
     },
     {
       "title": "مهدی هاشمی",
@@ -46,17 +46,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 12:00:00 -0800",
-      "ageHours": 1.2
-    },
-    {
-      "title": "جان بولتون",
-      "keywords": [
-        "جان",
-        "بولتون"
-      ],
-      "traffic": 200,
-      "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.6
     },
     {
       "title": "والورده",
@@ -65,17 +55,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
-      "ageHours": 1.4
-    },
-    {
-      "title": "فران تورس",
-      "keywords": [
-        "فران",
-        "تورس"
-      ],
-      "traffic": 100,
-      "publishedAt": "Fri, 4 Dec 2026 12:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 1.8
     },
     {
       "title": "علی خضریان",
@@ -85,7 +65,17 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 12:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.8
+    },
+    {
+      "title": "فران تورس",
+      "keywords": [
+        "فران",
+        "تورس"
+      ],
+      "traffic": 100,
+      "publishedAt": "Fri, 4 Dec 2026 12:50:00 -0800",
+      "ageHours": 0.8
     },
     {
       "title": "بازیگر پرویز فلاحی پور",
@@ -97,7 +87,16 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 12:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
+    },
+    {
+      "title": "بایرن",
+      "keywords": [
+        "بایرن"
+      ],
+      "traffic": 100,
+      "publishedAt": "Fri, 4 Dec 2026 12:30:00 -0800",
+      "ageHours": 1.1
     }
   ],
   "queries": {
@@ -6916,12 +6915,12 @@
     "خلاصه بازی دورتموند ۱ ۲ لورکوزن پایان خوش شانسی های کواچ با اولین باخت فصل": {
       "query": "خلاصه بازی دورتموند ۱-۲ لورکوزن؛ پایان خوش‌شانسی‌های کواچ با اولین باخت فصل",
       "normalized": "خلاصه بازی دورتموند ۱ ۲ لورکوزن پایان خوش شانسی های کواچ با اولین باخت فصل",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T22:04:15.243Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T21:35:57.799Z",
       "lastError": null,
       "trendTitle": "دورتموند",
       "trendTraffic": 100,
@@ -6930,17 +6929,19 @@
         "دورتموند"
       ],
       "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T21:35:57.799Z"
     },
     "manchester united": {
       "query": "manchester united",
       "normalized": "manchester united",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 4,
+      "videosSeen": 32,
       "createdAt": "2026-12-02T22:04:15.243Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T21:35:57.800Z",
       "lastError": null,
       "trendTitle": "manchester united",
       "trendTraffic": 100,
@@ -6950,17 +6951,19 @@
         "united"
       ],
       "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T21:35:57.800Z"
     },
     "premier league arsenal and villa lead man utd losing late wins for liverpool and chelsea": {
       "query": "Premier League: Arsenal and Villa lead, Man Utd losing, late wins for Liverpool and Chelsea",
       "normalized": "premier league arsenal and villa lead man utd losing late wins for liverpool and chelsea",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T22:04:15.243Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T21:35:57.800Z",
       "lastError": null,
       "trendTitle": "manchester united",
       "trendTraffic": 100,
@@ -6970,17 +6973,19 @@
         "united"
       ],
       "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T21:35:57.800Z"
     },
     "man utd bottom of premier league as pochettino start goes from bad to worse": {
       "query": "Man Utd BOTTOM of Premier League as Pochettino start goes from bad to worse",
       "normalized": "man utd bottom of premier league as pochettino start goes from bad to worse",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T22:04:15.243Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T21:35:57.800Z",
       "lastError": null,
       "trendTitle": "manchester united",
       "trendTraffic": 100,
@@ -6990,7 +6995,9 @@
         "united"
       ],
       "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T21:35:57.800Z"
     },
     "fc barcelona vs atlético madrid standings": {
       "query": "fc barcelona vs atlético madrid standings",
@@ -7077,12 +7084,12 @@
     "پرونده ۴۰ ساله اراضی ۶۵ هکتاری ازنا تعیین تکلیف شد": {
       "query": "پرونده ۴۰ ساله اراضی ۶۵ هکتاری ازنا تعیین تکلیف شد",
       "normalized": "پرونده ۴۰ ساله اراضی ۶۵ هکتاری ازنا تعیین تکلیف شد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T23:24:01.270Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T21:35:57.800Z",
       "lastError": null,
       "trendTitle": "کمیته امداد امام خمینی",
       "trendTraffic": 2000,
@@ -7094,17 +7101,19 @@
         "خمینی"
       ],
       "lastTrendSeenAt": "2026-12-02T23:24:01.270Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T21:35:57.800Z"
     },
     "دولت چهاردهم توجه ویژه ای به حمایت از محرومان دارد": {
       "query": "دولت چهاردهم توجه ویژه‌ای به حمایت از محرومان دارد",
       "normalized": "دولت چهاردهم توجه ویژه ای به حمایت از محرومان دارد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T23:24:01.270Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T21:35:57.800Z",
       "lastError": null,
       "trendTitle": "کمیته امداد امام خمینی",
       "trendTraffic": 2000,
@@ -7116,17 +7125,19 @@
         "خمینی"
       ],
       "lastTrendSeenAt": "2026-12-02T23:24:01.270Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T21:35:57.800Z"
     },
     "brentford f c vs arsenal f c standings": {
       "query": "brentford f.c. vs arsenal f.c. standings",
       "normalized": "brentford f c vs arsenal f c standings",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-02T23:24:01.270Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-04T21:35:57.800Z",
       "lastError": null,
       "trendTitle": "brentford f.c. vs arsenal f.c. standings",
       "trendTraffic": 1000,
@@ -7138,7 +7149,9 @@
         "standings"
       ],
       "lastTrendSeenAt": "2026-12-02T23:24:01.270Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T21:35:57.800Z"
     },
     "brentford vs arsenal standings": {
       "query": "brentford vs arsenal standings",
@@ -17002,7 +17015,7 @@
         "فلاحی",
         "پور"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T21:15:47.530Z",
@@ -17711,7 +17724,7 @@
         "قطبی"
       ],
       "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-04T20:55:45.574Z",
       "refreshOnly": false,
@@ -21142,24 +21155,26 @@
     "اوستون اورونوف": {
       "query": "اوستون اورونوف",
       "normalized": "اوستون اورونوف",
-      "nextPage": 8,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 47,
+      "pagesFetched": 10,
+      "videosSeen": 131,
       "createdAt": "2026-12-04T20:14:58.756Z",
-      "lastAttemptAt": "2026-12-04T20:16:53.813Z",
+      "lastAttemptAt": "2026-12-04T21:35:57.788Z",
       "lastError": null,
       "trendTitle": "اوستون اورونوف",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
       "trendKeywords": [
         "اوستون",
         "اورونوف"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T20:16:53.813Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-04T21:35:57.788Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T21:35:57.788Z"
     },
     "استوری اورونوف با بوی جدایی از پرسپولیس عکس": {
       "query": "استوری اورونوف با بوی جدایی از پرسپولیس! (عکس)",
@@ -21172,13 +21187,13 @@
       "lastAttemptAt": "2026-12-04T20:35:39.443Z",
       "lastError": null,
       "trendTitle": "اوستون اورونوف",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
       "trendKeywords": [
         "اوستون",
         "اورونوف"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:35:39.443Z"
@@ -21186,24 +21201,26 @@
     "واکنش اینستاگرامی اورونوف به تشویق هواداران پرسپولیس": {
       "query": "واکنش اینستاگرامی اورونوف به تشویق هواداران پرسپولیس",
       "normalized": "واکنش اینستاگرامی اورونوف به تشویق هواداران پرسپولیس",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-04T20:14:58.756Z",
-      "lastAttemptAt": "2026-12-04T20:16:53.813Z",
+      "lastAttemptAt": "2026-12-04T21:35:57.788Z",
       "lastError": null,
       "trendTitle": "اوستون اورونوف",
-      "trendTraffic": 5000,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
       "trendKeywords": [
         "اوستون",
         "اورونوف"
       ],
-      "lastTrendSeenAt": "2026-12-04T20:14:58.756Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T20:16:53.813Z"
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-04T21:35:57.788Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T21:35:57.788Z"
     },
     "fc bayern sc paderborn live ulreich muss im tor ran bayern mit nur 13 profis im kader": {
       "query": "FC Bayern - SC Paderborn live: Ulreich muss im Tor ran – Bayern mit nur 13 Profis im Kader",
@@ -21367,24 +21384,26 @@
     "جان بولتون": {
       "query": "جان بولتون",
       "normalized": "جان بولتون",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 227,
+      "pagesFetched": 21,
+      "videosSeen": 316,
       "createdAt": "2026-12-04T20:14:58.756Z",
-      "lastAttemptAt": "2026-12-04T20:16:53.827Z",
+      "lastAttemptAt": "2026-12-04T21:35:57.790Z",
       "lastError": null,
       "trendTitle": "جان بولتون",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
       "trendKeywords": [
         "جان",
         "بولتون"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T20:16:53.827Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-04T21:35:57.790Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-04T21:35:57.790Z"
     },
     "جان بولتون به ۶ ماه زندان و پرداخت ۲ میلیون و ۲۵۰ هزار دلار جریمه محکوم شد": {
       "query": "جان بولتون به ۶ ماه زندان و پرداخت ۲ میلیون و ۲۵۰ هزار دلار جریمه محکوم شد",
@@ -21397,13 +21416,13 @@
       "lastAttemptAt": "2026-12-04T20:35:39.441Z",
       "lastError": null,
       "trendTitle": "جان بولتون",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
       "trendKeywords": [
         "جان",
         "بولتون"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:35:39.441Z"
@@ -21419,13 +21438,13 @@
       "lastAttemptAt": "2026-12-04T20:35:39.441Z",
       "lastError": null,
       "trendTitle": "جان بولتون",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
       "trendKeywords": [
         "جان",
         "بولتون"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:35:39.441Z"
@@ -21446,7 +21465,7 @@
       "trendKeywords": [
         "والورده"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:35:39.443Z"
@@ -21467,7 +21486,7 @@
       "trendKeywords": [
         "والورده"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:35:39.443Z"
@@ -21488,7 +21507,7 @@
       "trendKeywords": [
         "والورده"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:35:39.443Z"
@@ -21511,7 +21530,7 @@
         "اورونوف"
       ],
       "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:35:39.443Z"
     },
@@ -21555,7 +21574,7 @@
         "مهدی",
         "هاشمی"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:35:39.448Z"
@@ -21577,7 +21596,7 @@
         "مهدی",
         "هاشمی"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:35:39.448Z"
@@ -21599,7 +21618,7 @@
         "مهدی",
         "هاشمی"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:35:39.448Z"
@@ -21682,7 +21701,7 @@
       "lastAttemptAt": "2026-12-04T20:55:45.575Z",
       "lastError": null,
       "trendTitle": "al-nassr vs al-qadsiah fc standings",
-      "trendTraffic": 2000,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
       "trendKeywords": [
         "al",
@@ -21692,7 +21711,7 @@
         "fc",
         "standings"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:55:45.575Z"
@@ -21708,7 +21727,7 @@
       "lastAttemptAt": "2026-12-04T20:55:45.575Z",
       "lastError": null,
       "trendTitle": "al-nassr vs al-qadsiah fc standings",
-      "trendTraffic": 2000,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
       "trendKeywords": [
         "al",
@@ -21718,7 +21737,7 @@
         "fc",
         "standings"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:55:45.575Z"
@@ -21741,7 +21760,7 @@
         "قطبی"
       ],
       "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T20:55:45.584Z"
     },
@@ -21875,7 +21894,7 @@
         "standings"
       ],
       "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T21:15:47.530Z"
     },
@@ -21897,7 +21916,7 @@
         "قطبی"
       ],
       "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T21:15:47.530Z"
     },
@@ -21918,7 +21937,7 @@
         "فران",
         "تورس"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T21:15:47.533Z"
@@ -21940,7 +21959,7 @@
         "فران",
         "تورس"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T21:15:47.533Z"
@@ -21962,7 +21981,7 @@
         "فران",
         "تورس"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T21:15:47.533Z"
@@ -21984,7 +22003,7 @@
         "علی",
         "خضریان"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T21:15:47.537Z"
@@ -22006,7 +22025,7 @@
         "علی",
         "خضریان"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T21:15:47.537Z"
@@ -22030,7 +22049,7 @@
         "فلاحی",
         "پور"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T21:15:47.537Z"
@@ -22054,10 +22073,99 @@
         "فلاحی",
         "پور"
       ],
-      "lastTrendSeenAt": "2026-12-04T21:14:50.980Z",
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-04T21:15:47.537Z"
+    },
+    "cristiano ronaldo scores to push al nassr to win draw closer to 1 000 goal mark": {
+      "query": "Cristiano Ronaldo scores to push Al-Nassr to win, draw closer to 1,000 goal mark",
+      "normalized": "cristiano ronaldo scores to push al nassr to win draw closer to 1 000 goal mark",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T21:35:10.796Z",
+      "lastAttemptAt": "2026-12-04T21:35:57.790Z",
+      "lastError": null,
+      "trendTitle": "al-nassr vs al-qadsiah fc standings",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "trendKeywords": [
+        "al",
+        "nassr",
+        "vs",
+        "qadsiah",
+        "fc",
+        "standings"
+      ],
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T21:35:57.790Z"
+    },
+    "بایرن": {
+      "query": "بایرن",
+      "normalized": "بایرن",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 300,
+      "createdAt": "2026-12-04T21:35:10.796Z",
+      "lastAttemptAt": "2026-12-04T21:35:57.799Z",
+      "lastError": null,
+      "trendTitle": "بایرن",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 12:30:00 -0800",
+      "trendKeywords": [
+        "بایرن"
+      ],
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T21:35:57.799Z"
+    },
+    "قیمت ستاره بایرن مونیخ برای بارسلونا فاش شد": {
+      "query": "قیمت ستاره بایرن مونیخ برای بارسلونا فاش شد!",
+      "normalized": "قیمت ستاره بایرن مونیخ برای بارسلونا فاش شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T21:35:10.796Z",
+      "lastAttemptAt": "2026-12-04T21:35:57.799Z",
+      "lastError": null,
+      "trendTitle": "بایرن",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 12:30:00 -0800",
+      "trendKeywords": [
+        "بایرن"
+      ],
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T21:35:57.799Z"
+    },
+    "رقابت بارسلونا و رئال بر سر مدافع بایرن": {
+      "query": "رقابت بارسلونا و رئال بر سر مدافع بایرن",
+      "normalized": "رقابت بارسلونا و رئال بر سر مدافع بایرن",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-04T21:35:10.796Z",
+      "lastAttemptAt": "2026-12-04T21:35:57.799Z",
+      "lastError": null,
+      "trendTitle": "بایرن",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 4 Dec 2026 12:30:00 -0800",
+      "trendKeywords": [
+        "بایرن"
+      ],
+      "lastTrendSeenAt": "2026-12-04T21:35:10.796Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-04T21:35:57.799Z"
     }
   },
   "items": {
@@ -68640,34 +68748,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-30T03:35:21.558Z",
       "lastMetricsFetchedAt": "2026-11-30T03:34:52.982Z"
-    },
-    "2aU0a8y": {
-      "video_code": "2aU0a8y",
-      "title": "فيلم جنگی و اکشن( جاده هاینا) زیرنویس فارسی. جنگ آمریکا با طالبان در افغانستان",
-      "sender_name": "filmkadeh.",
-      "category_id": 1,
-      "duration": 6903,
-      "visit_count": 39430,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "افغانی افغانستان",
-          "trendTitle": "افغانی افغانستان",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 2 Nov 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "افغانی",
-            "افغانستان"
-          ],
-          "page": 26
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T05:06:09.148Z"
     },
     "5zRs8iH": {
       "video_code": "5zRs8iH",
@@ -156744,10 +156824,10 @@
       "sender_name": "News",
       "category_id": 11,
       "duration": 160,
-      "visit_count": 70470,
+      "visit_count": 70474,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T03:59:27.791Z",
+      "lastMetricsFetchedAt": "2026-12-04T21:35:37.309Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -156787,9 +156867,19 @@
             "دایی"
           ],
           "page": 1
+        },
+        {
+          "query": "بایرن",
+          "trendTitle": "بایرن",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 12:30:00 -0800",
+          "trendKeywords": [
+            "بایرن"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T03:59:49.734Z"
+      "lastTrendMatchedAt": "2026-12-04T21:35:57.791Z"
     },
     "OfGNmV3": {
       "video_code": "OfGNmV3",
@@ -156800,7 +156890,7 @@
       "visit_count": 30186,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-26T18:54:59.730Z",
+      "lastMetricsFetchedAt": "2026-12-04T21:35:37.309Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -156829,9 +156919,19 @@
             "مونیخ"
           ],
           "page": 4
+        },
+        {
+          "query": "بایرن",
+          "trendTitle": "بایرن",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 12:30:00 -0800",
+          "trendKeywords": [
+            "بایرن"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-26T18:55:57.802Z"
+      "lastTrendMatchedAt": "2026-12-04T21:35:57.791Z"
     },
     "jHEDZxZ": {
       "video_code": "jHEDZxZ",
@@ -181285,7 +181385,7 @@
       "visit_count": 15807,
       "create_date": "6 سال پیش",
       "styled_create_date": "6 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-26T18:55:00.717Z",
+      "lastMetricsFetchedAt": "2026-12-04T21:35:41.837Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -181316,9 +181416,19 @@
             "مونیخ"
           ],
           "page": 5
+        },
+        {
+          "query": "بایرن",
+          "trendTitle": "بایرن",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 12:30:00 -0800",
+          "trendKeywords": [
+            "بایرن"
+          ],
+          "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-11-26T18:55:57.803Z"
+      "lastTrendMatchedAt": "2026-12-04T21:35:57.792Z"
     },
     "swqTrIA": {
       "video_code": "swqTrIA",
@@ -181326,10 +181436,10 @@
       "sender_name": "کسرا جلیلی",
       "category_id": 11,
       "duration": 1051,
-      "visit_count": 14756,
+      "visit_count": 14759,
       "create_date": "6 سال پیش",
       "styled_create_date": "6 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-26T18:55:00.717Z",
+      "lastMetricsFetchedAt": "2026-12-04T21:35:41.837Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -181360,9 +181470,19 @@
             "مونیخ"
           ],
           "page": 5
+        },
+        {
+          "query": "بایرن",
+          "trendTitle": "بایرن",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 4 Dec 2026 12:30:00 -0800",
+          "trendKeywords": [
+            "بایرن"
+          ],
+          "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-11-26T18:55:57.803Z"
+      "lastTrendMatchedAt": "2026-12-04T21:35:57.792Z"
     },
     "clyKl1y": {
       "video_code": "clyKl1y",
@@ -211981,8 +212101,37 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-04T20:55:45.589Z"
+    },
+    "X9om0Xb": {
+      "video_code": "X9om0Xb",
+      "title": "فیلم سینمایی(مردان ایکس 2)X-Men United 2003+با دوبله فارسی",
+      "sender_name": "🎬 سینمافیلم تی‌وی | CinemaFilm TV",
+      "category_id": 3,
+      "duration": 7790,
+      "visit_count": 49440,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-04T21:35:46.150Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "manchester united",
+          "trendTitle": "manchester united",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 2 Dec 2026 13:10:00 -0800",
+          "trendKeywords": [
+            "manchester",
+            "united"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-04T21:35:57.799Z"
     }
   },
-  "totalPagesFetched": 25182,
-  "totalVideosSeen": 404838
+  "totalPagesFetched": 25232,
+  "totalVideosSeen": 405343
 }
