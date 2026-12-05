@@ -16,10 +16,16 @@ const {
   evaluatePublicationCadence
 } = require('./filo_publication_cadence.cjs');
 const { inspectFiloUrlImportCandidate, isVerticalMediaForUrlImport } = require('./filo_url_import.cjs');
+const { DEFAULT_LOOKBACK_HOURS, isPublishedWithinLookback } = require('./recent_publication.cjs');
 const ACCOUNT = 'https://ifilo.net';
 const CC0_LICENSE_URL = 'https://creativecommons.org/publicdomain/zero/1.0/';
-// Wikimedia Commons is intentionally disabled for Filo because its current candidates have poor editorial fit.
-const WIKIMEDIA_COMMONS_DISCOVERY_ENABLED = false;
+// Commons is included in read-only discovery. Automated Commons publication remains explicitly opt-in.
+const WIKIMEDIA_COMMONS_DISCOVERY_ENABLED = true;
+const WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED =
+  /^(1|true|yes)$/i.test(process.env.WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED || '');
+const DISCOVERY_ONLY = /^(1|true|yes)$/i.test(process.env.DISCOVERY_ONLY || '');
+const DISCOVERY_REPORT_PATH = path.join('out', 'filo-external-discovery.json');
+const LOOKBACK_HOURS = DEFAULT_LOOKBACK_HOURS;
 const STATE_PATH = path.join('state', 'filo-published.json');
 const VIDEO_DIR = path.join(process.cwd(), 'work', 'filo-publish');
 const INPUT_FILE = path.join(VIDEO_DIR, 'source-video.bin');
@@ -418,7 +424,7 @@ async function discoverCommercialCandidates(state) {
     api.searchParams.set('gsrlimit', '50');
     api.searchParams.set('gsrsearch', search.query);
     api.searchParams.set('prop', 'imageinfo');
-    api.searchParams.set('iiprop', 'url|mime|size|extmetadata|commonmetadata');
+    api.searchParams.set('iiprop', 'url|mime|size|timestamp|extmetadata|commonmetadata');
     const response = await fetch(api, {
       headers: { 'User-Agent': 'GoushibaazPublisher/1.1 (https://github.com/Mehran0960/Goushibaaz; CC0 and CC BY 4.0 verification)' },
       signal: AbortSignal.timeout(20000)
@@ -458,6 +464,8 @@ async function discoverCommercialCandidates(state) {
       const duration = parsedDurationSeconds(info);
       if (duration !== null && (duration < MIN_DURATION_SECONDS || duration > MAX_DURATION_SECONDS)) continue;
       const candidate = {
+        sourceType: 'wikimedia_commons',
+        publishedAt: info.timestamp || null,
         fileTitle, sourcePage, fileUrl: info.url, mime: info.mime, size: info.size,
         durationSeconds: duration, licenseName, licenseUrl, licenseType: licenseProfile.type,
         description, author,
@@ -596,10 +604,10 @@ async function discoverInternetArchiveCandidates(state) {
   const used = new Set((state.posts || [])
     .filter(item => ACTIVE_SOURCE_STATUSES.has(item.status) || item.status === 'ineligible_source')
     .map(item => item.sourcePage));
-  // Rotate a bounded set of archive queries; metadata is still checked per item before download.
-  const trendSearches = buildTrendSearches(undefined, { limit: 2 });
+  // Rotate a broad set of archive queries every discovery window; metadata is checked per item before use.
+  const trendSearches = buildTrendSearches(undefined, { limit: 4 });
   const localSearches = rotateSearchBatch(ARCHIVE_SEARCH_TERMS.filter(term => term.localPriority), 3);
-  const broadSearches = rotateSearchBatch(ARCHIVE_SEARCH_TERMS.filter(term => !term.localPriority), 3);
+  const broadSearches = rotateSearchBatch(ARCHIVE_SEARCH_TERMS.filter(term => !term.localPriority), 5);
   const searches = [
     ...localSearches.map(term => ({ key: term.key, term })),
     ...broadSearches.map(term => ({ key: term.key, term })),
@@ -620,12 +628,18 @@ async function discoverInternetArchiveCandidates(state) {
       const search = queue.shift();
       if (!search) continue;
       const api = new URL('https://archive.org/advancedsearch.php');
-      api.searchParams.set('q', buildInternetArchiveSearchQuery(search.term.term));
+      const nowIso = new Date().toISOString();
+      const sinceIso = new Date(Date.now() - LOOKBACK_HOURS * 60 * 60 * 1000).toISOString();
+      const recentIndexRange = 'publicdate:[' + sinceIso + ' TO ' + nowIso + ']';
+      api.searchParams.set('q', buildInternetArchiveSearchQuery(search.term.term) + ' AND ' + recentIndexRange);
       api.searchParams.set('fl[]', 'identifier');
       api.searchParams.append('fl[]', 'title');
       api.searchParams.append('fl[]', 'creator');
       api.searchParams.append('fl[]', 'licenseurl');
       api.searchParams.append('fl[]', 'description');
+      api.searchParams.append('fl[]', 'publicdate');
+      api.searchParams.append('fl[]', 'date');
+      api.searchParams.append('sort[]', 'publicdate desc');
       api.searchParams.set('rows', '50');
       api.searchParams.set('page', '1');
       api.searchParams.set('output', 'json');
@@ -640,8 +654,8 @@ async function discoverInternetArchiveCandidates(state) {
         }
         const payload = await response.json();
         const docs = payload.response && Array.isArray(payload.response.docs) ? payload.response.docs : [];
-        for (const doc of docs.slice(0, 20)) {
-          if (!doc.identifier) continue;
+        for (const doc of docs.slice(0, 30)) {
+          if (!doc.identifier || !isPublishedWithinLookback(doc.publicdate, Date.now(), LOOKBACK_HOURS)) continue;
           const previous = discovered.get(String(doc.identifier));
           const entry = { identifier: String(doc.identifier), search, indexed: doc };
           if (!previous || (search.term.localPriority && !previous.search.term.localPriority)) {
@@ -660,13 +674,14 @@ async function discoverInternetArchiveCandidates(state) {
 
   const metadataQueue = [...discovered.values()]
     .sort((a, b) => Number(Boolean(b.search.term.localPriority)) - Number(Boolean(a.search.term.localPriority)))
-    .slice(0, 120);
+    .slice(0, 180);
   const candidateQueue = [...metadataQueue];
   const found = [];
   let metadataErrors = 0;
   let licenseRejected = 0;
   let itemsWithoutSupportedVideo = 0;
   let durationRejected = 0;
+  let publicationDateRejected = 0;
   const fileTypeCounts = {};
 
   async function metadataWorker() {
@@ -682,6 +697,12 @@ async function discoverInternetArchiveCandidates(state) {
         if (!response.ok) { metadataErrors++; continue; }
         const body = await response.json();
         const meta = body.metadata || {};
+        // publicdate narrows the search index; the item-level date is the publication-age gate.
+        const publishedAt = meta.date || entry.indexed.date || null;
+        if (!isPublishedWithinLookback(publishedAt, Date.now(), LOOKBACK_HOURS)) {
+          publicationDateRejected++;
+          continue;
+        }
         const licenseProfile = internetArchiveLicense(meta.licenseurl || entry.indexed.licenseurl);
         if (!licenseProfile) { licenseRejected++; continue; }
         const files = Array.isArray(body.files) ? body.files : [];
@@ -710,6 +731,8 @@ async function discoverInternetArchiveCandidates(state) {
           const durationSeconds = parsedDurationSeconds({ commonmetadata: [{ name: 'duration', value: durationRaw }] });
           if (durationSeconds !== null && (durationSeconds < 3 || durationSeconds > MAX_DURATION_SECONDS)) { durationRejected++; continue; }
           const candidate = {
+            sourceType: 'internet_archive',
+            publishedAt,
             fileTitle: title,
             sourcePage,
             fileUrl,
@@ -760,10 +783,12 @@ async function discoverInternetArchiveCandidates(state) {
   );
   console.log('INTERNET_ARCHIVE_SOURCE_COVERAGE', JSON.stringify({
     search_queries: searches.length,
-    unique_items_discovered: discovered.size,
+    unique_recent_index_items_discovered: discovered.size,
     items_checked_for_file_metadata: metadataQueue.length,
     eligible_video_candidates: ranked.length,
     license_rejected: licenseRejected,
+    publication_date_rejected: publicationDateRejected,
+    lookback_hours: LOOKBACK_HOURS,
     items_without_supported_video: itemsWithoutSupportedVideo,
     duration_rejected: durationRejected,
     file_type_counts: fileTypeCounts,
@@ -1291,7 +1316,7 @@ async function main() {
   if (!Array.isArray(state.posts)) state.posts = [];
 
   const cadence = publicationCadenceDecision(state);
-  if (!cadence.allowed) {
+  if (!cadence.allowed && !DISCOVERY_ONLY) {
     state.lastOutcome = { status: cadence.status, checkedAt: new Date().toISOString(), ...cadence };
     fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2), 'utf8');
     console.log('FILO_PUBLISH_RESULT', JSON.stringify({
@@ -1310,10 +1335,23 @@ async function main() {
   const [commonsCandidates, archiveCandidates, pexelsCandidates] = await Promise.all([
     discoverCommercialCandidates(state),
     discoverInternetArchiveCandidates(state),
-    discoverPexelsCandidates({ state, used: usedSources, limit: 25 })
+    discoverPexelsCandidates({ state, used: usedSources, limit: 120 })
   ]);
+  const allDiscoveredCandidates = [...commonsCandidates, ...archiveCandidates, ...pexelsCandidates];
+  const withinSevenDays = allDiscoveredCandidates.filter(candidate =>
+    isPublishedWithinLookback(candidate.publishedAt, Date.now(), LOOKBACK_HOURS)
+  );
+  const unknownPublicationDateCount = allDiscoveredCandidates.filter(candidate =>
+    !candidate.publishedAt || !Number.isFinite(Date.parse(String(candidate.publishedAt)))
+  ).length;
+  const outsideLookbackCount = Math.max(0,
+    allDiscoveredCandidates.length - withinSevenDays.length - unknownPublicationDateCount);
+  const publishableCommonsCandidates = WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED ? commonsCandidates : [];
   const publishablePexelsCandidates = PEXELS_AUTOMATED_REPUBLISH_APPROVED ? pexelsCandidates : [];
-  const discoveredCandidates = [...commonsCandidates, ...archiveCandidates, ...publishablePexelsCandidates];
+  const publishableWithinSevenDays = [
+    ...publishableCommonsCandidates, ...archiveCandidates, ...publishablePexelsCandidates
+  ].filter(candidate => isPublishedWithinLookback(candidate.publishedAt, Date.now(), LOOKBACK_HOURS));
+  const discoveredCandidates = DISCOVERY_ONLY ? withinSevenDays : publishableWithinSevenDays;
   // Normalize every Filo-bound candidate at one boundary so native-source,
   // licensed-source, Pexels and project-original videos share one caption policy.
   for (const item of discoveredCandidates) {
@@ -1366,17 +1404,65 @@ async function main() {
       reasons: item.editorialReasons
     }))
   }));
-  console.log('FILO_DISCOVERY_SOURCE_COVERAGE', JSON.stringify({
+  const sourceCoverage = {
     wikimedia_commons_enabled: WIKIMEDIA_COMMONS_DISCOVERY_ENABLED,
     wikimedia_commons_queries: WIKIMEDIA_COMMONS_DISCOVERY_ENABLED ? COMMONS_SEARCHES.length : 0,
-    internet_archive_queries: ARCHIVE_SEARCH_TERMS.length,
+    wikimedia_commons_automated_republication_approved: WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED,
+    internet_archive_queries_per_cycle: 3 + 5 + 4,
     eligible_commons: commonsCandidates.length,
     eligible_internet_archive: archiveCandidates.length,
     pexels_discovery_candidates: pexelsCandidates.length,
     pexels_automated_republication_approved: PEXELS_AUTOMATED_REPUBLISH_APPROVED,
     eligible_pexels_for_publication: publishablePexelsCandidates.length,
-    unique_eligible_sources: candidates.length
-  }));
+    candidates_discovered_across_sources: allDiscoveredCandidates.length,
+    candidates_within_seven_days: withinSevenDays.length,
+    candidates_outside_seven_days: outsideLookbackCount,
+    candidates_with_unknown_publication_date: unknownPublicationDateCount,
+    candidates_available_for_this_publication_cycle: publishableWithinSevenDays.length,
+    unique_eligible_sources: candidates.length,
+    lookback_hours: LOOKBACK_HOURS
+  };
+  console.log('FILO_DISCOVERY_SOURCE_COVERAGE', JSON.stringify(sourceCoverage));
+
+  if (DISCOVERY_ONLY) {
+    const checkedAt = new Date().toISOString();
+    const discoveryCandidates = candidates.slice(0, 300).map(item => ({
+      sourceType: item.sourceType || 'licensed_external',
+      sourcePage: item.sourcePage,
+      title: item.title,
+      publishedAt: item.publishedAt || null,
+      licenseName: item.licenseName || null,
+      author: item.author || null,
+      discoveryQuery: item.discoveryQuery || null,
+      editorialScore: item.editorialScore || null
+    }));
+    state.externalDiscovery = {
+      checkedAt,
+      lookbackHours: LOOKBACK_HOURS,
+      sourceCoverage,
+      publicationAttempted: false
+    };
+    state.externalDiscoveryCandidates = discoveryCandidates;
+    fs.mkdirSync(path.dirname(DISCOVERY_REPORT_PATH), { recursive: true });
+    fs.writeFileSync(DISCOVERY_REPORT_PATH, JSON.stringify({
+      generatedAt: checkedAt,
+      lookbackHours: LOOKBACK_HOURS,
+      publicationAttempted: false,
+      cadence: { allowed: cadence.allowed, status: cadence.status || 'allowed', nextAllowedAt: cadence.nextAllowedAt || null },
+      sourceCoverage,
+      candidates: discoveryCandidates
+    }, null, 2) + '\\n', 'utf8');
+    fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\\n', 'utf8');
+    console.log('FILO_DISCOVERY_ONLY_RESULT', JSON.stringify({
+      status: 'discovery_only_completed',
+      publicationAttempted: false,
+      candidatesWithinSevenDays: withinSevenDays.length,
+      candidatesWithUnknownDate: unknownPublicationDateCount,
+      report: DISCOVERY_REPORT_PATH
+    }));
+    return;
+  }
+
   let candidate = null;
   let rights = null;
   let sourceDurationSeconds = null;
