@@ -65,19 +65,18 @@ const FALLBACK_VIDEO_TAG_FEEDS = [
   { key: 'q-حمل-ونقل', label: 'حمل و نقل' }
 ];
 const MAX_DISCOVERED_CATEGORY_IDS = 64;
-// Keep the native discovery window shallow: page one plus pages two and three.
-// Each cycle refreshes the first page for every category and rotates the two
-// depth pages across categories; older archives are not a useful freshness source.
-const MAX_PAGES_PER_CATEGORY = 3;
-const MAX_TOTAL_CATEGORY_PAGE_REQUESTS = 120;
+// Search deeply through each category until a verified page boundary is older than seven days,
+// the feed is exhausted, or the long safety cap is reached.
+const MAX_PAGES_PER_CATEGORY = 250;
+const MAX_TOTAL_CATEGORY_PAGE_REQUESTS = 180;
 const CATEGORY_PAGE_CONCURRENCY = 4;
 const CATEGORY_SCAN_BUDGET_MS = 4 * 60 * 1000;
-// Retained only for age diagnostics; it is no longer an admission or pagination cutoff.
+// Seven-day content age is a hard admission limit for automatic publication.
 const CATEGORY_LOOKBACK_HOURS = 7 * 24;
-// Suppress only duplicate starts inside the independent-sample interval; preserve the intended ~5-minute discovery cadence.
+// Suppress overlapping starts while keeping the five-minute discovery cadence.
 const MIN_CYCLE_INTERVAL_MS = 4 * 60 * 1000;
-// 64 first-page requests + 27 categories x 2 rotating depth pages = 118/120; keep two requests in reserve.
-const DEPTH_CATEGORIES_PER_CYCLE = 27;
+// 64 first pages + 57 categories x 2 rotating depth pages = 178/180; keep two requests in reserve.
+const DEPTH_CATEGORIES_PER_CYCLE = 57;
 const DEPTH_PAGES_PER_CATEGORY_PER_CYCLE = 2;
 const TOPIC_DUPLICATE_WINDOW_MS = 48 * 60 * 60 * 1000;
 const CANDIDATE_REJECTION_TTL_MS = 6 * 60 * 60 * 1000;
@@ -152,6 +151,15 @@ function ageHours(item, now = Date.now()) {
   return evidence && Number.isFinite(evidence.centerHours)
     ? evidence.centerHours
     : Number.POSITIVE_INFINITY;
+}
+
+function isWithinFiloLookback(item, now = Date.now(), lookbackHours = CATEGORY_LOOKBACK_HOURS) {
+  const evidence = reliableFeedAgeBounds(item, now);
+  return Boolean(evidence &&
+    Number.isFinite(evidence.lowerHours) &&
+    Number.isFinite(evidence.upperHours) &&
+    evidence.lowerHours >= 0 &&
+    evidence.upperHours <= Number(lookbackHours));
 }
 
 
@@ -1422,11 +1430,9 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     entry.momentumScore = candidateMomentumScore(entry);
     return entry;
   }).filter(entry => {
-    // Search newest-to-oldest without a fixed 72-hour exclusion. Old items are still
-    // eligible for observation, but publication requires fresh independent metric
-    // samples and positive measured velocity; future-dated records remain excluded.
-    if (entry.ageEvidence) return Number.isFinite(entry.ageEvidence.upperHours);
-    return !hasFutureFeedDate(entry.item, nowMs);
+    // Automatic publication is restricted to reliably dated content whose conservative
+    // age bound is fully inside the last seven days. Unknown and older dates are discovery-only.
+    return isWithinFiloLookback(entry.item, nowMs);
   });
 
   const topicDemand = summarizeTopicDemand(prepared);
@@ -3700,12 +3706,13 @@ async function main() {
     discovery: {
       categories: [],
       categoryLabels: {},
-      paginationMode: 'rotating_newest_to_oldest_deep_scan',
-      lookbackHours: null,
+      paginationMode: 'rotating_deep_scan_until_seven_day_boundary_or_feed_exhaustion',
+      lookbackHours: CATEGORY_LOOKBACK_HOURS,
       ageDiagnosticWindowHours: CATEGORY_LOOKBACK_HOURS,
       ageAdmissionPolicy: {
-        reliableDates: 'no_fixed_age_cutoff; reject future timestamps only',
-        unknownDates: 'allow_momentum_sampling_only; publication_requires_three_independent_samples_and_positive_velocity',
+        reliableDates: 'require_conservative_upper_age_bound_within_168_hours',
+        unknownDates: 'discovery_diagnostics_only; excluded_from_automatic_publication',
+        olderDates: 'excluded_from_automatic_publication',
         futureDates: 'exclude_beyond_five_minute_clock_tolerance'
       },
       depthCategoriesPerCycle: DEPTH_CATEGORIES_PER_CYCLE,
@@ -3878,7 +3885,7 @@ async function main() {
       tracker.coverageComplete=items.length===0;
     }
 
-    // Scan up to four consecutive deep pages for each selected category per cycle.
+    // Scan two deep pages for every category in the rotating window each cycle.
     const depthSelection=rotatingDepthSelection(
       categoryCatalog.feeds.map(feed=>feed.key),state.categoryDepthCursor||0,DEPTH_CATEGORIES_PER_CYCLE
     );
@@ -3954,8 +3961,20 @@ async function main() {
           lastPageNo:result.pageNo,lastAgeBounds:analysis.lastAgeBounds,chronologyVerified
         };
 
-        // Do not stop merely because a page is older than 72 hours. Continue
-        // toward older pages until the feed is exhausted or an explicit page cap is hit.
+        if(shouldStopCategoryPagination({
+          pageCount:result.pageNo,
+          pageAnalysis:analysis,
+          chronologyVerified,
+          lookbackHours:CATEGORY_LOOKBACK_HOURS
+        })){
+          state.categoryDepthPages[pageKey]=2;
+          delete state.categoryDepthEvidence[pageKey];
+          tracker.stopReason='seven_day_lookback_reached';
+          tracker.coverageComplete=true;
+          nextDepthPageByCategory.delete(pageKey);
+          continue;
+        }
+
         if(result.pageNo>=MAX_PAGES_PER_CATEGORY){
           state.categoryDepthPages[pageKey]=2;
           delete state.categoryDepthEvidence[pageKey];
@@ -3994,13 +4013,13 @@ async function main() {
       firstPageCoverageComplete:categoryTrackers.every(x=>x.pagesFetched>=1||x.stopReason==='empty_first_page'),
       depthPageRequests:depthResults.length,
       depthPagesSucceeded:depthResults.filter(x=>!x.error).length,
-      categoriesPastLookback:0,
+      categoriesPastLookback:categoryTrackers.filter(x=>x.stopReason==='seven_day_lookback_reached').length,
       categoriesExhausted:categoryTrackers.filter(x=>x.stopReason==='empty_depth_page'||x.stopReason==='empty_first_page').length,
       categoriesAtPageCap:categoryTrackers.filter(x=>x.stopReason==='max_pages_per_category_cycle').length,
       categoriesWithPageErrors:categoryTrackers.filter(x=>x.stopReason==='first_page_error'||x.stopReason==='depth_page_error').length,
-      lookbackHours:null,
+      lookbackHours:CATEGORY_LOOKBACK_HOURS,
       ageDiagnosticWindowHours:CATEGORY_LOOKBACK_HOURS,
-      completeLookbackCoverage:false,
+      completeLookbackCoverage:categoryTrackers.every(x=>x.coverageComplete===true),
       complete72HourCoverage:null,
       complete24HourCoverage:null
     };
@@ -4058,9 +4077,21 @@ async function main() {
     );
     const feedCandidates = discoveredItems.filter(item => feedCandidateEligible(item, state));
     report.discovery.eligibleFeedItems = feedCandidates.length;
+    const withinSevenDays = feedCandidates.filter(item => isWithinFiloLookback(item, cycleAt));
+    const unknownPublicationDate = feedCandidates.filter(item =>
+      !reliableFeedAgeBounds(item, cycleAt) && !hasFutureFeedDate(item, cycleAt)
+    ).length;
+    report.discovery.sevenDayWindow = {
+      lookbackHours: CATEGORY_LOOKBACK_HOURS,
+      candidatesBeforeDateGate: feedCandidates.length,
+      candidatesWithinWindow: withinSevenDays.length,
+      candidatesOutsideWindow: Math.max(0, feedCandidates.length - withinSevenDays.length - unknownPublicationDate),
+      candidatesWithUnknownDate: unknownPublicationDate,
+      unknownAndOutsideWindowExcludedFromPublication: true
+    };
 
     const ranked = rankCandidatesByMomentum(
-      feedCandidates, state, cycleAt, platformTopicWeights, currentMomentumRates
+      withinSevenDays, state, cycleAt, platformTopicWeights, currentMomentumRates
     );
     const accelerationQualified = ranked.filter(entry =>
       entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed
@@ -4588,6 +4619,7 @@ module.exports = {
   login,
   shouldStartPublishingCycle,
   ageHours,
+  isWithinFiloLookback,
   feedCandidateEligible,
   isMetadataValidationRejectionReason,
   hasRetryableMetadataRejection,
