@@ -1,0 +1,51 @@
+name: Share new Filo videos to owned channels (link only)
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: goushibaaz-filo-link-distribution
+  cancel-in-progress: false
+
+jobs:
+  share-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Validate link-only distributor
+        run: |
+          node --check scripts/share_filo_links.cjs
+          node --check scripts/test_share_filo_links.cjs
+          node scripts/test_share_filo_links.cjs
+      - name: Share at most one new public Filo link per owned channel
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BALE_BOT_TOKEN: ${{ secrets.BALE_BOT_TOKEN }}
+          BALE_CHANNEL_ID: ${{ secrets.BALE_CHANNEL_ID }}
+        run: node scripts/share_filo_links.cjs
+      - name: Persist per-channel delivery state
+        if: always()
+        run: |
+          if git diff --quiet -- state/filo-social-link-share.json; then
+            echo "No new channel delivery to record."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/filo-social-link-share.json
+          git commit -m "Record Filo link distribution state [skip ci]"
+          git push
