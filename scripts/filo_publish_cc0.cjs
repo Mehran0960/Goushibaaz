@@ -1776,7 +1776,7 @@ async function main() {
       throw new Error('filo_title_dom_maxlength_mismatch');
     }
     await titleField.fill(PERSIAN_TITLE);
-    const enteredTitle = await titleField.inputValue().catch(() => '');
+    const enteredTitle = await titleField.evaluate(element => String(element.value ?? element.innerText ?? element.textContent ?? '')).catch(() => '');
     if (enteredTitle !== PERSIAN_TITLE || enteredTitle.length > 80) {
       throw new Error('filo_title_field_value_validation_failed');
     }
