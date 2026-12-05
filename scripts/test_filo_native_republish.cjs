@@ -237,7 +237,7 @@ assert.ok(globalMomentumState.candidateMomentum.Global01.lastSourceObservationAt
 const windowMomentumState = { candidateMomentum: {} };
 const windowRank = rankCandidatesByMomentum([
   { video_code:'Window70', title:'ویدئوی دارای تاریخ معتبر', create_date:'۷۰ ساعت پیش', visit_count:100, plays:10 },
-  { video_code:'Window73', title:'ویدئوی خارج از پنجره', create_date:'۷۳ ساعت پیش', visit_count:100, plays:10 },
+  { video_code:'Window169', title:'ویدئوی خارج از پنجرهٔ هفت‌روزه', create_date:'۱۶۹ ساعت پیش', visit_count:100, plays:10 },
   { video_code:'UnknownAge', title:'ویدئوی بدون تاریخ قابل‌اعتماد', visit_count:100, plays:10 },
   { video_code:'FutureAge', title:'ویدئوی دارای تاریخ آینده', timestamp:Math.floor((ageWindowNow + 60*60*1000)/1000), visit_count:100, plays:10 }
 ], windowMomentumState, ageWindowNow);
