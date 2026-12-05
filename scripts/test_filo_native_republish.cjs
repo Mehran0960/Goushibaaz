@@ -891,6 +891,11 @@ assert.equal(
   'repeated comma/semicolon metadata must reduce to the first complete factual subject phrase'
 );
 assert.equal(
+  createDistinctRepostTitle('دوتار نوازی آهنگ داریوش، به من نگو دوست دارم'),
+  'دوتار نوازی آهنگ داریوش، به من نگو دوست دارم',
+  'a comma that separates the song/artist context from a complete phrase must not be stripped as duplicate metadata'
+);
+assert.equal(
   createDistinctRepostTitle('آهنگ های جدید زیبا', 'آهنگ های جدید و بسیار زیبا و قشنگ و دوست داشتنی'),
   '',
   'a string of generic music adjectives must not be presented as a specific song title'
