@@ -1171,29 +1171,22 @@ function candidateAccelerationEvidence(entry) {
     velocityPerMinute: null, accelerationPerMinute: null, accelerationAvailable: false
   };
 }
-const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = 7 * 24;
-const MIN_PERMISSION_HINT_FALLBACK_SAMPLES = 1;
+const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = 72;
+const MAX_PERMISSION_HINT_FALLBACK_CANDIDATES = 12;
 
-// When Filo's public counters stop updating, do not require a multi-sample
-// velocity history before checking an explicitly permission-hinted source.
-// This is discovery fallback only: require a reliable recent age, an explicit
-// can_republish=true feed hint, and at least one current numeric play/view
-// counter. The authoritative detailGate() and immediate pre-submit recheck
-// still decide whether the creator actually permits reposting and whether all
-// status, audio, monetization, policy and account gates pass.
+// Public feed permission flags and counters can be stale. If the measured-
+// velocity path finds nothing, probe only a small, recent set with a current
+// numeric play/view counter. A positive feed permission hint is prioritized,
+// but neither true nor false is treated as authorization. This path only
+// fetches authoritative detail: detailGate() and the immediate pre-submit
+// permission recheck remain mandatory for every publication.
 function isPermissionHintFallbackCandidate(entry) {
-  if (!entry || !entry.item || !isFlag(entry.item.can_republish)) return false;
+  if (!entry || !entry.item) return false;
   const age = Number(entry.ageHours);
   if (!Number.isFinite(age) || age < 0 || age > MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS) return false;
-  const hasCurrentMetric = [entry.playMetric, entry.viewMetric].some(metric =>
+  return [entry.playMetric, entry.viewMetric].some(metric =>
     metric && metric.available === true && Number.isFinite(Number(metric.value))
   );
-  if (!hasCurrentMetric) return false;
-  const evidence = entry.accelerationEvidence && typeof entry.accelerationEvidence === 'object'
-    ? entry.accelerationEvidence : {};
-  const momentum = entry.momentum && typeof entry.momentum === 'object' ? entry.momentum : {};
-  const samples = Math.trunc(num(evidence.sampleCount ?? momentum.sampleCount, 0));
-  return samples >= MIN_PERMISSION_HINT_FALLBACK_SAMPLES;
 }
 
 function candidateRecencyMomentumEvidence(entry) {
@@ -4070,13 +4063,13 @@ async function main() {
     const accelerationQualified = ranked.filter(entry =>
       entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed
     );
-    // Prefer measured growth. Only when public counters provide no qualified
-    // candidate, inspect a tightly bounded set with an explicit feed permission
-    // hint; no candidate is published until the detail endpoint and final
-    // submission guards independently confirm all rights and quality gates.
-    const permissionHintFallback = accelerationQualified.length ? [] : ranked.filter(
-      isPermissionHintFallbackCandidate
-    );
+    // Prefer measured growth. If counters stall, make a small detail-only probe
+    // across recent sources regardless of the feed permission bit; positive hints
+    // are tried first, but the detail endpoint is the only authorization source.
+    const permissionHintFallback = accelerationQualified.length ? [] : ranked
+      .filter(isPermissionHintFallbackCandidate)
+      .sort((a, b) => Number(isFlag(b.item.can_republish)) - Number(isFlag(a.item.can_republish)))
+      .slice(0, MAX_PERMISSION_HINT_FALLBACK_CANDIDATES);
     const candidatesForDetailCheck = accelerationQualified.length
       ? accelerationQualified : permissionHintFallback;
     report.discovery.rankedCandidates = ranked.length;
@@ -4084,7 +4077,10 @@ async function main() {
     report.discovery.accelerationFilter = {
       mode: 'age_adaptive_velocity_and_acceleration',
       minimumIndependentSamples: MIN_ACCELERATION_SAMPLES,
-      permissionHintFallbackMinimumSamples: MIN_PERMISSION_HINT_FALLBACK_SAMPLES,
+      permissionHintFallbackMaximumAgeHours: MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS,
+      permissionHintFallbackMaximumCandidates: MAX_PERMISSION_HINT_FALLBACK_CANDIDATES,
+      permissionHintFallbackRequiresCurrentNumericCounter: true,
+      positiveFeedPermissionHintRequired: false,
       minimumVelocityPerMinuteByAge: { fresh_24h: 0.05, age_24_to_72h: 0.05, older_than_72h_or_unknown: 0.12 },
       positiveAccelerationRequiredBeyond24Hours: true,
       candidatesEvaluated: ranked.length,
@@ -4139,9 +4135,8 @@ async function main() {
       code: String(entry.item.video_code),
       title: String(entry.item.title || '').slice(0, 160),
       feedCanRepublishHint: isFlag(entry.item.can_republish),
-      independentSamples: Math.trunc(num(
-        entry.accelerationEvidence && entry.accelerationEvidence.sampleCount, 0
-      )),
+      currentPlayCounterAvailable: entry.playMetric.available === true,
+      currentViewCounterAvailable: entry.viewMetric.available === true,
       ageHours: entry.ageHours,
       feedTag: entry.item.feed_tag_label || entry.item.feed_tag || null
     }));
@@ -4240,7 +4235,7 @@ async function main() {
       report.status = 'no_candidate_passed_measured_velocity_gate';
       report.result = {
         status: report.status,
-        reason: `No candidate passed measured velocity, and no source had an explicit can_republish=true feed hint, a current numeric play/view counter, and at least ${MIN_PERMISSION_HINT_FALLBACK_SAMPLES} observation within ${MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS} hours. Cumulative counts are not used as a substitute for measured velocity; any fallback candidate still requires authoritative detail and pre-submit permission checks.`,
+        reason: `No candidate passed measured velocity, and no source had a reliable age within ${MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS} hours plus a current numeric play/view counter for the bounded detail-only probe. Feed permission flags are prioritization hints only; authoritative detail and pre-submit permission checks remain mandatory.`,
         retryOnNextScheduledRun: true,
         discoveryContinues: true
       };
