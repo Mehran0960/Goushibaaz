@@ -57,6 +57,7 @@ const {
   candidateAccelerationEvidence,
   candidateRecencyMomentumEvidence,
   isPermissionHintFallbackCandidate,
+  buildCandidateDetailCheckQueue,
   isInsufficientAccelerationSampleReason,
   classifyAudienceFit,
   durationPreferenceScore,
@@ -91,6 +92,36 @@ const {
   isCandidateLevelFiloRejection,
   buildFiloRejectionAuditRecord
 } = require('./filo_native_republish.cjs');
+
+const measuredCandidate = {
+  item: { video_code: 'Measured01', can_republish: false },
+  ageHours: 12,
+  playMetric: { available: true, value: 10 },
+  viewMetric: { available: true, value: 100 }
+};
+const hintedCandidateA = {
+  item: { video_code: 'Hinted01', can_republish: true },
+  ageHours: 18,
+  playMetric: { available: true, value: 5 },
+  viewMetric: { available: false, value: 0 }
+};
+const hintedCandidateB = {
+  item: { video_code: 'Hinted02', can_republish: true },
+  ageHours: 30,
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: true, value: 80 }
+};
+const detailQueueResult = buildCandidateDetailCheckQueue(
+  [measuredCandidate, hintedCandidateA, hintedCandidateB],
+  [measuredCandidate]
+);
+assert.deepEqual(
+  detailQueueResult.candidatesForDetailCheck.map(entry => entry.item.video_code),
+  ['Measured01', 'Hinted01', 'Hinted02'],
+  'if a measured candidate is denied, the detail-check queue must continue to other recent permission-hint candidates'
+);
+assert.equal(detailQueueResult.permissionHintFallback.length, 2,
+  'permission-hint fallback candidates remain available even when measured candidates exist');
 
 const rejectionAudit = buildFiloRejectionAuditRecord({
   sourceCode:'AbC1234',
