@@ -76,7 +76,8 @@ const CATEGORY_SCAN_BUDGET_MS = 4 * 60 * 1000;
 const CATEGORY_LOOKBACK_HOURS = 7 * 24;
 // Suppress only duplicate starts inside the independent-sample interval; preserve the intended ~5-minute discovery cadence.
 const MIN_CYCLE_INTERVAL_MS = 4 * 60 * 1000;
-// 64 first-page requests + 27 categories x 2 rotating depth pages = 118/120; keep two requests in reserve.\nconst DEPTH_CATEGORIES_PER_CYCLE = 27;
+// 64 first-page requests + 27 categories x 2 rotating depth pages = 118/120; keep two requests in reserve.
+const DEPTH_CATEGORIES_PER_CYCLE = 27;
 const DEPTH_PAGES_PER_CATEGORY_PER_CYCLE = 2;
 const TOPIC_DUPLICATE_WINDOW_MS = 48 * 60 * 60 * 1000;
 const CANDIDATE_REJECTION_TTL_MS = 6 * 60 * 60 * 1000;
