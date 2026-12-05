@@ -1780,7 +1780,7 @@ function descriptionBasedTitleCandidate(sourceDescription, sourceTitle = '') {
 
 function primaryEditorialTitleSegment(value) {
   const original = String(value || '').trim();
-  const parts = original.split(/\s*[|/,،؛;]\s*/u).map(part => part.trim()).filter(Boolean);
+  const parts = original.split(/\s*(?:\||\/|,|،|؛|;)\s*/u).map(part => part.trim()).filter(Boolean);
   if (parts.length <= 1) return original;
   // Source channels often append duplicated names/categories after commas,
   // slashes or semicolons. Select the first complete, subject-bearing clause.
