@@ -14,17 +14,25 @@ assert.equal(sanitized.videos[0].videoUrl, "https://ifilo.net/v/Vid_123");
 assert.equal(sanitized.videos[0].embedUrl, "https://ifilo.net/embed/Vid_123");
 
 const originalFetch = globalThis.fetch;
-globalThis.fetch = async () => new Response(JSON.stringify({
-  schemaVersion: 1,
-  videos: [
-    { videoCode: "Abc_123", title: "عنوان تستی", submittedAt: "2026-12-05T12:00:00Z" }
-  ]
-}), { status: 200, headers: { "content-type": "application/json" } });
+const fetchCalls = [];
+globalThis.fetch = async (input) => {
+  fetchCalls.push(String(input));
+  if (fetchCalls.length === 1) return new Response("CDN temporarily unavailable", { status: 503 });
+  return new Response(JSON.stringify({
+    schemaVersion: 1,
+    videos: [
+      { videoCode: "Abc_123", title: "عنوان تستی", submittedAt: "2026-12-05T12:00:00Z" }
+    ]
+  }), { status: 200, headers: { "content-type": "application/json" } });
+};
 
 try {
   const request = new Request("https://hub.example/");
   const response = await worker.fetch(request, {}, { waitUntil() {} });
   assert.equal(response.status, 200);
+  assert.equal(fetchCalls.length, 2);
+  assert.match(fetchCalls[0], /cdn\\.jsdelivr\\.net/);
+  assert.match(fetchCalls[1], /raw\\.githubusercontent\\.com/);
   assert.match(response.headers.get("content-type"), /text\/html/);
   assert.match(response.headers.get("content-security-policy"), /frame-src https:\/\/ifilo\.net/);
   assert.match(response.headers.get("permissions-policy"), /autoplay=\(\)/);
