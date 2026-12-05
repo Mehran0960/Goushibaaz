@@ -312,9 +312,9 @@ function calculateGrowth(video) {
   if (!hours) return null;
   const delta = currentCounter.value - previousCounter.value;
   return {
-    deltaVisits: delta,
+    deltaCount: delta,
     elapsedHours: Number(hours.toFixed(2)),
-    visitsPerHour: Number((delta / hours).toFixed(2)),
+    countPerHour: Number((delta / hours).toFixed(2)),
     counterSource: currentCounter.source,
     counterDecreased: delta < 0
   };
@@ -389,7 +389,7 @@ function buildMarkdownReport(state, run) {
   }));
   const ranked = measured
     .filter(item => item.growth && !item.growth.counterDecreased)
-    .sort((a, b) => b.growth.visitsPerHour - a.growth.visitsPerHour)
+    .sort((a, b) => b.growth.countPerHour - a.growth.countPerHour)
     .slice(0, 15);
 
   const lines = [
@@ -398,8 +398,13 @@ function buildMarkdownReport(state, run) {
     '- زمان اجرا (UTC): ' + run.checkedAt,
     '- شناسه‌های عمومیِ پایش‌شده: ' + tracked.length,
     '- درخواست‌های صفحه در این اجرا: ' + run.attempted,
-    '- پاسخ‌های موفق دارای شمارندهٔ قابل‌خواندن: ' + run.parsed,
-    '- خطا/شمارندهٔ ناموجود: ' + run.errors,
+    '- پاسخ دارای شمارندهٔ نمایشی صفحه: ' + run.parsedDisplayed,
+    '- پاسخ دارای WatchAction در JSON-LD (fallback): ' + run.parsedStructuredOnly,
+    '- خطا/نبود هر دو شمارنده: ' + run.errors,
+    '- صفحات دارای JSON-LD: ' + run.diagnosticSummary.pagesWithJsonLd,
+    '- صفحات دارای VideoObject: ' + run.diagnosticSummary.pagesWithVideoObject,
+    '- صفحات دارای شمارندهٔ نمایشی visit: ' + run.diagnosticSummary.pagesWithDisplayedVisitCounter,
+    '- صفحات دارای WatchAction قابل‌خواندن: ' + run.diagnosticSummary.pagesWithStructuredWatchCount,
     '- اختلاف شمارندهٔ نمایشی و دادهٔ ساختاریافته: ' + run.counterMismatches,
     '',
     'این گزارش فقط شمارندهٔ عمومی صفحه را ثبت می‌کند؛ بازدید یکتا، زمان تماشا، نگهداشت مخاطب یا دنبال‌کنندهٔ جدید را اندازه نمی‌گیرد.',
@@ -420,8 +425,8 @@ function buildMarkdownReport(state, run) {
       lines.push('| [' + (item.video.title || item.video.videoCode).replace(/\|/g, ' ') +
         '](' + item.video.publicUrl + ') | ' + currentCounter.value +
         ' | ' + sourceLabel +
-        ' | ' + (item.growth.deltaVisits > 0 ? '+' : '') + item.growth.deltaVisits +
-        ' | ' + item.growth.visitsPerHour + ' |');
+        ' | ' + (item.growth.deltaCount > 0 ? '+' : '') + item.growth.deltaCount +
+        ' | ' + item.growth.countPerHour + ' |');
     }
   }
   lines.push('', '## وضعیت و محدودیت‌ها', '');
@@ -528,6 +533,12 @@ async function runMetrics(options = {}) {
     }
   }
 
+  const diagnosticSummary = {
+    pagesWithJsonLd: results.filter(result => result.metric && result.metric.diagnostics && result.metric.diagnostics.hasJsonLd).length,
+    pagesWithVideoObject: results.filter(result => result.metric && result.metric.diagnostics && result.metric.diagnostics.hasVideoObject).length,
+    pagesWithDisplayedVisitCounter: results.filter(result => result.metric && result.metric.diagnostics && result.metric.diagnostics.hasDisplayedVisitCounter).length,
+    pagesWithStructuredWatchCount: results.filter(result => result.metric && result.metric.diagnostics && result.metric.diagnostics.hasStructuredWatchCount).length
+  };
   const run = {
     checkedAt: nowIso,
     attempted: due.length,
@@ -536,6 +547,7 @@ async function runMetrics(options = {}) {
     parsedStructuredOnly,
     errors,
     counterMismatches,
+    diagnosticSummary,
     newTracked: newPosts.length,
     nativePublicVerifiedCount: verifiedPosts.length,
     trackedCount: tracked.length
