@@ -86,10 +86,17 @@ function cleanDescription(value, title) {
     description = description.slice(title.length).replace(/^[\s:：،,؛\-–—]+/, '').trim();
   }
   description = description
-    .replace(/(?:👍\s*)?(?:خوشت اومد|لایک کن|گوشی.?باز رو در فیلو دنبال کن).*$/i, '')
+    .replace(/(?:👍\s*)?(?:خوشت اومد|لایک کن|گوشی.?باز رو در فیلو دنبال کن|این وید(?:ئو|یو) رو دوست داشتین|این وید(?:ئو|یو) رو پسندیدین).*$/i, '')
     .replace(/\s+/g, ' ')
     .trim();
 
+  const normalizedTitle = title.toLocaleLowerCase('fa-IR').replace(/[\s\p{P}\p{S}]+/gu, '');
+  const normalizedDescription = description.toLocaleLowerCase('fa-IR').replace(/[\s\p{P}\p{S}]+/gu, '');
+  const genericBoilerplate = /^(?:این\s+)?وید(?:ئو|یو)\s+درباره/iu.test(description);
+  const repetitiveHype = /(?:بسیار\s+){2,}|(?:خیلی\s+){2,}|(?:جذاب\s+){2,}/iu.test(description);
+  const titleEcho = normalizedDescription === normalizedTitle || normalizedDescription.length < 8;
+
+  if (genericBoilerplate || repetitiveHype || titleEcho) return title;
   return (description || title).slice(0, 500);
 }
 
