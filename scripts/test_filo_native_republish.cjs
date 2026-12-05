@@ -343,7 +343,7 @@ assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   accelerationEvidence: { passed: false, sampleCount: 0 },
   momentum: { sampleCount: 0 }
-}), false, 'the recovery fallback must still require at least one current observation');
+}), true, 'a current numeric feed counter is sufficient for detail-only probing without a velocity history');
 const unknownFastMomentum = candidateRecencyMomentumEvidence({
   ageHours:Number.POSITIVE_INFINITY,
   accelerationEvidence: { passed:true, velocityPerMinute:0.15, accelerationPerMinute:0.01, sampleCount:5, metric:'views' }
