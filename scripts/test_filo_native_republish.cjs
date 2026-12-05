@@ -149,7 +149,7 @@ assert.equal(ageHours({ create_date: 'نصف ساعت پیش' }), 0.5,
   'the common Persian half-hour synonym must be supported');
 const jalaliNow = Date.parse('2026-11-05T06:30:00.000Z');
 assert.equal(ageHours({ create_date: '۱۴۰۵/۰۸/۱۴ ساعت ۰۹:۳۰' }, jalaliNow), 0.5,
-  'Jalali timestamps must also drive candidate ranking and the 72-hour cutoff');
+  'Jalali timestamps must also drive candidate ranking and the one-week freshness window');
 assert.equal(ageHours({ create_date: '۱۴۰۵/۰۸/۱۴' }, jalaliNow), 10,
   'date-only Jalali values use the conservative start of the Tehran day');
 const ageWindowNow = Date.parse('2026-11-05T12:00:00.000Z');
@@ -161,7 +161,7 @@ assert.equal(timestampFeedItem.create_date_source, 'timestamp');
 assert.equal(ageHours(timestampFeedItem, ageWindowNow), 70,
   'numeric Unix timestamps in seconds must be parsed as reliable publication dates');
 assert.equal(ageHours({ create_date: 'زمان انتشار نامشخص' }, ageWindowNow), Number.POSITIVE_INFINITY,
-  'unknown dates must not receive a fabricated 36-hour age and enter the 72-hour window');
+  'unknown dates must not receive a fabricated 36-hour age and enter the one-week detail-probe window');
 assert.equal(ageHours({
   create_date: Math.floor((ageWindowNow + 2 * 60 * 60 * 1000) / 1000)
 }, ageWindowNow), Number.POSITIVE_INFINITY,
@@ -736,7 +736,7 @@ const jalaliAge = reliableFeedAgeBounds(
 assert.equal(jalaliAge.centerHours, 0.5,
   'Filo Solar Hijri timestamps must use Tehran local time and preserve minute precision');
 const jalaliDateOnlyAge = reliableFeedAgeBounds(
-  { create_date: '۱۴۰۵/۰۸/۱۰' },
+  { create_date: '۱۴۰۵/۰۸/۰۵' },
   Date.parse('2026-11-05T06:30:00.000Z')
 );
 assert.equal(jalaliDateOnlyAge.precisionHours, 24,
@@ -765,7 +765,7 @@ assert.equal(threeYearsBounds.centerHours, 3 * 365 * 24);
 const threeDaysBounds = reliableFeedAgeBounds({ create_date: '۳ روز پیش' }, feedNow);
 assert.equal(threeDaysBounds.centerHours, 72);
 assert.ok(threeDaysBounds.upperHours > 72,
-  'the 72-hour admission gate must remain conservative at the boundary');
+  'relative-time age bounds must remain conservative at the three-day boundary');
 assert.equal(ageHours({ create_date: 'فردا' }, feedNow), Number.POSITIVE_INFINITY,
   'future Persian relative labels must never be assigned a recent age');
 const jalaliOrderedPage = analyzeCategoryFeedPage([
