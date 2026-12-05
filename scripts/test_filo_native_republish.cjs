@@ -333,8 +333,12 @@ assert.equal(isPermissionHintFallbackCandidate({
 }), false, 'the detail probe must require at least one current numeric source counter');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
-  ageHours: 73
-}), false, 'the detail probe must not include sources older than the 72-hour freshness window');
+  ageHours: 168
+}), true, 'the detail probe must include reliable sources through the seven-day freshness boundary');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...permissionHintFallbackEligible,
+  ageHours: 169
+}), false, 'the detail probe must not include sources older than the seven-day freshness window');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   ageHours: Number.POSITIVE_INFINITY
@@ -693,13 +697,20 @@ assert.equal(recentOrderedPage.chronologyConsistent, true,
 assert.equal(recentOrderedPage.allItemsOlderThanLookback, false);
 
 const oldOrderedPage = analyzeCategoryFeedPage([
-  { create_date: '۷۳ ساعت پیش' },
-  { create_date: '۷۴ ساعت پیش' },
-  { create_date: '۷۵ ساعت پیش' }
+  { create_date: '۱۶۹ ساعت پیش' },
+  { create_date: '۱۷۰ ساعت پیش' },
+  { create_date: '۱۷۱ ساعت پیش' }
 ], feedNow);
 assert.equal(oldOrderedPage.chronologyConsistent, true);
 assert.equal(oldOrderedPage.allItemsOlderThanLookback, true,
-  'the 72-hour cutoff must account conservatively for relative-time rounding');
+  'the one-week diagnostic window must account conservatively for relative-time rounding');
+const withinWeekPage = analyzeCategoryFeedPage([
+  { create_date: '۱۶۶ ساعت پیش' },
+  { create_date: '۱۶۷ ساعت پیش' },
+  { create_date: '۱۶۸ ساعت پیش' }
+], feedNow);
+assert.equal(withinWeekPage.allItemsOlderThanLookback, false,
+  'sources within one week must remain inside the diagnostic window');
 
 const reversedPage = analyzeCategoryFeedPage([
   { create_date: '۵ ساعت پیش' },
