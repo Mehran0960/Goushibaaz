@@ -1,5 +1,6 @@
 'use strict';
 
+async function main() {
 const assert = require('node:assert/strict');
 const {
   MAX_VIDEOS,
@@ -84,3 +85,9 @@ const many = Array.from({ length: 60 }, (_, i) => ({
 assert.equal(buildCatalog({ posts: many }).videos.length, MAX_VIDEOS);
 
 console.log('FILO_HUB_CATALOG_TESTS_OK');
+}
+
+main().catch(error => {
+  console.error('FILO_HUB_CATALOG_TESTS_FAILED ' + String(error && error.stack || error));
+  process.exitCode = 1;
+});
