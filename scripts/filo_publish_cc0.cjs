@@ -16,7 +16,7 @@ const {
   evaluatePublicationCadence
 } = require('./filo_publication_cadence.cjs');
 const { inspectFiloUrlImportCandidate, isVerticalMediaForUrlImport } = require('./filo_url_import.cjs');
-const { DEFAULT_LOOKBACK_HOURS, isPublishedWithinLookback } = require('./recent_publication.cjs');
+const { DEFAULT_LOOKBACK_HOURS, isPublishedWithinLookback, parsePublicationTimestamp } = require('./recent_publication.cjs');
 const ACCOUNT = 'https://ifilo.net';
 const CC0_LICENSE_URL = 'https://creativecommons.org/publicdomain/zero/1.0/';
 // Commons is included in read-only discovery. Automated Commons publication remains explicitly opt-in.
@@ -1342,7 +1342,7 @@ async function main() {
     isPublishedWithinLookback(candidate.publishedAt, Date.now(), LOOKBACK_HOURS)
   );
   const unknownPublicationDateCount = allDiscoveredCandidates.filter(candidate =>
-    !candidate.publishedAt || !Number.isFinite(Date.parse(String(candidate.publishedAt)))
+    parsePublicationTimestamp(candidate.publishedAt) === null
   ).length;
   const outsideLookbackCount = Math.max(0,
     allDiscoveredCandidates.length - withinSevenDays.length - unknownPublicationDateCount);
@@ -1451,8 +1451,8 @@ async function main() {
       cadence: { allowed: cadence.allowed, status: cadence.status || 'allowed', nextAllowedAt: cadence.nextAllowedAt || null },
       sourceCoverage,
       candidates: discoveryCandidates
-    }, null, 2) + '\\n', 'utf8');
-    fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\\n', 'utf8');
+    }, null, 2) + '\n', 'utf8');
+    fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n', 'utf8');
     console.log('FILO_DISCOVERY_ONLY_RESULT', JSON.stringify({
       status: 'discovery_only_completed',
       publicationAttempted: false,
