@@ -104,4 +104,27 @@ assert.equal(caption.split(FILO_STANDARD_CTA).length - 1, 1,
 assert.equal(appendFiloCallToAction(caption), caption,
   'reprocessing a caption must not duplicate the CTA');
 
+
+const repeatedSpongeBobSource = 'انیمیشن باب اسفنجی شلوار مکعبی, باب اسفنجی دوبله فارسی؛ باب اسفنجی طولانی , باب اسفنجی';
+assert.equal(
+  buildFiloSourceTitle(
+    repeatedSpongeBobSource,
+    'spongebob-repeat-01',
+    'کارتون باب اسفنجی دوبله فارسی',
+    'انیمیشن باب اسفنجی شلوار مکعبی'
+  ),
+  'انیمیشن باب اسفنجی شلوار مکعبی',
+  'an overlong duplicated source title must prefer a short, source-supported complete clause'
+);
+assert.equal(
+  buildFiloSourceTitle(
+    'این عنوان طولانی است که بدون هیچ نقطه یا ویرگول طبیعی ادامه پیدا می‌کند و بعد از حد مجاز هم به شکل ناقص تمام می‌شود و کلمه دیگری هم دارد',
+    'unbroken-long-title',
+    '',
+    ''
+  ),
+  '',
+  'an overlong source title without a safe clause boundary must not be cut mid-phrase'
+);
+
 console.log('EDITORIAL_CONTENT_TESTS_PASSED');
