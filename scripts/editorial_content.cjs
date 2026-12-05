@@ -276,6 +276,7 @@ const FILO_TITLE_STOPWORDS = new Set([
   'the', 'a', 'an', 'and', 'or', 'of', 'to', 'in', 'on', 'from', 'with', 'for',
   'by', 'at', 'is', 'are', 'was', 'were', 'this', 'that', 'how', 'what',
   'و', 'در', 'به', 'با', 'از', 'برای', 'که', 'این', 'آن', 'یک', 'را', 'های', 'ها',
+  'رو', 'من', 'تو', 'شما', 'خود', 'هم', 'همین', 'او',
   'ویدئو', 'ویدیو', 'کلیپ', 'فیلم', 'لحظه'
 ]);
 
@@ -304,14 +305,20 @@ function filoTitleIsUsable(value) {
   const normalized = normalizeFiloTitleText(value);
   if (normalized.length < 20) return false;
   if (/^(?:video|footage|clip|untitled|file|part|episode|کلیپ|ویدئو|ویدیو|فیلم|قسمت|پارت|طنز|خنده|لحظه|بدون عنوان)(?:[\s_-]*\d+)?$/iu.test(normalized)) return false;
-  const tokens = normalized.toLocaleLowerCase('fa-IR').match(/[\p{L}\p{N}]+/gu) || [];
-  const substantive = tokens.filter(token => token.length > 1 && !FILO_TITLE_STOPWORDS.has(token));
-  return substantive.length >= 2;
+  if (/(?:خوشت\s*اومد|دوست\s*داشت(?:ی|ید|ین)|لایک|فالو|دنبال\s*کن|عضو\s*شو|subscribe|follow\s*us)/iu.test(normalized)) return false;
+  // A publishable headline needs two distinct subject-bearing terms; category,
+  // praise, music/video labels and engagement bait do not count as a subject.
+  return new Set(meaningfulFiloTitleTokens(normalized)).size >= 2;
 }
 
 const FILO_TITLE_QUALITY_WORDS = new Set([
   'سریال', 'انیمیشن', 'کارتون', 'برنامه', 'کودک', 'قسمت', 'پارت', 'فصل',
-  'دانلود', 'جدید', 'کلیپ', 'ویدیو', 'ویدئو', 'فیلم', 'ترکی'
+  'دانلود', 'جدید', 'تازه', 'کلیپ', 'ویدیو', 'ویدئو', 'فیلم', 'ترکی',
+  'آهنگ', 'اهنگ', 'موزیک', 'موسیقی', 'ترانه',
+  'زیبا', 'قشنگ', 'جذاب', 'عالی', 'خوب', 'باحال', 'دیدنی', 'جالب', 'بامزه',
+  'شاد', 'احساسی', 'عاشقانه', 'رمانتیک', 'دوست', 'داشتنی', 'داشتین', 'داشتید',
+  'باورنکردنی', 'فوق', 'العاده', 'بهترین', 'محشر', 'دلنشین',
+  'تصویر', 'تصاویر', 'روایت', 'لحظه'
 ]);
 
 function meaningfulFiloTitleTokens(value) {
