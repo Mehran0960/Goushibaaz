@@ -217,10 +217,10 @@ function renderDetail(video, canonical) {
   const date = escapeHtml(formatDate(video.submittedAt));
   const body = '<main class="detail"><p class="tagline"><a href="/">← بازگشت به فهرست ویدئوها</a></p>' +
     '<p class="tagline">گوشی‌باز · ' + date + "</p><h2>" + title + "</h2>" +
-    '<div class="player-shell"><button class="play-button" type="button" data-play="' + code + '" data-title="' + title + '">' +
-    '<span class="play-icon" aria-hidden="true">▶</span> پخش ویدئو</button>' +
-    "<p>با انتخاب این دکمه، پلیر رسمی فیلو بارگذاری می‌شود؛ پخش خودکار فعال نیست.</p></div>" +
-    '<p><a href="' + VIDEO_URL + code + '" target="_blank" rel="noopener">مشاهدهٔ مستقیم این ویدئو در فیلو ↗</a></p></main>';
+    '<div class="player-shell"><iframe src="' + EMBED_URL + code + '" title="پخش ' + title + '" loading="eager" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>' +
+    "<p>پخش خودکار غیرفعال است؛ برای تماشا از کنترل‌های پلیر رسمی فیلو استفاده کنید.</p></div>" +
+    '<p><a href="' + VIDEO_URL + code + '" target="_blank" rel="noopener">مشاهدهٔ مستقیم این ویدئو در فیلو ↗</a></p>' +
+    '<p>برای دیدن ویدئوهای تازه و موضوعات مشابه، <a href="/">فهرست گوشی‌باز</a> را ببینید و <a href="' + PROFILE_URL + '" target="_blank" rel="noopener">کانال گوشی‌باز در فیلو</a> را دنبال کنید.</p></main>';
   return layout({
     title: video.title + " | گوشی‌باز",
     description: video.title + "؛ تماشا از طریق پلیر رسمی فیلو.",
