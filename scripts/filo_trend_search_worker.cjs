@@ -19,9 +19,9 @@ const {
 const BASE = 'https://ifilo.net';
 const STATE_PATH = path.join('state', 'filo-global-search-candidates.json');
 const REPORT_PATH = path.join('out', 'filo-global-search-worker.json');
-const MAX_TOPICS = 20;
+const MAX_TOPICS = 40;
 const MAX_QUERIES_PER_TOPIC = 3;
-const MAX_QUERIES_PER_RUN = 14;
+const MAX_QUERIES_PER_RUN = 24;
 const PAGES_PER_QUERY_PER_RUN = 20;
 const SEARCH_CONCURRENCY = 4;
 const MAX_CACHED_CANDIDATES = 5000;
@@ -218,7 +218,7 @@ function selectQueriesForRun(state, now = Date.now()) {
   const current = eligible.filter(query => query.activeInLatestFeed !== false).sort(byOldestAttempt);
   const backlog = eligible.filter(query => query.activeInLatestFeed === false).sort(byOldestAttempt);
 
-  // Reserve two of fourteen slots for recently trending topics that have since
+  // Reserve two of twenty-four slots for recently trending topics that have since
   // left the live RSS feed. This prevents incomplete global searches from
   // being abandoned while still giving current topics scheduling priority.
   const backlogSlots = Math.min(2, backlog.length, MAX_QUERIES_PER_RUN);
@@ -353,7 +353,7 @@ async function main() {
       fetchedAt: feed.fetchedAt,
       count: trends.length,
       error: feed.error || null,
-      topics: trends.slice(0, 20).map(item => ({ title: item.title, traffic: item.traffic }))
+      topics: trends.slice(0, MAX_TOPICS).map(item => ({ title: item.title, traffic: item.traffic }))
     };
     if (feed.ok) {
       state.trendsFetchedAt = feed.fetchedAt;
