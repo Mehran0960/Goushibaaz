@@ -4100,15 +4100,22 @@ async function main() {
     const accelerationQualified = ranked.filter(entry =>
       entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed
     );
-    // Prefer measured growth. If counters stall, make a small detail-only probe
-    // across recent sources regardless of the feed permission bit; positive hints
-    // are tried first, but the detail endpoint is the only authorization source.
-    const permissionHintFallback = accelerationQualified.length ? [] : ranked
+    // Always keep a bounded permission-hint fallback queue behind measured-growth
+    // candidates. A stale feed hint or candidate-specific 403 must not terminate the
+    // cycle while other recent candidates may still have authoritative permission.
+    const permissionHintFallback = ranked
       .filter(isPermissionHintFallbackCandidate)
       .sort((a, b) => Number(isFlag(b.item.can_republish)) - Number(isFlag(a.item.can_republish)))
       .slice(0, MAX_PERMISSION_HINT_FALLBACK_CANDIDATES);
-    const candidatesForDetailCheck = accelerationQualified.length
-      ? accelerationQualified : permissionHintFallback;
+    const detailQueue = [];
+    const detailQueueCodes = new Set();
+    for (const entry of [...accelerationQualified, ...permissionHintFallback]) {
+      const code = String(entry && entry.item && entry.item.video_code || '').trim();
+      if (!code || detailQueueCodes.has(code)) continue;
+      detailQueueCodes.add(code);
+      detailQueue.push(entry);
+    }
+    const candidatesForDetailCheck = detailQueue;
     report.discovery.rankedCandidates = ranked.length;
     report.discovery.measuredCandidates = ranked.filter(entry => entry.hasMeasuredGrowth).length;
     report.discovery.accelerationFilter = {
