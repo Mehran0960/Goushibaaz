@@ -1401,8 +1401,11 @@ const hintRank = rankCandidatesByMomentum(hintThirdScan,hintPriorityState,hintPr
 assert.equal(hintRank[0].item.video_code,'FastGrowth',
   'positive measured play acceleration across three independent observations must outrank feed hints');
 assert.equal(hintRank.find(entry=>entry.item.video_code==='FastGrowth').growthGatePassed,true);
-assert.equal(hintRank.find(entry=>entry.item.video_code==='SlowGrowth').growthGatePassed,false,
-  'a slower or decelerating candidate cannot win through authoritative feed hints');
+const slowGrowth = hintRank.find(entry=>entry.item.video_code==='SlowGrowth');
+assert.equal(slowGrowth.growthGatePassed,true,
+  'fresh content with three independent samples and positive measured velocity may pass without positive acceleration');
+assert.ok(hintRank.find(entry=>entry.item.video_code==='FastGrowth').momentumScore > slowGrowth.momentumScore,
+  'a slower fresh candidate must not outrank stronger measured momentum through feed hints');
 
 const thirdScan = [
   { ...baseline[0], visit_count: 500, plays: 50 },
