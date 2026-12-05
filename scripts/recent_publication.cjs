@@ -10,8 +10,17 @@ function parsePublicationTimestamp(value) {
     const timestamp = numeric > 1e12 ? numeric : numeric > 1e9 ? numeric * 1000 : NaN;
     return Number.isFinite(timestamp) ? timestamp : null;
   }
-  const parsed = Date.parse(String(value).trim());
-  return Number.isFinite(parsed) ? parsed : null;
+  const raw = String(value).trim();
+  // Accept an unambiguous ISO calendar date or an ISO timestamp with an explicit zone.
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(raw) &&
+      !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:\d{2})$/i.test(raw)) {
+    return null;
+  }
+  const parsed = Date.parse(raw);
+  if (!Number.isFinite(parsed)) return null;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(raw) &&
+      new Date(parsed).toISOString().slice(0, 10) !== raw) return null;
+  return parsed;
 }
 
 function publicationAgeHours(value, now = Date.now()) {
