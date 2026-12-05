@@ -180,12 +180,11 @@ async function enrichCatalog(catalog, previousCatalog, fetchImpl = globalThis.fe
     const old = oldByCode.get(video.videoCode) || {};
     const previousThumbnail = safeThumbnailUrl(old.thumbnailUrl);
     const previousDescription = typeof old.description === 'string' && old.description.trim()
-      ? old.description : '';
-    const canReuse = old.title === video.title && previousThumbnail &&
-      previousDescription && previousDescription !== old.title;
+      ? cleanDescription(old.description, video.title) : '';
+    const canReuse = old.title === video.title && previousThumbnail;
     return {
       ...video,
-      description: canReuse ? previousDescription : video.description,
+      description: canReuse ? (previousDescription || video.title) : video.description,
       thumbnailUrl: canReuse ? previousThumbnail : null
     };
   });
