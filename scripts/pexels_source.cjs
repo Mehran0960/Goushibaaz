@@ -66,6 +66,7 @@ function videoToCandidate(video, options = {}) {
   const lead = options.trendLead || null;
   const candidate = {
     sourceType: 'pexels',
+    publishedAt: video.created_at || video.createdAt || video.published_at || video.publishedAt || null,
     pexelsVideoId: String(video.id),
     sourcePage,
     fileUrl: file.link,
@@ -124,59 +125,87 @@ async function discoverPexelsCandidates(options = {}) {
   }
   state.pexelsLastCheckedAt = new Date(now).toISOString();
 
-  const lead = buildTrendSearches(undefined, { nowMs: now, limit: 2 })[0] || null;
-  const searchTerms = Array.isArray(lead && lead.searchTerms) ? lead.searchTerms : [];
-  const query = searchTerms.slice(0, 6).join(' ').trim();
-  const url = new URL(query ? API_ROOT + '/search' : API_ROOT + '/popular');
-  if (query) url.searchParams.set('query', query.slice(0, 180));
-  url.searchParams.set('per_page', '40');
-  url.searchParams.set('min_duration', String(MIN_DURATION_SECONDS));
-  url.searchParams.set('max_duration', String(MAX_DURATION_SECONDS));
+  const leads = buildTrendSearches(undefined, { nowMs: now, limit: 4 });
+  const queries = leads.length ? leads.slice(0, 4) : [null];
+  const queue = [...queries];
+  const foundByUrl = new Map();
+  const failures = [];
+  let totalApiVideos = 0;
 
-  try {
-    const response = await fetch(url, {
-      headers: {
-        Authorization: apiKey,
-        Accept: 'application/json',
-        'User-Agent': 'GoushibaazPublisher/1.0 (licensed-short-video-discovery)'
-      },
-      signal: AbortSignal.timeout(20000)
-    });
-    if (!response.ok) {
-      state.pexelsLastCheckStatus = 'http_' + response.status;
-      console.log('PEXELS_DISCOVERY_FAILED', JSON.stringify({ status: response.status, mode: query ? 'trend_search' : 'popular' }));
-      return [];
+  async function searchWorker() {
+    while (queue.length) {
+      const lead = queue.shift();
+      if (lead === undefined) continue;
+      const searchTerms = Array.isArray(lead && lead.searchTerms) ? lead.searchTerms : [];
+      const query = searchTerms.slice(0, 6).join(' ').trim();
+      const url = new URL(query ? API_ROOT + '/search' : API_ROOT + '/popular');
+      if (query) url.searchParams.set('query', query.slice(0, 180));
+      url.searchParams.set('per_page', '40');
+      url.searchParams.set('min_duration', String(MIN_DURATION_SECONDS));
+      url.searchParams.set('max_duration', String(MAX_DURATION_SECONDS));
+      try {
+        const response = await fetch(url, {
+          headers: {
+            Authorization: apiKey,
+            Accept: 'application/json',
+            'User-Agent': 'GoushibaazPublisher/1.0 (licensed-short-video-discovery)'
+          },
+          signal: AbortSignal.timeout(20000)
+        });
+        if (!response.ok) {
+          failures.push({status:response.status, mode:query?'trend_search':'popular'});
+          console.log('PEXELS_DISCOVERY_FAILED', JSON.stringify({ status: response.status, mode: query ? 'trend_search' : 'popular' }));
+          continue;
+        }
+
+        const payload = await response.json();
+        const videos = Array.isArray(payload.videos) ? payload.videos : [];
+        totalApiVideos += videos.length;
+        for (const video of videos) {
+          const candidate = videoToCandidate(video, { trendLead: lead, mode: query ? 'search' : 'popular' });
+          if (!candidate || used.has(candidate.sourcePage)) continue;
+          const previous = foundByUrl.get(candidate.sourcePage);
+          if (!previous || (candidate.publishedAt && !previous.publishedAt)) foundByUrl.set(candidate.sourcePage,candidate);
+        }
+        console.log('PEXELS_QUERY_COVERAGE', JSON.stringify({
+          mode: query ? 'trend_search' : 'popular',
+          query: query || null,
+          observedTrendLead: lead && lead.trendTitle || null,
+          apiVideos: videos.length
+        }));
+      } catch (error) {
+        failures.push({errorKind:String(error && error.name || 'Error').slice(0,50)});
+        console.log('PEXELS_DISCOVERY_ERROR', JSON.stringify({
+          errorKind: String(error && error.name || 'Error').slice(0, 50),
+          reason: String(error && error.message || 'unknown').slice(0, 140)
+        }));
+      }
     }
-
-    const payload = await response.json();
-    const videos = Array.isArray(payload.videos) ? payload.videos : [];
-    const found = [];
-    for (const video of videos) {
-      const candidate = videoToCandidate(video, { trendLead: lead, mode: query ? 'search' : 'popular' });
-      if (!candidate || used.has(candidate.sourcePage)) continue;
-      found.push(candidate);
-      if (found.length >= (Number(options.limit) || 25)) break;
-    }
-
-    state.pexelsLastCheckStatus = 'success';
-    state.pexelsLastResultCount = videos.length;
-    state.pexelsLastCandidateCount = found.length;
-    console.log('PEXELS_SOURCE_COVERAGE', JSON.stringify({
-      mode: query ? 'trend_search' : 'popular',
-      query: query || null,
-      observedTrendLead: lead && lead.trendTitle || null,
-      apiVideos: videos.length,
-      eligibleLicensedCandidates: found.length
-    }));
-    return found;
-  } catch (error) {
-    state.pexelsLastCheckStatus = 'request_failed';
-    console.log('PEXELS_DISCOVERY_ERROR', JSON.stringify({
-      errorKind: String(error && error.name || 'Error').slice(0, 50),
-      reason: String(error && error.message || 'unknown').slice(0, 140)
-    }));
-    return [];
   }
+
+  await Promise.all(Array.from({length:Math.min(2,queue.length)},()=>searchWorker()));
+  const found = [...foundByUrl.values()]
+    .sort((a,b)=>{
+      const aDate=Date.parse(a.publishedAt||'')||0;
+      const bDate=Date.parse(b.publishedAt||'')||0;
+      return bDate-aDate || (b.sourceVerticalScore||0)-(a.sourceVerticalScore||0);
+    })
+    .slice(0,Number(options.limit)||120);
+
+  state.pexelsLastCheckStatus = failures.length ? (found.length?'partial_success':'request_failed') : 'success';
+  state.pexelsLastResultCount = totalApiVideos;
+  state.pexelsLastCandidateCount = found.length;
+  state.pexelsLastQueryCount = queries.length;
+  state.pexelsLastDateVerifiedCount = found.filter(item=>Boolean(item.publishedAt)).length;
+  console.log('PEXELS_SOURCE_COVERAGE', JSON.stringify({
+    searchQueries:queries.length,
+    apiVideos:totalApiVideos,
+    eligibleLicensedCandidates:found.length,
+    candidatesWithPublishedAt:state.pexelsLastDateVerifiedCount,
+    failedQueries:failures.length,
+    intervalMinutes:MIN_INTERVAL_MS/60000
+  }));
+  return found;
 }
 
 module.exports = {
