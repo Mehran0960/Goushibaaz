@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-05T01:15:47.125Z",
-  "trendsFetchedAt": "2026-12-05T01:14:57.525Z",
+  "updatedAt": "2026-12-05T01:35:36.800Z",
+  "trendsFetchedAt": "2026-12-05T01:34:50.364Z",
   "trends": [
     {
       "title": "اوستون اورونوف",
@@ -12,17 +12,16 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
-      "ageHours": 5.4
+      "ageHours": 5.7
     },
     {
-      "title": "جان بولتون",
+      "title": "نوبیتکس",
       "keywords": [
-        "جان",
-        "بولتون"
+        "نوبیتکس"
       ],
       "traffic": 500,
-      "publishedAt": "Fri, 4 Dec 2026 11:50:00 -0800",
-      "ageHours": 5.4
+      "publishedAt": "Fri, 4 Dec 2026 16:00:00 -0800",
+      "ageHours": 1.6
     },
     {
       "title": "مهدی هاشمی",
@@ -32,7 +31,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 12:00:00 -0800",
-      "ageHours": 5.2
+      "ageHours": 5.6
     },
     {
       "title": "آتش",
@@ -41,7 +40,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 16:00:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
       "title": "tradingview",
@@ -50,7 +49,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 15:30:00 -0800",
-      "ageHours": 1.7
+      "ageHours": 2.1
     },
     {
       "title": "علی خضریان",
@@ -60,7 +59,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 12:50:00 -0800",
-      "ageHours": 4.4
+      "ageHours": 4.7
     },
     {
       "title": "بازیگر پرویز فلاحی پور",
@@ -72,7 +71,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 4 Dec 2026 12:40:00 -0800",
-      "ageHours": 4.6
+      "ageHours": 4.9
     }
   ],
   "queries": {
@@ -10467,13 +10466,13 @@
     "سریال هری پاتر": {
       "query": "سریال هری پاتر",
       "normalized": "سریال هری پاتر",
-      "nextPage": 8,
-      "complete": false,
-      "pagesFetched": 8,
-      "videosSeen": 119,
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 23,
+      "videosSeen": 361,
       "createdAt": "2026-12-03T15:19:10.633Z",
-      "lastAttemptAt": "2026-12-03T17:01:15.793Z",
-      "lastError": "page.evaluate: TimeoutError: signal timed out",
+      "lastAttemptAt": "2026-12-05T01:35:36.648Z",
+      "lastError": null,
       "trendTitle": "سریال هری پاتر",
       "trendTraffic": 200,
       "trendPublishedAt": "Thu, 3 Dec 2026 06:50:00 -0800",
@@ -10484,7 +10483,8 @@
       ],
       "lastTrendSeenAt": "2026-12-03T16:59:23.919Z",
       "activeInLatestFeed": false,
-      "termination": "request_failed"
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T01:35:36.648Z"
     },
     "سریال هری پاتر با دو قسمت آغاز می شود تصاویر جدید سریال را ببینید دیجی کالا مگ": {
       "query": "سریال «هری پاتر» با دو قسمت آغاز می‌شود؛ تصاویر جدید سریال را ببینید • دیجی‌کالا مگ",
@@ -11531,12 +11531,12 @@
     "مازیار لرستانی": {
       "query": "مازیار لرستانی",
       "normalized": "مازیار لرستانی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 293,
       "createdAt": "2026-12-03T19:19:18.607Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T01:35:36.651Z",
       "lastError": null,
       "trendTitle": "مازیار لرستانی",
       "trendTraffic": 200,
@@ -11546,17 +11546,19 @@
         "لرستانی"
       ],
       "lastTrendSeenAt": "2026-12-03T19:19:18.607Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T01:35:36.651Z"
     },
     "مازیار لرستانی از ماجرای عاشقانه زندگی اش و دلیل تصمیم جنجالی خود گفت": {
       "query": "مازیار لرستانی از ماجرای عاشقانه زندگی‌اش و دلیل تصمیم جنجالی خود گفت",
       "normalized": "مازیار لرستانی از ماجرای عاشقانه زندگی اش و دلیل تصمیم جنجالی خود گفت",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T19:19:18.607Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T01:35:36.651Z",
       "lastError": null,
       "trendTitle": "مازیار لرستانی",
       "trendTraffic": 200,
@@ -11566,17 +11568,19 @@
         "لرستانی"
       ],
       "lastTrendSeenAt": "2026-12-03T19:19:18.607Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T01:35:36.651Z"
     },
     "مازیار لرستانی زمانیکه شهره لرستانی بودم حتی یکبار هم یک آقا را لمس نکردم": {
       "query": "مازیار لرستانی: زمانیکه شهره لرستانی بودم حتی یکبار هم یک آقا را لمس نکردم!",
       "normalized": "مازیار لرستانی زمانیکه شهره لرستانی بودم حتی یکبار هم یک آقا را لمس نکردم",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T19:19:18.607Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T01:35:36.651Z",
       "lastError": null,
       "trendTitle": "مازیار لرستانی",
       "trendTraffic": 200,
@@ -11586,17 +11590,19 @@
         "لرستانی"
       ],
       "lastTrendSeenAt": "2026-12-03T19:19:18.607Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T01:35:36.651Z"
     },
     "بغداد": {
       "query": "بغداد",
       "normalized": "بغداد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 299,
       "createdAt": "2026-12-03T19:19:18.607Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T01:35:36.654Z",
       "lastError": null,
       "trendTitle": "بغداد",
       "trendTraffic": 200,
@@ -11605,17 +11611,19 @@
         "بغداد"
       ],
       "lastTrendSeenAt": "2026-12-03T19:19:18.607Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T01:35:36.654Z"
     },
     "بعد 20 عاما الجیش العراقی ینهی انتشاره فی بغداد": {
       "query": "بعد 20 عاما.. الجيش العراقي ينهي انتشاره في بغداد",
       "normalized": "بعد 20 عاما الجیش العراقی ینهی انتشاره فی بغداد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T19:19:18.607Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T01:35:36.654Z",
       "lastError": null,
       "trendTitle": "بغداد",
       "trendTraffic": 200,
@@ -11624,17 +11632,19 @@
         "بغداد"
       ],
       "lastTrendSeenAt": "2026-12-03T19:19:18.607Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T01:35:36.654Z"
     },
     "الکنانی لا مخاوف من تسلم الداخلیة ملف أمن المدن بإسناد من الحشد الشعبی": {
       "query": "الكناني: لا مخاوف من تسلم الداخلية ملف أمن المدن بإسناد من الحشد الشعبي",
       "normalized": "الکنانی لا مخاوف من تسلم الداخلیة ملف أمن المدن بإسناد من الحشد الشعبی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T19:19:18.607Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T01:35:36.654Z",
       "lastError": null,
       "trendTitle": "بغداد",
       "trendTraffic": 200,
@@ -11643,17 +11653,19 @@
         "بغداد"
       ],
       "lastTrendSeenAt": "2026-12-03T19:19:18.607Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T01:35:36.654Z"
     },
     "اندریک": {
       "query": "اندریک",
       "normalized": "اندریک",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 5,
+      "videosSeen": 42,
       "createdAt": "2026-12-03T19:19:18.607Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T01:35:36.655Z",
       "lastError": null,
       "trendTitle": "اندریک",
       "trendTraffic": 100,
@@ -11662,17 +11674,19 @@
         "اندریک"
       ],
       "lastTrendSeenAt": "2026-12-03T19:19:18.607Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T01:35:36.655Z"
     },
     "ورود کاکا به مذاکرات انتقال اندریک میلان برای جذب مهاجم رئال مادرید دست به کار شد": {
       "query": "ورود کاکا به مذاکرات انتقال اندریک؛ میلان برای جذب مهاجم رئال مادرید دست به کار شد",
       "normalized": "ورود کاکا به مذاکرات انتقال اندریک میلان برای جذب مهاجم رئال مادرید دست به کار شد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T19:19:18.607Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T01:35:36.655Z",
       "lastError": null,
       "trendTitle": "اندریک",
       "trendTraffic": 100,
@@ -11681,17 +11695,19 @@
         "اندریک"
       ],
       "lastTrendSeenAt": "2026-12-03T19:19:18.607Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T01:35:36.655Z"
     },
     "ماموریت ویژه کاکا برای راضی کردن ستاره برزیلی رئال": {
       "query": "ماموریت ویژه کاکا برای راضی کردن ستاره برزیلی رئال",
       "normalized": "ماموریت ویژه کاکا برای راضی کردن ستاره برزیلی رئال",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-03T19:19:18.607Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T01:35:36.655Z",
       "lastError": null,
       "trendTitle": "اندریک",
       "trendTraffic": 100,
@@ -11700,7 +11716,9 @@
         "اندریک"
       ],
       "lastTrendSeenAt": "2026-12-03T19:19:18.607Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T01:35:36.655Z"
     },
     "حسن روحانی": {
       "query": "حسن روحانی",
@@ -16514,7 +16532,7 @@
         "فلاحی",
         "پور"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.899Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.892Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T01:15:46.840Z",
@@ -20668,7 +20686,7 @@
         "اوستون",
         "اورونوف"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T01:15:46.844Z",
@@ -20692,7 +20710,7 @@
         "اوستون",
         "اورونوف"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T00:35:35.653Z",
@@ -20900,7 +20918,7 @@
         "بولتون"
       ],
       "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T01:15:46.846Z",
       "refreshOnly": false,
@@ -20924,7 +20942,7 @@
         "بولتون"
       ],
       "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T00:35:35.653Z",
       "refreshOnly": false,
@@ -21040,7 +21058,7 @@
         "اوستون",
         "اورونوف"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T00:35:35.653Z",
@@ -21087,7 +21105,7 @@
         "مهدی",
         "هاشمی"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T00:35:35.657Z",
@@ -21135,7 +21153,7 @@
         "مهدی",
         "هاشمی"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T00:35:35.657Z",
@@ -21536,7 +21554,7 @@
         "علی",
         "خضریان"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T01:15:46.848Z",
@@ -21560,7 +21578,7 @@
         "علی",
         "خضریان"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.892Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T01:15:46.848Z",
@@ -21586,7 +21604,7 @@
         "فلاحی",
         "پور"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.892Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T01:15:46.849Z",
@@ -21612,7 +21630,7 @@
         "فلاحی",
         "پور"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.899Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.892Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T01:15:46.849Z",
@@ -21936,7 +21954,7 @@
       "trendKeywords": [
         "tradingview"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T01:15:46.849Z",
@@ -21959,7 +21977,7 @@
       "trendKeywords": [
         "tradingview"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T01:15:46.849Z"
@@ -21967,12 +21985,12 @@
     "jensen huang s return capped wall street s wildest november since 2008 here s what 1 million in an s p 500 fund did by new year s after the 3 novembers like it": {
       "query": "Jensen Huang's Return Capped Wall Street's Wildest November Since 2008. Here's What $1 Million in an S&P 500 Fund Did by New Year's After the 3 Novembers Like It",
       "normalized": "jensen huang s return capped wall street s wildest november since 2008 here s what 1 million in an s p 500 fund did by new year s after the 3 novembers like it",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T23:54:55.109Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T01:35:36.643Z",
       "lastError": null,
       "trendTitle": "tradingview",
       "trendTraffic": 100,
@@ -21980,8 +21998,10 @@
       "trendKeywords": [
         "tradingview"
       ],
-      "lastTrendSeenAt": "2026-12-04T23:54:55.109Z",
-      "activeInLatestFeed": false
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T01:35:36.643Z"
     },
     "بالاترین مهدی هاشمی به مجتبی خامنه ای همان هایی که پدرم را کشتند پدرت را میکشن": {
       "query": "بالاترین: مهدی هاشمی به مجتبی خامنه‌ای: همان هایی که پدرم را کشتند، پدرت را میکشن!",
@@ -22000,7 +22020,7 @@
         "مهدی",
         "هاشمی"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T00:35:35.657Z"
@@ -22021,7 +22041,7 @@
       "trendKeywords": [
         "آتش"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T00:35:35.665Z"
@@ -22042,7 +22062,7 @@
       "trendKeywords": [
         "آتش"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T00:35:35.665Z"
@@ -22063,7 +22083,7 @@
       "trendKeywords": [
         "آتش"
       ],
-      "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T00:35:35.665Z"
@@ -22086,7 +22106,7 @@
         "بولتون"
       ],
       "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-05T01:15:46.849Z"
     },
@@ -22107,9 +22127,72 @@
         "tradingview"
       ],
       "lastTrendSeenAt": "2026-12-05T01:14:57.898Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-05T01:15:46.849Z"
+    },
+    "نوبیتکس": {
+      "query": "نوبیتکس",
+      "normalized": "نوبیتکس",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 4,
+      "videosSeen": 39,
+      "createdAt": "2026-12-05T01:34:50.891Z",
+      "lastAttemptAt": "2026-12-05T01:35:36.645Z",
+      "lastError": null,
+      "trendTitle": "نوبیتکس",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 4 Dec 2026 16:00:00 -0800",
+      "trendKeywords": [
+        "نوبیتکس"
+      ],
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T01:35:36.645Z"
+    },
+    "سقوط آزاد بیت کوین به کف ۲۸ ماهه امیدی به برگشت هست": {
+      "query": "سقوط آزاد بیت کوین به کف ۲۸ ماهه؛ امیدی به برگشت هست؟",
+      "normalized": "سقوط آزاد بیت کوین به کف ۲۸ ماهه امیدی به برگشت هست",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-05T01:34:50.891Z",
+      "lastAttemptAt": "2026-12-05T01:35:36.645Z",
+      "lastError": null,
+      "trendTitle": "نوبیتکس",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 4 Dec 2026 16:00:00 -0800",
+      "trendKeywords": [
+        "نوبیتکس"
+      ],
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T01:35:36.645Z"
+    },
+    "هشدارهای امنیت کوانتومی بیت کوین را به عقب راند": {
+      "query": "هشدارهای امنیت کوانتومی بیت‌کوین را به عقب راند",
+      "normalized": "هشدارهای امنیت کوانتومی بیت کوین را به عقب راند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-05T01:34:50.891Z",
+      "lastAttemptAt": "2026-12-05T01:35:36.645Z",
+      "lastError": null,
+      "trendTitle": "نوبیتکس",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 4 Dec 2026 16:00:00 -0800",
+      "trendKeywords": [
+        "نوبیتکس"
+      ],
+      "lastTrendSeenAt": "2026-12-05T01:34:50.891Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T01:35:36.645Z"
     }
   },
   "items": {
@@ -22961,33 +23044,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-02T20:32:47.108Z"
     },
-    "1HrVMI9": {
-      "video_code": "1HrVMI9",
-      "title": "خانمی که ال۹۰میدزده",
-      "sender_name": "بهترین میکس وکلیپ",
-      "category_id": 1,
-      "duration": 86,
-      "visit_count": 40518,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "مزایده فروش 2 دستگاه خودرو شامل : ال 90 و پراید",
-          "trendTitle": "مزایده",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 2 Nov 2026 12:00:00 -0800",
-          "trendKeywords": [
-            "مزایده"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T20:32:47.109Z"
-    },
     "nJM09us": {
       "video_code": "nJM09us",
       "title": "تیراندازی به ال 90سوراخ سوراخ کردن ماشین مردم رو",
@@ -23692,7 +23748,7 @@
       "sender_name": "ادلاین",
       "category_id": 3,
       "duration": 7989,
-      "visit_count": 292242,
+      "visit_count": 292248,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -23733,8 +23789,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.791Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:48.882Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:13.672Z"
     },
     "qz4oyCO": {
       "video_code": "qz4oyCO",
@@ -23742,7 +23798,7 @@
       "sender_name": "ادلاین",
       "category_id": 3,
       "duration": 8559,
-      "visit_count": 289184,
+      "visit_count": 289188,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -23783,8 +23839,8 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.790Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:47.245Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:12.480Z"
     },
     "5ZfawNs": {
       "video_code": "5ZfawNs",
@@ -23792,7 +23848,7 @@
       "sender_name": "☆POOUA☆",
       "category_id": 3,
       "duration": 6134,
-      "visit_count": 89342,
+      "visit_count": 89346,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -23833,8 +23889,8 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.792Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:57.900Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.646Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:16.300Z"
     },
     "BqJvyjq": {
       "video_code": "BqJvyjq",
@@ -23842,7 +23898,7 @@
       "sender_name": "ادلاین",
       "category_id": 3,
       "duration": 9426,
-      "visit_count": 165059,
+      "visit_count": 165068,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -23893,8 +23949,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.791Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:56.053Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:13.672Z"
     },
     "GYyOJJh": {
       "video_code": "GYyOJJh",
@@ -23902,7 +23958,7 @@
       "sender_name": "tvyvby",
       "category_id": 3,
       "duration": 10464,
-      "visit_count": 28691,
+      "visit_count": 28695,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -23943,8 +23999,8 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.792Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:57.900Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.646Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:16.300Z"
     },
     "x7k0w1s": {
       "video_code": "x7k0w1s",
@@ -23952,7 +24008,7 @@
       "sender_name": "ادلاین",
       "category_id": 3,
       "duration": 8502,
-      "visit_count": 152837,
+      "visit_count": 152853,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -23993,8 +24049,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.791Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:48.882Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:13.672Z"
     },
     "a23jEEm": {
       "video_code": "a23jEEm",
@@ -24002,7 +24058,7 @@
       "sender_name": "ادلاین",
       "category_id": 3,
       "duration": 9530,
-      "visit_count": 205443,
+      "visit_count": 205449,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -24043,8 +24099,8 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.790Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:47.245Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:12.480Z"
     },
     "8JvFoZ4": {
       "video_code": "8JvFoZ4",
@@ -24052,7 +24108,7 @@
       "sender_name": "استقلال",
       "category_id": 3,
       "duration": 8765,
-      "visit_count": 46223,
+      "visit_count": 46237,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -24093,8 +24149,8 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.790Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:47.245Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:12.480Z"
     },
     "6gBufAr": {
       "video_code": "6gBufAr",
@@ -24102,7 +24158,7 @@
       "sender_name": "ادلاین",
       "category_id": 3,
       "duration": 8765,
-      "visit_count": 201991,
+      "visit_count": 201995,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -24167,8 +24223,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.791Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:48.882Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:12.480Z"
     },
     "7n355sp": {
       "video_code": "7n355sp",
@@ -24176,7 +24232,7 @@
       "sender_name": "راویو فیلم",
       "category_id": 3,
       "duration": 8072,
-      "visit_count": 90866,
+      "visit_count": 90870,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -24217,8 +24273,8 @@
           "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.792Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:59.758Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.646Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:17.402Z"
     },
     "u8n9jZg": {
       "video_code": "u8n9jZg",
@@ -24226,7 +24282,7 @@
       "sender_name": "راویو فیلم",
       "category_id": 3,
       "duration": 8441,
-      "visit_count": 122128,
+      "visit_count": 122140,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -24277,8 +24333,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.791Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:48.882Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:13.672Z"
     },
     "5uDklDN": {
       "video_code": "5uDklDN",
@@ -24286,7 +24342,7 @@
       "sender_name": "گروه نرون",
       "category_id": 3,
       "duration": 8291,
-      "visit_count": 17119,
+      "visit_count": 17128,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -24327,8 +24383,8 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.790Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:47.245Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:12.480Z"
     },
     "vK0aOfg": {
       "video_code": "vK0aOfg",
@@ -24336,7 +24392,7 @@
       "sender_name": "پرشین فیلم",
       "category_id": 3,
       "duration": 9426,
-      "visit_count": 31422,
+      "visit_count": 31429,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -24387,8 +24443,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.791Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:48.882Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:13.672Z"
     },
     "ulsN6oc": {
       "video_code": "ulsN6oc",
@@ -24470,7 +24526,7 @@
       "sender_name": "tvyvby",
       "category_id": 3,
       "duration": 9530,
-      "visit_count": 17664,
+      "visit_count": 17674,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -24511,8 +24567,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.790Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:48.882Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:13.672Z"
     },
     "qibB1Xj": {
       "video_code": "qibB1Xj",
@@ -24520,7 +24576,7 @@
       "sender_name": "امیرسالم",
       "category_id": 3,
       "duration": 7826,
-      "visit_count": 24129,
+      "visit_count": 24138,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -24561,8 +24617,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.791Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:48.882Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:13.672Z"
     },
     "EReE76l": {
       "video_code": "EReE76l",
@@ -24644,9 +24700,9 @@
       "sender_name": "امیر",
       "category_id": 3,
       "duration": 9062,
-      "visit_count": 117857,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
+      "visit_count": 117919,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -24671,9 +24727,22 @@
             "اچبیاو"
           ],
           "page": 2
+        },
+        {
+          "query": "سریال هری پاتر",
+          "trendTitle": "سریال هری پاتر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "هری",
+            "پاتر"
+          ],
+          "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T20:35:59.737Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.646Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:14.813Z"
     },
     "2M8tWja": {
       "video_code": "2M8tWja",
@@ -24991,7 +25060,7 @@
       "sender_name": "استقلال",
       "category_id": 3,
       "duration": 7826,
-      "visit_count": 16239,
+      "visit_count": 16292,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -25018,9 +25087,22 @@
             "اچبیاو"
           ],
           "page": 3
+        },
+        {
+          "query": "سریال هری پاتر",
+          "trendTitle": "سریال هری پاتر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "هری",
+            "پاتر"
+          ],
+          "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T20:35:59.737Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.646Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:14.813Z"
     },
     "mS6DVos": {
       "video_code": "mS6DVos",
@@ -25028,7 +25110,7 @@
       "sender_name": "filmmix",
       "category_id": 3,
       "duration": 210,
-      "visit_count": 11762,
+      "visit_count": 11767,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -25079,8 +25161,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.791Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:56.053Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:14.813Z"
     },
     "dgmKshd": {
       "video_code": "dgmKshd",
@@ -25125,7 +25207,7 @@
       "sender_name": "عباس ",
       "category_id": 3,
       "duration": 8502,
-      "visit_count": 22713,
+      "visit_count": 22754,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -25152,9 +25234,22 @@
             "اچبیاو"
           ],
           "page": 3
+        },
+        {
+          "query": "سریال هری پاتر",
+          "trendTitle": "سریال هری پاتر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "هری",
+            "پاتر"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T20:35:59.737Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.646Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:18.593Z"
     },
     "I0vnvZl": {
       "video_code": "I0vnvZl",
@@ -25203,8 +25298,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.791Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:48.882Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:13.672Z"
     },
     "3ONwxjS": {
       "video_code": "3ONwxjS",
@@ -25249,7 +25344,7 @@
       "sender_name": "عباس ",
       "category_id": 3,
       "duration": 6134,
-      "visit_count": 17489,
+      "visit_count": 17546,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -25276,9 +25371,22 @@
             "اچبیاو"
           ],
           "page": 3
+        },
+        {
+          "query": "سریال هری پاتر",
+          "trendTitle": "سریال هری پاتر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "هری",
+            "پاتر"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T20:35:59.738Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.646Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:18.593Z"
     },
     "iarSXN4": {
       "video_code": "iarSXN4",
@@ -25286,7 +25394,7 @@
       "sender_name": "گروه نرون",
       "category_id": 3,
       "duration": 10464,
-      "visit_count": 15381,
+      "visit_count": 15395,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -25313,9 +25421,22 @@
             "اچبیاو"
           ],
           "page": 4
+        },
+        {
+          "query": "سریال هری پاتر",
+          "trendTitle": "سریال هری پاتر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "هری",
+            "پاتر"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T20:35:59.738Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.646Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:18.593Z"
     },
     "TM30sZb": {
       "video_code": "TM30sZb",
@@ -25323,7 +25444,7 @@
       "sender_name": "film.BAZ",
       "category_id": 3,
       "duration": 8986,
-      "visit_count": 15406,
+      "visit_count": 15411,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -25364,8 +25485,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.791Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:56.053Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:13.672Z"
     },
     "eZKWtcW": {
       "video_code": "eZKWtcW",
@@ -25373,7 +25494,7 @@
       "sender_name": "عباس ",
       "category_id": 3,
       "duration": 9530,
-      "visit_count": 25687,
+      "visit_count": 25733,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -25400,9 +25521,22 @@
             "اچبیاو"
           ],
           "page": 4
+        },
+        {
+          "query": "سریال هری پاتر",
+          "trendTitle": "سریال هری پاتر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "هری",
+            "پاتر"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T20:35:59.738Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.646Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:19.572Z"
     },
     "kx3kZDt": {
       "video_code": "kx3kZDt",
@@ -25410,7 +25544,7 @@
       "sender_name": "پرشین فیلم",
       "category_id": 3,
       "duration": 8765,
-      "visit_count": 12787,
+      "visit_count": 12790,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -25475,8 +25609,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.791Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:56.053Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.645Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:12.480Z"
     },
     "sh03KYT": {
       "video_code": "sh03KYT",
@@ -25575,45 +25709,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T17:01:15.791Z",
-      "lastMetricsFetchedAt": "2026-12-03T16:59:56.053Z"
-    },
-    "ucZhIAU": {
-      "video_code": "ucZhIAU",
-      "title": "فیلم سینمایی هری پاتر و شاهزاده دورگه دوبله فارسی",
-      "sender_name": "عباس ",
-      "category_id": 3,
-      "duration": 9211,
-      "visit_count": 14950,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "ستاره اصلی Harry Potter به بازیگر جایگزین خود در سریال HBO هشدار داد",
-          "trendTitle": "اچبیاو",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 2 Nov 2026 11:20:00 -0800",
-          "trendKeywords": [
-            "اچبیاو"
-          ],
-          "page": 5
-        },
-        {
-          "query": "پدر و مادر «هری پاتر» معرفی شدند",
-          "trendTitle": "اچبیاو",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 2 Nov 2026 11:20:00 -0800",
-          "trendKeywords": [
-            "اچبیاو"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-02T20:35:59.738Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.646Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:14.813Z"
     },
     "SwAzjro": {
       "video_code": "SwAzjro",
@@ -25621,7 +25718,7 @@
       "sender_name": "parvane",
       "category_id": 3,
       "duration": 5884,
-      "visit_count": 28479,
+      "visit_count": 28486,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -25648,17 +25745,30 @@
             "اچبیاو"
           ],
           "page": 6
+        },
+        {
+          "query": "سریال هری پاتر",
+          "trendTitle": "سریال هری پاتر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "هری",
+            "پاتر"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T20:35:59.739Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.647Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:21.663Z"
     },
     "lBsLI3q": {
       "video_code": "lBsLI3q",
       "title": "هری پاتر و محفل ققنوس (Harry Potter and the Order of the Phoenix",
-      "sender_name": "منتخب فیلو✅",
+      "sender_name": "منتخب فیلو¹✅",
       "category_id": 21,
       "duration": 8295,
-      "visit_count": 15626,
+      "visit_count": 15638,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -25685,9 +25795,22 @@
             "اچبیاو"
           ],
           "page": 6
+        },
+        {
+          "query": "سریال هری پاتر",
+          "trendTitle": "سریال هری پاتر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "هری",
+            "پاتر"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T20:35:59.739Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.647Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:22.574Z"
     },
     "p6k5fF7": {
       "video_code": "p6k5fF7",
@@ -25695,7 +25818,7 @@
       "sender_name": "گودزیلا",
       "category_id": 3,
       "duration": 7826,
-      "visit_count": 15151,
+      "visit_count": 15154,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -25746,10 +25869,22 @@
             "مرگ"
           ],
           "page": 10
+        },
+        {
+          "query": "سریال هری پاتر",
+          "trendTitle": "سریال هری پاتر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "هری",
+            "پاتر"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T00:25:28.892Z",
-      "lastMetricsFetchedAt": "2026-11-30T00:24:54.493Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.647Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:22.574Z"
     },
     "IlNoIwK": {
       "video_code": "IlNoIwK",
@@ -25757,7 +25892,7 @@
       "sender_name": "سریال جدید",
       "category_id": 3,
       "duration": 8502,
-      "visit_count": 16813,
+      "visit_count": 16822,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -25784,9 +25919,22 @@
             "اچبیاو"
           ],
           "page": 7
+        },
+        {
+          "query": "سریال هری پاتر",
+          "trendTitle": "سریال هری پاتر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "هری",
+            "پاتر"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T20:35:59.739Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.647Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:22.574Z"
     },
     "AMENKpr": {
       "video_code": "AMENKpr",
@@ -25794,7 +25942,7 @@
       "sender_name": "عباس ",
       "category_id": 3,
       "duration": 9425,
-      "visit_count": 44547,
+      "visit_count": 44582,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -25821,9 +25969,22 @@
             "اچبیاو"
           ],
           "page": 7
+        },
+        {
+          "query": "سریال هری پاتر",
+          "trendTitle": "سریال هری پاتر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "هری",
+            "پاتر"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T20:35:59.739Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.647Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:22.574Z"
     },
     "2MQ4HrL": {
       "video_code": "2MQ4HrL",
@@ -25831,7 +25992,7 @@
       "sender_name": "✅کافه فیلم✅",
       "category_id": 3,
       "duration": 9426,
-      "visit_count": 18045,
+      "visit_count": 18061,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
       "active": 1,
@@ -25858,9 +26019,22 @@
             "اچبیاو"
           ],
           "page": 7
+        },
+        {
+          "query": "سریال هری پاتر",
+          "trendTitle": "سریال هری پاتر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "هری",
+            "پاتر"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T20:35:59.739Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.647Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:22.574Z"
     },
     "S7ZDePb": {
       "video_code": "S7ZDePb",
@@ -27550,7 +27724,7 @@
       "sender_name": "امیرسالم",
       "category_id": 1,
       "duration": 102,
-      "visit_count": 70168,
+      "visit_count": 70169,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
       "active": 1,
@@ -27589,10 +27763,20 @@
             "رضایی"
           ],
           "page": 16
+        },
+        {
+          "query": "بغداد",
+          "trendTitle": "بغداد",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 09:40:00 -0800",
+          "trendKeywords": [
+            "بغداد"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-11-26T23:05:47.861Z",
-      "lastMetricsFetchedAt": "2026-11-26T23:05:29.035Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.651Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:20.575Z"
     },
     "yVcoXa9": {
       "video_code": "yVcoXa9",
@@ -68904,34 +69088,6 @@
       "lastTrendMatchedAt": "2026-12-04T17:46:04.160Z",
       "lastMetricsFetchedAt": "2026-12-04T17:45:41.292Z"
     },
-    "i50AGU6": {
-      "video_code": "i50AGU6",
-      "title": "انیمیشن فرشته های مهربان - فصل 1 قسمت 4 - دوبله فارسی",
-      "sender_name": "Mehrshad",
-      "category_id": 21,
-      "duration": 823,
-      "visit_count": 40600,
-      "create_date": "6 سال پیش",
-      "styled_create_date": "6 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "فرشته حسینی",
-          "trendTitle": "فرشته حسینی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 2 Nov 2026 20:30:00 -0800",
-          "trendKeywords": [
-            "فرشته",
-            "حسینی"
-          ],
-          "page": 14
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-03T05:06:09.145Z"
-    },
     "h4Sv7dR": {
       "video_code": "h4Sv7dR",
       "title": "حاضری عشق من باشی/ سکانس عاشقانه سریال آبان با بازی شهاب حسینی و لاله مرزبان",
@@ -73084,46 +73240,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T17:05:51.954Z",
       "lastMetricsFetchedAt": "2026-11-17T17:05:40.799Z"
-    },
-    "uGZ3T3m": {
-      "video_code": "uGZ3T3m",
-      "title": "سلطان قلبها(محمد علی فردین)ایران قدیم",
-      "sender_name": "سعید مهرابی",
-      "category_id": 9,
-      "duration": 63,
-      "visit_count": 14922,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "فردین هدایتی",
-          "trendTitle": "فردین هدایتی",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Tue, 3 Nov 2026 01:20:00 -0800",
-          "trendKeywords": [
-            "فردین",
-            "هدایتی"
-          ],
-          "page": 15
-        },
-        {
-          "query": "محمد شعبانپور",
-          "trendTitle": "محمد شعبانپور",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "شعبانپور"
-          ],
-          "page": 44
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T17:05:51.955Z",
-      "lastMetricsFetchedAt": "2026-11-17T17:05:41.725Z"
     },
     "asum6UJ": {
       "video_code": "asum6UJ",
@@ -85130,33 +85246,6 @@
       "lastTrendMatchedAt": "2026-12-03T22:29:49.908Z",
       "lastMetricsFetchedAt": "2026-12-03T22:29:43.162Z"
     },
-    "ea4hY53": {
-      "video_code": "ea4hY53",
-      "title": "دختر عنکبوتی ایران ،من که باورم نمیشه",
-      "sender_name": "اسنیک مامانی (فالو لطفا)",
-      "category_id": 4,
-      "duration": 31,
-      "visit_count": 40620,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "ایرنا",
-          "trendTitle": "ایرنا",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Mon, 2 Nov 2026 13:00:00 -0800",
-          "trendKeywords": [
-            "ایرنا"
-          ],
-          "page": 69
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-04T02:45:21.888Z"
-    },
     "kEmtjVr": {
       "video_code": "kEmtjVr",
       "title": "تفاوت مدرسه دخترونه و پسرونه-- تو مدرسه های ایران چه خبره(نیما تکیدو)",
@@ -90962,7 +91051,7 @@
       "sender_name": "اسنیک مامانی (فالو لطفا)",
       "category_id": 4,
       "duration": 64,
-      "visit_count": 543385,
+      "visit_count": 543420,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -90980,9 +91069,21 @@
             "۳۵"
           ],
           "page": 26
+        },
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.908Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:14.254Z"
     },
     "umKD8RO": {
       "video_code": "umKD8RO",
@@ -91410,34 +91511,6 @@
       "styled_create_date": "3 سال پیش",
       "active": 1,
       "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سوخو-۳۵",
-          "trendTitle": "سوخو-۳۵",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 3 Nov 2026 18:20:00 -0800",
-          "trendKeywords": [
-            "سوخو",
-            "۳۵"
-          ],
-          "page": 29
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.909Z"
-    },
-    "VVzZ9Wg": {
-      "video_code": "VVzZ9Wg",
-      "title": "سریال دختر سفیر قسمت 35 دوبله فارسی",
-      "sender_name": "دنیایی از فیلم و سریال   ",
-      "category_id": 3,
-      "duration": 3846,
-      "visit_count": 40556,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "active": 1,
-      "can_republish": 0,
       "is_publish_able": 1,
       "status_id": 1,
       "globalTrendSearchMatches": [
@@ -95242,10 +95315,10 @@
       "sender_name": "ابوالفضل",
       "category_id": 9,
       "duration": 64,
-      "visit_count": 46662,
+      "visit_count": 46666,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T16:05:35.355Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:17.204Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -95261,38 +95334,20 @@
             "سیتکس"
           ],
           "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T16:06:04.729Z"
-    },
-    "G5QlVuV": {
-      "video_code": "G5QlVuV",
-      "title": "تصادف زنجیره ای در تهران آزادی حمله تروریستی سیل زلزله",
-      "sender_name": "علی",
-      "category_id": 1,
-      "duration": 10,
-      "visit_count": 40594,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T16:05:35.355Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
+        },
         {
-          "query": "تجاوز آهن و ربات، به عرصه و حریم «برج آزادی»",
-          "trendTitle": "نمایشگاه سیتکس",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 07:20:00 -0800",
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
           "trendKeywords": [
-            "نمایشگاه",
-            "سیتکس"
+            "مازیار",
+            "لرستانی"
           ],
-          "page": 13
+          "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-11-17T16:06:04.729Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
     },
     "ANLQrnF": {
       "video_code": "ANLQrnF",
@@ -121208,34 +121263,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-11-18T08:07:23.246Z"
-    },
-    "M2S1MSt": {
-      "video_code": "M2S1MSt",
-      "title": "مینی سریال چینی اسیر عشق رئیس مافیا شدم قسمت ۸ بازیرنویس چسبیده فارسی",
-      "sender_name": "سایا",
-      "category_id": 3,
-      "duration": 210,
-      "visit_count": 40568,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T07:35:30.367Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "صابر ابر و هانیه توسلی در سریال «مینی‌سیتی»؛ داستانی از خالق «کنکل»",
-          "trendTitle": "کنکل",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 17 Nov 2026 22:40:00 -0800",
-          "trendKeywords": [
-            "کنکل"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T07:35:53.646Z"
     },
     "t3FBhmP": {
       "video_code": "t3FBhmP",
@@ -148148,35 +148175,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T15:45:35.539Z"
     },
-    "KrAMZQB": {
-      "video_code": "KrAMZQB",
-      "title": "فیلم سینمایی کمدی سیازنگی٫دانلود رایگان٫درام اجتماعی ٫کمدی ایرانی",
-      "sender_name": "آی فیلوگرام❤2023❤",
-      "category_id": 3,
-      "duration": 4811,
-      "visit_count": 40587,
-      "create_date": "5 سال پیش",
-      "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T15:45:10.431Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "تامین اجتماعی",
-          "trendTitle": "تامین اجتماعی",
-          "trendTraffic": 10000,
-          "trendPublishedAt": "Wed, 18 Nov 2026 05:10:00 -0800",
-          "trendKeywords": [
-            "تامین",
-            "اجتماعی"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T15:45:35.539Z"
-    },
     "9Kfh4To": {
       "video_code": "9Kfh4To",
       "title": "فیلم سینمایی ایرانی ( ازدواج در وقت اضافه) ۱۳۸۸ اجتماعی کمدی خانوادگی عاشقانه",
@@ -148774,35 +148772,6 @@
       "category_id": 1,
       "duration": 154,
       "visit_count": 48574,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T16:24:44.920Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "وزیر اطلاعات",
-          "trendTitle": "وزیر اطلاعات",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 18 Nov 2026 07:30:00 -0800",
-          "trendKeywords": [
-            "وزیر",
-            "اطلاعات"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T16:26:23.155Z"
-    },
-    "KfZvZZN": {
-      "video_code": "KfZvZZN",
-      "title": "تور اطلاعات سپاه برای اعضای گروهک جیش الظلم",
-      "sender_name": "الناز",
-      "category_id": 1,
-      "duration": 312,
-      "visit_count": 40482,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "lastMetricsFetchedAt": "2026-11-18T16:24:44.920Z",
@@ -150117,35 +150086,6 @@
       "category_id": 9,
       "duration": 30,
       "visit_count": 114914,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:05:14.267Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "محسن فخریزاده",
-          "trendTitle": "محسن فخریزاده",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 18 Nov 2026 01:10:00 -0800",
-          "trendKeywords": [
-            "محسن",
-            "فخریزاده"
-          ],
-          "page": 23
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T17:05:35.952Z"
-    },
-    "9qIt17G": {
-      "video_code": "9qIt17G",
-      "title": "بهترینهای محسن لرستانی صدایی که نباید خاموش شود!",
-      "sender_name": "اسنیک مامانی (فالو لطفا)",
-      "category_id": 9,
-      "duration": 29,
-      "visit_count": 40479,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "lastMetricsFetchedAt": "2026-11-18T17:05:14.267Z",
@@ -180555,34 +180495,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-25T21:56:59.046Z"
     },
-    "ptxkqOG": {
-      "video_code": "ptxkqOG",
-      "title": "دختر کفشدوزکی و گربه سیاه دوبله فارسی.- انیمیشن دختر کفشدوزکی،- کارتون لیدی باگ||",
-      "sender_name": "انیمیشن پلاس منبع تخصصی کارتون و انیمیشن",
-      "category_id": 21,
-      "duration": 1312,
-      "visit_count": 40469,
-      "create_date": "12 ماه پیش",
-      "styled_create_date": "12 ماه پیش",
-      "lastMetricsFetchedAt": "2026-11-25T21:56:12.615Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "لیبی",
-          "trendTitle": "لیبی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 22 Nov 2026 11:40:00 -0800",
-          "trendKeywords": [
-            "لیبی"
-          ],
-          "page": 20
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-25T21:56:59.047Z"
-    },
     "mqlqXv7": {
       "video_code": "mqlqXv7",
       "title": "بهترین ترکیب برای بایرن مونیخ در PES2020 (دو ترکیب آلترنیتیو در یک ویدئو!)",
@@ -195308,34 +195220,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-02T12:20:12.415Z"
     },
-    "wEHopB9": {
-      "video_code": "wEHopB9",
-      "title": "سریال هندی فصل باران قسمت 1 (اول) دوبله فارسی",
-      "sender_name": "سریال نما",
-      "category_id": 3,
-      "duration": 2992,
-      "visit_count": 40486,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T12:20:11.603Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "باران",
-          "trendTitle": "باران",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 2 Dec 2026 04:00:00 -0800",
-          "trendKeywords": [
-            "باران"
-          ],
-          "page": 15
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-02T12:20:12.417Z"
-    },
     "GCdlHhP": {
       "video_code": "GCdlHhP",
       "title": "قسمت پایانی سریال آوای باران",
@@ -196653,35 +196537,6 @@
       "category_id": 3,
       "duration": 56,
       "visit_count": 41934,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-02T23:44:59.676Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "دانشجو معلم",
-          "trendTitle": "دانشجو معلم",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 29 Nov 2026 21:10:00 -0800",
-          "trendKeywords": [
-            "دانشجو",
-            "معلم"
-          ],
-          "page": 14
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-02T23:45:01.516Z"
-    },
-    "EYTsu8Y": {
-      "video_code": "EYTsu8Y",
-      "title": "فیلم مهاجرت خانم معلم قائمشهری | صدف صفرزاده خبرداد",
-      "sender_name": "دنیای فیلم و سریال(فالو=فالو)",
-      "category_id": 3,
-      "duration": 93,
-      "visit_count": 40534,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "lastMetricsFetchedAt": "2026-12-02T23:44:59.676Z",
@@ -198695,35 +198550,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-03T09:15:57.819Z"
     },
-    "K2hkWhK": {
-      "video_code": "K2hkWhK",
-      "title": "مصاحبه خوب و جنجالی جواد خیابانی",
-      "sender_name": "علی فلاحی ::::» سلطان پلاسمای خون ایران",
-      "category_id": 1,
-      "duration": 294,
-      "visit_count": 40460,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T09:15:42.831Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "جواد نکونام",
-          "trendTitle": "جواد نکونام",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 3 Dec 2026 00:30:00 -0800",
-          "trendKeywords": [
-            "جواد",
-            "نکونام"
-          ],
-          "page": 6
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-03T09:15:57.820Z"
-    },
     "xRM5tpe": {
       "video_code": "xRM5tpe",
       "title": "آهنگ شاد جواد یساری در عروسی",
@@ -200095,35 +199921,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-03T12:40:05.620Z"
-    },
-    "JpJFCVU": {
-      "video_code": "JpJFCVU",
-      "title": "فیلم مرد مورچه ای 3 شیدایی کوانتومی با دوبله فارسی",
-      "sender_name": "جواد",
-      "category_id": 3,
-      "duration": 6700,
-      "visit_count": 40500,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-03T15:19:54.232Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "رمزنگاری کوانتومی",
-          "trendTitle": "رمزنگاری کوانتومی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 3 Dec 2026 06:00:00 -0800",
-          "trendKeywords": [
-            "رمزنگاری",
-            "کوانتومی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-03T15:20:17.515Z"
     },
     "gtyI828": {
       "video_code": "gtyI828",
@@ -204424,34 +204221,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-04T08:45:56.485Z"
     },
-    "0OuWAqQ": {
-      "video_code": "0OuWAqQ",
-      "title": "بیوگرافی جالب و شنیدنی آتیلا پسیانی",
-      "sender_name": "هانا کلیپ",
-      "category_id": 1,
-      "duration": 488,
-      "visit_count": 40633,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T08:45:42.674Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "بیوگرافی",
-          "trendTitle": "بیوگرافی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 1 Dec 2026 21:10:00 -0800",
-          "trendKeywords": [
-            "بیوگرافی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-04T08:45:56.485Z"
-    },
     "TFsYeRa": {
       "video_code": "TFsYeRa",
       "title": "فیلم | بیوگرافی هنرپیشه محبوب ایران بهروز وثوقی",
@@ -204894,35 +204663,6 @@
             "عزتاللهی"
           ],
           "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-04T09:25:43.045Z"
-    },
-    "ZxITKj4": {
-      "video_code": "ZxITKj4",
-      "title": "سعید والکور چالش 12 ساعت در یک خانه متروکه و احضار چارلی چارلی",
-      "sender_name": "ویدیو فیلم سینمایی سریال کلیپ",
-      "category_id": 17,
-      "duration": 705,
-      "visit_count": 40520,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T09:25:27.071Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سعید عزتاللهی",
-          "trendTitle": "سعید عزتاللهی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 4 Dec 2026 00:50:00 -0800",
-          "trendKeywords": [
-            "سعید",
-            "عزتاللهی"
-          ],
-          "page": 10
         }
       ],
       "lastTrendMatchedAt": "2026-12-04T09:25:43.045Z"
@@ -207283,36 +207023,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-04T12:25:39.860Z"
-    },
-    "9PXoGQb": {
-      "video_code": "9PXoGQb",
-      "title": "فیلم جنگی و اکشن سلطان شمشیر ها«دوبله فارسی»۲۰۲۴",
-      "sender_name": "✅کافه فیلم✅",
-      "category_id": 3,
-      "duration": 4435,
-      "visit_count": 40638,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T12:25:38.926Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال سلمان فارسی",
-          "trendTitle": "سریال سلمان فارسی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 2 Dec 2026 04:30:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "سلمان",
-            "فارسی"
-          ],
-          "page": 15
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-04T12:25:39.864Z"
     },
     "9olQc3S": {
       "video_code": "9olQc3S",
@@ -213971,7 +213681,7 @@
       "visit_count": 69569,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-05T00:55:43.574Z",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:14.254Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -213986,9 +213696,20 @@
             "مراسم"
           ],
           "page": 13
+        },
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-05T00:55:46.772Z"
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
     },
     "9aYjfq5": {
       "video_code": "9aYjfq5",
@@ -214101,8 +213822,558 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-05T00:55:46.773Z"
+    },
+    "Ozyd8ud": {
+      "video_code": "Ozyd8ud",
+      "title": "نحوه فعالسازی شناسایی دو عاملی در نوبیتکس",
+      "sender_name": "بهترین میکس وکلیپ",
+      "category_id": 2,
+      "duration": 111,
+      "visit_count": 49835,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:10.665Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "نوبیتکس",
+          "trendTitle": "نوبیتکس",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 16:00:00 -0800",
+          "trendKeywords": [
+            "نوبیتکس"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.644Z"
+    },
+    "9fFOcnO": {
+      "video_code": "9fFOcnO",
+      "title": "مازیار لرستانی عزادار شد | گریه های مازیار لرستانی اشک همه را درآورد",
+      "sender_name": "اسنیک مامانی (فالو لطفا)",
+      "category_id": 8,
+      "duration": 167,
+      "visit_count": 477076,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:14.254Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "zx3uaT0": {
+      "video_code": "zx3uaT0",
+      "title": "پشیمانی شهره(مازیار) لرستانی از مرد شدنش // گریه های وحشتناک شهره لرستانی",
+      "sender_name": "اسنیک مامانی (فالو لطفا)",
+      "category_id": 3,
+      "duration": 60,
+      "visit_count": 111206,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:14.254Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "wcKYyup": {
+      "video_code": "wcKYyup",
+      "title": "مازیار لرستانی عزادار شد گریه های مازیار لرستانی اشک همه را درآورد",
+      "sender_name": "نبض تو",
+      "category_id": 8,
+      "duration": 158,
+      "visit_count": 92491,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:14.254Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "ji9PwxI": {
+      "video_code": "ji9PwxI",
+      "title": "مازیار لرستانی عزادار شد | گریه های مازیار لرستانی اشک همه را درآورد",
+      "sender_name": "دنیای فیلم و سریال(فالو=فالو)",
+      "category_id": 3,
+      "duration": 117,
+      "visit_count": 223108,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:14.254Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "YxRyNkK": {
+      "video_code": "YxRyNkK",
+      "title": "حرف های مازیار ( شهره ) لرستانی قبل از تغییر جنسیت ‍‌‎‎‌‎‌‌‎‍‌‎",
+      "sender_name": "الناز",
+      "category_id": 8,
+      "duration": 46,
+      "visit_count": 54529,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:14.254Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "7kh4S3m": {
+      "video_code": "7kh4S3m",
+      "title": "قول علیمردانی در جشن تولد مازیار لرستانی ساقدوش میشم😉",
+      "sender_name": "Bahareh",
+      "category_id": 28,
+      "duration": 46,
+      "visit_count": 109712,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:14.254Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "Q8ZgVA6": {
+      "video_code": "Q8ZgVA6",
+      "title": "فیلم جدید از مازیار لرستانی در فضای مجازی درباره وضعیتش",
+      "sender_name": "military news",
+      "category_id": 3,
+      "duration": 56,
+      "visit_count": 82820,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:14.254Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "rFoDDre": {
+      "video_code": "rFoDDre",
+      "title": "عزادار شدن مایاز لرستانی/ گریه های مازیار لرستانی اشک همه را درآورد",
+      "sender_name": "نبض تو",
+      "category_id": 8,
+      "duration": 117,
+      "visit_count": 83896,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:14.254Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "FSAK0tJ": {
+      "video_code": "FSAK0tJ",
+      "title": "مازیار لرستانی تغییر عقیده داد ، تو تخت خواب خوابیده میگه از مردشدنم بسیار خوشحالم",
+      "sender_name": "اسنیک مامانی (فالو لطفا)",
+      "category_id": 4,
+      "duration": 25,
+      "visit_count": 188432,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:15.503Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "U9OFmWV": {
+      "video_code": "U9OFmWV",
+      "title": "جشن تنهایی مازیار لرستانی در یک کافی شاپ بعد از چند روز بدبیاری",
+      "sender_name": "نبض تو",
+      "category_id": 6,
+      "duration": 119,
+      "visit_count": 58743,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:15.503Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "wouKgKi": {
+      "video_code": "wouKgKi",
+      "title": "اولین حضور مازیار لرستانی با چهره جدید در یک برنامه",
+      "sender_name": "d1400",
+      "category_id": 9,
+      "duration": 14,
+      "visit_count": 155840,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:15.503Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "7S3MSiI": {
+      "video_code": "7S3MSiI",
+      "title": "هدیه خاص آقای مجری در تولد مازیار لرستانی",
+      "sender_name": "اسنیک مامانی (فالو لطفا)",
+      "category_id": 28,
+      "duration": 30,
+      "visit_count": 48947,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:15.503Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "9A715jA": {
+      "video_code": "9A715jA",
+      "title": "ببینید | تغییر صدا و تیپ جدید مازیار لرستانی",
+      "sender_name": "d1400",
+      "category_id": 9,
+      "duration": 22,
+      "visit_count": 47455,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:15.503Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "rn6wf1P": {
+      "video_code": "rn6wf1P",
+      "title": "شهره( مازیار )لرستانی در پاسخ به سوال مدیری آیا عاشق شدین ؟",
+      "sender_name": "نبض تو",
+      "category_id": 4,
+      "duration": 59,
+      "visit_count": 42215,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:15.503Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "S1FxEZw": {
+      "video_code": "S1FxEZw",
+      "title": "عشق دوران دبیرستان مازیار لرستانی )و قرارهای دوتایی بعد ۳۵ سال جدایی",
+      "sender_name": "نبض تو",
+      "category_id": 4,
+      "duration": 20,
+      "visit_count": 67927,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:17.204Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "gSVMSuY": {
+      "video_code": "gSVMSuY",
+      "title": "مازیار لرستانی تغییر عقیده داد ، تو تخت خواب خوابیده میگه از‌مردشدنم بسیارخوشحال",
+      "sender_name": "خبر داغ",
+      "category_id": 6,
+      "duration": 25,
+      "visit_count": 40734,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:17.204Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "tdIf8ZM": {
+      "video_code": "tdIf8ZM",
+      "title": "اولین حضور مازیار لرستانی با چهره جدید در یک برنامه",
+      "sender_name": "ساسان",
+      "category_id": 9,
+      "duration": 14,
+      "visit_count": 40949,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:17.204Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
+    },
+    "sxiVywP": {
+      "video_code": "sxiVywP",
+      "title": "اولین حضور مازیار لرستانی با چهره جدید در یک برنامه",
+      "sender_name": "فرشته ملازم پور",
+      "category_id": 9,
+      "duration": 14,
+      "visit_count": 41720,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T01:35:18.594Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "مازیار لرستانی",
+          "trendTitle": "مازیار لرستانی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
+          "trendKeywords": [
+            "مازیار",
+            "لرستانی"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
     }
   },
-  "totalPagesFetched": 25822,
-  "totalVideosSeen": 412177
+  "totalPagesFetched": 25898,
+  "totalVideosSeen": 413092
 }
