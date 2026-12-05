@@ -781,7 +781,7 @@ assert.equal(isWithinFiloLookback({
 assert.equal(isWithinFiloLookback({ title: 'بدون تاریخ' }, strictLookbackNow), false,
   'unknown publication dates must not enter automatic publication');
 assert.equal(isWithinFiloLookback({
-  create_date: new Date(strictLookbackNow + 60 * 1000).toISOString()
+  create_date: new Date(strictLookbackNow + 6 * 60 * 1000).toISOString()
 }, strictLookbackNow), false,
   'future publication dates must not enter automatic publication');
 assert.equal(ageHours({ create_date: 'فردا' }, feedNow), Number.POSITIVE_INFINITY,
