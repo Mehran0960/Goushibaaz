@@ -57,11 +57,49 @@ assert.equal(parsed.structuredWatchCount, 4);
 assert.equal(parsed.counterMismatch, true);
 assert.equal(parsed.parseStatus, 'ok');
 
+assert.equal(parsed.primaryCount, 5);
+assert.equal(parsed.counterSource, 'displayed_visit');
+assert.equal(parsed.diagnostics.hasVideoObject, true);
+assert.equal(parsed.diagnostics.hasDisplayedVisitCounter, true);
+
+const structuredOnlyPage = [
+  '<html><head>',
+  '<script type="application/ld+json">',
+  JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: 'Structured-only sample',
+    interactionStatistic: {
+      '@type': 'InteractionCounter',
+      interactionType: 'https://schema.org/WatchAction',
+      userInteractionCount: '۷۲'
+    }
+  }),
+  '</script></head><body><p>Player details load separately.</p></body></html>'
+].join('');
+const structuredOnly = parsePublicVideoPage(structuredOnlyPage);
+assert.equal(structuredOnly.publicVisits, null);
+assert.equal(structuredOnly.structuredWatchCount, 72);
+assert.equal(structuredOnly.primaryCount, 72);
+assert.equal(structuredOnly.counterSource, 'jsonld_watch_action');
+assert.equal(structuredOnly.parseStatus, 'structured_only');
+assert.equal(structuredOnly.diagnostics.hasJsonLd, true);
+assert.equal(structuredOnly.diagnostics.hasVideoObject, true);
+assert.equal(structuredOnly.diagnostics.hasStructuredWatchCount, true);
+
+
 assert.equal(extractSpanCounter('<span class="unrelated">999</span>', 'visit'), null);
 assert.equal(
   parsePublicVideoPage('<html><body><span class="favorite">4</span></body></html>').parseStatus,
   'public_counter_missing'
 );
+
+
+const missingDiagnostics = parsePublicVideoPage('<html><body><p>temporary page</p></body></html>');
+assert.equal(missingDiagnostics.parseStatus, 'public_counter_missing');
+assert.equal(missingDiagnostics.diagnostics.hasJsonLd, false);
+assert.equal(missingDiagnostics.diagnostics.hasVideoObject, false);
+assert.equal(missingDiagnostics.diagnostics.hasStructuredWatchCount, false);
 
 const verified = getVerifiedPosts({
   posts: [
@@ -88,10 +126,29 @@ const growth = calculateGrowth({
     { checkedAt: '2026-12-05T12:00:00Z', publicVisits: 160 }
   ]
 });
-assert.equal(growth.deltaVisits, 60);
+assert.equal(growth.deltaCount, 60);
 assert.equal(growth.elapsedHours, 12);
-assert.equal(growth.visitsPerHour, 5);
+assert.equal(growth.countPerHour, 5);
 assert.equal(growth.counterDecreased, false);
+
+const structuredGrowth = calculateGrowth({
+  snapshots: [
+    { checkedAt: '2026-12-05T00:00:00Z', primaryCount: 20, counterSource: 'jsonld_watch_action' },
+    { checkedAt: '2026-12-05T12:00:00Z', primaryCount: 50, counterSource: 'jsonld_watch_action' }
+  ]
+});
+assert.equal(structuredGrowth.deltaCount, 30);
+assert.equal(structuredGrowth.countPerHour, 2.5);
+assert.equal(structuredGrowth.counterSource, 'jsonld_watch_action');
+
+const mixedSourceGrowth = calculateGrowth({
+  snapshots: [
+    { checkedAt: '2026-12-05T00:00:00Z', primaryCount: 20, counterSource: 'jsonld_watch_action' },
+    { checkedAt: '2026-12-05T12:00:00Z', primaryCount: 50, counterSource: 'displayed_visit' }
+  ]
+});
+assert.equal(mixedSourceGrowth, null);
+
 
 const decrease = calculateGrowth({
   snapshots: [
