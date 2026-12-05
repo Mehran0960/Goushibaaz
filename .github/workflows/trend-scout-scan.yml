@@ -3,7 +3,7 @@ name: YouTube trend scout ingestion
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "2,32 * * * *"
   push:
     branches:
       - main
@@ -52,16 +52,22 @@ jobs:
             }
 
             const itemsById = new Map();
+            const lookbackStart = Date.now() - 168 * 60 * 60 * 1000;
+            const nowMs = Date.now();
+            const isRecentVideo = item => {
+              const publishedAt = Date.parse(item?.snippet?.publishedAt || "");
+              return Number.isFinite(publishedAt) && publishedAt >= lookbackStart && publishedAt <= nowMs;
+            };
             const chart = await youtube("videos", {
               part: "snippet,statistics,contentDetails,status",
               chart: "mostPopular",
               maxResults: 50
             });
             for (const item of chart.items || []) {
-              if (item?.id) itemsById.set(String(item.id), item);
+              if (item?.id && isRecentVideo(item)) itemsById.set(String(item.id), item);
             }
 
-            // Search API costs more quota, so run one rotating query every 30 minutes.
+            // Search API costs more quota; the scheduler runs one rotating query every 30 minutes.
             const minute = new Date().getUTCMinutes();
             if (minute % 30 < 10) {
               const queries = [
@@ -80,7 +86,7 @@ jobs:
                 order: "viewCount",
                 q: query,
                 relevanceLanguage: "fa",
-                publishedAfter: new Date(Date.now() - 72 * 60 * 60 * 1000).toISOString(),
+                publishedAfter: new Date(lookbackStart).toISOString(),
                 maxResults: 50
               });
               const ids = [...new Set((search.items || [])
@@ -94,12 +100,12 @@ jobs:
                   id: ids.slice(0, 50).join(",")
                 });
                 for (const item of details.items || []) {
-                  if (item?.id) itemsById.set(String(item.id), item);
+                  if (item?.id && isRecentVideo(item)) itemsById.set(String(item.id), item);
                 }
               }
             }
 
-            const items = [...itemsById.values()].slice(0, 100);
+            const items = [...itemsById.values()].filter(isRecentVideo).slice(0, 100);
             const identityToken = await core.getIDToken("goushibaaz-trend-scout");
             const response = await fetch(
               "https://goushibaaz-trend-scout.m-hoseyni-6966.workers.dev/actions/ingest-youtube",
