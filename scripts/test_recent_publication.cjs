@@ -17,6 +17,14 @@ assert.equal(parsePublicationTimestamp('2026-12-01T12:00:00.000Z'), within);
 assert.equal(parsePublicationTimestamp(String(Math.floor(within / 1000))), within);
 assert.equal(parsePublicationTimestamp(String(within)), within);
 assert.equal(parsePublicationTimestamp('not-a-date'), null);
+assert.equal(parsePublicationTimestamp('2026'), null,
+  'year-only metadata is ambiguous and must not satisfy the publication-date gate');
+assert.equal(parsePublicationTimestamp('December 4, 2026'), null,
+  'free-form dates must be treated as unverified');
+assert.equal(parsePublicationTimestamp('2026-12-04'), Date.parse('2026-12-04T00:00:00.000Z'),
+  'unambiguous ISO calendar dates may be used conservatively');
+assert.equal(parsePublicationTimestamp('2026-02-31'), null,
+  'invalid calendar dates must be rejected');
 assert.equal(publicationAgeHours(within, now), 96);
 assert.equal(isPublishedWithinLookback(within, now), true);
 assert.equal(isPublishedWithinLookback(outside, now), false);
