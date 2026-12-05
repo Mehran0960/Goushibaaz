@@ -55,6 +55,7 @@ const {
   update24HourCandidateCatalog,
   candidateAccelerationEvidence,
   candidateRecencyMomentumEvidence,
+  isPermissionHintFallbackCandidate,
   isInsufficientAccelerationSampleReason,
   classifyAudienceFit,
   durationPreferenceScore,
@@ -308,6 +309,31 @@ const staleStrongMomentum = candidateRecencyMomentumEvidence({
   accelerationEvidence: { passed:true, velocityPerMinute:0.13, accelerationPerMinute:0.02, sampleCount:6, metric:'views' }
 });
 assert.equal(staleStrongMomentum.passed,true);
+
+const permissionHintFallbackEligible = {
+  item: { can_republish: 1, title: 'ویدئوی دارای مجوز بازنشر' },
+  ageHours: 96,
+  accelerationEvidence: { passed: false, sampleCount: 6, metric: 'views' },
+  momentum: { sampleCount: 6 }
+};
+assert.equal(isPermissionHintFallbackCandidate(permissionHintFallbackEligible), true,
+  'when velocity telemetry stalls, a recent item with explicit feed permission and three independent samples may proceed to authoritative detail checks');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...permissionHintFallbackEligible,
+  item: { ...permissionHintFallbackEligible.item, can_republish: 0 }
+}), false, 'the recovery fallback must require an explicit positive feed permission hint');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...permissionHintFallbackEligible,
+  ageHours: 169
+}), false, 'the recovery fallback must not promote stale sources older than seven days');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...permissionHintFallbackEligible,
+  ageHours: Number.POSITIVE_INFINITY
+}), false, 'unknown-age sources must not use the recovery fallback');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...permissionHintFallbackEligible,
+  accelerationEvidence: { passed: false, sampleCount: 2 }
+}), false, 'the recovery fallback must still wait for three independent observations');
 const unknownFastMomentum = candidateRecencyMomentumEvidence({
   ageHours:Number.POSITIVE_INFINITY,
   accelerationEvidence: { passed:true, velocityPerMinute:0.15, accelerationPerMinute:0.01, sampleCount:5, metric:'views' }
