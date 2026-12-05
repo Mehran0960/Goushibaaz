@@ -1,6 +1,11 @@
 name: Filo public view metrics
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/filo_public_metrics.cjs"
+      - ".github/workflows/filo-public-view-metrics.yml"
   schedule:
     - cron: "23 6,18 * * *"
   workflow_dispatch:
