@@ -1489,8 +1489,8 @@ assert.equal(playAccelerator.hasPositiveAcceleration, true,
   'a positive increase in play velocity across three observations must pass');
 assert.equal(stableVelocity.hasPositiveAcceleration, false,
   'acceleration remains zero when positive play velocity is flat');
-assert.equal(stableVelocity.growthGatePassed, false,
-  'flat play velocity acceleration is not publishable under the acceleration-first gate');
+assert.equal(stableVelocity.growthGatePassed, true,
+  'fresh content with three independent samples and positive measured play velocity qualifies without acceleration');
 assert.equal(viewAccelerator.accelerationEvidence.metric, 'views');
 assert.equal(viewAccelerator.hasPositiveAcceleration, true,
   'views acceleration is the fallback only when a play counter is unavailable');
@@ -1503,17 +1503,22 @@ assert.equal(flatPlayView.playCounterZeroStalled, false);
 assert.equal(flatPlayView.hasPositiveAcceleration, false,
   'a nonzero but flat play counter must not be bypassed by growing views');
 assert.equal(flatPlayView.growthGatePassed, false);
-assert.equal(stableView.growthGatePassed, false,
-  'stable view velocity without positive acceleration is not publishable');
+assert.equal(stableView.growthGatePassed, true,
+  'fresh content with three independent samples and positive measured views qualifies without acceleration');
 assert.equal(stableView.hasPositiveAcceleration, false,
   'flat view velocity must not be mistaken for positive acceleration');
 
-assert.equal(candidateAccelerationEvidence({
+const flatPlayVelocityEvidence = candidateAccelerationEvidence({
   playMetric:{available:true,value:100},
   hasPositivePlayGrowth:true,
   momentum:{playsSampleCount:3,playsPerMinute:4,playsAccelerationAvailable:true,playsAccelerationPerMinute:0}
+});
+assert.equal(flatPlayVelocityEvidence.passed,true,
+  'three independent samples with positive play velocity pass the base freshness subgate without acceleration');
+assert.equal(candidateRecencyMomentumEvidence({
+  ageHours:48, accelerationEvidence:flatPlayVelocityEvidence
 }).passed,false,
-  'positive play velocity without positive acceleration is not sufficient');
+  'the age-adaptive gate still requires positive acceleration once content is older than 24 hours');
 
 const lowPlayVelocity = candidateAccelerationEvidence({
   playMetric:{available:true,value:10},
