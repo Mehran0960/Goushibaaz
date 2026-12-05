@@ -276,3 +276,14 @@ https://goushibaaz-video-hub.m-hoseyni-6966.workers.dev/
 - صفحهٔ اختصاصی پاسخ ۲۰۰، canonical یکتا، عنوان/شرح، thumbnail و iframe ثابت داشته باشد.
 - VideoObject و sitemap با همان عنوان، شرح، thumbnail، تاریخ و player URL هم‌خوان باشند.
 - تست زندهٔ Worker و بررسی Search Console انجام شود. ادعای رشد گوگل فقط با دادهٔ Search Console و تغییر بازدید فیلو گزارش می‌شود.
+
+
+## ۱۳. وضعیت عملیاتی پس از استقرار SEO و رفع تازگی کاتالوگ — ۵ دسامبر ۲۰۲۶
+
+- PRهای ۱۲۷ و ۱۲۸ ادغام شدند. Worker روی Cloudflare به‌روزرسانی شد و کاتالوگ را ابتدا از GitHub Contents API با media type خام می‌خواند؛ raw GitHub و jsDelivr fallback هستند. TTL پاسخ API پنج دقیقه است.
+- smoke test زنده برای کاتالوگ، صفحهٔ اختصاصی، sitemap و robots موفق بود. شناسهٔ آخرین ویدئوی native در زمان snapshot: pg6xhNu؛ صفحهٔ آن VideoObject، thumbnail، canonical و player_loc دارد.
+- کاتالوگ ۳۶ ویدئوی public_verified را فهرست می‌کند؛ ۲۲ مورد در snapshot فعلی thumbnail معتبر از صفحهٔ عمومی فیلو دارند. برای موارد فاقد thumbnail، VideoObject کامل/thumbnail ساختگی تولید نمی‌شود.
+- سازندهٔ کاتالوگ توضیح‌های ذخیره‌شده را نیز دوباره اعتبارسنجی می‌کند؛ CTA، عبارت‌های عمومی و متن‌های تبلیغاتی تکراری به عنوان مستند ویدئو fallback می‌شوند.
+- مسیر native در همان روز یک انتشار تازه با وضعیت public_verified ثبت کرد؛ سقف مشترک ۳۶/۲۴h، فاصلهٔ ۴۰ دقیقه و تمام گیت‌های مجوز دست‌نخورده‌اند.
+- **مرحلهٔ Google Search Console باز است:** property دقیق URL-prefix برابر https://goushibaaz-video-hub.m-hoseyni-6966.workers.dev/ باید توسط مالک حساب Google ساخته شود. مقدار google-site-verification را از روش HTML tag بردارید و به عامل اجرایی بدهید؛ پس از درج آن در head صفحهٔ اصلی و استقرار، verification را تکمیل و sitemap را ثبت کنید.
+- تا زمان تأیید مالکیت و مشاهدهٔ دادهٔ واقعی Search Console، وضعیت «Google organic traffic» فقط آمادهٔ crawl/اندازه‌گیری است؛ هیچ ادعای ایندکس، رتبه یا بازدید منتسب به گوگل نکنید.
