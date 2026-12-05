@@ -1791,7 +1791,15 @@ function primaryEditorialTitleSegment(value) {
   // slashes or semicolons. Select the first complete, subject-bearing clause.
   const valid = parts.find(part => part.length >= FILO_TITLE_MIN_CHARS &&
     !editorialTitleQualityReason(part) && !hasIncompleteEditorialTitle(part));
-  return valid || '';
+  if (!valid) return original;
+  const firstTokens = editorialTitleTokens(valid);
+  const suffixTokens = new Set(editorialTitleTokens(
+    parts.slice(parts.indexOf(valid) + 1).join(' ')
+  ));
+  const repeatedSubjectTokens = firstTokens.filter(token => suffixTokens.has(token)).length;
+  // Do not interpret normal artist/song or title/subtitle punctuation as a
+  // category boundary. Trim only when the trailing fragments repeat the same subject.
+  return repeatedSubjectTokens >= Math.min(2, firstTokens.length) ? valid : original;
 }
 
 function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCode = '') {
