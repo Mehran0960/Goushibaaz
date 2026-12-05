@@ -311,12 +311,38 @@ function filoTitleIsUsable(value) {
   return new Set(meaningfulFiloTitleTokens(normalized)).size >= 2;
 }
 
+/**
+ * Last-mile Filo title guard shared by native reposts and licensed-source uploads.
+ * It normalizes the final value but never truncates an overlong title or invents facts.
+ */
+function validateFiloTitleForSubmit(value) {
+  const title = normalizeFiloTitleText(value);
+  const length = title.length;
+  if (!title) return { ok: false, title: '', length: 0, reason: 'title_empty_after_normalization' };
+  if (length < 20 || length > FILO_TITLE_LIMIT) {
+    return { ok: false, title, length, reason: 'title_length_out_of_policy' };
+  }
+  if (!filoTitleIsUsable(title)) {
+    return { ok: false, title, length, reason: 'title_editorial_quality_failed' };
+  }
+  const meaningful = meaningfulFiloTitleTokens(title);
+  const unique = new Set(meaningful);
+  if (meaningful.length >= 5 && unique.size / meaningful.length < 0.75) {
+    return { ok: false, title, length, reason: 'title_keyword_stuffing' };
+  }
+  if ((title.match(/[\\/|]/gu) || []).length > 1) {
+    return { ok: false, title, length, reason: 'title_metadata_separator_stuffing' };
+  }
+  return { ok: true, title, length, reason: null };
+}
+
 const FILO_TITLE_QUALITY_WORDS = new Set([
   'سریال', 'انیمیشن', 'کارتون', 'برنامه', 'کودک', 'قسمت', 'پارت', 'فصل',
   'دانلود', 'جدید', 'تازه', 'کلیپ', 'ویدیو', 'ویدئو', 'فیلم', 'ترکی',
   'آهنگ', 'اهنگ', 'موزیک', 'موسیقی', 'ترانه',
   'زیبا', 'قشنگ', 'جذاب', 'عالی', 'خوب', 'باحال', 'دیدنی', 'جالب', 'بامزه',
   'شاد', 'احساسی', 'عاشقانه', 'رمانتیک', 'دوست', 'داشتنی', 'داشتین', 'داشتید',
+  'بسیار', 'خیلی', 'محتوا', 'محتوای', 'هوش', 'مصنوعی', 'داستان', 'حیوانات', 'طنز', 'جذابیت',
   'باورنکردنی', 'فوق', 'العاده', 'بهترین', 'محشر', 'دلنشین',
   'تصویر', 'تصاویر', 'روایت', 'لحظه'
 ]);
@@ -480,4 +506,4 @@ function appendFiloCallToAction(description, maxChars = 1100) {
   return [fallbackBody, FILO_STANDARD_CTA].filter(Boolean).join('\n\n');
 }
 
-module.exports = { looksRelevant, persianTitle, persianFiloTitle, fitShortTitle, buildFiloSourceTitle, appendFiloCallToAction, FILO_STANDARD_CTA };
+module.exports = { looksRelevant, persianTitle, persianFiloTitle, fitShortTitle, buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction, FILO_STANDARD_CTA };
