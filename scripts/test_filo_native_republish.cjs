@@ -312,43 +312,38 @@ assert.equal(staleStrongMomentum.passed,true);
 
 const permissionHintFallbackEligible = {
   item: { can_republish: 1, title: 'ویدئوی دارای مجوز بازنشر' },
-  ageHours: 96,
+  ageHours: 48,
   playMetric: { available: false, value: null },
-  viewMetric: { available: true, value: 120 },
-  accelerationEvidence: { passed: false, sampleCount: 6, metric: 'views' },
-  momentum: { sampleCount: 6 }
+  viewMetric: { available: true, value: 120 }
 };
 assert.equal(isPermissionHintFallbackCandidate(permissionHintFallbackEligible), true,
-  'when velocity telemetry stalls, a recent item with explicit feed permission and a current metric observation may proceed to authoritative detail checks');
-const oneSamplePermissionHint = {
-  ...permissionHintFallbackEligible,
-  accelerationEvidence: { passed: false, sampleCount: 1, metric: null },
-  momentum: { sampleCount: 1 }
-};
-assert.equal(isPermissionHintFallbackCandidate(oneSamplePermissionHint), true,
-  'one current numeric counter observation is enough for detail-only fallback when Filo explicitly hints republish permission');
-assert.equal(isPermissionHintFallbackCandidate({
-  ...oneSamplePermissionHint,
-  playMetric: { available: false, value: null },
-  viewMetric: { available: false, value: null }
-}), false, 'the permission fallback must require at least one current numeric source counter');
+  'a recent source with a current counter can proceed to authoritative detail checks when velocity is unavailable');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   item: { ...permissionHintFallbackEligible.item, can_republish: 0 }
-}), false, 'the recovery fallback must require an explicit positive feed permission hint');
+}), true, 'a false feed permission bit must not suppress a bounded detail probe because the detail endpoint is authoritative');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
-  ageHours: 169
-}), false, 'the recovery fallback must not promote stale sources older than seven days');
+  item: { title: 'ویدئوی دارای مجوز بازنشر' }
+}), true, 'a missing feed permission bit must not suppress a bounded detail probe');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...permissionHintFallbackEligible,
+  playMetric: { available: false, value: null },
+  viewMetric: { available: false, value: null }
+}), false, 'the detail probe must require at least one current numeric source counter');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...permissionHintFallbackEligible,
+  ageHours: 73
+}), false, 'the detail probe must not include sources older than the 72-hour freshness window');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   ageHours: Number.POSITIVE_INFINITY
-}), false, 'unknown-age sources must not use the recovery fallback');
+}), false, 'unknown-age sources must not use the detail probe fallback');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   accelerationEvidence: { passed: false, sampleCount: 0 },
   momentum: { sampleCount: 0 }
-}), false, 'the recovery fallback must still require at least one current observation');
+}), true, 'a current numeric feed counter is sufficient for detail-only probing without a velocity history');
 const unknownFastMomentum = candidateRecencyMomentumEvidence({
   ageHours:Number.POSITIVE_INFINITY,
   accelerationEvidence: { passed:true, velocityPerMinute:0.15, accelerationPerMinute:0.01, sampleCount:5, metric:'views' }
