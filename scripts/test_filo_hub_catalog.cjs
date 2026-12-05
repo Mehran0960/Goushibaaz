@@ -7,6 +7,7 @@ const {
   buildCatalog,
   extractVideoCode,
   safeThumbnailUrl,
+  cleanDescription,
   extractPublicMetadata,
   enrichCatalog
 } = require('./build_filo_hub_catalog.cjs');
@@ -18,6 +19,19 @@ assert.equal(extractVideoCode({ newVideoCode: '', publicUrl: 'http://ifilo.net/v
 assert.equal(safeThumbnailUrl('https://star.ifilo.net/filo/video/a/b/thumb.webp'), 'https://star.ifilo.net/filo/video/a/b/thumb.webp');
 assert.equal(safeThumbnailUrl('https://evil.example/filo/video/thumb.webp'), null);
 assert.equal(safeThumbnailUrl('http://star.ifilo.net/filo/video/thumb.webp'), null);
+
+assert.equal(
+  cleanDescription('این ویدئو دربارهٔ «طنز سارا عقابی / گداهای قدیم» است. این ویدیو رو دوست داشتین؟', 'طنز سارا عقابی گداهای قدیم'),
+  'طنز سارا عقابی گداهای قدیم'
+);
+assert.equal(
+  cleanDescription('کارتون و انیمیشن بسیار بسیار بسیار جذاب و دیدنی و پر مخاطب از باب اسفنجی', 'باب اسفنجی جدید'),
+  'باب اسفنجی جدید'
+);
+assert.equal(
+  cleanDescription('باب و پاتریک 👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.', 'عنوان اصلی'),
+  'باب و پاتریک'
+);
 
 const metadata = extractPublicMetadata(
   '<html><head><meta property="og:image" content="https://star.ifilo.net/filo/video/a/b/thumb.webp">' +
