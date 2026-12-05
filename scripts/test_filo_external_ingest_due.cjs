@@ -23,6 +23,7 @@ assert.equal(unrecognized.discoveryDue, false);
 for (const status of [
   'public_verified',
   'filo_publication_pacing_deferred',
+  'filo_global_publish_gate_blocked',
   'no_candidate_passed_measured_velocity_gate',
   'no_recent_feed_candidates',
   'no_feed_candidates_after_safety_filters',
@@ -124,7 +125,7 @@ assert.equal(atSharedCap.discoveryDue, true,
   'the shared publication cap must not block read-only global discovery');
 
 const activeAccountCooldown = evaluateExternalIngestDue({
-  nativeReport,
+  nativeReport: { status: 'filo_global_publish_gate_blocked' },
   nativeState: {
     posts: [],
     accountRepublishQuotaCooldown: {
