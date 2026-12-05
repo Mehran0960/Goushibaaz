@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-05T21:55:44.484Z",
-  "trendsFetchedAt": "2026-12-05T21:55:07.187Z",
+  "updatedAt": "2026-12-05T22:15:49.815Z",
+  "trendsFetchedAt": "2026-12-05T22:15:15.287Z",
   "trends": [
     {
       "title": "برنتفورد مقابل منچستر سیتی",
@@ -14,7 +14,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sat, 5 Dec 2026 11:30:00 -0800",
-      "ageHours": 2.4
+      "ageHours": 2.8
     },
     {
       "title": "brentford vs man city",
@@ -24,9 +24,18 @@
         "man",
         "city"
       ],
-      "traffic": 500,
+      "traffic": 1000,
       "publishedAt": "Sat, 5 Dec 2026 11:40:00 -0800",
-      "ageHours": 2.3
+      "ageHours": 2.6
+    },
+    {
+      "title": "رافینیا",
+      "keywords": [
+        "رافینیا"
+      ],
+      "traffic": 500,
+      "publishedAt": "Sat, 5 Dec 2026 13:40:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "نضال حسن",
@@ -36,26 +45,16 @@
       ],
       "traffic": 500,
       "publishedAt": "Sat, 5 Dec 2026 11:40:00 -0800",
-      "ageHours": 2.3
+      "ageHours": 2.6
     },
     {
-      "title": "گاوی",
+      "title": "barcelona",
       "keywords": [
-        "گاوی"
+        "barcelona"
       ],
       "traffic": 200,
-      "publishedAt": "Sat, 5 Dec 2026 12:40:00 -0800",
-      "ageHours": 1.3
-    },
-    {
-      "title": "منچستر سیتی",
-      "keywords": [
-        "منچستر",
-        "سیتی"
-      ],
-      "traffic": 200,
-      "publishedAt": "Sat, 5 Dec 2026 12:40:00 -0800",
-      "ageHours": 1.3
+      "publishedAt": "Sat, 5 Dec 2026 13:50:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "لواندوفسکی",
@@ -64,7 +63,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sat, 5 Dec 2026 12:20:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "یامال",
@@ -73,7 +72,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sat, 5 Dec 2026 12:20:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "برشلونة ضد سلتا فيغو",
@@ -85,7 +84,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sat, 5 Dec 2026 12:00:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.3
     },
     {
       "title": "جواد عزتی",
@@ -95,7 +94,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sat, 5 Dec 2026 12:00:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.3
     },
     {
       "title": "سیتی",
@@ -104,7 +103,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 5 Dec 2026 13:20:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     }
   ],
   "queries": {
@@ -130,29 +129,6 @@
       "completedAt": "2026-12-03T02:04:28.542Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-03T02:04:28.542Z"
-    },
-    "فوتبال دورتموند بایر لورکوزن گزارش محمد معصومی": {
-      "query": "فوتبال دورتموند - بایر لورکوزن (گزارش محمد معصومی)",
-      "normalized": "فوتبال دورتموند بایر لورکوزن گزارش محمد معصومی",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 10,
-      "videosSeen": 84,
-      "createdAt": "2026-11-29T21:58:53.813Z",
-      "lastAttemptAt": "2026-12-02T22:04:58.603Z",
-      "lastError": null,
-      "trendTitle": "دورتموند",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 2 Dec 2026 13:30:00 -0800",
-      "trendKeywords": [
-        "دورتموند"
-      ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-02T22:04:58.603Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-02T22:04:58.603Z"
     },
     "کومو": {
       "query": "کومو",
@@ -522,27 +498,6 @@
       "termination": "empty_page",
       "completedAt": "2026-12-04T08:45:56.479Z"
     },
-    "خلاصه بازی دپورتیوو بارسلونا ۱ ۵ هفته چهاردهم لالیگا اسپانیا دیجی کالا مگ": {
-      "query": "خلاصه بازی دپورتیوو – بارسلونا؛ ۱ – ۵ (هفته چهاردهم لالیگا اسپانیا) • دیجی‌کالا مگ",
-      "normalized": "خلاصه بازی دپورتیوو بارسلونا ۱ ۵ هفته چهاردهم لالیگا اسپانیا دیجی کالا مگ",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T08:14:05.382Z",
-      "lastAttemptAt": "2026-12-02T21:09:56.188Z",
-      "lastError": null,
-      "trendTitle": "رافینیا",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Wed, 2 Dec 2026 12:50:00 -0800",
-      "trendKeywords": [
-        "رافینیا"
-      ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T21:09:56.188Z"
-    },
     "کارلوس توز": {
       "query": "کارلوس توز",
       "normalized": "کارلوس توز",
@@ -706,54 +661,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-03T14:15:34.813Z"
     },
-    "اعزام ۵ هزار مددجوی کمیته امداد آذربایجان شرقی به مشهد مقدس در قالب طرح شوق زیارت": {
-      "query": "اعزام ۵ هزار مددجوی کمیته امداد آذربایجان شرقی به مشهد مقدس در قالب طرح شوق زیارت",
-      "normalized": "اعزام ۵ هزار مددجوی کمیته امداد آذربایجان شرقی به مشهد مقدس در قالب طرح شوق زیارت",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T13:14:04.527Z",
-      "lastAttemptAt": "2026-12-02T21:39:51.856Z",
-      "lastError": null,
-      "trendTitle": "کمیته امداد امام خمینی",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 2 Dec 2026 13:20:00 -0800",
-      "trendKeywords": [
-        "کمیته",
-        "امداد",
-        "امام",
-        "خمینی"
-      ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T21:39:51.856Z"
-    },
-    "اعزام ۴۴ زائر اولی مددجوی کمیته امداد گیلان به مشهد مقدس": {
-      "query": "اعزام ۴۴ زائر اولی مددجوی کمیته امداد گیلان به مشهد مقدس",
-      "normalized": "اعزام ۴۴ زائر اولی مددجوی کمیته امداد گیلان به مشهد مقدس",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T13:14:04.527Z",
-      "lastAttemptAt": "2026-12-02T21:39:51.856Z",
-      "lastError": null,
-      "trendTitle": "کمیته امداد امام خمینی",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 2 Dec 2026 13:20:00 -0800",
-      "trendKeywords": [
-        "کمیته",
-        "امداد",
-        "امام",
-        "خمینی"
-      ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T21:39:51.856Z"
-    },
     "سریال سلمان فارسی": {
       "query": "سریال سلمان فارسی",
       "normalized": "سریال سلمان فارسی",
@@ -803,31 +710,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-04T14:55:32.850Z"
     },
-    "تلویزیون چه فوتبال هایی پخش می کند": {
-      "query": "تلویزیون چه فوتبال‌هایی پخش می‌کند؟",
-      "normalized": "تلویزیون چه فوتبال هایی پخش می کند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T19:24:20.475Z",
-      "lastAttemptAt": "2026-12-02T21:09:56.188Z",
-      "lastError": null,
-      "trendTitle": "بازی بارسلونا امشب پخش زنده",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 2 Dec 2026 12:40:00 -0800",
-      "trendKeywords": [
-        "بازی",
-        "بارسلونا",
-        "امشب",
-        "پخش",
-        "زنده"
-      ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T21:09:56.188Z"
-    },
     "بیبیسی": {
       "query": "بیبیسی",
       "normalized": "بیبیسی",
@@ -848,29 +730,6 @@
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T13:55:51.908Z"
-    },
-    "alejandro balde novedad en la convocatoria de hansi flick": {
-      "query": "Alejandro Balde, novedad en la convocatoria de Hansi Flick",
-      "normalized": "alejandro balde novedad en la convocatoria de hansi flick",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T20:14:12.188Z",
-      "lastAttemptAt": "2026-12-02T22:04:58.603Z",
-      "lastError": null,
-      "trendTitle": "barcelona",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 2 Dec 2026 12:30:00 -0800",
-      "trendKeywords": [
-        "barcelona"
-      ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-02T22:04:58.603Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-02T22:04:58.603Z"
     },
     "فوتبال برنتفورد آرسنال گزارش رضا محمدعلی": {
       "query": "فوتبال برنتفورد - آرسنال (گزارش رضا محمدعلی)",
@@ -894,72 +753,28 @@
       "termination": "empty_page",
       "completedAt": "2026-12-03T15:20:17.496Z"
     },
-    "بازی بارسلونا امشب پخش زنده": {
-      "query": "بازی بارسلونا امشب پخش زنده",
-      "normalized": "بازی بارسلونا امشب پخش زنده",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 5,
-      "createdAt": "2026-12-02T21:09:14.857Z",
-      "lastAttemptAt": "2026-12-02T21:09:56.189Z",
-      "lastError": null,
-      "trendTitle": "بازی بارسلونا امشب پخش زنده",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 2 Dec 2026 12:40:00 -0800",
-      "trendKeywords": [
-        "بازی",
-        "بارسلونا",
-        "امشب",
-        "پخش",
-        "زنده"
-      ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T21:09:56.189Z"
-    },
     "رافینیا": {
       "query": "رافینیا",
       "normalized": "رافینیا",
-      "nextPage": 13,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 12,
-      "videosSeen": 170,
+      "pagesFetched": 17,
+      "videosSeen": 262,
       "createdAt": "2026-12-02T21:09:14.857Z",
-      "lastAttemptAt": "2026-12-02T21:09:56.193Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.581Z",
       "lastError": null,
       "trendTitle": "رافینیا",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Wed, 2 Dec 2026 12:50:00 -0800",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sat, 5 Dec 2026 13:40:00 -0800",
       "trendKeywords": [
         "رافینیا"
       ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T21:09:56.193Z"
-    },
-    "بارسلونا در این فصل از زمان حضور فلیک بیشترین تعداد امتیاز را پس از گذشت ۱۴ هفته کسب کرده است rrr erc usb": {
-      "query": "بارسلونا در این فصل، از زمان حضور فلیک، بیشترین تعداد امتیاز را پس از گذشت ۱۴ هفته کسب کرده است. #rrr #erc #usb",
-      "normalized": "بارسلونا در این فصل از زمان حضور فلیک بیشترین تعداد امتیاز را پس از گذشت ۱۴ هفته کسب کرده است rrr erc usb",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T21:09:14.857Z",
-      "lastAttemptAt": "2026-12-02T21:09:56.193Z",
-      "lastError": null,
-      "trendTitle": "رافینیا",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Wed, 2 Dec 2026 12:50:00 -0800",
-      "trendKeywords": [
-        "رافینیا"
-      ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T21:09:56.193Z"
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-05T22:15:49.581Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-05T22:15:49.581Z"
     },
     "آنتن زنده": {
       "query": "آنتن زنده",
@@ -1059,29 +874,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-02T23:24:36.670Z"
     },
-    "لیگ برتر انگلیس ۲۰۲۶ ۲۰۲۷ تیم های برتر شتاب می گیرند تیم های قعر جدول به مشکل برمی خورند": {
-      "query": "لیگ برتر انگلیس ۲۰۲۶-۲۰۲۷: تیم‌های برتر شتاب می‌گیرند، تیم‌های قعر جدول به مشکل برمی‌خورند.",
-      "normalized": "لیگ برتر انگلیس ۲۰۲۶ ۲۰۲۷ تیم های برتر شتاب می گیرند تیم های قعر جدول به مشکل برمی خورند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T21:39:04.060Z",
-      "lastAttemptAt": "2026-12-02T22:04:58.603Z",
-      "lastError": null,
-      "trendTitle": "جدول لیگ انگلیس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 2 Dec 2026 13:00:00 -0800",
-      "trendKeywords": [
-        "جدول",
-        "لیگ",
-        "انگلیس"
-      ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T22:04:58.603Z"
-    },
     "فابرگاس با یک پیروزی به جایگاه یووه نمی رسیم باید تاریخ خودمان را بسازیم": {
       "query": "فابرگاس: با یک پیروزی به جایگاه یووه نمی‌رسیم؛ باید تاریخ خودمان را بسازیم",
       "normalized": "فابرگاس با یک پیروزی به جایگاه یووه نمی رسیم باید تاریخ خودمان را بسازیم",
@@ -1157,44 +949,25 @@
     "barcelona": {
       "query": "barcelona",
       "normalized": "barcelona",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 40,
+      "pagesFetched": 7,
+      "videosSeen": 80,
       "createdAt": "2026-12-02T22:04:15.243Z",
-      "lastAttemptAt": "2026-12-02T22:04:58.604Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.582Z",
       "lastError": null,
       "trendTitle": "barcelona",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 2 Dec 2026 12:30:00 -0800",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sat, 5 Dec 2026 13:50:00 -0800",
       "trendKeywords": [
         "barcelona"
       ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T22:04:58.604Z"
-    },
-    "barcelona atlético de madrid en vivo el partido de laliga en directo lamine se marcha con molestias del encuentro": {
-      "query": "Barcelona - Atlético de Madrid, en vivo, el partido de LaLiga en directo| Lamine se marcha con molestias del encuentro",
-      "normalized": "barcelona atlético de madrid en vivo el partido de laliga en directo lamine se marcha con molestias del encuentro",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T22:04:15.243Z",
-      "lastAttemptAt": "2026-12-02T22:04:58.604Z",
-      "lastError": null,
-      "trendTitle": "barcelona",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 2 Dec 2026 12:30:00 -0800",
-      "trendKeywords": [
-        "barcelona"
-      ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T22:04:58.604Z"
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-05T22:15:49.582Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-05T22:15:49.582Z"
     },
     "بازی چلسی": {
       "query": "بازی چلسی",
@@ -1267,93 +1040,6 @@
       "completedAt": "2026-12-02T23:24:36.671Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-02T23:24:36.671Z"
-    },
-    "خلاصه بازی دورتموند ۱ ۲ لورکوزن پایان خوش شانسی های کواچ با اولین باخت فصل": {
-      "query": "خلاصه بازی دورتموند ۱-۲ لورکوزن؛ پایان خوش‌شانسی‌های کواچ با اولین باخت فصل",
-      "normalized": "خلاصه بازی دورتموند ۱ ۲ لورکوزن پایان خوش شانسی های کواچ با اولین باخت فصل",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T22:04:15.243Z",
-      "lastAttemptAt": "2026-12-04T21:35:57.799Z",
-      "lastError": null,
-      "trendTitle": "دورتموند",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 2 Dec 2026 13:30:00 -0800",
-      "trendKeywords": [
-        "دورتموند"
-      ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T21:35:57.799Z"
-    },
-    "manchester united": {
-      "query": "manchester united",
-      "normalized": "manchester united",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 32,
-      "createdAt": "2026-12-02T22:04:15.243Z",
-      "lastAttemptAt": "2026-12-04T21:35:57.800Z",
-      "lastError": null,
-      "trendTitle": "manchester united",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 2 Dec 2026 13:10:00 -0800",
-      "trendKeywords": [
-        "manchester",
-        "united"
-      ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T21:35:57.800Z"
-    },
-    "premier league arsenal and villa lead man utd losing late wins for liverpool and chelsea": {
-      "query": "Premier League: Arsenal and Villa lead, Man Utd losing, late wins for Liverpool and Chelsea",
-      "normalized": "premier league arsenal and villa lead man utd losing late wins for liverpool and chelsea",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T22:04:15.243Z",
-      "lastAttemptAt": "2026-12-04T21:35:57.800Z",
-      "lastError": null,
-      "trendTitle": "manchester united",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 2 Dec 2026 13:10:00 -0800",
-      "trendKeywords": [
-        "manchester",
-        "united"
-      ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T21:35:57.800Z"
-    },
-    "man utd bottom of premier league as pochettino start goes from bad to worse": {
-      "query": "Man Utd BOTTOM of Premier League as Pochettino start goes from bad to worse",
-      "normalized": "man utd bottom of premier league as pochettino start goes from bad to worse",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T22:04:15.243Z",
-      "lastAttemptAt": "2026-12-04T21:35:57.800Z",
-      "lastError": null,
-      "trendTitle": "manchester united",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 2 Dec 2026 13:10:00 -0800",
-      "trendKeywords": [
-        "manchester",
-        "united"
-      ],
-      "lastTrendSeenAt": "2026-12-02T22:04:15.243Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T21:35:57.800Z"
     },
     "fc barcelona vs atlético madrid standings": {
       "query": "fc barcelona vs atlético madrid standings",
@@ -8191,23 +7877,25 @@
     "سالگرد 127 سالگی بارسلونا مبارک": {
       "query": "سالگرد 127 سالگی بارسلونا مبارک!",
       "normalized": "سالگرد 127 سالگی بارسلونا مبارک",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-04T02:34:00.269Z",
-      "lastAttemptAt": "2026-12-05T04:36:07.223Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.582Z",
       "lastError": null,
-      "trendTitle": "تاتنهام",
+      "trendTitle": "رافینیا",
       "trendTraffic": 500,
-      "trendPublishedAt": "Thu, 3 Dec 2026 12:40:00 -0800",
+      "trendPublishedAt": "Sat, 5 Dec 2026 13:40:00 -0800",
       "trendKeywords": [
-        "تاتنهام"
+        "رافینیا"
       ],
-      "lastTrendSeenAt": "2026-12-04T02:34:00.269Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T04:36:07.223Z"
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-05T22:15:49.582Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-05T22:15:49.582Z"
     },
     "۱۲۷ سال با شکوه تولد بارسلونا یکی از بزرگ ترین باشگاه های تاریخ فوتبال": {
       "query": "۱۲۷ سال با شکوه؛ تولد بارسلونا، یکی از بزرگ ترین باشگاه های تاریخ فوتبال",
@@ -8473,7 +8161,7 @@
         "گاوی"
       ],
       "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T21:35:06.057Z",
       "refreshOnly": false,
@@ -9133,10 +8821,10 @@
       "normalized": "در روز صد و سی و دوم نه جنگ نه صلح چه گذشت ۱۲ آذر ۱۴۰۵ ادعای جنسن هوانگ رئیس شرکت انویدیا نمی دانم تراشه های شرکت ما چگونه به دست ایران رسیده اند سی ان ان کاخ سفید و رهبران جمهوری خواه و دموکرات کنگره در حال مذاکره جدی درباره لایحه ای هستند که قرار است شامل",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 114,
+      "pagesFetched": 116,
       "videosSeen": 0,
       "createdAt": "2026-12-04T06:24:02.981Z",
-      "lastAttemptAt": "2026-12-05T21:55:44.271Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.585Z",
       "lastError": "http_error",
       "trendTitle": "نیروی هوایی اسرائیل",
       "trendTraffic": 5000,
@@ -18619,10 +18307,10 @@
       "normalized": "دختر رئیس جمهور ازبکستان رهبر حزب حاکم شد به نقل از رسانه های ازبکستان دومین کنگره حزب لیبرال دموکرات ازبکستان روز جمعه ۱۳ قوس در شهر تاشکند برگزار شد و اعضای کنگره با رأی گیری سعیده میرضیایف را به عنوان رئیس حزب برگزیدند عبدالله عارف اف نخ",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 88,
+      "pagesFetched": 90,
       "videosSeen": 0,
       "createdAt": "2026-12-05T07:15:15.407Z",
-      "lastAttemptAt": "2026-12-05T21:55:44.271Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.585Z",
       "lastError": "http_error",
       "trendTitle": "سعیده میرضیایف",
       "trendTraffic": 100,
@@ -18688,10 +18376,10 @@
       "normalized": "دختر رئیس جمهور ازبکستان رهبر حزب حاکم شد به نقل از رسانه های ازبکستان دومین کنگره حزب لیبرال دموکرات ازبکستان روز جمعه ۱۳ قوس در شهر تاشکند برگزار شد و اعضای کنگره با رأی گیری سعیده میرضیایف را به عنوان رئیس حزب برگزیدند عبدالله عارف اف نخست وزیر ازبکستان و عضو شورای سیاسی این حزب نامزدی میرضیایف را برای این سمت پیشنهاد کرده بود نمایندگان کنگره نیز به اتفاق آرا با این پیشنهاد موافقت کردند در این کنگره نام حزب لیبرال دموکرات ازبکستان نیز به حزب ازبکستان نوین تغییر یافت و برنامه سیاسی اساس نامه و نمادهای جدید آن به تصویب رسید این حزب در برنامه تازه خود پنج محور اساسی از جمله توسعه سرمایه انسانی رشد اقتصادی و حمایت از کارآفرینی حاکمیت قانون توسعه سبز و نوآوری و تقویت صلح و امنیت را در اولویت قرار داده است سعیده میرضیایف از جون ۲۰۲۵ ریاست اداره ریاست جمهوری ازبکستان را برعهده دارد او پیش از این نیز در بخش های مختلف اداره ریاست جمهوری فعالیت کرده است حزب لیبرال دموکرات ازبکستان در سال ۲۰۰۳ تأسیس شد و در انتخابات ریاست جمهوری سال های ۲۰۱۶ ۲۰۲۱ و ۲۰۲۳ از نامزد",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 86,
+      "pagesFetched": 88,
       "videosSeen": 0,
       "createdAt": "2026-12-05T07:35:22.652Z",
-      "lastAttemptAt": "2026-12-05T21:55:44.271Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.585Z",
       "lastError": "http_error",
       "trendTitle": "سعیده میرضیایف",
       "trendTraffic": 100,
@@ -24333,7 +24021,7 @@
         "منچستر",
         "سیتی"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.744Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T21:15:53.203Z",
@@ -24399,7 +24087,7 @@
       "lastAttemptAt": "2026-12-05T21:15:53.203Z",
       "lastError": null,
       "trendTitle": "brentford vs man city",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sat, 5 Dec 2026 11:40:00 -0800",
       "trendKeywords": [
         "brentford",
@@ -24407,7 +24095,7 @@
         "man",
         "city"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T21:15:53.203Z",
@@ -24434,7 +24122,7 @@
         "city"
       ],
       "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T21:15:53.203Z",
       "refreshOnly": false,
@@ -24451,7 +24139,7 @@
       "lastAttemptAt": "2026-12-05T21:15:53.203Z",
       "lastError": null,
       "trendTitle": "brentford vs man city",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sat, 5 Dec 2026 11:40:00 -0800",
       "trendKeywords": [
         "brentford",
@@ -24459,8 +24147,8 @@
         "man",
         "city"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:34:26.440Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T21:15:53.203Z",
       "refreshOnly": false,
@@ -24483,7 +24171,7 @@
         "نضال",
         "حسن"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T21:15:53.206Z",
@@ -24529,7 +24217,7 @@
         "نضال",
         "حسن"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T21:15:53.206Z",
@@ -24601,7 +24289,7 @@
         "منچستر",
         "سیتی"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.744Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T21:35:06.058Z",
@@ -24628,7 +24316,7 @@
         "سیتی"
       ],
       "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T21:35:06.058Z",
       "refreshOnly": false,
@@ -24741,7 +24429,7 @@
         "جواد",
         "عزتی"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T21:55:44.263Z",
@@ -24765,7 +24453,7 @@
         "جواد",
         "عزتی"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T21:55:44.264Z",
@@ -24789,7 +24477,7 @@
         "جواد",
         "عزتی"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T21:55:44.264Z",
@@ -24815,7 +24503,7 @@
         "سلتا",
         "فیغو"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T21:55:44.264Z",
@@ -24895,12 +24583,12 @@
     "یامال": {
       "query": "یامال",
       "normalized": "یامال",
-      "nextPage": 18,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 292,
+      "pagesFetched": 22,
+      "videosSeen": 381,
       "createdAt": "2026-12-05T20:55:15.770Z",
-      "lastAttemptAt": "2026-12-05T20:55:54.675Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.584Z",
       "lastError": null,
       "trendTitle": "یامال",
       "trendTraffic": 200,
@@ -24908,20 +24596,22 @@
       "trendKeywords": [
         "یامال"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T20:55:54.675Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-05T22:15:49.584Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-05T22:15:49.584Z"
     },
     "یامال مصدوم شد سال برای ستاره بارسلونا به پایان رسید": {
       "query": "یامال مصدوم شد؛ سال برای ستاره بارسلونا به پایان رسید",
       "normalized": "یامال مصدوم شد سال برای ستاره بارسلونا به پایان رسید",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-05T20:55:15.770Z",
-      "lastAttemptAt": "2026-12-05T20:55:54.675Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.584Z",
       "lastError": null,
       "trendTitle": "یامال",
       "trendTraffic": 200,
@@ -24929,10 +24619,12 @@
       "trendKeywords": [
         "یامال"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T20:55:54.675Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-05T22:15:49.584Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-05T22:15:49.584Z"
     },
     "دنی اولمو و فرمین لوپز گزینه های فلیک برای پر کردن جای خالی یامال": {
       "query": "دنی اولمو و فرمین لوپز؛ گزینه‌های فلیک برای پر کردن جای خالی یامال",
@@ -24999,7 +24691,7 @@
         "فیغو"
       ],
       "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-05T20:55:54.675Z"
     },
@@ -25019,7 +24711,7 @@
       "trendKeywords": [
         "لواندوفسکی"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T21:15:53.209Z"
@@ -25027,12 +24719,12 @@
     "بازگشت لواندوفسکی پاسخ قاطع بایرن به یک انتقال غیرمنتظره": {
       "query": "بازگشت لواندوفسکی؟ پاسخ قاطع بایرن به یک انتقال غیرمنتظره",
       "normalized": "بازگشت لواندوفسکی پاسخ قاطع بایرن به یک انتقال غیرمنتظره",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-05T20:55:15.771Z",
-      "lastAttemptAt": "2026-12-05T20:55:54.682Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.584Z",
       "lastError": null,
       "trendTitle": "لواندوفسکی",
       "trendTraffic": 200,
@@ -25040,20 +24732,22 @@
       "trendKeywords": [
         "لواندوفسکی"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T20:55:54.682Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-05T22:15:49.584Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-05T22:15:49.584Z"
     },
     "بارسلونا florian plattenberg شایعه برگشت لواندوفسکی به بایرن مونیخ کاملا اشتباهه و هیچ پایه و اساسی نداره rrr erc usb شایعات": {
       "query": "بارسلونا: 🖼️ 🎙🇩🇪 Florian Plattenberg | 🎖 : 🔻 شایعه برگشت لواندوفسکی به بایرن‌مونیخ کاملا اشتباهه و هیچ پایه و اساسی نداره. #rrr | #erc | #usb | #شایعات",
       "normalized": "بارسلونا florian plattenberg شایعه برگشت لواندوفسکی به بایرن مونیخ کاملا اشتباهه و هیچ پایه و اساسی نداره rrr erc usb شایعات",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-05T20:55:15.771Z",
-      "lastAttemptAt": "2026-12-05T20:55:54.682Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.584Z",
       "lastError": null,
       "trendTitle": "لواندوفسکی",
       "trendTraffic": 200,
@@ -25061,10 +24755,12 @@
       "trendKeywords": [
         "لواندوفسکی"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T20:55:54.682Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-05T22:15:49.584Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-05T22:15:49.584Z"
     },
     "منچستر سیتی": {
       "query": "منچستر سیتی",
@@ -25084,7 +24780,7 @@
         "سیتی"
       ],
       "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-05T21:15:53.220Z"
     },
@@ -25106,7 +24802,7 @@
         "سیتی"
       ],
       "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-05T21:15:53.220Z"
     },
@@ -25128,7 +24824,7 @@
         "سیتی"
       ],
       "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-05T21:15:53.220Z"
     },
@@ -25148,7 +24844,7 @@
       "trendKeywords": [
         "یامال"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T21:15:53.220Z"
@@ -25170,7 +24866,7 @@
         "نضال",
         "حسن"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T21:35:06.058Z"
@@ -25192,7 +24888,7 @@
         "گاوی"
       ],
       "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-05T21:35:06.069Z"
     },
@@ -25213,7 +24909,7 @@
         "گاوی"
       ],
       "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-05T21:35:06.069Z"
     },
@@ -25281,7 +24977,7 @@
         "city"
       ],
       "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-05T21:55:44.264Z"
     },
@@ -25305,7 +25001,7 @@
         "فیغو"
       ],
       "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-05T21:55:44.264Z"
     },
@@ -25325,7 +25021,7 @@
       "trendKeywords": [
         "سیتی"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T21:55:44.271Z"
@@ -25346,7 +25042,7 @@
       "trendKeywords": [
         "سیتی"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T21:55:44.271Z"
@@ -25367,10 +25063,169 @@
       "trendKeywords": [
         "سیتی"
       ],
-      "lastTrendSeenAt": "2026-12-05T21:55:07.435Z",
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T21:55:44.271Z"
+    },
+    "برنتفورد ۱ ۱ منچسترسیتی کابوس دقیقه ۸۸ برای مدعیان قهرمانی لیگ برتر انگلیس": {
+      "query": "برنتفورد ۱-۱ منچسترسیتی؛ کابوس دقیقه ۸۸ برای مدعیان قهرمانی لیگ برتر انگلیس",
+      "normalized": "برنتفورد ۱ ۱ منچسترسیتی کابوس دقیقه ۸۸ برای مدعیان قهرمانی لیگ برتر انگلیس",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-05T22:15:15.745Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.585Z",
+      "lastError": null,
+      "trendTitle": "برنتفورد مقابل منچستر سیتی",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Sat, 5 Dec 2026 11:30:00 -0800",
+      "trendKeywords": [
+        "برنتفورد",
+        "مقابل",
+        "منچستر",
+        "سیتی"
+      ],
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T22:15:49.585Z"
+    },
+    "brentford 1 1 man city igor thiago hits late equaliser as enzo maresca s side miss chance to cut arsenal s lead to one point": {
+      "query": "Brentford 1-1 Man City: Igor Thiago hits late equaliser as Enzo Maresca's side miss chance to cut Arsenal's lead to one point",
+      "normalized": "brentford 1 1 man city igor thiago hits late equaliser as enzo maresca s side miss chance to cut arsenal s lead to one point",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-05T22:15:15.745Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.585Z",
+      "lastError": null,
+      "trendTitle": "brentford vs man city",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sat, 5 Dec 2026 11:40:00 -0800",
+      "trendKeywords": [
+        "brentford",
+        "vs",
+        "man",
+        "city"
+      ],
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T22:15:49.585Z"
+    },
+    "مهارنشدنی مثل یامال و رافینیا ترسناک ترین زوج اروپا": {
+      "query": "مهارنشدنی مثل یامال و رافینیا؛ ترسناک‌ترین زوج اروپا",
+      "normalized": "مهارنشدنی مثل یامال و رافینیا ترسناک ترین زوج اروپا",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-05T22:15:15.745Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.585Z",
+      "lastError": null,
+      "trendTitle": "رافینیا",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sat, 5 Dec 2026 13:40:00 -0800",
+      "trendKeywords": [
+        "رافینیا"
+      ],
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T22:15:49.585Z"
+    },
+    "millonaria multa para el barcelona por parte de la uefa olé ole com ar": {
+      "query": "Millonaria multa para el Barcelona por parte de la UEFA :: Olé - ole.com.ar",
+      "normalized": "millonaria multa para el barcelona por parte de la uefa olé ole com ar",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-05T22:15:15.745Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.585Z",
+      "lastError": null,
+      "trendTitle": "barcelona",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sat, 5 Dec 2026 13:50:00 -0800",
+      "trendKeywords": [
+        "barcelona"
+      ],
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T22:15:49.585Z"
+    },
+    "los retrasos vuelven a amenazar al barcelona en españa las multas son de risa": {
+      "query": "Los retrasos vuelven a amenazar al Barcelona: “En España, las multas son de risa”",
+      "normalized": "los retrasos vuelven a amenazar al barcelona en españa las multas son de risa",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-05T22:15:15.745Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.585Z",
+      "lastError": null,
+      "trendTitle": "barcelona",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sat, 5 Dec 2026 13:50:00 -0800",
+      "trendKeywords": [
+        "barcelona"
+      ],
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T22:15:49.585Z"
+    },
+    "وهنا بث مباشر لمباراة برشلونة ضد سلتا فیغو فی الدوری الإسبانی": {
+      "query": "وهنا بث مباشر لمباراة برشلونة ضد سلتا فيغو في الدوري الإسباني",
+      "normalized": "وهنا بث مباشر لمباراة برشلونة ضد سلتا فیغو فی الدوری الإسبانی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-05T22:15:15.745Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.585Z",
+      "lastError": null,
+      "trendTitle": "برشلونة ضد سلتا فيغو",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sat, 5 Dec 2026 12:00:00 -0800",
+      "trendKeywords": [
+        "برشلونة",
+        "ضد",
+        "سلتا",
+        "فیغو"
+      ],
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T22:15:49.585Z"
+    },
+    "مفاجآت فی تشکیل برشلونة ضد سیلتا فیجو فی الدوری الإسبانی تعرف علیها": {
+      "query": "مفاجآت في تشكيل برشلونة ضد سيلتا فيجو في الدوري الإسباني.. تعرف عليها",
+      "normalized": "مفاجآت فی تشکیل برشلونة ضد سیلتا فیجو فی الدوری الإسبانی تعرف علیها",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-05T22:15:15.745Z",
+      "lastAttemptAt": "2026-12-05T22:15:49.585Z",
+      "lastError": null,
+      "trendTitle": "برشلونة ضد سلتا فيغو",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sat, 5 Dec 2026 12:00:00 -0800",
+      "trendKeywords": [
+        "برشلونة",
+        "ضد",
+        "سلتا",
+        "فیغو"
+      ],
+      "lastTrendSeenAt": "2026-12-05T22:15:15.745Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T22:15:49.585Z"
     }
   },
   "items": {
@@ -220554,6 +220409,6 @@
       "lastTrendMatchedAt": "2026-12-05T21:55:44.265Z"
     }
   },
-  "totalPagesFetched": 28426,
-  "totalVideosSeen": 437005
+  "totalPagesFetched": 28463,
+  "totalVideosSeen": 437226
 }
