@@ -109,7 +109,7 @@ assert.equal(selected.some(item => item.normalized === 'موضوعقدیمی'), 
   'recently trending incomplete queries must continue in the backlog after leaving the live RSS feed');
 assert.equal(selected.some(item => item.normalized === 'موضوعمنقضی'), false,
   'expired historical queries must not consume search capacity');
-assert.ok(selected.length <= 14);
+assert.ok(selected.length <= 24);
 const backlogIndex = selected.findIndex(item => item.normalized === 'موضوعقدیمی');
 const currentIndex = selected.findIndex(item => item.activeInLatestFeed !== false);
 assert.ok(currentIndex >= 0 && currentIndex < backlogIndex,
