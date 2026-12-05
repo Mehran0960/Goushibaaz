@@ -392,9 +392,12 @@ function fitFiloSourceTitle(value) {
   let title = normalizeFiloTitleText(value);
   if (!title) return '';
   if (title.length > FILO_TITLE_LIMIT) {
-    const prefix = title.slice(0, FILO_TITLE_LIMIT + 1);
-    const boundary = prefix.lastIndexOf(' ');
-    if (boundary < 12) return '';
+    const prefix = title.slice(0, FILO_TITLE_LIMIT);
+    const boundaries = [...prefix.matchAll(/[.!؟؛،,;—–]/gu)];
+    const boundary = boundaries.length ? boundaries[boundaries.length - 1].index : -1;
+    // Never submit an overlong title that was cut in the middle of a phrase.
+    // A compact, source-supported fallback may still be selected by the caller.
+    if (boundary < 20) return '';
     title = prefix.slice(0, boundary).trim();
   }
   if (!filoTitleIsUsable(title)) return '';

@@ -260,13 +260,19 @@ const recencyFresh = candidateRecencyMomentumEvidence({
   ageHours: 4,
   accelerationEvidence: { passed:true, velocityPerMinute:0.06, accelerationPerMinute:0.01, sampleCount:3, metric:'plays' }
 });
-assert.equal(recencyFresh.passed,true, 'fresh content must also show positive acceleration');
+assert.equal(recencyFresh.passed,true, 'fresh content with measured velocity should qualify');
+const recencyFreshFlat = candidateRecencyMomentumEvidence({
+  ageHours: 4,
+  accelerationEvidence: { passed:true, velocityPerMinute:0.06, accelerationPerMinute:0, sampleCount:3, metric:'plays' }
+});
+assert.equal(recencyFreshFlat.passed,true,
+  'fresh content does not need positive acceleration when three samples prove positive velocity');
 const recencyMidAge = candidateRecencyMomentumEvidence({
   ageHours: 48,
-  accelerationEvidence: { passed:true, velocityPerMinute:0.10, accelerationPerMinute:0.01, sampleCount:4, metric:'plays' }
+  accelerationEvidence: { passed:true, velocityPerMinute:0.06, accelerationPerMinute:0.01, sampleCount:4, metric:'plays' }
 });
 assert.equal(recencyMidAge.passed,true,
-  'videos between 24 and 72 hours need at least 0.08 per minute and positive acceleration');
+  'videos between 24 and 72 hours need at least 0.05 per minute and positive acceleration');
 const viewAccelerationFallback = candidateAccelerationEvidence({
   playMetric:{available:true,value:500}, playCounterZeroStalled:false,
   momentum:{playsSampleCount:2,playsPerMinute:1,playsAccelerationAvailable:false,playsAccelerationPerMinute:0,
@@ -279,8 +285,13 @@ const negativePlayAcceleration = candidateAccelerationEvidence({
   momentum:{playsSampleCount:3,playsPerMinute:2,playsAccelerationAvailable:true,playsAccelerationPerMinute:-0.2,
     viewsSampleCount:3,viewsPerMinute:3,viewsAccelerationAvailable:true,viewsAccelerationPerMinute:0.5}
 });
-assert.equal(negativePlayAcceleration.metric,'plays','negative play acceleration cannot be bypassed by view growth');
-assert.equal(negativePlayAcceleration.passed,false);
+assert.equal(negativePlayAcceleration.metric,'plays','play remains authoritative when its counter is available');
+assert.equal(negativePlayAcceleration.passed,true,
+  'positive measured play velocity remains evidence even when acceleration is not positive');
+assert.equal(candidateRecencyMomentumEvidence({
+  ageHours:48, accelerationEvidence:negativePlayAcceleration
+}).passed,false,
+  'older content with negative acceleration must still fail the age-adaptive publication gate');
 const recencyMidAgeFlat = candidateRecencyMomentumEvidence({
   ageHours: 48,
   accelerationEvidence: { passed:true, velocityPerMinute:0.10, accelerationPerMinute:0, sampleCount:4, metric:'plays' }
@@ -862,6 +873,36 @@ assert.equal(editorialTitleQualityReason('لایک فالو حمایت یادت�
 assert.equal(editorialTitleQualityReason('جذاب عاشقانه، احساسی و رمانتیک'),
   'title_generic_without_subject',
   'adjective-only titles without a real subject must be rejected');
+assert.equal(editorialTitleQualityReason('این ویدیو رو دوست داشتین'), 'title_engagement_bait_without_subject',
+  'a generic engagement question must never become a video title');
+assert.equal(editorialTitleQualityReason('آهنگ های جدید و زیبا و قشنگ و دوست داشتنی'), 'title_generic_without_subject',
+  'generic praise without a song, artist or identifiable subject must be rejected');
+const catStoryTitle = createDistinctRepostTitle(
+  'کارتون / داستان گربه/ هوش مصنوعی /پارت سی و ششم',
+  'این ویدیو رو دوست داشتین',
+  'CatStory01'
+);
+assert.ok(catStoryTitle.includes('گربه'));
+assert.doesNotMatch(catStoryTitle, /دوست داشتین|ویدیو رو دوست/u,
+  'a generic engagement description must not replace the source-supported cat/AI subject');
+assert.equal(
+  createDistinctRepostTitle(
+    'انیمیشن باب اسفنجی شلوار مکعبی, باب اسفنجی دوبله فارسی؛ باب اسفنجی طولانی , باب اسفنجی',
+    'این ویدیو رو دوست داشتین'
+  ),
+  'انیمیشن باب اسفنجی شلوار مکعبی',
+  'repeated comma/semicolon metadata must reduce to the first complete factual subject phrase'
+);
+assert.equal(
+  createDistinctRepostTitle('دوتار نوازی آهنگ داریوش، به من نگو دوست دارم'),
+  'دوتار نوازی آهنگ داریوش، به من نگو دوست دارم',
+  'a comma that separates the song/artist context from a complete phrase must not be stripped as duplicate metadata'
+);
+assert.equal(
+  createDistinctRepostTitle('آهنگ های جدید زیبا', 'آهنگ های جدید و بسیار زیبا و قشنگ و دوست داشتنی'),
+  '',
+  'a string of generic music adjectives must not be presented as a specific song title'
+);
 assert.equal(editorialTitleQualityReason('لطفا تا انتهای ویدئو رو'),
   'title_promotional_or_call_to_action',
   'unfinished calls to watch must be rejected as promotional titles');
@@ -997,7 +1038,7 @@ cacheCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   'title_without_safe_editorial_rewrite',Date.parse('2026-11-04T12:00:00.000Z'));
 assert.ok(getCachedCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   Date.parse('2026-11-04T13:00:00.000Z')));
-assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 16);
+assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 17);
 assert.equal(isTitleRewriteRejectionReason('title_without_safe_editorial_rewrite'), true);
 assert.equal(isTitleRewriteRejectionReason('title_promotional_or_call_to_action'), true);
 assert.equal(isTitleRewriteRejectionReason('title_generic_episode_label'), true);
@@ -1360,8 +1401,11 @@ const hintRank = rankCandidatesByMomentum(hintThirdScan,hintPriorityState,hintPr
 assert.equal(hintRank[0].item.video_code,'FastGrowth',
   'positive measured play acceleration across three independent observations must outrank feed hints');
 assert.equal(hintRank.find(entry=>entry.item.video_code==='FastGrowth').growthGatePassed,true);
-assert.equal(hintRank.find(entry=>entry.item.video_code==='SlowGrowth').growthGatePassed,false,
-  'a slower or decelerating candidate cannot win through authoritative feed hints');
+const slowGrowth = hintRank.find(entry=>entry.item.video_code==='SlowGrowth');
+assert.equal(slowGrowth.growthGatePassed,true,
+  'fresh content with three independent samples and positive measured velocity may pass without positive acceleration');
+assert.ok(hintRank.find(entry=>entry.item.video_code==='FastGrowth').momentumScore > slowGrowth.momentumScore,
+  'a slower fresh candidate must not outrank stronger measured momentum through feed hints');
 
 const thirdScan = [
   { ...baseline[0], visit_count: 500, plays: 50 },
@@ -1445,8 +1489,8 @@ assert.equal(playAccelerator.hasPositiveAcceleration, true,
   'a positive increase in play velocity across three observations must pass');
 assert.equal(stableVelocity.hasPositiveAcceleration, false,
   'acceleration remains zero when positive play velocity is flat');
-assert.equal(stableVelocity.growthGatePassed, false,
-  'flat play velocity acceleration is not publishable under the acceleration-first gate');
+assert.equal(stableVelocity.growthGatePassed, true,
+  'fresh content with three independent samples and positive measured play velocity qualifies without acceleration');
 assert.equal(viewAccelerator.accelerationEvidence.metric, 'views');
 assert.equal(viewAccelerator.hasPositiveAcceleration, true,
   'views acceleration is the fallback only when a play counter is unavailable');
@@ -1459,17 +1503,22 @@ assert.equal(flatPlayView.playCounterZeroStalled, false);
 assert.equal(flatPlayView.hasPositiveAcceleration, false,
   'a nonzero but flat play counter must not be bypassed by growing views');
 assert.equal(flatPlayView.growthGatePassed, false);
-assert.equal(stableView.growthGatePassed, false,
-  'stable view velocity without positive acceleration is not publishable');
+assert.equal(stableView.growthGatePassed, true,
+  'fresh content with three independent samples and positive measured views qualifies without acceleration');
 assert.equal(stableView.hasPositiveAcceleration, false,
   'flat view velocity must not be mistaken for positive acceleration');
 
-assert.equal(candidateAccelerationEvidence({
+const flatPlayVelocityEvidence = candidateAccelerationEvidence({
   playMetric:{available:true,value:100},
   hasPositivePlayGrowth:true,
   momentum:{playsSampleCount:3,playsPerMinute:4,playsAccelerationAvailable:true,playsAccelerationPerMinute:0}
+});
+assert.equal(flatPlayVelocityEvidence.passed,true,
+  'three independent samples with positive play velocity pass the base freshness subgate without acceleration');
+assert.equal(candidateRecencyMomentumEvidence({
+  ageHours:48, accelerationEvidence:flatPlayVelocityEvidence
 }).passed,false,
-  'positive play velocity without positive acceleration is not sufficient');
+  'the age-adaptive gate still requires positive acceleration once content is older than 24 hours');
 
 const lowPlayVelocity = candidateAccelerationEvidence({
   playMetric:{available:true,value:10},
@@ -1540,8 +1589,8 @@ const plateauCandidate = plateauRank.find(entry => entry.item.video_code === 'Pl
 assert.equal(plateauCandidate.momentum.viewsSampleCount, 4);
 assert.ok(plateauCandidate.momentum.viewsPerMinute > 0,
   'a flat final five-minute interval must not erase growth measured across the recent sample window');
-assert.equal(plateauCandidate.growthGatePassed, false,
-  'positive trailing-window view velocity without positive acceleration cannot pass the acceleration-first publication gate');
+assert.equal(plateauCandidate.growthGatePassed, true,
+  'fresh content with positive trailing-window view velocity can pass without an acceleration bonus');
 assert.equal(plateauCandidate.hasPositiveAcceleration, false,
   'a plateau in the latest interval must be treated as non-accelerating, not as momentum');
 
