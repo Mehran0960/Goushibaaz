@@ -4230,7 +4230,7 @@ async function main() {
     }
 
     if (!candidatesForDetailCheck.length) {
-      report.status = 'no_candidate_passed_velocity_or_permission_hint_gate';
+      report.status = 'no_candidate_passed_measured_velocity_gate';
       report.result = {
         status: report.status,
         reason: `No candidate passed measured velocity, and no recent source had an explicit can_republish=true feed hint plus at least ${MIN_ACCELERATION_SAMPLES} independent metric samples within ${MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS} hours. Cumulative counts are not used as a fallback; the next cycle will retry.`,
