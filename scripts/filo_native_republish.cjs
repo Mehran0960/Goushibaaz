@@ -1198,6 +1198,25 @@ function isPermissionHintFallbackCandidate(entry) {
   );
 }
 
+function buildCandidateDetailCheckQueue(ranked = [], accelerationQualified = []) {
+  const permissionHintFallback = (Array.isArray(ranked) ? ranked : [])
+    .filter(isPermissionHintFallbackCandidate)
+    .sort((a, b) => Number(isFlag(b.item.can_republish)) - Number(isFlag(a.item.can_republish)))
+    .slice(0, MAX_PERMISSION_HINT_FALLBACK_CANDIDATES);
+  const queue = [];
+  const seen = new Set();
+  for (const entry of [
+    ...(Array.isArray(accelerationQualified) ? accelerationQualified : []),
+    ...permissionHintFallback
+  ]) {
+    const code = String(entry && entry.item && entry.item.video_code || '').trim();
+    if (!code || seen.has(code)) continue;
+    seen.add(code);
+    queue.push(entry);
+  }
+  return { permissionHintFallback, candidatesForDetailCheck: queue };
+}
+
 function candidateRecencyMomentumEvidence(entry) {
   const age = Number(entry && entry.ageHours);
   const ageKnown = Number.isFinite(age) && age >= 0;
@@ -4100,22 +4119,10 @@ async function main() {
     const accelerationQualified = ranked.filter(entry =>
       entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed
     );
-    // Always keep a bounded permission-hint fallback queue behind measured-growth
-    // candidates. A stale feed hint or candidate-specific 403 must not terminate the
-    // cycle while other recent candidates may still have authoritative permission.
-    const permissionHintFallback = ranked
-      .filter(isPermissionHintFallbackCandidate)
-      .sort((a, b) => Number(isFlag(b.item.can_republish)) - Number(isFlag(a.item.can_republish)))
-      .slice(0, MAX_PERMISSION_HINT_FALLBACK_CANDIDATES);
-    const detailQueue = [];
-    const detailQueueCodes = new Set();
-    for (const entry of [...accelerationQualified, ...permissionHintFallback]) {
-      const code = String(entry && entry.item && entry.item.video_code || '').trim();
-      if (!code || detailQueueCodes.has(code)) continue;
-      detailQueueCodes.add(code);
-      detailQueue.push(entry);
-    }
-    const candidatesForDetailCheck = detailQueue;
+    // Keep permission-hint fallbacks behind measured candidates. Candidate-specific
+    // denials must not end the cycle while other sources may still be authorized.
+    const { permissionHintFallback, candidatesForDetailCheck } =
+      buildCandidateDetailCheckQueue(ranked, accelerationQualified);
     report.discovery.rankedCandidates = ranked.length;
     report.discovery.measuredCandidates = ranked.filter(entry => entry.hasMeasuredGrowth).length;
     report.discovery.accelerationFilter = {
@@ -4694,6 +4701,7 @@ module.exports = {
   candidateAccelerationEvidence,
   candidateRecencyMomentumEvidence,
   isPermissionHintFallbackCandidate,
+  buildCandidateDetailCheckQueue,
   isInsufficientAccelerationSampleReason,
   classifyAudienceFit,
   extractCategoryIds,
