@@ -3,6 +3,7 @@
 const assert = require('node:assert/strict');
 const {
   ageHours,
+  isWithinFiloLookback,
   shouldStartPublishingCycle,
   feedCandidateEligible,
   feedGateHintScore,
@@ -240,22 +241,18 @@ const windowRank = rankCandidatesByMomentum([
   { video_code:'UnknownAge', title:'ویدئوی بدون تاریخ قابل‌اعتماد', visit_count:100, plays:10 },
   { video_code:'FutureAge', title:'ویدئوی دارای تاریخ آینده', timestamp:Math.floor((ageWindowNow + 60*60*1000)/1000), visit_count:100, plays:10 }
 ], windowMomentumState, ageWindowNow);
-assert.deepEqual(windowRank.map(entry => entry.item.video_code).sort(), ['UnknownAge','Window70','Window73'],
-  'older candidates remain observable without a fixed 72-hour age cutoff; future-dated candidates remain excluded');
-assert.equal(windowRank.find(entry => entry.item.video_code === 'UnknownAge').growthGatePassed, false,
-  'an unknown-age source must not become publishable on its first sighting');
+assert.deepEqual(windowRank.map(entry => entry.item.video_code), ['Window70'],
+  'only reliably dated candidates within the seven-day window may be ranked for publication');
 const unknownSecond = rankCandidatesByMomentum([
   { video_code:'UnknownAge', title:'ویدئوی بدون تاریخ قابل‌اعتماد', visit_count:120, plays:20 }
 ], windowMomentumState, ageWindowNow + 5*60*1000);
-assert.equal(unknownSecond[0].growthGatePassed, false,
-  'unknown-age sources must still wait for the third independent metric sample');
+assert.equal(unknownSecond.length, 0,
+  'unknown-age sources remain discovery-only regardless of metric sample count');
 const unknownThird = rankCandidatesByMomentum([
   { video_code:'UnknownAge', title:'ویدئوی بدون تاریخ قابل‌اعتماد', visit_count:160, plays:40 }
 ], windowMomentumState, ageWindowNow + 10*60*1000);
-assert.equal(unknownThird[0].growthGatePassed, true,
-  'unknown-age sources may qualify only after three independent samples prove strong velocity and positive acceleration');
-assert.equal(unknownThird[0].ageEvidence, null);
-assert.equal(unknownThird[0].recencyMomentumEvidence.ageBand, 'unknown_age');
+assert.equal(unknownThird.length, 0,
+  'unknown-age sources must never enter automatic publication, even after three metric samples');
 
 const recencyFresh = candidateRecencyMomentumEvidence({
   ageHours: 4,
@@ -667,16 +664,18 @@ assert.deepEqual(rotatingDepthSelection([1,2,3,4,5],3,2),
 assert.deepEqual(rotatingDepthSelection([1,2,3],2,12),
   {categoryIds:[3,1,2],nextCursor:2});
 assert.equal(nextCategoryDepthPage(2),3);
-assert.equal(nextCategoryDepthPage(3),2,
-  'the shallow discovery window must wrap to page two after page three');
+assert.equal(nextCategoryDepthPage(3),4,
+  'the deep search must continue beyond the former three-page cap');
+assert.equal(nextCategoryDepthPage(250),2,
+  'the deep search cursor wraps only after the long safety cap');
 assert.equal(resolveDepthScanStartPage(2,{lastPageNo:3}),2,
   'the latest page-two/page-three cycle should restart at page two');
 assert.equal(resolveDepthScanStartPage(3,{lastPageNo:2}),3,
   'a contiguous shallow cursor should continue to page three');
-assert.equal(resolveDepthScanStartPage(81,{lastPageNo:80}),2,
-  'legacy deep-archive cursors must reset to the recent discovery window');
-assert.equal(resolveDepthScanStartPage(2,{lastPageNo:80}),2,
-  'legacy wrapped archive state must not resume deep pagination');
+assert.equal(resolveDepthScanStartPage(81,{lastPageNo:80}),81,
+  'deep-search cursors must continue through the expanded page range');
+assert.equal(resolveDepthScanStartPage(2,{lastPageNo:80}),81,
+  'a previous continuous deep scan must resume at its next page');
 assert.equal(resolveDepthScanStartPage(2,{lastPageNo:1}),2,
   'ordinary first depth scan should start at page two');
 assert.equal(resolveDepthScanStartPage(14,{lastPageNo:12}),2,
@@ -703,7 +702,13 @@ const oldOrderedPage = analyzeCategoryFeedPage([
 ], feedNow);
 assert.equal(oldOrderedPage.chronologyConsistent, true);
 assert.equal(oldOrderedPage.allItemsOlderThanLookback, true,
-  'the one-week diagnostic window must account conservatively for relative-time rounding');
+  'the one-week lookback must account conservatively for relative-time rounding');
+assert.equal(shouldStopCategoryPagination({
+  pageCount: 2, pageAnalysis: oldOrderedPage, chronologyVerified: true
+}), true, 'a verified page boundary fully beyond seven days ends that category scan');
+assert.equal(shouldStopCategoryPagination({
+  pageCount: 2, pageAnalysis: oldOrderedPage, chronologyVerified: false
+}), false, 'unverified page order must never stop discovery early');
 const withinWeekPage = analyzeCategoryFeedPage([
   { create_date: '۱۶۶ ساعت پیش' },
   { create_date: '۱۶۷ ساعت پیش' },
@@ -766,6 +771,19 @@ const threeDaysBounds = reliableFeedAgeBounds({ create_date: '۳ روز پیش' 
 assert.equal(threeDaysBounds.centerHours, 72);
 assert.ok(threeDaysBounds.upperHours > 72,
   'relative-time age bounds must remain conservative at the three-day boundary');
+const strictLookbackNow = Date.parse('2026-11-10T12:00:00.000Z');
+assert.equal(isWithinFiloLookback({
+  create_date: new Date(strictLookbackNow - 167 * 60 * 60 * 1000).toISOString()
+}, strictLookbackNow), true);
+assert.equal(isWithinFiloLookback({
+  create_date: new Date(strictLookbackNow - 169 * 60 * 60 * 1000).toISOString()
+}, strictLookbackNow), false);
+assert.equal(isWithinFiloLookback({ title: 'بدون تاریخ' }, strictLookbackNow), false,
+  'unknown publication dates must not enter automatic publication');
+assert.equal(isWithinFiloLookback({
+  create_date: new Date(strictLookbackNow + 60 * 1000).toISOString()
+}, strictLookbackNow), false,
+  'future publication dates must not enter automatic publication');
 assert.equal(ageHours({ create_date: 'فردا' }, feedNow), Number.POSITIVE_INFINITY,
   'future Persian relative labels must never be assigned a recent age');
 const jalaliOrderedPage = analyzeCategoryFeedPage([
