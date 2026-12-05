@@ -898,3 +898,14 @@
 - **گیت‌ها:** تست‌های builder و Worker و YAML در PR شمارهٔ ۱۲۷ موفق شدند. Worker در Cloudflare در 2026-12-05T19:03:33Z به‌روزرسانی شد. صحت HTML خام، JSON-LD، OG image، canonical، sitemap و robots.txt با scrape زنده بررسی شد.
 - **اثر بر ناشر:** هیچ تغییر در مسیر native Filo، فاصلهٔ ۴۰ دقیقه‌ای یا سقف مشترک ۳۶ عملیات در پنجرهٔ شناور ۲۴ساعته انجام نشد.
 - **گام بعدی:** پس از CI تغییر پالایش توضیحات، اجرای مجدد سازندهٔ کاتالوگ و بررسی تعداد thumbnailهای معتبر؛ سپس اتصال Search Console پس از دریافت meta verification از مالک حساب Google.
+
+
+## 2026-12-05 — رفع تازگی کاتالوگ هاب و تأیید مسیر توزیع گوگل
+
+- **علت مشکل:** بعد از انتشار native جدید با شناسه pg6xhNu، فایل main و ledger به‌روز بودند اما Worker به‌دلیل تأخیر CDN از snapshot قدیمی کاتالوگ می‌خواند و صفحهٔ ویدئوی جدید موقتاً 404 می‌شد.
+- **اصلاح:** PR شمارهٔ ۱۲۸ با commit ادغام 99ec04838b4ce03739d5f3730f72315cd4fed3ed منبع اصلی کاتالوگ را به GitHub Contents API با media type خام تغییر داد؛ raw GitHub و jsDelivr فقط fallback باقی ماندند. TTL منبع API پنج دقیقه است تا API ناشناس با درخواست‌های مکرر مصرف نشود.
+- **آزمون:** Validate Filo video hub run 47557872442 موفق شد؛ تست، ترتیب API/raw/CDN، accept header و TTL پنج‌دقیقه‌ای را بررسی می‌کند.
+- **استقرار:** Worker گوسیباز در 2026-12-05T19:09:33Z مجدداً منتشر شد. Smoke test زنده تأیید کرد /api/catalog، صفحهٔ /video/pg6xhNu، /sitemap.xml و /robots.txt همگی HTTP 200 می‌دهند؛ صفحهٔ جدید canonical، OG image، VideoObject و Filo embed معتبر دارد و sitemap نیز همان thumbnail و player را فهرست می‌کند.
+- **کاتالوگ:** ۳۶ ویدئوی public_verified؛ ۲۲ thumbnail معتبر. جدیدترین ویدئو pg6xhNu با زمان انتشار 2026-12-05T19:05:39Z در صفحهٔ اختصاصی و sitemap حاضر است.
+- **حفظ ناشر:** native republisher در run 47557389957 یک ویدئوی تازه را public_verified کرد. ledger زمان همان عملیات را ثبت کرد؛ daily count برابر ۱۹ از حداکثر ۳۶ و nextAllowedAt برابر 19:45:39Z بود. فاصلهٔ ۴۰ دقیقه‌ای و سقف rolling 36/24h تغییر نکردند.
+- **جست‌وجوی گوگل:** در جست‌وجوی عمومی فعلی، ایندکس‌شدن دامنه تأیید نشد. Search Console property و sitemap هنوز توسط مالک حساب Google ثبت/تأیید نشده‌اند؛ ایجاد URL-prefix property و درج meta verification اختصاصی مرحلهٔ بعدی است. رتبه و ورودی گوگل تضمین‌شده نیست.
