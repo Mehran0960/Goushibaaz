@@ -9,6 +9,7 @@ const fixture = {
   width: 720,
   height: 1280,
   duration: 18,
+  created_at: '2026-12-04T10:00:00.000Z',
   tags: ['cat', 'playing', 'pet', 'funny'],
   user: { name: 'Example Creator', url: 'https://www.pexels.com/@example' },
   video_files: [
@@ -25,6 +26,7 @@ assert.equal(candidate.licenseName, 'Pexels License');
 assert.equal(candidate.licenseUrl, PEXELS_LICENSE_URL);
 assert.equal(candidate.sourcePage, fixture.url);
 assert.equal(candidate.author, 'Example Creator');
+assert.equal(candidate.publishedAt, '2026-12-04T10:00:00.000Z');
 assert.match(candidate.descriptionText, /Pexels License/);
 assert.equal(videoToCandidate({ ...fixture, duration: 3 }), null);
 assert.equal(videoToCandidate({ ...fixture, url: 'https://example.com/video/123' }), null);
