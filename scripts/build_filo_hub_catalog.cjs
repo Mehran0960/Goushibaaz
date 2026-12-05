@@ -171,11 +171,15 @@ async function enrichCatalog(catalog, previousCatalog, fetchImpl = globalThis.fe
 
   const videos = catalog.videos.map(video => {
     const old = oldByCode.get(video.videoCode) || {};
+    const previousThumbnail = safeThumbnailUrl(old.thumbnailUrl);
+    const previousDescription = typeof old.description === 'string' && old.description.trim()
+      ? old.description : '';
+    const canReuse = old.title === video.title && previousThumbnail &&
+      previousDescription && previousDescription !== old.title;
     return {
       ...video,
-      description: typeof old.description === 'string' && old.description.trim()
-        ? old.description : video.description,
-      thumbnailUrl: safeThumbnailUrl(old.thumbnailUrl)
+      description: canReuse ? previousDescription : video.description,
+      thumbnailUrl: canReuse ? previousThumbnail : null
     };
   });
 
