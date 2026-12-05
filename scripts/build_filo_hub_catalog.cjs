@@ -8,6 +8,9 @@ const LEDGER_PATH = path.join(ROOT, 'state', 'filo-native-republished.json');
 const OUTPUT_PATH = path.join(ROOT, 'public', 'filo-hub-catalog.json');
 const MAX_VIDEOS = 36;
 const VIDEO_CODE_RE = /^[A-Za-z0-9_-]{4,20}$/;
+const ALLOWED_THUMB_HOSTS = new Set(['star.ifilo.net', 'soil.ifilo.net']);
+const METADATA_CONCURRENCY = 4;
+const METADATA_TIMEOUT_MS = 12000;
 
 function extractVideoCode(post) {
   const rawCode = typeof post.newVideoCode === 'string' ? post.newVideoCode.trim() : '';
@@ -23,6 +26,82 @@ function extractVideoCode(post) {
   } catch {
     return null;
   }
+}
+
+function decodeHtml(value) {
+  return String(value || '')
+    .replace(/&amp;/gi, '&')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&#(\d+);/g, (_, code) => {
+      const point = Number(code);
+      return Number.isInteger(point) && point >= 0 && point <= 0x10ffff
+        ? String.fromCodePoint(point) : '';
+    })
+    .replace(/&#x([0-9a-f]+);/gi, (_, code) => {
+      const point = Number.parseInt(code, 16);
+      return Number.isInteger(point) && point >= 0 && point <= 0x10ffff
+        ? String.fromCodePoint(point) : '';
+    });
+}
+
+function extractMetaContent(html, key) {
+  const tags = String(html || '').match(/<meta\b[^>]*>/gi) || [];
+  for (const tag of tags) {
+    const attributes = {};
+    for (const match of tag.matchAll(/([a-zA-Z_:][\w:.-]*)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g)) {
+      attributes[match[1].toLowerCase()] = match[2] ?? match[3] ?? match[4] ?? '';
+    }
+    const identity = attributes.property || attributes.name || '';
+    if (identity.toLowerCase() === key.toLowerCase() && attributes.content) {
+      return decodeHtml(attributes.content).trim();
+    }
+  }
+  return '';
+}
+
+function safeThumbnailUrl(value) {
+  if (typeof value !== 'string' || !value.trim()) return null;
+  try {
+    const url = new URL(value.trim());
+    if (url.protocol !== 'https:' || !ALLOWED_THUMB_HOSTS.has(url.hostname)) return null;
+    if (url.username || url.password || (url.port && url.port !== '443')) return null;
+    if (!url.pathname.startsWith('/filo/video/')) return null;
+    return url.toString();
+  } catch {
+    return null;
+  }
+}
+
+function cleanDescription(value, title) {
+  let description = decodeHtml(value)
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  if (!description) return title;
+  if (description.startsWith(title)) {
+    description = description.slice(title.length).replace(/^[\s:：،,؛\-–—]+/, '').trim();
+  }
+  description = description
+    .replace(/(?:👍\s*)?(?:خوشت اومد|لایک کن|گوشی.?باز رو در فیلو دنبال کن).*$/i, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  return (description || title).slice(0, 500);
+}
+
+function extractPublicMetadata(html, title) {
+  const thumbnailUrl = safeThumbnailUrl(
+    extractMetaContent(html, 'og:image') || extractMetaContent(html, 'twitter:image')
+  );
+  const description = cleanDescription(
+    extractMetaContent(html, 'og:description') || extractMetaContent(html, 'description'),
+    title
+  );
+  return { thumbnailUrl, description };
 }
 
 function buildCatalog(nativeLedger) {
@@ -41,9 +120,11 @@ function buildCatalog(nativeLedger) {
     const item = {
       videoCode: code,
       title,
+      description: title,
       submittedAt: new Date(timestamp).toISOString(),
       videoUrl: 'https://ifilo.net/v/' + code,
-      embedUrl: 'https://ifilo.net/embed/' + code
+      embedUrl: 'https://ifilo.net/embed/' + code,
+      thumbnailUrl: null
     };
     const existing = unique.get(code);
     if (!existing || Date.parse(item.submittedAt) > Date.parse(existing.submittedAt)) {
@@ -56,7 +137,7 @@ function buildCatalog(nativeLedger) {
     .slice(0, MAX_VIDEOS);
 
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
     channelName: 'گوشی‌باز',
     profileUrl: 'https://ifilo.net/funtime24',
     videos
@@ -72,6 +153,77 @@ function readJson(filePath) {
   }
 }
 
+function readOptionalJson(filePath) {
+  try {
+    return readJson(filePath);
+  } catch (error) {
+    if (error.code === 'ENOENT') return null;
+    throw error;
+  }
+}
+
+async function enrichCatalog(catalog, previousCatalog, fetchImpl = globalThis.fetch) {
+  const oldByCode = new Map(
+    (Array.isArray(previousCatalog && previousCatalog.videos) ? previousCatalog.videos : [])
+      .filter(video => video && VIDEO_CODE_RE.test(String(video.videoCode || '')))
+      .map(video => [video.videoCode, video])
+  );
+
+  const videos = catalog.videos.map(video => {
+    const old = oldByCode.get(video.videoCode) || {};
+    return {
+      ...video,
+      description: typeof old.description === 'string' && old.description.trim()
+        ? old.description : video.description,
+      thumbnailUrl: safeThumbnailUrl(old.thumbnailUrl)
+    };
+  });
+
+  let nextIndex = 0;
+  let enrichedCount = 0;
+  const worker = async () => {
+    while (nextIndex < videos.length) {
+      const index = nextIndex++;
+      const video = videos[index];
+      if (video.thumbnailUrl && video.description && video.description !== video.title) continue;
+
+      try {
+        const response = await fetchImpl(video.videoUrl, {
+          method: 'GET',
+          headers: { accept: 'text/html', 'user-agent': 'GoushibaazVideoHub/1.0 (+public video metadata)' },
+          signal: AbortSignal.timeout(METADATA_TIMEOUT_MS)
+        });
+        if (!response.ok) continue;
+        const html = await response.text();
+        const metadata = extractPublicMetadata(html, video.title);
+        if (metadata.thumbnailUrl) {
+          video.thumbnailUrl = metadata.thumbnailUrl;
+          enrichedCount += 1;
+        }
+        if (metadata.description && metadata.description !== video.title) {
+          video.description = metadata.description;
+        }
+      } catch {
+        // Public-page metadata is an enhancement. A transient host error must not block publishing.
+      }
+    }
+  };
+
+  await Promise.all(Array.from(
+    { length: Math.min(METADATA_CONCURRENCY, videos.length) },
+    () => worker()
+  ));
+
+  return {
+    ...catalog,
+    videos,
+    metadata: {
+      source: 'public_ifilo_page_og',
+      enrichedThumbnails: enrichedCount
+    }
+  };
+}
+
 function writeJsonAtomic(filePath, value) {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
   const tempPath = filePath + '.tmp';
@@ -79,23 +231,37 @@ function writeJsonAtomic(filePath, value) {
   fs.renameSync(tempPath, filePath);
 }
 
-function build() {
+async function build() {
   const catalog = buildCatalog(readJson(LEDGER_PATH));
-  writeJsonAtomic(OUTPUT_PATH, catalog);
-  return catalog;
+  const previousCatalog = readOptionalJson(OUTPUT_PATH);
+  const enriched = await enrichCatalog(catalog, previousCatalog);
+  writeJsonAtomic(OUTPUT_PATH, enriched);
+  return enriched;
 }
 
 if (require.main === module) {
-  try {
-    const catalog = build();
+  build().then(catalog => {
     console.log('FILO_HUB_CATALOG_RESULT ' + JSON.stringify({
       videos: catalog.videos.length,
+      thumbnails: catalog.videos.filter(video => video.thumbnailUrl).length,
       profileUrl: catalog.profileUrl
     }));
-  } catch (error) {
+  }).catch(error => {
     console.error('FILO_HUB_CATALOG_FAILED ' + String(error && error.stack || error));
     process.exitCode = 1;
-  }
+  });
 }
 
-module.exports = { MAX_VIDEOS, VIDEO_CODE_RE, extractVideoCode, buildCatalog, build };
+module.exports = {
+  MAX_VIDEOS,
+  VIDEO_CODE_RE,
+  extractVideoCode,
+  decodeHtml,
+  extractMetaContent,
+  safeThumbnailUrl,
+  cleanDescription,
+  extractPublicMetadata,
+  buildCatalog,
+  enrichCatalog,
+  build
+};
