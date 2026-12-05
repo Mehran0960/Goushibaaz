@@ -1,0 +1,47 @@
+name: Filo public view metrics
+
+on:
+  schedule:
+    - cron: "23 6,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Serialize state persistence with the other trend-state writers; this job does not touch the live publisher.
+concurrency:
+  group: goushibaaz-trend-state-writers
+  cancel-in-progress: false
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Validate read-only metrics parser
+        run: |
+          node --check scripts/filo_public_metrics.cjs
+          node scripts/test_filo_public_metrics.cjs
+      - name: Sample public Filo counters without playing videos
+        run: node scripts/filo_public_metrics.cjs
+      - name: Upload the latest audience-growth measurement report
+        if: always() && hashFiles('reports/latest-filo-view-metrics.md') != ''
+        uses: actions/upload-artifact@v7
+        with:
+          name: filo-public-view-metrics
+          path: |
+            reports/latest-filo-view-metrics.md
+            out/filo-public-view-metrics.json
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Persist the metrics ledger independently
+        if: always() && hashFiles('state/filo-view-metrics.json') != ''
+        run: bash scripts/persist_state_file.sh state/filo-view-metrics.json "Record public Filo view metrics [skip ci]"
