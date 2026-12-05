@@ -6,7 +6,7 @@ const crypto = require('node:crypto');
 const { chromium } = require('playwright');
 const { buildTrendWeights, categoryFor } = require('./quality_rank.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
-const { buildFiloSourceTitle, appendFiloCallToAction } = require('./editorial_content.cjs');
+const { buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction } = require('./editorial_content.cjs');
 const {
   DEFAULT_MIN_PUBLICATION_GAP_MS,
   DEFAULT_MAX_DAILY_PUBLICATIONS,
@@ -92,7 +92,7 @@ const MAX_PACING_WAIT_MS = 0;
 const MAX_DETAIL_CHECKS = 90;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 8;
-const TITLE_REWRITE_POLICY_VERSION = 18;
+const TITLE_REWRITE_POLICY_VERSION = 19;
 const FILO_TITLE_MIN_CHARS = 20;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -1968,13 +1968,17 @@ function createRepostMetadata(video, sourceCode) {
   const risk = policyTextRiskReason(video);
   if (risk) throw new Error('filo_policy_text_risk:' + risk);
   const fallbackTitle = createDistinctRepostTitle(sourceTitle, sourceDescription, sourceCode);
-  const title = fitFiloTitleLength(
+  const fittedTitle = fitFiloTitleLength(
     buildFiloSourceTitle(sourceTitle, sourceCode, sourceDescription, fallbackTitle)
       .replace(/[\p{Extended_Pictographic}\u200D\uFE0E\uFE0F]/gu, '')
   );
-  const titleIssue = editorialTitleQualityReason(title) ||
-    (title.length < FILO_TITLE_MIN_CHARS || title.length > FILO_TITLE_MAX_CHARS
-      ? 'title_length_out_of_policy' : null);
+  const finalTitleCheck = validateFiloTitleForSubmit(fittedTitle);
+  const title = finalTitleCheck.ok ? finalTitleCheck.title : '';
+  const titleIssue = !finalTitleCheck.ok
+    ? finalTitleCheck.reason
+    : editorialTitleQualityReason(title) ||
+      (title.length < FILO_TITLE_MIN_CHARS || title.length > FILO_TITLE_MAX_CHARS
+        ? 'title_length_out_of_policy' : null);
   if (titleIssue || hasIncompleteEditorialTitle(title)) {
     throw new Error('filo_title_policy:' + (titleIssue || 'title_incomplete_sentence'));
   }
