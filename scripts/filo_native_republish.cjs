@@ -92,7 +92,7 @@ const MAX_PACING_WAIT_MS = 0;
 const MAX_DETAIL_CHECKS = 90;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 8;
-const TITLE_REWRITE_POLICY_VERSION = 16;
+const TITLE_REWRITE_POLICY_VERSION = 17;
 const FILO_TITLE_MIN_CHARS = 20;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -1131,11 +1131,12 @@ function candidateAccelerationEvidence(entry) {
     Number.isFinite(viewAcceleration);
 
   if (usablePlayAcceleration) {
-    const passed = playVelocity >= MIN_MEASURED_VELOCITY_PER_MINUTE && playAcceleration > 0;
+    const passed = playVelocity >= MIN_MEASURED_VELOCITY_PER_MINUTE;
     return {
       passed,
-      reason: playVelocity < MIN_MEASURED_VELOCITY_PER_MINUTE ? 'play_velocity_below_minimum'
-        : playAcceleration <= 0 ? 'play_acceleration_not_positive' : 'positive_play_acceleration',
+      reason: !passed ? 'play_velocity_below_minimum'
+        : playAcceleration > 0 ? 'positive_play_acceleration'
+          : 'positive_play_velocity_without_acceleration_bonus',
       metric: 'plays', sampleCount: playSampleCount, minimumSamples: MIN_ACCELERATION_SAMPLES,
       minimumVelocityPerMinute: MIN_MEASURED_VELOCITY_PER_MINUTE,
       velocityPerMinute: playVelocity, accelerationPerMinute: playAcceleration, accelerationAvailable: true
@@ -1144,13 +1145,14 @@ function candidateAccelerationEvidence(entry) {
 
   // A measured flat/negative play acceleration is authoritative; views cannot override it.
   if (usableViewAcceleration && (!playCounterAvailable || playCounterZeroStalled || !usablePlayAcceleration)) {
-    const passed = viewVelocity >= MIN_MEASURED_VELOCITY_PER_MINUTE && viewAcceleration > 0;
+    const passed = viewVelocity >= MIN_MEASURED_VELOCITY_PER_MINUTE;
     const fallbackReason = playCounterZeroStalled ? 'play_counter_zero_stalled'
       : playCounterAvailable ? 'play_acceleration_unavailable' : 'play_counter_unavailable';
     return {
       passed,
-      reason: viewVelocity < MIN_MEASURED_VELOCITY_PER_MINUTE ? 'view_velocity_below_minimum'
-        : viewAcceleration <= 0 ? 'view_acceleration_not_positive' : 'positive_view_acceleration_fallback',
+      reason: !passed ? 'view_velocity_below_minimum'
+        : viewAcceleration > 0 ? 'positive_view_acceleration_fallback'
+          : 'positive_view_velocity_without_acceleration_bonus',
       metric: 'views', fallbackReason, sampleCount: viewSampleCount,
       minimumSamples: MIN_ACCELERATION_SAMPLES, minimumVelocityPerMinute: MIN_MEASURED_VELOCITY_PER_MINUTE,
       velocityPerMinute: viewVelocity, accelerationPerMinute: viewAcceleration, accelerationAvailable: true
@@ -1176,9 +1178,9 @@ function candidateRecencyMomentumEvidence(entry) {
     : age <= 24 ? 'fresh_24h'
       : age <= 72 ? '24_to_72h'
         : 'older_than_72h';
-  const minimumVelocityPerMinute = ageBand === 'fresh_24h' ? 0.05
-    : ageBand === '24_to_72h' ? 0.08 : 0.12;
-  const requiresPositiveAcceleration = true;
+  const minimumVelocityPerMinute = ageBand === 'older_than_72h' || ageBand === 'unknown_age'
+    ? 0.12 : MIN_MEASURED_VELOCITY_PER_MINUTE;
+  const requiresPositiveAcceleration = ageBand !== 'fresh_24h';
   const acceleration = entry && entry.accelerationEvidence && typeof entry.accelerationEvidence === 'object'
     ? entry.accelerationEvidence : {};
   const velocityPerMinute = num(acceleration.velocityPerMinute, 0);
@@ -1594,6 +1596,9 @@ function editorialTitleQualityReason(value) {
       /(?:نظر\s+خود\s+را\s+بنویسید|نظرت(?:ان|ون)\s+رو\s+بگید|کامنت\s*بگذارید)\s*[!؟.]*$/iu.test(title)) {
     return 'title_engagement_bait_without_subject';
   }
+  if (/^(?:این\s+)?(?:ویدئو|ویدیو|کلیپ|فیلم)\s+(?:رو|را)\s+دوست\s+داشت(?:ی|ید|ین)\s*[!؟.]*$/iu.test(title)) {
+    return 'title_engagement_bait_without_subject';
+  }
   if (/(?:لایک|لایك|فالو|فالوو|حمایت(?:\s*کنید|\s*کنین)?|یادتون\s+نره|دنبال(?:\s*کنید|\s*کنین)|عضو\s*(?:شوید|بشید)|عضویت|سابسکرایب|زنگوله|برای\s+کلیپ(?:های)?\s+بیشتر|کانال\s*(?:ما|مارا|رو|را)|نظر\s*(?:خود\s+را\s+بنویسید|شما\s*چیه|شمامهم|بدید)|نظرت(?:ان|ون)\s*(?:را?\s*بنویسید|رو\s*بگید|چیه)|کامنت\s*بگذارید|تا\s+(?:انتهای|آخر)\s+(?:ویدئو|ویدیو|کلیپ)|از\s+دست\s+(?:ندید|ندهید))/iu.test(title)) {
     return 'title_promotional_or_call_to_action';
   }
@@ -1615,10 +1620,10 @@ function editorialTitleQualityReason(value) {
 
   const lowInformationWords = new Set([
     'جذاب','عاشقانه','احساسی','رمانتیک','باورنکردنی','باور','نکردنی','فوق','العاده',
-    'زیبا','دیدنی','جالب','بامزه','خنده','دار','طنز','عالی','خاص','دلنشین','هیجان',
-    'انگیز','سرگرم','کننده','چشم','نواز','محشر','آموزش','آشپزی','ترفند','ایده',
-    'خلاقیت','نمونه','شماره','جدید','ویدئو','ویدیو','کلیپ','فیلم','کمدی','قسمت',
-    'پارت','موسیقی','آهنگ','راهنمای','روش','طرز','تهیه','پخت','ساخت','درست','کردن',
+    'زیبا','قشنگ','دیدنی','جالب','بامزه','خنده','دار','طنز','عالی','خاص','دلنشین','هیجان',
+    'انگیز','سرگرم','کننده','چشم','نواز','محشر','دوست','داشتنی','داشتین','داشتید','باحال','خوب',
+    'آموزش','آشپزی','ترفند','ایده','خلاقیت','نمونه','شماره','جدید','ویدئو','ویدیو','کلیپ','فیلم',
+    'کمدی','قسمت','پارت','موسیقی','آهنگ','راهنمای','روش','طرز','تهیه','پخت','ساخت','درست','کردن',
     'غذای','خوراک','خوشمزه','کاربردی'
   ]);
   const meaningfulTokens = tokens.filter(token =>
@@ -1774,10 +1779,11 @@ function descriptionBasedTitleCandidate(sourceDescription, sourceTitle = '') {
 }
 
 function primaryEditorialTitleSegment(value) {
-  const parts = String(value || '').split(/\s*[|/]\s*/u).map(part => part.trim()).filter(Boolean);
-  if (parts.length <= 1) return String(value || '').trim();
-  // Filo creators often append slash-separated category tags. Keep the first
-  // complete, subject-bearing phrase; reject tag-only strings as headlines.
+  const original = String(value || '').trim();
+  const parts = original.split(/\s*[|/,،؛;]\s*/u).map(part => part.trim()).filter(Boolean);
+  if (parts.length <= 1) return original;
+  // Source channels often append duplicated names/categories after commas,
+  // slashes or semicolons. Select the first complete, subject-bearing clause.
   const valid = parts.find(part => part.length >= FILO_TITLE_MIN_CHARS &&
     !editorialTitleQualityReason(part) && !hasIncompleteEditorialTitle(part));
   return valid || '';
