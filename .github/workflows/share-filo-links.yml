@@ -1,6 +1,10 @@
 name: Share new Filo videos to owned channels (link only)
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/share-filo-links.yml"
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
