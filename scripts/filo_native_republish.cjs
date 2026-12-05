@@ -1171,6 +1171,25 @@ function candidateAccelerationEvidence(entry) {
     velocityPerMinute: null, accelerationPerMinute: null, accelerationAvailable: false
   };
 }
+const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = 7 * 24;
+
+// When Filo's public counters stop updating, a measured-velocity-only gate can
+// starve the publisher indefinitely. This is discovery fallback only: it needs
+// an explicit feed permission hint, a recent item, and three independent
+// observations. The authoritative detailGate() below still decides whether
+// the creator actually permits reposting, audio/monetization are enabled,
+// and the source is publishable.
+function isPermissionHintFallbackCandidate(entry) {
+  if (!entry || !entry.item || !isFlag(entry.item.can_republish)) return false;
+  const age = Number(entry.ageHours);
+  if (!Number.isFinite(age) || age < 0 || age > MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS) return false;
+  const evidence = entry.accelerationEvidence && typeof entry.accelerationEvidence === 'object'
+    ? entry.accelerationEvidence : {};
+  const momentum = entry.momentum && typeof entry.momentum === 'object' ? entry.momentum : {};
+  const samples = Math.trunc(num(evidence.sampleCount ?? momentum.sampleCount, 0));
+  return samples >= MIN_ACCELERATION_SAMPLES;
+}
+
 function candidateRecencyMomentumEvidence(entry) {
   const age = Number(entry && entry.ageHours);
   const ageKnown = Number.isFinite(age) && age >= 0;
@@ -4045,6 +4064,15 @@ async function main() {
     const accelerationQualified = ranked.filter(entry =>
       entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed
     );
+    // Prefer measured growth. Only when public counters provide no qualified
+    // candidate, inspect a tightly bounded set with an explicit feed permission
+    // hint; no candidate is published until the detail endpoint and final
+    // submission guards independently confirm all rights and quality gates.
+    const permissionHintFallback = accelerationQualified.length ? [] : ranked.filter(
+      isPermissionHintFallbackCandidate
+    );
+    const candidatesForDetailCheck = accelerationQualified.length
+      ? accelerationQualified : permissionHintFallback;
     report.discovery.rankedCandidates = ranked.length;
     report.discovery.measuredCandidates = ranked.filter(entry => entry.hasMeasuredGrowth).length;
     report.discovery.accelerationFilter = {
@@ -4084,6 +4112,7 @@ async function main() {
         )
       ).length,
       accelerationQualifiedCandidates: accelerationQualified.length,
+      permissionHintFallbackCandidates: permissionHintFallback.length,
       cumulativeOnlyFallbackExcluded: ranked.filter(entry =>
         ['cumulative_play_fallback', 'cumulative_view_fallback', 'freshness_fallback'].includes(
           entry.selectionMode
@@ -4092,7 +4121,23 @@ async function main() {
       fallbackToCumulativeCountsAllowedForPublication: false
     };
     report.discovery.accelerationQualifiedCandidates = accelerationQualified.length;
-    report.discovery.selectionFallbackUsed = false;
+    report.discovery.permissionHintFallbackCandidates = permissionHintFallback.length;
+    report.discovery.selectionFallbackUsed = !accelerationQualified.length && permissionHintFallback.length > 0;
+    report.discovery.selectionMode = accelerationQualified.length
+      ? 'measured_velocity'
+      : permissionHintFallback.length
+        ? 'explicit_republish_permission_hint_after_metric_stall'
+        : 'no_publish_candidate';
+    report.discovery.topPermissionHintFallback = permissionHintFallback.slice(0, 10).map(entry => ({
+      code: String(entry.item.video_code),
+      title: String(entry.item.title || '').slice(0, 160),
+      feedCanRepublishHint: isFlag(entry.item.can_republish),
+      independentSamples: Math.trunc(num(
+        entry.accelerationEvidence && entry.accelerationEvidence.sampleCount, 0
+      )),
+      ageHours: entry.ageHours,
+      feedTag: entry.item.feed_tag_label || entry.item.feed_tag || null
+    }));
     report.discovery.topMomentum = ranked.slice(0, 5).map(entry => ({
       code: String(entry.item.video_code),
       selectionMode: entry.selectionMode,
@@ -4184,11 +4229,11 @@ async function main() {
       return;
     }
 
-    if (!accelerationQualified.length) {
-      report.status = 'no_candidate_passed_measured_velocity_gate';
+    if (!candidatesForDetailCheck.length) {
+      report.status = 'no_candidate_passed_velocity_or_permission_hint_gate';
       report.result = {
         status: report.status,
-        reason: `No candidate had at least ${MIN_ACCELERATION_SAMPLES} independent metric samples and measured velocity of at least ${MIN_MEASURED_VELOCITY_PER_MINUTE} per minute; cumulative counts are not accepted as a publication fallback.`,
+        reason: `No candidate passed measured velocity, and no recent source had an explicit can_republish=true feed hint plus at least ${MIN_ACCELERATION_SAMPLES} independent metric samples within ${MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS} hours. Cumulative counts are not used as a fallback; the next cycle will retry.`,
         retryOnNextScheduledRun: true,
         discoveryContinues: true
       };
@@ -4227,7 +4272,7 @@ async function main() {
     const checked = [];
     const filoRejections = [];
     const MAX_CONFIRMED_FILO_REJECTIONS_PER_CYCLE = 3;
-    for (const entry of accelerationQualified.slice(0, MAX_DETAIL_CHECKS)) {
+    for (const entry of candidatesForDetailCheck.slice(0, MAX_DETAIL_CHECKS)) {
       const code = entry.item.video_code;
       const cachedAccessRejection = getCachedDetailAccessRejection(state,code,Date.parse(report.createdAt));
       if(cachedAccessRejection){
@@ -4601,6 +4646,7 @@ module.exports = {
   update24HourCandidateCatalog,
   candidateAccelerationEvidence,
   candidateRecencyMomentumEvidence,
+  isPermissionHintFallbackCandidate,
   isInsufficientAccelerationSampleReason,
   classifyAudienceFit,
   extractCategoryIds,
