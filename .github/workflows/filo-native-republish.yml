@@ -215,14 +215,14 @@ jobs:
           FILO_PASS: ${{ secrets.FILO_PASS }}
         run: node scripts/filo_native_republish.cjs
 
-      - name: Check whether the independent licensed-source scan is due
+      - name: Evaluate independent catalog discovery and licensed-source publication windows
         id: external_due
         if: steps.republish.outcome == 'success'
         run: node scripts/filo_external_ingest_due.cjs
 
       - name: Search Filo global catalog using current Iranian trends
         id: global_filo_search
-        if: steps.external_due.outputs.due == 'true'
+        if: steps.external_due.outputs.discovery_due == 'true'
         continue-on-error: true
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
@@ -230,8 +230,12 @@ jobs:
         run: node scripts/filo_trend_search_worker.cjs
 
       - name: Persist global Filo trend-search observations
-        if: always() && steps.external_due.outputs.due == 'true'
+        if: always() && steps.external_due.outputs.discovery_due == 'true'
         run: bash scripts/persist_state_file.sh state/filo-global-search-candidates.json "Record global Filo trend-search observations [skip ci]"
+
+      - name: Persist independent global discovery cadence
+        if: always() && steps.external_due.outputs.discovery_due == 'true'
+        run: bash scripts/persist_state_file.sh state/filo-global-discovery-schedule.json "Record independent Filo discovery cadence [skip ci]"
 
       - name: Install FFmpeg and fonts for external video preparation
         if: steps.external_due.outputs.due == 'true'
