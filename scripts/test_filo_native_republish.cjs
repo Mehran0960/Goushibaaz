@@ -877,11 +877,14 @@ assert.equal(editorialTitleQualityReason('این ویدیو رو دوست داش
   'a generic engagement question must never become a video title');
 assert.equal(editorialTitleQualityReason('آهنگ های جدید و زیبا و قشنگ و دوست داشتنی'), 'title_generic_without_subject',
   'generic praise without a song, artist or identifiable subject must be rejected');
-assert.equal(
-  createDistinctRepostTitle('کارتون / داستان گربه/ هوش مصنوعی /پارت سی و ششم', 'این ویدیو رو دوست داشتین', 'CatStory01'),
-  '',
-  'a vague engagement description must not replace a short, unclear source title'
+const catStoryTitle = createDistinctRepostTitle(
+  'کارتون / داستان گربه/ هوش مصنوعی /پارت سی و ششم',
+  'این ویدیو رو دوست داشتین',
+  'CatStory01'
 );
+assert.ok(catStoryTitle.includes('گربه'));
+assert.doesNotMatch(catStoryTitle, /دوست داشتین|ویدیو رو دوست/u,
+  'a generic engagement description must not replace the source-supported cat/AI subject');
 assert.equal(
   createDistinctRepostTitle(
     'انیمیشن باب اسفنجی شلوار مکعبی, باب اسفنجی دوبله فارسی؛ باب اسفنجی طولانی , باب اسفنجی',
