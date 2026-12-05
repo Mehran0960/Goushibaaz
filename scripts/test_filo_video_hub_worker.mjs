@@ -31,8 +31,8 @@ try {
   const response = await worker.fetch(request, {}, { waitUntil() {} });
   assert.equal(response.status, 200);
   assert.equal(fetchCalls.length, 2);
-  assert.match(fetchCalls[0], /cdn\\.jsdelivr\\.net/);
-  assert.match(fetchCalls[1], /raw\\.githubusercontent\\.com/);
+  assert.ok(fetchCalls[0].includes("cdn.jsdelivr.net"));
+  assert.ok(fetchCalls[1].includes("raw.githubusercontent.com"));
   assert.match(response.headers.get("content-type"), /text\/html/);
   assert.match(response.headers.get("content-security-policy"), /frame-src https:\/\/ifilo\.net/);
   assert.match(response.headers.get("permissions-policy"), /autoplay=\(\)/);
