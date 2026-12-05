@@ -1,7 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const { looksRelevant, persianTitle, persianFiloTitle, buildFiloSourceTitle, appendFiloCallToAction, FILO_STANDARD_CTA } = require('./editorial_content.cjs');
+const { looksRelevant, persianTitle, persianFiloTitle, buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction, FILO_STANDARD_CTA } = require('./editorial_content.cjs');
 
 assert.equal(looksRelevant('Cat Jumpscare', 'A cat suddenly jumps in front of the camera'), true);
 assert.equal(looksRelevant('Unexpected football trick shot', ''), true);
@@ -42,6 +42,18 @@ assert.equal(persianFiloTitle('SpongeBob SquarePants animation', ''), 'SpongeBob
   'when the Persian subject label is below the minimum, retain the longer factual source title');
 assert.equal(persianFiloTitle('ورزش نکنی سنگین تری 😂', ''), '',
   'a source title below the minimum must not be submitted just because it is conversational');
+
+const validatedTitle = validateFiloTitleForSubmit('پیانو نوازی برای روز مادر 🎹');
+assert.equal(validatedTitle.ok, true, 'the shared final guard should accept a factual, sufficiently long title');
+assert.equal(validatedTitle.title, 'پیانو نوازی برای روز مادر', 'emoji must be removed before the final Filo title is submitted');
+assert.ok(validatedTitle.length >= 20 && validatedTitle.length <= 80);
+assert.equal(validateFiloTitleForSubmit('این ویدیو رو دوست داشتین').ok, false,
+  'engagement bait must fail the final shared publisher guard');
+assert.equal(validateFiloTitleForSubmit('محتوای هوش مصنوعی داستان حیوانات طنز').ok, false,
+  'broad AI/story/category wording without a concrete subject must fail the final shared publisher guard');
+assert.equal(validateFiloTitleForSubmit('گزارش جامع بررسی وضعیت بارش و تغییرات دمایی تهران در مناطق مختلف شهر برای امروز و فردا و شرایط جوی').reason,
+  'title_length_out_of_policy',
+  'the shared last-mile guard must reject a title over the Filo 80-character field limit');
 
 
 const pianoSource = buildFiloSourceTitle(
