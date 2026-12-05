@@ -1,0 +1,37 @@
+name: Validate Filo video hub
+
+on:
+  pull_request:
+    paths:
+      - "cloudflare/goushibaaz-video-hub/**"
+      - "scripts/build_filo_hub_catalog.cjs"
+      - "scripts/test_filo_hub_catalog.cjs"
+      - "scripts/test_filo_video_hub_worker.mjs"
+      - ".github/workflows/filo-video-hub-catalog.yml"
+      - ".github/workflows/validate-filo-video-hub.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: filo-video-hub-validation
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Run catalog and Worker checks
+        run: |
+          node --check scripts/build_filo_hub_catalog.cjs
+          node --check scripts/test_filo_hub_catalog.cjs
+          node --check cloudflare/goushibaaz-video-hub/index.mjs
+          node --check scripts/test_filo_video_hub_worker.mjs
+          node scripts/test_filo_hub_catalog.cjs
+          node scripts/test_filo_video_hub_worker.mjs
