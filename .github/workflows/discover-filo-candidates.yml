@@ -3,7 +3,7 @@ name: Persian-first Filo trend scout # expanded source sweep
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 */2 * * *"
   push:
     paths:
       - ".github/workflows/discover-filo-candidates.yml"
@@ -408,8 +408,8 @@ jobs:
               card_text = norm(item.get("card_text"))
               views = views_from(card_text)
               age = age_hours_from(card_text)
-              # Exclude stale items older than 30 days from the viral-hunt shortlist.
-              if age is not None and age > 720:
+              # Keep only videos with a known publication age inside the latest seven days.
+              if age is None or age > 168:
                   continue
               old = tracked.get(vid, {})
               prev_views = old.get("last_views")
