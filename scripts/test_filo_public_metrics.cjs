@@ -126,9 +126,9 @@ const growth = calculateGrowth({
     { checkedAt: '2026-12-05T12:00:00Z', publicVisits: 160 }
   ]
 });
-assert.equal(growth.deltaVisits, 60);
+assert.equal(growth.deltaCount, 60);
 assert.equal(growth.elapsedHours, 12);
-assert.equal(growth.visitsPerHour, 5);
+assert.equal(growth.countPerHour, 5);
 assert.equal(growth.counterDecreased, false);
 
 const structuredGrowth = calculateGrowth({
@@ -137,8 +137,8 @@ const structuredGrowth = calculateGrowth({
     { checkedAt: '2026-12-05T12:00:00Z', primaryCount: 50, counterSource: 'jsonld_watch_action' }
   ]
 });
-assert.equal(structuredGrowth.deltaVisits, 30);
-assert.equal(structuredGrowth.visitsPerHour, 2.5);
+assert.equal(structuredGrowth.deltaCount, 30);
+assert.equal(structuredGrowth.countPerHour, 2.5);
 assert.equal(structuredGrowth.counterSource, 'jsonld_watch_action');
 
 const mixedSourceGrowth = calculateGrowth({
