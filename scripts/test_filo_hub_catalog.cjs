@@ -70,13 +70,16 @@ const priorCatalog = {
   videos: [{
     videoCode: 'Old_123',
     title: 'Old title',
-    description: 'توضیح قبلی',
+    description: 'این ویدئو دربارهٔ «Old title» است. این ویدیو رو دوست داشتین؟',
     thumbnailUrl: 'https://star.ifilo.net/filo/video/old/thumb.webp'
   }]
 };
 let fetched = 0;
 const enriched = await enrichCatalog(catalog, priorCatalog, async url => {
   fetched += 1;
+  if (url === 'https://ifilo.net/v/Old_123') {
+    return new Response('temporarily unavailable', { status: 403 });
+  }
   assert.equal(url, 'https://ifilo.net/v/New_123');
   return new Response(
     '<meta property="og:image" content="https://star.ifilo.net/filo/video/new/thumb.webp">' +
@@ -84,12 +87,12 @@ const enriched = await enrichCatalog(catalog, priorCatalog, async url => {
     { status: 200, headers: { 'content-type': 'text/html' } }
   );
 });
-assert.equal(fetched, 1);
+assert.equal(fetched, 2);
 assert.equal(enriched.schemaVersion, 2);
 assert.equal(enriched.videos[0].thumbnailUrl, 'https://star.ifilo.net/filo/video/new/thumb.webp');
 assert.equal(enriched.videos[0].description, 'توضیح تازه');
 assert.equal(enriched.videos[1].thumbnailUrl, 'https://star.ifilo.net/filo/video/old/thumb.webp');
-assert.equal(enriched.videos[1].description, 'توضیح قبلی');
+assert.equal(enriched.videos[1].description, 'Old title');
 
 const many = Array.from({ length: 60 }, (_, i) => ({
   status: 'public_verified',
