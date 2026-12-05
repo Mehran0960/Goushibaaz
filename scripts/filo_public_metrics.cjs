@@ -174,10 +174,10 @@ function parsePublicVideoPage(html) {
       ? 'jsonld_watch_action'
       : null;
   const primaryCount = displayedVisits != null ? displayedVisits : structuredWatchCount;
-  const hasJsonLd = /<script\\b[^>]*type\\s*=\\s*(["'])application\\/ld\\+json\\1/i.test(html);
+  const hasJsonLd = /<script\b[^>]*type\s*=\s*(["'])application\/ld\+json\1/i.test(html);
 
   return {
-    title: title ? String(title).trim().replace(/\\s+-\\s+فیلو$/u, '') : null,
+    title: title ? String(title).trim().replace(/\s+-\s+فیلو$/u, '') : null,
     publicVisits: displayedVisits,
     likes: extractSpanCounter(html, 'favorite'),
     comments: extractSpanCounter(html, 'comment'),
@@ -197,7 +197,7 @@ function parsePublicVideoPage(html) {
       hasVideoObject: Boolean(videoObject),
       hasDisplayedVisitCounter: displayedVisits != null,
       hasStructuredWatchCount: structuredWatchCount != null,
-      hasVisitClassMarker: /class\\s*=\\s*(["'])[^"']*(?:^|\\s)visit(?:\\s|$)[^"']*\\1/i.test(html),
+      hasVisitClassMarker: /class\s*=\s*(["'])[^"']*(?:^|\s)visit(?:\s|$)[^"']*\1/i.test(html),
       hasTitle: Boolean(title)
     }
   };
