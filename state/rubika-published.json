@@ -375,7 +375,12 @@
       "chatId": "c0EHrgB0fb431bf54ac2552d95d29b86",
       "uploadedAt": "2026-12-03T18:35:33.896Z",
       "messageId": "1991913333097781160",
-      "publishedAt": "2026-12-03T18:35:35.969Z"
+      "publishedAt": "2026-12-03T18:35:35.969Z",
+      "deleteAttempts": 1,
+      "lastDeleteAttemptAt": "2026-12-05T19:40:38.470Z",
+      "retentionStatus": "deleted",
+      "deletedAt": "2026-12-05T19:40:38.470Z",
+      "retentionFailure": null
     },
     {
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Kin_Wikipedia_25_ANTHEM_9x16_Caption.webm",
@@ -428,7 +433,7 @@
     "sha256": "abc675e0c8a56742d18527a5db01dbf9de71c2cdf853d6a48c556b1eaf819e24"
   },
   "lastRetentionRun": {
-    "checkedAt": "2026-12-02T22:14:07.136Z",
+    "checkedAt": "2026-12-05T19:40:38.470Z",
     "deleted": 1,
     "outsideApiWindow": 0,
     "failed": 0
