@@ -120,8 +120,8 @@ assert.deepEqual(
   ['Measured01', 'Hinted01', 'Hinted02'],
   'if a measured candidate is denied, the detail-check queue must continue to other recent permission-hint candidates'
 );
-assert.equal(detailQueueResult.permissionHintFallback.length, 2,
-  'permission-hint fallback candidates remain available even when measured candidates exist');
+assert.equal(detailQueueResult.permissionHintFallback.length, 3,
+  'permission-hint candidates remain available even when measured candidates exist, including a deduplicated measured candidate');
 
 const rejectionAudit = buildFiloRejectionAuditRecord({
   sourceCode:'AbC1234',
