@@ -1085,7 +1085,7 @@ cacheCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   'title_without_safe_editorial_rewrite',Date.parse('2026-11-04T12:00:00.000Z'));
 assert.ok(getCachedCandidateRejection(rejectionCacheState,'Cache01',cacheVideo,
   Date.parse('2026-11-04T13:00:00.000Z')));
-assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 17);
+assert.equal(rejectionCacheState.candidateRejections.Cache01.titleRewritePolicyVersion, 18);
 assert.equal(isTitleRewriteRejectionReason('title_without_safe_editorial_rewrite'), true);
 assert.equal(isTitleRewriteRejectionReason('title_promotional_or_call_to_action'), true);
 assert.equal(isTitleRewriteRejectionReason('title_generic_episode_label'), true);
@@ -1166,6 +1166,42 @@ assert.ok(missingDescriptionFallback.length >= 30,
 const sourceDescription = 'در این ویدئو، هنگام برگزاری مولودی واکنش خانواده به تنها ماندن یکی از اعضا دیده می‌شود و رفتار او باعث خنده اطرافیان می‌شود.';
 assert.equal(descriptionBasedTitleCandidate('واکنش کوتاه خانواده', 'طرز تهیه خورشت بامیه با مرغ'), null,
   'a short, generic description must not override a more specific source headline');
+assert.throws(() => createRepostMetadata({
+  ...valid,
+  title: 'این ویدیو رو دوست داشتین',
+  description: ''
+}, 'EngagementTitle01'), /filo_title_policy:/,
+'a generic engagement prompt must never pass the final shared title builder');
+assert.throws(() => createRepostMetadata({
+  ...valid,
+  title: 'آهنگ های جدید و زیبا و قشنگ و دوست داشتنی',
+  description: 'آهنگ های جدید و بسیار زیبا و قشنگ و دوست داشتنی'
+}, 'GenericSongTitle01'), /filo_title_policy:/,
+'generic music/category/praise wording without a song or artist must fail closed');
+const groundedEngagementMetadata = createRepostMetadata({
+  ...valid,
+  title: 'این ویدیو رو دوست داشتین',
+  description: 'در این ویدئو، واکنش ناگهانی گربه به صدای زنگ دیده می‌شود.'
+}, 'GroundedEngagement01');
+assert.match(groundedEngagementMetadata.title, /گربه/u,
+'a factual source-description sentence may replace an unusable engagement-bait title');
+assert.doesNotMatch(groundedEngagementMetadata.title, /دوست داشتین|ویدیو رو/u);
+const namedGroupTitle = createRepostMetadata({
+  ...valid,
+  title: 'گروه موسیقی مجلس افروز اجرای مجالس عروسی عقد تولد و مهمانی ها',
+  description: 'اجرای موسیقی مجلس افروز برای مراسم عروسی و جشن‌ها.'
+}, 'NamedMusicGroup01');
+assert.match(namedGroupTitle.title, /مجلس افروز/u);
+assert.ok(namedGroupTitle.title.length <= 52,
+'a verbose event-band title should be rewritten to its source-backed subject without keyword stuffing');
+const specificSongMetadata = createRepostMetadata({
+  ...valid,
+  title: 'آهنگ یه روزی تنگ غروب آسمون از کیوان',
+  description: ''
+}, 'SpecificSong01');
+assert.match(specificSongMetadata.title, /کیوان/u,
+'identified song/artist titles must remain valid after generic music words are excluded');
+
 const shortMetadata = createRepostMetadata({
   ...valid,
   title: 'طرز تهیه خورشت بامیه با مرغ',

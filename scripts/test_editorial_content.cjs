@@ -66,6 +66,17 @@ assert.equal(
 const fallbackWithEmoji = buildFiloSourceTitle('ویدئوی جدید', 'weak-source', '', 'شوت مهارتی در فوتبال');
 assert.equal(fallbackWithEmoji, 'شوت مهارتی در فوتبال',
   'generic source titles must use a factual fallback without emoji');
+assert.equal(buildFiloSourceTitle(
+  'این ویدیو رو دوست داشتین', 'engagement-bait-01', '', 'واکنش ناگهانی گربه به صدای زنگ'
+), 'واکنش ناگهانی گربه به صدای زنگ',
+'a generic engagement prompt must be discarded in favor of a source-grounded subject title');
+assert.equal(buildFiloSourceTitle(
+  'آهنگ های جدید و زیبا و قشنگ و دوست داشتنی', 'generic-song-01', '', ''
+), '', 'generic song/category/praise wording must fail closed without an identifiable song or artist');
+assert.equal(buildFiloSourceTitle(
+  'آهنگ یه روزی تنگ غروب آسمون از کیوان', 'specific-song-01', '', ''
+), 'آهنگ یه روزی تنگ غروب آسمون از کیوان',
+'a named song and artist remain publishable after generic music words are excluded');
 
 assert.equal(
   buildFiloSourceTitle(
