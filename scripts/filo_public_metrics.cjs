@@ -168,15 +168,38 @@ function parsePublicVideoPage(html) {
   const displayedVisits = extractSpanCounter(html, 'visit');
   const structuredWatchCount = extractWatchCount(videoObject);
 
+  const counterSource = displayedVisits != null
+    ? 'displayed_visit'
+    : structuredWatchCount != null
+      ? 'jsonld_watch_action'
+      : null;
+  const primaryCount = displayedVisits != null ? displayedVisits : structuredWatchCount;
+  const hasJsonLd = /<script\\b[^>]*type\\s*=\\s*(["'])application\\/ld\\+json\\1/i.test(html);
+
   return {
-    title: title ? String(title).trim().replace(/\s+-\s+فیلو$/u, '') : null,
+    title: title ? String(title).trim().replace(/\\s+-\\s+فیلو$/u, '') : null,
     publicVisits: displayedVisits,
     likes: extractSpanCounter(html, 'favorite'),
     comments: extractSpanCounter(html, 'comment'),
     shares: extractSpanCounter(html, 'share-count'),
     structuredWatchCount,
+    primaryCount,
+    counterSource,
     counterMismatch: displayedVisits != null && structuredWatchCount != null && displayedVisits !== structuredWatchCount,
-    parseStatus: displayedVisits == null ? 'public_counter_missing' : 'ok'
+    parseStatus: counterSource === 'displayed_visit'
+      ? 'ok'
+      : counterSource === 'jsonld_watch_action'
+        ? 'structured_only'
+        : 'public_counter_missing',
+    diagnostics: {
+      htmlBytes: Buffer.byteLength(html, 'utf8'),
+      hasJsonLd,
+      hasVideoObject: Boolean(videoObject),
+      hasDisplayedVisitCounter: displayedVisits != null,
+      hasStructuredWatchCount: structuredWatchCount != null,
+      hasVisitClassMarker: /class\\s*=\\s*(["'])[^"']*(?:^|\\s)visit(?:\\s|$)[^"']*\\1/i.test(html),
+      hasTitle: Boolean(title)
+    }
   };
 }
 
@@ -262,19 +285,37 @@ function hoursBetween(older, newer) {
   return Number.isFinite(delta) && delta > 0 ? delta / 3600000 : null;
 }
 
+function snapshotCounter(snapshot) {
+  if (!snapshot || typeof snapshot !== 'object') return null;
+  if (Number.isFinite(snapshot.primaryCount)) {
+    return {
+      value: snapshot.primaryCount,
+      source: snapshot.counterSource || 'displayed_visit'
+    };
+  }
+  // Backward compatibility with snapshots written before source labels were added.
+  if (Number.isFinite(snapshot.publicVisits)) {
+    return { value: snapshot.publicVisits, source: 'displayed_visit' };
+  }
+  return null;
+}
+
 function calculateGrowth(video) {
   const snapshots = Array.isArray(video.snapshots) ? video.snapshots : [];
   if (snapshots.length < 2) return null;
   const current = snapshots[snapshots.length - 1];
   const previous = snapshots[snapshots.length - 2];
-  if (!Number.isFinite(current.publicVisits) || !Number.isFinite(previous.publicVisits)) return null;
+  const currentCounter = snapshotCounter(current);
+  const previousCounter = snapshotCounter(previous);
+  if (!currentCounter || !previousCounter || currentCounter.source !== previousCounter.source) return null;
   const hours = hoursBetween(previous.checkedAt, current.checkedAt);
   if (!hours) return null;
-  const delta = current.publicVisits - previous.publicVisits;
+  const delta = currentCounter.value - previousCounter.value;
   return {
     deltaVisits: delta,
     elapsedHours: Number(hours.toFixed(2)),
     visitsPerHour: Number((delta / hours).toFixed(2)),
+    counterSource: currentCounter.source,
     counterDecreased: delta < 0
   };
 }
@@ -323,7 +364,8 @@ async function fetchPublicVideoMetric(video, options) {
     return {
       videoCode: video.videoCode,
       attemptedAt: nowIso,
-      metric: parsed
+      metric: parsed,
+      diagnostics: parsed.diagnostics
     };
   } catch (error) {
     return {
@@ -368,18 +410,23 @@ function buildMarkdownReport(state, run) {
   if (!ranked.length) {
     lines.push('هنوز دو snapshot قابل‌مقایسه برای هیچ ویدئویی موجود نیست.');
   } else {
-    lines.push('| ویدئو | بازدید عمومی فعلی | تغییر بین دو نمونه | بازدید/ساعت مشاهده‌شده |');
-    lines.push('|---|---:|---:|---:|');
+    lines.push('| ویدئو | شمارندهٔ فعلی | منبع شمارنده | تغییر بین دو نمونه | تغییر/ساعت |');
+    lines.push('|---|---:|---|---:|---:|');
     for (const item of ranked) {
+      const currentCounter = snapshotCounter(item.latest);
+      const sourceLabel = item.growth.counterSource === 'jsonld_watch_action'
+        ? 'JSON-LD WatchAction'
+        : 'شمارندهٔ نمایشی صفحه';
       lines.push('| [' + (item.video.title || item.video.videoCode).replace(/\|/g, ' ') +
-        '](' + item.video.publicUrl + ') | ' + item.latest.publicVisits +
+        '](' + item.video.publicUrl + ') | ' + currentCounter.value +
+        ' | ' + sourceLabel +
         ' | ' + (item.growth.deltaVisits > 0 ? '+' : '') + item.growth.deltaVisits +
         ' | ' + item.growth.visitsPerHour + ' |');
     }
   }
   lines.push('', '## وضعیت و محدودیت‌ها', '');
   lines.push('- برداشت فقط از صفحهٔ عمومی ifilo.net/v/<code> انجام می‌شود؛ هیچ login، API خصوصی، دریافت فایل ویدئو یا درخواست پخش اجرا نمی‌شود.');
-  lines.push('- شمارندهٔ نمایشی صفحه مبنای اصلی است. مقدار JSON-LD جدا ذخیره و در صورت اختلاف علامت‌گذاری می‌شود؛ این دو ممکن است در یک snapshot یکسان نباشند.');
+  lines.push('- اولویت شمارنده با مقدار نمایشی visit است؛ اگر آن در HTML خام نباشد، WatchAction داخل JSON-LD فقط با برچسب منبع مستقل به‌عنوان fallback ثبت می‌شود. دو منبع هیچ‌گاه در یک نرخ رشد با هم مخلوط نمی‌شوند.');
   lines.push('- این نمونه به‌صورت چرخشی از پست‌های public_verified انتخاب می‌شود و نمایندهٔ تمام پست‌ها یا کل مخاطبان فیلو نیست.');
   lines.push('- هر کاهش شمارنده یا تغییر ساختار صفحه باید پیش از نتیجه‌گیری بررسی شود؛ رشد منفی به‌صورت رشد مثبت رتبه‌بندی نمی‌شود.');
   return lines.join('\n') + '\n';
@@ -437,6 +484,8 @@ async function runMetrics(options = {}) {
   );
 
   let parsed = 0;
+  let parsedDisplayed = 0;
+  let parsedStructuredOnly = 0;
   let counterMismatches = 0;
   let errors = 0;
   const resultMap = new Map(results.map(result => [result.videoCode, result]));
@@ -450,14 +499,20 @@ async function runMetrics(options = {}) {
       continue;
     }
     const metric = result.metric;
-    video.lastError = metric.parseStatus === 'ok' ? null : metric.parseStatus;
-    if (metric.parseStatus === 'ok') {
+    video.lastDiagnostics = metric.diagnostics || result.diagnostics || null;
+    const hasUsableCounter = metric.parseStatus === 'ok' || metric.parseStatus === 'structured_only';
+    video.lastError = hasUsableCounter ? null : metric.parseStatus;
+    if (hasUsableCounter) {
       parsed += 1;
+      if (metric.parseStatus === 'ok') parsedDisplayed += 1;
+      else parsedStructuredOnly += 1;
       if (metric.counterMismatch) counterMismatches += 1;
       video.lastCheckedAt = result.attemptedAt;
       video.snapshots = Array.isArray(video.snapshots) ? video.snapshots : [];
       video.snapshots.push({
         checkedAt: result.attemptedAt,
+        primaryCount: metric.primaryCount,
+        counterSource: metric.counterSource,
         publicVisits: metric.publicVisits,
         likes: metric.likes,
         comments: metric.comments,
@@ -477,6 +532,8 @@ async function runMetrics(options = {}) {
     checkedAt: nowIso,
     attempted: due.length,
     parsed,
+    parsedDisplayed,
+    parsedStructuredOnly,
     errors,
     counterMismatches,
     newTracked: newPosts.length,
@@ -509,7 +566,8 @@ async function runMetrics(options = {}) {
       submittedAt: video.submittedAt,
       snapshots: video.snapshots,
       growth: calculateGrowth(video),
-      lastError: video.lastError
+      lastError: video.lastError,
+      lastDiagnostics: video.lastDiagnostics || null
     }))
   });
   return { run, state: existingState, markdown };
