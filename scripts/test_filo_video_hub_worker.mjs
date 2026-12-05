@@ -30,8 +30,8 @@ assert.equal(safeThumbnailUrl("http://star.ifilo.net/filo/video/thumb.webp"), nu
 const originalFetch = globalThis.fetch;
 const fetchCalls = [];
 globalThis.fetch = async (input, init) => {
-  fetchCalls.push({ url: String(input), cacheTtl: init?.cf?.cacheTtl });
-  if (fetchCalls.length === 1) return new Response("GitHub raw temporarily unavailable", { status: 503 });
+  fetchCalls.push({ url: String(input), cacheTtl: init?.cf?.cacheTtl, headers: init?.headers });
+  if (fetchCalls.length <= 2) return new Response("GitHub source temporarily unavailable", { status: 503 });
   return new Response(JSON.stringify({
     schemaVersion: 2,
     videos: [{
@@ -48,10 +48,13 @@ try {
   const request = new Request("https://hub.example/");
   const response = await worker.fetch(request, {}, { waitUntil() {} });
   assert.equal(response.status, 200);
-  assert.equal(fetchCalls.length, 2);
-  assert.ok(fetchCalls[0].url.includes("raw.githubusercontent.com"));
-  assert.ok(fetchCalls[1].url.includes("cdn.jsdelivr.net"));
-  assert.equal(fetchCalls[0].cacheTtl, 30);
+  assert.equal(fetchCalls.length, 3);
+  assert.ok(fetchCalls[0].url.includes("api.github.com/repos/Mehran0960/Goushibaaz/contents/public/filo-hub-catalog.json"));
+  assert.ok(fetchCalls[1].url.includes("raw.githubusercontent.com"));
+  assert.ok(fetchCalls[2].url.includes("cdn.jsdelivr.net"));
+  assert.equal(fetchCalls[0].cacheTtl, 300);
+  assert.equal(fetchCalls[0].headers.accept, "application/vnd.github.raw+json");
+  assert.equal(fetchCalls[0].headers["X-GitHub-Api-Version"], "2022-11-28");
   assert.match(response.headers.get("content-type"), /text\/html/);
   assert.match(response.headers.get("cache-control"), /max-age=30, s-maxage=60/);
   assert.match(response.headers.get("content-security-policy"), /img-src[^;]*star\.ifilo\.net/);

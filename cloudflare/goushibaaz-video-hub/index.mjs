@@ -1,6 +1,7 @@
 const CATALOG_URLS = [
-  // GitHub raw is the source of truth immediately after a state/catalog commit.
-  // jsDelivr remains a fallback, but its branch URL can lag behind repository HEAD.
+  // The Contents API with the raw media type avoids stale raw-CDN branch snapshots.
+  // A five-minute edge cache limits anonymous API usage while keeping new posts fresh.
+  "https://api.github.com/repos/Mehran0960/Goushibaaz/contents/public/filo-hub-catalog.json?ref=main",
   "https://raw.githubusercontent.com/Mehran0960/Goushibaaz/main/public/filo-hub-catalog.json",
   "https://cdn.jsdelivr.net/gh/Mehran0960/Goushibaaz@main/public/filo-hub-catalog.json"
 ];
@@ -84,11 +85,15 @@ async function loadCatalog() {
   let lastError = "catalog_unavailable";
   for (const source of CATALOG_URLS) {
     try {
+      const isGithubContentsApi = source.startsWith("https://api.github.com/");
       const response = await fetch(source, {
         method: "GET",
         redirect: "follow",
-        headers: { accept: "application/json" },
-        cf: { cacheTtl: 30, cacheEverything: true }
+        headers: {
+          accept: isGithubContentsApi ? "application/vnd.github.raw+json" : "application/json",
+          ...(isGithubContentsApi ? { "X-GitHub-Api-Version": "2022-11-28" } : {})
+        },
+        cf: { cacheTtl: isGithubContentsApi ? 300 : 30, cacheEverything: true }
       });
       if (!response.ok) {
         lastError = "catalog_http_" + response.status;
