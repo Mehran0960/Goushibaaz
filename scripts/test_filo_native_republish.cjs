@@ -313,11 +313,25 @@ assert.equal(staleStrongMomentum.passed,true);
 const permissionHintFallbackEligible = {
   item: { can_republish: 1, title: 'ویدئوی دارای مجوز بازنشر' },
   ageHours: 96,
+  playMetric: { available: false, value: null },
+  viewMetric: { available: true, value: 120 },
   accelerationEvidence: { passed: false, sampleCount: 6, metric: 'views' },
   momentum: { sampleCount: 6 }
 };
 assert.equal(isPermissionHintFallbackCandidate(permissionHintFallbackEligible), true,
-  'when velocity telemetry stalls, a recent item with explicit feed permission and three independent samples may proceed to authoritative detail checks');
+  'when velocity telemetry stalls, a recent item with explicit feed permission and a current metric observation may proceed to authoritative detail checks');
+const oneSamplePermissionHint = {
+  ...permissionHintFallbackEligible,
+  accelerationEvidence: { passed: false, sampleCount: 1, metric: null },
+  momentum: { sampleCount: 1 }
+};
+assert.equal(isPermissionHintFallbackCandidate(oneSamplePermissionHint), true,
+  'one current numeric counter observation is enough for detail-only fallback when Filo explicitly hints republish permission');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...oneSamplePermissionHint,
+  playMetric: { available: false, value: null },
+  viewMetric: { available: false, value: null }
+}), false, 'the permission fallback must require at least one current numeric source counter');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   item: { ...permissionHintFallbackEligible.item, can_republish: 0 }
@@ -332,8 +346,9 @@ assert.equal(isPermissionHintFallbackCandidate({
 }), false, 'unknown-age sources must not use the recovery fallback');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
-  accelerationEvidence: { passed: false, sampleCount: 2 }
-}), false, 'the recovery fallback must still wait for three independent observations');
+  accelerationEvidence: { passed: false, sampleCount: 0 },
+  momentum: { sampleCount: 0 }
+}), false, 'the recovery fallback must still require at least one current observation');
 const unknownFastMomentum = candidateRecencyMomentumEvidence({
   ageHours:Number.POSITIVE_INFINITY,
   accelerationEvidence: { passed:true, velocityPerMinute:0.15, accelerationPerMinute:0.01, sampleCount:5, metric:'views' }

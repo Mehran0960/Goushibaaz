@@ -1172,22 +1172,28 @@ function candidateAccelerationEvidence(entry) {
   };
 }
 const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = 7 * 24;
+const MIN_PERMISSION_HINT_FALLBACK_SAMPLES = 1;
 
-// When Filo's public counters stop updating, a measured-velocity-only gate can
-// starve the publisher indefinitely. This is discovery fallback only: it needs
-// an explicit feed permission hint, a recent item, and three independent
-// observations. The authoritative detailGate() below still decides whether
-// the creator actually permits reposting, audio/monetization are enabled,
-// and the source is publishable.
+// When Filo's public counters stop updating, do not require a multi-sample
+// velocity history before checking an explicitly permission-hinted source.
+// This is discovery fallback only: require a reliable recent age, an explicit
+// can_republish=true feed hint, and at least one current numeric play/view
+// counter. The authoritative detailGate() and immediate pre-submit recheck
+// still decide whether the creator actually permits reposting and whether all
+// status, audio, monetization, policy and account gates pass.
 function isPermissionHintFallbackCandidate(entry) {
   if (!entry || !entry.item || !isFlag(entry.item.can_republish)) return false;
   const age = Number(entry.ageHours);
   if (!Number.isFinite(age) || age < 0 || age > MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS) return false;
+  const hasCurrentMetric = [entry.playMetric, entry.viewMetric].some(metric =>
+    metric && metric.available === true && Number.isFinite(Number(metric.value))
+  );
+  if (!hasCurrentMetric) return false;
   const evidence = entry.accelerationEvidence && typeof entry.accelerationEvidence === 'object'
     ? entry.accelerationEvidence : {};
   const momentum = entry.momentum && typeof entry.momentum === 'object' ? entry.momentum : {};
   const samples = Math.trunc(num(evidence.sampleCount ?? momentum.sampleCount, 0));
-  return samples >= MIN_ACCELERATION_SAMPLES;
+  return samples >= MIN_PERMISSION_HINT_FALLBACK_SAMPLES;
 }
 
 function candidateRecencyMomentumEvidence(entry) {
@@ -4078,7 +4084,8 @@ async function main() {
     report.discovery.accelerationFilter = {
       mode: 'age_adaptive_velocity_and_acceleration',
       minimumIndependentSamples: MIN_ACCELERATION_SAMPLES,
-      minimumVelocityPerMinuteByAge: { fresh_24h: 0.05, age_24_to_72h: 0.08, older_than_72h_or_unknown: 0.12 },
+      permissionHintFallbackMinimumSamples: MIN_PERMISSION_HINT_FALLBACK_SAMPLES,
+      minimumVelocityPerMinuteByAge: { fresh_24h: 0.05, age_24_to_72h: 0.05, older_than_72h_or_unknown: 0.12 },
       positiveAccelerationRequiredBeyond24Hours: true,
       candidatesEvaluated: ranked.length,
       candidatesBelowMinimumVelocity: ranked.filter(entry =>
@@ -4233,7 +4240,7 @@ async function main() {
       report.status = 'no_candidate_passed_measured_velocity_gate';
       report.result = {
         status: report.status,
-        reason: `No candidate passed measured velocity, and no recent source had an explicit can_republish=true feed hint plus at least ${MIN_ACCELERATION_SAMPLES} independent metric samples within ${MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS} hours. Cumulative counts are not used as a fallback; the next cycle will retry.`,
+        reason: `No candidate passed measured velocity, and no source had an explicit can_republish=true feed hint, a current numeric play/view counter, and at least ${MIN_PERMISSION_HINT_FALLBACK_SAMPLES} observation within ${MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS} hours. Cumulative counts are not used as a substitute for measured velocity; any fallback candidate still requires authoritative detail and pre-submit permission checks.`,
         retryOnNextScheduledRun: true,
         discoveryContinues: true
       };
