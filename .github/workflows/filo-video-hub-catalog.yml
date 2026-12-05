@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - "state/filo-native-republished.json"
+      - "scripts/build_filo_hub_catalog.cjs"
+      - "scripts/test_filo_hub_catalog.cjs"
       - ".github/workflows/filo-video-hub-catalog.yml"
   # [skip ci] state commits do not fire push workflows. Sync after the native publisher completes.
   workflow_run:
