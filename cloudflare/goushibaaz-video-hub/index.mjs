@@ -23,9 +23,31 @@ function validCode(value) {
   return typeof value === "string" && CODE_RE.test(value);
 }
 
+function safeThumbnailUrl(value) {
+  if (typeof value !== "string" || !value.trim()) return null;
+  try {
+    const url = new URL(value.trim());
+    if (url.protocol !== "https:" || !["star.ifilo.net", "soil.ifilo.net"].includes(url.hostname)) return null;
+    if (url.username || url.password || (url.port && url.port !== "443")) return null;
+    if (!url.pathname.startsWith("/filo/video/")) return null;
+    return url.toString();
+  } catch {
+    return null;
+  }
+}
+
+function safeJsonLd(value) {
+  return JSON.stringify(value)
+    .replace(/</g, "\\u003c")
+    .replace(/>/g, "\\u003e")
+    .replace(/&/g, "\\u0026")
+    .replace(/\u2028/g, "\\u2028")
+    .replace(/\u2029/g, "\\u2029");
+}
+
 export function sanitizeCatalog(input) {
-  if (!input || input.schemaVersion !== 1 || !Array.isArray(input.videos)) {
-    return { schemaVersion: 1, channelName: "گوشی‌باز", profileUrl: PROFILE_URL, videos: [] };
+  if (!input || ![1, 2].includes(input.schemaVersion) || !Array.isArray(input.videos)) {
+    return { schemaVersion: 2, channelName: "گوشی‌باز", profileUrl: PROFILE_URL, videos: [] };
   }
 
   const seen = new Set();
@@ -36,9 +58,13 @@ export function sanitizeCatalog(input) {
     const timestamp = item.submittedAt ? Date.parse(item.submittedAt) : NaN;
     if (!title || !Number.isFinite(timestamp)) continue;
     seen.add(item.videoCode);
+    const description = typeof item.description === "string" && item.description.trim()
+      ? item.description.trim().slice(0, 500) : title;
     videos.push({
       videoCode: item.videoCode,
       title,
+      description,
+      thumbnailUrl: safeThumbnailUrl(item.thumbnailUrl),
       submittedAt: new Date(timestamp).toISOString(),
       videoUrl: VIDEO_URL + item.videoCode,
       embedUrl: EMBED_URL + item.videoCode
@@ -47,7 +73,7 @@ export function sanitizeCatalog(input) {
 
   videos.sort((a, b) => Date.parse(b.submittedAt) - Date.parse(a.submittedAt));
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
     channelName: "گوشی‌باز",
     profileUrl: PROFILE_URL,
     videos: videos.slice(0, 36)
@@ -106,18 +132,21 @@ function videoCard(video) {
   const title = escapeHtml(video.title);
   const date = escapeHtml(formatDate(video.submittedAt));
   const path = "/video/" + encodeURIComponent(video.videoCode);
+  const thumbnail = video.thumbnailUrl
+    ? '<a class="card-thumb" href="' + path + '" aria-label="مشاهدهٔ ' + title + '"><img src="' +
+      escapeHtml(video.thumbnailUrl) + '" alt="' + title + '" loading="lazy" decoding="async" width="720" height="404"></a>'
+    : "";
   return '<article class="video-card" data-search="' + escapeHtml(video.title.toLocaleLowerCase("fa-IR")) + '">' +
     '<div class="card-topline"><span class="video-mark">فیلو</span><time>' + date + "</time></div>" +
-    '<h2><a href="' + path + '">' + title + "</a></h2>" +
+    "<h2><a href=\"" + path + "\">" + title + "</a></h2>" + thumbnail +
     '<div class="player-shell">' +
     '<button class="play-button" type="button" data-play="' + code + '" data-title="' + title + '">' +
     '<span class="play-icon" aria-hidden="true">▶</span> پخش ویدئو</button>' +
-    "<p>با انتخاب این دکمه، پلیر رسمی فیلو بارگذاری می‌شود.</p></div>" +
+    "<p>برای تماشا، پلیر رسمی فیلو را باز کنید.</p></div>" +
     '<div class="card-links">' +
     '<a href="' + VIDEO_URL + code + '" target="_blank" rel="noopener">مشاهدهٔ مستقیم در فیلو ↗</a>' +
     '<a href="' + path + '">صفحهٔ این ویدئو</a></div></article>';
 }
-
 function playerScript() {
   return "<script>" +
     "(()=>{" +
@@ -156,9 +185,12 @@ function layout(options) {
     '<meta name="description" content="' + description + '">' +
     '<meta name="robots" content="' + robots + '">' +
     '<link rel="canonical" href="' + canonical + '">' +
-    '<meta property="og:type" content="website"><meta property="og:title" content="' + title + '">' +
-    '<meta property="og:description" content="' + description + '"><meta property="og:url" content="' + canonical + '">' +
-    "<title>" + title + "</title>" +
+    '<meta property="og:type" content="' + escapeHtml(options.type || "website") + '"><meta property="og:title" content="' + title + '">' +
+    '<meta property="og:description" content="' + description + '"><meta property="og:site_name" content="گوشی‌باز"><meta property="og:locale" content="fa_IR"><meta property="og:url" content="' + canonical + '">' +
+    (options.image ? '<meta property="og:image" content="' + escapeHtml(options.image) + '"><meta name="twitter:image" content="' + escapeHtml(options.image) + '">' : "") +
+    '<meta name="twitter:card" content="' + (options.image ? "summary_large_image" : "summary") + '"><meta name="twitter:title" content="' + title + '"><meta name="twitter:description" content="' + description + '">' +
+    "<link rel=\"preconnect\" href=\"https://ifilo.net\" crossorigin><link rel=\"preconnect\" href=\"https://star.ifilo.net\" crossorigin>" +
+    "<title>" + title + "</title>" + (options.head || "") +
     "<style>" +
     ":root{color-scheme:dark;--bg:#0c1323;--panel:#151f34;--text:#f2f5fc;--muted:#a9b5ca;--line:#293952;--accent:#68d5cb;--accent2:#a5efe4}" +
     "*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#172741 0%,var(--bg) 58%);color:var(--text);font-family:Tahoma,'Vazirmatn',system-ui,sans-serif;line-height:1.75}" +
@@ -173,11 +205,11 @@ function layout(options) {
     "input[type=search]:focus{border-color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}" +
     ".video-card{min-width:0;background:linear-gradient(160deg,var(--panel),#111b2d);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 12px 32px #0002}" +
     ".card-topline{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:12px}.video-mark{background:#243c50;color:var(--accent2);border-radius:999px;padding:3px 9px}" +
-    ".video-card h2{font-size:17px;line-height:1.65;margin:10px 0 14px}.player-shell{min-height:96px;display:grid;place-content:center;justify-items:center;gap:6px;padding:14px;border:1px dashed #3b506b;border-radius:14px;background:#0d1728}" +
+    ".video-card h2{font-size:17px;line-height:1.65;margin:10px 0 14px}.card-thumb{display:block;overflow:hidden;border-radius:13px;background:#0d1728}.card-thumb img,.detail-poster{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:13px}.player-shell{min-height:96px;display:grid;place-content:center;justify-items:center;gap:6px;padding:14px;border:1px dashed #3b506b;border-radius:14px;background:#0d1728}" +
     ".player-shell p{font-size:11px;color:var(--muted);margin:0;text-align:center}.play-button{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;background:var(--accent);color:#08202a;padding:10px 20px;font:inherit;font-weight:800;cursor:pointer}" +
     ".play-button:hover{background:var(--accent2)}.play-icon{font-size:12px}iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000;display:block}" +
     ".card-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px;font-size:12px}.empty{color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}" +
-    ".detail{max-width:820px;margin:26px auto}.detail h2{font-size:clamp(21px,4vw,28px);line-height:1.6}.detail .player-shell{min-height:140px;margin:16px 0}" +
+    ".detail{max-width:820px;margin:26px auto}.detail h1{font-size:clamp(21px,4vw,28px);line-height:1.6}.detail-description{color:var(--muted);max-width:760px}.detail .player-shell{min-height:140px;margin:16px 0}" +
     "footer{margin-top:42px;padding:24px 0 34px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}footer p{margin:5px 0}" +
     "@media(max-width:720px){.grid{grid-template-columns:1fr}.toolbar{align-items:stretch;flex-direction:column}.toolbar input{width:100%}.video-card{padding:14px}header{padding-top:22px}}" +
     "</style></head><body><div class=\"wrap\">" +
@@ -215,22 +247,55 @@ function renderHome(catalog, canonical, catalogError) {
 
 function renderDetail(video, canonical) {
   const title = escapeHtml(video.title);
+  const description = escapeHtml(video.description || video.title);
   const code = escapeHtml(video.videoCode);
   const date = escapeHtml(formatDate(video.submittedAt));
+  const poster = video.thumbnailUrl
+    ? '<img class="detail-poster" src="' + escapeHtml(video.thumbnailUrl) + '" alt="' + title + '" width="720" height="404" fetchpriority="high">'
+    : "";
   const body = '<main class="detail"><p class="tagline"><a href="/">← بازگشت به فهرست ویدئوها</a></p>' +
-    '<p class="tagline">گوشی‌باز · ' + date + "</p><h2>" + title + "</h2>" +
+    '<p class="tagline">گوشی‌باز · ' + date + "</p><h1>" + title + "</h1>" +
+    '<p class="detail-description">' + description + "</p>" + poster +
     '<div class="player-shell"><iframe src="' + EMBED_URL + code + '" title="پخش ' + title + '" loading="eager" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>' +
     "<p>پخش خودکار غیرفعال است؛ برای تماشا از کنترل‌های پلیر رسمی فیلو استفاده کنید.</p></div>" +
     '<p><a href="' + VIDEO_URL + code + '" target="_blank" rel="noopener">مشاهدهٔ مستقیم این ویدئو در فیلو ↗</a></p>' +
-    '<p>برای دیدن ویدئوهای تازه و موضوعات مشابه، <a href="/">فهرست گوشی‌باز</a> را ببینید و <a href="' + PROFILE_URL + '" target="_blank" rel="noopener">کانال گوشی‌باز در فیلو</a> را دنبال کنید.</p></main>';
+    '<p>ویدئوهای بیشتر را در <a href="/">فهرست موضوعی گوشی‌باز</a> ببینید و برای انتشارهای بعدی <a href="' + PROFILE_URL + '" target="_blank" rel="noopener">کانال گوشی‌باز در فیلو</a> را دنبال کنید.</p></main>';
+
+  const structuredData = [{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "گوشی‌باز", "item": canonical.replace(/\/video\/[^/]+$/, "/") },
+      { "@type": "ListItem", "position": 2, "name": video.title, "item": canonical }
+    ]
+  }];
+  if (video.thumbnailUrl) {
+    structuredData.unshift({
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "@id": canonical + "#video",
+      "name": video.title,
+      "description": video.description || video.title,
+      "thumbnailUrl": video.thumbnailUrl,
+      "uploadDate": video.submittedAt,
+      "embedUrl": video.embedUrl,
+      "url": canonical,
+      "mainEntityOfPage": canonical,
+      "inLanguage": "fa-IR",
+      "publisher": { "@type": "Organization", "name": "گوشی‌باز", "url": PROFILE_URL }
+    });
+  }
+
   return layout({
     title: video.title + " | گوشی‌باز",
-    description: video.title + "؛ تماشا از طریق پلیر رسمی فیلو.",
+    description: video.description || video.title,
     canonical,
+    image: video.thumbnailUrl,
+    type: "video.other",
+    head: '<script type="application/ld+json">' + safeJsonLd(structuredData) + "</script>",
     body
   });
 }
-
 function xmlEscape(value) {
   return String(value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
 }
@@ -244,10 +309,12 @@ function response(body, status, contentType, headOnly) {
       "x-content-type-options": "nosniff",
       "referrer-policy": "strict-origin-when-cross-origin",
       "permissions-policy": "autoplay=(), camera=(), microphone=()",
-      "content-security-policy": "default-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; frame-src https://ifilo.net; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"
+      "content-security-policy": "default-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; frame-src https://ifilo.net; img-src 'self' data: https://star.ifilo.net https://soil.ifilo.net; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"
     }
   });
 }
+
+export { safeThumbnailUrl };
 
 export default {
   async fetch(request) {
@@ -272,15 +339,27 @@ export default {
     if (url.pathname === "/sitemap.xml") {
       const urls = [
         "<url><loc>" + xmlEscape(origin + "/") + "</loc></url>",
-        ...catalog.videos.map(video =>
-          "<url><loc>" + xmlEscape(origin + "/video/" + video.videoCode) + "</loc><lastmod>" +
-          video.submittedAt.slice(0, 10) + "</lastmod></url>"
-        )
+        ...catalog.videos.map(video => {
+          const loc = xmlEscape(origin + "/video/" + video.videoCode);
+          const lastmod = "<lastmod>" + video.submittedAt.slice(0, 10) + "</lastmod>";
+          const image = video.thumbnailUrl
+            ? "<image:image><image:loc>" + xmlEscape(video.thumbnailUrl) + "</image:loc></image:image>"
+            : "";
+          const videoEntry = video.thumbnailUrl
+            ? "<video:video>" +
+              "<video:thumbnail_loc>" + xmlEscape(video.thumbnailUrl) + "</video:thumbnail_loc>" +
+              "<video:title>" + xmlEscape(video.title) + "</video:title>" +
+              "<video:description>" + xmlEscape(video.description || video.title) + "</video:description>" +
+              "<video:player_loc>" + xmlEscape(video.embedUrl) + "</video:player_loc>" +
+              "<video:publication_date>" + xmlEscape(video.submittedAt) + "</video:publication_date>" +
+              "</video:video>"
+            : "";
+          return "<url><loc>" + loc + "</loc>" + lastmod + image + videoEntry + "</url>";
+        })
       ];
-      return response('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+      return response('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' +
         urls.join("") + "</urlset>", 200, "application/xml; charset=utf-8", request.method === "HEAD");
     }
-
     const match = url.pathname.match(/^\/video\/([A-Za-z0-9_-]{4,20})\/?$/);
     if (match) {
       const video = catalog.videos.find(item => item.videoCode === match[1]);
