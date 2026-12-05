@@ -5,7 +5,7 @@ const { chromium } = require('playwright');
 const { rankCandidates, buildTrendWeights } = require('./quality_rank.cjs');
 const { buildTrendSearches, rotateSearchBatch } = require('./trend_discovery.cjs');
 const { probeMedia, validateSourceOrientation, convertToPortrait } = require('./media_format.cjs');
-const { looksRelevant, persianFiloTitle, buildFiloSourceTitle, appendFiloCallToAction } = require('./editorial_content.cjs');
+const { looksRelevant, persianFiloTitle, buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction } = require('./editorial_content.cjs');
 const { appendFiloEndCard } = require('./filo_endcard.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
 const { discoverPexelsCandidates, PEXELS_LICENSE_URL } = require('./pexels_source.cjs');
@@ -1359,12 +1359,15 @@ async function main() {
     const sourceTitle = item.contentOrigin === 'original_goushibaaz' || item.sourceType === 'pexels'
       ? fallbackTitle
       : String(item.fileTitle || item.sourceTitle || fallbackTitle || '');
-    item.title = buildFiloSourceTitle(
+    const builtTitle = buildFiloSourceTitle(
       sourceTitle,
       item.pexelsVideoId || item.archiveIdentifier || item.sourcePage || sourceTitle,
       item.description || '',
       fallbackTitle
     );
+    const titleValidation = validateFiloTitleForSubmit(builtTitle);
+    item.title = titleValidation.ok ? titleValidation.title : '';
+    item.titlePolicyReason = titleValidation.reason;
     item.descriptionText = descriptionForCandidate(item);
   }
   // Apply the same low-value source exclusion to every connected external intake,
@@ -1375,6 +1378,9 @@ async function main() {
   );
   console.log('FILO_EXTERNAL_EDITORIAL_FILTER', JSON.stringify({
     discovered: discoveredCandidates.length,
+    rejectedTitlePolicy: discoveredCandidates.filter(candidate => !candidate.title).length,
+    titlePolicyReasons: Object.fromEntries([...new Set(discoveredCandidates.map(candidate => candidate.titlePolicyReason).filter(Boolean))]
+      .map(reason => [reason, discoveredCandidates.filter(candidate => candidate.titlePolicyReason === reason).length])),
     excludedWikipediaOrRestricted: discoveredCandidates.length - candidatesAfterEditorialExclusions.length
   }));
   const uniqueCandidates = new Map();
@@ -1519,7 +1525,11 @@ async function main() {
   fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2), 'utf8');
   const COMMONS_PAGE = candidate.sourcePage;
   const SOURCE_TITLE = candidate.fileTitle;
-  const PERSIAN_TITLE = candidate.title;
+  const finalTitleValidation = validateFiloTitleForSubmit(candidate.title);
+  if (!finalTitleValidation.ok) {
+    throw new Error('filo_title_policy:' + finalTitleValidation.reason);
+  }
+  const PERSIAN_TITLE = finalTitleValidation.title;
   const PERSIAN_DESCRIPTION = candidate.descriptionText;
   const converted = convertToPortraitMp4();
   const endCard = appendFiloEndCard(OUTPUT_FILE, OUTPUT_FILE + '.endcard.mp4', {
@@ -1756,7 +1766,20 @@ async function main() {
       return;
     }
 
+    const titleFieldMaxLength = await titleField.evaluate(element => {
+      const attribute = Number(element.getAttribute('maxlength'));
+      const property = Number(element.maxLength);
+      const maximum = Number.isFinite(attribute) && attribute > 0 ? attribute : property;
+      return Number.isFinite(maximum) && maximum > 0 ? maximum : null;
+    }).catch(() => null);
+    if (titleFieldMaxLength && PERSIAN_TITLE.length > titleFieldMaxLength) {
+      throw new Error('filo_title_dom_maxlength_mismatch');
+    }
     await titleField.fill(PERSIAN_TITLE);
+    const enteredTitle = await titleField.inputValue().catch(() => '');
+    if (enteredTitle !== PERSIAN_TITLE || enteredTitle.length > 80) {
+      throw new Error('filo_title_field_value_validation_failed');
+    }
     if (descriptionField && await descriptionField.isVisible().catch(() => false)) {
       await descriptionField.fill(PERSIAN_DESCRIPTION);
     }
