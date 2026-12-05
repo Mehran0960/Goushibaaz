@@ -1,12 +1,31 @@
 'use strict';
 
+async function main() {
 const assert = require('node:assert/strict');
-const { MAX_VIDEOS, buildCatalog, extractVideoCode } = require('./build_filo_hub_catalog.cjs');
+const {
+  MAX_VIDEOS,
+  buildCatalog,
+  extractVideoCode,
+  safeThumbnailUrl,
+  extractPublicMetadata,
+  enrichCatalog
+} = require('./build_filo_hub_catalog.cjs');
 
 assert.equal(extractVideoCode({ newVideoCode: 'AbC_123' }), 'AbC_123');
 assert.equal(extractVideoCode({ newVideoCode: 'bad code', publicUrl: 'https://ifilo.net/v/AbC_123' }), 'AbC_123');
 assert.equal(extractVideoCode({ newVideoCode: '', publicUrl: 'https://ifilo.net.evil.example/v/AbC_123' }), null);
 assert.equal(extractVideoCode({ newVideoCode: '', publicUrl: 'http://ifilo.net/v/AbC_123' }), null);
+assert.equal(safeThumbnailUrl('https://star.ifilo.net/filo/video/a/b/thumb.webp'), 'https://star.ifilo.net/filo/video/a/b/thumb.webp');
+assert.equal(safeThumbnailUrl('https://evil.example/filo/video/thumb.webp'), null);
+assert.equal(safeThumbnailUrl('http://star.ifilo.net/filo/video/thumb.webp'), null);
+
+const metadata = extractPublicMetadata(
+  '<html><head><meta property="og:image" content="https://star.ifilo.net/filo/video/a/b/thumb.webp">' +
+  '<meta content="عنوان ویدئو: توضیح واقعی و کوتاه 👍 خوشت اومد؟ لایک کن" property="og:description"></head></html>',
+  'عنوان ویدئو'
+);
+assert.equal(metadata.thumbnailUrl, 'https://star.ifilo.net/filo/video/a/b/thumb.webp');
+assert.equal(metadata.description, 'توضیح واقعی و کوتاه');
 
 const catalog = buildCatalog({
   posts: [
@@ -20,16 +39,43 @@ const catalog = buildCatalog({
   ]
 });
 
-assert.equal(catalog.schemaVersion, 1);
+assert.equal(catalog.schemaVersion, 2);
 assert.equal(catalog.channelName, 'گوشی‌باز');
 assert.equal(catalog.profileUrl, 'https://ifilo.net/funtime24');
 assert.equal(catalog.videos.length, 2);
 assert.equal(catalog.videos[0].videoCode, 'New_123');
 assert.equal(catalog.videos[0].title, 'Updated title');
 assert.equal(catalog.videos[0].embedUrl, 'https://ifilo.net/embed/New_123');
+assert.equal(catalog.videos[0].thumbnailUrl, null);
 assert.equal(catalog.videos[1].videoCode, 'Old_123');
 assert.equal(Object.hasOwn(catalog.videos[0], 'sourceCode'), false);
 assert.equal(Object.hasOwn(catalog.videos[0], 'score'), false);
+
+const priorCatalog = {
+  schemaVersion: 1,
+  videos: [{
+    videoCode: 'Old_123',
+    title: 'Old title',
+    description: 'توضیح قبلی',
+    thumbnailUrl: 'https://star.ifilo.net/filo/video/old/thumb.webp'
+  }]
+};
+let fetched = 0;
+const enriched = await enrichCatalog(catalog, priorCatalog, async url => {
+  fetched += 1;
+  assert.equal(url, 'https://ifilo.net/v/New_123');
+  return new Response(
+    '<meta property="og:image" content="https://star.ifilo.net/filo/video/new/thumb.webp">' +
+    '<meta property="og:description" content="Updated title: توضیح تازه">',
+    { status: 200, headers: { 'content-type': 'text/html' } }
+  );
+});
+assert.equal(fetched, 1);
+assert.equal(enriched.schemaVersion, 2);
+assert.equal(enriched.videos[0].thumbnailUrl, 'https://star.ifilo.net/filo/video/new/thumb.webp');
+assert.equal(enriched.videos[0].description, 'توضیح تازه');
+assert.equal(enriched.videos[1].thumbnailUrl, 'https://star.ifilo.net/filo/video/old/thumb.webp');
+assert.equal(enriched.videos[1].description, 'توضیح قبلی');
 
 const many = Array.from({ length: 60 }, (_, i) => ({
   status: 'public_verified',
@@ -40,3 +86,9 @@ const many = Array.from({ length: 60 }, (_, i) => ({
 assert.equal(buildCatalog({ posts: many }).videos.length, MAX_VIDEOS);
 
 console.log('FILO_HUB_CATALOG_TESTS_OK');
+}
+
+main().catch(error => {
+  console.error('FILO_HUB_CATALOG_TESTS_FAILED ' + String(error && error.stack || error));
+  process.exitCode = 1;
+});
