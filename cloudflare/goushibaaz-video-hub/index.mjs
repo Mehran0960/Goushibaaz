@@ -1,4 +1,7 @@
-const CATALOG_URL = "https://raw.githubusercontent.com/Mehran0960/Goushibaaz/main/public/filo-hub-catalog.json";
+const CATALOG_URLS = [
+  "https://cdn.jsdelivr.net/gh/Mehran0960/Goushibaaz@main/public/filo-hub-catalog.json",
+  "https://raw.githubusercontent.com/Mehran0960/Goushibaaz/main/public/filo-hub-catalog.json"
+];
 const PROFILE_URL = "https://ifilo.net/funtime24";
 const VIDEO_URL = "https://ifilo.net/v/";
 const EMBED_URL = "https://ifilo.net/embed/";
@@ -50,26 +53,39 @@ export function sanitizeCatalog(input) {
 }
 
 async function loadCatalog() {
-  try {
-    const response = await fetch(CATALOG_URL, {
-      method: "GET",
-      redirect: "error",
-      headers: { accept: "application/json" },
-      cf: { cacheTtl: 180, cacheEverything: true }
-    });
-    if (!response.ok) return { error: "catalog_http_" + response.status, catalog: sanitizeCatalog(null) };
-    const text = await response.text();
-    if (new TextEncoder().encode(text).byteLength > MAX_CATALOG_BYTES) {
-      return { error: "catalog_too_large", catalog: sanitizeCatalog(null) };
+  let lastError = "catalog_unavailable";
+  for (const source of CATALOG_URLS) {
+    try {
+      const response = await fetch(source, {
+        method: "GET",
+        redirect: "follow",
+        headers: { accept: "application/json" },
+        cf: { cacheTtl: 180, cacheEverything: true }
+      });
+      if (!response.ok) {
+        lastError = "catalog_http_" + response.status;
+        continue;
+      }
+
+      const text = await response.text();
+      if (new TextEncoder().encode(text).byteLength > MAX_CATALOG_BYTES) {
+        lastError = "catalog_too_large";
+        continue;
+      }
+
+      const parsed = JSON.parse(text);
+      const catalog = sanitizeCatalog(parsed);
+      if (Array.isArray(parsed.videos) && parsed.videos.length > 0 && catalog.videos.length === 0) {
+        lastError = "catalog_schema_invalid";
+        continue;
+      }
+      return { error: null, catalog };
+    } catch (error) {
+      lastError = String(error && error.message || error).slice(0, 160);
     }
-    const catalog = sanitizeCatalog(JSON.parse(text));
-    return { error: null, catalog };
-  } catch (error) {
-    return {
-      error: String(error && error.message || error).slice(0, 160),
-      catalog: sanitizeCatalog(null)
-    };
   }
+
+  return { error: lastError, catalog: sanitizeCatalog(null) };
 }
 
 function formatDate(value) {
