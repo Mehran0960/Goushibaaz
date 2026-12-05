@@ -5,6 +5,13 @@ on:
     branches: [main]
     paths:
       - "state/filo-native-republished.json"
+      - ".github/workflows/filo-video-hub-catalog.yml"
+  # [skip ci] state commits do not fire push workflows. Sync after the native publisher completes.
+  workflow_run:
+    workflows:
+      - "Filo native authorized republisher"
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -16,6 +23,7 @@ concurrency:
 
 jobs:
   catalog:
+    if: ${{ github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event != 'pull_request') }}
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
