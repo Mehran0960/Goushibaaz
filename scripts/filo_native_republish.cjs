@@ -4085,7 +4085,7 @@ async function main() {
       mode: 'age_adaptive_velocity_and_acceleration',
       minimumIndependentSamples: MIN_ACCELERATION_SAMPLES,
       permissionHintFallbackMinimumSamples: MIN_PERMISSION_HINT_FALLBACK_SAMPLES,
-      minimumVelocityPerMinuteByAge: { fresh_24h: 0.05, age_24_to_72h: 0.08, older_than_72h_or_unknown: 0.12 },
+      minimumVelocityPerMinuteByAge: { fresh_24h: 0.05, age_24_to_72h: 0.05, older_than_72h_or_unknown: 0.12 },
       positiveAccelerationRequiredBeyond24Hours: true,
       candidatesEvaluated: ranked.length,
       candidatesBelowMinimumVelocity: ranked.filter(entry =>
