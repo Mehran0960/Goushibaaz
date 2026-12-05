@@ -5,6 +5,10 @@ on:
     paths:
       - "scripts/filo_native_republish.cjs"
       - "scripts/test_filo_native_republish.cjs"
+      - "scripts/recent_publication.cjs"
+      - "scripts/test_recent_publication.cjs"
+      - "scripts/pexels_source.cjs"
+      - "scripts/test_pexels_source.cjs"
       - "scripts/filo_publish_cc0.cjs"
       - "scripts/archive_search.cjs"
       - "scripts/test_archive_search.cjs"
@@ -26,11 +30,9 @@ on:
       - "docs/CHANGELOG.md"
       - ".github/pull_request_template.md"
       - "README.md"
-  # Stagger the exact 40-minute cadence away from round-minute boundaries: 36 opportunities per day.
-  # workflow_dispatch remains available for an authorized external dispatcher or manual run.
+  # GitHub's minimum scheduled polling interval; publishing still has an independent 40-minute / 36-per-rolling-day guard.
   schedule:
-    - cron: "7,47 0,2,4,6,8,10,12,14,16,18,20,22 * * *"
-    - cron: "27 1,3,5,7,9,11,13,15,17,19,21,23 * * *"
+    - cron: "2-57/5 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -237,6 +239,17 @@ jobs:
         if: always() && steps.external_due.outputs.discovery_due == 'true'
         run: bash scripts/persist_state_file.sh state/filo-global-discovery-schedule.json "Record independent Filo discovery cadence [skip ci]"
 
+      - name: Discover external sources during publication cooldown without publishing
+        if: steps.external_due.outputs.discovery_due == 'true' && steps.external_due.outputs.due != 'true'
+        env:
+          DISCOVERY_ONLY: "true"
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || vars.PEXELS_API_KEY }}
+        run: node scripts/filo_publish_cc0.cjs
+
+      - name: Persist independent external source discovery
+        if: always() && steps.external_due.outputs.discovery_due == 'true' && steps.external_due.outputs.due != 'true'
+        run: bash scripts/persist_state_file.sh state/filo-published.json "Record read-only Filo external source discovery [skip ci]"
+
       - name: Install FFmpeg and fonts for external video preparation
         if: steps.external_due.outputs.due == 'true'
         run: |
@@ -271,5 +284,6 @@ jobs:
           path: |
             out/filo-native-republish.json
             out/filo-global-search-worker.json
+            out/filo-external-discovery.json
           if-no-files-found: warn
           retention-days: 14
