@@ -149,7 +149,7 @@ assert.equal(ageHours({ create_date: 'نصف ساعت پیش' }), 0.5,
   'the common Persian half-hour synonym must be supported');
 const jalaliNow = Date.parse('2026-11-05T06:30:00.000Z');
 assert.equal(ageHours({ create_date: '۱۴۰۵/۰۸/۱۴ ساعت ۰۹:۳۰' }, jalaliNow), 0.5,
-  'Jalali timestamps must also drive candidate ranking and the 72-hour cutoff');
+  'Jalali timestamps must also drive candidate ranking and the one-week freshness window');
 assert.equal(ageHours({ create_date: '۱۴۰۵/۰۸/۱۴' }, jalaliNow), 10,
   'date-only Jalali values use the conservative start of the Tehran day');
 const ageWindowNow = Date.parse('2026-11-05T12:00:00.000Z');
@@ -161,7 +161,7 @@ assert.equal(timestampFeedItem.create_date_source, 'timestamp');
 assert.equal(ageHours(timestampFeedItem, ageWindowNow), 70,
   'numeric Unix timestamps in seconds must be parsed as reliable publication dates');
 assert.equal(ageHours({ create_date: 'زمان انتشار نامشخص' }, ageWindowNow), Number.POSITIVE_INFINITY,
-  'unknown dates must not receive a fabricated 36-hour age and enter the 72-hour window');
+  'unknown dates must not receive a fabricated 36-hour age and enter the one-week detail-probe window');
 assert.equal(ageHours({
   create_date: Math.floor((ageWindowNow + 2 * 60 * 60 * 1000) / 1000)
 }, ageWindowNow), Number.POSITIVE_INFINITY,
@@ -333,8 +333,12 @@ assert.equal(isPermissionHintFallbackCandidate({
 }), false, 'the detail probe must require at least one current numeric source counter');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
-  ageHours: 73
-}), false, 'the detail probe must not include sources older than the 72-hour freshness window');
+  ageHours: 168
+}), true, 'the detail probe must include reliable sources through the seven-day freshness boundary');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...permissionHintFallbackEligible,
+  ageHours: 169
+}), false, 'the detail probe must not include sources older than the seven-day freshness window');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   ageHours: Number.POSITIVE_INFINITY
@@ -693,13 +697,20 @@ assert.equal(recentOrderedPage.chronologyConsistent, true,
 assert.equal(recentOrderedPage.allItemsOlderThanLookback, false);
 
 const oldOrderedPage = analyzeCategoryFeedPage([
-  { create_date: '۷۳ ساعت پیش' },
-  { create_date: '۷۴ ساعت پیش' },
-  { create_date: '۷۵ ساعت پیش' }
+  { create_date: '۱۶۹ ساعت پیش' },
+  { create_date: '۱۷۰ ساعت پیش' },
+  { create_date: '۱۷۱ ساعت پیش' }
 ], feedNow);
 assert.equal(oldOrderedPage.chronologyConsistent, true);
 assert.equal(oldOrderedPage.allItemsOlderThanLookback, true,
-  'the 72-hour cutoff must account conservatively for relative-time rounding');
+  'the one-week diagnostic window must account conservatively for relative-time rounding');
+const withinWeekPage = analyzeCategoryFeedPage([
+  { create_date: '۱۶۶ ساعت پیش' },
+  { create_date: '۱۶۷ ساعت پیش' },
+  { create_date: '۱۶۸ ساعت پیش' }
+], feedNow);
+assert.equal(withinWeekPage.allItemsOlderThanLookback, false,
+  'sources within one week must remain inside the diagnostic window');
 
 const reversedPage = analyzeCategoryFeedPage([
   { create_date: '۵ ساعت پیش' },
@@ -725,13 +736,13 @@ const jalaliAge = reliableFeedAgeBounds(
 assert.equal(jalaliAge.centerHours, 0.5,
   'Filo Solar Hijri timestamps must use Tehran local time and preserve minute precision');
 const jalaliDateOnlyAge = reliableFeedAgeBounds(
-  { create_date: '۱۴۰۵/۰۸/۱۰' },
+  { create_date: '۱۴۰۵/۰۸/۰۵' },
   Date.parse('2026-11-05T06:30:00.000Z')
 );
 assert.equal(jalaliDateOnlyAge.precisionHours, 24,
   'date-only Jalali values must retain conservative day-level uncertainty');
-assert.ok(jalaliDateOnlyAge.lowerHours > 72,
-  'a Jalali date safely older than 72 hours can establish the expanded cutoff');
+assert.ok(jalaliDateOnlyAge.lowerHours > 168,
+  'a Jalali date safely older than one week can establish the expanded cutoff');
 const yesterdayBounds = reliableFeedAgeBounds({ create_date: 'دیروز' }, feedNow);
 assert.equal(yesterdayBounds.lowerHours, 24,
   'the label yesterday must retain the exact conservative lower boundary');
@@ -754,17 +765,17 @@ assert.equal(threeYearsBounds.centerHours, 3 * 365 * 24);
 const threeDaysBounds = reliableFeedAgeBounds({ create_date: '۳ روز پیش' }, feedNow);
 assert.equal(threeDaysBounds.centerHours, 72);
 assert.ok(threeDaysBounds.upperHours > 72,
-  'the 72-hour admission gate must remain conservative at the boundary');
+  'relative-time age bounds must remain conservative at the three-day boundary');
 assert.equal(ageHours({ create_date: 'فردا' }, feedNow), Number.POSITIVE_INFINITY,
   'future Persian relative labels must never be assigned a recent age');
 const jalaliOrderedPage = analyzeCategoryFeedPage([
-  { create_date: '۱۴۰۵/۰۸/۱۰' },
-  { create_date: '۱۴۰۵/۰۸/۰۹' }
+  { create_date: '۱۴۰۵/۰۸/۰۵' },
+  { create_date: '۱۴۰۵/۰۸/۰۴' }
 ], Date.parse('2026-11-05T06:30:00.000Z'));
 assert.equal(jalaliOrderedPage.ageDataComplete, true);
 assert.equal(jalaliOrderedPage.chronologyConsistent, true);
 assert.equal(jalaliOrderedPage.allItemsOlderThanLookback, true,
-  'consecutive Jalali date-only feed entries can safely prove a full page is older than 72 hours');
+  'consecutive Jalali date-only feed entries can safely prove a full page is older than one week');
 const previousPageLast = reliableFeedAgeBounds({ create_date: '۲۴ ساعت پیش' }, feedNow);
 const nextPageFirst = reliableFeedAgeBounds({ create_date: '۲۵ ساعت پیش' }, feedNow);
 const outOfOrderPageFirst = reliableFeedAgeBounds({ create_date: '۲۲ ساعت پیش' }, feedNow);

@@ -73,7 +73,7 @@ const MAX_TOTAL_CATEGORY_PAGE_REQUESTS = 120;
 const CATEGORY_PAGE_CONCURRENCY = 4;
 const CATEGORY_SCAN_BUDGET_MS = 4 * 60 * 1000;
 // Retained only for age diagnostics; it is no longer an admission or pagination cutoff.
-const CATEGORY_LOOKBACK_HOURS = 72;
+const CATEGORY_LOOKBACK_HOURS = 7 * 24;
 // Suppress only duplicate starts inside the independent-sample interval; preserve the intended ~5-minute discovery cadence.
 const MIN_CYCLE_INTERVAL_MS = 4 * 60 * 1000;
 const DEPTH_CATEGORIES_PER_CYCLE = 21;
@@ -1171,7 +1171,7 @@ function candidateAccelerationEvidence(entry) {
     velocityPerMinute: null, accelerationPerMinute: null, accelerationAvailable: false
   };
 }
-const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = 72;
+const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = 7 * 24;
 const MAX_PERMISSION_HINT_FALLBACK_CANDIDATES = 12;
 
 // Public feed permission flags and counters can be stale. If the measured-
