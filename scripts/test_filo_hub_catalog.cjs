@@ -55,6 +55,7 @@ const priorCatalog = {
   schemaVersion: 1,
   videos: [{
     videoCode: 'Old_123',
+    title: 'Old title',
     description: 'توضیح قبلی',
     thumbnailUrl: 'https://star.ifilo.net/filo/video/old/thumb.webp'
   }]
