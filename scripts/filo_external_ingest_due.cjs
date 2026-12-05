@@ -18,6 +18,7 @@ const GLOBAL_DISCOVERY_INTERVAL_MS = 15 * 60 * 1000;
 const NATIVE_REPORT_STATUSES = new Set([
   'public_verified',
   'filo_publication_pacing_deferred',
+  'filo_global_publish_gate_blocked',
   'no_candidate_passed_measured_velocity_gate',
   'no_recent_feed_candidates',
   'no_feed_candidates_after_safety_filters',
