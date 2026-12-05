@@ -1196,6 +1196,12 @@ assert.throws(() => createRepostMetadata({
   description: 'آهنگ های جدید و بسیار زیبا و قشنگ و دوست داشتنی'
 }, 'GenericSongTitle01'), /filo_title_policy:/,
 'generic music/category/praise wording without a song or artist must fail closed');
+assert.throws(() => createRepostMetadata({
+  ...valid,
+  title: 'محتوای هوش مصنوعی داستان حیوانات طنز',
+  description: ''
+}, 'GenericAITitle01'), /filo_title_policy:/,
+'broad AI/story/category words without a concrete topic must fail closed');
 const groundedEngagementMetadata = createRepostMetadata({
   ...valid,
   title: 'این ویدیو رو دوست داشتین',
