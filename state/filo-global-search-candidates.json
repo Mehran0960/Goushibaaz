@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-05T04:56:06.969Z",
-  "trendsFetchedAt": "2026-12-05T04:55:10.079Z",
+  "updatedAt": "2026-12-05T05:16:10.626Z",
+  "trendsFetchedAt": "2026-12-05T05:15:11.730Z",
   "trends": [
     {
       "title": "جبهه مقاومت اسلامی در سوریه",
@@ -14,7 +14,16 @@
       ],
       "traffic": 2000,
       "publishedAt": "Fri, 4 Dec 2026 19:30:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.8
+    },
+    {
+      "title": "کارمند",
+      "keywords": [
+        "کارمند"
+      ],
+      "traffic": 2000,
+      "publishedAt": "Fri, 4 Dec 2026 18:50:00 -0800",
+      "ageHours": 2.4
     },
     {
       "title": "مروارید دریا",
@@ -24,16 +33,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 4 Dec 2026 20:00:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "کارمند",
-      "keywords": [
-        "کارمند"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Fri, 4 Dec 2026 18:50:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 1.3
     },
     {
       "title": "ترون",
@@ -42,7 +42,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 4 Dec 2026 19:00:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.3
     },
     {
       "title": "افزایش حقوق کارمندان",
@@ -53,19 +53,16 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 4 Dec 2026 18:50:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
-      "title": "قیمت محصولات سایپا ۱۴۰۵",
+      "title": "ایرنا",
       "keywords": [
-        "قیمت",
-        "محصولات",
-        "سایپا",
-        "۱۴۰۵"
+        "ایرنا"
       ],
       "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 18:40:00 -0800",
-      "ageHours": 2.3
+      "ageHours": 2.6
     },
     {
       "title": "جامعه مدرسین حوزه علمیه قم",
@@ -76,9 +73,19 @@
         "علمیه",
         "قم"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Fri, 4 Dec 2026 18:30:00 -0800",
-      "ageHours": 2.4
+      "ageHours": 2.8
+    },
+    {
+      "title": "جمهوری اسلامی",
+      "keywords": [
+        "جمهوری",
+        "اسلامی"
+      ],
+      "traffic": 200,
+      "publishedAt": "Fri, 4 Dec 2026 18:20:00 -0800",
+      "ageHours": 2.9
     }
   ],
   "queries": {
@@ -437,28 +444,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-03T06:55:54.382Z"
     },
-    "کیفیت هوای شهر مشهد ناسالم است": {
-      "query": "کیفیت هوای شهر مشهد «ناسالم» است",
-      "normalized": "کیفیت هوای شهر مشهد ناسالم است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T04:14:03.364Z",
-      "lastAttemptAt": "2026-12-02T04:14:48.046Z",
-      "lastError": null,
-      "trendTitle": "هوای مشهد",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 1 Dec 2026 19:20:00 -0800",
-      "trendKeywords": [
-        "هوای",
-        "مشهد"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T04:14:48.046Z"
-    },
     "هوای کلانشهر مشهد برای دومین روز پیاپی آلوده است": {
       "query": "هوای کلانشهر مشهد برای دومین روز پیاپی آلوده است",
       "normalized": "هوای کلانشهر مشهد برای دومین روز پیاپی آلوده است",
@@ -482,135 +467,6 @@
       "completedAt": "2026-12-03T06:55:54.382Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-03T06:55:54.382Z"
-    },
-    "نقره": {
-      "query": "نقره",
-      "normalized": "نقره",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 237,
-      "createdAt": "2026-12-02T04:14:03.364Z",
-      "lastAttemptAt": "2026-12-02T04:14:48.056Z",
-      "lastError": null,
-      "trendTitle": "نقره",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 1 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "نقره"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T04:14:48.056Z"
-    },
-    "۶ تاریخ سرنوشت ساز دسامبر برای دارندگان طلا و نقره": {
-      "query": "۶ تاریخ سرنوشت‌ساز دسامبر برای دارندگان طلا و نقره",
-      "normalized": "۶ تاریخ سرنوشت ساز دسامبر برای دارندگان طلا و نقره",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T04:14:03.364Z",
-      "lastAttemptAt": "2026-12-02T04:14:48.056Z",
-      "lastError": null,
-      "trendTitle": "نقره",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 1 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "نقره"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T04:14:48.056Z"
-    },
-    "بازگشت آرامش بازارها": {
-      "query": "بازگشت آرامش بازارها؟",
-      "normalized": "بازگشت آرامش بازارها",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 8,
-      "createdAt": "2026-12-02T04:14:03.364Z",
-      "lastAttemptAt": "2026-12-02T04:14:48.057Z",
-      "lastError": null,
-      "trendTitle": "نقره",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 1 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "نقره"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T04:14:48.057Z"
-    },
-    "آب هوا": {
-      "query": "آب هوا",
-      "normalized": "آب هوا",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 243,
-      "createdAt": "2026-12-02T04:14:03.364Z",
-      "lastAttemptAt": "2026-12-02T04:14:48.063Z",
-      "lastError": null,
-      "trendTitle": "آب هوا",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 1 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "آب",
-        "هوا"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T04:14:48.063Z"
-    },
-    "هشدار آبفا درباره یخ زدگی کنتورها و تأسیسات آب در آذربایجان شرقی": {
-      "query": "هشدار آبفا درباره یخ‌زدگی کنتورها و تأسیسات آب در آذربایجان‌شرقی",
-      "normalized": "هشدار آبفا درباره یخ زدگی کنتورها و تأسیسات آب در آذربایجان شرقی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T04:14:03.364Z",
-      "lastAttemptAt": "2026-12-02T04:14:48.063Z",
-      "lastError": null,
-      "trendTitle": "آب هوا",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 1 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "آب",
-        "هوا"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T04:14:48.063Z"
-    },
-    "هشدار آبفای استان تهران درباره یخ زدگی کنتورهای آب و انشعاب های خانگی": {
-      "query": "هشدار آبفای استان تهران درباره یخ‌زدگی کنتورهای آب و انشعاب‌های خانگی",
-      "normalized": "هشدار آبفای استان تهران درباره یخ زدگی کنتورهای آب و انشعاب های خانگی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T04:14:03.364Z",
-      "lastAttemptAt": "2026-12-02T04:14:48.063Z",
-      "lastError": null,
-      "trendTitle": "آب هوا",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 1 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "آب",
-        "هوا"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T04:14:48.063Z"
     },
     "افزایش قیمت ایران خودرو تایید شد": {
       "query": "افزایش قیمت ایران خودرو تایید شد",
@@ -665,295 +521,6 @@
       "completedAt": "2026-12-03T14:15:34.813Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-03T14:15:34.813Z"
-    },
-    "اختلاف نظر بر سر قیمت های جدید ایران خودرو برای صیانت از منافع سهامداران مکاتبه کرد": {
-      "query": "اختلاف‌نظر بر سر قیمت‌های جدید؛ ایران‌خودرو برای صیانت از منافع سهامداران مکاتبه کرد",
-      "normalized": "اختلاف نظر بر سر قیمت های جدید ایران خودرو برای صیانت از منافع سهامداران مکاتبه کرد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": "2026-12-02T05:04:41.394Z",
-      "lastError": null,
-      "trendTitle": "افزایش قیمت ایران خودرو تایید شد",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
-      "trendKeywords": [
-        "افزایش",
-        "قیمت",
-        "ایران",
-        "خودرو",
-        "تایید"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T05:04:41.394Z"
-    },
-    "نیمکت": {
-      "query": "نیمکت",
-      "normalized": "نیمکت",
-      "nextPage": 14,
-      "complete": true,
-      "pagesFetched": 13,
-      "videosSeen": 188,
-      "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": "2026-12-02T05:04:41.397Z",
-      "lastError": null,
-      "trendTitle": "نیمکت",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Tue, 1 Dec 2026 19:50:00 -0800",
-      "trendKeywords": [
-        "نیمکت"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T05:04:41.397Z"
-    },
-    "چالش های سهراب برای نبرد با ذوب آهن گل بود به سبزه نیز آراسته شد": {
-      "query": "چالش‌های سهراب برای نبرد با ذوب‌آهن؛ «گل بود به سبزه نیز آراسته شد!»",
-      "normalized": "چالش های سهراب برای نبرد با ذوب آهن گل بود به سبزه نیز آراسته شد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": "2026-12-02T05:04:41.397Z",
-      "lastError": null,
-      "trendTitle": "نیمکت",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Tue, 1 Dec 2026 19:50:00 -0800",
-      "trendKeywords": [
-        "نیمکت"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T05:04:41.397Z"
-    },
-    "محرومان هفته پانزدهم لیگ برتر غیبت ۲ ستاره استقلال و کاپیتان نفت": {
-      "query": "محرومان هفته پانزدهم لیگ برتر؛ غیبت ۲ ستاره استقلال و کاپیتان نفت",
-      "normalized": "محرومان هفته پانزدهم لیگ برتر غیبت ۲ ستاره استقلال و کاپیتان نفت",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": "2026-12-02T05:04:41.397Z",
-      "lastError": null,
-      "trendTitle": "نیمکت",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Tue, 1 Dec 2026 19:50:00 -0800",
-      "trendKeywords": [
-        "نیمکت"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T05:04:41.397Z"
-    },
-    "جام حذفی فوتبال ایران": {
-      "query": "جام حذفی فوتبال ایران",
-      "normalized": "جام حذفی فوتبال ایران",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 247,
-      "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": "2026-12-02T05:04:41.401Z",
-      "lastError": null,
-      "trendTitle": "جام حذفی فوتبال ایران",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 1 Dec 2026 20:40:00 -0800",
-      "trendKeywords": [
-        "جام",
-        "حذفی",
-        "فوتبال",
-        "ایران"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T05:04:41.401Z"
-    },
-    "حذف وقت های اضافه در جام حذفی": {
-      "query": "حذف وقت‌های اضافه در جام حذفی",
-      "normalized": "حذف وقت های اضافه در جام حذفی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": "2026-12-02T05:04:41.401Z",
-      "lastError": null,
-      "trendTitle": "جام حذفی فوتبال ایران",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 1 Dec 2026 20:40:00 -0800",
-      "trendKeywords": [
-        "جام",
-        "حذفی",
-        "فوتبال",
-        "ایران"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T05:04:41.401Z"
-    },
-    "قرعه کشی مرحله دوم جام حذفی فوتبال برگزار شد": {
-      "query": "قرعه کشی مرحله دوم جام حذفی فوتبال برگزار شد",
-      "normalized": "قرعه کشی مرحله دوم جام حذفی فوتبال برگزار شد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": "2026-12-02T05:04:41.401Z",
-      "lastError": null,
-      "trendTitle": "جام حذفی فوتبال ایران",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 1 Dec 2026 20:40:00 -0800",
-      "trendKeywords": [
-        "جام",
-        "حذفی",
-        "فوتبال",
-        "ایران"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T05:04:41.401Z"
-    },
-    "کارلوس کیروش": {
-      "query": "کارلوس کیروش",
-      "normalized": "کارلوس کیروش",
-      "nextPage": 13,
-      "complete": true,
-      "pagesFetched": 12,
-      "videosSeen": 188,
-      "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": "2026-12-02T05:04:41.404Z",
-      "lastError": null,
-      "trendTitle": "کارلوس کیروش",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 1 Dec 2026 20:20:00 -0800",
-      "trendKeywords": [
-        "کارلوس",
-        "کیروش"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T05:04:41.404Z"
-    },
-    "تونل زمان کارلوس کیروش مرگ چاره ای جز زنده ماندن نداریم": {
-      "query": "تونل زمان| کارلوس کیروش: مرگ؟ چاره‌ای جز زنده ماندن نداریم!",
-      "normalized": "تونل زمان کارلوس کیروش مرگ چاره ای جز زنده ماندن نداریم",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": "2026-12-02T05:04:41.404Z",
-      "lastError": null,
-      "trendTitle": "کارلوس کیروش",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 1 Dec 2026 20:20:00 -0800",
-      "trendKeywords": [
-        "کارلوس",
-        "کیروش"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T05:04:41.404Z"
-    },
-    "تونل زمان پایان افسانه کارلوس کیروش دیگر با این مربی قرارداد نمی بندیم": {
-      "query": "تونل زمان| پایان افسانه کارلوس کیروش؛ دیگر با این مربی قرارداد نمی‌بندیم",
-      "normalized": "تونل زمان پایان افسانه کارلوس کیروش دیگر با این مربی قرارداد نمی بندیم",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": "2026-12-02T05:04:41.404Z",
-      "lastError": null,
-      "trendTitle": "کارلوس کیروش",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 1 Dec 2026 20:20:00 -0800",
-      "trendKeywords": [
-        "کارلوس",
-        "کیروش"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-02T05:04:41.404Z"
-    },
-    "همسر": {
-      "query": "همسر",
-      "normalized": "همسر",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 266,
-      "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": "2026-12-04T05:34:56.312Z",
-      "lastError": null,
-      "trendTitle": "همسر",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
-      "trendKeywords": [
-        "همسر"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T05:34:56.312Z"
-    },
-    "قاضی شهریاری نمی توان بدون مطالعه جرم شناختی و روان شناختی فقط نسخه تشدید مجازات پیچید": {
-      "query": "قاضی شهریاری: نمی‌توان بدون مطالعه جرم‌شناختی و روان‌شناختی فقط نسخه تشدید مجازات پیچید",
-      "normalized": "قاضی شهریاری نمی توان بدون مطالعه جرم شناختی و روان شناختی فقط نسخه تشدید مجازات پیچید",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": "2026-12-04T05:34:56.312Z",
-      "lastError": null,
-      "trendTitle": "همسر",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
-      "trendKeywords": [
-        "همسر"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T05:34:56.312Z"
-    },
-    "انتقاد قاضی شهریاری از طرح تشدید مجازات پدر و جدپدری دردی را دوا نمی کند": {
-      "query": "انتقاد قاضی شهریاری از طرح تشدید مجازات پدر و جدپدری؛ دردی را دوا نمی‌کند",
-      "normalized": "انتقاد قاضی شهریاری از طرح تشدید مجازات پدر و جدپدری دردی را دوا نمی کند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T05:03:57.193Z",
-      "lastAttemptAt": "2026-12-04T05:34:56.312Z",
-      "lastError": null,
-      "trendTitle": "همسر",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 1 Dec 2026 20:10:00 -0800",
-      "trendKeywords": [
-        "همسر"
-      ],
-      "lastTrendSeenAt": "2026-12-02T05:03:57.193Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T05:34:56.312Z"
     },
     "الهام علیاف": {
       "query": "الهام علیاف",
@@ -6955,10 +6522,10 @@
       "normalized": "افزایش حقوق کارمندان",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 277,
+      "pagesFetched": 22,
+      "videosSeen": 376,
       "createdAt": "2026-12-03T02:24:00.308Z",
-      "lastAttemptAt": "2026-12-05T04:05:34.477Z",
+      "lastAttemptAt": "2026-12-05T05:16:10.323Z",
       "lastError": null,
       "trendTitle": "افزایش حقوق کارمندان",
       "trendTraffic": 500,
@@ -6968,22 +6535,22 @@
         "حقوق",
         "کارمندان"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-05T04:05:34.477Z",
+      "completedAt": "2026-12-05T05:16:10.323Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-05T04:05:34.477Z"
+      "lastRefreshAt": "2026-12-05T05:16:10.323Z"
     },
     "معمای افزایش دستمزد در نیمه دوم سال": {
       "query": "معمای افزایش دستمزد در نیمه دوم سال",
       "normalized": "معمای افزایش دستمزد در نیمه دوم سال",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-03T02:24:00.308Z",
-      "lastAttemptAt": "2026-12-05T04:05:34.477Z",
+      "lastAttemptAt": "2026-12-05T05:16:10.323Z",
       "lastError": null,
       "trendTitle": "افزایش حقوق کارمندان",
       "trendTraffic": 500,
@@ -6993,12 +6560,12 @@
         "حقوق",
         "کارمندان"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-05T04:05:34.477Z",
+      "completedAt": "2026-12-05T05:16:10.323Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-05T04:05:34.477Z"
+      "lastRefreshAt": "2026-12-05T05:16:10.323Z"
     },
     "سرنوشت طرح مجلس درباره افزایش حقوق ها متناسب با تورم": {
       "query": "سرنوشت طرح مجلس درباره افزایش حقوق‌ها متناسب با تورم",
@@ -7286,7 +6853,7 @@
         "۱۴۰۵"
       ],
       "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-05T04:05:34.477Z",
       "refreshOnly": false,
@@ -13424,23 +12991,25 @@
     "ایرنا": {
       "query": "ایرنا",
       "normalized": "ایرنا",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 255,
+      "pagesFetched": 21,
+      "videosSeen": 346,
       "createdAt": "2026-12-04T05:14:00.997Z",
-      "lastAttemptAt": "2026-12-04T05:14:47.790Z",
+      "lastAttemptAt": "2026-12-05T05:16:10.329Z",
       "lastError": null,
       "trendTitle": "ایرنا",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 18:40:00 -0800",
       "trendKeywords": [
         "ایرنا"
       ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T05:14:47.790Z"
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-05T05:16:10.329Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-05T05:16:10.329Z"
     },
     "فوتبال": {
       "query": "فوتبال",
@@ -16608,26 +16177,26 @@
     "روایت وال استریت جورنال از ۴۸ ساعتی که جمهوری اسلامی با تهدیدی جدی روبه رو شد": {
       "query": "روایت وال‌استریت جورنال از ۴۸ ساعتی که جمهوری اسلامی با تهدیدی جدی روبه‌رو شد",
       "normalized": "روایت وال استریت جورنال از ۴۸ ساعتی که جمهوری اسلامی با تهدیدی جدی روبه رو شد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-04T12:45:08.410Z",
-      "lastAttemptAt": "2026-12-04T12:45:53.948Z",
+      "lastAttemptAt": "2026-12-05T05:16:10.329Z",
       "lastError": null,
-      "trendTitle": "نظام جمهوری اسلامی ایران",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 4 Dec 2026 04:20:00 -0800",
+      "trendTitle": "جمهوری اسلامی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 18:20:00 -0800",
       "trendKeywords": [
-        "نظام",
         "جمهوری",
-        "اسلامی",
-        "ایران"
+        "اسلامی"
       ],
-      "lastTrendSeenAt": "2026-12-04T12:45:08.410Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T12:45:53.948Z"
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-05T05:16:10.329Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-05T05:16:10.329Z"
     },
     "وال استریت ژورنال جمهوری اسلامی در خیزش دی ماه بیش از هر زمان به سقوط نزدیک شد": {
       "query": "وال‌استریت ژورنال: جمهوری اسلامی در خیزش دی‌ماه بیش از هر زمان به سقوط نزدیک شد",
@@ -17650,12 +17219,12 @@
     "۱۷ ویژگی کلاسیک که در gta 6 حضور ندارند از خرید خانه تا دوربین اول شخص": {
       "query": "۱۷ ویژگی کلاسیک که در GTA 6 حضور ندارند؛ از خرید خانه تا دوربین اول‌شخص",
       "normalized": "۱۷ ویژگی کلاسیک که در gta 6 حضور ندارند از خرید خانه تا دوربین اول شخص",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T14:54:50.720Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.341Z",
       "lastError": null,
       "trendTitle": "بازی gta vi",
       "trendTraffic": 2000,
@@ -17666,17 +17235,19 @@
         "vi"
       ],
       "lastTrendSeenAt": "2026-12-04T14:54:50.720Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.341Z"
     },
     "جدول لیگ": {
       "query": "جدول لیگ",
       "normalized": "جدول لیگ",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 265,
       "createdAt": "2026-12-04T14:54:50.720Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.349Z",
       "lastError": null,
       "trendTitle": "جدول لیگ",
       "trendTraffic": 1000,
@@ -17686,7 +17257,9 @@
         "لیگ"
       ],
       "lastTrendSeenAt": "2026-12-04T14:54:50.720Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.349Z"
     },
     "نتایج زنده هفته پانزدهم لیگ برتر فوتبال ایران": {
       "query": "نتایج زنده هفته پانزدهم لیگ برتر فوتبال ایران",
@@ -17714,12 +17287,12 @@
     "تاجرنیا هواداران نگران نباشند بدون شک استقلال مدعی قهرمانی است": {
       "query": "تاجرنیا: هواداران نگران نباشند/ بدون شک استقلال مدعی قهرمانی است",
       "normalized": "تاجرنیا هواداران نگران نباشند بدون شک استقلال مدعی قهرمانی است",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T14:54:50.720Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.349Z",
       "lastError": null,
       "trendTitle": "فوتبال استقلال",
       "trendTraffic": 1000,
@@ -17729,17 +17302,19 @@
         "استقلال"
       ],
       "lastTrendSeenAt": "2026-12-04T14:54:50.720Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.349Z"
     },
     "رادیو فارسی بی بی سی پادکست برنامه جام جهان نما ۱۰ آذر ۱۴۰۵": {
       "query": "رادیو فارسی بی‌بی‌سی پادکست برنامه جام جهان‌نما ۱۰ آذر ۱۴۰۵",
       "normalized": "رادیو فارسی بی بی سی پادکست برنامه جام جهان نما ۱۰ آذر ۱۴۰۵",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T14:54:50.720Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.349Z",
       "lastError": null,
       "trendTitle": "بیبیسی",
       "trendTraffic": 200,
@@ -17748,17 +17323,19 @@
         "بیبیسی"
       ],
       "lastTrendSeenAt": "2026-12-04T14:54:50.720Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.349Z"
     },
     "رادیو فارسی بی بی سی پادکست برنامه شصت دقیقه ۸ آذر ۱۴۰۵": {
       "query": "رادیو فارسی بی‌بی‌سی پادکست برنامه شصت دقیقه ۸ آذر ۱۴۰۵",
       "normalized": "رادیو فارسی بی بی سی پادکست برنامه شصت دقیقه ۸ آذر ۱۴۰۵",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T14:54:50.720Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.349Z",
       "lastError": null,
       "trendTitle": "بیبیسی",
       "trendTraffic": 200,
@@ -17767,17 +17344,19 @@
         "بیبیسی"
       ],
       "lastTrendSeenAt": "2026-12-04T14:54:50.720Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.349Z"
     },
     "جدول آنلاین لیگ برتر": {
       "query": "جدول آنلاین لیگ برتر",
       "normalized": "جدول آنلاین لیگ برتر",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 5,
+      "videosSeen": 59,
       "createdAt": "2026-12-04T14:54:50.720Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.350Z",
       "lastError": null,
       "trendTitle": "جدول آنلاین لیگ برتر",
       "trendTraffic": 200,
@@ -17789,17 +17368,19 @@
         "برتر"
       ],
       "lastTrendSeenAt": "2026-12-04T14:54:50.720Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.350Z"
     },
     "تلویزیون امروز چه مسابقات ورزشی را زنده پخش می کند": {
       "query": "تلویزیون امروز چه مسابقات ورزشی را زنده پخش می‌کند؟",
       "normalized": "تلویزیون امروز چه مسابقات ورزشی را زنده پخش می کند",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T14:54:50.720Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.350Z",
       "lastError": null,
       "trendTitle": "جدول آنلاین لیگ برتر",
       "trendTraffic": 200,
@@ -17811,7 +17392,9 @@
         "برتر"
       ],
       "lastTrendSeenAt": "2026-12-04T14:54:50.720Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.350Z"
     },
     "جدول لیگ برتر": {
       "query": "جدول لیگ برتر",
@@ -18042,12 +17625,12 @@
     "فوری زلزله فارس را لرزاند": {
       "query": "فوری/ زلزله فارس را لرزاند",
       "normalized": "فوری زلزله فارس را لرزاند",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 17,
       "createdAt": "2026-12-04T15:55:12.225Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.351Z",
       "lastError": null,
       "trendTitle": "فارس",
       "trendTraffic": 500,
@@ -18056,7 +17639,9 @@
         "فارس"
       ],
       "lastTrendSeenAt": "2026-12-04T15:55:12.225Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.351Z"
     },
     "تعطیلی مدارس اصفهان": {
       "query": "تعطیلی مدارس اصفهان",
@@ -18202,12 +17787,12 @@
     "بانک مرکزی": {
       "query": "بانک مرکزی",
       "normalized": "بانک مرکزی",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 259,
       "createdAt": "2026-12-04T15:55:12.225Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.357Z",
       "lastError": null,
       "trendTitle": "بانک مرکزی",
       "trendTraffic": 200,
@@ -18217,17 +17802,19 @@
         "مرکزی"
       ],
       "lastTrendSeenAt": "2026-12-04T15:55:12.225Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.357Z"
     },
     "۲۳ نفر از روسای شعب بانکی برکنار شدند": {
       "query": "۲۳ نفر از روسای شعب بانکی برکنار شدند",
       "normalized": "۲۳ نفر از روسای شعب بانکی برکنار شدند",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T15:55:12.225Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.357Z",
       "lastError": null,
       "trendTitle": "بانک مرکزی",
       "trendTraffic": 200,
@@ -18237,17 +17824,19 @@
         "مرکزی"
       ],
       "lastTrendSeenAt": "2026-12-04T15:55:12.225Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.357Z"
     },
     "جایگاههای لیگ برتر خلیج فارس": {
       "query": "جایگاههای لیگ برتر خلیج فارس",
       "normalized": "جایگاههای لیگ برتر خلیج فارس",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 9,
+      "complete": true,
+      "pagesFetched": 8,
+      "videosSeen": 123,
       "createdAt": "2026-12-04T15:55:12.225Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.360Z",
       "lastError": null,
       "trendTitle": "جایگاههای لیگ برتر خلیج فارس",
       "trendTraffic": 200,
@@ -18260,7 +17849,9 @@
         "فارس"
       ],
       "lastTrendSeenAt": "2026-12-04T15:55:12.225Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.360Z"
     },
     "مدارس": {
       "query": "مدارس",
@@ -18403,12 +17994,12 @@
     "زلزله ۳ ۱ ریشتری در نزدیکی دوزه فارس ثبت شد": {
       "query": "زلزله ۳.۱ ریشتری در نزدیکی دوزه فارس ثبت شد",
       "normalized": "زلزله ۳ ۱ ریشتری در نزدیکی دوزه فارس ثبت شد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-04T16:15:09.819Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.360Z",
       "lastError": null,
       "trendTitle": "فارس",
       "trendTraffic": 500,
@@ -18417,7 +18008,9 @@
         "فارس"
       ],
       "lastTrendSeenAt": "2026-12-04T16:15:09.819Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.360Z"
     },
     "تعطیلی دانشگاه های تهران": {
       "query": "تعطیلی دانشگاه های تهران",
@@ -18554,12 +18147,12 @@
     "آیا مدارس تهران فردا تعطیل است": {
       "query": "آیا مدارس تهران فردا تعطیل است",
       "normalized": "آیا مدارس تهران فردا تعطیل است",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 6,
       "createdAt": "2026-12-04T16:15:09.819Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.360Z",
       "lastError": null,
       "trendTitle": "آیا مدارس تهران فردا تعطیل است",
       "trendTraffic": 100,
@@ -18571,17 +18164,19 @@
         "تعطیل"
       ],
       "lastTrendSeenAt": "2026-12-04T16:15:09.819Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.360Z"
     },
     "آیا مدارس تهران تعطیل": {
       "query": "آیا مدارس تهران تعطیل",
       "normalized": "آیا مدارس تهران تعطیل",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
-      "videosSeen": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 4,
+      "videosSeen": 24,
       "createdAt": "2026-12-04T16:15:09.819Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.365Z",
       "lastError": null,
       "trendTitle": "آیا مدارس تهران فردا تعطیل است",
       "trendTraffic": 100,
@@ -18593,7 +18188,9 @@
         "تعطیل"
       ],
       "lastTrendSeenAt": "2026-12-04T16:15:09.819Z",
-      "activeInLatestFeed": false
+      "activeInLatestFeed": false,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.365Z"
     },
     "۵۰ درصد مبتلایان به آنفلوآنزا کودکان هستند دستورالعمل تعطیلی مدارس ابلاغ شده است": {
       "query": "۵۰ درصد مبتلایان به آنفلوآنزا کودکان هستند؛ دستورالعمل تعطیلی مدارس ابلاغ شده است",
@@ -21959,12 +21556,12 @@
     "جبهه مقاومت اسلامی در سوریه": {
       "query": "جبهه مقاومت اسلامی در سوریه",
       "normalized": "جبهه مقاومت اسلامی در سوریه",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 5,
+      "pagesFetched": 5,
+      "videosSeen": 10,
       "createdAt": "2026-12-05T04:04:53.767Z",
-      "lastAttemptAt": "2026-12-05T04:05:34.479Z",
+      "lastAttemptAt": "2026-12-05T05:16:10.329Z",
       "lastError": null,
       "trendTitle": "جبهه مقاومت اسلامی در سوریه",
       "trendTraffic": 2000,
@@ -21975,20 +21572,22 @@
         "اسلامی",
         "سوریه"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T04:05:34.479Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-05T05:16:10.329Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-05T05:16:10.329Z"
     },
     "جبهه مقاومت اسلامی سوریه": {
       "query": "جبهه مقاومت اسلامی سوریه",
       "normalized": "جبهه مقاومت اسلامی سوریه",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 7,
+      "pagesFetched": 5,
+      "videosSeen": 14,
       "createdAt": "2026-12-05T04:04:53.767Z",
-      "lastAttemptAt": "2026-12-05T04:05:34.479Z",
+      "lastAttemptAt": "2026-12-05T05:16:10.329Z",
       "lastError": null,
       "trendTitle": "جبهه مقاومت اسلامی در سوریه",
       "trendTraffic": 2000,
@@ -21999,20 +21598,22 @@
         "اسلامی",
         "سوریه"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T04:05:34.479Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-05T05:16:10.329Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-05T05:16:10.329Z"
     },
     "ارتش اسرائیل یک گروه مسلح را در جنوب سوریه هدف قرار داد": {
       "query": "ارتش اسرائیل یک گروه مسلح را در جنوب سوریه هدف قرار داد",
       "normalized": "ارتش اسرائیل یک گروه مسلح را در جنوب سوریه هدف قرار داد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-05T04:04:53.767Z",
-      "lastAttemptAt": "2026-12-05T04:05:34.479Z",
+      "lastAttemptAt": "2026-12-05T05:16:10.329Z",
       "lastError": null,
       "trendTitle": "جبهه مقاومت اسلامی در سوریه",
       "trendTraffic": 2000,
@@ -22023,10 +21624,12 @@
         "اسلامی",
         "سوریه"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T04:05:34.479Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-05T05:16:10.329Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-05T05:16:10.329Z"
     },
     "تنگه هرمز": {
       "query": "تنگه هرمز",
@@ -22105,12 +21708,12 @@
       "lastAttemptAt": "2026-12-05T04:36:07.206Z",
       "lastError": null,
       "trendTitle": "کارمند",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Fri, 4 Dec 2026 18:50:00 -0800",
       "trendKeywords": [
         "کارمند"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T04:36:07.206Z"
@@ -22157,7 +21760,7 @@
         "۱۴۰۵"
       ],
       "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-05T04:36:07.211Z"
     },
@@ -22177,7 +21780,7 @@
       "trendKeywords": [
         "ترون"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T04:36:07.215Z"
@@ -22198,7 +21801,7 @@
       "trendKeywords": [
         "ترون"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T04:36:07.215Z"
@@ -22219,7 +21822,7 @@
       "trendKeywords": [
         "ترون"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T04:36:07.217Z"
@@ -22227,23 +21830,25 @@
     "ترمیم حقوق جبران کاهش قدرت خرید و رفع تبعیض در نظام پرداخت در بودجه ۱۴۰۶ مورد توجه قرار گیرد": {
       "query": "ترمیم حقوق، جبران کاهش قدرت خرید و رفع تبعیض در نظام پرداخت در بودجه ۱۴۰۶ مورد توجه قرار گیرد",
       "normalized": "ترمیم حقوق جبران کاهش قدرت خرید و رفع تبعیض در نظام پرداخت در بودجه ۱۴۰۶ مورد توجه قرار گیرد",
-      "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 0,
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-05T04:04:53.767Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-05T05:16:10.329Z",
       "lastError": null,
       "trendTitle": "افزایش حقوق کارمندان",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 4 Dec 2026 18:50:00 -0800",
       "trendKeywords": [
         "افزایش",
         "حقوق",
         "کارمندان"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:04:53.767Z",
-      "activeInLatestFeed": false
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.329Z"
     },
     "f16": {
       "query": "f16",
@@ -22313,7 +21918,7 @@
       "lastAttemptAt": "2026-12-05T04:36:07.217Z",
       "lastError": null,
       "trendTitle": "جامعه مدرسین حوزه علمیه قم",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Fri, 4 Dec 2026 18:30:00 -0800",
       "trendKeywords": [
         "جامعه",
@@ -22322,7 +21927,7 @@
         "علمیه",
         "قم"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T04:36:07.217Z"
@@ -22338,7 +21943,7 @@
       "lastAttemptAt": "2026-12-05T04:36:07.217Z",
       "lastError": null,
       "trendTitle": "جامعه مدرسین حوزه علمیه قم",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Fri, 4 Dec 2026 18:30:00 -0800",
       "trendKeywords": [
         "جامعه",
@@ -22347,7 +21952,7 @@
         "علمیه",
         "قم"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T04:36:07.217Z"
@@ -22363,7 +21968,7 @@
       "lastAttemptAt": "2026-12-05T04:36:07.217Z",
       "lastError": null,
       "trendTitle": "جامعه مدرسین حوزه علمیه قم",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Fri, 4 Dec 2026 18:30:00 -0800",
       "trendKeywords": [
         "جامعه",
@@ -22372,7 +21977,7 @@
         "علمیه",
         "قم"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T04:36:07.217Z"
@@ -22440,7 +22045,7 @@
         "مروارید",
         "دریا"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T04:36:07.219Z"
@@ -22462,7 +22067,7 @@
         "مروارید",
         "دریا"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T04:36:07.220Z"
@@ -22484,7 +22089,7 @@
         "مروارید",
         "دریا"
       ],
-      "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-05T04:36:07.220Z"
@@ -22508,7 +22113,7 @@
         "کارمندان"
       ],
       "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-05T04:36:07.220Z"
     },
@@ -22532,9 +22137,53 @@
         "۱۴۰۵"
       ],
       "lastTrendSeenAt": "2026-12-05T04:55:10.815Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-05T04:56:06.701Z"
+    },
+    "جمهوری اسلامی": {
+      "query": "جمهوری اسلامی",
+      "normalized": "جمهوری اسلامی",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 298,
+      "createdAt": "2026-12-05T05:15:12.210Z",
+      "lastAttemptAt": "2026-12-05T05:16:10.341Z",
+      "lastError": null,
+      "trendTitle": "جمهوری اسلامی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 18:20:00 -0800",
+      "trendKeywords": [
+        "جمهوری",
+        "اسلامی"
+      ],
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.341Z"
+    },
+    "توصیه قانون گذار آمریکایی گزارش وال استریت ژورنال درباره کشتار معترضان توسط جمهوری اسلامی را حتما بخوانید": {
+      "query": "توصیه قانون‌گذار آمریکایی: گزارش وال‌استریت ژورنال درباره کشتار معترضان توسط جمهوری اسلامی را حتما بخوانید",
+      "normalized": "توصیه قانون گذار آمریکایی گزارش وال استریت ژورنال درباره کشتار معترضان توسط جمهوری اسلامی را حتما بخوانید",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-05T05:15:12.210Z",
+      "lastAttemptAt": "2026-12-05T05:16:10.341Z",
+      "lastError": null,
+      "trendTitle": "جمهوری اسلامی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 4 Dec 2026 18:20:00 -0800",
+      "trendKeywords": [
+        "جمهوری",
+        "اسلامی"
+      ],
+      "lastTrendSeenAt": "2026-12-05T05:15:12.210Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-05T05:16:10.341Z"
     }
   },
   "items": {
@@ -50961,16 +50610,6 @@
       "status_id": 1,
       "globalTrendSearchMatches": [
         {
-          "query": "فارس",
-          "trendTitle": "فارس",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 2 Nov 2026 13:30:00 -0800",
-          "trendKeywords": [
-            "فارس"
-          ],
-          "page": 11
-        },
-        {
           "query": "خبرگزاری فارس",
           "trendTitle": "خبرگزاری فارس",
           "trendTraffic": 100,
@@ -51077,10 +50716,48 @@
             "فارس"
           ],
           "page": 13
+        },
+        {
+          "query": "جدول لیگ",
+          "trendTitle": "جدول لیگ",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:30:00 -0800",
+          "trendKeywords": [
+            "جدول",
+            "لیگ"
+          ],
+          "page": 2
+        },
+        {
+          "query": "جدول آنلاین لیگ برتر",
+          "trendTitle": "جدول آنلاین لیگ برتر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:30:00 -0800",
+          "trendKeywords": [
+            "جدول",
+            "آنلاین",
+            "لیگ",
+            "برتر"
+          ],
+          "page": 1
+        },
+        {
+          "query": "جایگاههای لیگ برتر خلیج فارس",
+          "trendTitle": "جایگاههای لیگ برتر خلیج فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "جایگاههای",
+            "لیگ",
+            "برتر",
+            "خلیج",
+            "فارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T20:16:53.820Z",
-      "lastMetricsFetchedAt": "2026-12-04T20:16:37.359Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.357Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:58.103Z"
     },
     "rmS18x5": {
       "video_code": "rmS18x5",
@@ -52272,10 +51949,20 @@
             "خوزستان"
           ],
           "page": 10
+        },
+        {
+          "query": "فوری/ زلزله فارس را لرزاند",
+          "trendTitle": "فارس",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T23:35:37.797Z",
-      "lastMetricsFetchedAt": "2026-12-04T23:35:29.108Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.350Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:53.000Z"
     },
     "uwXkWMJ": {
       "video_code": "uwXkWMJ",
@@ -52339,7 +52026,7 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 166,
-      "visit_count": 203456,
+      "visit_count": 203470,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -52368,9 +52055,20 @@
             "تهران"
           ],
           "page": 26
+        },
+        {
+          "query": "فوری/ زلزله فارس را لرزاند",
+          "trendTitle": "فارس",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T22:16:57.081Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.350Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:53.000Z"
     },
     "QjkMkJn": {
       "video_code": "QjkMkJn",
@@ -52378,7 +52076,7 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 293,
-      "visit_count": 165496,
+      "visit_count": 165499,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -52407,10 +52105,20 @@
             "مشهد"
           ],
           "page": 9
+        },
+        {
+          "query": "فوری/ زلزله فارس را لرزاند",
+          "trendTitle": "فارس",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-03T05:55:14.305Z",
-      "lastMetricsFetchedAt": "2026-12-03T05:54:49.003Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.350Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:53.000Z"
     },
     "ZTZLnWX": {
       "video_code": "ZTZLnWX",
@@ -52557,10 +52265,20 @@
             "خوزستان"
           ],
           "page": 9
+        },
+        {
+          "query": "فوری/ زلزله فارس را لرزاند",
+          "trendTitle": "فارس",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T23:35:37.796Z",
-      "lastMetricsFetchedAt": "2026-12-04T23:35:28.169Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.351Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:53.000Z"
     },
     "2Jc074L": {
       "video_code": "2Jc074L",
@@ -52568,7 +52286,7 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 132,
-      "visit_count": 57035,
+      "visit_count": 57069,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -52597,9 +52315,20 @@
             "تهران"
           ],
           "page": 42
+        },
+        {
+          "query": "فوری/ زلزله فارس را لرزاند",
+          "trendTitle": "فارس",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.928Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.350Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:53.000Z"
     },
     "tOHHohe": {
       "video_code": "tOHHohe",
@@ -52853,7 +52582,7 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 30,
-      "visit_count": 36812,
+      "visit_count": 36818,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -52882,10 +52611,20 @@
             "مشهد"
           ],
           "page": 13
+        },
+        {
+          "query": "فوری/ زلزله فارس را لرزاند",
+          "trendTitle": "فارس",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-02T04:14:48.044Z",
-      "lastMetricsFetchedAt": "2026-12-02T04:14:37.071Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.351Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:53.000Z"
     },
     "mVUrZNo": {
       "video_code": "mVUrZNo",
@@ -56233,10 +55972,21 @@
             "ایران"
           ],
           "page": 1
+        },
+        {
+          "query": "جمهوری اسلامی",
+          "trendTitle": "جمهوری اسلامی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 18:20:00 -0800",
+          "trendKeywords": [
+            "جمهوری",
+            "اسلامی"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T12:45:53.942Z",
-      "lastMetricsFetchedAt": "2026-12-04T12:45:36.716Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.330Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:40.597Z"
     },
     "KkodgFx": {
       "video_code": "KkodgFx",
@@ -59991,7 +59741,7 @@
       "sender_name": "فیلم و سریال/ کلیپ",
       "category_id": 1,
       "duration": 236,
-      "visit_count": 91438,
+      "visit_count": 91444,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -60009,9 +59759,21 @@
             "تهران"
           ],
           "page": 29
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-02T22:16:57.082Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:09.406Z"
     },
     "pbLfjYc": {
       "video_code": "pbLfjYc",
@@ -94626,7 +94388,7 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 107,
-      "visit_count": 69291,
+      "visit_count": 69312,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
       "active": 1,
@@ -94644,9 +94406,20 @@
             "تهران"
           ],
           "page": 48
+        },
+        {
+          "query": "فوری/ زلزله فارس را لرزاند",
+          "trendTitle": "فارس",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-11-04T03:21:52.929Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.351Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:53.000Z"
     },
     "jXCAWTO": {
       "video_code": "jXCAWTO",
@@ -112228,35 +112001,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-17T18:05:35.134Z"
     },
-    "DTfr8RY": {
-      "video_code": "DTfr8RY",
-      "title": "سریال سقوط قسمت اول تا نهم 9 کامل (لینک توضیحات) سقوط قسمت آخر",
-      "sender_name": "مهدی ونائی",
-      "category_id": 3,
-      "duration": 70,
-      "visit_count": 40775,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-17T18:05:19.761Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "قسمت آخر برنامه شفرونی با حضور الهام اخوان و محمد شعبان‌پور (امشب ۲۵ آبان ۱۴۰۵)",
-          "trendTitle": "محمد شعبانپور",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 17 Nov 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "شعبانپور"
-          ],
-          "page": 55
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-17T18:05:35.135Z"
-    },
     "uwn3n0E": {
       "video_code": "uwn3n0E",
       "title": "سریال سقوط اضطراری عشق Crash Landing on You فصل 1 قسمت 16 ( آخر ) دوبله فارسی",
@@ -114338,10 +114082,10 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 247,
-      "visit_count": 88567,
+      "visit_count": 88568,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T12:45:31.813Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:09.406Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -114377,9 +114121,20 @@
             "بانک"
           ],
           "page": 3
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T12:45:53.936Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.357Z"
     },
     "IzROZNJ": {
       "video_code": "IzROZNJ",
@@ -117586,10 +117341,10 @@
       "sender_name": "مهدی",
       "category_id": 11,
       "duration": 16,
-      "visit_count": 123689,
+      "visit_count": 123692,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T18:05:14.972Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:55.422Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -117649,9 +117404,20 @@
             "اربابی"
           ],
           "page": 21
+        },
+        {
+          "query": "جدول لیگ",
+          "trendTitle": "جدول لیگ",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:30:00 -0800",
+          "trendKeywords": [
+            "جدول",
+            "لیگ"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T18:05:35.019Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.348Z"
     },
     "0Y1cgbq": {
       "video_code": "0Y1cgbq",
@@ -148406,7 +148172,7 @@
       "visit_count": 43951,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-05T04:05:13.518Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:33.616Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -148436,7 +148202,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-05T04:05:34.475Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.317Z"
     },
     "2RHeTNW": {
       "video_code": "2RHeTNW",
@@ -148947,10 +148713,10 @@
       "sender_name": "دنیای انیمیشن و سینما",
       "category_id": 3,
       "duration": 6987,
-      "visit_count": 117084,
+      "visit_count": 117171,
       "create_date": "4 سال پیش",
       "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T16:24:43.900Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:08.410Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -148966,9 +148732,20 @@
             "اطلاعات"
           ],
           "page": 6
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-11-18T16:26:23.155Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
     },
     "9eYI3Ny": {
       "video_code": "9eYI3Ny",
@@ -152983,34 +152760,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-18T17:25:48.121Z"
     },
-    "S1vDNoY": {
-      "video_code": "S1vDNoY",
-      "title": "شیوه کشت و برداشت هندوانه در شنزارهای کویری آران و بیدگل",
-      "sender_name": "ایران سریال",
-      "category_id": 29,
-      "duration": 714,
-      "visit_count": 40719,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-18T17:24:53.041Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "آدان",
-          "trendTitle": "آدان",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 18 Nov 2026 07:40:00 -0800",
-          "trendKeywords": [
-            "آدان"
-          ],
-          "page": 41
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-18T17:25:48.121Z"
-    },
     "KGhOJX6": {
       "video_code": "KGhOJX6",
       "title": "آموزش نقاشی برای کودکان_نقاشی های کودکانه و آسان",
@@ -156365,10 +156114,10 @@
       "sender_name": "Saleh",
       "category_id": 11,
       "duration": 127,
-      "visit_count": 33631,
+      "visit_count": 33632,
       "create_date": "6 سال پیش",
       "styled_create_date": "6 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T19:55:33.588Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:55.422Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -156429,9 +156178,20 @@
             "عربستان"
           ],
           "page": 1
+        },
+        {
+          "query": "جدول لیگ",
+          "trendTitle": "جدول لیگ",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:30:00 -0800",
+          "trendKeywords": [
+            "جدول",
+            "لیگ"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T19:55:59.129Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.348Z"
     },
     "Ri594po": {
       "video_code": "Ri594po",
@@ -157888,34 +157648,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-21T07:50:04.869Z"
     },
-    "uu0KIOL": {
-      "video_code": "uu0KIOL",
-      "title": "انیمیشن دانشگاه هیولا ها دوبله فارسی 2013",
-      "sender_name": "☑️ رسانه ایساتیس فارسی",
-      "category_id": 21,
-      "duration": 6227,
-      "visit_count": 40761,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-21T07:49:27.201Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "دانشگاه",
-          "trendTitle": "دانشگاه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 20 Nov 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "دانشگاه"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-21T07:50:04.869Z"
-    },
     "jgaqiop": {
       "video_code": "jgaqiop",
       "title": "پزشکیان:حجاب،را در بیمارستان ها و دانشگاه ها اجباری کردم",
@@ -158076,7 +157808,7 @@
       "visit_count": 146913,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-05T04:05:13.518Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:33.616Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -158117,7 +157849,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-05T04:05:34.475Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.316Z"
     },
     "WS5gNiB": {
       "video_code": "WS5gNiB",
@@ -158128,7 +157860,7 @@
       "visit_count": 33340,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-05T04:05:13.518Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:33.616Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -158169,7 +157901,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-05T04:05:34.475Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.316Z"
     },
     "P3NJAq8": {
       "video_code": "P3NJAq8",
@@ -158894,7 +158626,7 @@
       "visit_count": 17258,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T14:55:23.460Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:55.422Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -158931,9 +158663,20 @@
             "ترکیه"
           ],
           "page": 12
+        },
+        {
+          "query": "جدول لیگ",
+          "trendTitle": "جدول لیگ",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:30:00 -0800",
+          "trendKeywords": [
+            "جدول",
+            "لیگ"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T14:55:32.855Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.348Z"
     },
     "MXzK0AH": {
       "video_code": "MXzK0AH",
@@ -177332,46 +177075,6 @@
       ],
       "lastTrendMatchedAt": "2026-11-24T10:25:47.669Z"
     },
-    "qQNxBgs": {
-      "video_code": "qQNxBgs",
-      "title": "سریال بانوی سردار قسمت 3",
-      "sender_name": "یاس فیلم",
-      "category_id": 3,
-      "duration": 2085,
-      "visit_count": 14991,
-      "create_date": "4 سال پیش",
-      "styled_create_date": "4 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-24T10:25:15.507Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "سردار شادمانی",
-          "trendTitle": "سردار شادمانی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 24 Nov 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "سردار",
-            "شادمانی"
-          ],
-          "page": 8
-        },
-        {
-          "query": "یک روحانی: اسرائیل با استفاده از «جن»، سردار شادمانی را ترور کرد!",
-          "trendTitle": "سردار شادمانی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 24 Nov 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "سردار",
-            "شادمانی"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-11-24T10:25:47.669Z"
-    },
     "chOSRmP": {
       "video_code": "chOSRmP",
       "title": "اتمام حجت فرمانده فراجا سردار رادان با اراذل و اوباش",
@@ -189718,7 +189421,7 @@
       "visit_count": 240716,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-11-30T07:19:31.693Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:09.406Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -189734,9 +189437,20 @@
             "ملی"
           ],
           "page": 6
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-11-30T07:20:10.639Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
     },
     "TeTRODs": {
       "video_code": "TeTRODs",
@@ -193734,7 +193448,7 @@
       "visit_count": 59026,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T12:45:31.813Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:09.406Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -193760,9 +193474,20 @@
             "بانک"
           ],
           "page": 3
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T12:45:53.936Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.357Z"
     },
     "xgfSSL5": {
       "video_code": "xgfSSL5",
@@ -203686,35 +203411,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-04T04:14:51.634Z"
     },
-    "EXK7Aw3": {
-      "video_code": "EXK7Aw3",
-      "title": "احمد رکسا چالش ۲۴ ساعت زندگی با ۵ دلار",
-      "sender_name": "یوتیوب فارسی",
-      "category_id": 6,
-      "duration": 803,
-      "visit_count": 40719,
-      "create_date": "2 سال پیش",
-      "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T04:14:45.448Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "احمد وحیدی",
-          "trendTitle": "احمد وحیدی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 1 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "احمد",
-            "وحیدی"
-          ],
-          "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-04T04:14:51.635Z"
-    },
     "dY8bhYN": {
       "video_code": "dY8bhYN",
       "title": "مرگ عمر توسط احمد سریال خواهران و برادران",
@@ -207341,7 +207037,7 @@
       "visit_count": 252826,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T12:45:30.430Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:08.410Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207356,9 +207052,20 @@
             "بانک"
           ],
           "page": 2
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T12:45:53.936Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
     },
     "VyJGoMH": {
       "video_code": "VyJGoMH",
@@ -207366,10 +207073,10 @@
       "sender_name": "مهدی",
       "category_id": 6,
       "duration": 119,
-      "visit_count": 45537,
+      "visit_count": 45538,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T12:45:30.430Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:08.410Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207384,9 +207091,20 @@
             "بانک"
           ],
           "page": 2
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T12:45:53.936Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
     },
     "lId00vu": {
       "video_code": "lId00vu",
@@ -207394,10 +207112,10 @@
       "sender_name": "سعید",
       "category_id": 1,
       "duration": 121,
-      "visit_count": 363830,
+      "visit_count": 363831,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T12:45:30.430Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:08.410Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207412,9 +207130,20 @@
             "بانک"
           ],
           "page": 2
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T12:45:53.936Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
     },
     "e8HI6LG": {
       "video_code": "e8HI6LG",
@@ -207422,10 +207151,10 @@
       "sender_name": "دنیای فیلم",
       "category_id": 3,
       "duration": 120,
-      "visit_count": 47835,
+      "visit_count": 47836,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T12:45:30.430Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:09.406Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207440,9 +207169,20 @@
             "بانک"
           ],
           "page": 2
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T12:45:53.936Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
     },
     "1t0uGiA": {
       "video_code": "1t0uGiA",
@@ -207453,7 +207193,7 @@
       "visit_count": 107250,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T12:45:30.430Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:09.406Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -207468,9 +207208,20 @@
             "بانک"
           ],
           "page": 2
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T12:45:53.936Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
     },
     "Rxc9TW7": {
       "video_code": "Rxc9TW7",
@@ -207478,10 +207229,10 @@
       "sender_name": "Zahra284(فالو=فالو)",
       "category_id": 1,
       "duration": 121,
-      "visit_count": 129137,
+      "visit_count": 129138,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T12:45:30.430Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:08.410Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207496,9 +207247,20 @@
             "بانک"
           ],
           "page": 2
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T12:45:53.936Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
     },
     "SNotXfK": {
       "video_code": "SNotXfK",
@@ -207509,7 +207271,7 @@
       "visit_count": 116748,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T12:45:30.430Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:09.406Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207524,9 +207286,20 @@
             "بانک"
           ],
           "page": 2
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T12:45:53.936Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
     },
     "IoWP77T": {
       "video_code": "IoWP77T",
@@ -207537,7 +207310,7 @@
       "visit_count": 109203,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T12:45:31.813Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:09.406Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207552,9 +207325,20 @@
             "بانک"
           ],
           "page": 3
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T12:45:53.936Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
     },
     "1NnU86c": {
       "video_code": "1NnU86c",
@@ -207565,7 +207349,7 @@
       "visit_count": 51825,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T12:45:31.813Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:09.406Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207580,9 +207364,20 @@
             "بانک"
           ],
           "page": 3
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T12:45:53.936Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
     },
     "dO6vdmJ": {
       "video_code": "dO6vdmJ",
@@ -207628,10 +207423,10 @@
       "sender_name": "شاهین",
       "category_id": 1,
       "duration": 97,
-      "visit_count": 50700,
+      "visit_count": 50701,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T12:45:31.813Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:09.406Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207646,9 +207441,20 @@
             "بانک"
           ],
           "page": 3
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T12:45:53.936Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.357Z"
     },
     "g3vtyJZ": {
       "video_code": "g3vtyJZ",
@@ -207659,7 +207465,7 @@
       "visit_count": 108448,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T12:45:31.813Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:08.410Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207674,9 +207480,20 @@
             "بانک"
           ],
           "page": 3
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T12:45:53.936Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
     },
     "dOR4Ame": {
       "video_code": "dOR4Ame",
@@ -211042,10 +210859,10 @@
       "sender_name": "صدرا",
       "category_id": 1,
       "duration": 151,
-      "visit_count": 137921,
+      "visit_count": 137922,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-05T04:05:17.032Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:36.958Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -211064,7 +210881,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-05T04:05:34.476Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.322Z"
     },
     "i5rxvHZ": {
       "video_code": "i5rxvHZ",
@@ -211075,7 +210892,7 @@
       "visit_count": 275556,
       "create_date": "2 سال پیش",
       "styled_create_date": "2 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T23:35:29.108Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:08.410Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -211091,9 +210908,20 @@
             "خوزستان"
           ],
           "page": 10
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T23:35:37.797Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
     },
     "0cFOezB": {
       "video_code": "0cFOezB",
@@ -211104,7 +210932,7 @@
       "visit_count": 69378,
       "create_date": "5 سال پیش",
       "styled_create_date": "5 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T23:35:29.108Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:08.410Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -211120,9 +210948,20 @@
             "خوزستان"
           ],
           "page": 10
+        },
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T23:35:37.797Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
     },
     "rVgjgve": {
       "video_code": "rVgjgve",
@@ -211217,10 +211056,10 @@
       "sender_name": "نبض تو",
       "category_id": 1,
       "duration": 47,
-      "visit_count": 44494,
+      "visit_count": 44495,
       "create_date": "3 سال پیش",
       "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-04T23:35:33.624Z",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:53.000Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -211236,9 +211075,19 @@
             "خوزستان"
           ],
           "page": 14
+        },
+        {
+          "query": "فوری/ زلزله فارس را لرزاند",
+          "trendTitle": "فارس",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-04T23:35:37.798Z"
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.351Z"
     },
     "imaQAvw": {
       "video_code": "imaQAvw",
@@ -214604,35 +214453,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
     },
-    "gSVMSuY": {
-      "video_code": "gSVMSuY",
-      "title": "مازیار لرستانی تغییر عقیده داد ، تو تخت خواب خوابیده میگه از‌مردشدنم بسیارخوشحال",
-      "sender_name": "خبر داغ",
-      "category_id": 6,
-      "duration": 25,
-      "visit_count": 40734,
-      "create_date": "3 سال پیش",
-      "styled_create_date": "3 سال پیش",
-      "lastMetricsFetchedAt": "2026-12-05T01:35:17.204Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "globalTrendSearchMatches": [
-        {
-          "query": "مازیار لرستانی",
-          "trendTitle": "مازیار لرستانی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 3 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "مازیار",
-            "لرستانی"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-05T01:35:36.648Z"
-    },
     "tdIf8ZM": {
       "video_code": "tdIf8ZM",
       "title": "اولین حضور مازیار لرستانی با چهره جدید در یک برنامه",
@@ -214979,8 +214799,181 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-05T04:56:06.717Z"
+    },
+    "LWYGGyi": {
+      "video_code": "LWYGGyi",
+      "title": "لیگ عدالت زک اسنایدر دوبله فارسی 2021",
+      "sender_name": "☑️ رسانه ایساتیس فارسی",
+      "category_id": 11,
+      "duration": 13605,
+      "visit_count": 198084,
+      "create_date": "4 سال پیش",
+      "styled_create_date": "4 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:48.332Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "جدول لیگ",
+          "trendTitle": "جدول لیگ",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:30:00 -0800",
+          "trendKeywords": [
+            "جدول",
+            "لیگ"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.346Z"
+    },
+    "Pj5sYCs": {
+      "video_code": "Pj5sYCs",
+      "title": "فیلم لیگ عدالت زک اسنایدر ۲۰۲۱ دوبله فارسی",
+      "sender_name": "فیلم و سریال!",
+      "category_id": 21,
+      "duration": 13605,
+      "visit_count": 47330,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:50.404Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "جدول لیگ",
+          "trendTitle": "جدول لیگ",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:30:00 -0800",
+          "trendKeywords": [
+            "جدول",
+            "لیگ"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.347Z"
+    },
+    "VybrNvB": {
+      "video_code": "VybrNvB",
+      "title": "فیلم لیگ عدالت ۲۰۱۷ دوبله فارسی",
+      "sender_name": "فیلم و سریال!",
+      "category_id": 21,
+      "duration": 7202,
+      "visit_count": 71161,
+      "create_date": "2 سال پیش",
+      "styled_create_date": "2 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:51.432Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "جدول لیگ",
+          "trendTitle": "جدول لیگ",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:30:00 -0800",
+          "trendKeywords": [
+            "جدول",
+            "لیگ"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.347Z"
+    },
+    "N6fLytU": {
+      "video_code": "N6fLytU",
+      "title": "فوری فوری زلزله 11 ریشتری ژاپن را لرزاند",
+      "sender_name": "ماکرو",
+      "category_id": 1,
+      "duration": 128,
+      "visit_count": 52434,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T05:15:53.000Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "فوری/ زلزله فارس را لرزاند",
+          "trendTitle": "فارس",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:50:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.350Z"
+    },
+    "dRh5VCA": {
+      "video_code": "dRh5VCA",
+      "title": "سرقت مسلحانه بانک در مشهد میلیاردها پول رو بردن",
+      "sender_name": "فیلم و سریال/ کلیپ",
+      "category_id": 1,
+      "duration": 153,
+      "visit_count": 111179,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:09.406Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 15
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.356Z"
+    },
+    "Mgv841d": {
+      "video_code": "Mgv841d",
+      "title": "کلیپ سرقت مسلحانه از بانک",
+      "sender_name": "نبض تو",
+      "category_id": 1,
+      "duration": 35,
+      "visit_count": 87114,
+      "create_date": "3 سال پیش",
+      "styled_create_date": "3 سال پیش",
+      "lastMetricsFetchedAt": "2026-12-05T05:16:09.406Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "globalTrendSearchMatches": [
+        {
+          "query": "بانک مرکزی",
+          "trendTitle": "بانک مرکزی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 4 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "مرکزی"
+          ],
+          "page": 15
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-05T05:16:10.357Z"
     }
   },
-  "totalPagesFetched": 26238,
-  "totalVideosSeen": 416566
+  "totalPagesFetched": 26346,
+  "totalVideosSeen": 417819
 }
