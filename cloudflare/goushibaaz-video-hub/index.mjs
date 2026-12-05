@@ -1,6 +1,8 @@
 const CATALOG_URLS = [
-  "https://cdn.jsdelivr.net/gh/Mehran0960/Goushibaaz@main/public/filo-hub-catalog.json",
-  "https://raw.githubusercontent.com/Mehran0960/Goushibaaz/main/public/filo-hub-catalog.json"
+  // GitHub raw is the source of truth immediately after a state/catalog commit.
+  // jsDelivr remains a fallback, but its branch URL can lag behind repository HEAD.
+  "https://raw.githubusercontent.com/Mehran0960/Goushibaaz/main/public/filo-hub-catalog.json",
+  "https://cdn.jsdelivr.net/gh/Mehran0960/Goushibaaz@main/public/filo-hub-catalog.json"
 ];
 const PROFILE_URL = "https://ifilo.net/funtime24";
 const VIDEO_URL = "https://ifilo.net/v/";
@@ -60,7 +62,7 @@ async function loadCatalog() {
         method: "GET",
         redirect: "follow",
         headers: { accept: "application/json" },
-        cf: { cacheTtl: 180, cacheEverything: true }
+        cf: { cacheTtl: 30, cacheEverything: true }
       });
       if (!response.ok) {
         lastError = "catalog_http_" + response.status;
@@ -238,7 +240,7 @@ function response(body, status, contentType, headOnly) {
     status: status || 200,
     headers: {
       "content-type": contentType || "text/html; charset=utf-8",
-      "cache-control": "public, max-age=60, s-maxage=300",
+      "cache-control": "public, max-age=30, s-maxage=60",
       "x-content-type-options": "nosniff",
       "referrer-policy": "strict-origin-when-cross-origin",
       "permissions-policy": "autoplay=(), camera=(), microphone=()",
