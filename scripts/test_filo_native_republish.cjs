@@ -260,13 +260,19 @@ const recencyFresh = candidateRecencyMomentumEvidence({
   ageHours: 4,
   accelerationEvidence: { passed:true, velocityPerMinute:0.06, accelerationPerMinute:0.01, sampleCount:3, metric:'plays' }
 });
-assert.equal(recencyFresh.passed,true, 'fresh content must also show positive acceleration');
+assert.equal(recencyFresh.passed,true, 'fresh content with measured velocity should qualify');
+const recencyFreshFlat = candidateRecencyMomentumEvidence({
+  ageHours: 4,
+  accelerationEvidence: { passed:true, velocityPerMinute:0.06, accelerationPerMinute:0, sampleCount:3, metric:'plays' }
+});
+assert.equal(recencyFreshFlat.passed,true,
+  'fresh content does not need positive acceleration when three samples prove positive velocity');
 const recencyMidAge = candidateRecencyMomentumEvidence({
   ageHours: 48,
-  accelerationEvidence: { passed:true, velocityPerMinute:0.10, accelerationPerMinute:0.01, sampleCount:4, metric:'plays' }
+  accelerationEvidence: { passed:true, velocityPerMinute:0.06, accelerationPerMinute:0.01, sampleCount:4, metric:'plays' }
 });
 assert.equal(recencyMidAge.passed,true,
-  'videos between 24 and 72 hours need at least 0.08 per minute and positive acceleration');
+  'videos between 24 and 72 hours need at least 0.05 per minute and positive acceleration');
 const viewAccelerationFallback = candidateAccelerationEvidence({
   playMetric:{available:true,value:500}, playCounterZeroStalled:false,
   momentum:{playsSampleCount:2,playsPerMinute:1,playsAccelerationAvailable:false,playsAccelerationPerMinute:0,
@@ -279,8 +285,13 @@ const negativePlayAcceleration = candidateAccelerationEvidence({
   momentum:{playsSampleCount:3,playsPerMinute:2,playsAccelerationAvailable:true,playsAccelerationPerMinute:-0.2,
     viewsSampleCount:3,viewsPerMinute:3,viewsAccelerationAvailable:true,viewsAccelerationPerMinute:0.5}
 });
-assert.equal(negativePlayAcceleration.metric,'plays','negative play acceleration cannot be bypassed by view growth');
-assert.equal(negativePlayAcceleration.passed,false);
+assert.equal(negativePlayAcceleration.metric,'plays','play remains authoritative when its counter is available');
+assert.equal(negativePlayAcceleration.passed,true,
+  'positive measured play velocity remains evidence even when acceleration is not positive');
+assert.equal(candidateRecencyMomentumEvidence({
+  ageHours:48, accelerationEvidence:negativePlayAcceleration
+}).passed,false,
+  'older content with negative acceleration must still fail the age-adaptive publication gate');
 const recencyMidAgeFlat = candidateRecencyMomentumEvidence({
   ageHours: 48,
   accelerationEvidence: { passed:true, velocityPerMinute:0.10, accelerationPerMinute:0, sampleCount:4, metric:'plays' }
@@ -862,6 +873,28 @@ assert.equal(editorialTitleQualityReason('لایک فالو حمایت یادت�
 assert.equal(editorialTitleQualityReason('جذاب عاشقانه، احساسی و رمانتیک'),
   'title_generic_without_subject',
   'adjective-only titles without a real subject must be rejected');
+assert.equal(editorialTitleQualityReason('این ویدیو رو دوست داشتین'), 'title_engagement_bait_without_subject',
+  'a generic engagement question must never become a video title');
+assert.equal(editorialTitleQualityReason('آهنگ های جدید و زیبا و قشنگ و دوست داشتنی'), 'title_generic_without_subject',
+  'generic praise without a song, artist or identifiable subject must be rejected');
+assert.equal(
+  createDistinctRepostTitle('کارتون / داستان گربه/ هوش مصنوعی /پارت سی و ششم', 'این ویدیو رو دوست داشتین', 'CatStory01'),
+  '',
+  'a vague engagement description must not replace a short, unclear source title'
+);
+assert.equal(
+  createDistinctRepostTitle(
+    'انیمیشن باب اسفنجی شلوار مکعبی, باب اسفنجی دوبله فارسی؛ باب اسفنجی طولانی , باب اسفنجی',
+    'این ویدیو رو دوست داشتین'
+  ),
+  'انیمیشن باب اسفنجی شلوار مکعبی',
+  'repeated comma/semicolon metadata must reduce to the first complete factual subject phrase'
+);
+assert.equal(
+  createDistinctRepostTitle('آهنگ های جدید زیبا', 'آهنگ های جدید و بسیار زیبا و قشنگ و دوست داشتنی'),
+  '',
+  'a string of generic music adjectives must not be presented as a specific song title'
+);
 assert.equal(editorialTitleQualityReason('لطفا تا انتهای ویدئو رو'),
   'title_promotional_or_call_to_action',
   'unfinished calls to watch must be rejected as promotional titles');
