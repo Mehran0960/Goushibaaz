@@ -71,8 +71,12 @@ const MAX_PAGES_PER_CATEGORY = 250;
 const MAX_TOTAL_CATEGORY_PAGE_REQUESTS = 180;
 const CATEGORY_PAGE_CONCURRENCY = 4;
 const CATEGORY_SCAN_BUDGET_MS = 4 * 60 * 1000;
-// Seven-day content age is a hard admission limit for automatic publication.
+// Seven-day primary window; a 30-day back-catalog window is allowed only
+// when a current numeric counter makes a trend/popularity or measured-growth
+// recheck worthwhile. Unknown-age material remains discovery-only.
 const CATEGORY_LOOKBACK_HOURS = 7 * 24;
+const CATEGORY_TREND_BACKFILL_HOURS = 30 * 24;
+const MAX_CANDIDATE_RESERVE_ITEMS = 100;
 // Suppress overlapping starts while keeping the five-minute discovery cadence.
 const MIN_CYCLE_INTERVAL_MS = 4 * 60 * 1000;
 // 64 first pages + 57 categories x 2 rotating depth pages = 178/180; keep two requests in reserve.
@@ -161,6 +165,20 @@ function isWithinFiloLookback(item, now = Date.now(), lookbackHours = CATEGORY_L
     Number.isFinite(evidence.upperHours) &&
     evidence.lowerHours >= 0 &&
     evidence.upperHours <= Number(lookbackHours));
+}
+
+function isWithinFiloTrendBackfillWindow(item, now = Date.now(), lookbackHours = CATEGORY_TREND_BACKFILL_HOURS) {
+  const evidence = reliableFeedAgeBounds(item, now);
+  if (!evidence || !Number.isFinite(evidence.lowerHours) ||
+      !Number.isFinite(evidence.upperHours) || evidence.lowerHours < 0 ||
+      evidence.upperHours > Number(lookbackHours)) return false;
+
+  const views = candidateMetricSnapshot(item, ['visit_count', 'view_count', 'views', 'visits']);
+  const plays = candidateMetricSnapshot(item, ['play_count', 'plays', 'playCount']);
+  return Boolean(
+    (views.available && views.value >= MIN_TREND_FALLBACK_VIEW_COUNT) ||
+    (plays.available && plays.value >= MIN_TREND_FALLBACK_VIEW_COUNT)
+  );
 }
 
 
@@ -1109,12 +1127,12 @@ function candidateMomentumScore(entry) {
   const evidence = entry && entry.accelerationEvidence;
   if (!evidence || evidence.accelerationAvailable !== true || evidence.passed !== true) return 0;
   if (evidence.metric === 'plays') {
-    return 0.35 * logScaleScore(entry.momentum.playsPerMinute, 20) +
-      0.65 * logScaleScore(Math.max(0, entry.momentum.playsAccelerationPerMinute), 5);
+    return 0.70 * logScaleScore(entry.momentum.playsPerMinute, 20) +
+      0.30 * logScaleScore(Math.max(0, entry.momentum.playsAccelerationPerMinute), 5);
   }
   if (evidence.metric === 'views') {
-    return 0.35 * logScaleScore(entry.momentum.viewsPerMinute, 20) +
-      0.65 * logScaleScore(Math.max(0, entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute), 5);
+    return 0.70 * logScaleScore(entry.momentum.viewsPerMinute, 20) +
+      0.30 * logScaleScore(Math.max(0, entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute), 5);
   }
   return 0;
 }
@@ -1186,7 +1204,7 @@ function candidateAccelerationEvidence(entry) {
     velocityPerMinute: null, accelerationPerMinute: null, accelerationAvailable: false
   };
 }
-const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = 72;
+const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = CATEGORY_TREND_BACKFILL_HOURS;
 const MAX_PERMISSION_HINT_FALLBACK_CANDIDATES = 12;
 const MIN_TREND_FALLBACK_VIEW_COUNT = 500;
 const MIN_TREND_FALLBACK_SCORE = 35;
@@ -1206,9 +1224,13 @@ function isPermissionHintFallbackCandidate(entry) {
   const measuredSampleCount = Math.trunc(num(acceleration.sampleCount, 0));
   const hasQualifiedAccelerationRate = acceleration.metric != null &&
     Number.isFinite(Number(measuredVelocity)) && measuredSampleCount >= MIN_ACCELERATION_SAMPLES;
-  const hasMeasuredPlayVelocity = Number.isFinite(Number(momentum.playsPerMinute)) &&
+  const hasMeasuredPlayVelocity = momentum.playsPerMinute !== null &&
+    momentum.playsPerMinute !== undefined && momentum.playsPerMinute !== '' &&
+    Number.isFinite(Number(momentum.playsPerMinute)) &&
     Math.trunc(num(momentum.playsSampleCount ?? momentum.sampleCount, 0)) >= 2;
-  const hasMeasuredViewVelocity = Number.isFinite(Number(momentum.viewsPerMinute)) &&
+  const hasMeasuredViewVelocity = momentum.viewsPerMinute !== null &&
+    momentum.viewsPerMinute !== undefined && momentum.viewsPerMinute !== '' &&
+    Number.isFinite(Number(momentum.viewsPerMinute)) &&
     Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= 2;
   if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity || hasMeasuredViewVelocity) return false;
 
@@ -1249,9 +1271,12 @@ function candidateRecencyMomentumEvidence(entry) {
     : age <= 24 ? 'fresh_24h'
       : age <= 72 ? '24_to_72h'
         : 'older_than_72h';
-  const minimumVelocityPerMinute = ageBand === 'older_than_72h' || ageBand === 'unknown_age'
+  const minimumVelocityPerMinute = ageBand === 'unknown_age'
     ? 0.12 : MIN_MEASURED_VELOCITY_PER_MINUTE;
-  const requiresPositiveAcceleration = ageBand !== 'fresh_24h';
+  // The selection hierarchy is based on measured play/view velocity.
+  // Acceleration improves ranking but must not veto an otherwise positive,
+  // independently measured rate merely because the content is older than 24h.
+  const requiresPositiveAcceleration = false;
   const acceleration = entry && entry.accelerationEvidence && typeof entry.accelerationEvidence === 'object'
     ? entry.accelerationEvidence : {};
   const velocityPerMinute = num(acceleration.velocityPerMinute, 0);
@@ -1261,7 +1286,6 @@ function candidateRecencyMomentumEvidence(entry) {
   if (acceleration.passed !== true) reason = acceleration.reason || 'base_velocity_gate_failed';
   else if (sampleCount < MIN_ACCELERATION_SAMPLES) reason = 'insufficient_independent_samples';
   else if (velocityPerMinute < minimumVelocityPerMinute) reason = 'age_adjusted_velocity_below_minimum';
-  else if (requiresPositiveAcceleration && accelerationPerMinute <= 0) reason = 'positive_acceleration_required_for_all_content';
   return {
     passed: reason === 'age_adaptive_velocity_passed',
     reason,
@@ -1476,7 +1500,8 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
   }).filter(entry => {
     // Automatic publication is restricted to reliably dated content whose conservative
     // age bound is fully inside the last seven days. Unknown and older dates are discovery-only.
-    return isWithinFiloLookback(entry.item, nowMs);
+    return isWithinFiloLookback(entry.item, nowMs) ||
+      isWithinFiloTrendBackfillWindow(entry.item, nowMs);
   });
 
   const topicDemand = summarizeTopicDemand(prepared);
