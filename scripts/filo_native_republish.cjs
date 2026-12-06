@@ -4530,7 +4530,13 @@ async function main() {
       permissionHintFallbackMaximumCandidates: MAX_PERMISSION_HINT_FALLBACK_CANDIDATES,
       permissionHintFallbackRequiresCurrentNumericCounter: true,
       positiveFeedPermissionHintRequired: false,
-      minimumVelocityPerMinuteByAge: { all_known_ages: MIN_MEASURED_VELOCITY_PER_MINUTE, unknown_age: 0.12 },
+      minimumVelocityPerMinuteByAge: {
+        fresh_24h: MIN_MEASURED_VELOCITY_PER_MINUTE,
+        '24_to_72h': MIN_MEASURED_VELOCITY_PER_MINUTE,
+        older_than_72h: MIN_STALE_MEASURED_VELOCITY_PER_MINUTE,
+        unknown_age: 0.12,
+        shares_all_ages: MIN_SHARES_VELOCITY_PER_MINUTE
+      },
       positiveAccelerationRequiredBeyond24Hours: false,
       accelerationIsRankingBonusOnly: true,
       candidatesEvaluated: ranked.length,
