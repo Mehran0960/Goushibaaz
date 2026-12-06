@@ -461,63 +461,6 @@ assert.equal(shareReserve[0].reserveStatus,'share_popularity_fallback');
 assert.equal(shareReserve[0].shareCount,80);
 
 
-const velocityWithoutAcceleration = candidateAccelerationEvidence({
-  playMetric:{available:true,value:120}, viewMetric:{available:true,value:800},
-  shareMetric:{available:true,value:90}, playCounterZeroStalled:false,
-  momentum:{
-    playsSampleCount:3,playsPerMinute:0.08,playsAccelerationAvailable:false,
-    viewsSampleCount:3,viewsPerMinute:12,viewsAccelerationAvailable:false,
-    sharesSampleCount:3,sharesPerMinute:5,sharesAccelerationAvailable:false
-  }
-});
-assert.equal(velocityWithoutAcceleration.metric,'plays');
-assert.equal(velocityWithoutAcceleration.passed,true,
-  'three independent play samples establish the primary velocity even without measurable acceleration');
-assert.equal(velocityWithoutAcceleration.accelerationAvailable,false);
-
-const viewVelocityWhenPlayRateMissing = candidateAccelerationEvidence({
-  playMetric:{available:true,value:100}, viewMetric:{available:true,value:900},
-  shareMetric:{available:true,value:90}, playCounterZeroStalled:false,
-  momentum:{
-    playsSampleCount:2,playsPerMinute:5,playsAccelerationAvailable:false,
-    viewsSampleCount:3,viewsPerMinute:0.2,viewsAccelerationAvailable:false,
-    sharesSampleCount:3,sharesPerMinute:10,sharesAccelerationAvailable:true,sharesAccelerationPerMinute:2
-  }
-});
-assert.equal(viewVelocityWhenPlayRateMissing.metric,'views');
-assert.equal(viewVelocityWhenPlayRateMissing.passed,true,
-  'view velocity is the next tier when play velocity cannot yet be measured');
-
-const shareCountOnly = {
-  item:{video_code:'ShareCount01',title:'ویدئوی فارسی با اشتراک‌گذاری بالا'},
-  shareMetric:{available:true,value:80}, playMetric:{available:true,value:400},
-  viewMetric:{available:true,value:900}, momentum:{playsSampleCount:1,viewsSampleCount:1},
-  accelerationEvidence:{metric:null,passed:false,velocityPerMinute:null,sampleCount:1},
-  ageHours:2,rankingScore:50
-};
-const shareCountQueue = buildCandidateDetailCheckQueue([shareCountOnly],[]);
-assert.deepEqual(shareCountQueue.sharePopularityFallback.map(x=>x.item.video_code),['ShareCount01']);
-assert.deepEqual(shareCountQueue.candidatesForDetailCheck.map(x=>x.item.video_code),['ShareCount01']);
-const belowShareFloor = {...shareCountOnly,item:{...shareCountOnly.item,video_code:'ShareCountLow'},shareMetric:{available:true,value:19}};
-assert.equal(buildCandidateDetailCheckQueue([belowShareFloor],[]).sharePopularityFallback.length,0);
-const measuredWeakPlayBeatsShares = {...shareCountOnly,item:{...shareCountOnly.item,video_code:'MeasuredPlay01'},
-  accelerationEvidence:{metric:'plays',passed:false,velocityPerMinute:0.01,sampleCount:3}};
-assert.equal(buildCandidateDetailCheckQueue([measuredWeakPlayBeatsShares],[]).sharePopularityFallback.length,0,
-  'a measured but weak higher-priority velocity cannot be bypassed by cumulative shares');
-const measuredWeakViewBeatsShares = {...shareCountOnly,item:{...shareCountOnly.item,video_code:'MeasuredView01'},
-  accelerationEvidence:{metric:'views',passed:false,velocityPerMinute:0.01,sampleCount:3}};
-assert.equal(buildCandidateDetailCheckQueue([measuredWeakViewBeatsShares],[]).sharePopularityFallback.length,0);
-
-const shareReserve = buildNativeCandidateReserve({candidateReserve:[]},[{
-  item:{video_code:'ShareReserve01',title:'نامزد فارسی با اشتراک زیاد'},
-  shareMetric:{available:true,value:80},playMetric:{available:false,value:null},
-  viewMetric:{available:false,value:null},momentum:{sharesSampleCount:1},
-  accelerationEvidence:{metric:null,sampleCount:1},recencyMomentumEvidence:{passed:false},
-  rankingScore:40,ageHours:3
-}],Date.parse('2026-12-06T16:30:00.000Z'));
-assert.equal(shareReserve[0].reserveStatus,'share_popularity_fallback');
-assert.equal(shareReserve[0].shareCount,80);
-
 const shareMetricState = {candidateMomentum:{}};
 const shareMetricStart = Date.parse('2026-11-06T04:00:00.000Z');
 const shareMetricBase = {
