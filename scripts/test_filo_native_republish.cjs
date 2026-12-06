@@ -169,6 +169,61 @@ assert.equal(isPermissionHintFallbackCandidate(lowTrendCandidate), false,
 assert.equal(isPermissionHintFallbackCandidate(tooOldCandidate), true,
   'a dated popular back-catalog item with a strong fresh trend signal can enter the 30-day fallback');
 
+const cumulativeShareCandidate = {
+  item:{video_code:'ShareCount01',title:'واکنش غیرمنتظره گربه به صدای زنگ در خانه',can_republish:true},
+  ageHours:12,
+  playMetric:{available:false,value:0},
+  viewMetric:{available:true,value:900},
+  shareMetric:{available:true,value:44},
+  momentum:{playsPerMinute:null,viewsPerMinute:null,sharesPerMinute:null,
+    playsSampleCount:1,viewsSampleCount:1,sharesSampleCount:1,sampleCount:1},
+  accelerationEvidence:{metric:null,velocityPerMinute:null,sampleCount:1}
+};
+const weakMeasuredViewWithShares = {
+  item:{video_code:'WeakViewShare01',title:'واکنش غیرمنتظره گربه به صدای زنگ در خانه',can_republish:true},
+  ageHours:12,
+  playMetric:{available:false,value:0},
+  viewMetric:{available:true,value:900},
+  shareMetric:{available:true,value:500},
+  momentum:{playsPerMinute:null,viewsPerMinute:0.02,sharesPerMinute:1,
+    playsSampleCount:1,viewsSampleCount:3,sharesSampleCount:3,sampleCount:3},
+  accelerationEvidence:{metric:'views',velocityPerMinute:0.02,sampleCount:3,passed:false}
+};
+const flatMeasuredPlayWithShares = {
+  item:{video_code:'FlatPlayShare01',title:'چالش طنز ورزشکار ایرانی با پرش غیرمنتظره',can_republish:true},
+  ageHours:12,
+  playMetric:{available:true,value:0},
+  viewMetric:{available:true,value:900},
+  shareMetric:{available:true,value:900},
+  momentum:{playsPerMinute:0,viewsPerMinute:5,sharesPerMinute:2,
+    playsSampleCount:3,viewsSampleCount:3,sharesSampleCount:3,sampleCount:3},
+  accelerationEvidence:{metric:'plays',velocityPerMinute:0,sampleCount:3,passed:false}
+};
+const belowShareFloor = {
+  ...cumulativeShareCandidate,
+  item:{...cumulativeShareCandidate.item,video_code:'ShareCount19'},
+  shareMetric:{available:true,value:19}
+};
+const shareCountQueue = buildCandidateDetailCheckQueue(
+  [cumulativeShareCandidate,weakMeasuredViewWithShares,flatMeasuredPlayWithShares,belowShareFloor],
+  []
+);
+assert.deepEqual(
+  shareCountQueue.candidatesForDetailCheck.map(entry=>entry.item.video_code),
+  ['ShareCount01'],
+  'cumulative shares enter only when no measured play or view velocity is available and the count reaches 20'
+);
+assert.equal(shareCountQueue.sharePopularityFallback.length,1);
+assert.equal(isPermissionHintFallbackCandidate(cumulativeShareCandidate),false,
+  'a cumulative-share candidate must not also be queued as the lower trend/popularity fallback');
+const shareReserve = buildNativeCandidateReserve({candidateReserve:[]},
+  [cumulativeShareCandidate,weakMeasuredViewWithShares,flatMeasuredPlayWithShares],Date.parse('2026-12-06T16:30:00.000Z'));
+assert.equal(shareReserve.find(entry=>entry.sourceCode==='ShareCount01').reserveStatus,'share_popularity_fallback');
+assert.equal(shareReserve.find(entry=>entry.sourceCode==='WeakViewShare01').reserveStatus,'measured_velocity_watch',
+  'weak but measured view velocity remains authoritative over a high cumulative share count');
+assert.equal(shareReserve.find(entry=>entry.sourceCode==='FlatPlayShare01').reserveStatus,'measured_velocity_watch',
+  'a measured flat play rate must not be bypassed by higher view/share counts');
+
 
 const rejectionAudit = buildFiloRejectionAuditRecord({
   sourceCode:'AbC1234',
