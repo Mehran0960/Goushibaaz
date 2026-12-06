@@ -83,27 +83,30 @@ function digest(value) {
 }
 
 function normalizedPlatform(value, source = '') {
-  const raw = String(value || source || 'unknown').toLowerCase();
-  if (raw.includes('telegram')) return 'telegram';
-  if (raw.includes('aparat')) return 'aparat';
-  if (raw.includes('youtube')) return 'youtube';
-  if (raw.includes('instagram')) return 'instagram';
-  if (raw.includes('tiktok')) return 'tiktok';
-  if (raw.includes('facebook')) return 'facebook';
-  if (raw.includes('reddit')) return 'reddit';
-  if (raw.includes('vimeo')) return 'vimeo';
-  if (raw.includes('dailymotion')) return 'dailymotion';
-  if (raw.includes('twitch')) return 'twitch';
-  if (raw.includes('snapchat')) return 'snapchat';
-  if (raw.includes('likee')) return 'likee';
-  if (raw.includes('kwai')) return 'kwai';
-  if (raw.includes('bilibili')) return 'bilibili';
-  if (raw.includes('x.com') || raw === 'x' || raw.includes('twitter')) return 'x';
-  if (raw.includes('filo') || raw.includes('native_filo')) return 'filo';
-  if (raw.includes('pexels')) return 'pexels';
-  if (raw.includes('wikimedia') || raw.includes('commons')) return 'wikimedia_commons';
-  if (raw.includes('archive.org') || raw.includes('internet_archive')) return 'internet_archive';
-  return raw.replace(/[^a-z0-9_-]+/g, '_').slice(0, 40) || 'unknown';
+  const candidates = [String(value || '').toLowerCase(), String(source || '').toLowerCase()].filter(Boolean);
+  for (const raw of candidates) {
+    if (raw.includes('telegram') || raw.includes('t.me/')) return 'telegram';
+    if (raw.includes('aparat')) return 'aparat';
+    if (raw.includes('youtube') || raw.includes('youtu.be/')) return 'youtube';
+    if (raw.includes('instagram')) return 'instagram';
+    if (raw.includes('tiktok')) return 'tiktok';
+    if (raw.includes('facebook')) return 'facebook';
+    if (raw.includes('reddit')) return 'reddit';
+    if (raw.includes('vimeo')) return 'vimeo';
+    if (raw.includes('dailymotion')) return 'dailymotion';
+    if (raw.includes('twitch')) return 'twitch';
+    if (raw.includes('snapchat')) return 'snapchat';
+    if (raw.includes('likee')) return 'likee';
+    if (raw.includes('kwai')) return 'kwai';
+    if (raw.includes('bilibili')) return 'bilibili';
+    if (raw.includes('x.com') || raw === 'x' || raw.includes('twitter')) return 'x';
+    if (raw.includes('filo') || raw.includes('native_filo') || raw.includes('ifilo.net')) return 'filo';
+    if (raw.includes('pexels')) return 'pexels';
+    if (raw.includes('wikimedia') || raw.includes('commons')) return 'wikimedia_commons';
+    if (raw.includes('archive.org') || raw.includes('internet_archive')) return 'internet_archive';
+  }
+  const fallback = candidates.find(value => value !== 'social') || candidates[0] || 'unknown';
+  return fallback.replace(/[^a-z0-9_-]+/g, '_').slice(0, 40) || 'unknown';
 }
 
 function freshness(observedAt, nowMs, maxAgeHours = MAX_OBSERVATION_AGE_HOURS) {
@@ -122,7 +125,7 @@ function candidateFrom(raw, options = {}) {
 
   const platform = normalizedPlatform(
     raw.source_platform || raw.sourcePlatform || raw.platform || options.platform,
-    raw.source || options.source
+    raw.source || options.source || raw.url || raw.source_url || raw.video_url
   );
   const observedAt = raw.metrics_observed_at || raw.last_seen_at || raw.discovered_at ||
     raw.lastMetricsFetchedAt || raw.lastObservedAt || raw.updated_at || options.fallbackObservedAt || null;
