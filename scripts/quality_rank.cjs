@@ -260,7 +260,7 @@ function candidateGrowthEvidence(candidate) {
   // per-video velocity is available, like/share engagement precedes popularity.
   if (playMeasured) {
     return {
-      tier: playRate > 0 ? 4 : -1,
+      tier: playRate > 0 ? 5 : -1,
       metric: 'plays',
       velocity: playRate,
       acceleration: playAcceleration ?? Number.NEGATIVE_INFINITY
@@ -268,7 +268,7 @@ function candidateGrowthEvidence(candidate) {
   }
   if (viewMeasured) {
     return {
-      tier: viewRate > 0 ? 3 : -1,
+      tier: viewRate > 0 ? 4 : -1,
       metric: 'views',
       velocity: viewRate,
       acceleration: viewAcceleration ?? Number.NEGATIVE_INFINITY
