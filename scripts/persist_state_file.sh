@@ -43,7 +43,7 @@ if git diff --cached --quiet; then
 fi
 
 git commit -m "$COMMIT_MESSAGE"
-for attempt in 1 2 3 4; do
+for attempt in 1 2 3 4 5 6 7 8; do
   git fetch origin main
   if ! git rebase origin/main; then
     git rebase --abort || true
@@ -57,5 +57,5 @@ for attempt in 1 2 3 4; do
   sleep "$attempt"
 done
 
-echo "Unable to persist state file after four attempts: $FILE_PATH" >&2
+echo "Unable to persist state file after eight attempts: $FILE_PATH" >&2
 exit 1
