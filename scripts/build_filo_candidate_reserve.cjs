@@ -18,6 +18,9 @@ const MAX_PUBLICATION_AGE_HOURS = 7 * 24;
 const MAX_TREND_FALLBACK_AGE_HOURS = 30 * 24;
 const MIN_TREND_FALLBACK_VIEWS = 500;
 const MIN_TREND_FALLBACK_SCORE = 35;
+const MIN_POPULAR_SHORTS_WATCHLIST_VIEWS = 5000;
+const MIN_HISTORY_SAMPLES = 3;
+const MIN_HISTORY_SPAN_MS = 10 * 60 * 1000;
 const MAX_RESERVE_CANDIDATES = 200;
 const PERSIAN_LETTER = /[\u0600-\u06FF]/u;
 
@@ -140,6 +143,26 @@ function hasPersianTitle(title) {
   return letters.length >= 5 && letters.length >= latinLetters.length * 0.35;
 }
 
+function canonicalizeCandidateTitle(value) {
+  return String(value || '')
+    .normalize('NFKC')
+    .toLocaleLowerCase('fa-IR')
+    .replace(/[يى]/g, 'ی')
+    .replace(/ك/g, 'ک')
+    .replace(/https?:\/\/\S+|www\.\S+|@[\p{L}\p{N}_.-]+|#[\p{L}\p{N}_]+/giu, ' ')
+    .replace(/[\u064B-\u065F\u0670\u200c\u200e\u200f\u0640]/gu, '')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .replace(/\s+/gu, ' ')
+    .trim();
+}
+
+function isSpecificDuplicateTitleKey(value) {
+  const key = canonicalizeCandidateTitle(value);
+  return key.length >= 28 && new Set(key.split(' ').filter(token => token.length > 1)).size >= 4
+    ? key
+    : '';
+}
+
 function inferPlatform(item, fallbackPlatform) {
   const candidates = [
     String(firstDefined(item, ['platform', 'source_platform', 'sourcePlatform', 'network']) || '').toLowerCase(),
@@ -170,19 +193,20 @@ function inferPlatform(item, fallbackPlatform) {
 }
 
 function observedHistoryRate(history, nowMs) {
-  const samples = (Array.isArray(history) ? history : [])
-    .map(sample => ({
-      at: parseTimestamp(firstDefined(sample, ['at', 'timestamp', 'observed_at', 'observedAt']), nowMs),
-      views: numberOrNull(firstDefined(sample, ['views', 'view_count', 'value', 'count']))
-    }))
-    .filter(sample => sample.at !== null && sample.views !== null && sample.at <= nowMs)
-    .sort((a, b) => a.at - b.at);
-  if (samples.length < 2) return null;
+  const byTimestamp = new Map();
+  for (const sample of Array.isArray(history) ? history : []) {
+    const at = parseTimestamp(firstDefined(sample, ['at', 'timestamp', 'observed_at', 'observedAt']), nowMs);
+    const views = numberOrNull(firstDefined(sample, ['views', 'view_count', 'value', 'count']));
+    if (at === null || views === null || at > nowMs) continue;
+    byTimestamp.set(at, { at, views });
+  }
+  const samples = [...byTimestamp.values()].sort((a, b) => a.at - b.at);
+  if (samples.length < MIN_HISTORY_SAMPLES) return null;
   const first = samples[0];
   const last = samples[samples.length - 1];
-  const elapsedHours = (last.at - first.at) / 3600000;
-  if (!(elapsedHours > 0) || last.views < first.views) return null;
-  return (last.views - first.views) / elapsedHours;
+  const elapsedMs = last.at - first.at;
+  if (elapsedMs < MIN_HISTORY_SPAN_MS || last.views < first.views) return null;
+  return (last.views - first.views) / (elapsedMs / 3600000);
 }
 
 function scaleTrendScore(item) {
@@ -286,6 +310,12 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   ]));
   const trendScore = scaleTrendScore(item);
   const staleSignal = item.stale_signal === true || item.staleSignal === true;
+  const isShortsDiscoveryLead = /(?:youtube[_ -]?shorts|mediafarsi[_ -]?shorts)/i.test([
+    fallbackPlatform,
+    firstDefined(item, ['source_platform', 'sourcePlatform']),
+    firstDefined(item, ['discovery_origin', 'discoveryOrigin']),
+    firstDefined(item, ['source', 'source_type', 'sourceType'])
+  ].filter(Boolean).join(' '));
   const playGrowthVerified = verifiedMetric(playVelocity, playVelocityKind);
   const viewGrowthVerified = verifiedMetric(viewVelocity, effectiveViewVelocityKind);
   const hasFreshAge = ageHours !== null && ageHours >= 0 && ageHours <= MAX_PUBLICATION_AGE_HOURS;
@@ -307,6 +337,13 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
       trendScore >= MIN_TREND_FALLBACK_SCORE && !staleSignal) {
     rankTier = 3;
     candidateTier = 'trend_plus_popularity';
+  } else if (isShortsDiscoveryLead && hasFreshAge && views !== null &&
+      views >= MIN_POPULAR_SHORTS_WATCHLIST_VIEWS && !staleSignal) {
+    // High-view Persian Shorts enter a lower-priority watchlist when the source
+    // does not expose independent velocity or a separately measured trend score.
+    // This is discovery evidence only; it never changes the rights/publication gate.
+    rankTier = 4;
+    candidateTier = 'popular_shorts_watchlist';
   }
 
   const signalEligible = rankTier <= 4 || playGrowthVerified || viewGrowthVerified ||
@@ -382,6 +419,23 @@ function candidateSort(a, b) {
   if (b.trendScore !== a.trendScore) return b.trendScore - a.trendScore;
   if ((b.views ?? -1) !== (a.views ?? -1)) return (b.views ?? -1) - (a.views ?? -1);
   return String(a.title).localeCompare(String(b.title), 'fa');
+}
+
+function mergeCandidateRecords(prior, candidate) {
+  const preferred = candidateSort(candidate, prior) < 0 ? candidate : prior;
+  return {
+    ...preferred,
+    sources: [...new Set([...(prior.sources || [prior.sourceGroup || prior.platform]),
+      ...(candidate.sources || [candidate.sourceGroup || candidate.platform])])],
+    trendScore: Math.max(prior.trendScore || 0, candidate.trendScore || 0),
+    views: Math.max(prior.views || 0, candidate.views || 0) || null,
+    plays: Math.max(prior.plays || 0, candidate.plays || 0) || null,
+    playsPerHour: Math.max(prior.playsPerHour || 0, candidate.playsPerHour || 0) || null,
+    viewsPerHour: Math.max(prior.viewsPerHour || 0, candidate.viewsPerHour || 0) || null,
+    rankTier: Math.min(prior.rankTier, candidate.rankTier),
+    candidateTier: prior.rankTier <= candidate.rankTier ? prior.candidateTier : candidate.candidateTier,
+    observedAt: prior.observedAt > candidate.observedAt ? prior.observedAt : candidate.observedAt
+  };
 }
 
 function snapshotHour(value, nowMs) {
@@ -471,22 +525,25 @@ function buildCandidateReserve({
       byUrl.set(candidate.url, candidate);
       continue;
     }
-    const merged = {
-      ...prior,
-      sources: [...new Set([...(prior.sources || [prior.sourceGroup || prior.platform]), ...(candidate.sources || [candidate.sourceGroup || candidate.platform])])],
-      trendScore: Math.max(prior.trendScore, candidate.trendScore),
-      views: Math.max(prior.views || 0, candidate.views || 0) || null,
-      plays: Math.max(prior.plays || 0, candidate.plays || 0) || null,
-      playsPerHour: Math.max(prior.playsPerHour || 0, candidate.playsPerHour || 0) || null,
-      viewsPerHour: Math.max(prior.viewsPerHour || 0, candidate.viewsPerHour || 0) || null,
-      rankTier: Math.min(prior.rankTier, candidate.rankTier),
-      candidateTier: prior.rankTier <= candidate.rankTier ? prior.candidateTier : candidate.candidateTier,
-      observedAt: prior.observedAt > candidate.observedAt ? prior.observedAt : candidate.observedAt
-    };
-    byUrl.set(candidate.url, merged);
+    byUrl.set(candidate.url, mergeCandidateRecords(prior, candidate));
   }
 
-  const candidates = [...byUrl.values()].sort(candidateSort).slice(0, Math.max(1, Math.min(500, Number(maxCandidates) || MAX_RESERVE_CANDIDATES)));
+  const byTitle = new Map();
+  let duplicateTitlesCollapsed = 0;
+  for (const candidate of byUrl.values()) {
+    const titleKey = isSpecificDuplicateTitleKey(candidate.title);
+    if (!titleKey) {
+      byTitle.set(candidate.id, candidate);
+      continue;
+    }
+    const prior = byTitle.get(titleKey);
+    if (!prior) byTitle.set(titleKey, candidate);
+    else {
+      duplicateTitlesCollapsed += 1;
+      byTitle.set(titleKey, mergeCandidateRecords(prior, candidate));
+    }
+  }
+  const candidates = [...byTitle.values()].sort(candidateSort).slice(0, Math.max(1, Math.min(500, Number(maxCandidates) || MAX_RESERVE_CANDIDATES)));
   const byPlatform = {};
   const byTier = {};
   let rightsPending = 0;
@@ -516,6 +573,7 @@ function buildCandidateReserve({
       scannedRecords: rawRecords.length,
       normalizedPersianCandidates: persianSeen,
       uniqueReserveCandidates: candidates.length,
+      duplicateTitlesCollapsed,
       rightsPending,
       publicationReady,
       byPlatform,
@@ -562,6 +620,8 @@ module.exports = {
   parseRelativeAgeHours,
   canonicalizeUrl,
   hasPersianTitle,
+  canonicalizeCandidateTitle,
+  isSpecificDuplicateTitleKey,
   observedHistoryRate,
   buildCandidateReserve,
   inferPlatform,
