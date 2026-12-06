@@ -1228,6 +1228,7 @@ function candidateAccelerationEvidence(entry) {
   const momentum = entry && entry.momentum && typeof entry.momentum === 'object' ? entry.momentum : {};
   const playCounterAvailable = Boolean(entry && entry.playMetric && entry.playMetric.available);
   const viewCounterAvailable = Boolean(entry && entry.viewMetric && entry.viewMetric.available);
+  const viewCounterKnownUnavailable = Boolean(entry && entry.viewMetric && entry.viewMetric.available === false);
   const shareCounterAvailable = Boolean(entry && entry.shareMetric && entry.shareMetric.available);
   const playCounterZeroStalled = Boolean(entry && entry.playCounterZeroStalled === true);
   const playSampleCount = Math.trunc(num(momentum.playsSampleCount ?? momentum.sampleCount, 0));
@@ -1243,12 +1244,12 @@ function candidateAccelerationEvidence(entry) {
   const usablePlayAcceleration = playCounterAvailable && !playCounterZeroStalled &&
     playSampleCount >= MIN_ACCELERATION_SAMPLES && momentum.playsAccelerationAvailable === true &&
     Number.isFinite(playVelocity) && Number.isFinite(playAcceleration);
-  const usableViewAcceleration = viewCounterAvailable &&
+  const usableViewAcceleration = !viewCounterKnownUnavailable &&
     viewSampleCount >= MIN_ACCELERATION_SAMPLES &&
     momentum.viewsAccelerationAvailable === true &&
     Number.isFinite(viewVelocity) && Number.isFinite(viewAcceleration);
   // Shares are a third-tier signal only when neither playback nor view counters can be used.
-  const usableShareAcceleration = shareCounterAvailable && !viewCounterAvailable &&
+  const usableShareAcceleration = shareCounterAvailable && viewCounterKnownUnavailable &&
     shareSampleCount >= MIN_ACCELERATION_SAMPLES &&
     momentum.sharesAccelerationAvailable === true &&
     Number.isFinite(shareVelocity) && Number.isFinite(shareAcceleration);
@@ -1297,7 +1298,7 @@ function candidateAccelerationEvidence(entry) {
     };
   }
 
-  const waitingForShares = !viewCounterAvailable && shareCounterAvailable;
+  const waitingForShares = viewCounterKnownUnavailable && shareCounterAvailable;
   const reason = playCounterAvailable && !playCounterZeroStalled
     ? playSampleCount < MIN_ACCELERATION_SAMPLES ? 'insufficient_play_samples'
       : 'play_acceleration_unavailable_and_view_acceleration_unavailable'
@@ -1350,7 +1351,7 @@ function isPermissionHintFallbackCandidate(entry) {
   const hasHighShareFallback = Boolean(entry.shareMetric && entry.shareMetric.available === true &&
     Number(entry.shareMetric.value) >= MIN_SHARE_FALLBACK_COUNT &&
     (!entry.playMetric || entry.playMetric.available !== true || entry.playCounterZeroStalled === true) &&
-    (!entry.viewMetric || entry.viewMetric.available !== true));
+    Boolean(entry.viewMetric && entry.viewMetric.available === false));
   if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity || hasMeasuredViewVelocity ||
       hasMeasuredShareVelocity || hasHighShareFallback) return false;
 
@@ -1371,8 +1372,8 @@ function buildCandidateDetailCheckQueue(ranked = [], accelerationQualified = [])
       if (!entry || !entry.item || !entry.shareMetric || entry.shareMetric.available !== true) return false;
       const usablePlayCounter = Boolean(entry.playMetric && entry.playMetric.available &&
         entry.playCounterZeroStalled !== true);
-      const usableViewCounter = Boolean(entry.viewMetric && entry.viewMetric.available);
-      return !usablePlayCounter && !usableViewCounter &&
+      const viewCounterKnownUnavailable = Boolean(entry.viewMetric && entry.viewMetric.available === false);
+      return !usablePlayCounter && viewCounterKnownUnavailable &&
         Number.isFinite(Number(entry.shareMetric.value)) &&
         Number(entry.shareMetric.value) >= MIN_SHARE_FALLBACK_COUNT;
     })
@@ -1429,7 +1430,7 @@ function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
     const shareFallbackEligible = Boolean(entry.shareMetric && entry.shareMetric.available &&
       Number(entry.shareMetric.value) >= MIN_SHARE_FALLBACK_COUNT &&
       (!entry.playMetric || entry.playMetric.available !== true || entry.playCounterZeroStalled === true) &&
-      (!entry.viewMetric || entry.viewMetric.available !== true));
+      Boolean(entry.viewMetric && entry.viewMetric.available === false));
     const reserveStatus = velocityQualified
       ? 'measured_velocity_qualified'
       : shareFallbackEligible
