@@ -1483,11 +1483,18 @@ function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
     const fallbackEligible = isPermissionHintFallbackCandidate(entry);
     const velocityQualified = Boolean(entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed);
     const acceleration = entry.accelerationEvidence || {};
-    const higherTierVelocityMeasured = ['plays', 'views'].includes(acceleration.metric) &&
+    const momentum = entry.momentum || {};
+    const higherTierVelocityMeasured = (['plays', 'views'].includes(acceleration.metric) &&
       acceleration.velocityPerMinute !== null && acceleration.velocityPerMinute !== undefined &&
       acceleration.velocityPerMinute !== '' &&
       Math.trunc(num(acceleration.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES &&
-      Number.isFinite(Number(acceleration.velocityPerMinute));
+      Number.isFinite(Number(acceleration.velocityPerMinute))) ||
+      (momentum.playsPerMinute !== null && momentum.playsPerMinute !== undefined &&
+        momentum.playsPerMinute !== '' && Number.isFinite(Number(momentum.playsPerMinute)) &&
+        Math.trunc(num(momentum.playsSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES) ||
+      (momentum.viewsPerMinute !== null && momentum.viewsPerMinute !== undefined &&
+        momentum.viewsPerMinute !== '' && Number.isFinite(Number(momentum.viewsPerMinute)) &&
+        Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES);
     const shareFallbackEligible = Boolean(entry.shareMetric && entry.shareMetric.available === true &&
       Number(entry.shareMetric.value) >= MIN_SHARE_FALLBACK_COUNT && !higherTierVelocityMeasured);
     const reserveStatus = velocityQualified
@@ -4551,7 +4558,7 @@ async function main() {
     );
     // Keep permission-hint fallbacks behind measured candidates. Candidate-specific
     // denials must not end the cycle while other sources may still be authorized.
-    const { permissionHintFallback, candidatesForDetailCheck } =
+    const { permissionHintFallback, sharePopularityFallback, candidatesForDetailCheck } =
       buildCandidateDetailCheckQueue(ranked, accelerationQualified);
     const nativeCandidateReserve = buildNativeCandidateReserve(state, ranked, cycleAt);
     const nativeReserveStatusCounts = nativeCandidateReserve.reduce((counts, item) => {
@@ -4571,6 +4578,7 @@ async function main() {
         velocityPerMinute: item.velocityPerMinute,
         plays: item.playCount,
         views: item.viewCount,
+        shares: item.shareCount,
         trendScore: item.externalTopicTrendScore,
         observedThisCycle: item.observedThisCycle
       }))
@@ -4585,7 +4593,7 @@ async function main() {
       permissionHintFallbackMaximumCandidates: MAX_PERMISSION_HINT_FALLBACK_CANDIDATES,
       sharePopularityFallbackMaximumCandidates: MAX_SHARE_FALLBACK_CANDIDATES,
       minimumSharePopularityFallbackCount: MIN_SHARE_FALLBACK_COUNT,
-      sharePopularityFallbackCandidates: detailQueue.sharePopularityFallback.length,
+      sharePopularityFallbackCandidates: sharePopularityFallback.length,
       sharePopularityFallbackRequiresUnmeasurablePlayAndViewVelocity: true,
       permissionHintFallbackRequiresCurrentNumericCounter: true,
       positiveFeedPermissionHintRequired: false,
@@ -4631,6 +4639,7 @@ async function main() {
       ).length,
       accelerationQualifiedCandidates: accelerationQualified.length,
       permissionHintFallbackCandidates: permissionHintFallback.length,
+      sharePopularityFallbackCandidates: sharePopularityFallback.length,
       cumulativeOnlyFallbackExcluded: ranked.filter(entry =>
         ['cumulative_play_fallback', 'cumulative_view_fallback', 'freshness_fallback'].includes(
           entry.selectionMode
@@ -4640,12 +4649,26 @@ async function main() {
     };
     report.discovery.accelerationQualifiedCandidates = accelerationQualified.length;
     report.discovery.permissionHintFallbackCandidates = permissionHintFallback.length;
-    report.discovery.selectionFallbackUsed = !accelerationQualified.length && permissionHintFallback.length > 0;
+    report.discovery.selectionFallbackUsed = !accelerationQualified.length &&
+      (sharePopularityFallback.length > 0 || permissionHintFallback.length > 0);
     report.discovery.selectionMode = accelerationQualified.length
       ? 'measured_velocity'
-      : permissionHintFallback.length
-        ? 'explicit_republish_permission_hint_after_metric_stall'
-        : 'no_publish_candidate';
+      : sharePopularityFallback.length
+        ? 'cumulative_share_count_fallback'
+        : permissionHintFallback.length
+          ? 'explicit_republish_permission_hint_after_metric_stall'
+          : 'no_publish_candidate';
+    report.discovery.topSharePopularityFallback = sharePopularityFallback.slice(0, 10).map(entry => ({
+      code: String(entry.item.video_code || entry.item.videoCode || entry.item.code),
+      title: String(entry.item.title || '').slice(0, 160),
+      cumulativeShares: entry.shareMetric && entry.shareMetric.available ? entry.shareMetric.value : null,
+      playVelocityAvailable: entry.momentum && entry.momentum.playsPerMinute != null &&
+        Math.trunc(num(entry.momentum.playsSampleCount ?? entry.momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES,
+      viewVelocityAvailable: entry.momentum && entry.momentum.viewsPerMinute != null &&
+        Math.trunc(num(entry.momentum.viewsSampleCount ?? entry.momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES,
+      ageHours: entry.ageHours,
+      feedTag: entry.item.feed_tag_label || entry.item.feed_tag || null
+    }));
     report.discovery.topPermissionHintFallback = permissionHintFallback.slice(0, 10).map(entry => ({
       code: String(entry.item.video_code),
       title: String(entry.item.title || '').slice(0, 160),
