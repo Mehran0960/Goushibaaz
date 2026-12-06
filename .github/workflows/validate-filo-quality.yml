@@ -1,0 +1,45 @@
+name: Validate Filo discovery ranking and candidate reserve
+
+on:
+  pull_request:
+    paths:
+      - "scripts/build_filo_candidate_reserve.cjs"
+      - "scripts/test_filo_candidate_reserve.cjs"
+      - "scripts/platform_scout.cjs"
+      - "scripts/platform_scout_ranking.cjs"
+      - "scripts/test_platform_scout_ranking.cjs"
+      - ".github/workflows/validate-filo-quality.yml"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_filo_candidate_reserve.cjs"
+      - "scripts/test_filo_candidate_reserve.cjs"
+      - "scripts/platform_scout.cjs"
+      - "scripts/platform_scout_ranking.cjs"
+      - "scripts/test_platform_scout_ranking.cjs"
+      - ".github/workflows/validate-filo-quality.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Validate source syntax
+        run: |
+          node --check scripts/build_filo_candidate_reserve.cjs
+          node --check scripts/platform_scout.cjs
+          node --check scripts/platform_scout_ranking.cjs
+          node --check scripts/test_filo_candidate_reserve.cjs
+          node --check scripts/test_platform_scout_ranking.cjs
+      - name: Test reserve freshness, ranking and de-duplication
+        run: node scripts/test_filo_candidate_reserve.cjs
+      - name: Test velocity-first platform scout ranking
+        run: node scripts/test_platform_scout_ranking.cjs
