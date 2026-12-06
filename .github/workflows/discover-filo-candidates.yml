@@ -42,6 +42,10 @@ jobs:
           node --check scripts/platform_scout.cjs
           node --check scripts/license_check.cjs
           npx playwright install --with-deps chromium
+      - name: Validate growth-first candidate ranking
+        run: |
+          python -m py_compile scripts/filo_candidate_ranking.py scripts/test_filo_candidate_ranking.py
+          python scripts/test_filo_candidate_ranking.py
       - name: Render and collect public Persian Shorts metadata
         run: |
           mkdir -p out state
@@ -340,6 +344,9 @@ jobs:
           import json, re, html
           from datetime import datetime, timezone
           from pathlib import Path
+          import sys
+          sys.path.insert(0, "scripts")
+          from filo_candidate_ranking import candidate_sort_key
 
           NOW = datetime.now(timezone.utc)
           raw = json.loads(Path("out/rendered_candidates.json").read_text(encoding="utf-8"))
@@ -419,15 +426,46 @@ jobs:
               rate = None
               delta = None
               elapsed = None
+              acceleration = None
+              previous_rate = None
+              previous_elapsed = None
               if isinstance(prev_views, int) and isinstance(views, int) and prev_at:
                   try:
                       elapsed = max(0, (NOW - datetime.fromisoformat(prev_at.replace("Z","+00:00"))).total_seconds()/3600)
-                      # A real-growth comparison needs a full scan interval; ignore rapid manual/push-triggered reruns.
-                      if elapsed >= 1.5 and views >= prev_views:
+                      # Count only independent observations; a flat measured counter is not
+                      # replaced with a cumulative-view proxy.
+                      if elapsed >= 1.5:
                           delta = views - prev_views
-                          rate = round(delta/elapsed, 1)
+                          rate = round(max(0, delta)/elapsed, 1)
                   except Exception:
                       elapsed = None
+              prior_history = old.get("history", [])
+              if not isinstance(prior_history, list):
+                  prior_history = []
+              independent_history = []
+              for sample in reversed(prior_history):
+                  if not isinstance(sample, dict):
+                      continue
+                  try:
+                      sample_at = datetime.fromisoformat(str(sample.get("at", "")).replace("Z","+00:00"))
+                      sample_views = int(sample.get("views"))
+                  except Exception:
+                      continue
+                  if independent_history:
+                      gap = (independent_history[-1][0] - sample_at).total_seconds()/3600
+                      if gap < 1.5:
+                          continue
+                  independent_history.append((sample_at, sample_views))
+                  if len(independent_history) == 2:
+                      break
+              if len(independent_history) == 2:
+                  newer, older = independent_history
+                  previous_elapsed = (newer[0] - older[0]).total_seconds()/3600
+                  previous_delta = newer[1] - older[1]
+                  if previous_elapsed >= 1.5 and previous_delta >= 0:
+                      previous_rate = previous_delta / previous_elapsed
+              if rate is not None and previous_rate is not None and elapsed is not None:
+                  acceleration = round((rate - previous_rate) / max((elapsed + previous_elapsed) / 2, 1.5), 3)
               v = dict(item)
               format_fit, format_reason = classify_format(title, item.get("language_priority", "unknown"))
               source_language = item.get("source_language_priority", item.get("language_priority", "unknown"))
@@ -439,7 +477,16 @@ jobs:
                   "age_hours":round(age,2) if age is not None else None,
                   "views_per_hour_proxy":round(views/age,1) if views is not None and age and age > 0 else None,
                   "observed_view_delta":delta,
-                  "observed_views_per_hour":rate,
+                  "observed_views_per_hour":(
+                      rate if rate is not None else
+                      old.get("last_views_per_hour") if old.get("last_velocity_measured_at") and
+                      (NOW - datetime.fromisoformat(str(old.get("last_velocity_measured_at")).replace("Z","+00:00"))).total_seconds()/3600 <= 6 else None
+                  ),
+                  "observed_views_acceleration_per_hour2":(
+                      acceleration if acceleration is not None else
+                      old.get("last_views_acceleration_per_hour2") if old.get("last_velocity_measured_at") and
+                      (NOW - datetime.fromisoformat(str(old.get("last_velocity_measured_at")).replace("Z","+00:00"))).total_seconds()/3600 <= 6 else None
+                  ),
                   "license_status":"not verified; do not reupload",
                   "format_fit":format_fit,
                   "format_reason":format_reason,
@@ -453,46 +500,28 @@ jobs:
                   "language_priority":"persian" if (source_language == "persian" or format_fit == "persian_priority") else ("mixed / language check required" if source_language == "mixed" else ("language-neutral candidate" if format_fit == "language_neutral_candidate" else "unknown"))
               })
               candidates.append(v)
-              history = old.get("history", [])
+              history = list(prior_history)
+              baseline_is_new = not prev_at or (elapsed is not None and elapsed >= 1.5)
+              last_rate = rate if rate is not None else old.get("last_views_per_hour")
+              last_acceleration = acceleration if acceleration is not None else old.get("last_views_acceleration_per_hour2")
+              last_velocity_at = NOW.isoformat() if rate is not None else old.get("last_velocity_measured_at")
               if isinstance(views, int):
-                  history.append({"at":NOW.isoformat(),"views":views})
-                  history = history[-8:]
-                  baseline_is_new = not prev_at or (elapsed is not None and elapsed >= 1.5)
+                  # Do not let push-triggered reruns create fake independent samples.
+                  if baseline_is_new:
+                      history.append({"at":NOW.isoformat(),"views":views})
+                      history = history[-8:]
                   tracked[vid] = {
                       "first_seen_at":old.get("first_seen_at",NOW.isoformat()),
                       "last_seen_at":NOW.isoformat() if baseline_is_new else prev_at,
                       "last_views":views if baseline_is_new else prev_views,
+                      "last_views_per_hour":last_rate,
+                      "last_views_acceleration_per_hour2":last_acceleration,
+                      "last_velocity_measured_at":last_velocity_at,
                       "history":history,
                       "title":title,
                       "source_url":v.get("youtube_url")
                   }
-          keywords = re.compile(r"دوربین مخفی|پرنک|prank|لحظه|اتفاق|بامزه|حیوان|گربه|سگ|ترس|پریدن|غافلگیر|چالش|خنده|funny|fail|caught|unexpected|animal|cat|dog|rooster|trust my eyes|nightmare", re.I)
-          def score(x):
-              observed = x.get("observed_views_per_hour")
-              proxy = x.get("views_per_hour_proxy")
-              age = x.get("age_hours")
-              freshness = 2 if age is not None and age <= 48 else 1 if age is not None and age <= 168 else 0
-              persian = 3 if x.get("language_priority") == "persian" else 2 if x.get("language_priority") == "mixed / language check required" else 1 if x.get("format_fit") == "language_neutral_candidate" else 0
-              vertical = 2 if x.get("vertical_fit") == "shorts_vertical_candidate" else 1
-              local = x.get("content_locality_score") or 0
-              topic = 1 if keywords.search(x.get("title","")) else 0
-              # Editorial fit leads; observed velocity breaks ties among Persian/local and portrait candidates.
-              observed_signal = 1 if observed is not None and observed >= 300 else 0
-              measured_velocity = observed if observed_signal else -1
-              format_priority = {"persian_priority":2,"language_neutral_candidate":1,"language_check_required":0,"language_unknown_review":0}.get(x.get("format_fit"), 0)
-              return (
-                  local,
-                  persian,
-                  vertical,
-                  format_priority,
-                  observed_signal,
-                  measured_velocity,
-                  freshness,
-                  topic,
-                  proxy if proxy is not None else -1,
-                  x.get("views") or -1
-              )
-          candidates.sort(key=score, reverse=True)
+          candidates.sort(key=candidate_sort_key, reverse=True)
           if len(tracked) > 1500:
               tracked = dict(sorted(tracked.items(), key=lambda kv:kv[1].get("last_seen_at",""), reverse=True)[:1500])
           state_path.write_text(json.dumps({"updated_at":NOW.isoformat(),"videos":tracked},ensure_ascii=False,indent=2), encoding="utf-8")
@@ -500,8 +529,8 @@ jobs:
               "generated_at":NOW.isoformat(),
               "source_errors":raw.get("source_errors",[]),
               "candidate_count":len(candidates),
-              "content_policy":{"language":"Persian (fa)","market":"Iran (only when metadata gives a signal; creator location is not assumed)","target_aspect_ratio":"9:16","ranking_order":["Iran/Persian signal","Shorts/portrait evidence","measured growth","freshness"],"rights_gate":"metadata-only leads are not publishable unless reuse rights are independently verified"},
-              "note":"Trend scout reports public metadata only. Persian/Iran-related signals and Shorts/portrait evidence rank ahead of raw velocity. A Shorts listing is not exact ratio verification; every published output is transcoded to 9:16. Public visibility or a Creative Commons search filter alone does not grant republication rights.",
+              "content_policy":{"language":"Persian (fa)","market":"Iran (only when metadata gives a signal; creator location is not assumed)","target_aspect_ratio":"9:16","ranking_order":["measured candidate view velocity","measured view acceleration as a tie-breaker","views-per-hour proxy only when direct velocity is unavailable","freshness and vertical evidence","Persian/local audience fit and source-specific editorial quality"],"rights_gate":"metadata-only leads are not publishable unless reuse rights are independently verified"},
+              "note":"Trend scout ranks independently measured candidate view growth first; measured acceleration breaks ties. If direct velocity is unavailable, views-per-age is a lower-confidence discovery fallback. Freshness, portrait evidence, Persian/local fit and source-backed content quality follow. A Shorts listing is not exact ratio verification. Public visibility or a Creative Commons search filter alone does not grant republication rights.",
               "candidates":candidates[:100]
           }
           Path("out/candidates.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
@@ -511,7 +540,7 @@ jobs:
               "# Persian/Iran-first vertical video trend leads", "",
               f"Generated: {NOW.isoformat()}", "",
               "**No media was downloaded or uploaded.** Rights are unverified for all trend leads.",
-              "Priority: Persian/iran-related signals first, Shorts/portrait candidates second, observed growth third. Final output target for publishers is 1080×1920 (9:16).",
+              "Priority: measured per-video play/view growth first; when unavailable, a bounded views-per-age proxy; then freshness, portrait fit, Persian/local relevance and editorial quality. Final output target for publishers is 1080×1920 (9:16).",
               "A source marked Shorts is not proof of exact dimensions, and no trend lead may be republished without verified reuse rights.", "",
               "| Rank | Title | Views | Age (h) | Observed growth/h | Proxy/h | Source |",
               "|---:|---|---:|---:|---:|---:|---|"
@@ -530,7 +559,7 @@ jobs:
           print("SOURCES_WITH_ERRORS",len(raw.get("source_errors",[])))
           print("TOP_LEADS")
           for x in candidates[:20]:
-              print(json.dumps({k:x.get(k) for k in ["title","youtube_url","source_channel","views","age_hours","views_per_hour_proxy","observed_views_per_hour","language_priority","format_fit","format_reason","license_status"]},ensure_ascii=False))
+              print(json.dumps({k:x.get(k) for k in ["title","youtube_url","source_channel","views","age_hours","views_per_hour_proxy","observed_views_per_hour","observed_views_acceleration_per_hour2","language_priority","format_fit","format_reason","license_status"]},ensure_ascii=False))
           PY
       - name: Scout public Telegram and Aparat feeds
         run: node scripts/platform_scout.cjs
@@ -555,7 +584,7 @@ jobs:
             git commit -m "Update Persian-first Shorts trend snapshots"
           fi
           # This workflow shares a concurrency group with trend-intelligence because both update platform-trends.json.
-          for attempt in 1 2 3 4; do
+          for attempt in 1 2 3 4 5 6 7 8; do
             git fetch origin main
             if ! git rebase origin/main; then
               git rebase --abort || true
@@ -567,7 +596,7 @@ jobs:
             fi
             sleep "$attempt"
           done
-          echo "Unable to persist trend snapshots after four attempts." >&2
+          echo "Unable to persist trend snapshots after eight attempts." >&2
           exit 1
       - name: Save candidate report artifact
         uses: actions/upload-artifact@v7
