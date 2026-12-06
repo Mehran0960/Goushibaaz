@@ -50,9 +50,9 @@ def main():
         "measured-fast", "popular-proxy", "no-signal", "flat"
     ], "measured growth must lead; proxy is used only when measured velocity is absent; flat is lowest"
     assert growth_evidence(measured)[0] == 3
-    assert growth_evidence(local_proxy)[0] == 2
-    assert growth_evidence(no_signal)[0] == 1
-    assert growth_evidence(flat)[0] == 0
+    assert growth_evidence(local_proxy)[0] == 1
+    assert growth_evidence(no_signal)[0] == 0
+    assert growth_evidence(flat)[0] == -1
 
     same_rate_low = {**measured, "id": "same-low", "observed_views_per_hour": 100, "observed_views_acceleration_per_hour2": 1}
     same_rate_high = {**measured, "id": "same-high", "observed_views_per_hour": 100, "observed_views_acceleration_per_hour2": 8}
@@ -60,6 +60,39 @@ def main():
 
     fallback = sorted([no_signal, local_proxy], key=candidate_sort_key, reverse=True)
     assert fallback[0]["id"] == "popular-proxy", "popularity proxy is useful when direct velocity is unavailable"
+    # If sources expose multiple counters, the measured hierarchy is strict:
+    # actual plays, then views, then shares/forwards, then an explicitly labelled proxy.
+    plays = {
+        **measured, "id": "plays", "observed_plays_per_hour": 80,
+        "observed_views_per_hour": 5000, "observed_shares_per_hour": 700,
+    }
+    views = {
+        **measured, "id": "views", "observed_plays_per_hour": None,
+        "observed_views_per_hour": 50, "observed_shares_per_hour": 700,
+    }
+    shares = {
+        **measured, "id": "shares", "observed_plays_per_hour": None,
+        "observed_views_per_hour": None, "observed_shares_per_hour": 5,
+        "views_per_hour_proxy": 100000,
+    }
+    proxy = {
+        **measured, "id": "proxy", "observed_plays_per_hour": None,
+        "observed_views_per_hour": None, "observed_shares_per_hour": None,
+        "views_per_hour_proxy": 100000,
+    }
+    flat_views = {
+        **measured, "id": "flat-views", "observed_plays_per_hour": None,
+        "observed_views_per_hour": 0, "observed_shares_per_hour": 500,
+        "views_per_hour_proxy": 1000000,
+    }
+    priority_order = sorted(
+        [proxy, shares, views, plays, flat_views],
+        key=candidate_sort_key, reverse=True
+    )
+    assert [item["id"] for item in priority_order] == [
+        "plays", "views", "shares", "proxy", "flat-views"
+    ], "plays must outrank views, views must outrank shares, and measured flat counters must not fall through"
+
     print("FILO_CANDIDATE_RANKING_TESTS_PASSED")
 
 
