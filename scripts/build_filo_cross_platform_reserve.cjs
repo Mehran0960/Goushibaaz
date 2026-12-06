@@ -201,6 +201,7 @@ function candidateFrom(raw, options = {}) {
     candidateKey,
     platform,
     source: String(raw.source || options.source || 'unknown'),
+    discoveryLane: String(options.source || 'unknown'),
     canonicalUrl: url,
     title,
     description: String(raw.description || raw.caption || '').slice(0, 1200),
@@ -235,7 +236,10 @@ function addCandidate(map, candidate) {
   if (!candidate) return;
   const previous = map.get(candidate.canonicalUrl);
   if (!previous) {
-    map.set(candidate.canonicalUrl, { ...candidate, discoveredFrom: [candidate.source] });
+    map.set(candidate.canonicalUrl, {
+      ...candidate,
+      discoveredFrom: [candidate.source + '@' + candidate.discoveryLane]
+    });
     return;
   }
 
@@ -245,7 +249,10 @@ function addCandidate(map, candidate) {
   map.set(candidate.canonicalUrl, {
     ...previous,
     ...chosen,
-    discoveredFrom: [...new Set([...(previous.discoveredFrom || []), candidate.source])]
+    discoveredFrom: [...new Set([
+      ...(previous.discoveredFrom || []),
+      candidate.source + '@' + candidate.discoveryLane
+    ])]
   });
 }
 
