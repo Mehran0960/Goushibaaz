@@ -192,9 +192,12 @@ function isWithinFiloTrendBackfillWindow(item, now = Date.now(), lookbackHours =
       evidence.upperHours > Number(lookbackHours)) return false;
   const views = candidateMetricSnapshot(item, ['visit_count', 'view_count', 'views', 'visits']);
   const plays = candidateMetricSnapshot(item, ['play_count', 'plays', 'playCount']);
+  // This is a review-window gate, not the popularity fallback itself.
+  // Any current counter may expose a measured-velocity lead; the third-tier
+  // fallback separately enforces >=500 views plus a fresh trend score.
   return Boolean(
-    (views.available && views.value >= MIN_TREND_FALLBACK_VIEW_COUNT) ||
-    (plays.available && plays.value >= MIN_TREND_FALLBACK_VIEW_COUNT)
+    (views.available && views.value > 0) ||
+    (plays.available && plays.value > 0)
   );
 }
 
