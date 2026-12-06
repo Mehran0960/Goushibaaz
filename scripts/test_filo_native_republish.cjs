@@ -385,10 +385,13 @@ const permissionHintFallbackEligible = {
   item: { can_republish: 1, title: 'ویدئوی دارای مجوز بازنشر' },
   ageHours: 48,
   playMetric: { available: false, value: null },
-  viewMetric: { available: true, value: 120 }
+  viewMetric: { available: true, value: 1200 },
+  accelerationEvidence: { metric: null, velocityPerMinute: null, sampleCount: 1 },
+  externalTopicTrendScore: 45,
+  topicDemandScore: 20
 };
 assert.equal(isPermissionHintFallbackCandidate(permissionHintFallbackEligible), true,
-  'a recent source with a current counter can proceed to authoritative detail checks when velocity is unavailable');
+  'a recent, high-view source with a strong trend signal can proceed to detail checks when velocity is unavailable');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   item: { ...permissionHintFallbackEligible.item, can_republish: 0 }
@@ -404,12 +407,12 @@ assert.equal(isPermissionHintFallbackCandidate({
 }), false, 'the detail probe must require at least one current numeric source counter');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
-  ageHours: 168
-}), true, 'the detail probe must include reliable sources through the seven-day freshness boundary');
+  ageHours: 72
+}), true, 'the trend-only fallback includes content through the 72-hour freshness boundary');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
-  ageHours: 169
-}), false, 'the detail probe must not include sources older than the seven-day freshness window');
+  ageHours: 73
+}), false, 'the trend-only fallback must exclude sources older than 72 hours');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   ageHours: Number.POSITIVE_INFINITY
