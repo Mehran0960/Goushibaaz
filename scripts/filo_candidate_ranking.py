@@ -49,11 +49,11 @@ def growth_evidence(candidate):
     # An available measured counter is authoritative, even when flat/negative:
     # never let a lower-priority counter or popularity proxy conceal it.
     if plays is not None:
-        return (4 if plays > 0 else 0), plays, play_acceleration if play_acceleration is not None else -1e30
+        return (4 if plays > 0 else -1), plays, play_acceleration if play_acceleration is not None else -1e30
     if views is not None:
-        return (3 if views > 0 else 0), views, view_acceleration if view_acceleration is not None else -1e30
+        return (3 if views > 0 else -1), views, view_acceleration if view_acceleration is not None else -1e30
     if shares is not None:
-        return (2 if shares > 0 else 0), shares, share_acceleration if share_acceleration is not None else -1e30
+        return (2 if shares > 0 else -1), shares, share_acceleration if share_acceleration is not None else -1e30
 
     proxy = _number(item.get("views_per_hour_proxy"))
     if proxy is not None and proxy > 0:
