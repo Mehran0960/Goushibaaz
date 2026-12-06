@@ -1430,6 +1430,10 @@ function buildCandidateDetailCheckQueue(ranked = [], accelerationQualified = [])
         momentum.viewsPerMinute !== null && momentum.viewsPerMinute !== undefined &&
         momentum.viewsPerMinute !== '' && Number.isFinite(Number(momentum.viewsPerMinute)) &&
         Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES
+      ) || (
+        momentum.sharesPerMinute !== null && momentum.sharesPerMinute !== undefined &&
+        momentum.sharesPerMinute !== '' && Number.isFinite(Number(momentum.sharesPerMinute)) &&
+        Math.trunc(num(momentum.sharesSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES
       );
       return !higherTierVelocityMeasured &&
         Number.isFinite(Number(entry.shareMetric.value)) &&
@@ -1496,7 +1500,10 @@ function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
         Math.trunc(num(momentum.playsSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES) ||
       (momentum.viewsPerMinute !== null && momentum.viewsPerMinute !== undefined &&
         momentum.viewsPerMinute !== '' && Number.isFinite(Number(momentum.viewsPerMinute)) &&
-        Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES);
+        Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES) ||
+      (momentum.sharesPerMinute !== null && momentum.sharesPerMinute !== undefined &&
+        momentum.sharesPerMinute !== '' && Number.isFinite(Number(momentum.sharesPerMinute)) &&
+        Math.trunc(num(momentum.sharesSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES);
     const age = Number(entry.ageHours);
     const shareFallbackEligible = Boolean(Number.isFinite(age) && age >= 0 &&
       age <= CATEGORY_LOOKBACK_HOURS && entry.shareMetric && entry.shareMetric.available === true &&
