@@ -23,6 +23,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Install Playwright runtime dependency for native regression imports
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright
       - run: |
           node --check scripts/build_filo_candidate_reserve.cjs
           node scripts/test_filo_candidate_reserve.cjs
