@@ -21,6 +21,8 @@ const MIN_TREND_FALLBACK_SCORE = 35;
 const MIN_POPULAR_SHORTS_WATCHLIST_VIEWS = 5000;
 const MIN_HISTORY_SAMPLES = 3;
 const MIN_HISTORY_SPAN_MS = 10 * 60 * 1000;
+const MAX_ACCELERATION_BURST_GAP_MS = 2 * 60 * 1000;
+const MIN_ACCELERATION_INTERVAL_MS = 4 * 60 * 1000;
 const MAX_RESERVE_CANDIDATES = 200;
 const PERSIAN_LETTER = /[\u0600-\u06FF]/u;
 
@@ -225,11 +227,21 @@ function observedHistoryAcceleration(history, nowMs) {
   }
 
   const samples = [...byTimestamp.values()].sort((a, b) => a.at - b.at);
-  // Drop bursts of near-simultaneous samples. Acceleration is too noisy to
-  // trust unless both adjacent intervals span the same minimum evidence window.
-  const spaced = [];
+  // Collapse rapid polling bursts into one observation, keeping the latest
+  // counter in each burst. Then require meaningful gaps between the resulting
+  // measurement windows before deriving acceleration.
+  const bursts = [];
   for (const sample of samples) {
-    if (!spaced.length || sample.at - spaced[spaced.length - 1].at >= MIN_HISTORY_SPAN_MS) {
+    const previous = bursts[bursts.length - 1];
+    if (!previous || sample.at - previous.at > MAX_ACCELERATION_BURST_GAP_MS) {
+      bursts.push(sample);
+    } else {
+      bursts[bursts.length - 1] = sample;
+    }
+  }
+  const spaced = [];
+  for (const sample of bursts) {
+    if (!spaced.length || sample.at - spaced[spaced.length - 1].at >= MIN_ACCELERATION_INTERVAL_MS) {
       spaced.push(sample);
     }
   }
