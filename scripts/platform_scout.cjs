@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
 const { Aparat } = require('aparat.js');
+const { sortCandidates: rankPlatformCandidates } = require('./platform_scout_ranking.cjs');
 
 const NOW = new Date();
 const STATE_PATH = path.join('state', 'platform-trends.json');
@@ -370,7 +371,8 @@ function scoreCandidate(item, oldMap) {
   let elapsed = null;
   if (Number.isFinite(item.views) && Number.isFinite(old.last_views) && old.last_seen_at) {
     elapsed = Math.max(0, (NOW.getTime() - Date.parse(old.last_seen_at)) / 3600000);
-    if (elapsed >= 1.5 && item.views >= old.last_views) {
+    if (elapsed >= 1.5) {
+      // Preserve signed movement: a falling counter is negative growth, not missing data.
       delta = item.views - old.last_views;
       rate = Math.round((delta / elapsed) * 10) / 10;
     }
@@ -403,22 +405,7 @@ function scoreCandidate(item, oldMap) {
 }
 
 function sortCandidates(items) {
-  return items.sort((a, b) => {
-    // Editorial fit outranks raw popularity: local/Persian and portrait-ready leads come first.
-    if ((b.local_content_score || 0) !== (a.local_content_score || 0)) return (b.local_content_score || 0) - (a.local_content_score || 0);
-    if ((b.vertical_score || 0) !== (a.vertical_score || 0)) return (b.vertical_score || 0) - (a.vertical_score || 0);
-    const as = a.observed_views_per_hour !== null && a.observed_views_per_hour >= 100;
-    const bs = b.observed_views_per_hour !== null && b.observed_views_per_hour >= 100;
-    if (as !== bs) return Number(bs) - Number(as);
-    if (as && bs && a.observed_views_per_hour !== b.observed_views_per_hour) return b.observed_views_per_hour - a.observed_views_per_hour;
-    const freshA = a.age_hours !== null && a.age_hours <= 48 ? 2 : a.age_hours !== null && a.age_hours <= 168 ? 1 : 0;
-    const freshB = b.age_hours !== null && b.age_hours <= 48 ? 2 : b.age_hours !== null && b.age_hours <= 168 ? 1 : 0;
-    if (freshA !== freshB) return freshB - freshA;
-    const fitA = a.format_fit === 'persian_priority' ? 2 : a.format_fit === 'language_neutral_candidate' ? 1 : 0;
-    const fitB = b.format_fit === 'persian_priority' ? 2 : b.format_fit === 'language_neutral_candidate' ? 1 : 0;
-    if (fitA !== fitB) return fitB - fitA;
-    return (b.views_per_hour_proxy || -1) - (a.views_per_hour_proxy || -1);
-  });
+  return rankPlatformCandidates(items);
 }
 
 async function discoverTelegramSources(browser) {
@@ -799,7 +786,6 @@ async function main() {
       const scored = scoreCandidate(item, oldMap);
       const age = scored.age_hours;
       if (age !== null && age > 720) continue;
-      if (/جنگ|سیاست|سیاسی|انتخابات|قومیت|نژاد|خامنه|ترور|اعدام|قتل|اسلحه|سلاح|موشک|سجیل|پهپاد|بمب|نظامی|تسلیحاتی|حمله|درگیری|اختلاس|فساد|انقلاب/.test(scored.title)) continue;
       all.push(scored);
       const previous = oldMap[item.id] || {};
       const history = Array.isArray(previous.history) ? previous.history : [];
