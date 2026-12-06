@@ -59,7 +59,6 @@ function canonicalUrl(value) {
     }
     url.hostname = url.hostname.toLowerCase().replace(/^www\./, '');
     url.pathname = url.pathname.replace(/\/{2,}/g, '/').replace(/\/+$/, '') || '/';
-    url.search = '';
     return url.toString();
   } catch {
     return '';
@@ -159,7 +158,7 @@ function candidateFrom(raw, options = {}) {
     numeric(raw.youtube_chart_signal_score ?? raw.youtubeChartSignalScore, 0) || 0,
     numeric(raw.trend_score ?? raw.trendScore, 0) || 0
   );
-  const lastTrendMatchedAt = raw.lastTrendMatchedAt || raw.lastTrendMatchedAt;
+  const lastTrendMatchedAt = raw.lastTrendMatchedAt || raw.last_trend_matched_at || null;
   const recentTrendMatch = Number.isFinite(timeMs(lastTrendMatchedAt)) &&
     freshness(lastTrendMatchedAt, options.nowMs, 48).fresh;
   const recentHistory = Array.isArray(raw.history) ? raw.history.length >= 2
@@ -434,6 +433,18 @@ function buildReserve(inputs = {}, now = Date.now()) {
 
 function main() {
   const nowMs = Date.now();
+  const previous = readJson(OUTPUT);
+  // Native publisher cycles run every five minutes. Persisting the reserve at
+  // most every fifteen minutes avoids turning each scan into a state commit.
+  const previousGeneratedAt = timeMs(previous && previous.generatedAt);
+  if (Number.isFinite(previousGeneratedAt) && nowMs - previousGeneratedAt >= 0 &&
+      nowMs - previousGeneratedAt < 15 * 60 * 1000) {
+    console.log('FILO_CROSS_PLATFORM_RESERVE_SKIP ' + JSON.stringify({
+      reason: 'minimum_reserve_persist_interval_not_elapsed',
+      generatedAt: previous.generatedAt
+    }));
+    return;
+  }
   const inputs = {
     trendIntelligence: readJson(INPUTS.trendIntelligence),
     platformTrends: readJson(INPUTS.platformTrends),
