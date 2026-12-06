@@ -127,7 +127,8 @@ const CANDIDATE_CATALOG_24H_TTL_MS = 24 * 60 * 60 * 1000;
 const MAX_TRACKED_CANDIDATE_METRICS = 5000;
 const MAX_TRACKED_24H_CANDIDATES = 5000;
 const MIN_ACCELERATION_SAMPLES = 3;
-const MIN_MEASURED_VELOCITY_PER_MINUTE = 0.05;
+const MIN_MEASURED_VELOCITY_PER_MINUTE = 0.05; // Fresh measured play/view floor: 3 per hour.
+const MIN_STALE_MEASURED_VELOCITY_PER_MINUTE = 0.12; // Back-catalog items (>72h) need at least 7.2 measured plays/views per hour.
 // Share counters are a last-resort observed signal; require at least one share/hour.
 const MIN_SHARES_VELOCITY_PER_MINUTE = 1 / 60;
 const FEED_DATE_FIELDS = [
@@ -1510,8 +1511,14 @@ function candidateRecencyMomentumEvidence(entry) {
     ? entry.accelerationEvidence : {};
   const metricMinimumVelocity = acceleration.metric === 'shares'
     ? MIN_SHARES_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE;
+  // A low trickle on an old upload is not a current trend. Keep the more
+  // sensitive share floor, but require a stronger measured play/view rate
+  // after 72 hours; acceleration remains a ranking bonus, not a hard veto.
   const minimumVelocityPerMinute = ageBand === 'unknown_age'
-    ? Math.max(0.12, metricMinimumVelocity) : metricMinimumVelocity;
+    ? Math.max(0.12, metricMinimumVelocity)
+    : ageBand === 'older_than_72h' && acceleration.metric !== 'shares'
+      ? Math.max(MIN_STALE_MEASURED_VELOCITY_PER_MINUTE, metricMinimumVelocity)
+      : metricMinimumVelocity;
   // Playback/view velocity is the primary signal. Acceleration is a ranking
   // bonus and must not veto an otherwise positive three-sample rate.
   const requiresPositiveAcceleration = false;
@@ -2397,6 +2404,23 @@ function topicDuplicateMatch(state,title,now=Date.now()) {
     }
   }
   return {duplicate:false};
+}
+
+// Check the original source headline before the rewritten publication title.
+// Different Filo IDs can carry the same source video under altered feed metadata;
+// the detail endpoint is authoritative for the title actually being republished.
+function candidateDuplicateMatch(state, sourceTitle, repostTitle, now = Date.now()) {
+  const source = String(sourceTitle || '').trim();
+  if (source) {
+    const sourceMatch = topicDuplicateMatch(state, source, now);
+    if (sourceMatch.duplicate) return { ...sourceMatch, checkedField: 'source_title' };
+  }
+  const repost = String(repostTitle || '').trim();
+  if (repost) {
+    const repostMatch = topicDuplicateMatch(state, repost, now);
+    if (repostMatch.duplicate) return { ...repostMatch, checkedField: 'repost_title' };
+  }
+  return { duplicate: false };
 }
 
 function candidateMetadataFingerprint(video) {
@@ -4797,7 +4821,9 @@ async function main() {
         continue;
       }
 
-      const duplicateTopic = topicDuplicateMatch(state, candidateMetadata.title, Date.parse(report.createdAt));
+      const duplicateTopic = candidateDuplicateMatch(
+        state, detail.video.title, candidateMetadata.title, Date.parse(report.createdAt)
+      );
       if (duplicateTopic.duplicate) {
         check.gate = duplicateTopic.reason === 'exact_title_already_used'
           ? 'exact_title_already_used' : 'recent_topic_duplicate';
@@ -5104,6 +5130,7 @@ module.exports = {
   hookTitleScore,
   descriptionBasedTitleCandidate,
   topicDuplicateMatch,
+  candidateDuplicateMatch,
   isCandidateLevelFiloRejection,
   buildFiloRejectionAuditRecord
 };
