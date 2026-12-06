@@ -212,6 +212,49 @@ function observedHistoryRate(history, nowMs) {
   return (last.views - first.views) / (elapsedMs / 3600000);
 }
 
+function observedHistoryAcceleration(history, nowMs) {
+  const byTimestamp = new Map();
+  for (const sample of Array.isArray(history) ? history : []) {
+    const at = parseTimestamp(firstDefined(sample, ['at', 'timestamp', 'observed_at', 'observedAt']), nowMs);
+    const value = numberOrNull(firstDefined(sample, [
+      'value', 'count', 'plays', 'play_count', 'views', 'view_count',
+      'share_count', 'shares', 'favorite_count', 'favorites', 'like_count', 'likes'
+    ]));
+    if (at === null || value === null || at > nowMs) continue;
+    byTimestamp.set(at, { at, value });
+  }
+
+  const samples = [...byTimestamp.values()].sort((a, b) => a.at - b.at);
+  // Drop bursts of near-simultaneous samples. Acceleration is too noisy to
+  // trust unless both adjacent intervals span the same minimum evidence window.
+  const spaced = [];
+  for (const sample of samples) {
+    if (!spaced.length || sample.at - spaced[spaced.length - 1].at >= MIN_HISTORY_SPAN_MS) {
+      spaced.push(sample);
+    }
+  }
+  const lastThree = spaced.slice(-3);
+  if (lastThree.length < 3) return null;
+
+  const [first, previous, latest] = lastThree;
+  const previousHours = (previous.at - first.at) / 3600000;
+  const latestHours = (latest.at - previous.at) / 3600000;
+  if (!(previousHours > 0) || !(latestHours > 0)) return null;
+
+  const previousVelocity = (previous.value - first.value) / previousHours;
+  const latestVelocity = (latest.value - previous.value) / latestHours;
+  const averageIntervalHours = (previousHours + latestHours) / 2;
+  if (!(averageIntervalHours > 0)) return null;
+  return (latestVelocity - previousVelocity) / averageIntervalHours;
+}
+
+function accelerationTrend(value) {
+  if (value === null || value === undefined || !Number.isFinite(value)) return 'unmeasured';
+  if (value > 0) return 'accelerating';
+  if (value < 0) return 'decelerating';
+  return 'flat';
+}
+
 function scaleTrendScore(item) {
   const raw = numberOrNull(firstDefined(item, [
     'trend_score', 'trendScore', 'externalTopicTrendScore',
@@ -351,6 +394,20 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     'like_metric_history', 'likesMetricHistory', 'likes_metric_history',
     'likes_history', 'favorites_history', 'favorite_history', 'likeHistory'
   ]), nowMs);
+  const playHistoryAcceleration = observedHistoryAcceleration(firstDefined(item, [
+    'playMetricHistory', 'play_metric_history', 'plays_history', 'play_history'
+  ]), nowMs);
+  const viewHistoryAcceleration = observedHistoryAcceleration(firstDefined(item, [
+    'viewMetricHistory', 'view_metric_history', 'history', 'views_history', 'view_history'
+  ]), nowMs);
+  const shareHistoryAcceleration = observedHistoryAcceleration(firstDefined(item, [
+    'shareMetricHistory', 'share_metric_history', 'shares_history', 'share_history', 'shareHistory'
+  ]), nowMs);
+  const likeHistoryAcceleration = observedHistoryAcceleration(firstDefined(item, [
+    'favoriteMetricHistory', 'favorite_metric_history', 'likeMetricHistory',
+    'like_metric_history', 'likesMetricHistory', 'likes_metric_history',
+    'likes_history', 'favorites_history', 'favorite_history', 'likeHistory'
+  ]), nowMs);
   const playVelocity = explicitPlayVelocity !== null ? explicitPlayVelocity : playHistoryRate;
   const viewVelocity = explicitViewVelocity !== null ? explicitViewVelocity : viewHistoryRate;
   const shareVelocity = explicitShareVelocity !== null ? explicitShareVelocity : shareHistoryRate;
@@ -373,22 +430,34 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     : explicitLikeVelocity !== null
       ? likeVelocityKind
       : likeHistoryRate !== null ? 'observed_history' : likeVelocityKind;
-  const playAcceleration = numberOrNull(firstDefined(item, [
+  const explicitPlayAcceleration = numberOrNull(firstDefined(item, [
     'plays_acceleration_per_hour2', 'play_acceleration_per_hour2', 'playAccelerationPerHour2',
     'observed_plays_acceleration_per_hour2'
   ]));
-  const viewAcceleration = numberOrNull(firstDefined(item, [
+  const explicitViewAcceleration = numberOrNull(firstDefined(item, [
     'views_acceleration_per_hour2', 'acceleration_per_hour2', 'view_acceleration_per_hour2',
     'accelerationPerHour2'
   ]));
-  const shareAcceleration = numberOrNull(firstDefined(item, [
+  const explicitShareAcceleration = numberOrNull(firstDefined(item, [
     'shares_acceleration_per_hour2', 'share_acceleration_per_hour2',
     'observed_shares_acceleration_per_hour2'
   ]));
-  const likeAcceleration = numberOrNull(firstDefined(item, [
+  const explicitLikeAcceleration = numberOrNull(firstDefined(item, [
     'likes_acceleration_per_hour2', 'like_acceleration_per_hour2',
     'favorites_acceleration_per_hour2', 'observed_likes_acceleration_per_hour2'
   ]));
+  const playAcceleration = playHistoryAcceleration !== null ? playHistoryAcceleration : explicitPlayAcceleration;
+  const viewAcceleration = viewHistoryAcceleration !== null ? viewHistoryAcceleration : explicitViewAcceleration;
+  const shareAcceleration = shareHistoryAcceleration !== null ? shareHistoryAcceleration : explicitShareAcceleration;
+  const likeAcceleration = likeHistoryAcceleration !== null ? likeHistoryAcceleration : explicitLikeAcceleration;
+  const playAccelerationKind = playHistoryAcceleration !== null ? 'observed_history'
+    : explicitPlayAcceleration !== null ? 'observed' : null;
+  const viewAccelerationKind = viewHistoryAcceleration !== null ? 'observed_history'
+    : explicitViewAcceleration !== null ? 'observed' : null;
+  const shareAccelerationKind = shareHistoryAcceleration !== null ? 'observed_history'
+    : explicitShareAcceleration !== null ? 'observed' : null;
+  const likeAccelerationKind = likeHistoryAcceleration !== null ? 'observed_history'
+    : explicitLikeAcceleration !== null ? 'observed' : null;
   const trendScore = scaleTrendScore(item);
   const staleSignal = item.stale_signal === true || item.staleSignal === true;
   const isShortsDiscoveryLead = /(?:youtube[_ -]?shorts|mediafarsi[_ -]?shorts)/i.test([
@@ -405,6 +474,15 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   const viewGrowthVerified = verifiedMetric(viewVelocity, effectiveViewVelocityKind);
   const shareGrowthVerified = verifiedMetric(shareVelocity, effectiveShareVelocityKind);
   const likeGrowthVerified = verifiedMetric(likeVelocity, effectiveLikeVelocityKind);
+  const momentumMetric = playMetricAvailable ? 'plays'
+    : viewMetricAvailable ? 'views'
+      : shareMetricAvailable ? 'shares'
+        : likeMetricAvailable ? 'likes' : null;
+  const momentumAccelerationPerHour2 = momentumMetric === 'plays' ? playAcceleration
+    : momentumMetric === 'views' ? viewAcceleration
+      : momentumMetric === 'shares' ? shareAcceleration
+        : momentumMetric === 'likes' ? likeAcceleration : null;
+  const momentumTrend = accelerationTrend(momentumAccelerationPerHour2);
   const hasPositiveMeasuredVelocity = playGrowthVerified || viewGrowthVerified ||
     shareGrowthVerified || likeGrowthVerified;
   const hasFreshAge = ageHours !== null && ageHours >= 0 && ageHours <= MAX_PUBLICATION_AGE_HOURS;
@@ -510,6 +588,13 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     viewsAccelerationPerHour2: viewAcceleration,
     sharesAccelerationPerHour2: shareAcceleration,
     likesAccelerationPerHour2: likeAcceleration,
+    playAccelerationKind,
+    viewAccelerationKind,
+    shareAccelerationKind,
+    likeAccelerationKind,
+    momentumMetric,
+    momentumAccelerationPerHour2,
+    momentumTrend,
     playMetricKind: effectivePlayVelocityKind || null,
     viewMetricKind: effectiveViewVelocityKind || null,
     shareMetricKind: effectiveShareVelocityKind || null,
@@ -541,14 +626,8 @@ function candidateSort(a, b) {
     const rateB = b[key] ?? -1;
     if (rateA !== rateB) return rateB - rateA;
   }
-  const accelerationA = Math.max(
-    a.playsAccelerationPerHour2 || 0, a.viewsAccelerationPerHour2 || 0,
-    a.sharesAccelerationPerHour2 || 0, a.likesAccelerationPerHour2 || 0
-  );
-  const accelerationB = Math.max(
-    b.playsAccelerationPerHour2 || 0, b.viewsAccelerationPerHour2 || 0,
-    b.sharesAccelerationPerHour2 || 0, b.likesAccelerationPerHour2 || 0
-  );
+  const accelerationA = a.momentumAccelerationPerHour2 ?? Number.NEGATIVE_INFINITY;
+  const accelerationB = b.momentumAccelerationPerHour2 ?? Number.NEGATIVE_INFINITY;
   if (accelerationB !== accelerationA) return accelerationB - accelerationA;
   if (b.trendScore !== a.trendScore) return b.trendScore - a.trendScore;
   if ((b.views ?? -1) !== (a.views ?? -1)) return (b.views ?? -1) - (a.views ?? -1);
