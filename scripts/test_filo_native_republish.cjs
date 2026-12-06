@@ -423,6 +423,11 @@ assert.equal(isPermissionHintFallbackCandidate({
 }), false, 'the trend-only fallback must exclude content older than 30 days');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
+  ageHours: 10 * 24,
+  viewMetric: { available: true, value: 400 }
+}), false, 'the third-tier popularity fallback still requires at least 500 current views');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...permissionHintFallbackEligible,
   momentum: { playsPerMinute: null, viewsPerMinute: null, playsSampleCount: 3, viewsSampleCount: 3 }
 }), true, 'null velocity values mean the metric is unavailable and permit the bounded popularity fallback');
 assert.equal(isPermissionHintFallbackCandidate({
@@ -454,10 +459,11 @@ assert.equal(isWithinFiloTrendBackfillWindow({
 }, backfillNow), true, 'a dated ten-day-old item with a current high counter may enter trend backfill');
 assert.equal(isWithinFiloTrendBackfillWindow({
   video_code: 'OldTrend02',
-  title: 'ویدئوی فارسی کم بازدید',
+  title: 'ویدئوی فارسی کم بازدید اما دارای شمارندهٔ معتبر',
   timestamp: tenDayOldTimestamp,
   visit_count: 400
-}, backfillNow), false, 'low-popularity back-catalog items must not enter trend backfill');
+}, backfillNow), true,
+  'a current counter must allow measured-velocity evaluation even when lifetime views are low');
 assert.equal(isWithinFiloTrendBackfillWindow({
   video_code: 'UnknownTrend',
   title: 'ویدئوی بدون تاریخ',
