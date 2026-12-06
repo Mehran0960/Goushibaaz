@@ -333,7 +333,7 @@ assert.equal(candidateGrowthEvidence(playGrowthCandidate).tier, 4);
 assert.equal(candidateGrowthEvidence(viewGrowthCandidate).tier, 3);
 assert.equal(candidateGrowthEvidence(shareGrowthCandidate).tier, 2);
 assert.equal(candidateGrowthEvidence(proxyGrowthCandidate).tier, 1);
-assert.equal(candidateGrowthEvidence(flatViewWithShares).tier, 0,
+assert.equal(candidateGrowthEvidence(flatViewWithShares).tier, -1,
   'a measured flat view counter must not be bypassed by shares or cumulative popularity');
 assert.deepEqual(
   rankCandidates([
