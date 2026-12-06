@@ -2204,6 +2204,27 @@ assert.equal(crossPlatformRank[0].externalTopicTrendScore, 100);
 assert.equal(crossPlatformRank[1].externalTopicTrendScore, 0);
 assert.ok(crossPlatformRank[0].rankingScore > crossPlatformRank[1].rankingScore);
 
+
+const velocityFirstState = { posts: [] };
+const velocityFirstNow = Date.parse('2026-11-06T13:00:00.000Z');
+const velocityFirstItems = [
+  { video_code:'FastRate01', title:'نمایش مهارتی غیرمنتظره در فوتبال', feed_tag:'q-skill', feed_tag_label:'مهارت', create_date:'۲ ساعت پیش', duration:24, visit_count:1000, plays:100 },
+  { video_code:'FastAccel1', title:'حرکت سریع با نتیجه شگفت‌انگیز', feed_tag:'q-surprise', feed_tag_label:'غافلگیری', create_date:'۲ ساعت پیش', duration:24, visit_count:1000, plays:100 },
+  { video_code:'SlowComedy', title:'طنز و خنده در یک موقعیت بامزه', feed_tag:'q-comedy', feed_tag_label:'طنز', create_date:'۲ ساعت پیش', duration:24, visit_count:1000, plays:100 }
+];
+const velocityFirstRates = {
+  FastRate01: { playsAvailable:true, playCounterPresent:true, playsPerMinute:5, playsAccelerationPerMinute:0.1, playsAccelerationAvailable:true, playsSampleCount:3, viewsPerMinute:25, viewsAccelerationPerMinute:1, viewsAccelerationAvailable:true, viewsSampleCount:3, sampleCount:3 },
+  FastAccel1: { playsAvailable:true, playCounterPresent:true, playsPerMinute:5, playsAccelerationPerMinute:0.5, playsAccelerationAvailable:true, playsSampleCount:3, viewsPerMinute:25, viewsAccelerationPerMinute:1, viewsAccelerationAvailable:true, viewsSampleCount:3, sampleCount:3 },
+  SlowComedy: { playsAvailable:true, playCounterPresent:true, playsPerMinute:1, playsAccelerationPerMinute:8, playsAccelerationAvailable:true, playsSampleCount:3, viewsPerMinute:25, viewsAccelerationPerMinute:1, viewsAccelerationAvailable:true, viewsSampleCount:3, sampleCount:3 }
+};
+const velocityFirstRank = rankCandidatesByMomentum(
+  velocityFirstItems, velocityFirstState, velocityFirstNow, { persian_comedy:10 }, velocityFirstRates
+);
+assert.deepEqual(velocityFirstRank.map(entry => entry.item.video_code),
+  ['FastAccel1','FastRate01','SlowComedy'],
+  'measured play velocity orders candidates before audience/topic score; acceleration breaks equal-velocity ties');
+assert.ok(velocityFirstRank[0].momentum.playsPerMinute > velocityFirstRank[2].momentum.playsPerMinute);
+
 const durationTieState = { posts: [] };
 const durationTieBaseline = [
   { video_code:'Short01', title:'ویدئوی سرگرم کننده', feed_tag:'q-same-topic', create_date:'۱ ساعت پیش', duration:20, visit_count:100, plays:10 },
