@@ -126,7 +126,7 @@ function candidateFrom(raw, options = {}) {
 
   const platform = normalizedPlatform(
     raw.source_platform || raw.sourcePlatform || raw.platform || options.platform,
-    raw.source || options.source || raw.url || raw.source_url || raw.video_url
+    [raw.source, options.source, raw.url, raw.source_url, raw.video_url].filter(Boolean).join(' ')
   );
   const observedAt = raw.metrics_observed_at || raw.last_seen_at || raw.discovered_at ||
     raw.lastMetricsFetchedAt || raw.lastObservedAt || raw.updated_at || options.fallbackObservedAt || null;
