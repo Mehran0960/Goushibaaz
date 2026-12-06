@@ -243,7 +243,7 @@ assert.equal(candidateGrowthEvidence(viewOnlyState.ViewOnly1, cacheNow).velocity
 const flatState = {};
 mergeCandidate(flatState, viewOnlyItem(5000, 0));
 mergeCandidate(flatState, viewOnlyItem(5000, 60));
-assert.equal(candidateGrowthEvidence(flatState.ViewOnly1, cacheNow).tier, 0,
+assert.equal(candidateGrowthEvidence(flatState.ViewOnly1, cacheNow).tier, -1,
   'a measured flat view counter must not be rescued by lifetime popularity per age');
 
 const socialState = {};
@@ -310,7 +310,7 @@ assert.equal(candidateGrowthEvidence({
   visit_count: 9000,
   share_count: 2000,
   favorite_count: 5000
-}).tier, 0,
+}).tier, -1,
   'a measured flat play counter blocks all lower-priority growth and engagement fallbacks');
 
 const cache = {
