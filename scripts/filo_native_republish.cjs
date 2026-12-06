@@ -115,7 +115,7 @@ const MAX_PACING_WAIT_MS = 4 * 60 * 1000;
 const MAX_DETAIL_CHECKS = 90;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 8;
-const TITLE_REWRITE_POLICY_VERSION = 19;
+const TITLE_REWRITE_POLICY_VERSION = 20;
 const FILO_TITLE_MIN_CHARS = 20;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -1904,6 +1904,9 @@ function hasIncompleteEditorialTitle(value) {
   const title = normalizeCaptionEditorialText(value);
   if (!title) return true;
   if (/(?:…|\.\.\.)\s*$/u.test(title)) return true;
+  // A pronoun completing a prepositional phrase (for example, «برای من»)
+  // is a grammatical ending, not a dangling sentence fragment.
+  if (/(?:برای|از|به|با|نزد|پیش|روی|علیه|درباره)\s+(?:من|تو|شما|ما|او|آنها)$/iu.test(title)) return false;
   const last = title.split(/\s+/u).pop() || '';
   return /^(?:و|یا|اما|اگر|که|تا|از|به|در|با|برای|بر|پس|چون|مثل|بدون|همراه|آیا|چرا|چگونه|چه|این|آن|من|تو|شما|را|رو|هم|برعهده|بهعهده|عهده|درپی|درانتظار)$/iu.test(last);
 }
