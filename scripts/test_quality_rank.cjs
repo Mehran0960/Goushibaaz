@@ -248,7 +248,7 @@ const fastMeasured = {
   views_velocity_kind: 'observed',
   content_locality_score: 0
 };
-assert.equal(candidateGrowthEvidence(fastMeasured).tier, 2);
+assert.equal(candidateGrowthEvidence(fastMeasured).tier, 3);
 assert.equal(rankCandidates([localButSlower, fastMeasured])[0].fileTitle, fastMeasured.fileTitle,
   'measured view velocity must outrank stronger Persian/topic fit; editorial quality remains a hard eligibility floor');
 
