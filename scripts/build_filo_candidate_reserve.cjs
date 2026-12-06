@@ -19,6 +19,7 @@ const MAX_PUBLICATION_AGE_HOURS = 7 * 24;
 const MAX_TREND_FALLBACK_AGE_HOURS = 30 * 24;
 const MIN_TREND_FALLBACK_VIEWS = 500;
 const MIN_TREND_FALLBACK_SCORE = 35;
+const MIN_EDITORIAL_REVIEW_SCORE = 26;
 const MIN_SHARE_FALLBACK_COUNT = 20;
 const MIN_POPULAR_SHORTS_WATCHLIST_VIEWS = 5000;
 const MIN_HISTORY_SAMPLES = 3;
@@ -408,7 +409,19 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     views_per_hour_proxy: viewsPerHourProxy,
     content_lane: firstDefined(item, ['content_lane', 'contentLane', 'lane', 'topic']) || ''
   });
-  if (!editorial.eligible) return null;
+  const editorialEligible = editorial.eligible === true;
+  const editorialReviewRequired = !editorialEligible &&
+    Number(editorial.score) >= MIN_EDITORIAL_REVIEW_SCORE &&
+    editorial.reasons.includes('below_publication_quality_floor');
+  // Keep promising but incompletely evidenced candidates in a low-priority
+  // review-only reserve. Hard exclusions, missing hooks and generic metadata
+  // still fail closed; this watchlist never qualifies for publication.
+  if (!editorialEligible && !editorialReviewRequired) return null;
+  const signalTier = candidateTier;
+  if (editorialReviewRequired) {
+    candidateTier = 'editorial_review_watchlist';
+    rankTier = 7;
+  }
 
   const rawRightsStatus = rightsState(item);
   const directMediaUrl = canonicalizeUrl(firstDefined(item, [
@@ -418,6 +431,7 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     'permission_proof_url', 'permissionProofUrl', 'license_url', 'licenseUrl'
   ]) || '').trim();
   const publicationReady = Boolean(
+    editorialEligible &&
     hasFreshAge &&
     rawRightsStatus === 'rights_cleared_claimed' &&
     directMediaUrl &&
@@ -456,6 +470,10 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     editorialScore: editorial.score,
     editorialTopic: editorial.topic,
     editorialReasons: editorial.reasons,
+    editorialStatus: editorialEligible ? 'eligible' : 'review_required',
+    editorialEligible,
+    editorialReviewRequired,
+    signalTier,
     trendScore,
     staleSignal,
     contentLane: String(firstDefined(item, ['content_lane', 'contentLane', 'lane', 'topic']) || ''),
@@ -470,7 +488,8 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
       ...(!directMediaUrl ? ['approved_direct_media_file_missing'] : []),
       ...(!permissionProof ? ['permission_or_license_evidence_missing'] : []),
       ...(item.automatic_republication_allowed !== true ? ['automatic_republication_not_explicitly_enabled'] : []),
-      ...(item.supported_filo_import !== true ? ['source_adapter_not_verified_for_filo'] : [])
+      ...(item.supported_filo_import !== true ? ['source_adapter_not_verified_for_filo'] : []),
+      ...(editorialReviewRequired ? ['editorial_quality_floor_not_met_review_required'] : [])
     ],
     evidenceSource: String(firstDefined(item, ['source', 'source_type', 'sourceType']) || platform)
   };
