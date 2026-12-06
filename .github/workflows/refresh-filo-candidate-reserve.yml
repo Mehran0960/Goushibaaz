@@ -1,0 +1,55 @@
+name: Refresh Persian Filo candidate reserve
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - "state/trend-intelligence.json"
+      - "state/platform-trends.json"
+      - "state/filo-global-search-candidates.json"
+  workflow_run:
+    workflows:
+      - "Goushibaaz Multi-Source Trend Intelligence"
+      - "Goushibaaz Firecrawl-powered trend discovery"
+      - "Persian-first Filo trend scout"
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: goushibaaz-filo-candidate-reserve
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate reserve builder
+        run: |
+          node --check scripts/build_filo_candidate_reserve.cjs
+          node scripts/test_filo_candidate_reserve.cjs
+      - name: Build Persian cross-source reserve
+        run: node scripts/build_filo_candidate_reserve.cjs
+      - name: Persist reserve when source evidence changes
+        run: |
+          if git diff --quiet -- state/filo-candidate-reserve.json; then
+            echo "Reserve unchanged; no commit is needed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/filo-candidate-reserve.json
+          git commit -m "Refresh Persian Filo candidate reserve [skip ci]"
+          git push
