@@ -2084,6 +2084,7 @@ assert.equal(quotaSecond.cooldownMs,24*60*60*1000,
 assert.equal(quotaSecond.occurrenceCountIn24h,2);
 
 async function testPublicationPacingWait() {
+  const fourMinuteWindowMs = 4 * 60 * 1000;
   const waitingState = { posts: [
     { status:'public_verified', submittedAt:new Date(pacingNow - 15*60*1000).toISOString() }
   ] };
@@ -2092,19 +2093,50 @@ async function testPublicationPacingWait() {
   const waitedForExactWindow = await waitForPublicationWindow(waitingState, {
     nowFn: () => fakeNow,
     sleepFn: async ms => { recordedWait = ms; fakeNow += ms; },
-    maxWaitMs: 5*60*1000
+    maxWaitMs: fourMinuteWindowMs
   });
   assert.equal(recordedWait,0,
-    'the five-minute poll must not hold a runner while waiting for the 40-minute slot');
+    'a long wait must defer to the next scheduler poll');
   assert.equal(waitedForExactWindow.waitedMs,0);
   assert.equal(waitedForExactWindow.requiredWaitMs,25*60*1000);
   assert.equal(waitedForExactWindow.waitSkipped,true);
   assert.equal(waitedForExactWindow.gate.blocked,true);
 
+  const imminentSlotState = { posts: [
+    { status:'public_verified', submittedAt:new Date(
+      pacingNow - (40*60*1000 - 31*1000)
+    ).toISOString() }
+  ] };
+  let imminentNow = pacingNow;
+  let imminentSleepMs = 0;
+  const imminentSlot = await waitForPublicationWindow(imminentSlotState, {
+    nowFn: () => imminentNow,
+    sleepFn: async ms => { imminentSleepMs = ms; imminentNow += ms; }
+  });
+  assert.equal(imminentSlot.requiredWaitMs,31*1000);
+  assert.equal(imminentSleepMs,31*1000,
+    'a ready cycle should wait for an imminent 40-minute slot instead of wasting it');
+  assert.equal(imminentSlot.waitedMs,31*1000);
+  assert.equal(imminentSlot.waitSkipped,false);
+  assert.equal(imminentSlot.gate.blocked,false);
+
+  const justOutsideWindowState = { posts: [
+    { status:'public_verified', submittedAt:new Date(
+      pacingNow - (40*60*1000 - fourMinuteWindowMs - 1000)
+    ).toISOString() }
+  ] };
+  const outsideWindow = await waitForPublicationWindow(justOutsideWindowState, {
+    nowFn: () => pacingNow,
+    sleepFn: async () => { throw new Error('waits longer than four minutes must defer'); }
+  });
+  assert.equal(outsideWindow.requiredWaitMs,fourMinuteWindowMs + 1000);
+  assert.equal(outsideWindow.waitSkipped,true);
+  assert.equal(outsideWindow.gate.blocked,true);
+
   const boundedWait = await waitForPublicationWindow(oneRecentPublication, {
     nowFn: () => pacingNow,
-    sleepFn: async () => { throw new Error('the scheduler must not hold a runner while waiting'); },
-    maxWaitMs: 5 * 60 * 1000
+    sleepFn: async () => { throw new Error('a long wait must defer to the next scheduler poll'); },
+    maxWaitMs: fourMinuteWindowMs
   });
   assert.equal(boundedWait.waitSkipped,true);
   assert.equal(boundedWait.requiredWaitMs,30 * 60 * 1000);
