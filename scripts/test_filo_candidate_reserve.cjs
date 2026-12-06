@@ -138,7 +138,7 @@ const reserve = buildCandidateReserve({
   now
 });
 assert.equal(reserve.schemaVersion, 1);
-assert.equal(reserve.candidates.some(item => item.platform === 'youtube' && item.title === 'چالش طنز تازه و خنده‌دار در مسابقه'), true);
+assert.equal(reserve.candidates.some(item => item.platform === 'youtube' && item.title === 'چالش پرش ورزشکار ایرانی در مسابقه پارکور'), true);
 assert.equal(reserve.candidates.some(item => item.title === 'He is so good.🔥 #shorts'), false,
   'non-Persian global chart entries must not enter the Persian candidate reserve');
 const oldMeasuredCandidate = reserve.candidates.find(item => item.title === 'تغییر شگفت‌انگیز صندلی چوبی پس از بازسازی');
