@@ -114,6 +114,13 @@ function visualTheme(puzzle) {
       header: 'گوشی‌باز | چالش دیداری', intro: 'یک چالش دیداری برای تو.'
     };
   }
+  if (/علم|دانستنی|جغرافیا|حیوانات|هندسه|تقویم|زمین/.test(topic)) {
+    return {
+      background: '0x101F2A', border: '0x357F9B@0.85', panel: '0x193B4D@0.97',
+      option: '0x23546A@0.97', answer: '0x1D5360@0.97', accent: '0x8BE0E8',
+      header: 'گوشی‌باز | دانستنی و کشف', intro: 'یک دانستنی کوتاه؛ قبل از پاسخ فکر کن.'
+    };
+  }
   return {
     background: '0x0D1727', border: '0x40516B@0.8', panel: '0x17263D@0.96',
     option: '0x26364F@0.96', answer: '0x163E4A@0.96', accent: '0x83E7D4',
