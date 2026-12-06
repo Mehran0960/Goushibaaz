@@ -196,6 +196,8 @@ jobs:
           node --check scripts/filo_url_import.cjs
           node scripts/test_filo_url_import.cjs
           node scripts/test_filo_native_republish.cjs
+          node --check scripts/filo_trend_search_worker.cjs
+          node scripts/test_filo_trend_search_worker.cjs
           node scripts/test_editorial_content.cjs
           node scripts/test_filo_publication_cadence.cjs
           node scripts/test_filo_external_ingest_due.cjs
