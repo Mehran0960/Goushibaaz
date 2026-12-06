@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - "scripts/filo_native_republish.cjs"
+      - "scripts/build_filo_cross_platform_reserve.cjs"
+      - "scripts/test_filo_cross_platform_reserve.cjs"
       - "scripts/original_puzzle_queue.cjs"
       - "scripts/test_original_puzzle_queue.cjs"
       - "scripts/original_puzzle_video.cjs"
@@ -66,7 +68,7 @@ jobs:
         run: |
           set -euo pipefail
           git diff --name-only "$BASE_SHA...$HEAD_SHA" > "$RUNNER_TEMP/filo-changed-files.txt"
-          if grep -Eq '^(scripts/filo_native_republish\.cjs|scripts/test_filo_native_republish\.cjs|scripts/original_puzzle_queue\.cjs|scripts/test_original_puzzle_queue\.cjs|scripts/original_puzzle_video\.cjs|content/original-puzzle-bank\.json|scripts/filo_publish_cc0\.cjs|scripts/archive_search\.cjs|scripts/test_archive_search\.cjs|scripts/editorial_content\.cjs|scripts/test_editorial_content\.cjs|scripts/filo_publication_cadence\.cjs|scripts/filo_thumbnail_overlay\.cjs|scripts/test_filo_thumbnail_overlay\.cjs|scripts/filo_external_ingest_due\.cjs|scripts/filo_url_import\.cjs|scripts/test_filo_url_import\.cjs|scripts/test_filo_publication_cadence\.cjs|scripts/test_filo_external_ingest_due\.cjs|\.github/workflows/filo-native-republish\.yml|\.github/workflows/validate-filo-native-republish\.yml|\.github/workflows/publish-approved-video-to-filo\.yml)$' "$RUNNER_TEMP/filo-changed-files.txt"; then
+          if grep -Eq '^(scripts/filo_native_republish\.cjs|scripts/test_filo_native_republish\.cjs|scripts/build_filo_cross_platform_reserve\.cjs|scripts/test_filo_cross_platform_reserve\.cjs|scripts/original_puzzle_queue\.cjs|scripts/test_original_puzzle_queue\.cjs|scripts/original_puzzle_video\.cjs|content/original-puzzle-bank\.json|scripts/filo_publish_cc0\.cjs|scripts/archive_search\.cjs|scripts/test_archive_search\.cjs|scripts/editorial_content\.cjs|scripts/test_editorial_content\.cjs|scripts/filo_publication_cadence\.cjs|scripts/filo_thumbnail_overlay\.cjs|scripts/test_filo_thumbnail_overlay\.cjs|scripts/filo_external_ingest_due\.cjs|scripts/filo_url_import\.cjs|scripts/test_filo_url_import\.cjs|scripts/test_filo_publication_cadence\.cjs|scripts/test_filo_external_ingest_due\.cjs|\.github/workflows/filo-native-republish\.yml|\.github/workflows/validate-filo-native-republish\.yml|\.github/workflows/publish-approved-video-to-filo\.yml)$' "$RUNNER_TEMP/filo-changed-files.txt"; then
             if ! grep -Fxq 'docs/CHANGELOG.md' "$RUNNER_TEMP/filo-changed-files.txt"; then
               echo "::error::Native Filo code/workflow changes require an entry in docs/CHANGELOG.md."
               exit 1
@@ -80,6 +82,8 @@ jobs:
       - name: Check syntax and run regression tests
         run: |
           node --check scripts/filo_native_republish.cjs
+          node --check scripts/build_filo_cross_platform_reserve.cjs
+          node scripts/test_filo_cross_platform_reserve.cjs
           node --check scripts/original_puzzle_queue.cjs
           node scripts/test_original_puzzle_queue.cjs
           node scripts/test_filo_native_republish.cjs
@@ -293,6 +297,14 @@ jobs:
       - name: Persist idempotency ledger after a submission
         if: always() && steps.cadence.outputs.due == 'true'
         run: bash scripts/persist_state_file.sh state/filo-native-republished.json "Record Filo native republish state [skip ci]"
+      - name: Build unified cross-platform Filo candidate reserve
+        if: always() && hashFiles('state/filo-native-republished.json') != ''
+        run: node scripts/build_filo_cross_platform_reserve.cjs
+
+      - name: Persist unified cross-platform Filo candidate reserve
+        if: always() && hashFiles('state/filo-cross-platform-reserve.json') != ''
+        run: bash scripts/persist_state_file.sh state/filo-cross-platform-reserve.json "Refresh unified cross-platform Filo reserve [skip ci]"
+
       - name: Save execution report
         if: always() && steps.cadence.outputs.due == 'true'
         uses: actions/upload-artifact@v4
@@ -302,5 +314,6 @@ jobs:
             out/filo-native-republish.json
             out/filo-global-search-worker.json
             out/filo-external-discovery.json
+            state/filo-cross-platform-reserve.json
           if-no-files-found: warn
           retention-days: 14
