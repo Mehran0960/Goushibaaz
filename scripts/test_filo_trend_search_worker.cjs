@@ -215,7 +215,7 @@ mergeCandidate(measuredState, metricItem(1600, 200, 60));
 assert.equal(measuredState.Speed01.viewMetricHistory.length, 2);
 assert.equal(measuredState.Speed01.playMetricHistory.length, 2);
 assert.equal(candidateGrowthEvidence(measuredState.Speed01, cacheNow).metric, 'plays');
-assert.equal(candidateGrowthEvidence(measuredState.Speed01, cacheNow).tier, 4,
+assert.equal(candidateGrowthEvidence(measuredState.Speed01, cacheNow).tier, 6,
   'measured play velocity must outrank measured view velocity and popularity proxies');
 assert.equal(candidateGrowthEvidence(measuredState.Speed01, cacheNow).velocityPerHour, 100);
 
@@ -246,6 +246,75 @@ mergeCandidate(flatState, viewOnlyItem(5000, 60));
 assert.equal(candidateGrowthEvidence(flatState.ViewOnly1, cacheNow).tier, 0,
   'a measured flat view counter must not be rescued by lifetime popularity per age');
 
+const socialState = {};
+const socialItem = (shares, likes, minutesAfterBase) => ({
+  video_code: 'Social01',
+  title: 'ویدئوی فارسی با تعامل اجتماعی',
+  visit_count: 10000,
+  share_count: shares,
+  favorite_count: likes,
+  created_at: new Date(metricBaseAt - 24 * 3600000).toISOString(),
+  lastMetricsFetchedAt: new Date(metricBaseAt + minutesAfterBase * 60000).toISOString()
+});
+mergeCandidate(socialState, socialItem(10, 20, 0));
+mergeCandidate(socialState, socialItem(50, 80, 60));
+assert.equal(socialState.Social01.shareMetricHistory.length, 2);
+assert.equal(socialState.Social01.favoriteMetricHistory.length, 2);
+assert.equal(candidateGrowthEvidence(socialState.Social01, cacheNow).metric, 'shares');
+assert.equal(candidateGrowthEvidence(socialState.Social01, cacheNow).tier, 4,
+  'measured share velocity is used only after play and view histories are absent');
+
+const likesOnlyState = {};
+const likesOnlyItem = (likes, minutesAfterBase) => ({
+  video_code: 'Likes001',
+  title: 'ویدئوی فارسی با پسندیدن بالا',
+  visit_count: 10000,
+  favorite_count: likes,
+  created_at: new Date(metricBaseAt - 24 * 3600000).toISOString(),
+  lastMetricsFetchedAt: new Date(metricBaseAt + minutesAfterBase * 60000).toISOString()
+});
+mergeCandidate(likesOnlyState, likesOnlyItem(20, 0));
+mergeCandidate(likesOnlyState, likesOnlyItem(100, 60));
+assert.equal(candidateGrowthEvidence(likesOnlyState.Likes001).metric, 'likes');
+assert.equal(candidateGrowthEvidence(likesOnlyState.Likes001).tier, 3,
+  'measured like velocity is used after plays, views and shares');
+
+assert.equal(candidateGrowthEvidence({
+  visit_count: 10000, share_count: 100, favorite_count: 200
+}).metric, 'social_engagement');
+assert.equal(candidateGrowthEvidence({
+  visit_count: 10000, share_count: 100, favorite_count: 200
+}).tier, 2,
+  'weighted like/share engagement is the fallback before views-per-age popularity');
+
+assert.equal(candidateGrowthEvidence({
+  playMetricHistory: [
+    { at: new Date(metricBaseAt).toISOString(), value: 10 },
+    { at: new Date(metricBaseAt + 60 * 60000).toISOString(), value: 10 }
+  ],
+  viewMetricHistory: [
+    { at: new Date(metricBaseAt).toISOString(), value: 100 },
+    { at: new Date(metricBaseAt + 60 * 60000).toISOString(), value: 900 }
+  ],
+  visit_count: 9000,
+  share_count: 2000,
+  favorite_count: 5000
+}).metric, 'plays');
+assert.equal(candidateGrowthEvidence({
+  playMetricHistory: [
+    { at: new Date(metricBaseAt).toISOString(), value: 10 },
+    { at: new Date(metricBaseAt + 60 * 60000).toISOString(), value: 10 }
+  ],
+  viewMetricHistory: [
+    { at: new Date(metricBaseAt).toISOString(), value: 100 },
+    { at: new Date(metricBaseAt + 60 * 60000).toISOString(), value: 900 }
+  ],
+  visit_count: 9000,
+  share_count: 2000,
+  favorite_count: 5000
+}).tier, 0,
+  'a measured flat play counter blocks all lower-priority growth and engagement fallbacks');
+
 const cache = {
   OldViral01: {
     video_code: 'OldViral01', title: 'ویدئوی قدیمی بسیار پربازدید',
@@ -265,7 +334,7 @@ const cache = {
 assert.equal(pruneCandidates(cache, cacheNow), 2);
 assert.deepEqual(Object.keys(cache).sort(), ['FreshSmall1', 'UnknownDate1'],
   'known stale items beyond 30 days are evicted even if highly popular; unknown dates are retained only as discovery leads');
-assert.equal(candidateGrowthEvidence(cache.FreshSmall1, cacheNow).tier, 2);
+assert.equal(candidateGrowthEvidence(cache.FreshSmall1, cacheNow).tier, 1);
 
 const rankingCache = {
   PersianButSlow: {
