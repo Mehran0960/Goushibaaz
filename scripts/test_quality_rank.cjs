@@ -1,7 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const { categoryFor, scoreCandidate, rankCandidates, buildTrendWeights } = require('./quality_rank.cjs');
+const { categoryFor, scoreCandidate, candidateGrowthEvidence, rankCandidates, buildTrendWeights } = require('./quality_rank.cjs');
 const { validateSourceOrientation } = require('./media_format.cjs');
 
 assert.equal(validateSourceOrientation({ width: 1080, height: 1920 }).orientation, 'portrait');
@@ -230,5 +230,65 @@ const ranked = rankCandidates([weak, strong]);
 assert.equal(ranked[0].fileTitle, strong.fileTitle);
 assert.ok(ranked[0].editorialScore > 0);
 assert.equal(ranked[0].editorialTopic, 'sports_skill');
+
+
+const localButSlower = {
+  ...strong,
+  fileTitle: 'Unexpected Persian hidden camera prank with a funny reaction',
+  description: 'A single-event Persian comedy clip with a clear payoff.',
+  views_velocity_per_hour: 100,
+  views_velocity_kind: 'observed',
+  content_locality_score: 4
+};
+const fastMeasured = {
+  ...strong,
+  fileTitle: 'Unexpected football trick shot caught on camera',
+  description: 'A single continuous skill clip with a surprising payoff.',
+  views_velocity_per_hour: 140,
+  views_velocity_kind: 'observed',
+  content_locality_score: 0
+};
+assert.equal(candidateGrowthEvidence(fastMeasured).tier, 2);
+assert.equal(rankCandidates([localButSlower, fastMeasured])[0].fileTitle, fastMeasured.fileTitle,
+  'measured view velocity must outrank stronger Persian/topic fit; editorial quality remains a hard eligibility floor');
+
+const fastButFlat = {
+  ...strong,
+  fileTitle: 'Unexpected football trick shot caught on camera',
+  description: 'A single continuous skill clip with a surprising payoff.',
+  observed_views_per_hour: 0,
+  views_per_hour_proxy: 50000
+};
+const highProxy = {
+  ...localButSlower,
+  views_velocity_per_hour: undefined,
+  views_velocity_kind: undefined,
+  observed_views_per_hour: undefined,
+  views_per_hour_proxy: 50000
+};
+assert.equal(candidateGrowthEvidence(fastButFlat).tier, 0,
+  'a measured flat counter must not be rescued by a cumulative popularity proxy');
+assert.equal(candidateGrowthEvidence(highProxy).tier, 1,
+  'proxy ranking is used only when direct candidate velocity is unavailable');
+
+const measuredVsProxy = rankCandidates([highProxy, fastMeasured]);
+assert.equal(measuredVsProxy[0].fileTitle, fastMeasured.fileTitle,
+  'measured growth must outrank a larger views-per-age proxy');
+
+const sameRateLowAcceleration = {
+  ...fastMeasured,
+  observed_views_per_hour: 100,
+  views_velocity_per_hour: undefined,
+  views_velocity_kind: undefined,
+  views_acceleration_per_hour2: 1
+};
+const sameRateHighAcceleration = {
+  ...sameRateLowAcceleration,
+  fileTitle: 'Unexpected sports trick shot with a surprising final result',
+  views_acceleration_per_hour2: 5
+};
+assert.equal(rankCandidates([sameRateLowAcceleration, sameRateHighAcceleration])[0].fileTitle,
+  sameRateHighAcceleration.fileTitle,
+  'measured acceleration breaks ties after the measured velocity rate');
 
 console.log('QUALITY_RANK_TESTS_PASSED');

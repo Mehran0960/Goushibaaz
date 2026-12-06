@@ -34,13 +34,21 @@
     ]
   },
   "ranking_order": [
-    "Persian audience fit, clear subject, and short-form editorial quality",
-    "verified candidate-level play-count acceleration",
-    "candidate-level view-count acceleration only when play acceleration is unavailable",
-    "freshness and format suitability",
-    "measured trend demand and local relevance",
-    "category diversity"
+    "Verified candidate-level play-count velocity; measured play-count acceleration breaks ties",
+    "Verified candidate-level view-count velocity only when play-count velocity is unavailable or independently confirmed stalled",
+    "When direct candidate velocity is unavailable, use bounded views-per-hour proxies and corroborated topic growth as lower-confidence discovery signals",
+    "Freshness and vertical/format suitability",
+    "Persian-audience relevance, source-specific hook, watchability, and editorial quality",
+    "Measured trend demand and category diversity"
   ],
+  "ranking_evidence_policy": {
+    "measured_play_velocity_first": true,
+    "measured_view_velocity_is_fallback": true,
+    "measured_acceleration_is_a_tiebreaker": true,
+    "popularity_proxy_only_when_candidate_velocity_is_unavailable": true,
+    "editorial_quality_floor_remains_mandatory": true,
+    "rights_verification_remains_a_hard_publication_gate": true
+  },
   "rights_gate": {
     "require_verified_republication_rights": true,
     "accepted_licenses": [

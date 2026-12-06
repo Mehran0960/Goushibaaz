@@ -193,6 +193,69 @@ function ageHours(candidate, nowMs = Date.now()) {
   return Number.isFinite(timestamp) ? Math.max(0, (nowMs - timestamp) / 3600000) : null;
 }
 
+function candidateGrowthEvidence(candidate) {
+  const c = candidate || {};
+  const numericIfPresent = (...values) => {
+    for (const value of values) {
+      if (value === undefined || value === null || value === '') continue;
+      const parsed = safeNumber(value);
+      if (parsed !== null) return parsed;
+    }
+    return null;
+  };
+  const observedPlayRate = numericIfPresent(c.observed_plays_per_hour, c.observedPlaysPerHour);
+  const genericPlayRate = numericIfPresent(c.plays_velocity_per_hour, c.playsVelocityPerHour);
+  const playRate = observedPlayRate !== null ? observedPlayRate : genericPlayRate;
+  const playKind = String(
+    c.plays_velocity_kind ?? c.play_velocity_kind ?? c.playsVelocityKind ?? ''
+  ).toLowerCase();
+  const playMeasured = playRate !== null && (
+    observedPlayRate !== null || /observed|measured|verified|trusted/.test(playKind)
+  );
+  const observedViewRate = numericIfPresent(c.observed_views_per_hour, c.observedViewsPerHour);
+  const genericViewRate = numericIfPresent(c.views_velocity_per_hour, c.viewsVelocityPerHour);
+  const viewRate = observedViewRate !== null ? observedViewRate : genericViewRate;
+  const viewKind = String(
+    c.views_velocity_kind ?? c.view_velocity_kind ?? c.viewsVelocityKind ?? ''
+  ).toLowerCase();
+  const viewMeasured = viewRate !== null && (
+    observedViewRate !== null || /observed|measured|verified|trusted/.test(viewKind)
+  );
+  const playAcceleration = safeNumber(
+    c.plays_acceleration_per_hour2 ?? c.play_acceleration_per_hour2 ??
+    c.playsAccelerationPerHour2
+  );
+  const viewAcceleration = safeNumber(
+    c.views_acceleration_per_hour2 ?? c.view_acceleration_per_hour2 ??
+    c.viewsAccelerationPerHour2
+  );
+
+  // A measured zero/negative play rate is authoritative: do not replace it
+  // with a flattering view counter or cumulative-popularity proxy.
+  if (playMeasured) {
+    return {
+      tier: playRate > 0 ? 3 : 0,
+      metric: 'plays',
+      velocity: playRate,
+      acceleration: playAcceleration ?? Number.NEGATIVE_INFINITY
+    };
+  }
+  if (viewMeasured) {
+    return {
+      tier: viewRate > 0 ? 2 : 0,
+      metric: 'views',
+      velocity: viewRate,
+      acceleration: viewAcceleration ?? Number.NEGATIVE_INFINITY
+    };
+  }
+
+  const proxy = safeNumber(c.views_per_hour_proxy ?? c.viewsPerHourProxy);
+  if (proxy !== null && proxy > 0) {
+    return { tier: 1, metric: 'views_proxy', velocity: proxy, acceleration: Number.NEGATIVE_INFINITY };
+  }
+  return { tier: 0, metric: 'unmeasured', velocity: -1, acceleration: Number.NEGATIVE_INFINITY };
+}
+
 function scoreCandidate(candidate, options = {}) {
   const c = candidate || {};
   const text = candidateText(c);
@@ -350,7 +413,14 @@ function rankCandidates(candidates, options = {}) {
   return (Array.isArray(candidates) ? candidates : [])
     .map(candidate => ({ candidate, ranking: scoreCandidate(candidate, options) }))
     .filter(item => item.ranking.eligible)
-    .sort((a, b) => b.ranking.score - a.ranking.score)
+    .sort((a, b) => {
+      const growthA = candidateGrowthEvidence(a.candidate);
+      const growthB = candidateGrowthEvidence(b.candidate);
+      if (growthA.tier !== growthB.tier) return growthB.tier - growthA.tier;
+      if (growthA.velocity !== growthB.velocity) return growthB.velocity - growthA.velocity;
+      if (growthA.acceleration !== growthB.acceleration) return growthB.acceleration - growthA.acceleration;
+      return b.ranking.score - a.ranking.score;
+    })
     .map(({ candidate, ranking }) => ({
       ...candidate,
       editorialScore: ranking.score,
@@ -394,4 +464,4 @@ function buildTrendWeights(snapshot, nowMs = Date.now()) {
   return totals;
 }
 
-module.exports = { categoryFor, scoreCandidate, rankCandidates, buildTrendWeights };
+module.exports = { categoryFor, scoreCandidate, candidateGrowthEvidence, rankCandidates, buildTrendWeights };
