@@ -1282,7 +1282,7 @@ const MIN_TREND_FALLBACK_SCORE = 35;
 
 // Tier three is only for cases where independent velocity cannot be measured.
 // Never let a weak measured rate bypass the primary growth gate. The fallback
-// still requires a recent, popular item backed by a current platform trend signal.
+// allows a dated, popular back-catalog item only with a fresh platform trend signal.
 function isPermissionHintFallbackCandidate(entry) {
   if (!entry || !entry.item) return false;
   const age = Number(entry.ageHours);
@@ -1646,8 +1646,9 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     entry.momentumScore = candidateMomentumScore(entry);
     return entry;
   }).filter(entry => {
-    // Automatic publication is restricted to reliably dated content whose conservative
-    // age bound is fully inside the last seven days. Unknown and older dates are discovery-only.
+    // The primary window is seven days. A dated back-catalog item may enter only
+    // when it has a current high counter and still passes the measured-velocity
+    // or trend-plus-popularity fallback; unknown-age items remain excluded.
     return isWithinFiloLookback(entry.item, nowMs) ||
       isWithinFiloTrendBackfillWindow(entry.item, nowMs);
   });
@@ -1683,7 +1684,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       rankingScore: Math.round(rankingScore * 100) / 100
     };
   }).sort((a, b) => {
-    // Only candidates with measured positive play acceleration (or the explicit
+    // Only candidates with measured positive play velocity (or the explicit
     // view fallback) receive a momentum tier; cumulative counters are never a tier.
     if (a.rankingTier !== b.rankingTier) return b.rankingTier - a.rankingTier;
     if (Math.abs(b.rankingScore - a.rankingScore) > 0.001) {
@@ -4364,14 +4365,16 @@ async function main() {
     report.discovery.rankedCandidates = ranked.length;
     report.discovery.measuredCandidates = ranked.filter(entry => entry.hasMeasuredGrowth).length;
     report.discovery.accelerationFilter = {
-      mode: 'age_adaptive_velocity_and_acceleration',
+      mode: 'measured_velocity_primary_with_acceleration_bonus',
       minimumIndependentSamples: MIN_ACCELERATION_SAMPLES,
       permissionHintFallbackMaximumAgeHours: MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS,
+      trendBackfillMaximumAgeHours: CATEGORY_TREND_BACKFILL_HOURS,
       permissionHintFallbackMaximumCandidates: MAX_PERMISSION_HINT_FALLBACK_CANDIDATES,
       permissionHintFallbackRequiresCurrentNumericCounter: true,
       positiveFeedPermissionHintRequired: false,
-      minimumVelocityPerMinuteByAge: { fresh_24h: 0.05, age_24_to_72h: 0.05, older_than_72h_or_unknown: 0.12 },
-      positiveAccelerationRequiredBeyond24Hours: true,
+      minimumVelocityPerMinuteByAge: { all_known_ages: MIN_MEASURED_VELOCITY_PER_MINUTE, unknown_age: 0.12 },
+      positiveAccelerationRequiredBeyond24Hours: false,
+      accelerationIsRankingBonusOnly: true,
       candidatesEvaluated: ranked.length,
       candidatesBelowMinimumVelocity: ranked.filter(entry =>
         entry.recencyMomentumEvidence.reason === 'age_adjusted_velocity_below_minimum'
