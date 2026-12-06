@@ -117,6 +117,16 @@ const weakMeasuredCandidate = {
   externalTopicTrendScore: 90,
   topicDemandScore: 80
 };
+const measuredRateWithoutAcceleration = {
+  item: { video_code: 'MeasuredRate01', can_republish: true },
+  ageHours: 30,
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: true, value: 5000 },
+  momentum: { playsPerMinute: null, viewsPerMinute: 0.02, viewsSampleCount: 3, sampleCount: 3 },
+  accelerationEvidence: { metric: null, velocityPerMinute: null, sampleCount: 3 },
+  externalTopicTrendScore: 90,
+  topicDemandScore: 80
+};
 const lowTrendCandidate = {
   item: { video_code: 'LowTrend01', can_republish: true },
   ageHours: 30,
@@ -136,7 +146,7 @@ const tooOldCandidate = {
   topicDemandScore: 80
 };
 const detailQueueResult = buildCandidateDetailCheckQueue(
-  [measuredCandidate, hintedCandidateA, weakMeasuredCandidate, lowTrendCandidate, tooOldCandidate],
+  [measuredCandidate, hintedCandidateA, weakMeasuredCandidate, measuredRateWithoutAcceleration, lowTrendCandidate, tooOldCandidate],
   [measuredCandidate]
 );
 assert.deepEqual(
@@ -148,6 +158,8 @@ assert.equal(detailQueueResult.permissionHintFallback.length, 1,
   'only a recent, high-view candidate with a strong current trend signal may enter the fallback queue');
 assert.equal(isPermissionHintFallbackCandidate(weakMeasuredCandidate), false,
   'a measured but weak velocity must never bypass the primary growth threshold');
+assert.equal(isPermissionHintFallbackCandidate(measuredRateWithoutAcceleration), false,
+  'an observed view rate must not be reclassified as unavailable merely because acceleration cannot yet be measured');
 assert.equal(isPermissionHintFallbackCandidate(lowTrendCandidate), false,
   'high absolute views without a meaningful trend signal are insufficient');
 assert.equal(isPermissionHintFallbackCandidate(tooOldCandidate), false,
