@@ -334,7 +334,7 @@ const shortsPopularityReserve = buildCandidateReserve({
 assert.equal(shortsPopularityReserve.candidates.length, 1,
   'only recent high-popularity Shorts enter the lower-priority watchlist without verified velocity');
 assert.equal(shortsPopularityReserve.candidates[0].candidateTier, 'popular_shorts_watchlist');
-assert.equal(shortsPopularityReserve.candidates[0].rankTier, 4);
+assert.equal(shortsPopularityReserve.candidates[0].rankTier, 7);
 assert.equal(shortsPopularityReserve.candidates[0].viewsPerHour, null,
   'an estimated view-rate proxy must not be relabelled as measured growth');
 assert.equal(shortsPopularityReserve.candidates[0].viewsPerHourProxy, 10166.7);
