@@ -61,13 +61,13 @@ def growth_evidence(candidate):
     # A measured counter is authoritative, even when flat/negative: never let
     # a lower-priority metric or popularity proxy conceal it.
     if plays is not None:
-        return (5 if plays > 0 else -1), plays, play_acceleration if play_acceleration is not None else -1e30
+        return (5 if plays > 0 else -3), plays, play_acceleration if play_acceleration is not None else -1e30
     if views is not None:
-        return (4 if views > 0 else -1), views, view_acceleration if view_acceleration is not None else -1e30
+        return (4 if views > 0 else -3), views, view_acceleration if view_acceleration is not None else -1e30
     if shares is not None:
-        return (3 if shares > 0 else -1), shares, share_acceleration if share_acceleration is not None else -1e30
+        return (3 if shares > 0 else -3), shares, share_acceleration if share_acceleration is not None else -1e30
     if likes is not None:
-        return (2 if likes > 0 else -1), likes, like_acceleration if like_acceleration is not None else -1e30
+        return (2 if likes > 0 else -3), likes, like_acceleration if like_acceleration is not None else -1e30
     if engagement_rate is not None and engagement_rate >= 1:
         return 1, engagement_rate, -1e30
 
