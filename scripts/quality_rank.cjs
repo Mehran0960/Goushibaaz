@@ -195,27 +195,31 @@ function ageHours(candidate, nowMs = Date.now()) {
 
 function candidateGrowthEvidence(candidate) {
   const c = candidate || {};
-  const playRate = safeNumber(
-    c.plays_velocity_per_hour ?? c.playsVelocityPerHour ??
-    c.observed_plays_per_hour ?? c.observedPlaysPerHour
-  );
+  const numericIfPresent = (...values) => {
+    for (const value of values) {
+      if (value === undefined || value === null || value === '') continue;
+      const parsed = safeNumber(value);
+      if (parsed !== null) return parsed;
+    }
+    return null;
+  };
+  const observedPlayRate = numericIfPresent(c.observed_plays_per_hour, c.observedPlaysPerHour);
+  const genericPlayRate = numericIfPresent(c.plays_velocity_per_hour, c.playsVelocityPerHour);
+  const playRate = observedPlayRate !== null ? observedPlayRate : genericPlayRate;
   const playKind = String(
     c.plays_velocity_kind ?? c.play_velocity_kind ?? c.playsVelocityKind ?? ''
   ).toLowerCase();
   const playMeasured = playRate !== null && (
-    /observed|measured|verified|trusted/.test(playKind) ||
-    c.observed_plays_per_hour !== undefined || c.observedPlaysPerHour !== undefined
+    observedPlayRate !== null || /observed|measured|verified|trusted/.test(playKind)
   );
-  const viewRate = safeNumber(
-    c.views_velocity_per_hour ?? c.viewsVelocityPerHour ??
-    c.observed_views_per_hour ?? c.observedViewsPerHour
-  );
+  const observedViewRate = numericIfPresent(c.observed_views_per_hour, c.observedViewsPerHour);
+  const genericViewRate = numericIfPresent(c.views_velocity_per_hour, c.viewsVelocityPerHour);
+  const viewRate = observedViewRate !== null ? observedViewRate : genericViewRate;
   const viewKind = String(
     c.views_velocity_kind ?? c.view_velocity_kind ?? c.viewsVelocityKind ?? ''
   ).toLowerCase();
   const viewMeasured = viewRate !== null && (
-    /observed|measured|verified|trusted/.test(viewKind) ||
-    c.observed_views_per_hour !== undefined || c.observedViewsPerHour !== undefined
+    observedViewRate !== null || /observed|measured|verified|trusted/.test(viewKind)
   );
   const playAcceleration = safeNumber(
     c.plays_acceleration_per_hour2 ?? c.play_acceleration_per_hour2 ??
