@@ -1357,6 +1357,8 @@ function candidateAccelerationEvidence(entry) {
 }
 const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = CATEGORY_TREND_BACKFILL_HOURS;
 const MAX_PERMISSION_HINT_FALLBACK_CANDIDATES = 12;
+const MIN_SHARE_FALLBACK_COUNT = 20;
+const MAX_SHARE_FALLBACK_CANDIDATES = 12;
 const MIN_TREND_FALLBACK_VIEW_COUNT = 500;
 const MIN_TREND_FALLBACK_SCORE = 35;
 
@@ -1378,16 +1380,22 @@ function isPermissionHintFallbackCandidate(entry) {
   const hasMeasuredPlayVelocity = momentum.playsPerMinute !== null &&
     momentum.playsPerMinute !== undefined && momentum.playsPerMinute !== '' &&
     Number.isFinite(Number(momentum.playsPerMinute)) &&
-    Math.trunc(num(momentum.playsSampleCount ?? momentum.sampleCount, 0)) >= 2;
+    Math.trunc(num(momentum.playsSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES;
   const hasMeasuredViewVelocity = momentum.viewsPerMinute !== null &&
     momentum.viewsPerMinute !== undefined && momentum.viewsPerMinute !== '' &&
     Number.isFinite(Number(momentum.viewsPerMinute)) &&
-    Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= 2;
+    Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES;
   const hasMeasuredShareVelocity = momentum.sharesPerMinute !== null &&
     momentum.sharesPerMinute !== undefined && momentum.sharesPerMinute !== '' &&
     Number.isFinite(Number(momentum.sharesPerMinute)) &&
-    Math.trunc(num(momentum.sharesSampleCount ?? momentum.sampleCount, 0)) >= 2;
-  if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity || hasMeasuredViewVelocity || hasMeasuredShareVelocity) return false;
+    Math.trunc(num(momentum.sharesSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES;
+  const hasHighShareFallback = Boolean(entry.shareMetric && entry.shareMetric.available === true &&
+    Number(entry.shareMetric.value) >= MIN_SHARE_FALLBACK_COUNT &&
+    !(['plays', 'views'].includes(acceleration.metric) &&
+      measuredVelocity !== null && measuredVelocity !== undefined && measuredVelocity !== '' &&
+      measuredSampleCount >= MIN_ACCELERATION_SAMPLES && Number.isFinite(Number(measuredVelocity))));
+  if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity || hasMeasuredViewVelocity ||
+      hasMeasuredShareVelocity || hasHighShareFallback) return false;
 
   const views = entry.viewMetric;
   if (!views || views.available !== true || !Number.isFinite(Number(views.value)) ||
@@ -1401,22 +1409,65 @@ function isPermissionHintFallbackCandidate(entry) {
 }
 
 function buildCandidateDetailCheckQueue(ranked = [], accelerationQualified = []) {
+  const sharePopularityFallback = (Array.isArray(ranked) ? ranked : [])
+    .filter(entry => {
+      const age = Number(entry && entry.ageHours);
+      if (!entry || !entry.item || !Number.isFinite(age) || age < 0 ||
+          age > CATEGORY_LOOKBACK_HOURS || !entry.shareMetric || entry.shareMetric.available !== true) return false;
+      const evidence = entry.accelerationEvidence || {};
+      const momentum = entry.momentum || {};
+      const higherTierVelocityMeasured = (
+        ['plays', 'views'].includes(evidence.metric) &&
+        evidence.velocityPerMinute !== null && evidence.velocityPerMinute !== undefined &&
+        evidence.velocityPerMinute !== '' &&
+        Math.trunc(num(evidence.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES &&
+        Number.isFinite(Number(evidence.velocityPerMinute))
+      ) || (
+        momentum.playsPerMinute !== null && momentum.playsPerMinute !== undefined &&
+        momentum.playsPerMinute !== '' && Number.isFinite(Number(momentum.playsPerMinute)) &&
+        Math.trunc(num(momentum.playsSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES
+      ) || (
+        momentum.viewsPerMinute !== null && momentum.viewsPerMinute !== undefined &&
+        momentum.viewsPerMinute !== '' && Number.isFinite(Number(momentum.viewsPerMinute)) &&
+        Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES
+      ) || (
+        momentum.sharesPerMinute !== null && momentum.sharesPerMinute !== undefined &&
+        momentum.sharesPerMinute !== '' && Number.isFinite(Number(momentum.sharesPerMinute)) &&
+        Math.trunc(num(momentum.sharesSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES
+      );
+      return !higherTierVelocityMeasured &&
+        Number.isFinite(Number(entry.shareMetric.value)) &&
+        Number(entry.shareMetric.value) >= MIN_SHARE_FALLBACK_COUNT;
+    })
+    .sort((a, b) =>
+      Number(b.shareMetric.value) - Number(a.shareMetric.value) ||
+      Number(b.rankingScore || 0) - Number(a.rankingScore || 0)
+    )
+    .slice(0, MAX_SHARE_FALLBACK_CANDIDATES);
+  const shareCodes = new Set(sharePopularityFallback.map(entry =>
+    String(entry.item.video_code || entry.item.videoCode || entry.item.code || '').trim()
+  ));
   const permissionHintFallback = (Array.isArray(ranked) ? ranked : [])
     .filter(isPermissionHintFallbackCandidate)
+    .filter(entry => !shareCodes.has(
+      String(entry && entry.item && (entry.item.video_code || entry.item.videoCode || entry.item.code) || '').trim()
+    ))
     .sort((a, b) => Number(isFlag(b.item.can_republish)) - Number(isFlag(a.item.can_republish)))
     .slice(0, MAX_PERMISSION_HINT_FALLBACK_CANDIDATES);
   const queue = [];
   const seen = new Set();
   for (const entry of [
     ...(Array.isArray(accelerationQualified) ? accelerationQualified : []),
+    ...sharePopularityFallback,
     ...permissionHintFallback
   ]) {
-    const code = String(entry && entry.item && entry.item.video_code || '').trim();
+    const code = String(entry && entry.item &&
+      (entry.item.video_code || entry.item.videoCode || entry.item.code) || '').trim();
     if (!code || seen.has(code)) continue;
     seen.add(code);
     queue.push(entry);
   }
-  return { permissionHintFallback, candidatesForDetailCheck: queue };
+  return { permissionHintFallback, sharePopularityFallback, candidatesForDetailCheck: queue };
 }
 
 function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
@@ -1438,13 +1489,34 @@ function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
     const fallbackEligible = isPermissionHintFallbackCandidate(entry);
     const velocityQualified = Boolean(entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed);
     const acceleration = entry.accelerationEvidence || {};
+    const momentum = entry.momentum || {};
+    const higherTierVelocityMeasured = (['plays', 'views'].includes(acceleration.metric) &&
+      acceleration.velocityPerMinute !== null && acceleration.velocityPerMinute !== undefined &&
+      acceleration.velocityPerMinute !== '' &&
+      Math.trunc(num(acceleration.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES &&
+      Number.isFinite(Number(acceleration.velocityPerMinute))) ||
+      (momentum.playsPerMinute !== null && momentum.playsPerMinute !== undefined &&
+        momentum.playsPerMinute !== '' && Number.isFinite(Number(momentum.playsPerMinute)) &&
+        Math.trunc(num(momentum.playsSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES) ||
+      (momentum.viewsPerMinute !== null && momentum.viewsPerMinute !== undefined &&
+        momentum.viewsPerMinute !== '' && Number.isFinite(Number(momentum.viewsPerMinute)) &&
+        Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES) ||
+      (momentum.sharesPerMinute !== null && momentum.sharesPerMinute !== undefined &&
+        momentum.sharesPerMinute !== '' && Number.isFinite(Number(momentum.sharesPerMinute)) &&
+        Math.trunc(num(momentum.sharesSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES);
+    const age = Number(entry.ageHours);
+    const shareFallbackEligible = Boolean(Number.isFinite(age) && age >= 0 &&
+      age <= CATEGORY_LOOKBACK_HOURS && entry.shareMetric && entry.shareMetric.available === true &&
+      Number(entry.shareMetric.value) >= MIN_SHARE_FALLBACK_COUNT && !higherTierVelocityMeasured);
     const reserveStatus = velocityQualified
       ? 'measured_velocity_qualified'
-      : fallbackEligible
-        ? 'trend_plus_popularity_fallback'
-        : acceleration.metric
-          ? 'measured_velocity_watch'
-          : 'awaiting_independent_samples';
+      : shareFallbackEligible
+        ? 'share_popularity_fallback'
+        : fallbackEligible
+          ? 'trend_plus_popularity_fallback'
+          : acceleration.metric
+            ? 'measured_velocity_watch'
+            : 'awaiting_independent_samples';
     const sampleCount = Math.max(
       Math.trunc(num(entry.momentum && entry.momentum.playsSampleCount, 0)),
       Math.trunc(num(entry.momentum && entry.momentum.viewsSampleCount, 0)),
@@ -1487,9 +1559,10 @@ function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
     .sort((a, b) => {
       const priority = {
         measured_velocity_qualified: 4,
-        trend_plus_popularity_fallback: 3,
-        measured_velocity_watch: 2,
-        awaiting_independent_samples: 1
+        share_popularity_fallback: 3,
+        trend_plus_popularity_fallback: 2,
+        measured_velocity_watch: 1,
+        awaiting_independent_samples: 0
       };
       return (priority[b.reserveStatus] || 0) - (priority[a.reserveStatus] || 0) ||
         Number(b.rankingScore || 0) - Number(a.rankingScore || 0) ||
@@ -4496,7 +4569,7 @@ async function main() {
     );
     // Keep permission-hint fallbacks behind measured candidates. Candidate-specific
     // denials must not end the cycle while other sources may still be authorized.
-    const { permissionHintFallback, candidatesForDetailCheck } =
+    const { permissionHintFallback, sharePopularityFallback, candidatesForDetailCheck } =
       buildCandidateDetailCheckQueue(ranked, accelerationQualified);
     const nativeCandidateReserve = buildNativeCandidateReserve(state, ranked, cycleAt);
     const nativeReserveStatusCounts = nativeCandidateReserve.reduce((counts, item) => {
@@ -4516,6 +4589,7 @@ async function main() {
         velocityPerMinute: item.velocityPerMinute,
         plays: item.playCount,
         views: item.viewCount,
+        shares: item.shareCount,
         trendScore: item.externalTopicTrendScore,
         observedThisCycle: item.observedThisCycle
       }))
@@ -4528,6 +4602,11 @@ async function main() {
       permissionHintFallbackMaximumAgeHours: MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS,
       trendBackfillMaximumAgeHours: CATEGORY_TREND_BACKFILL_HOURS,
       permissionHintFallbackMaximumCandidates: MAX_PERMISSION_HINT_FALLBACK_CANDIDATES,
+      sharePopularityFallbackMaximumCandidates: MAX_SHARE_FALLBACK_CANDIDATES,
+      minimumSharePopularityFallbackCount: MIN_SHARE_FALLBACK_COUNT,
+      sharePopularityFallbackMaximumAgeHours: CATEGORY_LOOKBACK_HOURS,
+      sharePopularityFallbackCandidates: sharePopularityFallback.length,
+      sharePopularityFallbackRequiresUnmeasurablePlayAndViewVelocity: true,
       permissionHintFallbackRequiresCurrentNumericCounter: true,
       positiveFeedPermissionHintRequired: false,
       minimumVelocityPerMinuteByAge: {
@@ -4572,6 +4651,7 @@ async function main() {
       ).length,
       accelerationQualifiedCandidates: accelerationQualified.length,
       permissionHintFallbackCandidates: permissionHintFallback.length,
+      sharePopularityFallbackCandidates: sharePopularityFallback.length,
       cumulativeOnlyFallbackExcluded: ranked.filter(entry =>
         ['cumulative_play_fallback', 'cumulative_view_fallback', 'freshness_fallback'].includes(
           entry.selectionMode
@@ -4581,12 +4661,26 @@ async function main() {
     };
     report.discovery.accelerationQualifiedCandidates = accelerationQualified.length;
     report.discovery.permissionHintFallbackCandidates = permissionHintFallback.length;
-    report.discovery.selectionFallbackUsed = !accelerationQualified.length && permissionHintFallback.length > 0;
+    report.discovery.selectionFallbackUsed = !accelerationQualified.length &&
+      (sharePopularityFallback.length > 0 || permissionHintFallback.length > 0);
     report.discovery.selectionMode = accelerationQualified.length
       ? 'measured_velocity'
-      : permissionHintFallback.length
-        ? 'explicit_republish_permission_hint_after_metric_stall'
-        : 'no_publish_candidate';
+      : sharePopularityFallback.length
+        ? 'cumulative_share_count_fallback'
+        : permissionHintFallback.length
+          ? 'explicit_republish_permission_hint_after_metric_stall'
+          : 'no_publish_candidate';
+    report.discovery.topSharePopularityFallback = sharePopularityFallback.slice(0, 10).map(entry => ({
+      code: String(entry.item.video_code || entry.item.videoCode || entry.item.code),
+      title: String(entry.item.title || '').slice(0, 160),
+      cumulativeShares: entry.shareMetric && entry.shareMetric.available ? entry.shareMetric.value : null,
+      playVelocityAvailable: entry.momentum && entry.momentum.playsPerMinute != null &&
+        Math.trunc(num(entry.momentum.playsSampleCount ?? entry.momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES,
+      viewVelocityAvailable: entry.momentum && entry.momentum.viewsPerMinute != null &&
+        Math.trunc(num(entry.momentum.viewsSampleCount ?? entry.momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES,
+      ageHours: entry.ageHours,
+      feedTag: entry.item.feed_tag_label || entry.item.feed_tag || null
+    }));
     report.discovery.topPermissionHintFallback = permissionHintFallback.slice(0, 10).map(entry => ({
       code: String(entry.item.video_code),
       title: String(entry.item.title || '').slice(0, 160),
@@ -4607,11 +4701,14 @@ async function main() {
       feedHintScore: entry.feedHintScore,
       cumulativePlays: entry.playMetric.value,
       cumulativeViews: entry.viewMetric.value,
+      cumulativeShares: entry.shareMetric.value,
       rankingMetric: entry.rankingMetric,
       hasPlayCounter: entry.momentum.playCounterPresent === true,
       playsPerMinute: entry.momentum.playsPerMinute,
       playAccelerationPerMinute: entry.momentum.playsAccelerationPerMinute || 0,
       viewsPerMinute: entry.momentum.viewsPerMinute,
+      sharesPerMinute: entry.momentum.sharesPerMinute,
+      shareAccelerationPerMinute: entry.momentum.sharesAccelerationPerMinute || 0,
       viewAccelerationPerMinute: entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute ?? 0,
       audienceFit: entry.audienceFit,
       feedTag: entry.item.feed_tag || null,
