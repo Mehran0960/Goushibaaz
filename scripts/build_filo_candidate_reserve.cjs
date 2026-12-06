@@ -276,9 +276,13 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   const explicitPlayVelocity = numberOrNull(firstDefined(item, [
     'plays_velocity_per_hour', 'play_velocity_per_hour', 'playsPerHour', 'playVelocityPerHour'
   ]));
-  const shortsObservedViewVelocity = numberOrNull(firstDefined(item, [
+  const rawShortsObservedViewVelocity = numberOrNull(firstDefined(item, [
     'observed_views_per_hour', 'observedViewsPerHour'
   ]));
+  // Some Shorts exports use numeric zero as a placeholder when no repeated
+  // counter sample exists; only a positive value is a usable velocity signal.
+  const shortsObservedViewVelocity = rawShortsObservedViewVelocity !== null &&
+    rawShortsObservedViewVelocity > 0 ? rawShortsObservedViewVelocity : null;
   const viewsPerHourProxy = numberOrNull(firstDefined(item, [
     'views_per_hour_proxy', 'viewsPerHourProxy'
   ]));
