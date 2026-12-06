@@ -330,9 +330,10 @@ function scoreCandidate(candidate, options = {}) {
   const configuredBase = safeNumber(AUDIENCE_WEIGHTS[topic]);
   let score = configuredBase !== null ? configuredBase : (topicInfo ? topicInfo.base : 20);
   reasons.push('iranian_audience_topic:' + topic);
-  const topicPenalty = topic === 'news_current_affairs' ? 26
-    : topic === 'history_politics' ? 14
-      : topic === 'society_law' ? 10 : 0;
+  // Keep political/current-affairs discovery available when the source has
+  // a specific, verifiable hook; these clips simply lose ties to entertainment.
+  const topicPenalty = topic === 'news_current_affairs' ? 4
+    : topic === 'history_politics' ? 2 : 0;
   if (topicPenalty) {
     score -= topicPenalty;
     reasons.push('deprioritized_low_fit_topic:-' + topicPenalty);
