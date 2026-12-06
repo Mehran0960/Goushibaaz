@@ -546,12 +546,82 @@ function markMetadataPolicyRetry(ledger, code, now = Date.now()) {
   return true;
 }
 
+function editorialQualityAssessment(item) {
+  const title = String(item && (item.title || item.video_title || item.name) || '').trim();
+  const text = [
+    title,
+    item && item.description,
+    item && item.category_name,
+    item && item.category_title,
+    item && item.feed_tag_label
+  ].filter(Boolean).join(' ').replace(/\\s+/g, ' ').trim();
+  const persianCharacters = (text.match(/[\\u0600-\\u06FF]/g) || []).length;
+  const titleTokens = title.match(/[\\p{L}\\p{N}]+/gu) || [];
+  const substantiveTokens = titleTokens.filter(token => token.length > 1);
+  let score = 55;
+  const reasons = [];
+
+  if (persianCharacters >= 6) {
+    score += 15;
+    reasons.push('persian_metadata_signal');
+  } else {
+    score -= 30;
+    reasons.push('weak_persian_language_signal');
+  }
+  if (title.length >= 20 && substantiveTokens.length >= 4) {
+    score += 10;
+    reasons.push('clear_subject_title');
+  } else if (title.length < 14 || substantiveTokens.length < 3) {
+    score -= 15;
+    reasons.push('low_information_title');
+  }
+
+  if (/(?:طنز|خنده|کمدی|شوخی|چالش|واکنش|غافلگیر|غیرمنتظره|دوربین.?مخفی|ترفند|مهارت|آشپزی|حیوان|گربه|سگ|ورزش|حرکت نمایشی|کاردستی|بازسازی|خطای دید|معما|satisfying|prank|comedy|reaction|unexpected|animals?|sports? skill)/i.test(text)) {
+    score += 15;
+    reasons.push('strong_entertainment_or_visual_hook');
+  }
+
+  if (/(?:تبلیغ|اسپانسر|کد تخفیف|فروش ویژه|برای خرید|لینک خرید|لینک در بیو|ثبت.?نام کنید|buy now|shop now|promo code|sponsored|affiliate)/i.test(text)) {
+    score -= 55;
+    reasons.push('promotional_or_low_value_advertising');
+  }
+  if (/(?:اعتراف به قتل|قتل|قاتل|جسد|جنایت|چاقوکشی|تیراندازی|اعدام|قتل عام|تصادف مرگبار|حادثه مرگبار|قتل خانوادگی|murder|homicide|dead body|massacre)/i.test(text)) {
+    score -= 55;
+    reasons.push('crime_or_tragedy_news');
+  } else if (/(?:خبر فوری|اخبار|گزارش خبری|تحلیل سیاسی|انتخابات|سیاست|سیاسی|مجلس|دولت|جنگ|درگیری نظامی|breaking news|politics|election|war report)/i.test(text)) {
+    score -= 25;
+    reasons.push('current_affairs_not_primary_entertainment');
+  }
+  if (/(?:سریال.{0,30}قسمت|قسمت\\s*[0-9۰-۹]+|قسمت جدید|قسمت کامل|فیلم کامل|پخش کامل|full episode|episode \\d+|full movie)/i.test(text)) {
+    score -= 35;
+    reasons.push('episodic_or_full_length_content');
+  }
+  if (/(?:آهنگ|موزیک ویدیو|نماهنگ|ترانه|song|music video|official audio)/i.test(text) &&
+      !/(?:طنز|واکنش|رقص|مهارت|اجرای زنده|طنزآمیز|parody|comedy|reaction)/i.test(text)) {
+    score -= 25;
+    reasons.push('music_only_content');
+  }
+  if (/(?:کلیپ استوری تولد|تبریک تولد متولدین|متولدین [0-9۰-۹]+|ویدئوی جدید|کلیپ جدید|video clip|viral clip)/i.test(text)) {
+    score -= 20;
+    reasons.push('generic_or_filler_content');
+  }
+
+  score = Math.max(0, Math.min(100, Math.round(score)));
+  return {
+    score,
+    eligible: score >= 50,
+    persianCharacterCount: persianCharacters,
+    reasons
+  };
+}
+
 function feedCandidateEligible(item, ledger) {
   if (!item || typeof item !== 'object') return false;
   const code = String(item.video_code || item.videoCode || item.code || '').trim();
   if (!/^[A-Za-z0-9_-]{5,40}$/.test(code)) return false;
   if (isSourceAlreadyAttempted(ledger, code)) return false;
   if (policyTextRiskReason(item)) return false;
+  if (!editorialQualityAssessment(item).eligible) return false;
 
   // Different Filo IDs can point to the same underlying story or clip.
   // Check all stored title variants before spending detail/API calls or publishing.
@@ -590,7 +660,7 @@ function summarizeFeedGateSignals(items, ledger) {
     flags: Object.fromEntries(fields.map(field => [field, { true: 0, false: 0, missing: 0 }])),
     duration: { meetsMinimum: 0, belowMinimum: 0, missing: 0 },
     status: { publishable: 0, other: 0, missing: 0 },
-    hardPrefilter: { invalidCode: 0, duplicateOrAlreadyAttempted: 0, metadataPolicyRetryEligible: 0, sparseText: 0, policyRisk: 0, passed: 0 }
+    hardPrefilter: { invalidCode: 0, duplicateOrAlreadyAttempted: 0, metadataPolicyRetryEligible: 0, sparseText: 0, policyRisk: 0, editorialQualityRejected: 0, passed: 0 }
   };
   for (const item of Array.isArray(items) ? items : []) {
     for (const field of fields) {
@@ -620,6 +690,7 @@ function summarizeFeedGateSignals(items, ledger) {
       else {
         if (sourceText(item).length < 8) summary.hardPrefilter.sparseText++;
         if (policyTextRiskReason(item)) summary.hardPrefilter.policyRisk++;
+        else if (!editorialQualityAssessment(item).eligible) summary.hardPrefilter.editorialQualityRejected++;
         else summary.hardPrefilter.passed++;
       }
     }
@@ -1410,6 +1481,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       sampleCount: 1
     };
     const audienceFit = classifyAudienceFit(item);
+    const editorialQuality = editorialQualityAssessment(item);
     const categoryId = item && (item.feed_tag || item.category_id != null)
       ? String(item.feed_tag || item.category_id) : '';
     const hasPositivePlayGrowth = Boolean(momentum.playsAvailable === true &&
@@ -1468,6 +1540,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       feedHintScore,
       audienceFit: audienceFit.label,
       audienceFitScore: audienceFit.score,
+      editorialQuality,
       topicKey: candidateTopicKey(item, audienceFit),
       externalTopicKey: candidateExternalTopicKey(item),
       topicLabel: String(item && (item.feed_tag_label || item.category_name || item.category_title) ||
@@ -1515,12 +1588,13 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     ));
     const audienceFitRankScore = Math.max(0, Math.min(100, entry.audienceFitScore / 3 * 100));
     const rankingScore =
-      0.58 * entry.momentumScore +
+      0.48 * entry.momentumScore +
       0.10 * topic.demandScore +
-      0.12 * externalTopicTrendScore +
+      0.10 * externalTopicTrendScore +
       0.08 * entry.durationPreferenceScore +
-      0.08 * entry.freshnessScore +
-      0.04 * audienceFitRankScore;
+      0.06 * entry.freshnessScore +
+      0.08 * audienceFitRankScore +
+      0.10 * entry.editorialQuality.score;
     return {
       ...entry,
       topicDemandScore: topic.demandScore,
@@ -1530,6 +1604,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       topicAverageVelocity: topic.averageVelocity,
       topicAverageAcceleration: topic.averageAcceleration,
       audienceFitRankScore,
+      editorialQualityScore: entry.editorialQuality.score,
       rankingScore: Math.round(rankingScore * 100) / 100
     };
   }).sort((a, b) => {
@@ -4155,21 +4230,31 @@ async function main() {
     );
     const feedCandidates = discoveredItems.filter(item => feedCandidateEligible(item, state));
     report.discovery.eligibleFeedItems = feedCandidates.length;
-    const withinSevenDays = feedCandidates.filter(item => isWithinFiloLookback(item, cycleAt));
+    const withinPrimaryWindow = feedCandidates.filter(item => isWithinFiloLookback(item, cycleAt));
+    const withinBackfillWindow = feedCandidates.filter(item =>
+      !isWithinFiloLookback(item, cycleAt) && isWithinFiloTrendBackfillWindow(item, cycleAt)
+    );
+    const withinAutomaticWindow = [...withinPrimaryWindow, ...withinBackfillWindow];
     const unknownPublicationDate = feedCandidates.filter(item =>
       !reliableFeedAgeBounds(item, cycleAt) && !hasFutureFeedDate(item, cycleAt)
     ).length;
     report.discovery.sevenDayWindow = {
       lookbackHours: CATEGORY_LOOKBACK_HOURS,
       candidatesBeforeDateGate: feedCandidates.length,
-      candidatesWithinWindow: withinSevenDays.length,
-      candidatesOutsideWindow: Math.max(0, feedCandidates.length - withinSevenDays.length - unknownPublicationDate),
+      candidatesWithinWindow: withinPrimaryWindow.length,
+      candidatesOutsideWindow: Math.max(0, feedCandidates.length - withinPrimaryWindow.length - withinBackfillWindow.length - unknownPublicationDate),
       candidatesWithUnknownDate: unknownPublicationDate,
       unknownAndOutsideWindowExcludedFromPublication: true
     };
+    report.discovery.trendBackfillWindow = {
+      lookbackHours: CATEGORY_TREND_BACKFILL_HOURS,
+      candidatesAddedForMeasuredBackfill: withinBackfillWindow.length,
+      minimumCurrentCounter: MIN_TREND_FALLBACK_VIEW_COUNT,
+      currentCounterRequired: true
+    };
 
     const ranked = rankCandidatesByMomentum(
-      withinSevenDays, state, cycleAt, platformTopicWeights, currentMomentumRates
+      withinAutomaticWindow, state, cycleAt, platformTopicWeights, currentMomentumRates
     );
     const accelerationQualified = ranked.filter(entry =>
       entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed
@@ -4275,7 +4360,9 @@ async function main() {
       durationPreferenceScore: entry.durationPreferenceScore,
       momentumScore: Math.round(entry.momentumScore * 100) / 100,
       rankingScore: entry.rankingScore,
-      ageHours: entry.ageHours
+      ageHours: entry.ageHours,
+      editorialQualityScore: entry.editorialQualityScore,
+      editorialQualityReasons: entry.editorialQuality.reasons
     }));
     report.discovery.topVelocityQualified = accelerationQualified.slice(0, 10).map(entry => ({
       code: String(entry.item.video_code),
