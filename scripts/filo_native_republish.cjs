@@ -1478,8 +1478,10 @@ function candidateRecencyMomentumEvidence(entry) {
     : age <= 24 ? 'fresh_24h'
       : age <= 72 ? '24_to_72h'
         : 'older_than_72h';
+  const metricMinimumVelocity = acceleration.metric === 'shares'
+    ? MIN_SHARES_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE;
   const minimumVelocityPerMinute = ageBand === 'unknown_age'
-    ? 0.12 : MIN_MEASURED_VELOCITY_PER_MINUTE;
+    ? Math.max(0.12, metricMinimumVelocity) : metricMinimumVelocity;
   // Playback/view velocity is the primary signal. Acceleration is a ranking
   // bonus and must not veto an otherwise positive three-sample rate.
   const requiresPositiveAcceleration = false;
@@ -1654,8 +1656,9 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     }
     const rankingTier = hasPositivePlayGrowth ? 4
       : hasPositiveViewGrowth ? 3
-      : playMetric.available && playMetric.value > 0 ? 2
-      : viewMetric.available && viewMetric.value > 0 ? 1 : 0;
+        : hasPositiveShareGrowth ? 2
+          : playMetric.available && playMetric.value > 0 ? 1
+            : viewMetric.available && viewMetric.value > 0 ? 0 : -1;
     const metricHistory = state && state.candidateMomentum &&
       state.candidateMomentum[code] && Array.isArray(state.candidateMomentum[code].samples)
       ? state.candidateMomentum[code].samples : [];
@@ -1679,7 +1682,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       ageEvidence,
       hasPositivePlayGrowth,
       hasPositiveViewGrowth,
-      hasMeasuredGrowth: hasPositivePlayGrowth || hasPositiveViewGrowth,
+      hasMeasuredGrowth: hasPositivePlayGrowth || hasPositiveViewGrowth || hasPositiveShareGrowth,
       rankingMetric,
       selectionMode,
       rankingTier,
