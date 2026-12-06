@@ -393,6 +393,8 @@ function buildCandidateReserve({
   trendIntelligence = {},
   platformTrends = {},
   filoSearch = {},
+  shortsPriority = {},
+  nativeLedger = {},
   now = Date.now(),
   maxCandidates = MAX_RESERVE_CANDIDATES
 } = {}) {
@@ -400,7 +402,9 @@ function buildCandidateReserve({
   const sourceSnapshots = {
     trendIntelligence: snapshotHour(trendIntelligence.updated_at || trendIntelligence.updatedAt, nowMs),
     platformTrends: snapshotHour(platformTrends.updated_at || platformTrends.updatedAt, nowMs),
-    filoSearch: snapshotHour(filoSearch.updatedAt || filoSearch.updated_at, nowMs)
+    filoSearch: snapshotHour(filoSearch.updatedAt || filoSearch.updated_at, nowMs),
+    shortsPriority: snapshotHour(shortsPriority.generated_at || shortsPriority.generatedAt, nowMs),
+    nativeLedger: snapshotHour(nativeLedger.updatedAt || nativeLedger.updated_at, nowMs)
   };
   const rawRecords = [];
   const trendItems = Array.isArray(trendIntelligence.items) ? trendIntelligence.items : [];
@@ -418,6 +422,42 @@ function buildCandidateReserve({
     ? Object.values(filoSearch.items) : [];
   for (const item of filoItems) {
     rawRecords.push({ item, platform: 'filo', snapshotAt: sourceSnapshots.filoSearch });
+  }
+
+  const shortsItems = Array.isArray(shortsPriority.candidates) ? shortsPriority.candidates : [];
+  for (const item of shortsItems) {
+    rawRecords.push({ item, platform: item && item.source_platform || 'social', snapshotAt: sourceSnapshots.shortsPriority });
+  }
+
+  const nativeReserve = Array.isArray(nativeLedger.candidateReserve) ? nativeLedger.candidateReserve : [];
+  for (const item of nativeReserve) {
+    if (!item || typeof item !== 'object') continue;
+    const ageHours = numberOrNull(item.ageHours);
+    const observedAt = item.lastObservedAt || nativeLedger.updatedAt || nativeLedger.updated_at;
+    const observedAtMs = parseTimestamp(observedAt, nowMs);
+    const publishedAt = ageHours !== null && ageHours >= 0 && observedAtMs !== null
+      ? new Date(observedAtMs - ageHours * 3600000).toISOString() : null;
+    const velocityPerHour = numberOrNull(item.velocityPerMinute) === null
+      ? null : numberOrNull(item.velocityPerMinute) * 60;
+    rawRecords.push({
+      platform: 'filo',
+      snapshotAt: sourceSnapshots.nativeLedger,
+      item: {
+        platform: 'filo',
+        source: 'native_filo_candidate_reserve',
+        url: item.sourceUrl || (item.sourceCode ? 'https://ifilo.net/v/' + item.sourceCode : ''),
+        title: item.sourceTitle,
+        published_at: publishedAt,
+        metrics_observed_at: observedAt,
+        plays: item.playCount,
+        views: item.viewCount,
+        plays_velocity_per_hour: item.measuredMetric === 'plays' ? velocityPerHour : null,
+        views_velocity_per_hour: item.measuredMetric === 'views' ? velocityPerHour : null,
+        plays_velocity_kind: item.measuredMetric === 'plays' ? 'observed' : '',
+        views_velocity_kind: item.measuredMetric === 'views' ? 'observed' : '',
+        rights_status: 'native_permission_hint_only'
+      }
+    });
   }
 
   const byUrl = new Map();
@@ -466,6 +506,7 @@ function buildCandidateReserve({
       primaryLanguage: 'Persian',
       maximumObservationAgeHours: MAX_OBSERVATION_AGE_HOURS,
       maximumPublicationAgeHours: MAX_PUBLICATION_AGE_HOURS,
+      maximumTrendBackfillAgeHours: MAX_TREND_FALLBACK_AGE_HOURS,
       trendFallback: 'high_views_plus_current_trend_only_when_velocity_is_unavailable',
       rightsRule: 'discovery_is_not_republication_permission',
       autoPublicationRequiresItemLevelRightsAndApprovedFileAdapter: true
@@ -496,7 +537,9 @@ function main() {
   const inputs = {
     trendIntelligence: readJson(DEFAULT_PATHS.trendIntelligence),
     platformTrends: readJson(DEFAULT_PATHS.platformTrends),
-    filoSearch: readJson(DEFAULT_PATHS.filoSearch)
+    filoSearch: readJson(DEFAULT_PATHS.filoSearch),
+    shortsPriority: readJson(DEFAULT_PATHS.shortsPriority),
+    nativeLedger: readJson(DEFAULT_PATHS.nativeLedger)
   };
   const reserve = buildCandidateReserve(inputs);
   fs.mkdirSync(path.dirname(DEFAULT_PATHS.output), { recursive: true });
@@ -520,5 +563,8 @@ module.exports = {
   canonicalizeUrl,
   hasPersianTitle,
   observedHistoryRate,
-  buildCandidateReserve
+  buildCandidateReserve,
+  inferPlatform,
+  normalizeCandidate,
+  candidateSort
 };
