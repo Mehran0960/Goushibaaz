@@ -506,6 +506,58 @@ assert.equal(byTitle('شمارنده پخش ثابت و آمار بازدید ب
 assert.equal(engagementFallbackReserve.summary.publicationReady, 0,
   'engagement and trend evidence must never authorize republication');
 
+const accelerationAwareReserve = buildCandidateReserve({
+  trendIntelligence: {
+    updated_at: '2026-12-06T16:30:00.000Z',
+    items: [
+      {
+        platform: 'telegram',
+        title: 'ویدئوی فارسی با شتاب افزایشی بازدید',
+        url: 'https://t.me/example/accelerating-views',
+        published_at: '2026-12-06T12:00:00.000Z',
+        discovered_at: '2026-12-06T16:25:00.000Z',
+        views: 500,
+        observed_views_per_hour: 1200,
+        views_velocity_kind: 'observed',
+        views_acceleration_per_hour2: 0,
+        views_history: [
+          { at: '2026-12-06T15:00:00.000Z', views: 100 },
+          { at: '2026-12-06T15:15:00.000Z', views: 200 },
+          { at: '2026-12-06T15:30:00.000Z', views: 500 }
+        ]
+      },
+      {
+        platform: 'telegram',
+        title: 'ویدئوی فارسی با شتاب کاهشی بازدید',
+        url: 'https://t.me/example/decelerating-views',
+        published_at: '2026-12-06T12:00:00.000Z',
+        discovered_at: '2026-12-06T16:25:00.000Z',
+        views: 500,
+        observed_views_per_hour: 1200,
+        views_velocity_kind: 'observed',
+        views_acceleration_per_hour2: 0,
+        views_history: [
+          { at: '2026-12-06T15:00:00.000Z', views: 100 },
+          { at: '2026-12-06T15:15:00.000Z', views: 500 },
+          { at: '2026-12-06T15:30:00.000Z', views: 700 }
+        ]
+      }
+    ]
+  },
+  now
+});
+const accelerating = accelerationAwareReserve.candidates.find(item => item.title.includes('شتاب افزایشی'));
+const decelerating = accelerationAwareReserve.candidates.find(item => item.title.includes('شتاب کاهشی'));
+assert.equal(accelerating.momentumMetric, 'views');
+assert.equal(accelerating.viewAccelerationKind, 'observed_history');
+assert.equal(accelerating.momentumTrend, 'accelerating');
+assert.equal(accelerating.viewsAccelerationPerHour2, 3200);
+assert.equal(decelerating.momentumTrend, 'decelerating');
+assert.equal(decelerating.viewsAccelerationPerHour2, -3200);
+assert.ok(accelerationAwareReserve.candidates.indexOf(accelerating) <
+  accelerationAwareReserve.candidates.indexOf(decelerating),
+  'when measured view velocity ties, positive acceleration ranks ahead of deceleration');
+
 const staleObservationReserve = buildCandidateReserve({
   trendIntelligence: {
     updated_at: '2026-12-03T16:00:00.000Z',
