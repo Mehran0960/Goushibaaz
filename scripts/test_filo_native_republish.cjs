@@ -154,19 +154,19 @@ const detailQueueResult = buildCandidateDetailCheckQueue(
 );
 assert.deepEqual(
   detailQueueResult.candidatesForDetailCheck.map(entry => entry.item.video_code),
-  ['Measured01', 'Hinted01'],
-  'the detail-check queue may use trend/popularity fallback only when a recent candidate has no measurable velocity'
+  ['Measured01', 'Hinted01', 'TooOld01'],
+  'the detail-check queue uses measured velocity first, then a dated popular back-catalog candidate with a fresh trend signal'
 );
-assert.equal(detailQueueResult.permissionHintFallback.length, 1,
-  'only a recent, high-view candidate with a strong current trend signal may enter the fallback queue');
+assert.equal(detailQueueResult.permissionHintFallback.length, 2,
+  'the bounded fallback queue may include both a recent and a back-catalog popular trend candidate');
 assert.equal(isPermissionHintFallbackCandidate(weakMeasuredCandidate), false,
   'a measured but weak velocity must never bypass the primary growth threshold');
 assert.equal(isPermissionHintFallbackCandidate(measuredRateWithoutAcceleration), false,
   'an observed view rate must not be reclassified as unavailable merely because acceleration cannot yet be measured');
 assert.equal(isPermissionHintFallbackCandidate(lowTrendCandidate), false,
   'high absolute views without a meaningful trend signal are insufficient');
-assert.equal(isPermissionHintFallbackCandidate(tooOldCandidate), false,
-  'the trend-only fallback must remain limited to recent material');
+assert.equal(isPermissionHintFallbackCandidate(tooOldCandidate), true,
+  'a dated popular back-catalog item with a strong fresh trend signal can enter the 30-day fallback');
 
 
 const rejectionAudit = buildFiloRejectionAuditRecord({
@@ -347,7 +347,7 @@ const recencyMidAge = candidateRecencyMomentumEvidence({
   accelerationEvidence: { passed:true, velocityPerMinute:0.06, accelerationPerMinute:0.01, sampleCount:4, metric:'plays' }
 });
 assert.equal(recencyMidAge.passed,true,
-  'videos between 24 and 72 hours need at least 0.05 per minute and positive acceleration');
+  'known-age content with three independent samples and velocity above 0.05 per minute qualifies without requiring positive acceleration');
 const viewAccelerationFallback = candidateAccelerationEvidence({
   playMetric:{available:true,value:500}, playCounterZeroStalled:false,
   momentum:{playsSampleCount:2,playsPerMinute:1,playsAccelerationAvailable:false,playsAccelerationPerMinute:0,
