@@ -1181,6 +1181,30 @@ assert.equal(topicDuplicateMatch(
   Date.parse('2026-12-06T15:18:34.770Z')
 ).reason, 'exact_title_already_used',
 'exact source titles must be compared even when a different rewritten repost title is stored');
+const sameCrimeStoryState = {
+  posts: [{ sourceCode: 'CrimeA01', status: 'public_verified',
+    sourceTitle: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم',
+    repostTitle: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران',
+    submittedAt: '2026-12-06T12:55:34.438Z' }]
+};
+assert.equal(topicDuplicateMatch(
+  sameCrimeStoryState,
+  'پرونده قتل مردی در تهران که همسرش ابتدا مسئولیت آن را برعهده',
+  Date.parse('2026-12-06T15:18:34.770Z')
+).reason, 'recent_story_cluster_duplicate',
+'rewritten headlines about the same city-level crime cluster must not bypass the 48-hour duplicate guard');
+assert.equal(topicDuplicateMatch(
+  sameCrimeStoryState,
+  'پرونده قتل مردی در مشهد که همسرش ابتدا مسئولیت آن را برعهده',
+  Date.parse('2026-12-06T15:18:34.770Z')
+).duplicate, false,
+'a crime item from a different city must not be collapsed into the same story cluster');
+assert.equal(topicDuplicateMatch(
+  sameCrimeStoryState,
+  'پرونده قتل مردی در تهران که همسرش ابتدا مسئولیت آن را برعهده',
+  Date.parse('2026-12-08T13:00:00.000Z')
+).duplicate, false,
+'the city-level crime cluster guard must expire after the 48-hour window');
 
 assert.equal(
   topicDuplicateMatch(duplicateState, 'روش پخت خورشت بامیه با مرغ', Date.parse('2026-11-04T13:00:00.000Z')).duplicate,
@@ -1881,9 +1905,13 @@ assert.equal(checkSummary.metadataFailures,1);
 assert.equal(classifyAudienceFit({ title: 'طنز و خنده در یک موقعیت عجیب' }).label, 'comedy_entertainment');
 assert.equal(classifyAudienceFit({ title: 'ترفند کاربردی برای تعمیر شیر آب' }).label, 'practical_tutorial');
 assert.equal(classifyAudienceFit({ title: 'واکنش یک بازیگر معروف در برنامه زنده' }).label, 'celebrity_pop_culture');
+assert.equal(classifyAudienceFit({ title: 'اعتراف دختر ۲۷ ساله به قتل پدر در تهران' }).label, 'crime_or_incident_news');
+assert.equal(classifyAudienceFit({ title: 'خبر فوری؛ تحولات سیاسی و انتخابات' }).label, 'news_current_affairs');
 assert.equal(classifyAudienceFit({ title: 'منظره‌ای از جنگل در شمال' }).score, 2);
 
 assert.equal(classifyAudienceFit({ title: 'یک ویدئوی معمولی' }).score, 1);
+assert.equal(classifyAudienceFit({ title: 'اعتراف دختر ۲۷ ساله به قتل پدر در تهران' }).score, 0,
+  'crime/current-affairs headlines should be deprioritized against entertainment and useful short-form content');
 
 assert.ok(durationPreferenceScore({ duration: 20 }) > durationPreferenceScore({ duration: 240 }),
   'short videos receive a soft preference over longer videos');
