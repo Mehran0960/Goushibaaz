@@ -199,7 +199,8 @@ const shareCannotReplaceViews = {
   ...sharePopularCandidate,
   item: { ...sharePopularCandidate.item, video_code: 'ShareCannotReplaceViews' },
   viewMetric: { available: true, value: 0 },
-  shareMetric: { available: true, value: 500 }
+  shareMetric: { available: true, value: 500 },
+  accelerationEvidence: { metric: 'views', sampleCount: 3, velocityPerMinute: 0.01 }
 };
 assert.equal(buildCandidateDetailCheckQueue([shareCannotReplaceViews], []).sharePopularityFallback.length, 0,
   'a high share count must not bypass an available view counter');
@@ -1898,6 +1899,29 @@ const flatPlayVelocityEvidence = candidateAccelerationEvidence({
 });
 assert.equal(flatPlayVelocityEvidence.passed,true,
   'three independent samples with positive play velocity pass the base freshness subgate without acceleration');
+const playVelocityWithoutAccelerationData = candidateAccelerationEvidence({
+  playMetric:{available:true,value:100},
+  momentum:{playsSampleCount:3,playsPerMinute:4,playsAccelerationAvailable:false,playsAccelerationPerMinute:null}
+});
+assert.equal(playVelocityWithoutAccelerationData.passed,true,
+  'three independent play samples establish velocity even when acceleration cannot be calculated');
+assert.equal(playVelocityWithoutAccelerationData.accelerationAvailable,false);
+assert.equal(candidateRecencyMomentumEvidence({
+  ageHours:12, accelerationEvidence:playVelocityWithoutAccelerationData
+}).passed,true);
+
+const viewVelocityWhenPlayRateIsNotYetMeasurable = candidateAccelerationEvidence({
+  playMetric:{available:true,value:80},
+  viewMetric:{available:true,value:120},
+  momentum:{
+    playsSampleCount:2,playsPerMinute:10,playsAccelerationAvailable:false,
+    viewsSampleCount:3,viewsPerMinute:2,viewsAccelerationAvailable:false
+  }
+});
+assert.equal(viewVelocityWhenPlayRateIsNotYetMeasurable.passed,true);
+assert.equal(viewVelocityWhenPlayRateIsNotYetMeasurable.metric,'views',
+  'view velocity is the next signal when a reliable play rate cannot yet be established');
+
 assert.equal(candidateRecencyMomentumEvidence({
   ageHours:48, accelerationEvidence:flatPlayVelocityEvidence
 }).passed,true,
@@ -1936,8 +1960,8 @@ const sharesMustNotOverrideViews = candidateAccelerationEvidence({
   viewMetric: { available: true, value: 100 },
   shareMetric: { available: true, value: 900 },
   momentum: {
-    viewsSampleCount: 2,
-    viewsPerMinute: null,
+    viewsSampleCount: 3,
+    viewsPerMinute: 0.02,
     viewsAccelerationAvailable: false,
     sharesSampleCount: 3,
     sharesPerMinute: 2,
@@ -1946,8 +1970,8 @@ const sharesMustNotOverrideViews = candidateAccelerationEvidence({
   }
 });
 assert.equal(sharesMustNotOverrideViews.passed, false);
-assert.equal(sharesMustNotOverrideViews.reason, 'insufficient_view_samples',
-  'shares cannot skip ahead while the higher-priority view counter is available but still being sampled');
+assert.equal(sharesMustNotOverrideViews.reason, 'view_velocity_below_minimum',
+  'a measured but weak higher-priority view rate cannot be bypassed by shares');
 
 assert.equal(candidateAccelerationEvidence({
   playMetric:{available:true,value:100},
