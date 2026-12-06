@@ -230,6 +230,15 @@ function candidateGrowthEvidence(candidate) {
   const shareMeasured = shareRate !== null && (
     observedShareRate !== null || /observed|measured|verified|trusted/.test(shareKind)
   );
+  const observedLikeRate = numericIfPresent(c.observed_likes_per_hour, c.observedLikesPerHour, c.observed_favorites_per_hour);
+  const genericLikeRate = numericIfPresent(c.likes_velocity_per_hour, c.like_velocity_per_hour, c.favorites_velocity_per_hour, c.likesPerHour);
+  const likeRate = observedLikeRate !== null ? observedLikeRate : genericLikeRate;
+  const likeKind = String(
+    c.likes_velocity_kind ?? c.like_velocity_kind ?? c.favorites_velocity_kind ?? c.favorite_velocity_kind ?? ''
+  ).toLowerCase();
+  const likeMeasured = likeRate !== null && (
+    observedLikeRate !== null || /observed|measured|verified|trusted/.test(likeKind)
+  );
   const playAcceleration = safeNumber(
     c.plays_acceleration_per_hour2 ?? c.play_acceleration_per_hour2 ??
     c.playsAccelerationPerHour2
@@ -242,9 +251,13 @@ function candidateGrowthEvidence(candidate) {
     c.shares_acceleration_per_hour2 ?? c.share_acceleration_per_hour2 ??
     c.sharesAccelerationPerHour2
   );
+  const likeAcceleration = safeNumber(
+    c.likes_acceleration_per_hour2 ?? c.like_acceleration_per_hour2 ??
+    c.favorites_acceleration_per_hour2 ?? c.likesAccelerationPerHour2
+  );
 
-  // A measured zero/negative play rate is authoritative: do not replace it
-  // with a flattering view counter or cumulative-popularity proxy.
+  // A measured zero/negative higher-priority rate is authoritative. When no
+  // per-video velocity is available, like/share engagement precedes popularity.
   if (playMeasured) {
     return {
       tier: playRate > 0 ? 4 : -1,
@@ -264,18 +277,39 @@ function candidateGrowthEvidence(candidate) {
 
   if (shareMeasured) {
     return {
-      tier: shareRate > 0 ? 2 : -1,
+      tier: shareRate > 0 ? 3 : -1,
       metric: 'shares',
       velocity: shareRate,
       acceleration: shareAcceleration ?? Number.NEGATIVE_INFINITY
     };
   }
+  if (likeMeasured) {
+    return {
+      tier: likeRate > 0 ? 2 : -1,
+      metric: 'likes',
+      velocity: likeRate,
+      acceleration: likeAcceleration ?? Number.NEGATIVE_INFINITY
+    };
+  }
+
+  const views = numericIfPresent(c.views, c.view_count, c.visit_count, c.viewCount);
+  const shares = numericIfPresent(c.shares, c.share_count, c.forwards, c.forward_count) || 0;
+  const likes = numericIfPresent(c.likes, c.like_count, c.favorites, c.favorite_count) || 0;
+  const engagementRate = views !== null && views > 0 ? ((3 * shares + likes) / views) * 100 : null;
+  if (engagementRate !== null && engagementRate >= 1) {
+    return {
+      tier: 1,
+      metric: 'social_engagement',
+      velocity: engagementRate,
+      acceleration: Number.NEGATIVE_INFINITY
+    };
+  }
 
   const proxy = safeNumber(c.views_per_hour_proxy ?? c.viewsPerHourProxy);
   if (proxy !== null && proxy > 0) {
-    return { tier: 1, metric: 'views_proxy', velocity: proxy, acceleration: Number.NEGATIVE_INFINITY };
+    return { tier: 0, metric: 'views_proxy', velocity: proxy, acceleration: Number.NEGATIVE_INFINITY };
   }
-  return { tier: 0, metric: 'unmeasured', velocity: -1, acceleration: Number.NEGATIVE_INFINITY };
+  return { tier: -2, metric: 'unmeasured', velocity: -1, acceleration: Number.NEGATIVE_INFINITY };
 }
 
 function scoreCandidate(candidate, options = {}) {
