@@ -47,14 +47,5 @@ jobs:
           node scripts/test_filo_candidate_reserve.cjs
       - name: Build Persian cross-source reserve
         run: node scripts/build_filo_candidate_reserve.cjs
-      - name: Persist reserve when source evidence changes
-        run: |
-          git add state/filo-candidate-reserve.json
-          if git diff --cached --quiet -- state/filo-candidate-reserve.json; then
-            echo "Reserve unchanged; no commit is needed."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh Persian Filo candidate reserve [skip ci]"
-          git push
+      - name: Persist reserve with rebase-safe state writer
+        run: bash scripts/persist_state_file.sh state/filo-candidate-reserve.json "Refresh Persian Filo candidate reserve [skip ci]"
