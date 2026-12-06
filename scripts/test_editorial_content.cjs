@@ -21,11 +21,22 @@ assert.equal(scoreCandidate({
   title:'کلیپ استوری تولد متولدین ۲۳ آبان',
   views:20000, views_velocity_per_hour:1000, views_velocity_kind:'observed'
 }).eligible, false, 'generic greeting templates must not be rescued by popularity');
-assert.equal(scoreCandidate({
+const currentAffairsQuality = scoreCandidate({
   title:'خبر فوری تحولات سیاسی مجلس امروز تهران',
-  views:200000, views_velocity_per_hour:3000, views_velocity_kind:'observed',
-  age_hours:1
-}).eligible, false, 'current-affairs content should be materially deprioritized below the entertainment quality floor');
+  description:'گزارش خبری فارسی از نشست مجلس و بررسی طرح اقتصادی در تهران.',
+  durationSeconds:18, sourceAspectRatio:0.5625, age_hours:1,
+  views:200000, views_velocity_per_hour:3000, views_velocity_kind:'observed'
+});
+const entertainmentQuality = scoreCandidate({
+  title:'واکنش غیرمنتظره گربه ایرانی به صدای زنگ در خانه',
+  description:'گربه خانگی با شنیدن صدای زنگ در خانه واکنش بامزه‌ای نشان می‌دهد.',
+  durationSeconds:18, sourceAspectRatio:0.5625, age_hours:1,
+  views:200000, views_velocity_per_hour:3000, views_velocity_kind:'observed'
+});
+assert.equal(currentAffairsQuality.eligible, true,
+  'specific current-affairs reporting may remain discoverable');
+assert.ok(currentAffairsQuality.score < entertainmentQuality.score,
+  'current-affairs content should lose priority to comparable Persian entertainment');
 assert.equal(scoreCandidate({
   title:'واکنش غیرمنتظره گربه به صدای زنگ در خانه',
   description:'گربه با شنیدن صدای زنگ واکنش غیرمنتظره‌ای نشان می‌دهد.',
