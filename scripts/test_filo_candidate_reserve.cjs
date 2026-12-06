@@ -352,6 +352,7 @@ const duplicateTitleReserve = buildCandidateReserve({
       published_at: '2026-12-06T12:00:00.000Z',
       discovered_at: '2026-12-06T16:20:00.000Z',
       views: 120000,
+      trend_score: 40,
       rights_status: 'not_assessed'
     }]
   },
