@@ -168,6 +168,47 @@ assert.equal(isPermissionHintFallbackCandidate(lowTrendCandidate), false,
 assert.equal(isPermissionHintFallbackCandidate(tooOldCandidate), true,
   'a dated popular back-catalog item with a strong fresh trend signal can enter the 30-day fallback');
 
+const shareCountFallbackCandidate = {
+  item:{video_code:'ShareCountOnly01',title:'ویدئوی فارسی با اشتراک‌گذاری بالا'},
+  ageHours:3,
+  playMetric:{available:true,value:900},
+  viewMetric:{available:true,value:5000},
+  shareMetric:{available:true,value:80},
+  momentum:{playsSampleCount:1,viewsSampleCount:1,sharesSampleCount:1},
+  accelerationEvidence:{metric:null,passed:false,velocityPerMinute:null,sampleCount:1},
+  externalTopicTrendScore:0,
+  topicDemandScore:0,
+  rankingScore:55
+};
+const shareFallbackQueue = buildCandidateDetailCheckQueue([shareCountFallbackCandidate],[]);
+assert.deepEqual(shareFallbackQueue.sharePopularityFallback.map(entry=>entry.item.video_code),
+  ['ShareCountOnly01'],
+  'cumulative shares enter the third-tier detail queue when play and view velocity cannot be measured');
+assert.deepEqual(shareFallbackQueue.candidatesForDetailCheck.map(entry=>entry.item.video_code),
+  ['ShareCountOnly01']);
+const belowShareFloor = {...shareCountFallbackCandidate,
+  item:{...shareCountFallbackCandidate.item,video_code:'ShareCountLow01'},
+  shareMetric:{available:true,value:19}};
+assert.equal(buildCandidateDetailCheckQueue([belowShareFloor],[]).sharePopularityFallback.length,0,
+  'share counts below the initial floor must not enter the third-tier fallback');
+const measuredWeakPlayMustNotYieldToShares = {...shareCountFallbackCandidate,
+  item:{...shareCountFallbackCandidate.item,video_code:'MeasuredWeakPlay01'},
+  accelerationEvidence:{metric:'plays',passed:false,velocityPerMinute:0.01,sampleCount:3}};
+assert.equal(buildCandidateDetailCheckQueue([measuredWeakPlayMustNotYieldToShares],[]).sharePopularityFallback.length,0,
+  'a measured but weak play velocity must not be bypassed by cumulative shares');
+const measuredWeakViewMustNotYieldToShares = {...shareCountFallbackCandidate,
+  item:{...shareCountFallbackCandidate.item,video_code:'MeasuredWeakView01'},
+  accelerationEvidence:{metric:'views',passed:false,velocityPerMinute:0.01,sampleCount:3}};
+assert.equal(buildCandidateDetailCheckQueue([measuredWeakViewMustNotYieldToShares],[]).sharePopularityFallback.length,0,
+  'a measured but weak view velocity must not be bypassed by cumulative shares');
+const shareReserve = buildNativeCandidateReserve({candidateReserve:[]},[{
+  ...shareCountFallbackCandidate,
+  item:{...shareCountFallbackCandidate.item,video_code:'ShareReserve01'}
+}],Date.parse('2026-12-06T16:30:00.000Z'));
+assert.equal(shareReserve[0].reserveStatus,'share_popularity_fallback');
+assert.equal(shareReserve[0].shareCount,80);
+
+
 
 const rejectionAudit = buildFiloRejectionAuditRecord({
   sourceCode:'AbC1234',
