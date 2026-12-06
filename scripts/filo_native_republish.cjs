@@ -1382,9 +1382,13 @@ function buildCandidateReserve(state, ranked = [], now = Date.now()) {
       playCount: entry.playMetric && entry.playMetric.available ? entry.playMetric.value : null,
       viewCount: entry.viewMetric && entry.viewMetric.available ? entry.viewMetric.value : null,
       measuredMetric: acceleration.metric || null,
-      velocityPerMinute: Number.isFinite(Number(acceleration.velocityPerMinute))
+      velocityPerMinute: acceleration.velocityPerMinute !== null &&
+        acceleration.velocityPerMinute !== undefined && acceleration.velocityPerMinute !== '' &&
+        Number.isFinite(Number(acceleration.velocityPerMinute))
         ? Number(acceleration.velocityPerMinute) : null,
-      accelerationPerMinute: Number.isFinite(Number(acceleration.accelerationPerMinute))
+      accelerationPerMinute: acceleration.accelerationPerMinute !== null &&
+        acceleration.accelerationPerMinute !== undefined && acceleration.accelerationPerMinute !== '' &&
+        Number.isFinite(Number(acceleration.accelerationPerMinute))
         ? Number(acceleration.accelerationPerMinute) : null,
       sampleCount,
       externalTopicKey: entry.externalTopicKey || null,
