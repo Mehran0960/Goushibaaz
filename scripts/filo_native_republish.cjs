@@ -115,7 +115,7 @@ const MAX_PACING_WAIT_MS = 4 * 60 * 1000;
 const MAX_DETAIL_CHECKS = 90;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 8;
-const TITLE_REWRITE_POLICY_VERSION = 19;
+const TITLE_REWRITE_POLICY_VERSION = 20;
 const FILO_TITLE_MIN_CHARS = 20;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -1177,19 +1177,43 @@ function summarizeTopicDemand(entries) {
   const result = {};
   for (const [key, group] of groups.entries()) {
     const growing = group.filter(entry => entry.accelerationEvidence && entry.accelerationEvidence.passed === true);
-    const velocities = growing.map(entry => entry.accelerationEvidence.metric === 'plays'
-      ? num(entry.momentum.playsPerMinute) : num(entry.momentum.viewsPerMinute));
-    const accelerations = growing.map(entry => entry.accelerationEvidence.metric === 'plays'
-      ? num(entry.momentum.playsAccelerationPerMinute)
-      : num(entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute));
+    const velocities = growing.map(entry => {
+      const metric = entry.accelerationEvidence.metric;
+      return metric === 'plays' ? num(entry.momentum.playsPerMinute)
+        : metric === 'views' ? num(entry.momentum.viewsPerMinute)
+          : num(entry.momentum.sharesPerMinute);
+    });
+    const accelerations = growing.map(entry => {
+      const metric = entry.accelerationEvidence.metric;
+      return metric === 'plays' ? num(entry.momentum.playsAccelerationPerMinute)
+        : metric === 'views'
+          ? num(entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute)
+          : num(entry.momentum.sharesAccelerationPerMinute);
+    });
     const averageVelocity = velocities.length
       ? velocities.reduce((sum, value) => sum + value, 0) / velocities.length : 0;
     const averageAcceleration = accelerations.length
       ? accelerations.reduce((sum, value) => sum + value, 0) / accelerations.length : 0;
     const growthShareScore = group.length ? growing.length / group.length * 100 : 0;
-    const activityIntensityScore =
-      0.6 * logScaleScore(averageVelocity, 20) +
-      0.4 * logScaleScore(averageAcceleration, 5);
+    const activityIntensityScores = growing.map(entry => {
+      const metric = entry.accelerationEvidence.metric;
+      const velocity = metric === 'plays' ? num(entry.momentum.playsPerMinute)
+        : metric === 'views' ? num(entry.momentum.viewsPerMinute)
+          : num(entry.momentum.sharesPerMinute);
+      const acceleration = metric === 'plays' ? num(entry.momentum.playsAccelerationPerMinute)
+        : metric === 'views'
+          ? num(entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute)
+          : num(entry.momentum.sharesAccelerationPerMinute);
+      // Share rates are naturally much smaller than play/view rates; normalize
+      // them against their own score scale so the third-tier signal is not erased.
+      const velocityCeiling = metric === 'shares' ? 1 : 20;
+      const accelerationCeiling = metric === 'shares' ? 0.25 : 5;
+      return 0.6 * logScaleScore(velocity, velocityCeiling) +
+        0.4 * logScaleScore(Math.max(0, acceleration), accelerationCeiling);
+    });
+    const activityIntensityScore = activityIntensityScores.length
+      ? activityIntensityScores.reduce((sum, score) => sum + score, 0) / activityIntensityScores.length
+      : 0;
     const breadthScore = logScaleScore(group.length, 10);
     // A single item cannot establish topic-wide demand. Require corroboration
     // from at least two distinct candidates in the current Filo feed scan.
@@ -1880,8 +1904,11 @@ function hasIncompleteEditorialTitle(value) {
   const title = normalizeCaptionEditorialText(value);
   if (!title) return true;
   if (/(?:…|\.\.\.)\s*$/u.test(title)) return true;
+  // A pronoun completing a prepositional phrase (for example, «برای من»)
+  // is a grammatical ending, not a dangling sentence fragment.
+  if (/(?:برای|از|به|با|نزد|پیش|روی|علیه|درباره)\s+(?:من|تو|شما|ما|او|آنها)$/iu.test(title)) return false;
   const last = title.split(/\s+/u).pop() || '';
-  return /^(?:و|یا|اما|اگر|که|تا|از|به|در|با|برای|بر|پس|چون|مثل|بدون|همراه|آیا|چرا|چگونه|چه|این|آن|من|تو|شما|را|رو|هم)$/iu.test(last);
+  return /^(?:و|یا|اما|اگر|که|تا|از|به|در|با|برای|بر|پس|چون|مثل|بدون|همراه|آیا|چرا|چگونه|چه|این|آن|من|تو|شما|را|رو|هم|برعهده|بهعهده|عهده|درپی|درانتظار)$/iu.test(last);
 }
 
 function fitFiloTitleLength(value) {
