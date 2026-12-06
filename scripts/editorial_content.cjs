@@ -417,7 +417,11 @@ function preferFactualCompactFallback(sourceTitle, fallbackTitle, sourceContext)
   const fallback = normalizeFiloTitleText(fallbackTitle);
   if (!source || !fallback || source === fallback) return false;
   if (!sourceTitleNeedsRewrite(source)) return false;
-  if (!fallbackTitleIsSourceSupported(fallback, sourceTitle, sourceContext)) return false;
+  // If the original headline already names a concrete subject, its facts take
+  // precedence over description text. Descriptions can fill in weak/generic
+  // titles, but must not turn a different source story into the new headline.
+  const sourceHasSubject = meaningfulFiloTitleTokens(source).length >= 2;
+  if (!fallbackTitleIsSourceSupported(fallback, sourceTitle, sourceHasSubject ? '' : sourceContext)) return false;
   return filoTitleScore(fallback) >= filoTitleScore(source);
 }
 

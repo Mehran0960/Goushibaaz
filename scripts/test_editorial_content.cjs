@@ -111,6 +111,16 @@ assert.equal(
   'a title should retain the named series and episode while dropping redundant metadata labels'
 );
 
+const informativeCrimeHeadline = 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم';
+const conflictingCrimeDescription = 'پرونده قتل مردی در تهران که همسرش ابتدا مسئولیت آن را برعهده';
+assert.equal(buildFiloSourceTitle(
+  informativeCrimeHeadline,
+  'crime-source-title-conflict',
+  conflictingCrimeDescription,
+  conflictingCrimeDescription
+), informativeCrimeHeadline,
+'a contradictory description must not replace an informative source headline with a different crime story');
+
 const caption = appendFiloCallToAction([
   'شرح اصلی ویدئو درباره اجرای پیانو و فضای مراسم است.',
   'برای دیدن ویدئوهای بیشتر گوشی‌باز را در فیلو دنبال کنید.',

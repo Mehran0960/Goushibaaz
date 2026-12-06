@@ -92,6 +92,7 @@ const {
   hookTitleScore,
   descriptionBasedTitleCandidate,
   topicDuplicateMatch,
+  candidateDuplicateMatch,
   isCandidateLevelFiloRejection,
   buildFiloRejectionAuditRecord
 } = require('./filo_native_republish.cjs');
@@ -455,8 +456,8 @@ const staleLowMomentum = candidateRecencyMomentumEvidence({
   ageHours: 96,
   accelerationEvidence: { passed:true, velocityPerMinute:0.06, accelerationPerMinute:0.03, sampleCount:6, metric:'views' }
 });
-assert.equal(staleLowMomentum.passed,true,
-  'a dated back-catalog video with measured positive velocity above the base threshold remains eligible');
+assert.equal(staleLowMomentum.passed,false,
+  'a back-catalog video with only three views per hour must not qualify as a current trend');
 const staleStrongMomentum = candidateRecencyMomentumEvidence({
   ageHours: 96,
   accelerationEvidence: { passed:true, velocityPerMinute:0.13, accelerationPerMinute:0.02, sampleCount:6, metric:'views' }
@@ -466,8 +467,8 @@ const sevenDayBoundaryMomentum = candidateRecencyMomentumEvidence({
   ageHours: 168,
   accelerationEvidence: { passed:true, velocityPerMinute:0.05, accelerationPerMinute:-0.05, sampleCount:3, metric:'views' }
 });
-assert.equal(sevenDayBoundaryMomentum.passed,true,
-  'dated content at the seven-day edge meets the documented base velocity floor; acceleration is a bonus, not a hard veto');
+assert.equal(sevenDayBoundaryMomentum.passed,false,
+  'a seven-day-old item at the weak base velocity floor must remain in reserve, not auto-publish');
 const belowVelocityFloor = candidateRecencyMomentumEvidence({
   ageHours: 96,
   accelerationEvidence: { passed:true, velocityPerMinute:0.049, accelerationPerMinute:0.2, sampleCount:6, metric:'views' }
@@ -1345,6 +1346,15 @@ assert.equal(topicDuplicateMatch(
   Date.parse('2026-12-06T15:18:34.770Z')
 ).reason, 'exact_title_already_used',
 'exact source titles must be compared even when a different rewritten repost title is stored');
+const detailDuplicateMatch = candidateDuplicateMatch(
+  sourceTitleDuplicateState,
+  'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم',
+  'عنوان بازنویسی‌شده و متفاوت برای همان ویدئو',
+  Date.parse('2026-12-06T15:18:34.770Z')
+);
+assert.equal(detailDuplicateMatch.reason, 'exact_title_already_used');
+assert.equal(detailDuplicateMatch.checkedField, 'source_title',
+  'the detail endpoint source title must be checked before an alternate editorial title');
 const sameCrimeStoryState = {
   posts: [{ sourceCode: 'CrimeA01', status: 'public_verified',
     sourceTitle: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم',
