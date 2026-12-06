@@ -304,6 +304,8 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   return {
     id,
     platform,
+    sourceGroup: String(fallbackPlatform || platform),
+    sources: [String(fallbackPlatform || platform)],
     url,
     title,
     publishedAt: publishedAtMs === null ? null : new Date(publishedAtMs).toISOString(),
@@ -349,6 +351,11 @@ function candidateSort(a, b) {
   return String(a.title).localeCompare(String(b.title), 'fa');
 }
 
+function snapshotHour(value, nowMs) {
+  const parsed = parseTimestamp(value, nowMs);
+  return parsed === null ? null : new Date(Math.floor(parsed / 3600000) * 3600000).toISOString();
+}
+
 function buildCandidateReserve({
   trendIntelligence = {},
   platformTrends = {},
@@ -358,9 +365,9 @@ function buildCandidateReserve({
 } = {}) {
   const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
   const sourceSnapshots = {
-    trendIntelligence: trendIntelligence.updated_at || trendIntelligence.updatedAt || null,
-    platformTrends: platformTrends.updated_at || platformTrends.updatedAt || null,
-    filoSearch: filoSearch.updatedAt || filoSearch.updated_at || null
+    trendIntelligence: snapshotHour(trendIntelligence.updated_at || trendIntelligence.updatedAt, nowMs),
+    platformTrends: snapshotHour(platformTrends.updated_at || platformTrends.updatedAt, nowMs),
+    filoSearch: snapshotHour(filoSearch.updatedAt || filoSearch.updated_at, nowMs)
   };
   const rawRecords = [];
   const trendItems = Array.isArray(trendIntelligence.items) ? trendIntelligence.items : [];
@@ -393,7 +400,7 @@ function buildCandidateReserve({
     }
     const merged = {
       ...prior,
-      sources: [...new Set([prior.platform, candidate.platform, ...(prior.sources || []), ...(candidate.sources || [])])],
+      sources: [...new Set([...(prior.sources || [prior.sourceGroup || prior.platform]), ...(candidate.sources || [candidate.sourceGroup || candidate.platform])])],
       trendScore: Math.max(prior.trendScore, candidate.trendScore),
       views: Math.max(prior.views || 0, candidate.views || 0) || null,
       plays: Math.max(prior.plays || 0, candidate.plays || 0) || null,
