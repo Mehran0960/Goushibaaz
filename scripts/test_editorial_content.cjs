@@ -2,10 +2,48 @@
 
 const assert = require('node:assert/strict');
 const { looksRelevant, persianTitle, persianFiloTitle, buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction, FILO_STANDARD_CTA } = require('./editorial_content.cjs');
+const { scoreCandidate } = require('./quality_rank.cjs');
 
 assert.equal(looksRelevant('Cat Jumpscare', 'A cat suddenly jumps in front of the camera'), true);
 assert.equal(looksRelevant('Unexpected football trick shot', ''), true);
 assert.equal(looksRelevant('Satisfying pottery process', ''), true);
+
+// The shared source-quality gate must reject viral-looking but low-fit content.
+assert.equal(scoreCandidate({
+  title:'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم',
+  views:250000, views_velocity_per_hour:5000, views_velocity_kind:'observed'
+}).eligible, false, 'crime/tragedy reporting must not enter the entertainment publication reserve');
+assert.equal(scoreCandidate({
+  title:'سریال پاکستانی بانو قسمت ۱۴ زیرنویس فارسی ۲۰۲۶',
+  views:500000, views_velocity_per_hour:4000, views_velocity_kind:'observed'
+}).eligible, false, 'numbered full-series episodes must be rejected even when highly viewed');
+assert.equal(scoreCandidate({
+  title:'کلیپ استوری تولد متولدین ۲۳ آبان',
+  views:20000, views_velocity_per_hour:1000, views_velocity_kind:'observed'
+}).eligible, false, 'generic greeting templates must not be rescued by popularity');
+const currentAffairsQuality = scoreCandidate({
+  title:'خبر فوری تحولات سیاسی مجلس امروز تهران',
+  description:'گزارش خبری فارسی از نشست مجلس و بررسی طرح اقتصادی در تهران.',
+  durationSeconds:18, sourceAspectRatio:0.5625, age_hours:1,
+  views:200000, views_velocity_per_hour:3000, views_velocity_kind:'observed'
+});
+const entertainmentQuality = scoreCandidate({
+  title:'واکنش غیرمنتظره گربه ایرانی به صدای زنگ در خانه',
+  description:'گربه خانگی با شنیدن صدای زنگ در خانه واکنش بامزه‌ای نشان می‌دهد.',
+  durationSeconds:18, sourceAspectRatio:0.5625, age_hours:1,
+  views:200000, views_velocity_per_hour:3000, views_velocity_kind:'observed'
+});
+assert.equal(currentAffairsQuality.eligible, true,
+  'specific current-affairs reporting may remain discoverable');
+assert.ok(currentAffairsQuality.score < entertainmentQuality.score,
+  'current-affairs content should lose priority to comparable Persian entertainment');
+assert.equal(scoreCandidate({
+  title:'واکنش غیرمنتظره گربه به صدای زنگ در خانه',
+  description:'گربه با شنیدن صدای زنگ واکنش غیرمنتظره‌ای نشان می‌دهد.',
+  durationSeconds:20, age_hours:1, views:100000,
+  views_velocity_per_hour:1200, views_velocity_kind:'observed',
+  source_aspect_ratio:0.5625
+}).eligible, true, 'a specific, high-hook Persian entertainment clip should pass the source-quality gate');
 assert.equal(persianTitle('Cat Jumpscare', ''), 'پرش یا واکنش ناگهانی گربه',
   'the shared Telegram/Bale/Rubika title policy must remain unchanged');
 assert.equal(persianFiloTitle('Commons challenge', ''), '', 'generic source labels must not become publication captions');
