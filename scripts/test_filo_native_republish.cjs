@@ -4,6 +4,9 @@ const assert = require('node:assert/strict');
 const {
   ageHours,
   isWithinFiloLookback,
+  isWithinFiloTrendBackfillWindow,
+  editorialQualityAssessment,
+  buildCandidateReserve,
   shouldStartPublishingCycle,
   feedCandidateEligible,
   feedGateHintScore,
@@ -362,19 +365,20 @@ assert.equal(negativePlayAcceleration.passed,true,
   'positive measured play velocity remains evidence even when acceleration is not positive');
 assert.equal(candidateRecencyMomentumEvidence({
   ageHours:48, accelerationEvidence:negativePlayAcceleration
-}).passed,false,
-  'older content with negative acceleration must still fail the age-adaptive publication gate');
+}).passed,true,
+  'older content with positive measured velocity remains eligible even when acceleration is negative');
 const recencyMidAgeFlat = candidateRecencyMomentumEvidence({
   ageHours: 48,
   accelerationEvidence: { passed:true, velocityPerMinute:0.10, accelerationPerMinute:0, sampleCount:4, metric:'plays' }
 });
-assert.equal(recencyMidAgeFlat.passed,false);
+assert.equal(recencyMidAgeFlat.passed,true,
+  'flat acceleration must not veto a positive and independently measured view/play rate');
 const staleLowMomentum = candidateRecencyMomentumEvidence({
   ageHours: 96,
   accelerationEvidence: { passed:true, velocityPerMinute:0.06, accelerationPerMinute:0.03, sampleCount:6, metric:'views' }
 });
-assert.equal(staleLowMomentum.passed,false,
-  'a four-day-old video with only 0.06 per-minute growth must not qualify even if its acceleration is positive');
+assert.equal(staleLowMomentum.passed,true,
+  'a back-catalog video with measured positive velocity above the base threshold remains eligible; acceleration is a bonus');
 const staleStrongMomentum = candidateRecencyMomentumEvidence({
   ageHours: 96,
   accelerationEvidence: { passed:true, velocityPerMinute:0.13, accelerationPerMinute:0.02, sampleCount:6, metric:'views' }
@@ -412,7 +416,15 @@ assert.equal(isPermissionHintFallbackCandidate({
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   ageHours: 73
-}), false, 'the trend-only fallback must exclude sources older than 72 hours');
+}), true, 'the trend-only fallback can include back-catalog items up to 30 days when velocity is unavailable');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...permissionHintFallbackEligible,
+  ageHours: 30 * 24 + 1
+}), false, 'the trend-only fallback must exclude sources older than the 30-day backfill window');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...permissionHintFallbackEligible,
+  momentum: { playsPerMinute: null, viewsPerMinute: null, playsSampleCount: 3, viewsSampleCount: 3 }
+}), true, 'null velocity values are unavailable metrics and must not suppress the trend/popularity fallback');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   ageHours: Number.POSITIVE_INFINITY
@@ -427,6 +439,26 @@ const unknownFastMomentum = candidateRecencyMomentumEvidence({
   accelerationEvidence: { passed:true, velocityPerMinute:0.15, accelerationPerMinute:0.01, sampleCount:5, metric:'views' }
 });
 assert.equal(unknownFastMomentum.passed,true);
+
+const backfillNow = Date.parse('2026-11-05T12:00:00.000Z');
+const tenDayOldTimestamp = Math.floor((backfillNow - 10 * 24 * 60 * 60 * 1000) / 1000);
+assert.equal(isWithinFiloTrendBackfillWindow({
+  video_code: 'OldTrend01',
+  title: 'ویدئوی فارسی ترند با بازدید زیاد',
+  timestamp: tenDayOldTimestamp,
+  visit_count: 1500
+}, backfillNow), true, 'a dated ten-day-old item with a current high counter may enter trend backfill');
+assert.equal(isWithinFiloTrendBackfillWindow({
+  video_code: 'OldTrend02',
+  title: 'ویدئوی فارسی کم بازدید',
+  timestamp: tenDayOldTimestamp,
+  visit_count: 400
+}, backfillNow), false, 'low-popularity back-catalog items must not enter trend backfill');
+assert.equal(isWithinFiloTrendBackfillWindow({
+  video_code: 'UnknownTrend',
+  title: 'ویدئوی بدون تاریخ',
+  visit_count: 1500
+}, backfillNow), false, 'unknown-age items must remain excluded from automatic trend backfill');
 assert.equal(candidateRecencyMomentumEvidence({
   ageHours:Number.POSITIVE_INFINITY,
   accelerationEvidence: { passed:true, velocityPerMinute:0.10, accelerationPerMinute:0.01, sampleCount:5, metric:'views' }
@@ -1878,6 +1910,33 @@ assert.equal(checkSummary.reasonCounts.title_too_long,1);
 assert.equal(checkSummary.detailFetchErrors.republish_detail_forbidden_403,1);
 assert.equal(checkSummary.metadataFailures,1);
 
+const qualityGood = editorialQualityAssessment({
+  title: 'چالش طنز خنده‌دار و واکنش غیرمنتظره در مسابقه',
+  description: 'یک ویدئوی سرگرم‌کننده فارسی با لحظه‌ای جالب'
+});
+assert.equal(qualityGood.eligible, true, 'clear Persian entertainment content should pass the editorial gate');
+assert.ok(qualityGood.score >= 50);
+const qualityCrime = editorialQualityAssessment({
+  title: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم',
+  description: 'گزارش جنایی از یک پرونده قتل'
+});
+assert.equal(qualityCrime.eligible, false, 'sensational crime reporting must not be treated as entertainment');
+const qualityEpisode = editorialQualityAssessment({
+  title: 'سریال پاکستانی بانو قسمت ۱۴ زیرنویس فارسی ۲۰۲۶',
+  description: 'قسمت کامل یک مجموعه تلویزیونی'
+});
+assert.equal(qualityEpisode.eligible, false, 'full episodes and numbered serial clips must be down-filtered');
+const qualityAd = editorialQualityAssessment({
+  title: 'آموزش خرید ارزان با کد تخفیف ویژه فروشگاه',
+  description: 'برای خرید روی لینک کلیک کنید و از تخفیف استفاده کنید'
+});
+assert.equal(qualityAd.eligible, false, 'promotional clips must not enter the entertainment reserve');
+const qualityNonPersian = editorialQualityAssessment({
+  title: 'Funny prank compilation with unexpected reaction',
+  description: 'Comedy video'
+});
+assert.equal(qualityNonPersian.eligible, false, 'non-Persian metadata must not be treated as a Persian candidate');
+
 assert.equal(classifyAudienceFit({ title: 'طنز و خنده در یک موقعیت عجیب' }).label, 'comedy_entertainment');
 assert.equal(classifyAudienceFit({ title: 'ترفند کاربردی برای تعمیر شیر آب' }).label, 'practical_tutorial');
 assert.equal(classifyAudienceFit({ title: 'واکنش یک بازیگر معروف در برنامه زنده' }).label, 'celebrity_pop_culture');
@@ -1893,6 +1952,32 @@ assert.equal(durationPreferenceScore({ duration: 1200 }) > 0, true,
   'there must be no local maximum-duration rejection');
 assert.equal(durationPreferenceScore({}) , 50,
   'missing duration metadata must remain neutral rather than inventing a penalty');
+
+const reserveNow = Date.parse('2026-12-06T12:00:00.000Z');
+const reserveState = {};
+const reserveEntries = buildCandidateReserve(reserveState, [{
+  item: { video_code:'Reserve01', title:'چالش طنز فارسی و واکنش غیرمنتظره', feed_tag:'q-طنز', feed_tag_label:'طنز' },
+  ageHours: 18,
+  playMetric: { available:true, value:1200 },
+  viewMetric: { available:true, value:3400 },
+  accelerationEvidence: { passed:true, metric:'plays', velocityPerMinute:0.8, accelerationPerMinute:0, sampleCount:3 },
+  recencyMomentumEvidence: { passed:true },
+  momentum: { playsSampleCount:3, viewsSampleCount:3 },
+  externalTopicKey:'persian_comedy',
+  externalTopicTrendScore:70,
+  topicDemandScore:40,
+  editorialQualityScore:90,
+  rankingScore:88
+}], reserveNow);
+assert.equal(reserveEntries.length, 1);
+assert.equal(reserveEntries[0].reserveStatus, 'measured_velocity_qualified');
+assert.equal(reserveEntries[0].requiresLiveDetailAndPermissionRecheck, true);
+assert.equal(reserveState.candidateReserve.length, 1);
+const retainedReserve = buildCandidateReserve(reserveState, [], reserveNow + 60 * 60 * 1000);
+assert.equal(retainedReserve.length, 1, 'a recently observed candidate must remain in the reserve across a missed scan');
+assert.equal(retainedReserve[0].observedThisCycle, false);
+const expiredReserve = buildCandidateReserve(reserveState, [], reserveNow + 7 * 60 * 60 * 1000);
+assert.equal(expiredReserve.length, 0, 'stale reserve candidates must expire rather than being treated as current');
 
 const quotaMessage = 'سقف بازنشر شما تموم شده؛ ساعاتی بعد برای بازنشر مراجعه کن';
 assert.equal(isAccountRepublishQuotaMessage(quotaMessage), true,
