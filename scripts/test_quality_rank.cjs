@@ -266,7 +266,7 @@ const highProxy = {
   observed_views_per_hour: undefined,
   views_per_hour_proxy: 50000
 };
-assert.equal(candidateGrowthEvidence(fastButFlat).tier, 0,
+assert.equal(candidateGrowthEvidence(fastButFlat).tier, -1,
   'a measured flat counter must not be rescued by a cumulative popularity proxy');
 assert.equal(candidateGrowthEvidence(highProxy).tier, 1,
   'proxy ranking is used only when direct candidate velocity is unavailable');
