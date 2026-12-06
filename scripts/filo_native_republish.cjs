@@ -1676,9 +1676,18 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       rankingScore: Math.round(rankingScore * 100) / 100
     };
   }).sort((a, b) => {
-    // Only candidates with measured positive play acceleration (or the explicit
-    // view fallback) receive a momentum tier; cumulative counters are never a tier.
+    // Measured play velocity is the first ranking key; view velocity is
+    // the fallback tier when play velocity is unavailable/stalled. Within a tier,
+    // the faster counter wins before editorial/topic scores; acceleration breaks ties.
     if (a.rankingTier !== b.rankingTier) return b.rankingTier - a.rankingTier;
+    if (a.rankingTier > 0) {
+      const velocityA = num(a.accelerationEvidence && a.accelerationEvidence.velocityPerMinute, -1);
+      const velocityB = num(b.accelerationEvidence && b.accelerationEvidence.velocityPerMinute, -1);
+      if (velocityA !== velocityB) return velocityB - velocityA;
+      const accelerationA = num(a.accelerationEvidence && a.accelerationEvidence.accelerationPerMinute, 0);
+      const accelerationB = num(b.accelerationEvidence && b.accelerationEvidence.accelerationPerMinute, 0);
+      if (accelerationA !== accelerationB) return accelerationB - accelerationA;
+    }
     if (Math.abs(b.rankingScore - a.rankingScore) > 0.001) {
       return b.rankingScore - a.rankingScore;
     }
