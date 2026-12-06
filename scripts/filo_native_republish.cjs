@@ -1478,6 +1478,8 @@ function candidateRecencyMomentumEvidence(entry) {
     : age <= 24 ? 'fresh_24h'
       : age <= 72 ? '24_to_72h'
         : 'older_than_72h';
+  const acceleration = entry && entry.accelerationEvidence && typeof entry.accelerationEvidence === 'object'
+    ? entry.accelerationEvidence : {};
   const metricMinimumVelocity = acceleration.metric === 'shares'
     ? MIN_SHARES_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE;
   const minimumVelocityPerMinute = ageBand === 'unknown_age'
@@ -1485,8 +1487,6 @@ function candidateRecencyMomentumEvidence(entry) {
   // Playback/view velocity is the primary signal. Acceleration is a ranking
   // bonus and must not veto an otherwise positive three-sample rate.
   const requiresPositiveAcceleration = false;
-  const acceleration = entry && entry.accelerationEvidence && typeof entry.accelerationEvidence === 'object'
-    ? entry.accelerationEvidence : {};
   const velocityPerMinute = num(acceleration.velocityPerMinute, 0);
   const accelerationPerMinute = num(acceleration.accelerationPerMinute, 0);
   const sampleCount = Math.trunc(num(acceleration.sampleCount, 0));
