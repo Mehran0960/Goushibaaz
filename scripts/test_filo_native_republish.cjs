@@ -602,6 +602,16 @@ assert.equal(feedCandidateEligible({ ...valid, video_code:'CrimeJunk01', title:'
   'sensational crime reporting must not be sent to the entertainment channel');
 assert.equal(feedCandidateEligible({ ...valid, video_code:'EpisodeJunk01', title:'سریال پاکستانی بانو قسمت ۱۴ زیرنویس فارسی ۲۰۲۶' }, { posts:[] }), false,
   'numbered full-series episodes must not enter the automatic entertainment queue');
+assert.equal(feedCandidateEligible({ ...valid, video_code:'FullMovieFa01', title:'فیلم سینمایی حیوانات / اکشن / آمریکا 2026 دوبله فارسی' }, { posts:[] }), false,
+  'Persian titles identifying a full cinema film must not enter the short-form reserve');
+assert.equal(feedCandidateEligible({ ...valid, video_code:'AnimatedMovieFa01', title:'انیمیشن سینمایی دوبله فارسی پوکوهانتس ۲ سفر به دنیای جدید' }, { posts:[] }), false,
+  'Persian full-length animated films must be rejected before ranking');
+assert.equal(feedCandidateEligible({ ...valid, video_code:'MovieTrailer01', title:'تریلر فیلم سینمایی حیوانات 2026' }, { posts:[] }), true,
+  'a clearly labeled trailer remains eligible as a short-form excerpt');
+assert.equal(feedCandidateEligible({ ...valid, video_code:'MovieScene01', title:'سکانسی از فیلم سینمایی حیوانات' }, { posts:[] }), true,
+  'a clearly labeled short scene from a film remains eligible for normal quality and rights checks');
+assert.equal(feedCandidateEligible({ ...valid, video_code:'MovieComplete01', title:'فیلم کامل دوبله فارسی حیوانات' }, { posts:[] }), false,
+  'an explicit full-version title is rejected even if it also includes a short-excerpt marker');
 assert.equal(feedCandidateEligible({ ...valid, video_code:'PromoJunk01', title:'ویدئوی آموزش خرید با کد تخفیف ویژه فروشگاه' }, { posts:[] }), false,
   'promotional clips must not enter the automatic entertainment queue');
 assert.equal(editorialCandidatePrefilterReason({ title:'اعتراف دختر به قتل در تهران' }), 'crime_or_tragedy_reporting');
