@@ -52,7 +52,7 @@ def main():
     assert growth_evidence(measured)[0] == 3
     assert growth_evidence(local_proxy)[0] == 1
     assert growth_evidence(no_signal)[0] == 0
-    assert growth_evidence(flat)[0] == 0
+    assert growth_evidence(flat)[0] == -1
 
     same_rate_low = {**measured, "id": "same-low", "observed_views_per_hour": 100, "observed_views_acceleration_per_hour2": 1}
     same_rate_high = {**measured, "id": "same-high", "observed_views_per_hour": 100, "observed_views_acceleration_per_hour2": 8}
