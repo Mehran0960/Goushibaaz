@@ -44,7 +44,7 @@ const trendIntelligence = {
     {
       platform: 'youtube',
       source: 'youtube_global_chart',
-      title: 'چالش طنز تازه و خنده‌دار در مسابقه',
+      title: 'چالش پرش ورزشکار ایرانی در مسابقه پارکور',
       url: 'https://www.youtube.com/watch?v=persian001&utm_source=test',
       published_at: '2026-12-05T16:30:00.000Z',
       discovered_at: '2026-12-06T16:20:00.000Z',
