@@ -1210,6 +1210,10 @@ assert.equal(editorialTitleQualityReason('لطفا تا انتهای ویدئو 
   'unfinished calls to watch must be rejected as promotional titles');
 assert.equal(hasIncompleteEditorialTitle('هر وقت من پست میذارم شما'), true,
   'a dangling pronoun at the end of a title must be detected');
+assert.equal(hasIncompleteEditorialTitle('طنز میکی کلافه - پس انداز کردن مامان برای من'), false,
+  'a pronoun that completes a prepositional phrase must not make a natural video title look unfinished');
+assert.equal(fitFiloTitleLength('پس انداز کردن مامان برای من'), 'پس انداز کردن مامان برای من',
+  'a grammatically complete title ending in «برای من» must survive the final title fitter');
 assert.equal(hasIncompleteEditorialTitle('پرونده قتل مردی در تهران که همسرش ابتدا مسئولیت آن را برعهده'), true,
   'an unfinished compound preposition at the end of a title must be detected');
 assert.equal(fitFiloTitleLength('پرونده قتل مردی در تهران که همسرش ابتدا مسئولیت آن را برعهده'), '',
