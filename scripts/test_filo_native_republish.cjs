@@ -168,6 +168,41 @@ assert.equal(isPermissionHintFallbackCandidate(lowTrendCandidate), false,
 assert.equal(isPermissionHintFallbackCandidate(tooOldCandidate), true,
   'a dated popular back-catalog item with a strong fresh trend signal can enter the 30-day fallback');
 
+const sharePopularCandidate = {
+  item: { video_code: 'SharePopular01', can_republish: false },
+  ageHours: 8,
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: false, value: 0 },
+  shareMetric: { available: true, value: 24 },
+  momentum: { playsPerMinute: null, viewsPerMinute: null, sharesPerMinute: null, sharesSampleCount: 1 },
+  accelerationEvidence: { metric: null, sampleCount: 1 },
+  externalTopicTrendScore: 0,
+  topicDemandScore: 0
+};
+const sharePopularityQueue = buildCandidateDetailCheckQueue([sharePopularCandidate], []);
+assert.deepEqual(sharePopularityQueue.sharePopularityFallback.map(entry => entry.item.video_code),
+  ['SharePopular01'],
+  'high shares must be the third fallback when both playback and view counters are unavailable');
+assert.deepEqual(sharePopularityQueue.candidatesForDetailCheck.map(entry => entry.item.video_code),
+  ['SharePopular01']);
+assert.equal(sharePopularityQueue.permissionHintFallback.length, 0,
+  'a high-share candidate must not be mislabeled as a generic trend-plus-view fallback');
+const lowShareCandidate = {
+  ...sharePopularCandidate,
+  item: { ...sharePopularCandidate.item, video_code: 'ShareTooLow01' },
+  shareMetric: { available: true, value: 19 }
+};
+assert.equal(buildCandidateDetailCheckQueue([lowShareCandidate], []).sharePopularityFallback.length, 0,
+  'a share count below the conservative floor must not enter the publication detail queue');
+const shareCannotReplaceViews = {
+  ...sharePopularCandidate,
+  item: { ...sharePopularCandidate.item, video_code: 'ShareCannotReplaceViews' },
+  viewMetric: { available: true, value: 0 },
+  shareMetric: { available: true, value: 500 }
+};
+assert.equal(buildCandidateDetailCheckQueue([shareCannotReplaceViews], []).sharePopularityFallback.length, 0,
+  'a high share count must not bypass an available view counter');
+
 
 const rejectionAudit = buildFiloRejectionAuditRecord({
   sourceCode:'AbC1234',
@@ -219,6 +254,10 @@ const valid = {
   has_audio: 1,
   can_make_money: 1
 };
+
+assert.deepEqual(candidateMetricSnapshot(valid, ['share_count', 'shareCount', 'shares']),
+  { value: 20, available: true, field: 'share_count' },
+  'the Filo feed share counter must be captured as a third-tier metric');
 
 assert.equal(ageHours({ create_date: '۲ ساعت پیش' }), 2);
 assert.equal(ageHours({ create_date: ' نیم ساعت پیش' }), 0.5,
@@ -310,6 +349,32 @@ updateCandidateMomentum(globalMomentumState, [thirdGlobalObservation], globalObs
 assert.equal(globalMomentumState.candidateMomentum.Global01.samples.length, 3,
   'three separate global-search API observations should build a valid momentum history');
 assert.ok(globalMomentumState.candidateMomentum.Global01.lastSourceObservationAt);
+
+const shareMomentumState = { candidateMomentum: {} };
+const shareMomentumStart = Date.parse('2026-11-05T12:00:00.000Z');
+[10, 22, 46].forEach((shareCount, index) => {
+  updateCandidateMomentum(shareMomentumState, [{
+    video_code: 'ShareRate01',
+    share_count: shareCount
+  }], shareMomentumStart + index * 5 * 60000);
+});
+const shareRate = shareMomentumState.candidateMomentum.ShareRate01.lastRate;
+assert.equal(shareRate.sharesSampleCount, 3,
+  'shares must be sampled independently across separate native-feed observations');
+assert.ok(shareRate.sharesPerMinute > 0,
+  'the shares counter must produce a measured rate when it is available');
+const shareAcceleration = candidateAccelerationEvidence({
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: false, value: 0 },
+  shareMetric: candidateMetricSnapshot({ share_count: 46 }, ['share_count', 'shareCount', 'shares']),
+  momentum: shareRate
+});
+assert.equal(shareAcceleration.passed, true);
+assert.equal(shareAcceleration.metric, 'shares',
+  'share velocity is the third measured signal only when playback and view counters are unavailable');
+assert.equal(candidateRecencyMomentumEvidence({
+  ageHours: 12, accelerationEvidence: shareAcceleration
+}).passed, true);
 
 const windowMomentumState = { candidateMomentum: {} };
 const windowRank = rankCandidatesByMomentum([
@@ -1831,6 +1896,37 @@ const lowViewVelocity = candidateAccelerationEvidence({
 assert.equal(lowViewVelocity.passed,false, 'tiny positive view movement is not sufficient evidence of meaningful momentum');
 assert.equal(lowViewVelocity.reason,'view_velocity_below_minimum');
 
+const highShareVelocity = candidateAccelerationEvidence({
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: false, value: 0 },
+  shareMetric: { available: true, value: 90 },
+  momentum: {
+    sharesSampleCount: 3,
+    sharesPerMinute: 0.8,
+    sharesAccelerationAvailable: true,
+    sharesAccelerationPerMinute: 0.2
+  }
+});
+assert.equal(highShareVelocity.passed, true);
+assert.equal(highShareVelocity.metric, 'shares');
+const sharesMustNotOverrideViews = candidateAccelerationEvidence({
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: true, value: 100 },
+  shareMetric: { available: true, value: 900 },
+  momentum: {
+    viewsSampleCount: 2,
+    viewsPerMinute: null,
+    viewsAccelerationAvailable: false,
+    sharesSampleCount: 3,
+    sharesPerMinute: 2,
+    sharesAccelerationAvailable: true,
+    sharesAccelerationPerMinute: 1
+  }
+});
+assert.equal(sharesMustNotOverrideViews.passed, false);
+assert.equal(sharesMustNotOverrideViews.reason, 'insufficient_view_samples',
+  'shares cannot skip ahead while the higher-priority view counter is available but still being sampled');
+
 assert.equal(candidateAccelerationEvidence({
   playMetric:{available:true,value:100},
   hasPositivePlayGrowth:false,
@@ -1864,6 +1960,8 @@ assert.equal(isInsufficientAccelerationSampleReason('insufficient_play_samples')
   'the diagnostic counter must count candidates with insufficient play samples');
 assert.equal(isInsufficientAccelerationSampleReason('insufficient_view_samples'), true,
   'the diagnostic counter must count candidates with insufficient view samples');
+assert.equal(isInsufficientAccelerationSampleReason('insufficient_share_samples'), true,
+  'the diagnostic counter must count candidates waiting for sufficient share samples');
 assert.equal(isInsufficientAccelerationSampleReason('no_positive_play_velocity'), false,
   'candidates with enough samples but no growth must not be counted as sample-deficient');
 
