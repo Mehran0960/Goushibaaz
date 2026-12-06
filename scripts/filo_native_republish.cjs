@@ -1411,7 +1411,9 @@ function isPermissionHintFallbackCandidate(entry) {
 function buildCandidateDetailCheckQueue(ranked = [], accelerationQualified = []) {
   const sharePopularityFallback = (Array.isArray(ranked) ? ranked : [])
     .filter(entry => {
-      if (!entry || !entry.item || !entry.shareMetric || entry.shareMetric.available !== true) return false;
+      const age = Number(entry && entry.ageHours);
+      if (!entry || !entry.item || !Number.isFinite(age) || age < 0 ||
+          age > CATEGORY_LOOKBACK_HOURS || !entry.shareMetric || entry.shareMetric.available !== true) return false;
       const evidence = entry.accelerationEvidence || {};
       const momentum = entry.momentum || {};
       const higherTierVelocityMeasured = (
@@ -1495,7 +1497,9 @@ function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
       (momentum.viewsPerMinute !== null && momentum.viewsPerMinute !== undefined &&
         momentum.viewsPerMinute !== '' && Number.isFinite(Number(momentum.viewsPerMinute)) &&
         Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES);
-    const shareFallbackEligible = Boolean(entry.shareMetric && entry.shareMetric.available === true &&
+    const age = Number(entry.ageHours);
+    const shareFallbackEligible = Boolean(Number.isFinite(age) && age >= 0 &&
+      age <= CATEGORY_LOOKBACK_HOURS && entry.shareMetric && entry.shareMetric.available === true &&
       Number(entry.shareMetric.value) >= MIN_SHARE_FALLBACK_COUNT && !higherTierVelocityMeasured);
     const reserveStatus = velocityQualified
       ? 'measured_velocity_qualified'
@@ -4593,6 +4597,7 @@ async function main() {
       permissionHintFallbackMaximumCandidates: MAX_PERMISSION_HINT_FALLBACK_CANDIDATES,
       sharePopularityFallbackMaximumCandidates: MAX_SHARE_FALLBACK_CANDIDATES,
       minimumSharePopularityFallbackCount: MIN_SHARE_FALLBACK_COUNT,
+      sharePopularityFallbackMaximumAgeHours: CATEGORY_LOOKBACK_HOURS,
       sharePopularityFallbackCandidates: sharePopularityFallback.length,
       sharePopularityFallbackRequiresUnmeasurablePlayAndViewVelocity: true,
       permissionHintFallbackRequiresCurrentNumericCounter: true,
