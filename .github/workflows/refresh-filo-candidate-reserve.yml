@@ -11,6 +11,8 @@ on:
       - "state/filo-global-search-candidates.json"
       - "state/shorts-priority.json"
       - "state/filo-native-republished.json"
+      - ".github/workflows/refresh-filo-candidate-reserve.yml"
+      - "scripts/build_filo_candidate_reserve.cjs"
   workflow_run:
     workflows:
       - "Goushibaaz Multi-Source Trend Intelligence"
@@ -47,12 +49,12 @@ jobs:
         run: node scripts/build_filo_candidate_reserve.cjs
       - name: Persist reserve when source evidence changes
         run: |
-          if git diff --quiet -- state/filo-candidate-reserve.json; then
+          git add state/filo-candidate-reserve.json
+          if git diff --cached --quiet -- state/filo-candidate-reserve.json; then
             echo "Reserve unchanged; no commit is needed."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/filo-candidate-reserve.json
           git commit -m "Refresh Persian Filo candidate reserve [skip ci]"
           git push
