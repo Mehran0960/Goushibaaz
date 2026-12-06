@@ -266,7 +266,7 @@ const highProxy = {
   observed_views_per_hour: undefined,
   views_per_hour_proxy: 50000
 };
-assert.equal(candidateGrowthEvidence(fastButFlat).tier, -1,
+assert.equal(candidateGrowthEvidence(fastButFlat).tier, -3,
   'a measured flat counter must not be rescued by a cumulative popularity proxy');
 assert.equal(candidateGrowthEvidence(highProxy).tier, 0,
   'proxy ranking is used only when direct candidate velocity is unavailable');
@@ -356,7 +356,7 @@ assert.equal(candidateGrowthEvidence(playGrowthCandidate).tier, 5);
 assert.equal(candidateGrowthEvidence(viewGrowthCandidate).tier, 4);
 assert.equal(candidateGrowthEvidence(shareGrowthCandidate).tier, 3);
 assert.equal(candidateGrowthEvidence(proxyGrowthCandidate).tier, 0);
-assert.equal(candidateGrowthEvidence(flatViewWithShares).tier, -1,
+assert.equal(candidateGrowthEvidence(flatViewWithShares).tier, -3,
   'a measured flat view counter must not be bypassed by shares or cumulative popularity');
 assert.deepEqual(
   rankCandidates([
