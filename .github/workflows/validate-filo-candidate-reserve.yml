@@ -1,0 +1,24 @@
+name: Validate Filo candidate reserve
+
+on:
+  pull_request:
+    paths:
+      - "scripts/build_filo_candidate_reserve.cjs"
+      - "scripts/test_filo_candidate_reserve.cjs"
+      - ".github/workflows/refresh-filo-candidate-reserve.yml"
+      - ".github/workflows/validate-filo-candidate-reserve.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          node --check scripts/build_filo_candidate_reserve.cjs
+          node scripts/test_filo_candidate_reserve.cjs

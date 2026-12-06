@@ -79,6 +79,24 @@ const MIN_CYCLE_INTERVAL_MS = 4 * 60 * 1000;
 const DEPTH_CATEGORIES_PER_CYCLE = 57;
 const DEPTH_PAGES_PER_CATEGORY_PER_CYCLE = 2;
 const TOPIC_DUPLICATE_WINDOW_MS = 48 * 60 * 60 * 1000;
+const CRIME_EVENT_CLUSTER_PATTERN = /(?:قتل|جنایت|آدم[\s‌-]*ربایی|سوءقصد|تیراندازی|کشته\s*شد)/iu;
+const IRANIAN_CITY_EVENT_CLUSTERS = [
+  { key: 'tehran', pattern: /تهران/iu },
+  { key: 'mashhad', pattern: /مشهد/iu },
+  { key: 'isfahan', pattern: /اصفهان/iu },
+  { key: 'shiraz', pattern: /شیراز/iu },
+  { key: 'rasht', pattern: /رشت/iu },
+  { key: 'tabriz', pattern: /تبریز/iu },
+  { key: 'karaj', pattern: /کرج/iu },
+  { key: 'ahvaz', pattern: /اهواز/iu },
+  { key: 'qom', pattern: /قم/iu },
+  { key: 'kerman', pattern: /کرمان/iu },
+  { key: 'yazd', pattern: /یزد/iu },
+  { key: 'hamadan', pattern: /همدان/iu },
+  { key: 'sari', pattern: /ساری/iu },
+  { key: 'bandar_abbas', pattern: /بندرعباس/iu },
+  { key: 'sanandaj', pattern: /سنندج/iu }
+];
 const CANDIDATE_REJECTION_TTL_MS = 6 * 60 * 60 * 1000;
 // Filo's explicit daily quota is account-wide. Pause native detail/publish calls
 // for a full rolling day after confirmation; keep feed discovery and sampling alive.
@@ -1010,6 +1028,16 @@ function classifyAudienceFit(item) {
 
   const groups = [
     {
+      score: 0,
+      label: 'crime_or_incident_news',
+      pattern: /(?:قتل|جنایت|آدم[\s‌-]*ربایی|سوءقصد|تیراندازی|کشته\s*شد|تصادف\s*مرگبار|حادثه\s*مرگبار|انفجار\s*مرگبار)/i
+    },
+    {
+      score: 0,
+      label: 'news_current_affairs',
+      pattern: /(?:خبر\s*فوری|اخبار|گزارش\s*خبری|تحلیل\s*سیاسی|انتخابات|مجلس|دولت|مذاکره|تحولات\s*(?:منطقه|جهان)|سیاست|سیاسی)/i
+    },
+    {
       score: 3,
       label: 'comedy_entertainment',
       pattern: /(?:طنز|خنده|خنده.?دار|بامزه|کمدی|شوخی|سرگرمی|استند.?آپ|دوربین.?مخفی|سوتی|واکنش.?خنده.?دار)/i
@@ -1490,12 +1518,12 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     ));
     const audienceFitRankScore = Math.max(0, Math.min(100, entry.audienceFitScore / 3 * 100));
     const rankingScore =
-      0.58 * entry.momentumScore +
+      0.50 * entry.momentumScore +
       0.10 * topic.demandScore +
-      0.12 * externalTopicTrendScore +
+      0.10 * externalTopicTrendScore +
       0.08 * entry.durationPreferenceScore +
-      0.08 * entry.freshnessScore +
-      0.04 * audienceFitRankScore;
+      0.10 * entry.freshnessScore +
+      0.12 * audienceFitRankScore;
     return {
       ...entry,
       topicDemandScore: topic.demandScore,
@@ -2030,6 +2058,13 @@ function createRepostMetadata(video, sourceCode) {
   return { title, description, sourceTitle, sourceDescription, sourceCode };
 }
 
+function crimeStoryCluster(title) {
+  const value = String(title || '').normalize('NFKC').toLocaleLowerCase('fa-IR');
+  if (!CRIME_EVENT_CLUSTER_PATTERN.test(value)) return null;
+  const city = IRANIAN_CITY_EVENT_CLUSTERS.find(entry => entry.pattern.test(value));
+  return city ? 'violent_crime:' + city.key : null;
+}
+
 function topicDuplicateMatch(state,title,now=Date.now()) {
   const nowMs=Number.isFinite(Number(now))?Number(now):Date.now();
   const allPosts=state&&Array.isArray(state.posts)?state.posts:[];
@@ -2064,8 +2099,18 @@ function topicDuplicateMatch(state,title,now=Date.now()) {
       return Number.isFinite(at)&&at<=nowMs&&nowMs-at<=TOPIC_DUPLICATE_WINDOW_MS;
     })
     .sort((a,b)=>Date.parse(b.submittedAt||b.verifiedAt||b.at||'')-Date.parse(a.submittedAt||a.verifiedAt||a.at||''));
+  const currentCrimeCluster = crimeStoryCluster(title);
   for(const post of recent){
     for(const previousTitle of titleVariants(post)){
+      const previousCrimeCluster = crimeStoryCluster(previousTitle);
+      if (currentCrimeCluster && previousCrimeCluster === currentCrimeCluster) {
+        return {
+          duplicate: true, reason: 'recent_story_cluster_duplicate',
+          matchedTitle: previousTitle.slice(0, 180),
+          matchedSourceCode: post.sourceCode || null,
+          storyCluster: currentCrimeCluster
+        };
+      }
       const previous=new Set(editorialTitleTokens(previousTitle));
       if(previous.size<3)continue;
       const common=[...current].filter(token=>previous.has(token));

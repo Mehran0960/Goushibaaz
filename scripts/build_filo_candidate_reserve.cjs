@@ -1,0 +1,491 @@
+'use strict';
+
+const fs = require('node:fs');
+const path = require('node:path');
+const crypto = require('node:crypto');
+
+const DEFAULT_PATHS = {
+  trendIntelligence: path.join('state', 'trend-intelligence.json'),
+  platformTrends: path.join('state', 'platform-trends.json'),
+  filoSearch: path.join('state', 'filo-global-search-candidates.json'),
+  output: path.join('state', 'filo-candidate-reserve.json')
+};
+
+const MAX_OBSERVATION_AGE_HOURS = 48;
+const MAX_PUBLICATION_AGE_HOURS = 7 * 24;
+const MAX_TREND_FALLBACK_AGE_HOURS = 72;
+const MIN_TREND_FALLBACK_VIEWS = 500;
+const MIN_TREND_FALLBACK_SCORE = 35;
+const MAX_RESERVE_CANDIDATES = 100;
+const PERSIAN_LETTER = /[\u0600-\u06FF]/u;
+
+function firstDefined(object, keys) {
+  for (const key of keys) {
+    const value = object && object[key];
+    if (value !== undefined && value !== null && value !== '') return value;
+  }
+  return null;
+}
+
+function numberOrNull(value) {
+  if (value === undefined || value === null || value === '') return null;
+  const normalized = String(value).replace(/[۰-۹٠-٩]/g, character => {
+    const persian = '۰۱۲۳۴۵۶۷۸۹';
+    const arabic = '٠١٢٣٤٥٦٧٨٩';
+    const index = persian.indexOf(character);
+    return String(index >= 0 ? index : arabic.indexOf(character));
+  }).replace(/,/g, '');
+  const parsed = Number(normalized);
+  return Number.isFinite(parsed) ? parsed : null;
+}
+
+function parseRelativeAgeHours(value) {
+  const text = String(value || '').trim().toLocaleLowerCase('fa-IR');
+  if (!text) return null;
+  if (/(?:نیم|نصف)\s*ساعت\s*(?:پیش|قبل)/u.test(text)) return 0.5;
+  const normalized = text.replace(/[۰-۹٠-٩]/g, character => {
+    const persian = '۰۱۲۳۴۵۶۷۸۹';
+    const arabic = '٠١٢٣٤٥٦٧٨٩';
+    const index = persian.indexOf(character);
+    return String(index >= 0 ? index : arabic.indexOf(character));
+  });
+  const match = normalized.match(/(\d+(?:\.\d+)?)\s*(ثانیه|دقیقه|ساعت|روز|هفته|ماه|سال|seconds?|minutes?|hours?|days?|weeks?|months?|years?)\s*(?:پیش|قبل|ago)/i);
+  if (!match) return null;
+  const amount = Number(match[1]);
+  const unit = match[2].toLocaleLowerCase('fa-IR');
+  if (!Number.isFinite(amount) || amount < 0) return null;
+  const factor = /^(?:ثانیه|seconds?)$/i.test(unit) ? 1 / 3600
+    : /^(?:دقیقه|minutes?)$/i.test(unit) ? 1 / 60
+      : /^(?:ساعت|hours?)$/i.test(unit) ? 1
+        : /^(?:روز|days?)$/i.test(unit) ? 24
+          : /^(?:هفته|weeks?)$/i.test(unit) ? 24 * 7
+            : /^(?:ماه|months?)$/i.test(unit) ? 24 * 30
+              : 24 * 365;
+  return amount * factor;
+}
+
+function parseTimestamp(value, nowMs = Date.now()) {
+  if (value === undefined || value === null || value === '') return null;
+  if (typeof value === 'number' || /^\d{9,13}$/.test(String(value).trim())) {
+    const numeric = numberOrNull(value);
+    if (numeric === null) return null;
+    const milliseconds = numeric < 1e11 ? numeric * 1000 : numeric;
+    return Number.isFinite(milliseconds) ? milliseconds : null;
+  }
+  const parsed = Date.parse(String(value));
+  if (Number.isFinite(parsed)) return parsed;
+  const ageHours = parseRelativeAgeHours(value);
+  return ageHours === null ? null : nowMs - ageHours * 3600000;
+}
+
+function publishedTimestamp(item, nowMs) {
+  const raw = firstDefined(item, [
+    'published_at', 'publishedAt', 'publish_date', 'publishDate',
+    'published', 'create_date', 'created_at', 'createdAt'
+  ]);
+  return parseTimestamp(raw, nowMs);
+}
+
+function observedTimestamp(item, snapshotAt, nowMs) {
+  const raw = firstDefined(item, [
+    'metrics_observed_at', 'metricsObservedAt', 'lastMetricsFetchedAt',
+    'sourceObservationAt', 'last_seen_at', 'lastSeenAt',
+    'discovered_at', 'discoveredAt', 'observed_at', 'observedAt', 'updated_at'
+  ]);
+  return parseTimestamp(raw, nowMs) ?? parseTimestamp(snapshotAt, nowMs);
+}
+
+function canonicalizeUrl(value) {
+  const raw = String(value || '').trim();
+  if (!raw) return '';
+  try {
+    const parsed = new URL(raw);
+    parsed.hash = '';
+    for (const key of [...parsed.searchParams.keys()]) {
+      if (/^(?:utm_.+|fbclid|gclid|si|feature|ref_src)$/i.test(key)) {
+        parsed.searchParams.delete(key);
+      }
+    }
+    const host = parsed.hostname.toLowerCase().replace(/^www\./, '');
+    if (host === 'youtu.be') {
+      const id = parsed.pathname.split('/').filter(Boolean)[0];
+      return id ? 'https://www.youtube.com/watch?v=' + id : '';
+    }
+    if (host === 'youtube.com' || host === 'm.youtube.com') {
+      const id = parsed.searchParams.get('v') ||
+        parsed.pathname.match(/\/(?:shorts|embed)\/([^/?]+)/)?.[1];
+      return id ? 'https://www.youtube.com/watch?v=' + id : parsed.origin + parsed.pathname.replace(/\/+$/, '');
+    }
+    parsed.search = parsed.searchParams.toString();
+    return parsed.origin + parsed.pathname.replace(/\/+$/, '') +
+      (parsed.search ? '?' + parsed.search : '');
+  } catch {
+    return '';
+  }
+}
+
+function hasPersianTitle(title) {
+  const value = String(title || '');
+  const letters = value.match(/[\u0600-\u06FF]/gu) || [];
+  const latinLetters = value.match(/[a-z]/giu) || [];
+  return letters.length >= 5 && letters.length >= latinLetters.length * 0.35;
+}
+
+function inferPlatform(item, fallbackPlatform) {
+  const value = String(firstDefined(item, ['platform', 'source_platform', 'sourcePlatform', 'network']) || fallbackPlatform || 'unknown')
+    .toLowerCase();
+  if (value === 'youtube_cc' || value === 'youtube_shorts' || value === 'youtube_global_chart') return 'youtube';
+  if (value.includes('telegram')) return 'telegram';
+  if (value.includes('aparat')) return 'aparat';
+  if (value.includes('instagram')) return 'instagram';
+  if (value.includes('tiktok')) return 'tiktok';
+  if (value.includes('facebook')) return 'facebook';
+  if (value.includes('reddit')) return 'reddit';
+  if (value.includes('twitter') || value === 'x') return 'x';
+  if (value.includes('vimeo')) return 'vimeo';
+  if (value.includes('dailymotion')) return 'dailymotion';
+  if (value.includes('filo')) return 'filo';
+  if (value.includes('youtube')) return 'youtube';
+  return value;
+}
+
+function observedHistoryRate(history, nowMs) {
+  const samples = (Array.isArray(history) ? history : [])
+    .map(sample => ({
+      at: parseTimestamp(firstDefined(sample, ['at', 'timestamp', 'observed_at', 'observedAt']), nowMs),
+      views: numberOrNull(firstDefined(sample, ['views', 'view_count', 'value', 'count']))
+    }))
+    .filter(sample => sample.at !== null && sample.views !== null && sample.at <= nowMs)
+    .sort((a, b) => a.at - b.at);
+  if (samples.length < 2) return null;
+  const first = samples[0];
+  const last = samples[samples.length - 1];
+  const elapsedHours = (last.at - first.at) / 3600000;
+  if (!(elapsedHours > 0) || last.views < first.views) return null;
+  return (last.views - first.views) / elapsedHours;
+}
+
+function scaleTrendScore(item) {
+  const raw = numberOrNull(firstDefined(item, [
+    'trend_score', 'trendScore', 'externalTopicTrendScore',
+    'topic_demand_score', 'topicDemandScore', 'trend_signal_score'
+  ]));
+  const momentum = numberOrNull(item && item.momentum_priority_score);
+  let score = raw === null ? 0 : raw;
+  if (momentum !== null) score = Math.max(score, momentum <= 10 ? momentum * 10 : momentum);
+  const trafficValues = (Array.isArray(item && item.globalTrendSearchMatches)
+    ? item.globalTrendSearchMatches : [])
+    .map(match => numberOrNull(firstDefined(match, ['trendTraffic', 'traffic', 'searchVolume'])))
+    .filter(value => value !== null && value > 0);
+  if (trafficValues.length) {
+    const normalizedTraffic = Math.min(100, Math.log1p(Math.max(...trafficValues)) / Math.log1p(10000) * 100);
+    score = Math.max(score, normalizedTraffic);
+  }
+  return Math.round(Math.max(0, Math.min(100, score)) * 10) / 10;
+}
+
+function verifiedMetric(value, kind) {
+  return value !== null && value > 0 && /^(?:observed|measured|observed_history|verified)$/i.test(String(kind || ''));
+}
+
+function rightsState(item) {
+  const raw = String(firstDefined(item, ['rights_status', 'rightsStatus', 'permission_status']) || '').trim();
+  const normalized = raw.toLowerCase().replace(/[\s-]+/g, '_');
+  if ([
+    'rights_cleared', 'verified_authorized', 'creator_permission_verified',
+    'permission_verified', 'republication_authorized'
+  ].includes(normalized)) return 'rights_cleared_claimed';
+  if (normalized) return raw;
+  if (item && (item.republication_authorized === true || item.creator_permission_verified === true)) {
+    return 'permission_claimed_not_independently_verified';
+  }
+  return 'not_assessed';
+}
+
+function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
+  if (!item || typeof item !== 'object') return null;
+  const platformHint = inferPlatform(item, fallbackPlatform);
+  const rawUrl = firstDefined(item, ['url', 'source_url', 'video_url', 'sourceUrl', 'permalink']);
+  const fallbackCode = String(firstDefined(item, ['video_code', 'videoCode', 'code']) || '').trim();
+  const url = canonicalizeUrl(rawUrl || (platformHint === 'filo' && /^[A-Za-z0-9_-]{5,40}$/.test(fallbackCode)
+    ? 'https://ifilo.net/v/' + fallbackCode : ''));
+  const title = String(firstDefined(item, ['title', 'video_title', 'name', 't']) || '').replace(/\s+/g, ' ').trim();
+  if (!url || title.length < 8 || !hasPersianTitle(title)) return null;
+
+  const platform = platformHint;
+  const observedAtMs = observedTimestamp(item, snapshotAt, nowMs);
+  if (observedAtMs === null || observedAtMs > nowMs + 5 * 60000 ||
+      nowMs - observedAtMs > MAX_OBSERVATION_AGE_HOURS * 3600000) return null;
+
+  const publishedAtMs = publishedTimestamp(item, nowMs);
+  const ageHours = publishedAtMs === null ? null : (observedAtMs - publishedAtMs) / 3600000;
+  if (ageHours !== null && (ageHours < -0.1 || ageHours > MAX_PUBLICATION_AGE_HOURS)) return null;
+
+  const views = numberOrNull(firstDefined(item, [
+    'views', 'last_views', 'lastViews', 'visit_count', 'view_count', 'viewCount', 'views_count'
+  ]));
+  const plays = numberOrNull(firstDefined(item, [
+    'plays', 'play_count', 'playCount', 'last_plays', 'lastPlays'
+  ]));
+  const explicitPlayVelocity = numberOrNull(firstDefined(item, [
+    'plays_velocity_per_hour', 'play_velocity_per_hour', 'playsPerHour', 'playVelocityPerHour'
+  ]));
+  const explicitViewVelocity = numberOrNull(firstDefined(item, [
+    'views_velocity_per_hour', 'velocity_per_hour', 'view_velocity_per_hour',
+    'viewsPerHour', 'velocityPerHour'
+  ]));
+  const genericVelocityKind = firstDefined(item, ['velocity_kind', 'velocityKind', 'metric_kind']);
+  const playVelocityKind = firstDefined(item, ['plays_velocity_kind', 'play_velocity_kind']) || genericVelocityKind;
+  const viewVelocityKind = firstDefined(item, ['views_velocity_kind', 'view_velocity_kind']) || genericVelocityKind;
+  const historyRate = observedHistoryRate(firstDefined(item, ['history', 'views_history', 'view_history']), nowMs);
+  const playVelocity = explicitPlayVelocity;
+  const viewVelocity = explicitViewVelocity !== null
+    ? explicitViewVelocity
+    : historyRate;
+  const effectiveViewVelocityKind = explicitViewVelocity !== null
+    ? viewVelocityKind
+    : historyRate !== null ? 'observed_history' : viewVelocityKind;
+  const playAcceleration = numberOrNull(firstDefined(item, [
+    'plays_acceleration_per_hour2', 'play_acceleration_per_hour2', 'playAccelerationPerHour2'
+  ]));
+  const viewAcceleration = numberOrNull(firstDefined(item, [
+    'views_acceleration_per_hour2', 'acceleration_per_hour2', 'view_acceleration_per_hour2',
+    'accelerationPerHour2'
+  ]));
+  const trendScore = scaleTrendScore(item);
+  const staleSignal = item.stale_signal === true || item.staleSignal === true;
+  const playGrowthVerified = verifiedMetric(playVelocity, playVelocityKind);
+  const viewGrowthVerified = verifiedMetric(viewVelocity, effectiveViewVelocityKind);
+  const hasFreshAge = ageHours !== null && ageHours >= 0 && ageHours <= MAX_PUBLICATION_AGE_HOURS;
+  let rankTier = 5;
+  let candidateTier = 'watchlist';
+  if (!hasFreshAge && (playGrowthVerified || viewGrowthVerified)) {
+    candidateTier = 'measured_velocity_age_unverified';
+  }
+  if (hasFreshAge && playGrowthVerified && playAcceleration !== null && playAcceleration > 0) {
+    rankTier = 1;
+    candidateTier = 'play_velocity_and_acceleration';
+  } else if (hasFreshAge && playGrowthVerified) {
+    rankTier = 2;
+    candidateTier = 'play_velocity';
+  } else if (hasFreshAge && viewGrowthVerified && viewAcceleration !== null && viewAcceleration > 0) {
+    rankTier = 2;
+    candidateTier = 'view_velocity_and_acceleration';
+  } else if (hasFreshAge && viewGrowthVerified) {
+    rankTier = 3;
+    candidateTier = 'view_velocity';
+  } else if (hasFreshAge && ageHours <= MAX_TREND_FALLBACK_AGE_HOURS &&
+      views !== null && views >= MIN_TREND_FALLBACK_VIEWS &&
+      trendScore >= MIN_TREND_FALLBACK_SCORE && !staleSignal) {
+    rankTier = 4;
+    candidateTier = 'trend_plus_popularity';
+  }
+
+  const signalEligible = rankTier <= 4 || playGrowthVerified || viewGrowthVerified ||
+    (views !== null && views >= MIN_TREND_FALLBACK_VIEWS && trendScore >= 15);
+  if (!signalEligible) return null;
+
+  const rawRightsStatus = rightsState(item);
+  const directMediaUrl = canonicalizeUrl(firstDefined(item, [
+    'direct_media_url', 'directMediaUrl', 'media_url', 'file_url'
+  ]));
+  const permissionProof = String(firstDefined(item, [
+    'permission_proof_url', 'permissionProofUrl', 'license_url', 'licenseUrl'
+  ]) || '').trim();
+  const publicationReady = Boolean(
+    hasFreshAge &&
+    rawRightsStatus === 'rights_cleared_claimed' &&
+    directMediaUrl &&
+    permissionProof &&
+    item.automatic_republication_allowed === true &&
+    item.supported_filo_import === true
+  );
+  const id = crypto.createHash('sha256').update(platform + '\n' + url).digest('hex').slice(0, 24);
+  return {
+    id,
+    platform,
+    sourceGroup: String(fallbackPlatform || platform),
+    sources: [String(fallbackPlatform || platform)],
+    url,
+    title,
+    publishedAt: publishedAtMs === null ? null : new Date(publishedAtMs).toISOString(),
+    observedAt: new Date(observedAtMs).toISOString(),
+    contentAgeHoursAtObservation: ageHours === null ? null : Math.round(ageHours * 10) / 10,
+    freshness: ageHours === null ? 'age_unverified'
+      : ageHours <= 24 ? 'within_24h'
+        : ageHours <= 72 ? 'within_72h' : 'within_7d',
+    views,
+    plays,
+    playsPerHour: playVelocity,
+    viewsPerHour: viewVelocity,
+    playsAccelerationPerHour2: playAcceleration,
+    viewsAccelerationPerHour2: viewAcceleration,
+    playMetricKind: playVelocityKind || null,
+    viewMetricKind: effectiveViewVelocityKind || null,
+    trendScore,
+    staleSignal,
+    contentLane: String(firstDefined(item, ['content_lane', 'contentLane', 'lane', 'topic']) || ''),
+    candidateTier,
+    rankTier,
+    rightsStatus: rawRightsStatus,
+    directMediaAvailable: Boolean(directMediaUrl),
+    publicationReady,
+    publicationBlockers: [
+      ...(!hasFreshAge ? ['publication_age_not_verified_within_seven_days'] : []),
+      ...(rawRightsStatus !== 'rights_cleared_claimed' ? ['item_level_republication_rights_not_verified'] : []),
+      ...(!directMediaUrl ? ['approved_direct_media_file_missing'] : []),
+      ...(!permissionProof ? ['permission_or_license_evidence_missing'] : []),
+      ...(item.automatic_republication_allowed !== true ? ['automatic_republication_not_explicitly_enabled'] : []),
+      ...(item.supported_filo_import !== true ? ['source_adapter_not_verified_for_filo'] : [])
+    ],
+    evidenceSource: String(firstDefined(item, ['source', 'source_type', 'sourceType']) || platform)
+  };
+}
+
+function candidateSort(a, b) {
+  if (a.rankTier !== b.rankTier) return a.rankTier - b.rankTier;
+  if ((b.playsPerHour ?? -1) !== (a.playsPerHour ?? -1)) return (b.playsPerHour ?? -1) - (a.playsPerHour ?? -1);
+  if ((b.viewsPerHour ?? -1) !== (a.viewsPerHour ?? -1)) return (b.viewsPerHour ?? -1) - (a.viewsPerHour ?? -1);
+  if (b.trendScore !== a.trendScore) return b.trendScore - a.trendScore;
+  if ((b.views ?? -1) !== (a.views ?? -1)) return (b.views ?? -1) - (a.views ?? -1);
+  return String(a.title).localeCompare(String(b.title), 'fa');
+}
+
+function snapshotHour(value, nowMs) {
+  const parsed = parseTimestamp(value, nowMs);
+  return parsed === null ? null : new Date(Math.floor(parsed / 3600000) * 3600000).toISOString();
+}
+
+function buildCandidateReserve({
+  trendIntelligence = {},
+  platformTrends = {},
+  filoSearch = {},
+  now = Date.now(),
+  maxCandidates = MAX_RESERVE_CANDIDATES
+} = {}) {
+  const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
+  const sourceSnapshots = {
+    trendIntelligence: snapshotHour(trendIntelligence.updated_at || trendIntelligence.updatedAt, nowMs),
+    platformTrends: snapshotHour(platformTrends.updated_at || platformTrends.updatedAt, nowMs),
+    filoSearch: snapshotHour(filoSearch.updatedAt || filoSearch.updated_at, nowMs)
+  };
+  const rawRecords = [];
+  const trendItems = Array.isArray(trendIntelligence.items) ? trendIntelligence.items : [];
+  for (const item of trendItems) {
+    rawRecords.push({ item, platform: item && item.platform || 'unknown', snapshotAt: sourceSnapshots.trendIntelligence });
+  }
+  for (const [platform, records] of Object.entries(platformTrends)) {
+    if (!records || typeof records !== 'object' || Array.isArray(records) ||
+        ['updated_at', 'updatedAt', 'schemaVersion'].includes(platform)) continue;
+    for (const item of Object.values(records)) {
+      rawRecords.push({ item, platform, snapshotAt: sourceSnapshots.platformTrends });
+    }
+  }
+  const filoItems = filoSearch.items && typeof filoSearch.items === 'object'
+    ? Object.values(filoSearch.items) : [];
+  for (const item of filoItems) {
+    rawRecords.push({ item, platform: 'filo', snapshotAt: sourceSnapshots.filoSearch });
+  }
+
+  const byUrl = new Map();
+  let persianSeen = 0;
+  for (const source of rawRecords) {
+    const candidate = normalizeCandidate(source.item, source.platform, source.snapshotAt, nowMs);
+    if (!candidate) continue;
+    persianSeen += 1;
+    const prior = byUrl.get(candidate.url);
+    if (!prior) {
+      byUrl.set(candidate.url, candidate);
+      continue;
+    }
+    const merged = {
+      ...prior,
+      sources: [...new Set([...(prior.sources || [prior.sourceGroup || prior.platform]), ...(candidate.sources || [candidate.sourceGroup || candidate.platform])])],
+      trendScore: Math.max(prior.trendScore, candidate.trendScore),
+      views: Math.max(prior.views || 0, candidate.views || 0) || null,
+      plays: Math.max(prior.plays || 0, candidate.plays || 0) || null,
+      playsPerHour: Math.max(prior.playsPerHour || 0, candidate.playsPerHour || 0) || null,
+      viewsPerHour: Math.max(prior.viewsPerHour || 0, candidate.viewsPerHour || 0) || null,
+      rankTier: Math.min(prior.rankTier, candidate.rankTier),
+      candidateTier: prior.rankTier <= candidate.rankTier ? prior.candidateTier : candidate.candidateTier,
+      observedAt: prior.observedAt > candidate.observedAt ? prior.observedAt : candidate.observedAt
+    };
+    byUrl.set(candidate.url, merged);
+  }
+
+  const candidates = [...byUrl.values()].sort(candidateSort).slice(0, Math.max(1, Math.min(500, Number(maxCandidates) || MAX_RESERVE_CANDIDATES)));
+  const byPlatform = {};
+  const byTier = {};
+  let rightsPending = 0;
+  let publicationReady = 0;
+  for (const candidate of candidates) {
+    byPlatform[candidate.platform] = (byPlatform[candidate.platform] || 0) + 1;
+    byTier[candidate.candidateTier] = (byTier[candidate.candidateTier] || 0) + 1;
+    if (!candidate.publicationReady) rightsPending += 1;
+    else publicationReady += 1;
+  }
+  const snapshotTimes = Object.values(sourceSnapshots).map(value => parseTimestamp(value, nowMs)).filter(Number.isFinite);
+  const newestSnapshot = snapshotTimes.length ? new Date(Math.max(...snapshotTimes)).toISOString() : null;
+  return {
+    schemaVersion: 1,
+    updatedAt: newestSnapshot,
+    policy: {
+      primaryLanguage: 'Persian',
+      maximumObservationAgeHours: MAX_OBSERVATION_AGE_HOURS,
+      maximumPublicationAgeHours: MAX_PUBLICATION_AGE_HOURS,
+      trendFallback: 'high_views_plus_current_trend_only_when_velocity_is_unavailable',
+      rightsRule: 'discovery_is_not_republication_permission',
+      autoPublicationRequiresItemLevelRightsAndApprovedFileAdapter: true
+    },
+    sourceSnapshots,
+    summary: {
+      scannedRecords: rawRecords.length,
+      normalizedPersianCandidates: persianSeen,
+      uniqueReserveCandidates: candidates.length,
+      rightsPending,
+      publicationReady,
+      byPlatform,
+      byTier
+    },
+    candidates
+  };
+}
+
+function readJson(filePath) {
+  try {
+    return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  } catch {
+    return {};
+  }
+}
+
+function main() {
+  const inputs = {
+    trendIntelligence: readJson(DEFAULT_PATHS.trendIntelligence),
+    platformTrends: readJson(DEFAULT_PATHS.platformTrends),
+    filoSearch: readJson(DEFAULT_PATHS.filoSearch)
+  };
+  const reserve = buildCandidateReserve(inputs);
+  fs.mkdirSync(path.dirname(DEFAULT_PATHS.output), { recursive: true });
+  const serialized = JSON.stringify(reserve, null, 2) + '\n';
+  let prior = '';
+  try {
+    prior = fs.readFileSync(DEFAULT_PATHS.output, 'utf8');
+  } catch {}
+  if (prior !== serialized) {
+    fs.writeFileSync(DEFAULT_PATHS.output, serialized, 'utf8');
+    process.stdout.write('FILO_CANDIDATE_RESERVE_UPDATED ' + JSON.stringify(reserve.summary) + '\n');
+  } else {
+    process.stdout.write('FILO_CANDIDATE_RESERVE_UNCHANGED ' + JSON.stringify(reserve.summary) + '\n');
+  }
+}
+
+if (require.main === module) main();
+
+module.exports = {
+  parseRelativeAgeHours,
+  canonicalizeUrl,
+  hasPersianTitle,
+  observedHistoryRate,
+  buildCandidateReserve
+};
