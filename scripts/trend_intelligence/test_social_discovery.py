@@ -186,6 +186,28 @@ class RotatingDiscoveryBatchTests(unittest.TestCase):
         }
         self.assertEqual(indexes, set(range(22)))
 
+    def test_two_hourly_free_scan_rotates_through_every_web_query_batch(self):
+        now = datetime(2026, 10, 30, 12, 0, tzinfo=timezone.utc)
+        query_count = 24
+        batch_width = 3
+        scan_interval_seconds = 2 * 60 * 60
+        starts = [
+            rotating_query_index(
+                now + timedelta(hours=2 * slot),
+                query_count=query_count,
+                step=batch_width,
+                window_seconds=scan_interval_seconds,
+            )
+            for slot in range(query_count // batch_width)
+        ]
+        self.assertEqual(len(set(starts)), query_count // batch_width)
+        covered = {
+            (start + offset) % query_count
+            for start in starts
+            for offset in range(batch_width)
+        }
+        self.assertEqual(covered, set(range(query_count)))
+
 class AdditionalPlatformDiscoveryTests(unittest.TestCase):
     def test_new_short_video_domains_are_recognized(self):
         cases = [
