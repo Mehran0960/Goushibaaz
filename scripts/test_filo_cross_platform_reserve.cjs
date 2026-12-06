@@ -13,7 +13,7 @@ const old = new Date(now - 60 * 60 * 60 * 1000).toISOString();
 
 assert.equal(
   canonicalUrl('https://www.youtube.com/watch?v=abc123&utm_source=test#fragment'),
-  'https://youtube.com/watch'
+  'https://youtube.com/watch?v=abc123'
 );
 assert.equal(normalizedTitle('ویدئوی فارسی كمدی'), normalizedTitle('ویدئوی فارسی کمدی'));
 
