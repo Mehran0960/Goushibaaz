@@ -152,23 +152,23 @@ class RotatingDiscoveryBatchTests(unittest.TestCase):
     def test_two_telegram_batches_cover_all_channels_without_overlap(self):
         now = datetime(2026, 10, 30, 12, 0, tzinfo=timezone.utc)
         channels = [f"channel-{i}" for i in range(48)]
-        first = rotating_batch(channels, now, batch_size=24, window_seconds=15 * 60)
-        second = rotating_batch(channels, now + timedelta(minutes=15), batch_size=24, window_seconds=15 * 60)
+        first = rotating_batch(channels, now, batch_size=24, window_seconds=60 * 60)
+        second = rotating_batch(channels, now + timedelta(hours=1), batch_size=24, window_seconds=60 * 60)
         self.assertEqual(len(first), 24)
         self.assertEqual(len(second), 24)
         self.assertFalse(set(first) & set(second))
         self.assertEqual(set(first) | set(second), set(channels))
         self.assertEqual(
             first,
-            rotating_batch(channels, now + timedelta(minutes=30), batch_size=24, window_seconds=15 * 60)
+            rotating_batch(channels, now + timedelta(hours=2), batch_size=24, window_seconds=60 * 60)
         )
 
     def test_two_chart_batches_cover_all_region_category_pairs(self):
         now = datetime(2026, 10, 30, 12, 0, tzinfo=timezone.utc)
         buckets = [(region, category) for region in ["US", "GB", "CA", "IN", "BR", "DE", "TR", "AU"]
                    for category in ["15", "17", "23", "24", "26", "28"]]
-        first = rotating_batch(buckets, now, batch_size=24, window_seconds=15 * 60)
-        second = rotating_batch(buckets, now + timedelta(minutes=15), batch_size=24, window_seconds=15 * 60)
+        first = rotating_batch(buckets, now, batch_size=24, window_seconds=60 * 60)
+        second = rotating_batch(buckets, now + timedelta(hours=1), batch_size=24, window_seconds=60 * 60)
         self.assertFalse(set(first) & set(second))
         self.assertEqual(set(first) | set(second), set(buckets))
 
@@ -181,19 +181,19 @@ class RotatingDiscoveryBatchTests(unittest.TestCase):
     def test_full_web_query_pool_rotates_without_skipping_entries(self):
         now = datetime(2026, 10, 30, 12, 0, tzinfo=timezone.utc)
         indexes = {
-            rotating_query_index(now + timedelta(minutes=15 * slot), query_count=22)
+            rotating_query_index(now + timedelta(hours=slot), query_count=22)
             for slot in range(22)
         }
         self.assertEqual(indexes, set(range(22)))
 
-    def test_two_hourly_free_scan_rotates_through_full_multi_platform_pool(self):
+    def test_hourly_free_scan_rotates_through_full_multi_platform_pool(self):
         now = datetime(2026, 10, 30, 12, 0, tzinfo=timezone.utc)
         selected_batches = [
             select_language_weighted_queries(
                 QUERIES,
-                now + timedelta(hours=2 * slot),
+                now + timedelta(hours=slot),
                 count=3,
-                window_seconds=2 * 60 * 60,
+                window_seconds=60 * 60,
             )
             for slot in range(len(QUERIES))
         ]
