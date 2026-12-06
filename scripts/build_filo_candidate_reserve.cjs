@@ -7,6 +7,7 @@ const crypto = require('node:crypto');
 const DEFAULT_PATHS = {
   trendIntelligence: path.join('state', 'trend-intelligence.json'),
   platformTrends: path.join('state', 'platform-trends.json'),
+  filoPlatformTrends: path.join('state', 'filo-platform-trends.json'),
   filoSearch: path.join('state', 'filo-global-search-candidates.json'),
   shortsPriority: path.join('state', 'shorts-priority.json'),
   nativeLedger: path.join('state', 'filo-native-republished.json'),
@@ -192,21 +193,26 @@ function inferPlatform(item, fallbackPlatform) {
   return candidates.find(value => value !== 'social') || candidates[0] || 'unknown';
 }
 
-function observedHistoryRate(history, nowMs) {
+function observedHistoryRate(history, nowMs, metric = 'views') {
   const byTimestamp = new Map();
+  const valueKeys = metric === 'shares'
+    ? ['shares', 'share_count', 'shareCount', 'forwards', 'forward_count']
+    : metric === 'plays'
+      ? ['plays', 'play_count', 'playCount']
+      : ['views', 'view_count', 'value', 'count'];
   for (const sample of Array.isArray(history) ? history : []) {
     const at = parseTimestamp(firstDefined(sample, ['at', 'timestamp', 'observed_at', 'observedAt']), nowMs);
-    const views = numberOrNull(firstDefined(sample, ['views', 'view_count', 'value', 'count']));
-    if (at === null || views === null || at > nowMs) continue;
-    byTimestamp.set(at, { at, views });
+    const value = numberOrNull(firstDefined(sample, valueKeys));
+    if (at === null || value === null || at > nowMs) continue;
+    byTimestamp.set(at, { at, value });
   }
   const samples = [...byTimestamp.values()].sort((a, b) => a.at - b.at);
   if (samples.length < MIN_HISTORY_SAMPLES) return null;
   const first = samples[0];
   const last = samples[samples.length - 1];
   const elapsedMs = last.at - first.at;
-  if (elapsedMs < MIN_HISTORY_SPAN_MS || last.views < first.views) return null;
-  return (last.views - first.views) / (elapsedMs / 3600000);
+  if (elapsedMs < MIN_HISTORY_SPAN_MS || last.value < first.value) return null;
+  return (last.value - first.value) / (elapsedMs / 3600000);
 }
 
 function scaleTrendScore(item) {
@@ -273,6 +279,9 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   const plays = numberOrNull(firstDefined(item, [
     'plays', 'play_count', 'playCount', 'last_plays', 'lastPlays'
   ]));
+  const shares = numberOrNull(firstDefined(item, [
+    'shares', 'share_count', 'shareCount', 'forwards', 'forward_count'
+  ]));
   const explicitPlayVelocity = numberOrNull(firstDefined(item, [
     'plays_velocity_per_hour', 'play_velocity_per_hour', 'playsPerHour', 'playVelocityPerHour'
   ]));
@@ -292,14 +301,21 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
       'views_velocity_per_hour', 'velocity_per_hour', 'view_velocity_per_hour',
       'viewsPerHour', 'velocityPerHour'
     ]));
+  const explicitShareVelocity = numberOrNull(firstDefined(item, [
+    'shares_velocity_per_hour', 'share_velocity_per_hour', 'sharesPerHour', 'shareVelocityPerHour'
+  ]));
   const genericVelocityKind = firstDefined(item, ['velocity_kind', 'velocityKind', 'metric_kind']);
   const playVelocityKind = firstDefined(item, ['plays_velocity_kind', 'play_velocity_kind']) || genericVelocityKind;
   const viewVelocityKind = firstDefined(item, ['views_velocity_kind', 'view_velocity_kind']) || genericVelocityKind;
-  const historyRate = observedHistoryRate(firstDefined(item, ['history', 'views_history', 'view_history']), nowMs);
+  const shareVelocityKind = firstDefined(item, ['shares_velocity_kind', 'share_velocity_kind']) || genericVelocityKind;
+  const history = firstDefined(item, ['history', 'views_history', 'view_history']);
+  const historyRate = observedHistoryRate(history, nowMs);
+  const historyShareRate = observedHistoryRate(history, nowMs, 'shares');
   const playVelocity = explicitPlayVelocity;
   const viewVelocity = explicitViewVelocity !== null
     ? explicitViewVelocity
     : historyRate;
+  const shareVelocity = explicitShareVelocity !== null ? explicitShareVelocity : historyShareRate;
   const effectiveViewVelocityKind = shortsObservedViewVelocity !== null
     ? 'observed'
     : explicitViewVelocity !== null
@@ -312,6 +328,9 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     'views_acceleration_per_hour2', 'acceleration_per_hour2', 'view_acceleration_per_hour2',
     'accelerationPerHour2'
   ]));
+  const shareAcceleration = numberOrNull(firstDefined(item, [
+    'shares_acceleration_per_hour2', 'share_acceleration_per_hour2', 'shareAccelerationPerHour2'
+  ]));
   const trendScore = scaleTrendScore(item);
   const staleSignal = item.stale_signal === true || item.staleSignal === true;
   const isShortsDiscoveryLead = /(?:youtube[_ -]?shorts|mediafarsi[_ -]?shorts)/i.test([
@@ -322,6 +341,7 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   ].filter(Boolean).join(' '));
   const playGrowthVerified = verifiedMetric(playVelocity, playVelocityKind);
   const viewGrowthVerified = verifiedMetric(viewVelocity, effectiveViewVelocityKind);
+  const shareGrowthVerified = verifiedMetric(shareVelocity, shareVelocityKind);
   const hasFreshAge = ageHours !== null && ageHours >= 0 && ageHours <= MAX_PUBLICATION_AGE_HOURS;
   const hasRankingAge = ageHours !== null && ageHours >= 0 && ageHours <= MAX_TREND_FALLBACK_AGE_HOURS;
   let rankTier = 5;
@@ -337,6 +357,9 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   } else if (hasRankingAge && viewGrowthVerified) {
     rankTier = 2;
     candidateTier = 'view_velocity';
+  } else if (hasRankingAge && shareGrowthVerified) {
+    rankTier = 3;
+    candidateTier = 'share_velocity';
   } else if (hasRankingAge && views !== null && views >= MIN_TREND_FALLBACK_VIEWS &&
       trendScore >= MIN_TREND_FALLBACK_SCORE && !staleSignal) {
     rankTier = 3;
@@ -350,7 +373,7 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     candidateTier = 'popular_shorts_watchlist';
   }
 
-  const signalEligible = rankTier <= 4 || playGrowthVerified || viewGrowthVerified ||
+  const signalEligible = rankTier <= 5 || playGrowthVerified || viewGrowthVerified || shareGrowthVerified ||
     (views !== null && views >= MIN_TREND_FALLBACK_VIEWS && trendScore >= 15);
   if (!signalEligible) return null;
 
@@ -386,13 +409,17 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
           : ageHours <= MAX_PUBLICATION_AGE_HOURS ? 'within_7d' : 'within_30d_backfill',
     views,
     plays,
+    shares,
     playsPerHour: playVelocity,
     viewsPerHour: viewVelocity,
+    sharesPerHour: shareVelocity,
     viewsPerHourProxy,
     playsAccelerationPerHour2: playAcceleration,
     viewsAccelerationPerHour2: viewAcceleration,
+    sharesAccelerationPerHour2: shareAcceleration,
     playMetricKind: playVelocityKind || null,
     viewMetricKind: effectiveViewVelocityKind || null,
+    shareMetricKind: shareVelocityKind || null,
     trendScore,
     staleSignal,
     contentLane: String(firstDefined(item, ['content_lane', 'contentLane', 'lane', 'topic']) || ''),
@@ -417,6 +444,7 @@ function candidateSort(a, b) {
   if (a.rankTier !== b.rankTier) return a.rankTier - b.rankTier;
   if ((b.playsPerHour ?? -1) !== (a.playsPerHour ?? -1)) return (b.playsPerHour ?? -1) - (a.playsPerHour ?? -1);
   if ((b.viewsPerHour ?? -1) !== (a.viewsPerHour ?? -1)) return (b.viewsPerHour ?? -1) - (a.viewsPerHour ?? -1);
+  if ((b.sharesPerHour ?? -1) !== (a.sharesPerHour ?? -1)) return (b.sharesPerHour ?? -1) - (a.sharesPerHour ?? -1);
   const accelerationA = Math.max(a.playsAccelerationPerHour2 || 0, a.viewsAccelerationPerHour2 || 0);
   const accelerationB = Math.max(b.playsAccelerationPerHour2 || 0, b.viewsAccelerationPerHour2 || 0);
   if (accelerationB !== accelerationA) return accelerationB - accelerationA;
@@ -436,6 +464,8 @@ function mergeCandidateRecords(prior, candidate) {
     plays: Math.max(prior.plays || 0, candidate.plays || 0) || null,
     playsPerHour: Math.max(prior.playsPerHour || 0, candidate.playsPerHour || 0) || null,
     viewsPerHour: Math.max(prior.viewsPerHour || 0, candidate.viewsPerHour || 0) || null,
+    shares: Math.max(prior.shares || 0, candidate.shares || 0) || null,
+    sharesPerHour: Math.max(prior.sharesPerHour || 0, candidate.sharesPerHour || 0) || null,
     rankTier: Math.min(prior.rankTier, candidate.rankTier),
     candidateTier: prior.rankTier <= candidate.rankTier ? prior.candidateTier : candidate.candidateTier,
     observedAt: prior.observedAt > candidate.observedAt ? prior.observedAt : candidate.observedAt
@@ -450,6 +480,7 @@ function snapshotHour(value, nowMs) {
 function buildCandidateReserve({
   trendIntelligence = {},
   platformTrends = {},
+  filoPlatformTrends = {},
   filoSearch = {},
   shortsPriority = {},
   nativeLedger = {},
@@ -460,6 +491,7 @@ function buildCandidateReserve({
   const sourceSnapshots = {
     trendIntelligence: snapshotHour(trendIntelligence.updated_at || trendIntelligence.updatedAt, nowMs),
     platformTrends: snapshotHour(platformTrends.updated_at || platformTrends.updatedAt, nowMs),
+    filoPlatformTrends: snapshotHour(filoPlatformTrends.updated_at || filoPlatformTrends.updatedAt, nowMs),
     filoSearch: snapshotHour(filoSearch.updatedAt || filoSearch.updated_at, nowMs),
     shortsPriority: snapshotHour(shortsPriority.generated_at || shortsPriority.generatedAt, nowMs),
     nativeLedger: snapshotHour(nativeLedger.updatedAt || nativeLedger.updated_at, nowMs)
@@ -474,6 +506,13 @@ function buildCandidateReserve({
         ['updated_at', 'updatedAt', 'schemaVersion'].includes(platform)) continue;
     for (const item of Object.values(records)) {
       rawRecords.push({ item, platform, snapshotAt: sourceSnapshots.platformTrends });
+    }
+  }
+  for (const [platform, records] of Object.entries(filoPlatformTrends)) {
+    if (!records || typeof records !== 'object' || Array.isArray(records) ||
+        ['updated_at', 'updatedAt', 'schemaVersion'].includes(platform)) continue;
+    for (const item of Object.values(records)) {
+      rawRecords.push({ item, platform, snapshotAt: sourceSnapshots.filoPlatformTrends });
     }
   }
   const filoItems = filoSearch.items && typeof filoSearch.items === 'object'
@@ -509,10 +548,13 @@ function buildCandidateReserve({
         metrics_observed_at: observedAt,
         plays: item.playCount,
         views: item.viewCount,
+        shares: item.shareCount,
         plays_velocity_per_hour: item.measuredMetric === 'plays' ? velocityPerHour : null,
         views_velocity_per_hour: item.measuredMetric === 'views' ? velocityPerHour : null,
+        shares_velocity_per_hour: item.measuredMetric === 'shares' ? velocityPerHour : null,
         plays_velocity_kind: item.measuredMetric === 'plays' ? 'observed' : '',
         views_velocity_kind: item.measuredMetric === 'views' ? 'observed' : '',
+        shares_velocity_kind: item.measuredMetric === 'shares' ? 'observed' : '',
         rights_status: 'native_permission_hint_only'
       }
     });
@@ -599,6 +641,7 @@ function main() {
   const inputs = {
     trendIntelligence: readJson(DEFAULT_PATHS.trendIntelligence),
     platformTrends: readJson(DEFAULT_PATHS.platformTrends),
+    filoPlatformTrends: readJson(DEFAULT_PATHS.filoPlatformTrends),
     filoSearch: readJson(DEFAULT_PATHS.filoSearch),
     shortsPriority: readJson(DEFAULT_PATHS.shortsPriority),
     nativeLedger: readJson(DEFAULT_PATHS.nativeLedger)
