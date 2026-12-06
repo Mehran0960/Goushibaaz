@@ -5,6 +5,8 @@ on:
     paths:
       - "scripts/filo_native_republish.cjs"
       - "scripts/test_filo_native_republish.cjs"
+      - "scripts/build_filo_cross_platform_reserve.cjs"
+      - "scripts/test_filo_cross_platform_reserve.cjs"
       - "scripts/recent_publication.cjs"
       - "scripts/test_recent_publication.cjs"
       - "scripts/pexels_source.cjs"
@@ -42,6 +44,8 @@ on:
     paths:
       - "scripts/filo_native_republish.cjs"
       - "scripts/test_filo_native_republish.cjs"
+      - "scripts/build_filo_cross_platform_reserve.cjs"
+      - "scripts/test_filo_cross_platform_reserve.cjs"
       - "scripts/recent_publication.cjs"
       - "scripts/test_recent_publication.cjs"
       - "scripts/pexels_source.cjs"
@@ -95,6 +99,8 @@ jobs:
       - name: Validate the Filo publishers and shared cadence
         run: |
           node --check scripts/filo_native_republish.cjs
+          node --check scripts/build_filo_cross_platform_reserve.cjs
+          node scripts/test_filo_cross_platform_reserve.cjs
           node --check scripts/filo_publish_cc0.cjs
           node --check scripts/recent_publication.cjs
           node scripts/test_recent_publication.cjs
