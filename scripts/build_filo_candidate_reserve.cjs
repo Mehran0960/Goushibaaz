@@ -418,10 +418,6 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   // still fail closed; this watchlist never qualifies for publication.
   if (!editorialEligible && !editorialReviewRequired) return null;
   const signalTier = candidateTier;
-  if (editorialReviewRequired) {
-    candidateTier = 'editorial_review_watchlist';
-    rankTier = 7;
-  }
 
   const rawRightsStatus = rightsState(item);
   const directMediaUrl = canonicalizeUrl(firstDefined(item, [
@@ -515,6 +511,10 @@ function candidateSort(a, b) {
   const accelerationA = Number(accelerationFor(a) ?? Number.NEGATIVE_INFINITY);
   const accelerationB = Number(accelerationFor(b) ?? Number.NEGATIVE_INFINITY);
   if (accelerationB !== accelerationA) return accelerationB - accelerationA;
+  // Same growth tier/rate: prefer source metadata that clears the editorial floor.
+  if (Boolean(a.editorialEligible) !== Boolean(b.editorialEligible)) {
+    return Number(Boolean(b.editorialEligible)) - Number(Boolean(a.editorialEligible));
+  }
   if ((b.editorialScore ?? -1) !== (a.editorialScore ?? -1)) {
     return (b.editorialScore ?? -1) - (a.editorialScore ?? -1);
   }
