@@ -7,6 +7,10 @@ on:
       - "scripts/test_filo_candidate_reserve.cjs"
       - ".github/workflows/refresh-filo-candidate-reserve.yml"
       - ".github/workflows/validate-filo-candidate-reserve.yml"
+      - ".github/workflows/discover-filo-candidates.yml"
+      - ".github/workflows/filo-native-republish.yml"
+      - "scripts/filo_native_republish.cjs"
+      - "scripts/test_filo_native_republish.cjs"
 
 permissions:
   contents: read
@@ -19,6 +23,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Install Playwright and Chromium for native regression tests
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
       - run: |
           node --check scripts/build_filo_candidate_reserve.cjs
           node scripts/test_filo_candidate_reserve.cjs
+          node --check scripts/filo_native_republish.cjs
+          node scripts/test_filo_native_republish.cjs

@@ -4,6 +4,9 @@ const assert = require('node:assert/strict');
 const {
   ageHours,
   isWithinFiloLookback,
+  isWithinFiloTrendBackfillWindow,
+  editorialCandidatePrefilterReason,
+  buildNativeCandidateReserve,
   shouldStartPublishingCycle,
   feedCandidateEligible,
   feedGateHintScore,
@@ -151,19 +154,19 @@ const detailQueueResult = buildCandidateDetailCheckQueue(
 );
 assert.deepEqual(
   detailQueueResult.candidatesForDetailCheck.map(entry => entry.item.video_code),
-  ['Measured01', 'Hinted01'],
-  'the detail-check queue may use trend/popularity fallback only when a recent candidate has no measurable velocity'
+  ['Measured01', 'Hinted01', 'TooOld01'],
+  'the detail-check queue uses measured velocity first, then a dated popular back-catalog candidate with a fresh trend signal'
 );
-assert.equal(detailQueueResult.permissionHintFallback.length, 1,
-  'only a recent, high-view candidate with a strong current trend signal may enter the fallback queue');
+assert.equal(detailQueueResult.permissionHintFallback.length, 2,
+  'the bounded fallback queue may include both a recent and a back-catalog popular trend candidate');
 assert.equal(isPermissionHintFallbackCandidate(weakMeasuredCandidate), false,
   'a measured but weak velocity must never bypass the primary growth threshold');
 assert.equal(isPermissionHintFallbackCandidate(measuredRateWithoutAcceleration), false,
   'an observed view rate must not be reclassified as unavailable merely because acceleration cannot yet be measured');
 assert.equal(isPermissionHintFallbackCandidate(lowTrendCandidate), false,
   'high absolute views without a meaningful trend signal are insufficient');
-assert.equal(isPermissionHintFallbackCandidate(tooOldCandidate), false,
-  'the trend-only fallback must remain limited to recent material');
+assert.equal(isPermissionHintFallbackCandidate(tooOldCandidate), true,
+  'a dated popular back-catalog item with a strong fresh trend signal can enter the 30-day fallback');
 
 
 const rejectionAudit = buildFiloRejectionAuditRecord({
@@ -344,7 +347,7 @@ const recencyMidAge = candidateRecencyMomentumEvidence({
   accelerationEvidence: { passed:true, velocityPerMinute:0.06, accelerationPerMinute:0.01, sampleCount:4, metric:'plays' }
 });
 assert.equal(recencyMidAge.passed,true,
-  'videos between 24 and 72 hours need at least 0.05 per minute and positive acceleration');
+  'known-age content with three independent samples and velocity above 0.05 per minute qualifies without requiring positive acceleration');
 const viewAccelerationFallback = candidateAccelerationEvidence({
   playMetric:{available:true,value:500}, playCounterZeroStalled:false,
   momentum:{playsSampleCount:2,playsPerMinute:1,playsAccelerationAvailable:false,playsAccelerationPerMinute:0,
@@ -362,19 +365,20 @@ assert.equal(negativePlayAcceleration.passed,true,
   'positive measured play velocity remains evidence even when acceleration is not positive');
 assert.equal(candidateRecencyMomentumEvidence({
   ageHours:48, accelerationEvidence:negativePlayAcceleration
-}).passed,false,
-  'older content with negative acceleration must still fail the age-adaptive publication gate');
+}).passed,true,
+  'older content with positive measured velocity remains eligible even when acceleration is negative');
 const recencyMidAgeFlat = candidateRecencyMomentumEvidence({
   ageHours: 48,
   accelerationEvidence: { passed:true, velocityPerMinute:0.10, accelerationPerMinute:0, sampleCount:4, metric:'plays' }
 });
-assert.equal(recencyMidAgeFlat.passed,false);
+assert.equal(recencyMidAgeFlat.passed,true,
+  'flat acceleration must not veto an independently measured positive rate');
 const staleLowMomentum = candidateRecencyMomentumEvidence({
   ageHours: 96,
   accelerationEvidence: { passed:true, velocityPerMinute:0.06, accelerationPerMinute:0.03, sampleCount:6, metric:'views' }
 });
-assert.equal(staleLowMomentum.passed,false,
-  'a four-day-old video with only 0.06 per-minute growth must not qualify even if its acceleration is positive');
+assert.equal(staleLowMomentum.passed,true,
+  'a dated back-catalog video with measured positive velocity above the base threshold remains eligible');
 const staleStrongMomentum = candidateRecencyMomentumEvidence({
   ageHours: 96,
   accelerationEvidence: { passed:true, velocityPerMinute:0.13, accelerationPerMinute:0.02, sampleCount:6, metric:'views' }
@@ -412,7 +416,20 @@ assert.equal(isPermissionHintFallbackCandidate({
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   ageHours: 73
-}), false, 'the trend-only fallback must exclude sources older than 72 hours');
+}), true, 'the trend-only fallback can include dated popular content beyond 72 hours');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...permissionHintFallbackEligible,
+  ageHours: 30 * 24 + 1
+}), false, 'the trend-only fallback must exclude content older than 30 days');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...permissionHintFallbackEligible,
+  ageHours: 10 * 24,
+  viewMetric: { available: true, value: 400 }
+}), false, 'the third-tier popularity fallback still requires at least 500 current views');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...permissionHintFallbackEligible,
+  momentum: { playsPerMinute: null, viewsPerMinute: null, playsSampleCount: 3, viewsSampleCount: 3 }
+}), true, 'null velocity values mean the metric is unavailable and permit the bounded popularity fallback');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   ageHours: Number.POSITIVE_INFINITY
@@ -431,6 +448,27 @@ assert.equal(candidateRecencyMomentumEvidence({
   ageHours:Number.POSITIVE_INFINITY,
   accelerationEvidence: { passed:true, velocityPerMinute:0.10, accelerationPerMinute:0.01, sampleCount:5, metric:'views' }
 }).passed,false);
+
+const backfillNow = Date.parse('2026-11-05T12:00:00.000Z');
+const tenDayOldTimestamp = Math.floor((backfillNow - 10 * 24 * 60 * 60 * 1000) / 1000);
+assert.equal(isWithinFiloTrendBackfillWindow({
+  video_code: 'OldTrend01',
+  title: 'ویدئوی فارسی ترند با بازدید زیاد',
+  timestamp: tenDayOldTimestamp,
+  visit_count: 1500
+}, backfillNow), true, 'a dated ten-day-old item with a current high counter may enter trend backfill');
+assert.equal(isWithinFiloTrendBackfillWindow({
+  video_code: 'OldTrend02',
+  title: 'ویدئوی فارسی کم بازدید اما دارای شمارندهٔ معتبر',
+  timestamp: tenDayOldTimestamp,
+  visit_count: 400
+}, backfillNow), true,
+  'a current counter must allow measured-velocity evaluation even when lifetime views are low');
+assert.equal(isWithinFiloTrendBackfillWindow({
+  video_code: 'UnknownTrend',
+  title: 'ویدئوی بدون تاریخ',
+  visit_count: 1500
+}, backfillNow), false, 'unknown-age items must remain excluded from automatic trend backfill');
 
 const ageDiagnostic = summarizeFeedAgeDiagnostics([
   normalizeVideoFeedItem({v:'Age70A',cd:'۷۰ ساعت پیش'}),
@@ -478,6 +516,13 @@ assert.equal(feedCandidateEligible({ ...valid, video_code:'Military02', title:'�
   'military/institutional labels are not topic-based discovery bans');
 assert.equal(feedCandidateEligible({ ...valid, video_code:'Birthday01', title:'23 آبان ماهی تولدت مبارک / کلیپ استوری تولد متولدین 23 آبان ماهی' }, { posts:[] }), false,
   'generic birthday-story greeting templates are low-value filler');
+assert.equal(feedCandidateEligible({ ...valid, video_code:'CrimeJunk01', title:'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم' }, { posts:[] }), false,
+  'sensational crime reporting must not be sent to the entertainment channel');
+assert.equal(feedCandidateEligible({ ...valid, video_code:'EpisodeJunk01', title:'سریال پاکستانی بانو قسمت ۱۴ زیرنویس فارسی ۲۰۲۶' }, { posts:[] }), false,
+  'numbered full-series episodes must not enter the automatic entertainment queue');
+assert.equal(feedCandidateEligible({ ...valid, video_code:'PromoJunk01', title:'ویدئوی آموزش خرید با کد تخفیف ویژه فروشگاه' }, { posts:[] }), false,
+  'promotional clips must not enter the automatic entertainment queue');
+assert.equal(editorialCandidatePrefilterReason({ title:'اعتراف دختر به قتل در تهران' }), 'crime_or_tragedy_reporting');
 assert.equal(feedCandidateEligible({ ...valid, video_code:'TinyTitle', title:'کم', description:'', sender_name:'' }, { posts:[] }), true,
   'a very short or missing source title must not block discovery; title fallback happens later');
 assert.equal(feedCandidateEligible({ ...valid, can_republish: 0 }, { posts: [] }), true,
@@ -1756,8 +1801,8 @@ assert.equal(flatPlayVelocityEvidence.passed,true,
   'three independent samples with positive play velocity pass the base freshness subgate without acceleration');
 assert.equal(candidateRecencyMomentumEvidence({
   ageHours:48, accelerationEvidence:flatPlayVelocityEvidence
-}).passed,false,
-  'the age-adaptive gate still requires positive acceleration once content is older than 24 hours');
+}).passed,true,
+  'positive measured play velocity remains sufficient after 24 hours; acceleration is only a ranking bonus');
 
 const lowPlayVelocity = candidateAccelerationEvidence({
   playMetric:{available:true,value:10},
@@ -1921,6 +1966,31 @@ assert.equal(durationPreferenceScore({ duration: 1200 }) > 0, true,
   'there must be no local maximum-duration rejection');
 assert.equal(durationPreferenceScore({}) , 50,
   'missing duration metadata must remain neutral rather than inventing a penalty');
+
+const reserveNow = Date.parse('2026-12-06T12:00:00.000Z');
+const reserveState = {};
+const nativeReserveEntries = buildNativeCandidateReserve(reserveState, [{
+  item: { video_code:'Reserve01', title:'چالش طنز فارسی و واکنش غیرمنتظره', feed_tag:'q-طنز', feed_tag_label:'طنز' },
+  ageHours: 18,
+  playMetric: { available:true, value:1200 },
+  viewMetric: { available:true, value:3400 },
+  accelerationEvidence: { passed:true, metric:'plays', velocityPerMinute:0.8, accelerationPerMinute:0, sampleCount:3 },
+  recencyMomentumEvidence: { passed:true },
+  momentum: { playsSampleCount:3, viewsSampleCount:3 },
+  externalTopicKey:'persian_comedy',
+  externalTopicTrendScore:70,
+  topicDemandScore:40,
+  rankingScore:88
+}], reserveNow);
+assert.equal(nativeReserveEntries.length, 1);
+assert.equal(nativeReserveEntries[0].reserveStatus, 'measured_velocity_qualified');
+assert.equal(nativeReserveEntries[0].requiresLiveDetailAndPermissionRecheck, true);
+assert.equal(reserveState.candidateReserve.length, 1);
+const retainedNativeReserve = buildNativeCandidateReserve(reserveState, [], reserveNow + 60 * 60 * 1000);
+assert.equal(retainedNativeReserve.length, 1, 'a recently observed candidate must remain in the reserve across a missed scan');
+assert.equal(retainedNativeReserve[0].observedThisCycle, false);
+const expiredNativeReserve = buildNativeCandidateReserve(reserveState, [], reserveNow + 7 * 60 * 60 * 1000);
+assert.equal(expiredNativeReserve.length, 0, 'native reserve candidates must expire without a fresh observation');
 
 const quotaMessage = 'سقف بازنشر شما تموم شده؛ ساعاتی بعد برای بازنشر مراجعه کن';
 assert.equal(isAccountRepublishQuotaMessage(quotaMessage), true,

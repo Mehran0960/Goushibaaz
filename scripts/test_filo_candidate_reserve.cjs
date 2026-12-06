@@ -125,8 +125,13 @@ assert.equal(reserve.schemaVersion, 1);
 assert.equal(reserve.candidates.some(item => item.platform === 'youtube' && item.title === 'چالش طنز تازه و خنده‌دار در مسابقه'), true);
 assert.equal(reserve.candidates.some(item => item.title === 'He is so good.🔥 #shorts'), false,
   'non-Persian global chart entries must not enter the Persian candidate reserve');
-assert.equal(reserve.candidates.some(item => item.title === 'محتوای قدیمی فارسی'), false,
-  'a newly observed view counter must not make a video published outside the seven-day window fresh');
+const oldMeasuredCandidate = reserve.candidates.find(item => item.title === 'محتوای قدیمی فارسی');
+assert.ok(oldMeasuredCandidate,
+  'a dated back-catalog video with fresh observed velocity may remain in the discovery reserve up to 30 days');
+assert.equal(oldMeasuredCandidate.candidateTier, 'view_velocity');
+assert.equal(oldMeasuredCandidate.publicationReady, false,
+  'back-catalog discovery must not bypass the seven-day automatic-publication age gate');
+assert.ok(oldMeasuredCandidate.publicationBlockers.includes('publication_age_not_verified_within_seven_days'));
 assert.equal(reserve.candidates.some(item => item.title === 'ویدئوی قدیمی فیلو با آمار بالا'), false,
   'relative publication ages such as three years ago must be parsed and excluded');
 assert.equal(reserve.candidates.some(item => item.candidateTier === 'trend_plus_popularity'), true,
@@ -136,9 +141,9 @@ assert.equal(reserve.summary.publicationReady, 0,
 assert.equal(reserve.summary.rightsPending, reserve.candidates.length);
 assert.equal(reserve.candidates.every(item => item.publicationReady === false), true);
 assert.equal(reserve.candidates.every(item => item.publicationBlockers.includes('item_level_republication_rights_not_verified')), true);
-assert.equal(reserve.candidates[0].candidateTier, 'play_velocity_and_acceleration',
-  'positive, observed play acceleration must outrank slower fallback tiers');
-assert.equal(reserve.candidates.some(item => item.platform === 'telegram' && item.candidateTier === 'view_velocity_and_acceleration'), true);
+assert.equal(reserve.candidates[0].candidateTier, 'play_velocity',
+  'observed play velocity is the first ranking tier; acceleration is only a tie-breaker');
+assert.equal(reserve.candidates.some(item => item.platform === 'telegram' && item.candidateTier === 'view_velocity'), true);
 assert.equal(reserve.policy.rightsRule, 'discovery_is_not_republication_permission');
 
 const unknownAgeVelocityReserve = buildCandidateReserve({
@@ -195,6 +200,79 @@ const duplicatedUrlReserve = buildCandidateReserve({
 assert.equal(duplicatedUrlReserve.candidates.length, 1,
   'canonical URLs must collapse duplicate sightings across different discovery adapters');
 assert.deepEqual(duplicatedUrlReserve.candidates[0].sources, ['youtube', 'youtube_cc']);
+
+const shortsAndNativeReserve = buildCandidateReserve({
+  shortsPriority: {
+    generated_at: '2026-12-06T16:25:00.000Z',
+    candidates: [
+      {
+        source_platform: 'youtube_shorts',
+        source: 'youtube_shorts_scout',
+        source_url: 'https://www.youtube.com/shorts/shorts001',
+        title: 'چالش فارسی با سرعت مشاهده‌شده در شورتز',
+        published_at: '2026-12-06T11:30:00.000Z',
+        views: 33000,
+        observed_views_per_hour: 140,
+        views_per_hour_proxy: 500,
+        rights_decision: 'pending_rights_review'
+      },
+      {
+        source_platform: 'social',
+        source: 'web_indexed_reel',
+        source_url: 'https://www.instagram.com/reel/insta001',
+        title: 'واکنش غیرمنتظره در یک ویدئوی ترند فارسی',
+        published_at: '2026-12-06T13:30:00.000Z',
+        views: 62000,
+        trend_score: 60,
+        views_per_hour_proxy: 800,
+        rights_decision: 'pending_rights_review'
+      }
+    ]
+  },
+  nativeLedger: {
+    updatedAt: '2026-12-06T16:25:00.000Z',
+    candidateReserve: [{
+      sourceCode: 'Native01',
+      sourceTitle: 'چالش طنز تازه در فید بومی فیلو',
+      sourceUrl: 'https://ifilo.net/v/Native01',
+      ageHours: 1,
+      viewCount: 4000,
+      playCount: 1700,
+      measuredMetric: 'plays',
+      velocityPerMinute: 4,
+      lastObservedAt: '2026-12-06T16:25:00.000Z'
+    }]
+  },
+  now
+});
+const youtubeShort = shortsAndNativeReserve.candidates.find(item => item.url === 'https://www.youtube.com/watch?v=shorts001');
+assert.ok(youtubeShort);
+assert.equal(youtubeShort.platform, 'youtube');
+assert.equal(youtubeShort.candidateTier, 'view_velocity');
+assert.equal(youtubeShort.viewsPerHour, 140,
+  'the observed Shorts view-rate field is trusted as measured velocity');
+assert.equal(youtubeShort.viewsPerHourProxy, 500,
+  'the estimated views-per-hour proxy remains a separate non-measured field');
+assert.equal(youtubeShort.publicationReady, false,
+  'Shorts candidates remain rights-gated even when they have observed view velocity');
+
+const instagramReel = shortsAndNativeReserve.candidates.find(item => item.url === 'https://www.instagram.com/reel/insta001');
+assert.ok(instagramReel);
+assert.equal(instagramReel.platform, 'instagram',
+  'social source platform must be inferred from its URL when the record only says social');
+assert.equal(instagramReel.candidateTier, 'trend_plus_popularity',
+  'a fresh trend-marked high-view Reel can enter the popularity fallback tier');
+assert.equal(instagramReel.viewsPerHour, null,
+  'a views-per-hour proxy must never be treated as observed velocity');
+assert.equal(instagramReel.viewsPerHourProxy, 800);
+assert.equal(instagramReel.publicationReady, false);
+
+const nativeCandidate = shortsAndNativeReserve.candidates.find(item => item.url === 'https://ifilo.net/v/Native01');
+assert.ok(nativeCandidate);
+assert.equal(nativeCandidate.platform, 'filo');
+assert.equal(nativeCandidate.candidateTier, 'play_velocity');
+assert.equal(nativeCandidate.publicationReady, false,
+  'native permission hints are discovery evidence only; the Filo detail endpoint still owns publication authorization');
 
 const staleObservationReserve = buildCandidateReserve({
   trendIntelligence: {

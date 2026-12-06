@@ -9,11 +9,14 @@ on:
       - "state/trend-intelligence.json"
       - "state/platform-trends.json"
       - "state/filo-global-search-candidates.json"
+      - "state/shorts-priority.json"
+      - "state/filo-native-republished.json"
   workflow_run:
     workflows:
       - "Goushibaaz Multi-Source Trend Intelligence"
       - "Goushibaaz Firecrawl-powered trend discovery"
       - "Persian-first Filo trend scout"
+      - "Filo native authorized republisher"
     types: [completed]
     branches: [main]
 
