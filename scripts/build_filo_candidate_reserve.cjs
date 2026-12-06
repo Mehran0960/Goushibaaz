@@ -337,10 +337,20 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   const likeVelocityKind = observedLikeVelocity !== null ? 'observed'
     : firstDefined(item, ['likes_velocity_kind', 'like_velocity_kind', 'favorites_velocity_kind', 'favorite_velocity_kind']) || genericVelocityKind;
 
-  const playHistoryRate = observedHistoryRate(firstDefined(item, ['plays_history', 'play_history']), nowMs);
-  const viewHistoryRate = observedHistoryRate(firstDefined(item, ['history', 'views_history', 'view_history']), nowMs);
-  const shareHistoryRate = observedHistoryRate(firstDefined(item, ['shares_history', 'share_history', 'shareHistory']), nowMs);
-  const likeHistoryRate = observedHistoryRate(firstDefined(item, ['likes_history', 'favorites_history', 'favorite_history', 'likeHistory']), nowMs);
+  const playHistoryRate = observedHistoryRate(firstDefined(item, [
+    'playMetricHistory', 'play_metric_history', 'plays_history', 'play_history'
+  ]), nowMs);
+  const viewHistoryRate = observedHistoryRate(firstDefined(item, [
+    'viewMetricHistory', 'view_metric_history', 'history', 'views_history', 'view_history'
+  ]), nowMs);
+  const shareHistoryRate = observedHistoryRate(firstDefined(item, [
+    'shareMetricHistory', 'share_metric_history', 'shares_history', 'share_history', 'shareHistory'
+  ]), nowMs);
+  const likeHistoryRate = observedHistoryRate(firstDefined(item, [
+    'favoriteMetricHistory', 'favorite_metric_history', 'likeMetricHistory',
+    'like_metric_history', 'likesMetricHistory', 'likes_metric_history',
+    'likes_history', 'favorites_history', 'favorite_history', 'likeHistory'
+  ]), nowMs);
   const playVelocity = explicitPlayVelocity !== null ? explicitPlayVelocity : playHistoryRate;
   const viewVelocity = explicitViewVelocity !== null ? explicitViewVelocity : viewHistoryRate;
   const shareVelocity = explicitShareVelocity !== null ? explicitShareVelocity : shareHistoryRate;
@@ -554,8 +564,15 @@ function mergeCandidateRecords(prior, candidate) {
     trendScore: Math.max(prior.trendScore || 0, candidate.trendScore || 0),
     views: Math.max(prior.views || 0, candidate.views || 0) || null,
     plays: Math.max(prior.plays || 0, candidate.plays || 0) || null,
+    shares: Math.max(prior.shares || 0, candidate.shares || 0) || null,
+    likes: Math.max(prior.likes || 0, candidate.likes || 0) || null,
     playsPerHour: Math.max(prior.playsPerHour || 0, candidate.playsPerHour || 0) || null,
     viewsPerHour: Math.max(prior.viewsPerHour || 0, candidate.viewsPerHour || 0) || null,
+    sharesPerHour: Math.max(prior.sharesPerHour || 0, candidate.sharesPerHour || 0) || null,
+    likesPerHour: Math.max(prior.likesPerHour || 0, candidate.likesPerHour || 0) || null,
+    socialEngagementRatePercent: Math.max(
+      prior.socialEngagementRatePercent || 0, candidate.socialEngagementRatePercent || 0
+    ) || null,
     rankTier: Math.min(prior.rankTier, candidate.rankTier),
     candidateTier: prior.rankTier <= candidate.rankTier ? prior.candidateTier : candidate.candidateTier,
     observedAt: prior.observedAt > candidate.observedAt ? prior.observedAt : candidate.observedAt
