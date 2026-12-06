@@ -1451,10 +1451,11 @@ function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
     const fallbackEligible = isPermissionHintFallbackCandidate(entry);
     const velocityQualified = Boolean(entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed);
     const acceleration = entry.accelerationEvidence || {};
+    const higherTierVelocityMeasured = ['plays', 'views'].includes(acceleration.metric) &&
+      Math.trunc(num(acceleration.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES &&
+      Number.isFinite(Number(acceleration.velocityPerMinute));
     const shareFallbackEligible = Boolean(entry.shareMetric && entry.shareMetric.available &&
-      Number(entry.shareMetric.value) >= MIN_SHARE_FALLBACK_COUNT &&
-      (!entry.playMetric || entry.playMetric.available !== true || entry.playCounterZeroStalled === true) &&
-      Boolean(entry.viewMetric && entry.viewMetric.available === false));
+      Number(entry.shareMetric.value) >= MIN_SHARE_FALLBACK_COUNT && !higherTierVelocityMeasured);
     const reserveStatus = velocityQualified
       ? 'measured_velocity_qualified'
       : shareFallbackEligible
@@ -1675,8 +1676,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       num(momentum.playsPerMinute) > 0);
     const hasPositiveViewGrowth = Boolean(momentum.viewsPerMinute !== null &&
       momentum.viewsPerMinute !== undefined && num(momentum.viewsPerMinute) > 0);
-    const hasPositiveShareGrowth = Boolean(momentum.sharesPerMinute !== null &&
-      momentum.sharesPerMinute !== undefined && num(momentum.sharesPerMinute) > 0);
+    const hasPositiveShareGrowth = false; // Recomputed from the selected fallback metric after evidence validation.
     const ageEvidence = reliableFeedAgeBounds(item, nowMs);
     const age = ageEvidence ? ageEvidence.centerHours : Number.POSITIVE_INFINITY;
     const feedHintScore = feedGateHintScore(item);
@@ -1747,6 +1747,10 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       recentCategoryPenalty: categoryId && recentCategorySet.has(categoryId) ? 1 : 0
     };
     entry.accelerationEvidence = candidateAccelerationEvidence(entry);
+    entry.hasPositivePlayGrowth = entry.accelerationEvidence.metric === 'plays' && entry.accelerationEvidence.passed === true;
+    entry.hasPositiveViewGrowth = entry.accelerationEvidence.metric === 'views' && entry.accelerationEvidence.passed === true;
+    entry.hasPositiveShareGrowth = entry.accelerationEvidence.metric === 'shares' && entry.accelerationEvidence.passed === true;
+    entry.hasMeasuredGrowth = entry.hasPositivePlayGrowth || entry.hasPositiveViewGrowth || entry.hasPositiveShareGrowth;
     entry.recencyMomentumEvidence = candidateRecencyMomentumEvidence(entry);
     entry.growthGatePassed = entry.recencyMomentumEvidence.passed;
     entry.rankingMetric = entry.accelerationEvidence.metric || 'freshness';
