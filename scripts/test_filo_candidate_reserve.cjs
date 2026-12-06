@@ -5,6 +5,7 @@ const {
   parseRelativeAgeHours,
   canonicalizeUrl,
   hasPersianTitle,
+  canonicalizeCandidateTitle,
   observedHistoryRate,
   buildCandidateReserve
 } = require('./build_filo_candidate_reserve.cjs');
@@ -19,8 +20,23 @@ assert.equal(hasPersianTitle('یک ویدئوی فارسی جذاب'), true);
 assert.equal(hasPersianTitle('He is so good.🔥 #shorts'), false);
 assert.equal(observedHistoryRate([
   { at: '2026-12-06T15:00:00.000Z', views: 100 },
+  { at: '2026-12-06T15:30:00.000Z', views: 400 },
   { at: '2026-12-06T16:00:00.000Z', views: 700 }
 ], now), 600);
+assert.equal(observedHistoryRate([
+  { at: '2026-12-06T15:00:00.000Z', views: 100 },
+  { at: '2026-12-06T16:00:00.000Z', views: 700 }
+], now), null,
+  'two counter snapshots are not enough to establish observed velocity');
+assert.equal(observedHistoryRate([
+  { at: '2026-12-06T16:25:00.000Z', views: 100 },
+  { at: '2026-12-06T16:27:00.000Z', views: 200 },
+  { at: '2026-12-06T16:29:00.000Z', views: 300 }
+], now), null,
+  'three near-simultaneous samples must not manufacture a strong hourly growth rate');
+assert.equal(canonicalizeCandidateTitle('اعتراف دختر با چاقو + فیلم @کانال'),
+  canonicalizeCandidateTitle('اعتراف دختر با چاقو فیلم'),
+  'Persian punctuation, social handles and symbols must not hide an exact duplicate title');
 
 const trendIntelligence = {
   updated_at: '2026-12-06T16:25:00.000Z',
@@ -273,6 +289,94 @@ assert.equal(nativeCandidate.platform, 'filo');
 assert.equal(nativeCandidate.candidateTier, 'play_velocity');
 assert.equal(nativeCandidate.publicationReady, false,
   'native permission hints are discovery evidence only; the Filo detail endpoint still owns publication authorization');
+
+const shortsPopularityReserve = buildCandidateReserve({
+  shortsPriority: {
+    generated_at: '2026-12-06T16:25:00.000Z',
+    candidates: [
+      {
+        source_platform: 'youtube_shorts',
+        discovery_origin: 'mediafarsi_shorts',
+        source_url: 'https://www.youtube.com/shorts/popular001',
+        title: 'ویدئوی فارسی بسیار پربازدید در فهرست شورتز',
+        published_at: '2026-12-05T16:30:00.000Z',
+        views: 488000,
+        observed_views_per_hour: 0,
+        views_per_hour_proxy: 10166.7,
+        rights_decision: 'pending_rights_review'
+      },
+      {
+        source_platform: 'youtube_shorts',
+        discovery_origin: 'mediafarsi_shorts',
+        source_url: 'https://www.youtube.com/shorts/lowviews01',
+        title: 'ویدئوی فارسی کم بازدید در فهرست شورتز',
+        published_at: '2026-12-06T10:30:00.000Z',
+        views: 1200,
+        observed_views_per_hour: 0,
+        views_per_hour_proxy: 200,
+        rights_decision: 'pending_rights_review'
+      },
+      {
+        source_platform: 'youtube_shorts',
+        discovery_origin: 'mediafarsi_shorts',
+        source_url: 'https://www.youtube.com/shorts/stale001',
+        title: 'ویدئوی فارسی قدیمی در فهرست شورتز',
+        published_at: '2026-11-28T16:30:00.000Z',
+        views: 900000,
+        observed_views_per_hour: 0,
+        views_per_hour_proxy: 10000,
+        rights_decision: 'pending_rights_review'
+      }
+    ]
+  },
+  now
+});
+assert.equal(shortsPopularityReserve.candidates.length, 1,
+  'only recent high-popularity Shorts enter the lower-priority watchlist without verified velocity');
+assert.equal(shortsPopularityReserve.candidates[0].candidateTier, 'popular_shorts_watchlist');
+assert.equal(shortsPopularityReserve.candidates[0].rankTier, 4);
+assert.equal(shortsPopularityReserve.candidates[0].viewsPerHour, null,
+  'an estimated view-rate proxy must not be relabelled as measured growth');
+assert.equal(shortsPopularityReserve.candidates[0].viewsPerHourProxy, 10166.7);
+assert.equal(shortsPopularityReserve.candidates[0].publicationReady, false,
+  'the Shorts watchlist is discovery-only until item-level rights and import checks pass');
+assert.ok(shortsPopularityReserve.candidates[0].publicationBlockers.includes('item_level_republication_rights_not_verified'));
+
+const duplicateTitleReserve = buildCandidateReserve({
+  trendIntelligence: {
+    updated_at: '2026-12-06T16:25:00.000Z',
+    items: [{
+      platform: 'telegram',
+      title: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم',
+      url: 'https://t.me/example/crimeA',
+      published_at: '2026-12-06T12:00:00.000Z',
+      discovered_at: '2026-12-06T16:20:00.000Z',
+      views: 120000,
+      rights_status: 'not_assessed'
+    }]
+  },
+  platformTrends: {
+    updated_at: '2026-12-06T16:24:00.000Z',
+    aparat: {
+      duplicateStory: {
+        platform: 'aparat',
+        title: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران فیلم',
+        url: 'https://www.aparat.com/v/crimeB',
+        published_at: '2026-12-06T12:10:00.000Z',
+        last_seen_at: '2026-12-06T16:22:00.000Z',
+        last_views: 125000,
+        velocity_per_hour: 600,
+        velocity_kind: 'observed',
+        rights_status: 'not_assessed'
+      }
+    }
+  },
+  now
+});
+assert.equal(duplicateTitleReserve.candidates.length, 1,
+  'identical Persian source headlines from different source IDs and URLs must collapse into one reserve item');
+assert.equal(duplicateTitleReserve.summary.duplicateTitlesCollapsed, 1);
+assert.deepEqual(duplicateTitleReserve.candidates[0].sources.sort(), ['aparat', 'telegram']);
 
 const staleObservationReserve = buildCandidateReserve({
   trendIntelligence: {
