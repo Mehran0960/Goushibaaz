@@ -186,7 +186,12 @@
       "attemptedAt": "2026-12-04T18:36:39.844Z",
       "chatId": "-1004484936700",
       "messageId": "13",
-      "publishedAt": "2026-12-04T18:36:42.851Z"
+      "publishedAt": "2026-12-04T18:36:42.851Z",
+      "deleteAttempts": 1,
+      "lastDeleteAttemptAt": "2026-12-06T18:23:50.283Z",
+      "retentionStatus": "deleted",
+      "deletedAt": "2026-12-06T18:23:50.283Z",
+      "retentionFailure": null
     },
     {
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Kin_Wikipedia_25_Anthem_90%22_9x16_only_SFX.webm",
@@ -236,9 +241,9 @@
     "sha256": "bd2ec8717dcd2583dd4fc48086c1a564372bbc9b5cdd238dd7f361c1cebdb6bb"
   },
   "lastRetentionRun": {
-    "checkedAt": "2026-12-02T22:14:07.136Z",
-    "deleted": 0,
-    "outsideApiWindow": 1,
+    "checkedAt": "2026-12-06T18:23:50.283Z",
+    "deleted": 1,
+    "outsideApiWindow": 0,
     "failed": 0
   }
 }
