@@ -558,6 +558,38 @@ assert.ok(accelerationAwareReserve.candidates.indexOf(accelerating) <
   accelerationAwareReserve.candidates.indexOf(decelerating),
   'when measured view velocity ties, positive acceleration ranks ahead of deceleration');
 
+const burstAccelerationReserve = buildCandidateReserve({
+  trendIntelligence: {
+    updated_at: '2026-12-06T16:30:00.000Z',
+    items: [{
+      platform: 'telegram',
+      title: 'ویدئوی فارسی با نمونه‌برداری خوشه‌ای و شتاب مثبت',
+      url: 'https://t.me/example/burst-accelerating-views',
+      published_at: '2026-12-06T12:00:00.000Z',
+      discovered_at: '2026-12-06T16:25:00.000Z',
+      views: 1700,
+      observed_views_per_hour: 1418,
+      views_velocity_kind: 'observed',
+      views_acceleration_per_hour2: 0,
+      views_history: [
+        { at: '2026-12-06T15:00:00.000Z', views: 100 },
+        { at: '2026-12-06T15:00:26.000Z', views: 110 },
+        { at: '2026-12-06T15:04:20.000Z', views: 150 },
+        { at: '2026-12-06T15:04:52.000Z', views: 160 },
+        { at: '2026-12-06T16:10:00.000Z', views: 1700 }
+      ]
+    }]
+  },
+  now
+});
+const burstAccelerating = burstAccelerationReserve.candidates[0];
+assert.equal(burstAccelerating.viewAccelerationKind, 'observed_history');
+assert.equal(burstAccelerating.momentumTrend, 'accelerating');
+assert.ok(burstAccelerating.viewsAccelerationPerHour2 > 0,
+  'rapid samples must be collapsed to the last counter in each measurement burst');
+assert.notEqual(burstAccelerating.viewsAccelerationPerHour2, 0,
+  'a source default acceleration of zero must not mask measurable history momentum');
+
 const staleObservationReserve = buildCandidateReserve({
   trendIntelligence: {
     updated_at: '2026-12-03T16:00:00.000Z',
