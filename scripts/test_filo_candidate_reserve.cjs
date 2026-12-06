@@ -62,7 +62,7 @@ const trendIntelligence = {
     {
       platform: 'telegram',
       source: 'telegram_native_video',
-      title: 'ویدئوی پربازدید فارسی درباره یک موضوع داغ',
+      title: 'واکنش غیرمنتظره مردم به ترفند جدید خانه',
       url: 'https://t.me/example/100',
       published_at: '2026-12-04T14:30:00.000Z',
       discovered_at: '2026-12-06T16:20:00.000Z',
@@ -87,7 +87,7 @@ const trendIntelligence = {
     },
     {
       platform: 'youtube',
-      title: 'محتوای قدیمی فارسی',
+      title: 'تغییر شگفت‌انگیز صندلی چوبی پس از بازسازی',
       url: 'https://www.youtube.com/watch?v=old001',
       published_at: '2026-11-25T16:30:00.000Z',
       discovered_at: '2026-12-06T16:20:00.000Z',
@@ -104,7 +104,7 @@ const platformTrends = {
   telegram: {
     telegram001: {
       platform: 'telegram',
-      title: 'مهارت جالب و نمایشی با استقبال کاربران',
+      title: 'پرش غیرمنتظره ورزشکار ایرانی در رقابت پارکور',
       url: 'https://t.me/example/101',
       published_at: '2026-12-06T04:30:00.000Z',
       last_seen_at: '2026-12-06T16:22:00.000Z',
@@ -141,7 +141,7 @@ assert.equal(reserve.schemaVersion, 1);
 assert.equal(reserve.candidates.some(item => item.platform === 'youtube' && item.title === 'چالش طنز تازه و خنده‌دار در مسابقه'), true);
 assert.equal(reserve.candidates.some(item => item.title === 'He is so good.🔥 #shorts'), false,
   'non-Persian global chart entries must not enter the Persian candidate reserve');
-const oldMeasuredCandidate = reserve.candidates.find(item => item.title === 'محتوای قدیمی فارسی');
+const oldMeasuredCandidate = reserve.candidates.find(item => item.title === 'تغییر شگفت‌انگیز صندلی چوبی پس از بازسازی');
 assert.ok(oldMeasuredCandidate,
   'a dated back-catalog video with fresh observed velocity may remain in the discovery reserve up to 30 days');
 assert.equal(oldMeasuredCandidate.candidateTier, 'view_velocity');
@@ -162,11 +162,88 @@ assert.equal(reserve.candidates[0].candidateTier, 'play_velocity',
 assert.equal(reserve.candidates.some(item => item.platform === 'telegram' && item.candidateTier === 'view_velocity'), true);
 assert.equal(reserve.policy.rightsRule, 'discovery_is_not_republication_permission');
 
+const shareFallbackReserve = buildCandidateReserve({
+  trendIntelligence: {
+    updated_at: '2026-12-06T16:25:00.000Z',
+    items: [
+      {
+        platform:'telegram', source:'telegram_share_count',
+        title:'واکنش غیرمنتظره گربه به صدای زنگ در خانه',
+        url:'https://t.me/example/share-count',
+        published_at:'2026-12-06T15:00:00.000Z',
+        discovered_at:'2026-12-06T16:20:00.000Z',
+        views:850, shares:80, rights_status:'not_assessed'
+      },
+      {
+        platform:'youtube', source:'youtube_observed_views',
+        title:'واکنش غیرمنتظره سگ به صدای زنگ خانه',
+        url:'https://www.youtube.com/watch?v=view-tier-share',
+        published_at:'2026-12-06T15:00:00.000Z',
+        discovered_at:'2026-12-06T16:20:00.000Z',
+        views:85000, shares:900,
+        views_velocity_per_hour:420, views_velocity_kind:'observed',
+        rights_status:'not_assessed'
+      },
+      {
+        platform:'telegram', source:'telegram_low_share_count',
+        title:'چالش طنز دو بازیکن فوتبال با ضربه غیرمنتظره',
+        url:'https://t.me/example/share-below-floor',
+        published_at:'2026-12-06T15:00:00.000Z',
+        discovered_at:'2026-12-06T16:20:00.000Z',
+        views:10, shares:19, rights_status:'not_assessed'
+      },
+      {
+        platform:'telegram', source:'telegram_flat_play_rate',
+        title:'چالش طنز ورزشکار ایرانی با پرش غیرمنتظره',
+        url:'https://t.me/example/flat-play-high-shares',
+        published_at:'2026-12-06T15:00:00.000Z',
+        discovered_at:'2026-12-06T16:20:00.000Z',
+        views:900, plays:0, shares:900,
+        plays_velocity_per_hour:0, plays_velocity_kind:'observed',
+        views_velocity_per_hour:500, views_velocity_kind:'observed',
+        rights_status:'not_assessed'
+      },
+      {
+        platform:'telegram', source:'telegram_share_velocity',
+        title:'پرش غیرمنتظره ورزشکار ایرانی در رقابت پارکور',
+        url:'https://t.me/example/share-velocity',
+        published_at:'2026-12-06T15:00:00.000Z',
+        discovered_at:'2026-12-06T16:20:00.000Z',
+        views:900, shares:40,
+        shares_velocity_per_hour:90, shares_velocity_kind:'observed',
+        rights_status:'not_assessed'
+      }
+    ]
+  }, now
+});
+const shareCountFallback = shareFallbackReserve.candidates.find(item => item.url === 'https://t.me/example/share-count');
+assert.ok(shareCountFallback);
+assert.equal(shareCountFallback.candidateTier,'share_popularity_fallback');
+assert.equal(shareCountFallback.rankTier,4);
+assert.equal(shareCountFallback.shares,80);
+const viewVelocityBeatsShares = shareFallbackReserve.candidates.find(item => item.url === 'https://www.youtube.com/watch?v=view-tier-share');
+assert.ok(viewVelocityBeatsShares);
+assert.equal(viewVelocityBeatsShares.candidateTier,'view_velocity');
+assert.equal(viewVelocityBeatsShares.rankTier,2,
+  'measured view velocity must outrank cumulative shares even when the share count is much higher');
+const shareVelocityCandidate = shareFallbackReserve.candidates.find(item => item.url === 'https://t.me/example/share-velocity');
+assert.ok(shareVelocityCandidate);
+assert.equal(shareVelocityCandidate.candidateTier,'share_velocity');
+assert.equal(shareVelocityCandidate.rankTier,3,
+  'measured share velocity must outrank the count-only share fallback');
+assert.equal(shareFallbackReserve.candidates.some(item => item.url === 'https://t.me/example/share-below-floor'),false,
+  'share counts below the configured floor must not create reserve candidates');
+const flatPlayHighShares = shareFallbackReserve.candidates.find(item => item.url === 'https://t.me/example/flat-play-high-shares');
+assert.ok(flatPlayHighShares);
+assert.equal(flatPlayHighShares.candidateTier,'play_velocity_not_growing');
+assert.notEqual(flatPlayHighShares.candidateTier,'share_popularity_fallback',
+  'an observed zero play rate must not be bypassed by cumulative shares or view speed');
+
 const unknownAgeVelocityReserve = buildCandidateReserve({
   trendIntelligence: {
     updated_at: '2026-12-06T16:25:00.000Z',
     items: [{
-      platform: 'telegram', title: 'ویدئوی فارسی با سرعت رشد معتبر',
+      platform: 'telegram', title: 'واکنش غیرمنتظره گربه به صدای زنگ در خانه',
       url: 'https://t.me/example/unknown-age',
       discovered_at: '2026-12-06T16:20:00.000Z',
       views: 1750, views_velocity_per_hour: 1624.1,
@@ -186,7 +263,7 @@ const duplicatedUrlReserve = buildCandidateReserve({
     items: [
       {
         platform: 'youtube',
-        title: 'ویدئوی مشترک فارسی با بازدید زیاد',
+        title: 'چالش طنز دو بازیکن فوتبال با ضربه غیرمنتظره',
         url: 'https://www.youtube.com/watch?v=shared001',
         published_at: '2026-12-06T10:00:00.000Z',
         discovered_at: '2026-12-06T16:20:00.000Z',
@@ -201,7 +278,7 @@ const duplicatedUrlReserve = buildCandidateReserve({
     youtube_cc: {
       sameVideo: {
         platform: 'youtube_cc',
-        title: 'ویدئوی مشترک فارسی با بازدید زیاد',
+        title: 'چالش طنز دو بازیکن فوتبال با ضربه غیرمنتظره',
         url: 'https://youtu.be/shared001?feature=share',
         published_at: '2026-12-06T10:00:00.000Z',
         last_seen_at: '2026-12-06T16:22:00.000Z',
@@ -225,7 +302,7 @@ const shortsAndNativeReserve = buildCandidateReserve({
         source_platform: 'youtube_shorts',
         source: 'youtube_shorts_scout',
         source_url: 'https://www.youtube.com/shorts/shorts001',
-        title: 'چالش فارسی با سرعت مشاهده‌شده در شورتز',
+        title: 'چالش طنز دو بازیکن فوتبال با ضربه غیرمنتظره',
         published_at: '2026-12-06T11:30:00.000Z',
         views: 33000,
         observed_views_per_hour: 140,
@@ -236,7 +313,7 @@ const shortsAndNativeReserve = buildCandidateReserve({
         source_platform: 'social',
         source: 'web_indexed_reel',
         source_url: 'https://www.instagram.com/reel/insta001',
-        title: 'واکنش غیرمنتظره در یک ویدئوی ترند فارسی',
+        title: 'واکنش ناگهانی گربه به صدای زنگ در خانه',
         published_at: '2026-12-06T13:30:00.000Z',
         views: 62000,
         trend_score: 60,
@@ -249,7 +326,7 @@ const shortsAndNativeReserve = buildCandidateReserve({
     updatedAt: '2026-12-06T16:25:00.000Z',
     candidateReserve: [{
       sourceCode: 'Native01',
-      sourceTitle: 'چالش طنز تازه در فید بومی فیلو',
+      sourceTitle: 'چالش طنز ورزشکار ایرانی با پرش غیرمنتظره',
       sourceUrl: 'https://ifilo.net/v/Native01',
       ageHours: 1,
       viewCount: 4000,
@@ -298,7 +375,7 @@ const shortsPopularityReserve = buildCandidateReserve({
         source_platform: 'youtube_shorts',
         discovery_origin: 'mediafarsi_shorts',
         source_url: 'https://www.youtube.com/shorts/popular001',
-        title: 'ویدئوی فارسی بسیار پربازدید در فهرست شورتز',
+        title: 'تغییر شگفت‌انگیز صندلی چوبی قدیمی پس از بازسازی',
         published_at: '2026-12-05T16:30:00.000Z',
         views: 488000,
         observed_views_per_hour: 0,
@@ -309,7 +386,7 @@ const shortsPopularityReserve = buildCandidateReserve({
         source_platform: 'youtube_shorts',
         discovery_origin: 'mediafarsi_shorts',
         source_url: 'https://www.youtube.com/shorts/lowviews01',
-        title: 'ویدئوی فارسی کم بازدید در فهرست شورتز',
+        title: 'واکنش غیرمنتظره گربه به صدای زنگ در خانه',
         published_at: '2026-12-06T10:30:00.000Z',
         views: 1200,
         observed_views_per_hour: 0,
@@ -320,7 +397,7 @@ const shortsPopularityReserve = buildCandidateReserve({
         source_platform: 'youtube_shorts',
         discovery_origin: 'mediafarsi_shorts',
         source_url: 'https://www.youtube.com/shorts/stale001',
-        title: 'ویدئوی فارسی قدیمی در فهرست شورتز',
+        title: 'مهارت غیرمنتظره ورزشکار ایرانی در رقابت پارکور',
         published_at: '2026-11-28T16:30:00.000Z',
         views: 900000,
         observed_views_per_hour: 0,
@@ -334,7 +411,7 @@ const shortsPopularityReserve = buildCandidateReserve({
 assert.equal(shortsPopularityReserve.candidates.length, 1,
   'only recent high-popularity Shorts enter the lower-priority watchlist without verified velocity');
 assert.equal(shortsPopularityReserve.candidates[0].candidateTier, 'popular_shorts_watchlist');
-assert.equal(shortsPopularityReserve.candidates[0].rankTier, 4);
+assert.equal(shortsPopularityReserve.candidates[0].rankTier, 6);
 assert.equal(shortsPopularityReserve.candidates[0].viewsPerHour, null,
   'an estimated view-rate proxy must not be relabelled as measured growth');
 assert.equal(shortsPopularityReserve.candidates[0].viewsPerHourProxy, 10166.7);
@@ -347,7 +424,7 @@ const duplicateTitleReserve = buildCandidateReserve({
     updated_at: '2026-12-06T16:25:00.000Z',
     items: [{
       platform: 'telegram',
-      title: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم',
+      title: 'واکنش غیرمنتظره مردم به ترفند جدید خانه',
       url: 'https://t.me/example/crimeA',
       published_at: '2026-12-06T12:00:00.000Z',
       discovered_at: '2026-12-06T16:20:00.000Z',
@@ -361,7 +438,7 @@ const duplicateTitleReserve = buildCandidateReserve({
     aparat: {
       duplicateStory: {
         platform: 'aparat',
-        title: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران فیلم',
+        title: 'واکنش غیرمنتظره مردم به ترفند جدید خانه',
         url: 'https://www.aparat.com/v/crimeB',
         published_at: '2026-12-06T12:10:00.000Z',
         last_seen_at: '2026-12-06T16:22:00.000Z',
