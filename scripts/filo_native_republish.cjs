@@ -1172,11 +1172,19 @@ function summarizeTopicDemand(entries) {
   const result = {};
   for (const [key, group] of groups.entries()) {
     const growing = group.filter(entry => entry.accelerationEvidence && entry.accelerationEvidence.passed === true);
-    const velocities = growing.map(entry => entry.accelerationEvidence.metric === 'plays'
-      ? num(entry.momentum.playsPerMinute) : num(entry.momentum.viewsPerMinute));
-    const accelerations = growing.map(entry => entry.accelerationEvidence.metric === 'plays'
-      ? num(entry.momentum.playsAccelerationPerMinute)
-      : num(entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute));
+    const velocities = growing.map(entry => {
+      const metric = entry.accelerationEvidence.metric;
+      return metric === 'plays' ? num(entry.momentum.playsPerMinute)
+        : metric === 'views' ? num(entry.momentum.viewsPerMinute)
+          : num(entry.momentum.sharesPerMinute);
+    });
+    const accelerations = growing.map(entry => {
+      const metric = entry.accelerationEvidence.metric;
+      return metric === 'plays' ? num(entry.momentum.playsAccelerationPerMinute)
+        : metric === 'views'
+          ? num(entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute)
+          : num(entry.momentum.sharesAccelerationPerMinute);
+    });
     const averageVelocity = velocities.length
       ? velocities.reduce((sum, value) => sum + value, 0) / velocities.length : 0;
     const averageAcceleration = accelerations.length
@@ -1211,6 +1219,10 @@ function candidateMomentumScore(entry) {
   if (evidence.metric === 'views') {
     return 0.70 * logScaleScore(entry.momentum.viewsPerMinute, 20) +
       0.30 * logScaleScore(Math.max(0, entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute), 5);
+  }
+  if (evidence.metric === 'shares') {
+    return 0.70 * logScaleScore(entry.momentum.sharesPerMinute, 20) +
+      0.30 * logScaleScore(Math.max(0, entry.momentum.sharesAccelerationPerMinute), 5);
   }
   return 0;
 }
@@ -1901,7 +1913,7 @@ function hasIncompleteEditorialTitle(value) {
   if (!title) return true;
   if (/(?:…|\.\.\.)\s*$/u.test(title)) return true;
   const last = title.split(/\s+/u).pop() || '';
-  return /^(?:و|یا|اما|اگر|که|تا|از|به|در|با|برای|بر|پس|چون|مثل|بدون|همراه|آیا|چرا|چگونه|چه|این|آن|من|تو|شما|را|رو|هم)$/iu.test(last);
+  return /^(?:و|یا|اما|اگر|که|تا|از|به|در|با|برای|بر|پس|چون|مثل|بدون|همراه|آیا|چرا|چگونه|چه|این|آن|من|تو|شما|را|رو|هم|برعهده|بهعهده|درپی|درانتظار)$/iu.test(last);
 }
 
 function fitFiloTitleLength(value) {
@@ -5074,6 +5086,7 @@ module.exports = {
   extractFreshGlobalSearchCandidates,
   update24HourCandidateCatalog,
   candidateAccelerationEvidence,
+  candidateMomentumScore,
   candidateRecencyMomentumEvidence,
   isPermissionHintFallbackCandidate,
   buildCandidateDetailCheckQueue,
