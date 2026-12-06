@@ -1201,11 +1201,16 @@ function isPermissionHintFallbackCandidate(entry) {
 
   const acceleration = entry.accelerationEvidence && typeof entry.accelerationEvidence === 'object'
     ? entry.accelerationEvidence : {};
+  const momentum = entry.momentum && typeof entry.momentum === 'object' ? entry.momentum : {};
   const measuredVelocity = acceleration.velocityPerMinute;
   const measuredSampleCount = Math.trunc(num(acceleration.sampleCount, 0));
-  const hasMeasuredVelocity = acceleration.metric != null &&
+  const hasQualifiedAccelerationRate = acceleration.metric != null &&
     Number.isFinite(Number(measuredVelocity)) && measuredSampleCount >= MIN_ACCELERATION_SAMPLES;
-  if (hasMeasuredVelocity) return false;
+  const hasMeasuredPlayVelocity = Number.isFinite(Number(momentum.playsPerMinute)) &&
+    Math.trunc(num(momentum.playsSampleCount ?? momentum.sampleCount, 0)) >= 2;
+  const hasMeasuredViewVelocity = Number.isFinite(Number(momentum.viewsPerMinute)) &&
+    Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= 2;
+  if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity || hasMeasuredViewVelocity) return false;
 
   const views = entry.viewMetric;
   if (!views || views.available !== true || !Number.isFinite(Number(views.value)) ||
