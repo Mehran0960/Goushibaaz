@@ -139,6 +139,7 @@ function candidateFrom(raw, options = {}) {
   const observedShortsViewsVelocity = numeric(raw.observed_views_per_hour);
   const viewsVelocity = observedShortsViewsVelocity ??
     numeric(raw.views_velocity_per_hour ?? raw.velocity_per_hour ?? raw.velocityPerHour ?? raw.viewsVelocityPerHour);
+  const viewsPerHourProxy = numeric(raw.views_per_hour_proxy ?? raw.viewsPerHourProxy);
   const playsKind = String(raw.plays_velocity_kind || raw.playsVelocityKind || raw.play_velocity_kind || '');
   const viewsKind = String(raw.views_velocity_kind || raw.velocity_kind || raw.velocityKind || '');
   const observedPlays = playsKind === 'observed' && playsVelocity !== null && playsVelocity > 0;
@@ -225,6 +226,7 @@ function candidateFrom(raw, options = {}) {
     views,
     metricType,
     velocityPerHour,
+    viewsPerHourProxy,
     velocityEvidence,
     metricSampleCount,
     trendScore: Math.round(trendScore * 100) / 100,
@@ -411,7 +413,8 @@ function buildReserve(inputs = {}, now = Date.now()) {
       (candidate.rankingTier === 1 ? 300 : candidate.rankingTier === 2 ? 200 : candidate.rankingTier === 3 ? 100 : 0) +
       candidate.platformVelocityPercentile * 0.6 +
       Math.min(20, candidate.trendScore * 1.5) +
-      Math.min(20, popularity * 3)
+      Math.min(20, popularity * 3) +
+      Math.min(10, Math.log10((candidate.viewsPerHourProxy || 0) + 1) * 2)
     ) * 100) / 100;
     candidate.duplicateTitleGroup = candidate.titleFingerprint;
   }
