@@ -385,6 +385,53 @@ const engagementFallbackReserve = buildCandidateReserve({
     items: [
       {
         platform: 'telegram',
+        title: 'ویدئوی فارسی با تاریخچه پخش و بازدید مستقل',
+        url: 'https://t.me/example/play-history',
+        published_at: '2026-12-06T12:00:00.000Z',
+        discovered_at: '2026-12-06T16:20:00.000Z',
+        views: 10000,
+        plays: 90,
+        playMetricHistory: [
+          { at: '2026-12-06T15:00:00.000Z', value: 10 },
+          { at: '2026-12-06T15:15:00.000Z', value: 25 },
+          { at: '2026-12-06T15:30:00.000Z', value: 70 }
+        ],
+        viewMetricHistory: [
+          { at: '2026-12-06T15:00:00.000Z', value: 1000 },
+          { at: '2026-12-06T15:15:00.000Z', value: 2000 },
+          { at: '2026-12-06T15:30:00.000Z', value: 5000 }
+        ]
+      },
+      {
+        platform: 'telegram',
+        title: 'ویدئوی فارسی با تاریخچه اشتراک',
+        url: 'https://t.me/example/share-history',
+        published_at: '2026-12-06T12:00:00.000Z',
+        discovered_at: '2026-12-06T16:20:00.000Z',
+        views: 5000,
+        shares: 30,
+        shareMetricHistory: [
+          { at: '2026-12-06T15:00:00.000Z', value: 1 },
+          { at: '2026-12-06T15:15:00.000Z', value: 3 },
+          { at: '2026-12-06T15:30:00.000Z', value: 10 }
+        ]
+      },
+      {
+        platform: 'telegram',
+        title: 'ویدئوی فارسی با تاریخچه پسندیدن',
+        url: 'https://t.me/example/like-history',
+        published_at: '2026-12-06T12:00:00.000Z',
+        discovered_at: '2026-12-06T16:20:00.000Z',
+        views: 5000,
+        likes: 300,
+        favoriteMetricHistory: [
+          { at: '2026-12-06T15:00:00.000Z', value: 10 },
+          { at: '2026-12-06T15:15:00.000Z', value: 50 },
+          { at: '2026-12-06T15:30:00.000Z', value: 130 }
+        ]
+      },
+      {
+        platform: 'telegram',
         title: 'ویدئوی فارسی با شتاب اشتراک‌گذاری بالا',
         url: 'https://t.me/example/share-velocity',
         published_at: '2026-12-06T12:00:00.000Z',
@@ -442,6 +489,12 @@ const engagementFallbackReserve = buildCandidateReserve({
   now
 });
 const byTitle = title => engagementFallbackReserve.candidates.find(item => item.title === title);
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه پخش و بازدید مستقل').candidateTier, 'play_velocity');
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه پخش و بازدید مستقل').playsPerHour, 120);
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه اشتراک').candidateTier, 'share_velocity');
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه اشتراک').sharesPerHour, 18);
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه پسندیدن').candidateTier, 'like_velocity');
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه پسندیدن').likesPerHour, 240);
 assert.equal(byTitle('ویدئوی فارسی با شتاب اشتراک‌گذاری بالا').candidateTier, 'share_velocity');
 assert.equal(byTitle('ویدئوی فارسی با شتاب اشتراک‌گذاری بالا').sharesPerHour, 12);
 assert.equal(byTitle('ویدئوی فارسی با شتاب پسندیدن بالا').candidateTier, 'like_velocity');
