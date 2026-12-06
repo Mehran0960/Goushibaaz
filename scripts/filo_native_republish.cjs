@@ -71,8 +71,12 @@ const MAX_PAGES_PER_CATEGORY = 250;
 const MAX_TOTAL_CATEGORY_PAGE_REQUESTS = 180;
 const CATEGORY_PAGE_CONCURRENCY = 4;
 const CATEGORY_SCAN_BUDGET_MS = 4 * 60 * 1000;
-// Seven-day content age is a hard admission limit for automatic publication.
+// Seven days remains the primary freshness window. Dated, currently popular
+// back-catalog items may enter a separate trend/velocity review for up to 30 days.
 const CATEGORY_LOOKBACK_HOURS = 7 * 24;
+const CATEGORY_TREND_BACKFILL_HOURS = 30 * 24;
+const MAX_CANDIDATE_RESERVE_ITEMS = 100;
+const CANDIDATE_RESERVE_TTL_MS = 6 * 60 * 60 * 1000;
 // Suppress overlapping starts while keeping the five-minute discovery cadence.
 const MIN_CYCLE_INTERVAL_MS = 4 * 60 * 1000;
 // 64 first pages + 57 categories x 2 rotating depth pages = 178/180; keep two requests in reserve.
@@ -179,6 +183,19 @@ function isWithinFiloLookback(item, now = Date.now(), lookbackHours = CATEGORY_L
     Number.isFinite(evidence.upperHours) &&
     evidence.lowerHours >= 0 &&
     evidence.upperHours <= Number(lookbackHours));
+}
+
+function isWithinFiloTrendBackfillWindow(item, now = Date.now(), lookbackHours = CATEGORY_TREND_BACKFILL_HOURS) {
+  const evidence = reliableFeedAgeBounds(item, now);
+  if (!evidence || !Number.isFinite(evidence.lowerHours) ||
+      !Number.isFinite(evidence.upperHours) || evidence.lowerHours < 0 ||
+      evidence.upperHours > Number(lookbackHours)) return false;
+  const views = candidateMetricSnapshot(item, ['visit_count', 'view_count', 'views', 'visits']);
+  const plays = candidateMetricSnapshot(item, ['play_count', 'plays', 'playCount']);
+  return Boolean(
+    (views.available && views.value >= MIN_TREND_FALLBACK_VIEW_COUNT) ||
+    (plays.available && plays.value >= MIN_TREND_FALLBACK_VIEW_COUNT)
+  );
 }
 
 
@@ -546,12 +563,40 @@ function markMetadataPolicyRetry(ledger, code, now = Date.now()) {
   return true;
 }
 
+function editorialCandidatePrefilterReason(item) {
+  const text = [
+    item && item.title,
+    item && item.description,
+    item && item.category_name,
+    item && item.category_title,
+    item && item.category,
+    item && item.feed_tag_label
+  ].filter(Boolean).join(' ').replace(/\\s+/g, ' ').trim();
+  if (!text) return 'editorial_metadata_missing';
+
+  if (classifyAudienceFit(item).label === 'crime_or_incident_news' ||
+      /(?:اعتراف\s+(?:به\s+)?قتل|قتل|جنایت|آدم[\\s‌-]*ربایی|سوءقصد|تیراندازی|کشته\\s*شد|جسد|اعدام|قتل\s*عام|تصادف\s*مرگبار|حادثه\s*مرگبار|murder|homicide|dead\\s*body|execution)/iu.test(text)) {
+    return 'crime_or_tragedy_reporting';
+  }
+  if (/(?:تبلیغ|اسپانسر|کد\s*تخفیف|فروش\s*ویژه|لینک\s*خرید|برای\s*خرید|ثبت.?نام\s*کنید|sponsored|affiliate|promo\s*code|buy\s*now|shop\s*now)/iu.test(text)) {
+    return 'promotional_or_advertising_content';
+  }
+  if (/(?:سریال.{0,35}قسمت\s*[0-9۰-۹]+|قسمت\s*[0-9۰-۹]+.{0,35}(?:سریال|زیرنویس|قسمت)|پارت\s*[0-9۰-۹]+|episode\s*[0-9]+|full\s*episode|full\s*movie)/iu.test(text)) {
+    return 'episodic_or_full_length_content';
+  }
+  if (/(?:کلیپ\s*استوری\s*تولد|تبریک\s*تولد\s*متولدین|متولدین\s*[0-9۰-۹]+.{0,25}تولدت|ویدئوی\s*جدید\s*و\s*جذاب|کلیپ\s*جدید\s*و\s*جذاب)/iu.test(text)) {
+    return 'low_value_template_or_filler';
+  }
+  return null;
+}
+
 function feedCandidateEligible(item, ledger) {
   if (!item || typeof item !== 'object') return false;
   const code = String(item.video_code || item.videoCode || item.code || '').trim();
   if (!/^[A-Za-z0-9_-]{5,40}$/.test(code)) return false;
   if (isSourceAlreadyAttempted(ledger, code)) return false;
   if (policyTextRiskReason(item)) return false;
+  if (editorialCandidatePrefilterReason(item)) return false;
 
   // Different Filo IDs can point to the same underlying story or clip.
   // Check all stored title variants before spending detail/API calls or publishing.
@@ -590,7 +635,7 @@ function summarizeFeedGateSignals(items, ledger) {
     flags: Object.fromEntries(fields.map(field => [field, { true: 0, false: 0, missing: 0 }])),
     duration: { meetsMinimum: 0, belowMinimum: 0, missing: 0 },
     status: { publishable: 0, other: 0, missing: 0 },
-    hardPrefilter: { invalidCode: 0, duplicateOrAlreadyAttempted: 0, metadataPolicyRetryEligible: 0, sparseText: 0, policyRisk: 0, passed: 0 }
+    hardPrefilter: { invalidCode: 0, duplicateOrAlreadyAttempted: 0, metadataPolicyRetryEligible: 0, sparseText: 0, policyRisk: 0, editorialQualityRejected: 0, passed: 0 }
   };
   for (const item of Array.isArray(items) ? items : []) {
     for (const field of fields) {
@@ -620,6 +665,7 @@ function summarizeFeedGateSignals(items, ledger) {
       else {
         if (sourceText(item).length < 8) summary.hardPrefilter.sparseText++;
         if (policyTextRiskReason(item)) summary.hardPrefilter.policyRisk++;
+        else if (editorialCandidatePrefilterReason(item)) summary.hardPrefilter.editorialQualityRejected++;
         else summary.hardPrefilter.passed++;
       }
     }
@@ -1137,12 +1183,12 @@ function candidateMomentumScore(entry) {
   const evidence = entry && entry.accelerationEvidence;
   if (!evidence || evidence.accelerationAvailable !== true || evidence.passed !== true) return 0;
   if (evidence.metric === 'plays') {
-    return 0.35 * logScaleScore(entry.momentum.playsPerMinute, 20) +
-      0.65 * logScaleScore(Math.max(0, entry.momentum.playsAccelerationPerMinute), 5);
+    return 0.70 * logScaleScore(entry.momentum.playsPerMinute, 20) +
+      0.30 * logScaleScore(Math.max(0, entry.momentum.playsAccelerationPerMinute), 5);
   }
   if (evidence.metric === 'views') {
-    return 0.35 * logScaleScore(entry.momentum.viewsPerMinute, 20) +
-      0.65 * logScaleScore(Math.max(0, entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute), 5);
+    return 0.70 * logScaleScore(entry.momentum.viewsPerMinute, 20) +
+      0.30 * logScaleScore(Math.max(0, entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute), 5);
   }
   return 0;
 }
@@ -1214,7 +1260,7 @@ function candidateAccelerationEvidence(entry) {
     velocityPerMinute: null, accelerationPerMinute: null, accelerationAvailable: false
   };
 }
-const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = 72;
+const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = CATEGORY_TREND_BACKFILL_HOURS;
 const MAX_PERMISSION_HINT_FALLBACK_CANDIDATES = 12;
 const MIN_TREND_FALLBACK_VIEW_COUNT = 500;
 const MIN_TREND_FALLBACK_SCORE = 35;
@@ -1234,9 +1280,13 @@ function isPermissionHintFallbackCandidate(entry) {
   const measuredSampleCount = Math.trunc(num(acceleration.sampleCount, 0));
   const hasQualifiedAccelerationRate = acceleration.metric != null &&
     Number.isFinite(Number(measuredVelocity)) && measuredSampleCount >= MIN_ACCELERATION_SAMPLES;
-  const hasMeasuredPlayVelocity = Number.isFinite(Number(momentum.playsPerMinute)) &&
+  const hasMeasuredPlayVelocity = momentum.playsPerMinute !== null &&
+    momentum.playsPerMinute !== undefined && momentum.playsPerMinute !== '' &&
+    Number.isFinite(Number(momentum.playsPerMinute)) &&
     Math.trunc(num(momentum.playsSampleCount ?? momentum.sampleCount, 0)) >= 2;
-  const hasMeasuredViewVelocity = Number.isFinite(Number(momentum.viewsPerMinute)) &&
+  const hasMeasuredViewVelocity = momentum.viewsPerMinute !== null &&
+    momentum.viewsPerMinute !== undefined && momentum.viewsPerMinute !== '' &&
+    Number.isFinite(Number(momentum.viewsPerMinute)) &&
     Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= 2;
   if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity || hasMeasuredViewVelocity) return false;
 
@@ -1277,9 +1327,11 @@ function candidateRecencyMomentumEvidence(entry) {
     : age <= 24 ? 'fresh_24h'
       : age <= 72 ? '24_to_72h'
         : 'older_than_72h';
-  const minimumVelocityPerMinute = ageBand === 'older_than_72h' || ageBand === 'unknown_age'
+  const minimumVelocityPerMinute = ageBand === 'unknown_age'
     ? 0.12 : MIN_MEASURED_VELOCITY_PER_MINUTE;
-  const requiresPositiveAcceleration = ageBand !== 'fresh_24h';
+  // Playback/view velocity is the primary signal. Acceleration is a ranking
+  // bonus and must not veto an otherwise positive three-sample rate.
+  const requiresPositiveAcceleration = false;
   const acceleration = entry && entry.accelerationEvidence && typeof entry.accelerationEvidence === 'object'
     ? entry.accelerationEvidence : {};
   const velocityPerMinute = num(acceleration.velocityPerMinute, 0);
@@ -1289,7 +1341,6 @@ function candidateRecencyMomentumEvidence(entry) {
   if (acceleration.passed !== true) reason = acceleration.reason || 'base_velocity_gate_failed';
   else if (sampleCount < MIN_ACCELERATION_SAMPLES) reason = 'insufficient_independent_samples';
   else if (velocityPerMinute < minimumVelocityPerMinute) reason = 'age_adjusted_velocity_below_minimum';
-  else if (requiresPositiveAcceleration && accelerationPerMinute <= 0) reason = 'positive_acceleration_required_for_all_content';
   return {
     passed: reason === 'age_adaptive_velocity_passed',
     reason,
@@ -1504,7 +1555,14 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
   }).filter(entry => {
     // Automatic publication is restricted to reliably dated content whose conservative
     // age bound is fully inside the last seven days. Unknown and older dates are discovery-only.
-    return isWithinFiloLookback(entry.item, nowMs);
+    if (isWithinFiloLookback(entry.item, nowMs)) return true;
+    if (!isWithinFiloTrendBackfillWindow(entry.item, nowMs)) return false;
+    const externalTrendScore = Math.max(0, Math.min(100,
+      num(trendWeights[entry.externalTopicKey]) * 10
+    ));
+    const topicTrendScore = Math.max(externalTrendScore, num(entry.topicDemandScore, 0));
+    return Boolean(entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed) ||
+      topicTrendScore >= MIN_TREND_FALLBACK_SCORE;
   });
 
   const topicDemand = summarizeTopicDemand(prepared);
@@ -4176,6 +4234,10 @@ async function main() {
     const feedCandidates = discoveredItems.filter(item => feedCandidateEligible(item, state));
     report.discovery.eligibleFeedItems = feedCandidates.length;
     const withinSevenDays = feedCandidates.filter(item => isWithinFiloLookback(item, cycleAt));
+    const trendBackfillCandidates = feedCandidates.filter(item =>
+      !isWithinFiloLookback(item, cycleAt) && isWithinFiloTrendBackfillWindow(item, cycleAt)
+    );
+    const automaticReviewWindow = [...withinSevenDays, ...trendBackfillCandidates];
     const unknownPublicationDate = feedCandidates.filter(item =>
       !reliableFeedAgeBounds(item, cycleAt) && !hasFutureFeedDate(item, cycleAt)
     ).length;
@@ -4183,13 +4245,20 @@ async function main() {
       lookbackHours: CATEGORY_LOOKBACK_HOURS,
       candidatesBeforeDateGate: feedCandidates.length,
       candidatesWithinWindow: withinSevenDays.length,
-      candidatesOutsideWindow: Math.max(0, feedCandidates.length - withinSevenDays.length - unknownPublicationDate),
+      candidatesOutsideWindow: Math.max(0, feedCandidates.length - withinSevenDays.length - trendBackfillCandidates.length - unknownPublicationDate),
       candidatesWithUnknownDate: unknownPublicationDate,
       unknownAndOutsideWindowExcludedFromPublication: true
     };
+    report.discovery.trendBackfillWindow = {
+      lookbackHours: CATEGORY_TREND_BACKFILL_HOURS,
+      candidatesAddedForCurrentPopularity: trendBackfillCandidates.length,
+      minimumCurrentPlaysOrViews: MIN_TREND_FALLBACK_VIEW_COUNT,
+      finalFallbackRequiresFreshTrendSignal: true,
+      publicationStillRequiresNativeDetailAndPermissionRecheck: true
+    };
 
     const ranked = rankCandidatesByMomentum(
-      withinSevenDays, state, cycleAt, platformTopicWeights, currentMomentumRates
+      automaticReviewWindow, state, cycleAt, platformTopicWeights, currentMomentumRates
     );
     const accelerationQualified = ranked.filter(entry =>
       entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed
@@ -4201,14 +4270,16 @@ async function main() {
     report.discovery.rankedCandidates = ranked.length;
     report.discovery.measuredCandidates = ranked.filter(entry => entry.hasMeasuredGrowth).length;
     report.discovery.accelerationFilter = {
-      mode: 'age_adaptive_velocity_and_acceleration',
+      mode: 'measured_velocity_primary_acceleration_bonus_trend_backfill',
       minimumIndependentSamples: MIN_ACCELERATION_SAMPLES,
       permissionHintFallbackMaximumAgeHours: MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS,
+      trendBackfillMaximumAgeHours: CATEGORY_TREND_BACKFILL_HOURS,
       permissionHintFallbackMaximumCandidates: MAX_PERMISSION_HINT_FALLBACK_CANDIDATES,
       permissionHintFallbackRequiresCurrentNumericCounter: true,
       positiveFeedPermissionHintRequired: false,
-      minimumVelocityPerMinuteByAge: { fresh_24h: 0.05, age_24_to_72h: 0.05, older_than_72h_or_unknown: 0.12 },
-      positiveAccelerationRequiredBeyond24Hours: true,
+      minimumVelocityPerMinuteByAge: { all_known_ages: MIN_MEASURED_VELOCITY_PER_MINUTE, unknown_age: 0.12 },
+      positiveAccelerationRequiredBeyond24Hours: false,
+      accelerationIsRankingBonusOnly: true,
       candidatesEvaluated: ranked.length,
       candidatesBelowMinimumVelocity: ranked.filter(entry =>
         entry.recencyMomentumEvidence.reason === 'age_adjusted_velocity_below_minimum'
@@ -4713,6 +4784,8 @@ module.exports = {
   shouldStartPublishingCycle,
   ageHours,
   isWithinFiloLookback,
+  isWithinFiloTrendBackfillWindow,
+  editorialCandidatePrefilterReason,
   feedCandidateEligible,
   isMetadataValidationRejectionReason,
   hasRetryableMetadataRejection,
