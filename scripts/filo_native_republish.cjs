@@ -4551,6 +4551,10 @@ async function main() {
       candidatesWithZeroPlayCounterStalled: ranked.filter(entry =>
         entry.playCounterZeroStalled === true
       ).length,
+      candidatesWithMeasuredShareVelocity: ranked.filter(entry =>
+        entry.accelerationEvidence.metric === 'shares' && entry.accelerationEvidence.sampleCount >= MIN_ACCELERATION_SAMPLES
+      ).length,
+      candidatesInSharePopularityFallback: sharePopularityFallback.length,
       candidatesUsingZeroPlayViewFallback: accelerationQualified.filter(entry =>
         entry.accelerationEvidence.metric === 'views' && entry.playCounterZeroStalled === true
       ).length,
@@ -4575,12 +4579,15 @@ async function main() {
     };
     report.discovery.accelerationQualifiedCandidates = accelerationQualified.length;
     report.discovery.permissionHintFallbackCandidates = permissionHintFallback.length;
-    report.discovery.selectionFallbackUsed = !accelerationQualified.length && permissionHintFallback.length > 0;
+    report.discovery.selectionFallbackUsed = !accelerationQualified.length &&
+      (sharePopularityFallback.length > 0 || permissionHintFallback.length > 0);
     report.discovery.selectionMode = accelerationQualified.length
       ? 'measured_velocity'
-      : permissionHintFallback.length
-        ? 'explicit_republish_permission_hint_after_metric_stall'
-        : 'no_publish_candidate';
+      : sharePopularityFallback.length
+        ? 'share_popularity_fallback'
+        : permissionHintFallback.length
+          ? 'explicit_republish_permission_hint_after_metric_stall'
+          : 'no_publish_candidate';
     report.discovery.topPermissionHintFallback = permissionHintFallback.slice(0, 10).map(entry => ({
       code: String(entry.item.video_code),
       title: String(entry.item.title || '').slice(0, 160),
@@ -4603,9 +4610,13 @@ async function main() {
       cumulativeViews: entry.viewMetric.value,
       rankingMetric: entry.rankingMetric,
       hasPlayCounter: entry.momentum.playCounterPresent === true,
+      hasShareCounter: entry.shareMetric.available === true,
+      cumulativeShares: entry.shareMetric.value,
       playsPerMinute: entry.momentum.playsPerMinute,
       playAccelerationPerMinute: entry.momentum.playsAccelerationPerMinute || 0,
       viewsPerMinute: entry.momentum.viewsPerMinute,
+      sharesPerMinute: entry.momentum.sharesPerMinute,
+      shareAccelerationPerMinute: entry.momentum.sharesAccelerationPerMinute || 0,
       viewAccelerationPerMinute: entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute ?? 0,
       audienceFit: entry.audienceFit,
       feedTag: entry.item.feed_tag || null,
