@@ -355,6 +355,76 @@ const viewAccelerationFallback = candidateAccelerationEvidence({
 });
 assert.equal(viewAccelerationFallback.metric,'views','view acceleration is fallback when play acceleration cannot be calculated');
 assert.equal(viewAccelerationFallback.passed,true);
+
+const shareAccelerationFallback = candidateAccelerationEvidence({
+  playMetric:{available:false,value:null},
+  viewMetric:{available:false,value:null},
+  shareMetric:{available:true,value:45},
+  momentum:{sharesSampleCount:3,sharesPerMinute:0.05,sharesAccelerationAvailable:true,sharesAccelerationPerMinute:0.01}
+});
+assert.equal(shareAccelerationFallback.metric,'shares',
+  'observed share velocity is the third metric only when both play and view counters are unavailable');
+assert.equal(shareAccelerationFallback.passed,true,
+  'one or more measured shares per hour across independent samples can qualify as the final counter fallback');
+assert.equal(candidateRecencyMomentumEvidence({
+  ageHours:4,
+  accelerationEvidence:shareAccelerationFallback
+}).passed,true,
+  'the recency gate must apply the share-specific minimum rate rather than the higher play/view threshold');
+
+const slowViewMustNotFallThroughToShares = candidateAccelerationEvidence({
+  playMetric:{available:false,value:null},
+  viewMetric:{available:true,value:500},
+  shareMetric:{available:true,value:45},
+  momentum:{
+    viewsSampleCount:3,viewsPerMinute:0.01,viewsAccelerationAvailable:true,viewsAccelerationPerMinute:0.01,
+    sharesSampleCount:3,sharesPerMinute:4,sharesAccelerationAvailable:true,sharesAccelerationPerMinute:1
+  }
+});
+assert.equal(slowViewMustNotFallThroughToShares.metric,'views');
+assert.equal(slowViewMustNotFallThroughToShares.passed,false,
+  'a weak but available view counter must not be bypassed by a faster share counter');
+
+const playCounterMustRemainPrimary = candidateAccelerationEvidence({
+  playMetric:{available:true,value:100},
+  viewMetric:{available:false,value:null},
+  shareMetric:{available:true,value:45},
+  playCounterZeroStalled:false,
+  momentum:{
+    playsSampleCount:3,playsPerMinute:0,playsAccelerationAvailable:true,playsAccelerationPerMinute:0,
+    sharesSampleCount:3,sharesPerMinute:4,sharesAccelerationAvailable:true,sharesAccelerationPerMinute:1
+  }
+});
+assert.equal(playCounterMustRemainPrimary.metric,'plays');
+assert.equal(playCounterMustRemainPrimary.passed,false,
+  'a present non-stalled play counter remains authoritative even when shares grow');
+
+const shareMetricState = {candidateMomentum:{}};
+const shareMetricStart = Date.parse('2026-11-06T04:00:00.000Z');
+const shareMetricBase = {
+  video_code:'ShareRate01',
+  title:'مهارت غیرمنتظره در فوتبال',
+  create_date:'۲ ساعت پیش',
+  share_count:0
+};
+for (const [minute, shares] of [[0,0],[5,5],[10,20],[15,45]]) {
+  updateCandidateMomentum(shareMetricState,[{...shareMetricBase,share_count:shares}],shareMetricStart+minute*60000);
+}
+const shareRate = shareMetricState.candidateMomentum.ShareRate01.lastRate;
+assert.equal(shareRate.sharesAvailable,true);
+assert.equal(shareRate.sharesSampleCount,4);
+assert.ok(shareRate.sharesPerMinute > 0);
+assert.equal(shareRate.playsPerMinute,null);
+assert.equal(shareRate.viewsPerMinute,null);
+const shareRank = rankCandidatesByMomentum(
+  [{...shareMetricBase,share_count:45}],
+  shareMetricState,
+  shareMetricStart+15*60000
+);
+assert.equal(shareRank.length,1);
+assert.equal(shareRank[0].accelerationEvidence.metric,'shares');
+assert.equal(shareRank[0].growthGatePassed,true,
+  'a candidate with no play/view counters may qualify through measured share growth only');
 const negativePlayAcceleration = candidateAccelerationEvidence({
   playMetric:{available:true,value:500}, playCounterZeroStalled:false,
   momentum:{playsSampleCount:3,playsPerMinute:2,playsAccelerationAvailable:true,playsAccelerationPerMinute:-0.2,
@@ -532,6 +602,16 @@ assert.equal(feedCandidateEligible({ ...valid, video_code:'CrimeJunk01', title:'
   'sensational crime reporting must not be sent to the entertainment channel');
 assert.equal(feedCandidateEligible({ ...valid, video_code:'EpisodeJunk01', title:'سریال پاکستانی بانو قسمت ۱۴ زیرنویس فارسی ۲۰۲۶' }, { posts:[] }), false,
   'numbered full-series episodes must not enter the automatic entertainment queue');
+assert.equal(feedCandidateEligible({ ...valid, video_code:'FullMovieFa01', title:'فیلم سینمایی حیوانات / اکشن / آمریکا 2026 دوبله فارسی' }, { posts:[] }), false,
+  'Persian titles identifying a full cinema film must not enter the short-form reserve');
+assert.equal(feedCandidateEligible({ ...valid, video_code:'AnimatedMovieFa01', title:'انیمیشن سینمایی دوبله فارسی پوکوهانتس ۲ سفر به دنیای جدید' }, { posts:[] }), false,
+  'Persian full-length animated films must be rejected before ranking');
+assert.equal(feedCandidateEligible({ ...valid, video_code:'MovieTrailer01', title:'تریلر فیلم سینمایی حیوانات 2026' }, { posts:[] }), true,
+  'a clearly labeled trailer remains eligible as a short-form excerpt');
+assert.equal(feedCandidateEligible({ ...valid, video_code:'MovieScene01', title:'سکانسی از فیلم سینمایی حیوانات' }, { posts:[] }), true,
+  'a clearly labeled short scene from a film remains eligible for normal quality and rights checks');
+assert.equal(feedCandidateEligible({ ...valid, video_code:'MovieComplete01', title:'فیلم کامل دوبله فارسی حیوانات' }, { posts:[] }), false,
+  'an explicit full-version title is rejected even if it also includes a short-excerpt marker');
 assert.equal(feedCandidateEligible({ ...valid, video_code:'PromoJunk01', title:'ویدئوی آموزش خرید با کد تخفیف ویژه فروشگاه' }, { posts:[] }), false,
   'promotional clips must not enter the automatic entertainment queue');
 assert.equal(editorialCandidatePrefilterReason({ title:'اعتراف دختر به قتل در تهران' }), 'crime_or_tragedy_reporting');
