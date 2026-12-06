@@ -1274,12 +1274,12 @@ function candidateAccelerationEvidence(entry) {
       passed,
       reason: !passed ? 'play_velocity_below_minimum'
         : Number.isFinite(playAcceleration) && playAcceleration > 0 ? 'positive_play_acceleration'
-          : 'positive_play_velocity_without_acceleration_bonus',
+          : 'positive_play_velocity_without_acceleration',
       metric: 'plays', sampleCount: playSampleCount, minimumSamples: MIN_ACCELERATION_SAMPLES,
       minimumVelocityPerMinute: MIN_MEASURED_VELOCITY_PER_MINUTE,
       velocityPerMinute: playVelocity,
       accelerationPerMinute: Number.isFinite(playAcceleration) ? playAcceleration : 0,
-      accelerationAvailable: Number.isFinite(playAcceleration)
+      accelerationAvailable: momentum.playsAccelerationAvailable === true && Number.isFinite(playAcceleration)
     };
   }
 
@@ -1292,12 +1292,12 @@ function candidateAccelerationEvidence(entry) {
       passed,
       reason: !passed ? 'view_velocity_below_minimum'
         : Number.isFinite(viewAcceleration) && viewAcceleration > 0 ? 'positive_view_acceleration_fallback'
-          : 'positive_view_velocity_without_acceleration_bonus',
+          : 'positive_view_velocity_without_acceleration',
       metric: 'views', fallbackReason, sampleCount: viewSampleCount,
       minimumSamples: MIN_ACCELERATION_SAMPLES, minimumVelocityPerMinute: MIN_MEASURED_VELOCITY_PER_MINUTE,
       velocityPerMinute: viewVelocity,
       accelerationPerMinute: Number.isFinite(viewAcceleration) ? viewAcceleration : 0,
-      accelerationAvailable: Number.isFinite(viewAcceleration)
+      accelerationAvailable: momentum.viewsAccelerationAvailable === true && Number.isFinite(viewAcceleration)
     };
   }
 
@@ -1311,21 +1311,20 @@ function candidateAccelerationEvidence(entry) {
       passed,
       reason: !passed ? 'share_velocity_below_minimum'
         : Number.isFinite(shareAcceleration) && shareAcceleration > 0 ? 'positive_share_acceleration_fallback'
-          : 'positive_share_velocity_without_acceleration_bonus',
+          : 'positive_share_velocity_without_acceleration',
       metric: 'shares', fallbackReason: fallbackReason + '_and_view_velocity_unavailable',
       sampleCount: shareSampleCount, minimumSamples: MIN_ACCELERATION_SAMPLES,
       minimumVelocityPerMinute: MIN_MEASURED_VELOCITY_PER_MINUTE,
       velocityPerMinute: shareVelocity,
       accelerationPerMinute: Number.isFinite(shareAcceleration) ? shareAcceleration : 0,
-      accelerationAvailable: Number.isFinite(shareAcceleration)
+      accelerationAvailable: momentum.sharesAccelerationAvailable === true && Number.isFinite(shareAcceleration)
     };
   }
 
   const reason = playCounterAvailable && !playCounterZeroStalled && playSampleCount < MIN_ACCELERATION_SAMPLES
     ? 'insufficient_play_samples'
     : viewSampleCount < MIN_ACCELERATION_SAMPLES
-      ? shareCounterAvailable && shareSampleCount < MIN_ACCELERATION_SAMPLES
-        ? 'insufficient_share_samples' : 'insufficient_view_samples'
+      ? 'insufficient_view_samples'
       : shareCounterAvailable && shareSampleCount < MIN_ACCELERATION_SAMPLES
         ? 'insufficient_share_samples'
         : 'view_velocity_unavailable';
