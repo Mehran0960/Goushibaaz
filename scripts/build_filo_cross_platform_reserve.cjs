@@ -9,6 +9,7 @@ const INPUTS = {
   trendIntelligence: path.join(ROOT, 'state', 'trend-intelligence.json'),
   platformTrends: path.join(ROOT, 'state', 'platform-trends.json'),
   globalFiloSearch: path.join(ROOT, 'state', 'filo-global-search-candidates.json'),
+  shortsPriority: path.join(ROOT, 'state', 'shorts-priority.json'),
   nativeLedger: path.join(ROOT, 'state', 'filo-native-republished.json')
 };
 const OUTPUT = path.join(ROOT, 'state', 'filo-cross-platform-reserve.json');
@@ -135,11 +136,16 @@ function candidateFrom(raw, options = {}) {
   const plays = numeric(raw.plays ?? raw.play_count ?? raw.playCount ?? raw.cumulativePlays);
   const views = numeric(raw.views ?? raw.last_views ?? raw.view_count ?? raw.visit_count ?? raw.visits ?? raw.cumulativeViews);
   const playsVelocity = numeric(raw.plays_velocity_per_hour ?? raw.playsVelocityPerHour ?? raw.play_velocity_per_hour);
-  const viewsVelocity = numeric(raw.views_velocity_per_hour ?? raw.velocity_per_hour ?? raw.velocityPerHour ?? raw.viewsVelocityPerHour);
+  const observedShortsViewsVelocity = numeric(raw.observed_views_per_hour);
+  const viewsVelocity = observedShortsViewsVelocity ??
+    numeric(raw.views_velocity_per_hour ?? raw.velocity_per_hour ?? raw.velocityPerHour ?? raw.viewsVelocityPerHour);
   const playsKind = String(raw.plays_velocity_kind || raw.playsVelocityKind || raw.play_velocity_kind || '');
   const viewsKind = String(raw.views_velocity_kind || raw.velocity_kind || raw.velocityKind || '');
   const observedPlays = playsKind === 'observed' && playsVelocity !== null && playsVelocity > 0;
-  const observedViews = viewsKind === 'observed' && viewsVelocity !== null && viewsVelocity > 0;
+  const observedViews = (
+    (viewsKind === 'observed' && viewsVelocity !== null && viewsVelocity > 0) ||
+    (observedShortsViewsVelocity !== null && observedShortsViewsVelocity > 0)
+  );
 
   let metricType = null;
   let velocityPerHour = null;
@@ -169,11 +175,17 @@ function candidateFrom(raw, options = {}) {
   const trendSignal = !Boolean(raw.stale_signal ?? raw.staleSignal) &&
     (trendScore >= 3 || recentTrendMatch || recentHistory);
 
-  const rightsStatus = String(raw.rights_status || raw.rightsStatus || 'not_assessed');
+  const rightsStatus = String(raw.rights_status || raw.rightsStatus ||
+    raw.rights_decision || raw.license_status || 'not_assessed');
   const nativeFilo = platform === 'filo' || options.sourceType === 'native_filo_reserve';
+  const rightsPrecleared = raw.permission_verified === true || raw.republish_eligible === true ||
+    raw.rights_verified === true || raw.owner_permission_verified === true ||
+    raw.explicit_permission_verified === true;
   const publicationStatus = nativeFilo
     ? 'native_permission_hint_only_requires_live_detail_check'
-    : 'discovery_only_rights_pending';
+    : rightsPrecleared
+      ? 'rights_cleared_file_and_destination_checks_pending'
+      : 'discovery_only_rights_pending';
   const titleKey = normalizedTitle(title);
   const metricSampleCount = Math.max(
     Math.trunc(numeric(raw.viewsSampleCount ?? raw.views_sample_count, 0) || 0),
@@ -223,7 +235,9 @@ function candidateFrom(raw, options = {}) {
     rightsStatus,
     publicationStatus,
     publicationAuthorized: false,
-    requiresIndependentRightsCheck: !nativeFilo,
+    rightsPreclearedByDiscoveryLedger: rightsPrecleared,
+    requiresIndependentRightsCheck: !nativeFilo && !rightsPrecleared,
+    requiresFileAccessAndDestinationCheck: !nativeFilo,
     requiresLiveDetailAndPermissionRecheck: nativeFilo,
     nativePermissionHint: nativeFilo ? raw.can_republish ?? raw.feedCanRepublishHint ?? null : null,
     creator: String(raw.sender_name || raw.creator || raw.channel || raw.telegram_channel || ''),
@@ -283,6 +297,15 @@ function trendIntelligenceCandidates(snapshot, nowMs) {
     source: 'trend_intelligence',
     nowMs,
     fallbackObservedAt: snapshot && snapshot.updated_at
+  })).filter(Boolean);
+}
+
+function shortsPriorityCandidates(snapshot, nowMs) {
+  const items = snapshot && Array.isArray(snapshot.candidates) ? snapshot.candidates : [];
+  return items.map(item => candidateFrom(item, {
+    source: 'persian_shorts_priority',
+    nowMs,
+    fallbackObservedAt: snapshot && snapshot.generated_at
   })).filter(Boolean);
 }
 
@@ -375,6 +398,7 @@ function buildReserve(inputs = {}, now = Date.now()) {
 
   for (const item of trendIntelligenceCandidates(inputs.trendIntelligence, nowMs)) add(item);
   for (const item of platformCollectionCandidates(inputs.platformTrends, nowMs)) add(item);
+  for (const item of shortsPriorityCandidates(inputs.shortsPriority, nowMs)) add(item);
   for (const item of globalFiloCandidates(inputs.globalFiloSearch, nowMs)) add(item);
   for (const item of nativeReserveCandidates(inputs.nativeLedger, nowMs)) add(item);
 
@@ -433,6 +457,7 @@ function buildReserve(inputs = {}, now = Date.now()) {
       sourceUpdatedAt: {
         trendIntelligence: inputs.trendIntelligence && inputs.trendIntelligence.updated_at || null,
         platformTrends: inputs.platformTrends && inputs.platformTrends.updated_at || null,
+        shortsPriority: inputs.shortsPriority && inputs.shortsPriority.generated_at || null,
         globalFiloSearch: inputs.globalFiloSearch && inputs.globalFiloSearch.updatedAt || null,
         nativeLedger: inputs.nativeLedger && inputs.nativeLedger.updatedAt || null
       }
@@ -458,6 +483,7 @@ function main() {
   const inputs = {
     trendIntelligence: readJson(INPUTS.trendIntelligence),
     platformTrends: readJson(INPUTS.platformTrends),
+    shortsPriority: readJson(INPUTS.shortsPriority),
     globalFiloSearch: readJson(INPUTS.globalFiloSearch),
     nativeLedger: readJson(INPUTS.nativeLedger)
   };
@@ -490,5 +516,6 @@ module.exports = {
   canonicalUrl,
   normalizedTitle,
   candidateFrom,
-  buildReserve
+  buildReserve,
+  shortsPriorityCandidates
 };
