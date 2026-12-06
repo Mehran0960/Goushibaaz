@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-06T15:19:28.162Z",
-  "trendsFetchedAt": "2026-12-06T15:18:35.382Z",
+  "updatedAt": "2026-12-06T15:35:29.545Z",
+  "trendsFetchedAt": "2026-12-06T15:35:05.408Z",
   "trends": [
     {
       "title": "تهران",
@@ -11,7 +11,7 @@
       ],
       "traffic": 200000,
       "publishedAt": "Sun, 6 Dec 2026 06:50:00 -0800",
-      "ageHours": 0.5
+      "ageHours": 0.8
     },
     {
       "title": "اتلتیک مقابل رئال مادرید",
@@ -23,7 +23,17 @@
       ],
       "traffic": 20000,
       "publishedAt": "Sun, 6 Dec 2026 06:20:00 -0800",
-      "ageHours": 1
+      "ageHours": 1.3
+    },
+    {
+      "title": "تعطیلی مدارس",
+      "keywords": [
+        "تعطیلی",
+        "مدارس"
+      ],
+      "traffic": 10000,
+      "publishedAt": "Sun, 6 Dec 2026 06:10:00 -0800",
+      "ageHours": 1.4
     },
     {
       "title": "athletic vs real madrid",
@@ -35,16 +45,16 @@
       ],
       "traffic": 5000,
       "publishedAt": "Sun, 6 Dec 2026 06:20:00 -0800",
-      "ageHours": 1
+      "ageHours": 1.3
     },
     {
       "title": "لبنان",
       "keywords": [
         "لبنان"
       ],
-      "traffic": 1000,
+      "traffic": 2000,
       "publishedAt": "Sun, 6 Dec 2026 06:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     },
     {
       "title": "باشگاه فوتبال رئال مادرید",
@@ -54,9 +64,18 @@
         "رئال",
         "مادرید"
       ],
-      "traffic": 500,
+      "traffic": 1000,
       "publishedAt": "Sun, 6 Dec 2026 06:30:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.1
+    },
+    {
+      "title": "معاهده",
+      "keywords": [
+        "معاهده"
+      ],
+      "traffic": 500,
+      "publishedAt": "Sun, 6 Dec 2026 06:40:00 -0800",
+      "ageHours": 0.9
     },
     {
       "title": "أتلتيك بيلباو ضد الريال",
@@ -68,15 +87,6 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 6 Dec 2026 07:00:00 -0800",
-      "ageHours": 0.3
-    },
-    {
-      "title": "معاهده",
-      "keywords": [
-        "معاهده"
-      ],
-      "traffic": 200,
-      "publishedAt": "Sun, 6 Dec 2026 06:40:00 -0800",
       "ageHours": 0.6
     },
     {
@@ -86,7 +96,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 6 Dec 2026 06:20:00 -0800",
-      "ageHours": 1
+      "ageHours": 1.3
     },
     {
       "title": "نساجی مازندران",
@@ -96,18 +106,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 6 Dec 2026 06:50:00 -0800",
-      "ageHours": 0.5
-    },
-    {
-      "title": "تعطیلی مدارس کرمانشاه",
-      "keywords": [
-        "تعطیلی",
-        "مدارس",
-        "کرمانشاه"
-      ],
-      "traffic": 100,
-      "publishedAt": "Sun, 6 Dec 2026 06:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 0.8
     }
   ],
   "queries": {
@@ -423,28 +422,6 @@
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T13:55:51.908Z"
-    },
-    "فوتبال برنتفورد آرسنال گزارش رضا محمدعلی": {
-      "query": "فوتبال برنتفورد - آرسنال (گزارش رضا محمدعلی)",
-      "normalized": "فوتبال برنتفورد آرسنال گزارش رضا محمدعلی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-02T20:14:12.188Z",
-      "lastAttemptAt": "2026-12-03T15:20:17.496Z",
-      "lastError": null,
-      "trendTitle": "میکل آرتتا",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "میکل",
-        "آرتتا"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.633Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T15:20:17.496Z"
     },
     "رافینیا": {
       "query": "رافینیا",
@@ -879,30 +856,6 @@
       "termination": "empty_page",
       "completedAt": "2026-12-04T06:24:51.056Z"
     },
-    "جدول لیگ برتر ایران": {
-      "query": "جدول لیگ برتر ایران",
-      "normalized": "جدول لیگ برتر ایران",
-      "nextPage": 18,
-      "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 282,
-      "createdAt": "2026-12-03T15:19:10.633Z",
-      "lastAttemptAt": "2026-12-03T15:20:17.504Z",
-      "lastError": null,
-      "trendTitle": "جدول لیگ برتر ایران",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:40:00 -0800",
-      "trendKeywords": [
-        "جدول",
-        "لیگ",
-        "برتر",
-        "ایران"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.633Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T15:20:17.504Z"
-    },
     "هفته ۱۵ لیگ برتر ایران ساعت بازی پرسپولیس و سپاهان و جدول رده بندی دیجی کالا مگ": {
       "query": "هفته ۱۵ لیگ برتر ایران؛ ساعت بازی پرسپولیس و سپاهان و جدول رده‌بندی • دیجی‌کالا مگ",
       "normalized": "هفته ۱۵ لیگ برتر ایران ساعت بازی پرسپولیس و سپاهان و جدول رده بندی دیجی کالا مگ",
@@ -926,209 +879,6 @@
       "completedAt": "2026-12-04T14:55:32.850Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-04T14:55:32.850Z"
-    },
-    "چهره های ویژه پایتخت و نصف جهان جایی برای انتقام خاطره و مأموریت های بزرگ": {
-      "query": "چهره‌های ویژه پایتخت و نصف‌جهان/ جایی برای انتقام، خاطره و مأموریت‌های بزرگ",
-      "normalized": "چهره های ویژه پایتخت و نصف جهان جایی برای انتقام خاطره و مأموریت های بزرگ",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-03T15:19:10.633Z",
-      "lastAttemptAt": "2026-12-03T15:20:17.504Z",
-      "lastError": null,
-      "trendTitle": "جدول لیگ برتر ایران",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:40:00 -0800",
-      "trendKeywords": [
-        "جدول",
-        "لیگ",
-        "برتر",
-        "ایران"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.633Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T15:20:17.504Z"
-    },
-    "میکل آرتتا": {
-      "query": "میکل آرتتا",
-      "normalized": "میکل آرتتا",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 31,
-      "createdAt": "2026-12-03T15:19:10.633Z",
-      "lastAttemptAt": "2026-12-03T15:20:17.505Z",
-      "lastError": null,
-      "trendTitle": "میکل آرتتا",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "میکل",
-        "آرتتا"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.633Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T15:20:17.505Z"
-    },
-    "سکته خفیف تیم آرتتا چهارمین بازی بدون برد": {
-      "query": "سکته خفیف تیم آرتتا؛ چهارمین بازی بدون برد",
-      "normalized": "سکته خفیف تیم آرتتا چهارمین بازی بدون برد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-03T15:19:10.633Z",
-      "lastAttemptAt": "2026-12-03T15:20:17.505Z",
-      "lastError": null,
-      "trendTitle": "میکل آرتتا",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "میکل",
-        "آرتتا"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.633Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T15:20:17.505Z"
-    },
-    "ایالات متحده آمریکا": {
-      "query": "ایالات متحده آمریکا",
-      "normalized": "ایالات متحده آمریکا",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 256,
-      "createdAt": "2026-12-03T15:19:10.633Z",
-      "lastAttemptAt": "2026-12-03T15:20:17.515Z",
-      "lastError": null,
-      "trendTitle": "ایالات متحده آمریکا",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:40:00 -0800",
-      "trendKeywords": [
-        "ایالات",
-        "متحده",
-        "آمریکا"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.633Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T15:20:17.515Z"
-    },
-    "ترامپ خبر تلاش برای جایگزینی هگست را تکذیب کرد محاصره دریایی به ایران ضربه می زند": {
-      "query": "ترامپ خبر تلاش برای جایگزینی هگست را تکذیب کرد؛ «محاصرهٔ دریایی به ایران ضربه می‌زند»",
-      "normalized": "ترامپ خبر تلاش برای جایگزینی هگست را تکذیب کرد محاصره دریایی به ایران ضربه می زند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-03T15:19:10.633Z",
-      "lastAttemptAt": "2026-12-03T15:20:17.515Z",
-      "lastError": null,
-      "trendTitle": "ایالات متحده آمریکا",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:40:00 -0800",
-      "trendKeywords": [
-        "ایالات",
-        "متحده",
-        "آمریکا"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.633Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T15:20:17.515Z"
-    },
-    "واشنگتن پست ترامپ درباره جایگزینی وزیر جنگ رایزنی کرده است": {
-      "query": "واشنگتن پست: ترامپ درباره جایگزینی وزیر جنگ، رایزنی کرده است",
-      "normalized": "واشنگتن پست ترامپ درباره جایگزینی وزیر جنگ رایزنی کرده است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-03T15:19:10.633Z",
-      "lastAttemptAt": "2026-12-03T15:20:17.515Z",
-      "lastError": null,
-      "trendTitle": "ایالات متحده آمریکا",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:40:00 -0800",
-      "trendKeywords": [
-        "ایالات",
-        "متحده",
-        "آمریکا"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.633Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T15:20:17.515Z"
-    },
-    "رمزنگاری کوانتومی": {
-      "query": "رمزنگاری کوانتومی",
-      "normalized": "رمزنگاری کوانتومی",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 286,
-      "createdAt": "2026-12-03T15:19:10.633Z",
-      "lastAttemptAt": "2026-12-03T15:20:17.520Z",
-      "lastError": null,
-      "trendTitle": "رمزنگاری کوانتومی",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:00:00 -0800",
-      "trendKeywords": [
-        "رمزنگاری",
-        "کوانتومی"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.633Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T15:20:17.520Z"
-    },
-    "هشدار کم سابقه ۸ غول فناوری درباره امنیت رمزنگاری بازار رمزارزها سقوط کرد": {
-      "query": "هشدار کم‌سابقه ۸ غول فناوری درباره امنیت رمزنگاری؛ بازار رمزارزها سقوط کرد",
-      "normalized": "هشدار کم سابقه ۸ غول فناوری درباره امنیت رمزنگاری بازار رمزارزها سقوط کرد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-03T15:19:10.633Z",
-      "lastAttemptAt": "2026-12-03T15:20:17.520Z",
-      "lastError": null,
-      "trendTitle": "رمزنگاری کوانتومی",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:00:00 -0800",
-      "trendKeywords": [
-        "رمزنگاری",
-        "کوانتومی"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.633Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T15:20:17.520Z"
-    },
-    "بیت کوین زیر ۵۳ هزار دلار ترس از تهدید کوانتومی بازار را لرزاند دیجی کالا مگ": {
-      "query": "بیت‌کوین زیر ۵۳ هزار دلار؛ ترس از تهدید کوانتومی بازار را لرزاند • دیجی‌کالا مگ",
-      "normalized": "بیت کوین زیر ۵۳ هزار دلار ترس از تهدید کوانتومی بازار را لرزاند دیجی کالا مگ",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-03T15:19:10.633Z",
-      "lastAttemptAt": "2026-12-03T15:20:17.520Z",
-      "lastError": null,
-      "trendTitle": "رمزنگاری کوانتومی",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:00:00 -0800",
-      "trendKeywords": [
-        "رمزنگاری",
-        "کوانتومی"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.633Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-03T15:20:17.520Z"
     },
     "سریال هری پاتر": {
       "query": "سریال هری پاتر",
@@ -1261,199 +1011,6 @@
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-03T17:01:15.795Z"
-    },
-    "بایننس": {
-      "query": "بایننس",
-      "normalized": "بایننس",
-      "nextPage": 8,
-      "complete": true,
-      "pagesFetched": 7,
-      "videosSeen": 98,
-      "createdAt": "2026-12-03T15:19:10.634Z",
-      "lastAttemptAt": "2026-12-05T00:15:51.614Z",
-      "lastError": null,
-      "trendTitle": "بایننس",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "بایننس"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.634Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T00:15:51.614Z"
-    },
-    "آیا ارتقای جنر به کمک بایننس کوین می آید": {
-      "query": "آیا ارتقای جنر به کمک بایننس کوین می‌آید؟",
-      "normalized": "آیا ارتقای جنر به کمک بایننس کوین می آید",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-03T15:19:10.634Z",
-      "lastAttemptAt": "2026-12-05T00:15:51.614Z",
-      "lastError": null,
-      "trendTitle": "بایننس",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "بایننس"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.634Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T00:15:51.614Z"
-    },
-    "پخش شبکه ۳": {
-      "query": "پخش شبکه ۳",
-      "normalized": "پخش شبکه ۳",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 280,
-      "createdAt": "2026-12-03T15:19:10.634Z",
-      "lastAttemptAt": "2026-12-05T00:15:51.618Z",
-      "lastError": null,
-      "trendTitle": "پخش شبکه ۳",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "پخش",
-        "شبکه"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.634Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T00:15:51.618Z"
-    },
-    "پخش شبکه": {
-      "query": "پخش شبکه",
-      "normalized": "پخش شبکه",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 273,
-      "createdAt": "2026-12-03T15:19:10.634Z",
-      "lastAttemptAt": "2026-12-05T00:15:51.623Z",
-      "lastError": null,
-      "trendTitle": "پخش شبکه ۳",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "پخش",
-        "شبکه"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.634Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T00:15:51.623Z"
-    },
-    "آخرین سریال اکبر عبدی از امشب روی آنتن شبکه سه": {
-      "query": "آخرین سریال اکبر عبدی از امشب روی آنتن شبکه سه",
-      "normalized": "آخرین سریال اکبر عبدی از امشب روی آنتن شبکه سه",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-03T15:19:10.634Z",
-      "lastAttemptAt": "2026-12-05T00:15:51.623Z",
-      "lastError": null,
-      "trendTitle": "پخش شبکه ۳",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "پخش",
-        "شبکه"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.634Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T00:15:51.623Z"
-    },
-    "شورای نگهبان": {
-      "query": "شورای نگهبان",
-      "normalized": "شورای نگهبان",
-      "nextPage": 18,
-      "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 274,
-      "createdAt": "2026-12-03T15:19:10.634Z",
-      "lastAttemptAt": "2026-12-05T00:15:51.626Z",
-      "lastError": null,
-      "trendTitle": "شورای نگهبان",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:10:00 -0800",
-      "trendKeywords": [
-        "شورای",
-        "نگهبان"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.634Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T00:15:51.626Z"
-    },
-    "سوریه": {
-      "query": "سوریه",
-      "normalized": "سوریه",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 274,
-      "createdAt": "2026-12-03T15:19:10.634Z",
-      "lastAttemptAt": "2026-12-05T00:15:51.628Z",
-      "lastError": null,
-      "trendTitle": "سوریه",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:10:00 -0800",
-      "trendKeywords": [
-        "سوریه"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.634Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T00:15:51.628Z"
-    },
-    "سوریه حتی یک دلار از بدهی هایمان به ایران و روسیه را نمی دهیم": {
-      "query": "سوریه: حتی یک دلار از بدهی‌هایمان به ایران و روسیه را نمی‌دهیم",
-      "normalized": "سوریه حتی یک دلار از بدهی هایمان به ایران و روسیه را نمی دهیم",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-03T15:19:10.634Z",
-      "lastAttemptAt": "2026-12-05T00:35:35.665Z",
-      "lastError": null,
-      "trendTitle": "سوریه",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:10:00 -0800",
-      "trendKeywords": [
-        "سوریه"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.634Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T00:35:35.665Z"
-    },
-    "سوریه اعلام کرد بدهی های دوران بشار اسد به ایران و روسیه را پرداخت نمی کند": {
-      "query": "سوریه اعلام کرد بدهی‌های دوران بشار اسد به ایران و روسیه را پرداخت نمی‌کند",
-      "normalized": "سوریه اعلام کرد بدهی های دوران بشار اسد به ایران و روسیه را پرداخت نمی کند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-03T15:19:10.634Z",
-      "lastAttemptAt": "2026-12-05T00:35:35.665Z",
-      "lastError": null,
-      "trendTitle": "سوریه",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 06:10:00 -0800",
-      "trendKeywords": [
-        "سوریه"
-      ],
-      "lastTrendSeenAt": "2026-12-03T15:19:10.634Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T00:35:35.665Z"
     },
     "صالح حردانی": {
       "query": "صالح حردانی",
@@ -4791,10 +4348,10 @@
       "normalized": "در روز صد و سی و دوم نه جنگ نه صلح چه گذشت ۱۲ آذر ۱۴۰۵ ادعای جنسن هوانگ رئیس شرکت انویدیا نمی دانم تراشه های شرکت ما چگونه به دست ایران رسیده اند سی ان ان کاخ سفید و رهبران جمهوری خواه و دموکرات کنگره در حال مذاکره جدی درباره لایحه ای هستند که قرار است شامل",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 218,
+      "pagesFetched": 220,
       "videosSeen": 0,
       "createdAt": "2026-12-04T06:24:02.981Z",
-      "lastAttemptAt": "2026-12-06T15:19:27.917Z",
+      "lastAttemptAt": "2026-12-06T15:35:29.507Z",
       "lastError": "http_error",
       "trendTitle": "نیروی هوایی اسرائیل",
       "trendTraffic": 5000,
@@ -11139,7 +10696,7 @@
         "مادرید"
       ],
       "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-06T15:19:27.893Z",
       "refreshOnly": false,
@@ -14291,10 +13848,10 @@
       "normalized": "دختر رئیس جمهور ازبکستان رهبر حزب حاکم شد به نقل از رسانه های ازبکستان دومین کنگره حزب لیبرال دموکرات ازبکستان روز جمعه ۱۳ قوس در شهر تاشکند برگزار شد و اعضای کنگره با رأی گیری سعیده میرضیایف را به عنوان رئیس حزب برگزیدند عبدالله عارف اف نخ",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 192,
+      "pagesFetched": 194,
       "videosSeen": 0,
       "createdAt": "2026-12-05T07:15:15.407Z",
-      "lastAttemptAt": "2026-12-06T15:19:27.917Z",
+      "lastAttemptAt": "2026-12-06T15:35:29.507Z",
       "lastError": "http_error",
       "trendTitle": "سعیده میرضیایف",
       "trendTraffic": 100,
@@ -14360,10 +13917,10 @@
       "normalized": "دختر رئیس جمهور ازبکستان رهبر حزب حاکم شد به نقل از رسانه های ازبکستان دومین کنگره حزب لیبرال دموکرات ازبکستان روز جمعه ۱۳ قوس در شهر تاشکند برگزار شد و اعضای کنگره با رأی گیری سعیده میرضیایف را به عنوان رئیس حزب برگزیدند عبدالله عارف اف نخست وزیر ازبکستان و عضو شورای سیاسی این حزب نامزدی میرضیایف را برای این سمت پیشنهاد کرده بود نمایندگان کنگره نیز به اتفاق آرا با این پیشنهاد موافقت کردند در این کنگره نام حزب لیبرال دموکرات ازبکستان نیز به حزب ازبکستان نوین تغییر یافت و برنامه سیاسی اساس نامه و نمادهای جدید آن به تصویب رسید این حزب در برنامه تازه خود پنج محور اساسی از جمله توسعه سرمایه انسانی رشد اقتصادی و حمایت از کارآفرینی حاکمیت قانون توسعه سبز و نوآوری و تقویت صلح و امنیت را در اولویت قرار داده است سعیده میرضیایف از جون ۲۰۲۵ ریاست اداره ریاست جمهوری ازبکستان را برعهده دارد او پیش از این نیز در بخش های مختلف اداره ریاست جمهوری فعالیت کرده است حزب لیبرال دموکرات ازبکستان در سال ۲۰۰۳ تأسیس شد و در انتخابات ریاست جمهوری سال های ۲۰۱۶ ۲۰۲۱ و ۲۰۲۳ از نامزد",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 190,
+      "pagesFetched": 192,
       "videosSeen": 0,
       "createdAt": "2026-12-05T07:35:22.652Z",
-      "lastAttemptAt": "2026-12-06T15:19:27.917Z",
+      "lastAttemptAt": "2026-12-06T15:35:29.507Z",
       "lastError": "http_error",
       "trendTitle": "سعیده میرضیایف",
       "trendTraffic": 100,
@@ -26231,7 +25788,7 @@
       "trendKeywords": [
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-06T15:19:27.893Z",
@@ -26254,7 +25811,7 @@
       "trendKeywords": [
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-06T15:19:27.893Z",
@@ -26372,7 +25929,7 @@
         "مادرید"
       ],
       "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-06T15:19:27.893Z",
       "refreshOnly": false,
@@ -26670,12 +26227,12 @@
       "lastAttemptAt": "2026-12-06T14:36:09.156Z",
       "lastError": null,
       "trendTitle": "لبنان",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sun, 6 Dec 2026 06:10:00 -0800",
       "trendKeywords": [
         "لبنان"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:36:09.156Z"
@@ -26691,12 +26248,12 @@
       "lastAttemptAt": "2026-12-06T14:36:09.156Z",
       "lastError": null,
       "trendTitle": "لبنان",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sun, 6 Dec 2026 06:10:00 -0800",
       "trendKeywords": [
         "لبنان"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:36:09.156Z"
@@ -26830,7 +26387,7 @@
         "کرمانشاه"
       ],
       "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:36:09.159Z"
     },
@@ -26853,7 +26410,7 @@
         "کرمانشاه"
       ],
       "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:36:09.159Z"
     },
@@ -27028,7 +26585,7 @@
         "رئال",
         "مادرید"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:56:00.712Z"
@@ -27076,7 +26633,7 @@
         "رئال",
         "مادرید"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:56:00.712Z"
@@ -27098,8 +26655,8 @@
         "تعطیلی",
         "مدارس"
       ],
-      "lastTrendSeenAt": "2026-12-06T14:55:12.883Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:56:00.721Z"
     },
@@ -27120,8 +26677,8 @@
         "تعطیلی",
         "مدارس"
       ],
-      "lastTrendSeenAt": "2026-12-06T14:55:12.883Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:56:00.721Z"
     },
@@ -27142,8 +26699,8 @@
         "تعطیلی",
         "مدارس"
       ],
-      "lastTrendSeenAt": "2026-12-06T14:55:12.883Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:56:00.721Z"
     },
@@ -27166,7 +26723,7 @@
         "real",
         "madrid"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:56:00.721Z"
@@ -27190,7 +26747,7 @@
         "real",
         "madrid"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:56:00.721Z"
@@ -27230,7 +26787,7 @@
       "lastAttemptAt": "2026-12-06T14:56:00.721Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال رئال مادرید",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sun, 6 Dec 2026 06:30:00 -0800",
       "trendKeywords": [
         "باشگاه",
@@ -27238,7 +26795,7 @@
         "رئال",
         "مادرید"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:56:00.721Z"
@@ -27259,7 +26816,7 @@
       "trendKeywords": [
         "f1"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:56:00.727Z"
@@ -27281,7 +26838,7 @@
         "f1"
       ],
       "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:56:00.727Z"
     },
@@ -27302,7 +26859,7 @@
         "f1"
       ],
       "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:56:00.727Z"
     },
@@ -27325,7 +26882,7 @@
         "کرمانشاه"
       ],
       "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-06T14:56:00.727Z"
     },
@@ -27367,7 +26924,7 @@
       "trendKeywords": [
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T15:19:27.899Z"
@@ -27391,7 +26948,7 @@
         "رئال",
         "مادرید"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T15:19:27.900Z"
@@ -27415,7 +26972,7 @@
         "real",
         "madrid"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T15:19:27.900Z"
@@ -27431,12 +26988,12 @@
       "lastAttemptAt": "2026-12-06T15:19:27.900Z",
       "lastError": null,
       "trendTitle": "لبنان",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sun, 6 Dec 2026 06:10:00 -0800",
       "trendKeywords": [
         "لبنان"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T15:19:27.900Z"
@@ -27460,7 +27017,7 @@
         "ضد",
         "الریال"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T15:19:27.900Z"
@@ -27484,7 +27041,7 @@
         "ضد",
         "الریال"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T15:19:27.900Z"
@@ -27509,7 +27066,7 @@
         "الریال"
       ],
       "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-06T15:19:27.900Z"
     },
@@ -27524,12 +27081,12 @@
       "lastAttemptAt": "2026-12-06T15:19:27.908Z",
       "lastError": null,
       "trendTitle": "معاهده",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 6 Dec 2026 06:40:00 -0800",
       "trendKeywords": [
         "معاهده"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T15:19:27.908Z"
@@ -27551,7 +27108,7 @@
         "معاهده"
       ],
       "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-06T15:19:27.908Z"
     },
@@ -27566,12 +27123,12 @@
       "lastAttemptAt": "2026-12-06T15:19:27.908Z",
       "lastError": null,
       "trendTitle": "معاهده",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 6 Dec 2026 06:40:00 -0800",
       "trendKeywords": [
         "معاهده"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T15:19:27.908Z"
@@ -27593,7 +27150,7 @@
         "نساجی",
         "مازندران"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T15:19:27.917Z"
@@ -27615,7 +27172,7 @@
         "نساجی",
         "مازندران"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T15:19:27.917Z"
@@ -27637,10 +27194,145 @@
         "نساجی",
         "مازندران"
       ],
-      "lastTrendSeenAt": "2026-12-06T15:18:35.849Z",
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-06T15:19:27.917Z"
+    },
+    "ستاره بورنموث رویایم بازی برای رئال مادرید است": {
+      "query": "ستاره بورنموث: رویایم بازی برای رئال مادرید است",
+      "normalized": "ستاره بورنموث رویایم بازی برای رئال مادرید است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-06T15:35:05.789Z",
+      "lastAttemptAt": "2026-12-06T15:35:29.507Z",
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال رئال مادرید",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 6 Dec 2026 06:30:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "رئال",
+        "مادرید"
+      ],
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-06T15:35:29.507Z"
+    },
+    "چشم انتظاری برای پوشیدن پیراهن رئال مادرید کریستیانو رونالدو دلیل علاقه ام بود": {
+      "query": "چشم‌انتظاری برای پوشیدن پیراهن رئال مادرید؛ کریستیانو رونالدو دلیل علاقه‌ام بود",
+      "normalized": "چشم انتظاری برای پوشیدن پیراهن رئال مادرید کریستیانو رونالدو دلیل علاقه ام بود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-06T15:35:05.789Z",
+      "lastAttemptAt": "2026-12-06T15:35:29.507Z",
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال رئال مادرید",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 6 Dec 2026 06:30:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "رئال",
+        "مادرید"
+      ],
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-06T15:35:29.507Z"
+    },
+    "ایران به کدام معاهدۀ مکه ملحق شد": {
+      "query": "ایران به کدام معاهدۀ مکه ملحق شد؟",
+      "normalized": "ایران به کدام معاهدۀ مکه ملحق شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-06T15:35:05.789Z",
+      "lastAttemptAt": "2026-12-06T15:35:29.507Z",
+      "lastError": null,
+      "trendTitle": "معاهده",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sun, 6 Dec 2026 06:40:00 -0800",
+      "trendKeywords": [
+        "معاهده"
+      ],
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-06T15:35:29.507Z"
+    },
+    "تشکیلة ریال مدرید الیوم ضد أتلتیک بیلباو فی الدوری الإسبانی": {
+      "query": "تشكيلة ريال مدريد اليوم ضد أتلتيك بيلباو في الدوري الإسباني",
+      "normalized": "تشکیلة ریال مدرید الیوم ضد أتلتیک بیلباو فی الدوری الإسبانی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-06T15:35:05.789Z",
+      "lastAttemptAt": "2026-12-06T15:35:29.507Z",
+      "lastError": null,
+      "trendTitle": "أتلتيك بيلباو ضد الريال",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 6 Dec 2026 07:00:00 -0800",
+      "trendKeywords": [
+        "أتلتیک",
+        "بیلباو",
+        "ضد",
+        "الریال"
+      ],
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-06T15:35:29.507Z"
+    },
+    "mclaren share latest on how lambiase will fit into team structure as they dismiss fake news": {
+      "query": "McLaren share latest on how Lambiase will fit into team structure as they dismiss ‘fake news’",
+      "normalized": "mclaren share latest on how lambiase will fit into team structure as they dismiss fake news",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-06T15:35:05.789Z",
+      "lastAttemptAt": "2026-12-06T15:35:29.507Z",
+      "lastError": null,
+      "trendTitle": "f1",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 6 Dec 2026 06:20:00 -0800",
+      "trendKeywords": [
+        "f1"
+      ],
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-06T15:35:29.507Z"
+    },
+    "max verstappen confirms abu dhabi grand prix will be final red bull race for engineer gianpiero lambiase before joining mclaren": {
+      "query": "Max Verstappen confirms Abu Dhabi Grand Prix will be final Red Bull race for engineer Gianpiero Lambiase before joining McLaren",
+      "normalized": "max verstappen confirms abu dhabi grand prix will be final red bull race for engineer gianpiero lambiase before joining mclaren",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-06T15:35:05.789Z",
+      "lastAttemptAt": "2026-12-06T15:35:29.507Z",
+      "lastError": null,
+      "trendTitle": "f1",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 6 Dec 2026 06:20:00 -0800",
+      "trendKeywords": [
+        "f1"
+      ],
+      "lastTrendSeenAt": "2026-12-06T15:35:05.789Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-06T15:35:29.507Z"
     }
   },
   "items": {
@@ -224615,6 +224307,6 @@
       "lastTrendMatchedAt": "2026-12-06T15:19:27.916Z"
     }
   },
-  "totalPagesFetched": 30449,
+  "totalPagesFetched": 30467,
   "totalVideosSeen": 455411
 }
