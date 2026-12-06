@@ -204,11 +204,15 @@ function rightsState(item) {
 
 function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   if (!item || typeof item !== 'object') return null;
-  const url = canonicalizeUrl(firstDefined(item, ['url', 'source_url', 'video_url', 'sourceUrl', 'permalink']));
-  const title = String(firstDefined(item, ['title', 'video_title', 'name']) || '').replace(/\s+/g, ' ').trim();
+  const platformHint = inferPlatform(item, fallbackPlatform);
+  const rawUrl = firstDefined(item, ['url', 'source_url', 'video_url', 'sourceUrl', 'permalink']);
+  const fallbackCode = String(firstDefined(item, ['video_code', 'videoCode', 'code']) || '').trim();
+  const url = canonicalizeUrl(rawUrl || (platformHint === 'filo' && /^[A-Za-z0-9_-]{5,40}$/.test(fallbackCode)
+    ? 'https://ifilo.net/v/' + fallbackCode : ''));
+  const title = String(firstDefined(item, ['title', 'video_title', 'name', 't']) || '').replace(/\s+/g, ' ').trim();
   if (!url || title.length < 8 || !hasPersianTitle(title)) return null;
 
-  const platform = inferPlatform(item, fallbackPlatform);
+  const platform = platformHint;
   const observedAtMs = observedTimestamp(item, snapshotAt, nowMs);
   if (observedAtMs === null || observedAtMs > nowMs + 5 * 60000 ||
       nowMs - observedAtMs > MAX_OBSERVATION_AGE_HOURS * 3600000) return null;
