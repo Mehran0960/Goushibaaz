@@ -221,6 +221,15 @@ function candidateGrowthEvidence(candidate) {
   const viewMeasured = viewRate !== null && (
     observedViewRate !== null || /observed|measured|verified|trusted/.test(viewKind)
   );
+  const observedShareRate = numericIfPresent(c.observed_shares_per_hour, c.observedSharesPerHour);
+  const genericShareRate = numericIfPresent(c.shares_velocity_per_hour, c.share_velocity_per_hour, c.sharesVelocityPerHour);
+  const shareRate = observedShareRate !== null ? observedShareRate : genericShareRate;
+  const shareKind = String(
+    c.shares_velocity_kind ?? c.share_velocity_kind ?? c.sharesVelocityKind ?? ''
+  ).toLowerCase();
+  const shareMeasured = shareRate !== null && (
+    observedShareRate !== null || /observed|measured|verified|trusted/.test(shareKind)
+  );
   const playAcceleration = safeNumber(
     c.plays_acceleration_per_hour2 ?? c.play_acceleration_per_hour2 ??
     c.playsAccelerationPerHour2
@@ -229,12 +238,16 @@ function candidateGrowthEvidence(candidate) {
     c.views_acceleration_per_hour2 ?? c.view_acceleration_per_hour2 ??
     c.viewsAccelerationPerHour2
   );
+  const shareAcceleration = safeNumber(
+    c.shares_acceleration_per_hour2 ?? c.share_acceleration_per_hour2 ??
+    c.sharesAccelerationPerHour2
+  );
 
   // A measured zero/negative play rate is authoritative: do not replace it
   // with a flattering view counter or cumulative-popularity proxy.
   if (playMeasured) {
     return {
-      tier: playRate > 0 ? 3 : 0,
+      tier: playRate > 0 ? 4 : 0,
       metric: 'plays',
       velocity: playRate,
       acceleration: playAcceleration ?? Number.NEGATIVE_INFINITY
@@ -242,10 +255,19 @@ function candidateGrowthEvidence(candidate) {
   }
   if (viewMeasured) {
     return {
-      tier: viewRate > 0 ? 2 : 0,
+      tier: viewRate > 0 ? 3 : 0,
       metric: 'views',
       velocity: viewRate,
       acceleration: viewAcceleration ?? Number.NEGATIVE_INFINITY
+    };
+  }
+
+  if (shareMeasured) {
+    return {
+      tier: shareRate > 0 ? 2 : 0,
+      metric: 'shares',
+      velocity: shareRate,
+      acceleration: shareAcceleration ?? Number.NEGATIVE_INFINITY
     };
   }
 
