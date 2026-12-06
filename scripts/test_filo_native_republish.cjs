@@ -165,8 +165,8 @@ assert.equal(isPermissionHintFallbackCandidate(measuredRateWithoutAcceleration),
   'an observed view rate must not be reclassified as unavailable merely because acceleration cannot yet be measured');
 assert.equal(isPermissionHintFallbackCandidate(lowTrendCandidate), false,
   'high absolute views without a meaningful trend signal are insufficient');
-assert.equal(isPermissionHintFallbackCandidate(tooOldCandidate), false,
-  'the trend-only fallback must remain limited to recent material');
+assert.equal(isPermissionHintFallbackCandidate(tooOldCandidate), true,
+  'the dated popular back-catalog fallback is allowed inside the 30-day window');
 
 
 const rejectionAudit = buildFiloRejectionAuditRecord({
