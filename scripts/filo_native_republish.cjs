@@ -1267,7 +1267,7 @@ function candidateAccelerationEvidence(entry) {
     };
   }
 
-  if (usableViewAcceleration && (!playCounterAvailable || playCounterZeroStalled || !usablePlayAcceleration)) {
+  if (usableViewAcceleration && (!playCounterAvailable || playCounterZeroStalled)) {
     const passed = viewVelocity >= MIN_MEASURED_VELOCITY_PER_MINUTE;
     const fallbackReason = playCounterZeroStalled ? 'play_counter_zero_stalled'
       : playCounterAvailable ? 'play_acceleration_unavailable' : 'play_counter_unavailable';
@@ -1282,7 +1282,7 @@ function candidateAccelerationEvidence(entry) {
     };
   }
 
-  if (usableShareAcceleration && (!playCounterAvailable || playCounterZeroStalled || !usablePlayAcceleration)) {
+  if (usableShareAcceleration && (!playCounterAvailable || playCounterZeroStalled)) {
     const passed = shareVelocity >= MIN_MEASURED_VELOCITY_PER_MINUTE;
     const fallbackReason = playCounterZeroStalled ? 'play_counter_zero_stalled'
       : playCounterAvailable ? 'play_acceleration_unavailable' : 'play_counter_unavailable';
