@@ -17,6 +17,7 @@ const MAX_OBSERVATION_AGE_HOURS = 48;
 const MAX_PUBLICATION_AGE_HOURS = 7 * 24;
 const MAX_TREND_FALLBACK_AGE_HOURS = 30 * 24;
 const MIN_TREND_FALLBACK_VIEWS = 500;
+const MIN_SHARE_FALLBACK_COUNT = 20;
 const MIN_TREND_FALLBACK_SCORE = 35;
 const MIN_POPULAR_SHORTS_WATCHLIST_VIEWS = 5000;
 const MIN_HISTORY_SAMPLES = 3;
@@ -273,6 +274,9 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   const plays = numberOrNull(firstDefined(item, [
     'plays', 'play_count', 'playCount', 'last_plays', 'lastPlays'
   ]));
+  const shares = numberOrNull(firstDefined(item, [
+    'shares', 'share_count', 'shareCount', 'shares_count', 'sharesCount', 'repost_count', 'repostCount'
+  ]));
   const explicitPlayVelocity = numberOrNull(firstDefined(item, [
     'plays_velocity_per_hour', 'play_velocity_per_hour', 'playsPerHour', 'playVelocityPerHour'
   ]));
@@ -324,7 +328,7 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   const viewGrowthVerified = verifiedMetric(viewVelocity, effectiveViewVelocityKind);
   const hasFreshAge = ageHours !== null && ageHours >= 0 && ageHours <= MAX_PUBLICATION_AGE_HOURS;
   const hasRankingAge = ageHours !== null && ageHours >= 0 && ageHours <= MAX_TREND_FALLBACK_AGE_HOURS;
-  let rankTier = 5;
+  let rankTier = 6;
   let candidateTier = 'watchlist';
   if (!hasRankingAge && (playGrowthVerified || viewGrowthVerified)) {
     candidateTier = 'measured_velocity_age_unverified';
@@ -337,20 +341,25 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   } else if (hasRankingAge && viewGrowthVerified) {
     rankTier = 2;
     candidateTier = 'view_velocity';
+  } else if (hasRankingAge && !playGrowthVerified && !viewGrowthVerified &&
+      shares !== null && shares >= MIN_SHARE_FALLBACK_COUNT && !staleSignal) {
+    rankTier = 3;
+    candidateTier = 'share_popularity_fallback';
   } else if (hasRankingAge && views !== null && views >= MIN_TREND_FALLBACK_VIEWS &&
       trendScore >= MIN_TREND_FALLBACK_SCORE && !staleSignal) {
-    rankTier = 3;
+    rankTier = 4;
     candidateTier = 'trend_plus_popularity';
   } else if (isShortsDiscoveryLead && hasFreshAge && views !== null &&
       views >= MIN_POPULAR_SHORTS_WATCHLIST_VIEWS && !staleSignal) {
     // High-view Persian Shorts enter a lower-priority watchlist when the source
     // does not expose independent velocity or a separately measured trend score.
     // This is discovery evidence only; it never changes the rights/publication gate.
-    rankTier = 4;
+    rankTier = 5;
     candidateTier = 'popular_shorts_watchlist';
   }
 
-  const signalEligible = rankTier <= 4 || playGrowthVerified || viewGrowthVerified ||
+  const signalEligible = rankTier <= 5 || playGrowthVerified || viewGrowthVerified ||
+    (shares !== null && shares >= MIN_SHARE_FALLBACK_COUNT) ||
     (views !== null && views >= MIN_TREND_FALLBACK_VIEWS && trendScore >= 15);
   if (!signalEligible) return null;
 
@@ -386,6 +395,7 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
           : ageHours <= MAX_PUBLICATION_AGE_HOURS ? 'within_7d' : 'within_30d_backfill',
     views,
     plays,
+    shares,
     playsPerHour: playVelocity,
     viewsPerHour: viewVelocity,
     viewsPerHourProxy,
@@ -415,8 +425,9 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
 
 function candidateSort(a, b) {
   if (a.rankTier !== b.rankTier) return a.rankTier - b.rankTier;
-  if ((b.playsPerHour ?? -1) !== (a.playsPerHour ?? -1)) return (b.playsPerHour ?? -1) - (a.playsPerHour ?? -1);
-  if ((b.viewsPerHour ?? -1) !== (a.viewsPerHour ?? -1)) return (b.viewsPerHour ?? -1) - (a.viewsPerHour ?? -1);
+  if (a.rankTier === 1 && (b.playsPerHour ?? -1) !== (a.playsPerHour ?? -1)) return (b.playsPerHour ?? -1) - (a.playsPerHour ?? -1);
+  if (a.rankTier === 2 && (b.viewsPerHour ?? -1) !== (a.viewsPerHour ?? -1)) return (b.viewsPerHour ?? -1) - (a.viewsPerHour ?? -1);
+  if (a.rankTier === 3 && (b.shares ?? -1) !== (a.shares ?? -1)) return (b.shares ?? -1) - (a.shares ?? -1);
   const accelerationA = Math.max(a.playsAccelerationPerHour2 || 0, a.viewsAccelerationPerHour2 || 0);
   const accelerationB = Math.max(b.playsAccelerationPerHour2 || 0, b.viewsAccelerationPerHour2 || 0);
   if (accelerationB !== accelerationA) return accelerationB - accelerationA;
@@ -434,6 +445,7 @@ function mergeCandidateRecords(prior, candidate) {
     trendScore: Math.max(prior.trendScore || 0, candidate.trendScore || 0),
     views: Math.max(prior.views || 0, candidate.views || 0) || null,
     plays: Math.max(prior.plays || 0, candidate.plays || 0) || null,
+    shares: Math.max(prior.shares || 0, candidate.shares || 0) || null,
     playsPerHour: Math.max(prior.playsPerHour || 0, candidate.playsPerHour || 0) || null,
     viewsPerHour: Math.max(prior.viewsPerHour || 0, candidate.viewsPerHour || 0) || null,
     rankTier: Math.min(prior.rankTier, candidate.rankTier),
@@ -509,6 +521,7 @@ function buildCandidateReserve({
         metrics_observed_at: observedAt,
         plays: item.playCount,
         views: item.viewCount,
+        shares: item.shareCount,
         plays_velocity_per_hour: item.measuredMetric === 'plays' ? velocityPerHour : null,
         views_velocity_per_hour: item.measuredMetric === 'views' ? velocityPerHour : null,
         plays_velocity_kind: item.measuredMetric === 'plays' ? 'observed' : '',
