@@ -5,12 +5,17 @@
     "primary_language": "Persian (fa)",
     "primary_market": "Iran",
     "preferred_topics": [
-      "All discoverable subjects, including current affairs, politics, economics, science, health, education, sport, culture, religion, arts, entertainment and practical topics",
-      "Persian-language and Iran-relevant material where supported by source metadata",
+      "Persian-first short-form entertainment with a clear subject, strong opening, and standalone value",
+      "Humor, reactions, surprising moments, sports skills, pets, satisfying craft, food, practical tutorials, and science/technology demonstrations",
+      "Iran-relevant or culturally familiar material when supported by source metadata",
       "Original or creator-authorized material with clear, verifiable reuse rights"
     ],
     "prioritize_original_or_creator_authorized_material": true,
-    "deprioritized_topics": [],
+    "deprioritized_topics": [
+      "Sensational or repetitive crime/current-affairs headlines without a distinctive visual or educational value",
+      "Generic greetings, ceremonial filler, and low-information reposts",
+      "Long episodic fragments and compilations without a clear standalone hook"
+    ],
     "topic_based_exclusions": []
   },
   "vertical_video": {
@@ -29,9 +34,9 @@
     ]
   },
   "ranking_order": [
+    "Persian audience fit, clear subject, and short-form editorial quality",
     "verified candidate-level play-count acceleration",
     "candidate-level view-count acceleration only when play acceleration is unavailable",
-    "source-backed editorial quality and clear subject",
     "freshness and format suitability",
     "measured trend demand and local relevance",
     "category diversity"
@@ -65,35 +70,35 @@
     }
   },
   "audience_priority_weights": {
-    "persian_comedy": 20,
-    "surprise_reveal": 20,
-    "human_reaction": 20,
-    "sports_skill": 20,
-    "satisfying_craft": 20,
-    "life_hacks": 20,
-    "science_tech": 20,
-    "performance_magic": 20,
-    "food_cooking": 20,
-    "heartwarming": 20,
-    "diy_creativity": 20,
-    "pets_animals": 20,
-    "home_cleaning": 20,
-    "travel_culture": 20,
-    "fashion_culture": 20,
-    "nature_wildlife": 20,
-    "general_entertainment": 20,
-    "technology_demo": 20,
-    "news_current_affairs": 20,
-    "economy_finance": 20,
-    "society_law": 20,
-    "health_medicine": 20,
-    "education_books": 20,
-    "film_media_art": 20,
-    "music_audio": 20,
+    "persian_comedy": 100,
+    "surprise_reveal": 95,
+    "human_reaction": 90,
+    "sports_skill": 85,
+    "satisfying_craft": 85,
+    "life_hacks": 85,
+    "science_tech": 80,
+    "performance_magic": 80,
+    "food_cooking": 75,
+    "heartwarming": 75,
+    "diy_creativity": 75,
+    "pets_animals": 85,
+    "home_cleaning": 60,
+    "travel_culture": 60,
+    "fashion_culture": 55,
+    "nature_wildlife": 70,
+    "general_entertainment": 90,
+    "technology_demo": 85,
+    "news_current_affairs": 15,
+    "economy_finance": 30,
+    "society_law": 15,
+    "health_medicine": 40,
+    "education_books": 50,
+    "film_media_art": 60,
+    "music_audio": 45,
     "religion_philosophy": 20,
-    "environment_climate": 20,
-    "history_politics": 20,
-    "transport_energy": 20
+    "environment_climate": 45,
+    "history_politics": 10,
+    "transport_energy": 35
   },
   "video_processing": {
     "output_mode": "9:16",
@@ -114,5 +119,5 @@
     ],
     "trend_source_is_discovery_only": true
   },
-  "topic_weight_policy": "neutral_default_equal_weight; measured candidate acceleration and source quality determine selection"
+  "topic_weight_policy": "entertainment_and_practical_value_priority; measured candidate growth remains essential; current-affairs and low-information topics are deprioritized, not rights-exempt"
 }
