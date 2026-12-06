@@ -47,6 +47,9 @@ YOUTUBE_DAILY_SEARCH_BUDGET = 30
 TELEGRAM_CHANNELS_PER_SCAN = 24
 YOUTUBE_CHART_BUCKETS_PER_SCAN = 24
 TREND_SCAN_WINDOW_SECONDS = 15 * 60
+# The scheduled free scanner runs every two hours; using its actual cadence avoids
+# selecting the same base web query after an exact multiple of 15-minute buckets.
+BING_ROTATION_WINDOW_SECONDS = 2 * 60 * 60
 # One-time conservative estimate for quota already spent before the ledger existed.
 # The saved ledger carries forward afterward; the estimate is only used if no ledger exists.
 QUOTA_BOOTSTRAP_MONTH = "2026-10"
@@ -1386,9 +1389,12 @@ def main(force_fallback=False, _quota_ledger=None, _previous_payload=None):
         # Use Bing only if Firecrawl's keyless/API request actually fails.
         # Firecrawl keyless currently provides a free monthly search allowance.
         # This is discovery-only; media acquisition still happens downstream.
-        # Rotate the base query every 15-minute scan using the actual Bing batch
-        # width as the step, so the complete query pool is covered over time.
-        qidx = rotating_query_index(now, len(QUERIES))
+        # The free scanner is scheduled every two hours. Rotate on that cadence,
+        # not the 15-minute source-batch window; otherwise every run lands on the
+        # same index because 8 windows × 3 queries = 24 (the pool size).
+        qidx = rotating_query_index(
+            now, len(QUERIES), window_seconds=BING_ROTATION_WINDOW_SECONDS
+        )
         query_variants = [
             'site:instagram.com/reel/ (خنده OR طنز OR سوتی OR واکنش انسانی OR بامزه OR غافلگیر OR احساسی OR مهربانی)',
             'site:instagram.com/reel/ (آشپزی OR دستور پخت OR ترفند کاربردی OR تمیزکاری OR قبل و بعد OR دست ساز)',
