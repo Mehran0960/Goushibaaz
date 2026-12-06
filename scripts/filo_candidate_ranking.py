@@ -11,20 +11,54 @@ def _number(value):
 
 
 def growth_evidence(candidate):
-    """Return (tier, rate, acceleration). Positive measured rate beats proxies."""
+    """Return (tier, rate, acceleration): plays > views > shares > popularity proxy."""
     item = candidate or {}
-    measured = _number(item.get("observed_views_per_hour"))
+
+    def measured_rate(observed_keys, generic_keys, kind_keys):
+        for key in observed_keys:
+            value = _number(item.get(key))
+            if value is not None:
+                return value
+        kind = " ".join(str(item.get(key) or "") for key in kind_keys).lower()
+        if any(token in kind for token in ("observed", "measured", "verified", "trusted")):
+            for key in generic_keys:
+                value = _number(item.get(key))
+                if value is not None:
+                    return value
+        return None
+
+    plays = measured_rate(
+        ("observed_plays_per_hour", "observedPlaysPerHour"),
+        ("plays_velocity_per_hour", "playsVelocityPerHour"),
+        ("plays_velocity_kind", "play_velocity_kind", "playsVelocityKind"),
+    )
+    views = measured_rate(
+        ("observed_views_per_hour", "observedViewsPerHour"),
+        ("views_velocity_per_hour", "viewsVelocityPerHour"),
+        ("views_velocity_kind", "view_velocity_kind", "viewsVelocityKind"),
+    )
+    shares = measured_rate(
+        ("observed_shares_per_hour", "observedSharesPerHour"),
+        ("shares_velocity_per_hour", "share_velocity_per_hour", "sharesVelocityPerHour"),
+        ("shares_velocity_kind", "share_velocity_kind", "sharesVelocityKind"),
+    )
+    play_acceleration = _number(item.get("observed_plays_acceleration_per_hour2"))
+    view_acceleration = _number(item.get("observed_views_acceleration_per_hour2"))
+    share_acceleration = _number(item.get("observed_shares_acceleration_per_hour2"))
+
+    # An available measured counter is authoritative, even when flat/negative:
+    # never let a lower-priority counter or popularity proxy conceal it.
+    if plays is not None:
+        return (4 if plays > 0 else 0), plays, play_acceleration if play_acceleration is not None else -1e30
+    if views is not None:
+        return (3 if views > 0 else 0), views, view_acceleration if view_acceleration is not None else -1e30
+    if shares is not None:
+        return (2 if shares > 0 else 0), shares, share_acceleration if share_acceleration is not None else -1e30
+
     proxy = _number(item.get("views_per_hour_proxy"))
-    acceleration = _number(item.get("observed_views_acceleration_per_hour2"))
-    if measured is not None:
-        # A measured flat/declining counter is not replaced by a flattering
-        # views-per-age proxy. It remains below candidates with no rate evidence.
-        if measured > 0:
-            return 3, measured, acceleration if acceleration is not None else -1e30
-        return 0, measured, acceleration if acceleration is not None else -1e30
     if proxy is not None and proxy > 0:
-        return 2, proxy, -1e30
-    return 1, -1.0, -1e30
+        return 1, proxy, -1e30
+    return 0, -1.0, -1e30
 
 
 def candidate_sort_key(candidate):
