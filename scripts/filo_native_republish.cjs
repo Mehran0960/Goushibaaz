@@ -1375,6 +1375,7 @@ function isPermissionHintFallbackCandidate(entry) {
   const hasHighShareFallback = Boolean(entry.shareMetric && entry.shareMetric.available === true &&
     Number(entry.shareMetric.value) >= MIN_SHARE_FALLBACK_COUNT &&
     !(['plays', 'views'].includes(acceleration.metric) &&
+      measuredVelocity !== null && measuredVelocity !== undefined && measuredVelocity !== '' &&
       measuredSampleCount >= MIN_ACCELERATION_SAMPLES && Number.isFinite(Number(measuredVelocity))));
   if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity || hasMeasuredViewVelocity ||
       hasMeasuredShareVelocity || hasHighShareFallback) return false;
@@ -1396,6 +1397,7 @@ function buildCandidateDetailCheckQueue(ranked = [], accelerationQualified = [])
       if (!entry || !entry.item || !entry.shareMetric || entry.shareMetric.available !== true) return false;
       const evidence = entry.accelerationEvidence || {};
       const higherTierVelocityMeasured = ['plays', 'views'].includes(evidence.metric) &&
+        evidence.velocityPerMinute !== null && evidence.velocityPerMinute !== undefined && evidence.velocityPerMinute !== '' &&
         Math.trunc(num(evidence.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES &&
         Number.isFinite(Number(evidence.velocityPerMinute));
       return !higherTierVelocityMeasured &&
@@ -1452,6 +1454,7 @@ function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
     const velocityQualified = Boolean(entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed);
     const acceleration = entry.accelerationEvidence || {};
     const higherTierVelocityMeasured = ['plays', 'views'].includes(acceleration.metric) &&
+      acceleration.velocityPerMinute !== null && acceleration.velocityPerMinute !== undefined && acceleration.velocityPerMinute !== '' &&
       Math.trunc(num(acceleration.sampleCount, 0)) >= MIN_ACCELERATION_SAMPLES &&
       Number.isFinite(Number(acceleration.velocityPerMinute));
     const shareFallbackEligible = Boolean(entry.shareMetric && entry.shareMetric.available === true &&
