@@ -178,19 +178,46 @@ function candidateGrowthEvidence(item, now = Date.now()) {
   const candidate = item || {};
   const playEvidence = metricHistoryEvidence(candidate.playMetricHistory);
   const viewEvidence = metricHistoryEvidence(candidate.viewMetricHistory);
-  if (playEvidence && playEvidence.velocityPerHour > 0) return { tier: 4, metric: 'plays', ...playEvidence };
-  if (viewEvidence && viewEvidence.velocityPerHour > 0) return { tier: 3, metric: 'views', ...viewEvidence };
-  if (playEvidence || viewEvidence) {
-    const evidence = playEvidence || viewEvidence;
-    return { tier: 0, metric: playEvidence ? 'plays' : 'views', ...evidence };
+  const shareEvidence = metricHistoryEvidence(candidate.shareMetricHistory);
+  const likeEvidence = metricHistoryEvidence(candidate.favoriteMetricHistory);
+
+  // A measured higher-priority counter is authoritative even when flat or
+  // negative. Do not let a lower-priority metric or popularity proxy hide it.
+  if (playEvidence) {
+    return { tier: playEvidence.velocityPerHour > 0 ? 6 : -1, metric: 'plays', ...playEvidence };
+  }
+  if (viewEvidence) {
+    return { tier: viewEvidence.velocityPerHour > 0 ? 5 : -1, metric: 'views', ...viewEvidence };
+  }
+  if (shareEvidence) {
+    return { tier: shareEvidence.velocityPerHour > 0 ? 4 : -1, metric: 'shares', ...shareEvidence };
+  }
+  if (likeEvidence) {
+    return { tier: likeEvidence.velocityPerHour > 0 ? 3 : -1, metric: 'likes', ...likeEvidence };
+  }
+
+  const views = counterValue(candidate, ['visit_count', 'view_count', 'views', 'visits']);
+  const shares = counterValue(candidate, ['share_count', 'shares', 'forward_count', 'forwards']);
+  const likes = counterValue(candidate, ['favorite_count', 'favorites', 'like_count', 'likes']);
+  const engagementRatePercent = views > 0
+    ? ((3 * (shares || 0) + (likes || 0)) / views) * 100
+    : null;
+  if (engagementRatePercent !== null && engagementRatePercent >= 1) {
+    return {
+      tier: 2,
+      metric: 'social_engagement',
+      velocityPerHour: engagementRatePercent,
+      accelerationPerHour2: null,
+      sampleCount: 0,
+      latestAt: null
+    };
   }
 
   const age = candidateAgeHours(candidate, now);
-  const views = counterValue(candidate, ['visit_count', 'view_count', 'views', 'visits']);
   if (age !== null && age > 0 && age <= MAX_CACHED_CANDIDATE_AGE_HOURS && views !== null && views > 0) {
-    return { tier: 2, metric: 'views_per_age_proxy', velocityPerHour: views / age, accelerationPerHour2: null, sampleCount: 0, latestAt: null };
+    return { tier: 1, metric: 'views_per_age_proxy', velocityPerHour: views / age, accelerationPerHour2: null, sampleCount: 0, latestAt: null };
   }
-  return { tier: 1, metric: 'unmeasured', velocityPerHour: -1, accelerationPerHour2: null, sampleCount: 0, latestAt: null };
+  return { tier: 0, metric: 'unmeasured', velocityPerHour: -1, accelerationPerHour2: null, sampleCount: 0, latestAt: null };
 }
 
 function compareGrowthFirst(a, b, now = Date.now()) {
@@ -248,11 +275,19 @@ function mergeCandidate(itemsByCode, incoming) {
   const playMetricHistory = appendMetricObservation(
     previous, compact, 'playMetricHistory', ['play_count', 'plays', 'playCount'], observedAt
   );
+  const shareMetricHistory = appendMetricObservation(
+    previous, compact, 'shareMetricHistory', ['share_count', 'shares', 'forward_count', 'forwards'], observedAt
+  );
+  const favoriteMetricHistory = appendMetricObservation(
+    previous, compact, 'favoriteMetricHistory', ['favorite_count', 'favorites', 'like_count', 'likes'], observedAt
+  );
   itemsByCode[code] = {
     ...previous,
     ...compact,
     viewMetricHistory,
     playMetricHistory,
+    shareMetricHistory,
+    favoriteMetricHistory,
     globalTrendSearchMatches: matches.slice(-12),
     lastMetricsFetchedAt: compact.lastMetricsFetchedAt || isoNow(),
     lastTrendMatchedAt: isoNow()

@@ -248,7 +248,7 @@ const fastMeasured = {
   views_velocity_kind: 'observed',
   content_locality_score: 0
 };
-assert.equal(candidateGrowthEvidence(fastMeasured).tier, 3);
+assert.equal(candidateGrowthEvidence(fastMeasured).tier, 4);
 assert.equal(rankCandidates([localButSlower, fastMeasured])[0].fileTitle, fastMeasured.fileTitle,
   'measured view velocity must outrank stronger Persian/topic fit; editorial quality remains a hard eligibility floor');
 
@@ -266,9 +266,9 @@ const highProxy = {
   observed_views_per_hour: undefined,
   views_per_hour_proxy: 50000
 };
-assert.equal(candidateGrowthEvidence(fastButFlat).tier, -1,
+assert.equal(candidateGrowthEvidence(fastButFlat).tier, -3,
   'a measured flat counter must not be rescued by a cumulative popularity proxy');
-assert.equal(candidateGrowthEvidence(highProxy).tier, 1,
+assert.equal(candidateGrowthEvidence(highProxy).tier, 0,
   'proxy ranking is used only when direct candidate velocity is unavailable');
 
 const measuredVsProxy = rankCandidates([highProxy, fastMeasured]);
@@ -321,6 +321,29 @@ const proxyGrowthCandidate = {
   observed_shares_per_hour: undefined,
   views_per_hour_proxy: 100000
 };
+const likeGrowthCandidate = {
+  ...strong,
+  fileTitle: 'Unexpected puppy moment with a surprising payoff',
+  observed_plays_per_hour: undefined,
+  observed_views_per_hour: undefined,
+  observed_shares_per_hour: undefined,
+  observed_likes_per_hour: 12,
+  views_per_hour_proxy: 100000
+};
+const socialEngagementCandidate = {
+  ...strong,
+  fileTitle: 'Unexpected funny reaction with strong audience response',
+  observed_plays_per_hour: undefined,
+  observed_views_per_hour: undefined,
+  observed_shares_per_hour: undefined,
+  observed_likes_per_hour: undefined,
+  views: 10000,
+  shares: 100,
+  likes: 200,
+  views_per_hour_proxy: 100000
+};
+assert.equal(candidateGrowthEvidence(likeGrowthCandidate).tier, 2);
+assert.equal(candidateGrowthEvidence(socialEngagementCandidate).tier, 1);
 const flatViewWithShares = {
   ...strong,
   fileTitle: 'Unexpected football trick shot caught on camera',
@@ -329,21 +352,23 @@ const flatViewWithShares = {
   observed_shares_per_hour: 500,
   views_per_hour_proxy: 1000000
 };
-assert.equal(candidateGrowthEvidence(playGrowthCandidate).tier, 4);
-assert.equal(candidateGrowthEvidence(viewGrowthCandidate).tier, 3);
-assert.equal(candidateGrowthEvidence(shareGrowthCandidate).tier, 2);
-assert.equal(candidateGrowthEvidence(proxyGrowthCandidate).tier, 1);
-assert.equal(candidateGrowthEvidence(flatViewWithShares).tier, -1,
+assert.equal(candidateGrowthEvidence(playGrowthCandidate).tier, 5);
+assert.equal(candidateGrowthEvidence(viewGrowthCandidate).tier, 4);
+assert.equal(candidateGrowthEvidence(shareGrowthCandidate).tier, 3);
+assert.equal(candidateGrowthEvidence(proxyGrowthCandidate).tier, 0);
+assert.equal(candidateGrowthEvidence(flatViewWithShares).tier, -3,
   'a measured flat view counter must not be bypassed by shares or cumulative popularity');
 assert.deepEqual(
   rankCandidates([
-    proxyGrowthCandidate, shareGrowthCandidate,
-    viewGrowthCandidate, playGrowthCandidate, flatViewWithShares
+    proxyGrowthCandidate, socialEngagementCandidate, likeGrowthCandidate,
+    shareGrowthCandidate, viewGrowthCandidate, playGrowthCandidate, flatViewWithShares
   ]).map(item => item.fileTitle),
   [
     playGrowthCandidate.fileTitle,
     viewGrowthCandidate.fileTitle,
     shareGrowthCandidate.fileTitle,
+    likeGrowthCandidate.fileTitle,
+    socialEngagementCandidate.fileTitle,
     proxyGrowthCandidate.fileTitle,
     flatViewWithShares.fileTitle
   ],

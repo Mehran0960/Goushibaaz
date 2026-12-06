@@ -334,7 +334,7 @@ const shortsPopularityReserve = buildCandidateReserve({
 assert.equal(shortsPopularityReserve.candidates.length, 1,
   'only recent high-popularity Shorts enter the lower-priority watchlist without verified velocity');
 assert.equal(shortsPopularityReserve.candidates[0].candidateTier, 'popular_shorts_watchlist');
-assert.equal(shortsPopularityReserve.candidates[0].rankTier, 4);
+assert.equal(shortsPopularityReserve.candidates[0].rankTier, 7);
 assert.equal(shortsPopularityReserve.candidates[0].viewsPerHour, null,
   'an estimated view-rate proxy must not be relabelled as measured growth');
 assert.equal(shortsPopularityReserve.candidates[0].viewsPerHourProxy, 10166.7);
@@ -378,6 +378,133 @@ assert.equal(duplicateTitleReserve.candidates.length, 1,
   'identical Persian source headlines from different source IDs and URLs must collapse into one reserve item');
 assert.equal(duplicateTitleReserve.summary.duplicateTitlesCollapsed, 1);
 assert.deepEqual(duplicateTitleReserve.candidates[0].sources.sort(), ['aparat', 'telegram']);
+
+const engagementFallbackReserve = buildCandidateReserve({
+  trendIntelligence: {
+    updated_at: '2026-12-06T16:25:00.000Z',
+    items: [
+      {
+        platform: 'telegram',
+        title: 'ویدئوی فارسی با تاریخچه پخش و بازدید مستقل',
+        url: 'https://t.me/example/play-history',
+        published_at: '2026-12-06T12:00:00.000Z',
+        discovered_at: '2026-12-06T16:20:00.000Z',
+        views: 10000,
+        plays: 90,
+        playMetricHistory: [
+          { at: '2026-12-06T15:00:00.000Z', value: 10 },
+          { at: '2026-12-06T15:15:00.000Z', value: 25 },
+          { at: '2026-12-06T15:30:00.000Z', value: 70 }
+        ],
+        viewMetricHistory: [
+          { at: '2026-12-06T15:00:00.000Z', value: 1000 },
+          { at: '2026-12-06T15:15:00.000Z', value: 2000 },
+          { at: '2026-12-06T15:30:00.000Z', value: 5000 }
+        ]
+      },
+      {
+        platform: 'telegram',
+        title: 'ویدئوی فارسی با تاریخچه اشتراک',
+        url: 'https://t.me/example/share-history',
+        published_at: '2026-12-06T12:00:00.000Z',
+        discovered_at: '2026-12-06T16:20:00.000Z',
+        views: 5000,
+        shares: 30,
+        shareMetricHistory: [
+          { at: '2026-12-06T15:00:00.000Z', value: 1 },
+          { at: '2026-12-06T15:15:00.000Z', value: 3 },
+          { at: '2026-12-06T15:30:00.000Z', value: 10 }
+        ]
+      },
+      {
+        platform: 'telegram',
+        title: 'ویدئوی فارسی با تاریخچه پسندیدن',
+        url: 'https://t.me/example/like-history',
+        published_at: '2026-12-06T12:00:00.000Z',
+        discovered_at: '2026-12-06T16:20:00.000Z',
+        views: 5000,
+        likes: 300,
+        favoriteMetricHistory: [
+          { at: '2026-12-06T15:00:00.000Z', value: 10 },
+          { at: '2026-12-06T15:15:00.000Z', value: 50 },
+          { at: '2026-12-06T15:30:00.000Z', value: 130 }
+        ]
+      },
+      {
+        platform: 'telegram',
+        title: 'ویدئوی فارسی با شتاب اشتراک‌گذاری بالا',
+        url: 'https://t.me/example/share-velocity',
+        published_at: '2026-12-06T12:00:00.000Z',
+        discovered_at: '2026-12-06T16:20:00.000Z',
+        views: 5000,
+        shares: 80,
+        observed_shares_per_hour: 12
+      },
+      {
+        platform: 'telegram',
+        title: 'ویدئوی فارسی با شتاب پسندیدن بالا',
+        url: 'https://t.me/example/like-velocity',
+        published_at: '2026-12-06T12:00:00.000Z',
+        discovered_at: '2026-12-06T16:20:00.000Z',
+        views: 5000,
+        favorite_count: 180,
+        observed_likes_per_hour: 18
+      },
+      {
+        platform: 'telegram',
+        title: 'ویدئوی فارسی با تعامل اجتماعی بالا',
+        url: 'https://t.me/example/social-engagement',
+        published_at: '2026-12-06T12:00:00.000Z',
+        discovered_at: '2026-12-06T16:20:00.000Z',
+        views: 10000,
+        shares: 100,
+        likes: 200
+      },
+      {
+        platform: 'telegram',
+        title: 'ویدئوی فارسی با ترند و بازدید بالا',
+        url: 'https://t.me/example/trend-popular',
+        published_at: '2026-12-06T12:00:00.000Z',
+        discovered_at: '2026-12-06T16:20:00.000Z',
+        views: 12000,
+        trend_score: 60
+      },
+      {
+        platform: 'telegram',
+        title: 'شمارنده پخش ثابت و آمار بازدید بالاتر',
+        url: 'https://t.me/example/flat-play',
+        published_at: '2026-12-06T12:00:00.000Z',
+        discovered_at: '2026-12-06T16:20:00.000Z',
+        views: 12000,
+        plays_velocity_per_hour: 0,
+        plays_velocity_kind: 'observed',
+        views_velocity_per_hour: 900,
+        views_velocity_kind: 'observed',
+        shares: 800,
+        likes: 12000,
+        trend_score: 90
+      }
+    ]
+  },
+  now
+});
+const byTitle = title => engagementFallbackReserve.candidates.find(item => item.title === title);
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه پخش و بازدید مستقل').candidateTier, 'play_velocity');
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه پخش و بازدید مستقل').playsPerHour, 120);
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه اشتراک').candidateTier, 'share_velocity');
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه اشتراک').sharesPerHour, 18);
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه پسندیدن').candidateTier, 'like_velocity');
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه پسندیدن').likesPerHour, 240);
+assert.equal(byTitle('ویدئوی فارسی با شتاب اشتراک‌گذاری بالا').candidateTier, 'share_velocity');
+assert.equal(byTitle('ویدئوی فارسی با شتاب اشتراک‌گذاری بالا').sharesPerHour, 12);
+assert.equal(byTitle('ویدئوی فارسی با شتاب پسندیدن بالا').candidateTier, 'like_velocity');
+assert.equal(byTitle('ویدئوی فارسی با تعامل اجتماعی بالا').candidateTier, 'social_engagement');
+assert.equal(byTitle('ویدئوی فارسی با تعامل اجتماعی بالا').socialEngagementRatePercent, 5);
+assert.equal(byTitle('ویدئوی فارسی با ترند و بازدید بالا').candidateTier, 'trend_plus_popularity');
+assert.equal(byTitle('شمارنده پخش ثابت و آمار بازدید بالاتر'), undefined,
+  'a trusted flat play counter must not fall through to views, engagement, or trend fallback');
+assert.equal(engagementFallbackReserve.summary.publicationReady, 0,
+  'engagement and trend evidence must never authorize republication');
 
 const staleObservationReserve = buildCandidateReserve({
   trendIntelligence: {
