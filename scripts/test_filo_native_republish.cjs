@@ -58,6 +58,7 @@ const {
   extractFreshGlobalSearchCandidates,
   update24HourCandidateCatalog,
   candidateAccelerationEvidence,
+  candidateMomentumScore,
   candidateRecencyMomentumEvidence,
   isPermissionHintFallbackCandidate,
   buildCandidateDetailCheckQueue,
@@ -375,6 +376,17 @@ assert.equal(shareAcceleration.metric, 'shares',
 assert.equal(candidateRecencyMomentumEvidence({
   ageHours: 12, accelerationEvidence: shareAcceleration
 }).passed, true);
+assert.ok(candidateMomentumScore({ accelerationEvidence: shareAcceleration, momentum: shareRate }) > 0,
+  'measured share velocity and acceleration must contribute to the final candidate momentum score');
+const shareTopicDemand = summarizeTopicDemand([{
+  topicKey: 'share-topic',
+  accelerationEvidence: shareAcceleration,
+  momentum: shareRate
+}])['share-topic'];
+assert.equal(shareTopicDemand.averageVelocity, shareRate.sharesPerMinute,
+  'topic-level demand summaries must use share velocity for share-qualified candidates');
+assert.equal(shareTopicDemand.averageAcceleration, shareRate.sharesAccelerationPerMinute,
+  'topic-level demand summaries must use share acceleration for share-qualified candidates');
 
 const windowMomentumState = { candidateMomentum: {} };
 const windowRank = rankCandidatesByMomentum([
@@ -415,6 +427,7 @@ assert.equal(recencyMidAge.passed,true,
   'known-age content with three independent samples and velocity above 0.05 per minute qualifies without requiring positive acceleration');
 const viewAccelerationFallback = candidateAccelerationEvidence({
   playMetric:{available:true,value:500}, playCounterZeroStalled:false,
+  viewMetric:{available:true,value:1200},
   momentum:{playsSampleCount:2,playsPerMinute:1,playsAccelerationAvailable:false,playsAccelerationPerMinute:0,
     viewsSampleCount:3,viewsPerMinute:2,viewsAccelerationAvailable:true,viewsAccelerationPerMinute:0.2}
 });
@@ -1187,6 +1200,10 @@ assert.equal(editorialTitleQualityReason('لطفا تا انتهای ویدئو 
   'unfinished calls to watch must be rejected as promotional titles');
 assert.equal(hasIncompleteEditorialTitle('هر وقت من پست میذارم شما'), true,
   'a dangling pronoun at the end of a title must be detected');
+assert.equal(hasIncompleteEditorialTitle('پرونده قتل مردی در تهران که همسرش ابتدا مسئولیت آن را برعهده'), true,
+  'an unfinished compound preposition at the end of an editorial title must be rejected');
+assert.equal(fitFiloTitleLength('پرونده قتل مردی در تهران که همسرش ابتدا مسئولیت آن را برعهده'), '',
+  'a title ending in an unfinished clause must not pass the final Filo title fitter');
 assert.equal(hasIncompleteEditorialTitle('انیمیشن جزیره فراموش‌شده با دوبله فارسی'), false);
 assert.equal(fitFiloTitleLength('یک عنوان خبری بلند که بدون نقطه یا مرز طبیعی از حد هشتاد نویسه عبور می‌کند و نباید در میانه جمله بریده شود'), '',
   'a title that exceeds the UI limit without a natural clause boundary must be rejected, not truncated');
@@ -1303,6 +1320,11 @@ assert.equal(topicDuplicateMatch(
   Date.parse('2026-12-06T15:18:34.770Z')
 ).reason, 'exact_title_already_used',
 'exact source titles must be compared even when a different rewritten repost title is stored');
+assert.equal(feedCandidateEligible({
+  video_code: 'DifferentIDForSameStory01',
+  title: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم'
+}, sourceTitleDuplicateState), false,
+'a different Filo source ID must not bypass the exact-title duplicate prefilter');
 const sameCrimeStoryState = {
   posts: [{ sourceCode: 'CrimeA01', status: 'public_verified',
     sourceTitle: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم',
