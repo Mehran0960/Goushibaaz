@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from social_discovery import attach_view_trajectory, rotating_batch, rotating_query_index, youtube_search_due, platform, is_video_post
+from social_discovery import attach_view_trajectory, rotating_batch, rotating_query_index, select_language_weighted_queries, youtube_search_due, platform, is_video_post, QUERIES
 from follower_growth import expected_platform_for_query
 
 
@@ -186,27 +186,20 @@ class RotatingDiscoveryBatchTests(unittest.TestCase):
         }
         self.assertEqual(indexes, set(range(22)))
 
-    def test_two_hourly_free_scan_rotates_through_every_web_query_batch(self):
+    def test_two_hourly_free_scan_rotates_through_full_multi_platform_pool(self):
         now = datetime(2026, 10, 30, 12, 0, tzinfo=timezone.utc)
-        query_count = 24
-        batch_width = 3
-        scan_interval_seconds = 2 * 60 * 60
-        starts = [
-            rotating_query_index(
+        selected_batches = [
+            select_language_weighted_queries(
+                QUERIES,
                 now + timedelta(hours=2 * slot),
-                query_count=query_count,
-                step=batch_width,
-                window_seconds=scan_interval_seconds,
+                count=3,
+                window_seconds=2 * 60 * 60,
             )
-            for slot in range(query_count // batch_width)
+            for slot in range(len(QUERIES))
         ]
-        self.assertEqual(len(set(starts)), query_count // batch_width)
-        covered = {
-            (start + offset) % query_count
-            for start in starts
-            for offset in range(batch_width)
-        }
-        self.assertEqual(covered, set(range(query_count)))
+        covered = {query for batch in selected_batches for query in batch}
+        self.assertEqual(covered, set(QUERIES))
+        self.assertNotEqual(selected_batches[0], selected_batches[1])
 
 class AdditionalPlatformDiscoveryTests(unittest.TestCase):
     def test_new_short_video_domains_are_recognized(self):
