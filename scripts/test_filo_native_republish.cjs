@@ -1801,8 +1801,8 @@ assert.equal(flatPlayVelocityEvidence.passed,true,
   'three independent samples with positive play velocity pass the base freshness subgate without acceleration');
 assert.equal(candidateRecencyMomentumEvidence({
   ageHours:48, accelerationEvidence:flatPlayVelocityEvidence
-}).passed,false,
-  'the age-adaptive gate still requires positive acceleration once content is older than 24 hours');
+}).passed,true,
+  'positive measured play velocity remains sufficient after 24 hours; acceleration is only a ranking bonus');
 
 const lowPlayVelocity = candidateAccelerationEvidence({
   playMetric:{available:true,value:10},
