@@ -137,6 +137,24 @@ assert.equal(reserve.candidates[0].candidateTier, 'play_velocity_and_acceleratio
 assert.equal(reserve.candidates.some(item => item.platform === 'telegram' && item.candidateTier === 'view_velocity_and_acceleration'), true);
 assert.equal(reserve.policy.rightsRule, 'discovery_is_not_republication_permission');
 
+const unknownAgeVelocityReserve = buildCandidateReserve({
+  trendIntelligence: {
+    updated_at: '2026-12-06T16:25:00.000Z',
+    items: [{
+      platform: 'telegram', title: 'ویدئوی فارسی با سرعت رشد معتبر',
+      url: 'https://t.me/example/unknown-age',
+      discovered_at: '2026-12-06T16:20:00.000Z',
+      views: 1750, views_velocity_per_hour: 1624.1,
+      views_velocity_kind: 'observed', rights_status: 'not_assessed'
+    }]
+  }, now
+});
+assert.equal(unknownAgeVelocityReserve.candidates.length, 1,
+  'fresh observed velocity with missing publication date must remain in the reserve watchlist');
+assert.equal(unknownAgeVelocityReserve.candidates[0].candidateTier, 'measured_velocity_age_unverified');
+assert.equal(unknownAgeVelocityReserve.candidates[0].publicationReady, false);
+assert.ok(unknownAgeVelocityReserve.candidates[0].publicationBlockers.includes('publication_age_not_verified_within_seven_days'));
+
 const duplicatedUrlReserve = buildCandidateReserve({
   trendIntelligence: {
     updated_at: '2026-12-06T16:25:00.000Z',
