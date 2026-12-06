@@ -15,6 +15,12 @@ const SCHEDULE_STATE_PATH = path.join('state', 'filo-external-ingest-schedule.js
 const GLOBAL_DISCOVERY_SCHEDULE_STATE_PATH = path.join('state', 'filo-global-discovery-schedule.json');
 const EXTERNAL_SCAN_INTERVAL_MS = 15 * 60 * 1000;
 const GLOBAL_DISCOVERY_INTERVAL_MS = 15 * 60 * 1000;
+const ORIGINAL_FALLBACK_NATIVE_STATUSES = new Set([
+  'no_candidate_passed_measured_velocity_gate',
+  'no_recent_feed_candidates',
+  'no_feed_candidates_after_safety_filters',
+  'no_candidate_published_this_cycle'
+]);
 const NATIVE_REPORT_STATUSES = new Set([
   'public_verified',
   'filo_publication_pacing_deferred',
@@ -89,29 +95,8 @@ function evaluateExternalIngestDue({
       reason: 'filo_account_republish_quota_cooldown',
       retryAfterAt: new Date(quotaRetryAt).toISOString(),
       nextAllowedAt: new Date(quotaRetryAt).toISOString(),
-      ...discovery
-    };
-  }
-
-  const priorCandidates = [
-    scheduleState.lastAttemptAt,
-    externalState.lastOutcome && externalState.lastOutcome.checkedAt
-  ].map(value => Date.parse(value || '')).filter(Number.isFinite);
-  const priorAt = priorCandidates.length ? Math.max(...priorCandidates) : Number.NaN;
-  if (Number.isFinite(priorAt) && priorAt > nowMs) {
-    return {
-      due: false,
-      reason: 'external_scan_timestamp_in_future',
-      lastAttemptAt: new Date(priorAt).toISOString(),
-      ...discovery
-    };
-  }
-  if (Number.isFinite(priorAt) && nowMs - priorAt < intervalMs) {
-    return {
-      due: false,
-      reason: 'external_scan_interval_not_elapsed',
-      lastAttemptAt: new Date(priorAt).toISOString(),
-      nextDueAt: new Date(priorAt + intervalMs).toISOString(),
+      originalFallbackDue: false,
+      originalFallbackReason: null,
       ...discovery
     };
   }
@@ -123,6 +108,35 @@ function evaluateExternalIngestDue({
     minGapMs,
     maxDaily: DEFAULT_MAX_DAILY_PUBLICATIONS
   });
+  const originalFallbackEligible = ORIGINAL_FALLBACK_NATIVE_STATUSES.has(nativeStatus) && cadence.allowed;
+
+  const priorCandidates = [
+    scheduleState.lastAttemptAt,
+    externalState.lastOutcome && externalState.lastOutcome.checkedAt
+  ].map(value => Date.parse(value || '')).filter(Number.isFinite);
+  const priorAt = priorCandidates.length ? Math.max(...priorCandidates) : Number.NaN;
+  if (Number.isFinite(priorAt) && priorAt > nowMs) {
+    return {
+      due: false,
+      reason: 'external_scan_timestamp_in_future',
+      lastAttemptAt: new Date(priorAt).toISOString(),
+      originalFallbackDue: originalFallbackEligible,
+      originalFallbackReason: originalFallbackEligible ? 'native_no_candidate_and_shared_cadence_allows_original_backup' : null,
+      ...discovery
+    };
+  }
+  if (Number.isFinite(priorAt) && nowMs - priorAt < intervalMs) {
+    return {
+      due: false,
+      reason: 'external_scan_interval_not_elapsed',
+      lastAttemptAt: new Date(priorAt).toISOString(),
+      nextDueAt: new Date(priorAt + intervalMs).toISOString(),
+      originalFallbackDue: originalFallbackEligible,
+      originalFallbackReason: originalFallbackEligible ? 'native_no_candidate_and_shared_cadence_allows_original_backup' : null,
+      ...discovery
+    };
+  }
+
   if (!cadence.allowed) {
     return {
       due: false,
@@ -130,6 +144,8 @@ function evaluateExternalIngestDue({
       lastOperationAt: cadence.lastOperationAt,
       nextAllowedAt: cadence.nextAllowedAt,
       cadence,
+      originalFallbackDue: false,
+      originalFallbackReason: null,
       ...discovery
     };
   }
@@ -140,6 +156,8 @@ function evaluateExternalIngestDue({
     lastAttemptAt: Number.isFinite(priorAt) ? new Date(priorAt).toISOString() : null,
     nextDueAt: new Date(nowMs + intervalMs).toISOString(),
     cadence,
+    originalFallbackDue: false,
+    originalFallbackReason: null,
     ...discovery
   };
 }
@@ -185,6 +203,8 @@ function main() {
     fs.appendFileSync(process.env.GITHUB_OUTPUT, 'reason=' + String(decision.reason || 'unknown') + '\n');
     fs.appendFileSync(process.env.GITHUB_OUTPUT, 'discovery_due=' + String(decision.discoveryDue) + '\n');
     fs.appendFileSync(process.env.GITHUB_OUTPUT, 'discovery_reason=' + String(decision.discoveryReason || 'unknown') + '\n');
+    fs.appendFileSync(process.env.GITHUB_OUTPUT, 'original_fallback_due=' + String(decision.originalFallbackDue) + '\n');
+    fs.appendFileSync(process.env.GITHUB_OUTPUT, 'original_fallback_reason=' + String(decision.originalFallbackReason || 'none') + '\n');
   }
   console.log('FILO_EXTERNAL_INGEST_DUE ' + JSON.stringify({
     ...decision,

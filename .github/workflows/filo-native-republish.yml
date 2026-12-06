@@ -4,6 +4,10 @@ on:
   pull_request:
     paths:
       - "scripts/filo_native_republish.cjs"
+      - "scripts/original_puzzle_queue.cjs"
+      - "scripts/test_original_puzzle_queue.cjs"
+      - "scripts/original_puzzle_video.cjs"
+      - "content/original-puzzle-bank.json"
       - "scripts/test_filo_native_republish.cjs"
       - "scripts/recent_publication.cjs"
       - "scripts/test_recent_publication.cjs"
@@ -62,7 +66,7 @@ jobs:
         run: |
           set -euo pipefail
           git diff --name-only "$BASE_SHA...$HEAD_SHA" > "$RUNNER_TEMP/filo-changed-files.txt"
-          if grep -Eq '^(scripts/filo_native_republish\.cjs|scripts/test_filo_native_republish\.cjs|scripts/filo_publish_cc0\.cjs|scripts/archive_search\.cjs|scripts/test_archive_search\.cjs|scripts/editorial_content\.cjs|scripts/test_editorial_content\.cjs|scripts/filo_publication_cadence\.cjs|scripts/filo_thumbnail_overlay\.cjs|scripts/test_filo_thumbnail_overlay\.cjs|scripts/filo_external_ingest_due\.cjs|scripts/filo_url_import\.cjs|scripts/test_filo_url_import\.cjs|scripts/test_filo_publication_cadence\.cjs|scripts/test_filo_external_ingest_due\.cjs|\.github/workflows/filo-native-republish\.yml|\.github/workflows/validate-filo-native-republish\.yml|\.github/workflows/publish-approved-video-to-filo\.yml)$' "$RUNNER_TEMP/filo-changed-files.txt"; then
+          if grep -Eq '^(scripts/filo_native_republish\.cjs|scripts/test_filo_native_republish\.cjs|scripts/original_puzzle_queue\.cjs|scripts/test_original_puzzle_queue\.cjs|scripts/original_puzzle_video\.cjs|content/original-puzzle-bank\.json|scripts/filo_publish_cc0\.cjs|scripts/archive_search\.cjs|scripts/test_archive_search\.cjs|scripts/editorial_content\.cjs|scripts/test_editorial_content\.cjs|scripts/filo_publication_cadence\.cjs|scripts/filo_thumbnail_overlay\.cjs|scripts/test_filo_thumbnail_overlay\.cjs|scripts/filo_external_ingest_due\.cjs|scripts/filo_url_import\.cjs|scripts/test_filo_url_import\.cjs|scripts/test_filo_publication_cadence\.cjs|scripts/test_filo_external_ingest_due\.cjs|\.github/workflows/filo-native-republish\.yml|\.github/workflows/validate-filo-native-republish\.yml|\.github/workflows/publish-approved-video-to-filo\.yml)$' "$RUNNER_TEMP/filo-changed-files.txt"; then
             if ! grep -Fxq 'docs/CHANGELOG.md' "$RUNNER_TEMP/filo-changed-files.txt"; then
               echo "::error::Native Filo code/workflow changes require an entry in docs/CHANGELOG.md."
               exit 1
@@ -76,6 +80,8 @@ jobs:
       - name: Check syntax and run regression tests
         run: |
           node --check scripts/filo_native_republish.cjs
+          node --check scripts/original_puzzle_queue.cjs
+          node scripts/test_original_puzzle_queue.cjs
           node scripts/test_filo_native_republish.cjs
           node --check scripts/archive_search.cjs
           node scripts/test_archive_search.cjs
@@ -250,11 +256,20 @@ jobs:
         if: always() && steps.external_due.outputs.discovery_due == 'true' && steps.external_due.outputs.due != 'true'
         run: bash scripts/persist_state_file.sh state/filo-published.json "Record read-only Filo external source discovery [skip ci]"
 
-      - name: Install FFmpeg and fonts for external video preparation
-        if: steps.external_due.outputs.due == 'true'
+      - name: Install media tools for external or original backup publication
+        if: steps.external_due.outputs.due == 'true' || steps.external_due.outputs.original_fallback_due == 'true'
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-noto-core
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core espeak-ng
+
+
+      - name: Publish original Goushibaaz backup when native Filo has no eligible candidate
+        if: steps.external_due.outputs.original_fallback_due == 'true'
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          ORIGINAL_CONTENT_ONLY: "true"
+        run: node scripts/filo_publish_cc0.cjs
 
       - name: Independently search Persian trend-led open-license sources and publish one eligible video
         if: steps.external_due.outputs.due == 'true'
@@ -270,7 +285,7 @@ jobs:
         run: bash scripts/persist_state_file.sh state/filo-external-ingest-schedule.json "Record Filo external ingestion scan cadence [skip ci]"
 
       - name: Persist licensed external publication ledger
-        if: always() && steps.external_due.outputs.due == 'true'
+        if: always() && (steps.external_due.outputs.due == 'true' || steps.external_due.outputs.original_fallback_due == 'true')
         run: bash scripts/persist_state_file.sh state/filo-published.json "Record Filo licensed external publication state [skip ci]"
 
       - name: Persist idempotency ledger after a submission

@@ -48,6 +48,8 @@ assert.equal(tooSoon.reason, 'external_scan_interval_not_elapsed',
 assert.equal(tooSoon.discoveryDue, false);
 assert.equal(tooSoon.discoveryReason, 'global_discovery_interval_not_elapsed',
   'global catalog discovery should have its own 15-minute cadence');
+assert.equal(tooSoon.originalFallbackDue, true,
+  'the in-house backup can fill a legal slot before the next 15-minute licensed scan');
 
 const crossPathNoLocalGap = evaluateExternalIngestDue({
   nativeReport,
@@ -142,6 +144,43 @@ assert.equal(activeAccountCooldown.due, false);
 assert.equal(activeAccountCooldown.reason, 'filo_account_republish_quota_cooldown');
 assert.equal(activeAccountCooldown.discoveryDue, true,
   'quota cooldown should pause submissions but preserve read-only discovery');
+
+const originalFallbackNotDueAfterNativePost = evaluateExternalIngestDue({
+  nativeReport: { status: 'public_verified' },
+  nativeState: { posts: [] },
+  externalState: { posts: [] },
+  scheduleState: { lastAttemptAt: new Date(now - 5 * 60 * 1000).toISOString() },
+  now
+});
+assert.equal(originalFallbackNotDueAfterNativePost.originalFallbackDue, false,
+  'do not dispatch a second publisher when native Filo already reported a verified post');
+
+const originalFallbackBlockedBySharedGap = evaluateExternalIngestDue({
+  nativeReport: { status: 'no_candidate_published_this_cycle' },
+  nativeState: {
+    posts: [{ status: 'public_verified', submittedAt: new Date(now - 5 * 60 * 1000).toISOString() }]
+  },
+  externalState: { posts: [] },
+  scheduleState: { lastAttemptAt: new Date(now - 5 * 60 * 1000).toISOString() },
+  now
+});
+assert.equal(originalFallbackBlockedBySharedGap.originalFallbackDue, false,
+  'the original lane must obey the same 40-minute shared publication gap');
+
+const originalFallbackBlockedByRollingCap = evaluateExternalIngestDue({
+  nativeReport: { status: 'no_candidate_published_this_cycle' },
+  nativeState: {
+    posts: Array.from({ length: 36 }, (_, index) => ({
+      status: 'public_verified',
+      submittedAt: new Date(now - (index + 1) * 60 * 1000).toISOString()
+    }))
+  },
+  externalState: { posts: [] },
+  scheduleState: { lastAttemptAt: new Date(now - 5 * 60 * 1000).toISOString() },
+  now
+});
+assert.equal(originalFallbackBlockedByRollingCap.originalFallbackDue, false,
+  'the original lane must obey the same rolling 36/24h cap');
 
 const futureDiscoveryTimestamp = evaluateExternalIngestDue({
   nativeReport,

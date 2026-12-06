@@ -17,6 +17,8 @@ const {
 } = require('./filo_publication_cadence.cjs');
 const { inspectFiloUrlImportCandidate, isVerticalMediaForUrlImport } = require('./filo_url_import.cjs');
 const { DEFAULT_LOOKBACK_HOURS, isPublishedWithinLookback, parsePublicationTimestamp } = require('./recent_publication.cjs');
+const { selectNextOriginalPuzzleCandidate } = require('./original_puzzle_queue.cjs');
+const { buildOriginalPuzzleVideo } = require('./original_puzzle_video.cjs');
 const ACCOUNT = 'https://ifilo.net';
 const CC0_LICENSE_URL = 'https://creativecommons.org/publicdomain/zero/1.0/';
 // Commons is included in read-only discovery. Automated Commons publication remains explicitly opt-in.
@@ -34,6 +36,7 @@ const COVER_FILE = path.join(VIDEO_DIR, 'filo-video-cover.jpg');
 const MAX_SOURCE_BYTES = 45_000_000;
 const CONTENT_POLICY = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'config', 'content-policy.json'), 'utf8'));
 const DRY_RUN = /^(1|true|yes)$/i.test(process.env.DRY_RUN || '');
+const ORIGINAL_CONTENT_ONLY = /^(1|true|yes)$/i.test(process.env.ORIGINAL_CONTENT_ONLY || '');
 const PEXELS_AUTOMATED_REPUBLISH_APPROVED =
   /^(1|true|yes)$/i.test(process.env.PEXELS_AUTOMATED_REPUBLISH_APPROVED || '');
 const FILO_PROFILE = CONTENT_POLICY.platform_profiles && CONTENT_POLICY.platform_profiles.filo || {};
@@ -798,6 +801,59 @@ async function discoverInternetArchiveCandidates(state) {
 }
 
 async function downloadVerifiedCommercialVideo(candidate) {
+  if (candidate && candidate.contentOrigin === 'original_goushibaaz') {
+    if (!candidate.puzzle || !candidate.puzzleId || !candidate.sourcePage) {
+      throw new Error('original_puzzle_candidate_missing_required_fields');
+    }
+    fs.mkdirSync(VIDEO_DIR, { recursive: true });
+    const generatedPath = path.join(VIDEO_DIR, 'original-' + candidate.puzzleId + '.webm');
+    const generated = buildOriginalPuzzleVideo(candidate.puzzle, {
+      outputPath: generatedPath,
+      workDir: path.join(VIDEO_DIR, 'original-audio-' + candidate.puzzleId),
+      espeakBin: process.env.ESPEAK_NG_BIN || 'espeak-ng',
+      width: TARGET_WIDTH,
+      height: TARGET_HEIGHT
+    });
+    const bytes = fs.readFileSync(generatedPath);
+    if (bytes.length < 50000 || bytes.length > MAX_SOURCE_BYTES) {
+      throw new Error('original_puzzle_video_size_out_of_range');
+    }
+    fs.writeFileSync(INPUT_FILE, bytes);
+    const media = probeMedia(INPUT_FILE);
+    if (!media.audio || !Number.isFinite(media.durationSeconds) ||
+        media.durationSeconds < MIN_DURATION_SECONDS || media.durationSeconds > MAX_DURATION_SECONDS) {
+      throw new Error('original_puzzle_video_media_validation_failed');
+    }
+    const sourceOrientation = validateSourceOrientation(media, {
+      allowedAspectRatioRange: CONTENT_POLICY.vertical_video.allowed_source_aspect_ratio_range
+    });
+    console.log('FILO_ORIGINAL_CONTENT_READY', JSON.stringify({
+      puzzleId: candidate.puzzleId,
+      topic: candidate.topic,
+      durationSeconds: media.durationSeconds,
+      sourceBytes: bytes.length,
+      dimensions: [media.width, media.height],
+      audio: media.audio.codec
+    }));
+    return {
+      sourcePage: candidate.sourcePage,
+      sourceTitle: candidate.fileTitle,
+      directFilePath: generatedPath,
+      licenseName: candidate.licenseName,
+      licenseUrl: candidate.licenseUrl,
+      licenseType: 'original_goushibaaz',
+      author: 'Goushibaaz editorial team',
+      authorUrl: 'https://github.com/Mehran0960/Goushibaaz',
+      sourceBytes: bytes.length,
+      sourceDescription: String(candidate.description || '').slice(0, 180),
+      durationSeconds: Math.round(media.durationSeconds * 100) / 100,
+      sourceAudio: media.audio,
+      sourceWidth: media.width,
+      sourceHeight: media.height,
+      originalBuild: generated,
+      sourceOrientation
+    };
+  }
   if (!candidate || !candidate.fileUrl || !candidate.sourcePage || !candidate.fileTitle) {
     throw new Error('commercial_candidate_missing_required_fields');
   }
@@ -1329,14 +1385,17 @@ async function main() {
     return;
   }
 
+  const originalBackupCandidate = selectNextOriginalPuzzleCandidate({ state, now: Date.now() });
   const usedSources = new Set((state.posts || [])
     .filter(item => ACTIVE_SOURCE_STATUSES.has(item.status) || item.status === 'ineligible_source')
     .map(item => item.sourcePage));
-  const [commonsCandidates, archiveCandidates, pexelsCandidates] = await Promise.all([
-    discoverCommercialCandidates(state),
-    discoverInternetArchiveCandidates(state),
-    discoverPexelsCandidates({ state, used: usedSources, limit: 120 })
-  ]);
+  const [commonsCandidates, archiveCandidates, pexelsCandidates] = ORIGINAL_CONTENT_ONLY
+    ? [[], [], []]
+    : await Promise.all([
+      discoverCommercialCandidates(state),
+      discoverInternetArchiveCandidates(state),
+      discoverPexelsCandidates({ state, used: usedSources, limit: 120 })
+    ]);
   const allDiscoveredCandidates = [...commonsCandidates, ...archiveCandidates, ...pexelsCandidates];
   const withinSevenDays = allDiscoveredCandidates.filter(candidate =>
     isPublishedWithinLookback(candidate.publishedAt, Date.now(), LOOKBACK_HOURS)
@@ -1399,6 +1458,12 @@ async function main() {
     trendWeights,
     recentPosts: state.posts || []
   });
+  if (originalBackupCandidate) {
+    originalBackupCandidate.descriptionText = descriptionForCandidate(originalBackupCandidate);
+  }
+  const publicationCandidates = ORIGINAL_CONTENT_ONLY
+    ? (originalBackupCandidate ? [originalBackupCandidate] : [])
+    : [...candidates.slice(0, 8), ...(originalBackupCandidate ? [originalBackupCandidate] : [])];
   console.log('FILO_EDITORIAL_RANKING', JSON.stringify({
     trendWeights,
     topCandidates: candidates.slice(0, 8).map(item => ({
@@ -1426,6 +1491,9 @@ async function main() {
     candidates_with_unknown_publication_date: unknownPublicationDateCount,
     candidates_available_for_this_publication_cycle: publishableWithinSevenDays.length,
     unique_eligible_sources: candidates.length,
+    original_backup_available: Boolean(originalBackupCandidate),
+    original_backup_puzzle_id: originalBackupCandidate && originalBackupCandidate.puzzleId || null,
+    original_content_only_mode: ORIGINAL_CONTENT_ONLY,
     lookback_hours: LOOKBACK_HOURS
   };
   console.log('FILO_DISCOVERY_SOURCE_COVERAGE', JSON.stringify(sourceCoverage));
@@ -1473,7 +1541,7 @@ async function main() {
   let rights = null;
   let sourceDurationSeconds = null;
   const preparationErrors = [];
-  for (const proposed of candidates.slice(0, 8)) {
+  for (const proposed of publicationCandidates) {
     try {
       const proposedRights = await downloadVerifiedCommercialVideo(proposed);
       let duration = Number(proposedRights.durationSeconds);
@@ -1507,15 +1575,17 @@ async function main() {
 
   if (!candidate || !rights) {
     state.posts = state.posts.slice(-500);
-    const status = candidates.length ? 'no_prepared_licensed_candidate' : 'no_eligible_licensed_candidate';
+    const status = publicationCandidates.length ? 'no_prepared_candidate_including_original_backup' : 'no_eligible_candidate_including_original_backup';
     state.lastOutcome = { status, checkedAt: new Date().toISOString() };
     fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2), 'utf8');
     const result = {
       status,
       candidateCount: candidates.length,
       discoveryOnlyPexelsCandidateCount: pexelsCandidates.length - publishablePexelsCandidates.length,
+      originalBackupAvailable: Boolean(originalBackupCandidate),
+      originalBackupPuzzleId: originalBackupCandidate && originalBackupCandidate.puzzleId || null,
       preparationFailures: preparationErrors.slice(0, 8),
-      note: 'No externally sourced video passed publication-rights, media and duration checks; nothing was published.'
+      note: 'No licensed external or in-house original video passed preparation checks; nothing was published.'
     };
     console.log('FILO_PUBLISH_RESULT', JSON.stringify(result));
     return;
