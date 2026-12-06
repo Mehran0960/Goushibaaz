@@ -466,6 +466,22 @@ jobs:
                       previous_rate = previous_delta / previous_elapsed
               if rate is not None and previous_rate is not None and elapsed is not None:
                   acceleration = round((rate - previous_rate) / max((elapsed + previous_elapsed) / 2, 1.5), 3)
+              last_velocity_age_hours = None
+              if old.get("last_velocity_measured_at"):
+                  try:
+                      last_velocity_age_hours = (
+                          NOW - datetime.fromisoformat(str(old.get("last_velocity_measured_at")).replace("Z","+00:00"))
+                      ).total_seconds() / 3600
+                  except Exception:
+                      last_velocity_age_hours = None
+              cached_recent_rate = (
+                  old.get("last_views_per_hour")
+                  if last_velocity_age_hours is not None and 0 <= last_velocity_age_hours <= 6 else None
+              )
+              cached_recent_acceleration = (
+                  old.get("last_views_acceleration_per_hour2")
+                  if last_velocity_age_hours is not None and 0 <= last_velocity_age_hours <= 6 else None
+              )
               v = dict(item)
               format_fit, format_reason = classify_format(title, item.get("language_priority", "unknown"))
               source_language = item.get("source_language_priority", item.get("language_priority", "unknown"))
@@ -477,15 +493,9 @@ jobs:
                   "age_hours":round(age,2) if age is not None else None,
                   "views_per_hour_proxy":round(views/age,1) if views is not None and age and age > 0 else None,
                   "observed_view_delta":delta,
-                  "observed_views_per_hour":(
-                      rate if rate is not None else
-                      old.get("last_views_per_hour") if old.get("last_velocity_measured_at") and
-                      (NOW - datetime.fromisoformat(str(old.get("last_velocity_measured_at")).replace("Z","+00:00"))).total_seconds()/3600 <= 6 else None
-                  ),
+                  "observed_views_per_hour":rate if rate is not None else cached_recent_rate,
                   "observed_views_acceleration_per_hour2":(
-                      acceleration if acceleration is not None else
-                      old.get("last_views_acceleration_per_hour2") if old.get("last_velocity_measured_at") and
-                      (NOW - datetime.fromisoformat(str(old.get("last_velocity_measured_at")).replace("Z","+00:00"))).total_seconds()/3600 <= 6 else None
+                      acceleration if acceleration is not None else cached_recent_acceleration
                   ),
                   "license_status":"not verified; do not reupload",
                   "format_fit":format_fit,
