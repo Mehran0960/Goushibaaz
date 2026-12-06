@@ -442,11 +442,20 @@ assert.equal(shouldStartPublishingCycle('2026-11-05T04:18:00.000Z',
   Date.parse('2026-11-05T04:17:59.000Z')), false,
   'a future prior-cycle timestamp is rejected to guard against clock skew');
 assert.equal(feedCandidateEligible(valid, { posts: [] }), true);
+const prefilterDuplicateLedger = {
+  posts: [{
+    sourceCode: 'OriginalSource01',
+    status: 'public_verified',
+    sourceTitle: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم',
+    repostTitle: 'پرونده قتل مردی در تهران که همسرش ابتدا مسئولیت آن را برعهده',
+    submittedAt: '2026-12-06T12:55:34.438Z'
+  }]
+};
 assert.equal(feedCandidateEligible({
   ...valid,
   video_code: 'DifferentID99',
   title: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم'
-}, sourceTitleDuplicateState), false,
+}, prefilterDuplicateLedger), false,
 'a different source ID must not permit the same story to be republished under a new video code');
 assert.equal(feedCandidateEligible({ ...valid, video_code:'Military01', title:'فیلم/ لحظه رهگیری و انهدام پهپاد MQ۹ آمریکایی در شرق تنگه هرمز' }, { posts:[] }), true,
   'conflict reporting remains discoverable; actual content and Filo permissions are checked later');
