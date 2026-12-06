@@ -4,7 +4,8 @@ const assert = require('node:assert/strict');
 const {
   bank,
   validateOriginalPuzzleBank,
-  selectNextOriginalPuzzleCandidate
+  selectNextOriginalPuzzleCandidate,
+  buildFiloPublicationCandidates
 } = require('./original_puzzle_queue.cjs');
 
 const validation = validateOriginalPuzzleBank();
@@ -53,6 +54,54 @@ const exhausted = selectNextOriginalPuzzleCandidate({
   state: { posts: [first, second] }
 });
 assert.equal(exhausted, null, 'The queue must report empty rather than rotate into duplicate content');
+
+
+const external = Array.from({ length: 10 }, (_, index) => ({ id: 'external-' + index }));
+const original = { contentOrigin: 'original_goushibaaz', puzzleId: 'backup-01' };
+
+assert.deepEqual(
+  buildFiloPublicationCandidates({ rankedCandidates: external, originalBackupCandidate: original }),
+  external.slice(0, 8),
+  'the original puzzle bank must stay out of the publication queue unless explicitly enabled'
+);
+assert.deepEqual(
+  buildFiloPublicationCandidates({
+    rankedCandidates: external,
+    originalBackupCandidate: original,
+    originalFallbackEnabled: false,
+    originalContentOnly: true
+  }),
+  [],
+  'ORIGINAL_CONTENT_ONLY must not bypass the explicit original fallback switch'
+);
+assert.deepEqual(
+  buildFiloPublicationCandidates({
+    rankedCandidates: external,
+    originalBackupCandidate: original,
+    originalFallbackEnabled: true
+  }),
+  [...external.slice(0, 8), original],
+  'an explicitly enabled fallback is appended after the ranked external candidates'
+);
+assert.deepEqual(
+  buildFiloPublicationCandidates({
+    rankedCandidates: external,
+    originalBackupCandidate: original,
+    originalFallbackEnabled: true,
+    originalContentOnly: true
+  }),
+  [original],
+  'explicit original-only mode must select only the original item'
+);
+assert.deepEqual(
+  buildFiloPublicationCandidates({
+    rankedCandidates: external,
+    originalBackupCandidate: null,
+    originalFallbackEnabled: true
+  }),
+  external.slice(0, 8),
+  'a missing original backup must not affect eligible external candidates'
+);
 
 console.log('ORIGINAL_PUZZLE_QUEUE_TESTS_OK', JSON.stringify({
   total: validation.total,
