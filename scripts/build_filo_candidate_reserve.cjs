@@ -259,6 +259,9 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   const hasFreshAge = ageHours !== null && ageHours >= 0 && ageHours <= MAX_PUBLICATION_AGE_HOURS;
   let rankTier = 5;
   let candidateTier = 'watchlist';
+  if (!hasFreshAge && (playGrowthVerified || viewGrowthVerified)) {
+    candidateTier = 'measured_velocity_age_unverified';
+  }
   if (hasFreshAge && playGrowthVerified && playAcceleration !== null && playAcceleration > 0) {
     rankTier = 1;
     candidateTier = 'play_velocity_and_acceleration';
@@ -278,7 +281,7 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     candidateTier = 'trend_plus_popularity';
   }
 
-  const signalEligible = rankTier <= 4 ||
+  const signalEligible = rankTier <= 4 || playGrowthVerified || viewGrowthVerified ||
     (views !== null && views >= MIN_TREND_FALLBACK_VIEWS && trendScore >= 15);
   if (!signalEligible) return null;
 
@@ -290,6 +293,7 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     'permission_proof_url', 'permissionProofUrl', 'license_url', 'licenseUrl'
   ]) || '').trim();
   const publicationReady = Boolean(
+    hasFreshAge &&
     rawRightsStatus === 'rights_cleared_claimed' &&
     directMediaUrl &&
     permissionProof &&
@@ -325,6 +329,7 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     directMediaAvailable: Boolean(directMediaUrl),
     publicationReady,
     publicationBlockers: [
+      ...(!hasFreshAge ? ['publication_age_not_verified_within_seven_days'] : []),
       ...(rawRightsStatus !== 'rights_cleared_claimed' ? ['item_level_republication_rights_not_verified'] : []),
       ...(!directMediaUrl ? ['approved_direct_media_file_missing'] : []),
       ...(!permissionProof ? ['permission_or_license_evidence_missing'] : []),
