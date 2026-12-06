@@ -44,6 +44,7 @@ def growth_evidence(candidate):
     )
     play_acceleration = _number(item.get("observed_plays_acceleration_per_hour2"))
     view_acceleration = _number(item.get("observed_views_acceleration_per_hour2"))
+    share_acceleration = _number(item.get("observed_shares_acceleration_per_hour2"))
     likes = measured_rate(
         ("observed_likes_per_hour", "observedLikesPerHour", "observed_favorites_per_hour"),
         ("likes_velocity_per_hour", "like_velocity_per_hour", "favorites_velocity_per_hour", "likesPerHour"),
