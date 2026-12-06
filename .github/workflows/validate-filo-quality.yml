@@ -46,6 +46,10 @@ jobs:
         with:
           node-version: 22
           package-manager-cache: false
+      - name: Install Playwright module required by the Filo worker import
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright >/dev/null
       - name: Validate source syntax
         run: |
           node --check scripts/build_filo_candidate_reserve.cjs
