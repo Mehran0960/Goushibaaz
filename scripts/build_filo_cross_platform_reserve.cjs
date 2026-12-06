@@ -238,7 +238,7 @@ function candidateFrom(raw, options = {}) {
     publicationStatus,
     publicationAuthorized: false,
     rightsPreclearedByDiscoveryLedger: rightsPrecleared,
-    requiresIndependentRightsCheck: !nativeFilo && !rightsPrecleared,
+    requiresIndependentRightsCheck: !nativeFilo,
     requiresFileAccessAndDestinationCheck: !nativeFilo,
     requiresLiveDetailAndPermissionRecheck: nativeFilo,
     nativePermissionHint: nativeFilo ? raw.can_republish ?? raw.feedCanRepublishHint ?? null : null,
