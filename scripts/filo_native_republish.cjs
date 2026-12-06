@@ -1209,6 +1209,10 @@ function candidateMomentumScore(entry) {
     return 0.70 * logScaleScore(entry.momentum.viewsPerMinute, 20) +
       0.30 * logScaleScore(Math.max(0, entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute), 5);
   }
+  if (evidence.metric === 'shares') {
+    return 0.70 * logScaleScore(entry.momentum.sharesPerMinute, 5) +
+      0.30 * logScaleScore(Math.max(0, entry.momentum.sharesAccelerationPerMinute), 2);
+  }
   return 0;
 }
 
@@ -1314,6 +1318,7 @@ function candidateAccelerationEvidence(entry) {
 const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = CATEGORY_TREND_BACKFILL_HOURS;
 const MAX_PERMISSION_HINT_FALLBACK_CANDIDATES = 12;
 const MIN_TREND_FALLBACK_VIEW_COUNT = 500;
+const MIN_TREND_FALLBACK_SHARE_COUNT = 25;
 const MIN_TREND_FALLBACK_SCORE = 35;
 
 // Tier three is only for cases where independent velocity cannot be measured.
@@ -1339,11 +1344,20 @@ function isPermissionHintFallbackCandidate(entry) {
     momentum.viewsPerMinute !== undefined && momentum.viewsPerMinute !== '' &&
     Number.isFinite(Number(momentum.viewsPerMinute)) &&
     Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= 2;
-  if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity || hasMeasuredViewVelocity) return false;
+  const hasMeasuredShareVelocity = momentum.sharesPerMinute !== null &&
+    momentum.sharesPerMinute !== undefined && momentum.sharesPerMinute !== '' &&
+    Number.isFinite(Number(momentum.sharesPerMinute)) &&
+    Math.trunc(num(momentum.sharesSampleCount ?? momentum.sampleCount, 0)) >= 2;
+  if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity ||
+      hasMeasuredViewVelocity || hasMeasuredShareVelocity) return false;
 
   const views = entry.viewMetric;
-  if (!views || views.available !== true || !Number.isFinite(Number(views.value)) ||
-      Number(views.value) < MIN_TREND_FALLBACK_VIEW_COUNT) return false;
+  const shares = entry.shareMetric;
+  const hasPopularViews = views && views.available === true &&
+    Number.isFinite(Number(views.value)) && Number(views.value) >= MIN_TREND_FALLBACK_VIEW_COUNT;
+  const hasPopularShares = shares && shares.available === true &&
+    Number.isFinite(Number(shares.value)) && Number(shares.value) >= MIN_TREND_FALLBACK_SHARE_COUNT;
+  if (!hasPopularViews && !hasPopularShares) return false;
 
   const trendScore = Math.max(
     num(entry.externalTopicTrendScore, 0),
@@ -1400,6 +1414,7 @@ function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
     const sampleCount = Math.max(
       Math.trunc(num(entry.momentum && entry.momentum.playsSampleCount, 0)),
       Math.trunc(num(entry.momentum && entry.momentum.viewsSampleCount, 0)),
+      Math.trunc(num(entry.momentum && entry.momentum.sharesSampleCount, 0)),
       Math.trunc(num(acceleration.sampleCount, 0))
     );
     byCode.set(code, {
@@ -1411,6 +1426,7 @@ function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
       ageHours: Number.isFinite(Number(entry.ageHours)) ? Math.round(Number(entry.ageHours) * 100) / 100 : null,
       playCount: entry.playMetric && entry.playMetric.available ? entry.playMetric.value : null,
       viewCount: entry.viewMetric && entry.viewMetric.available ? entry.viewMetric.value : null,
+      shareCount: entry.shareMetric && entry.shareMetric.available ? entry.shareMetric.value : null,
       measuredMetric: acceleration.metric || null,
       velocityPerMinute: acceleration.velocityPerMinute !== null &&
         acceleration.velocityPerMinute !== undefined && acceleration.velocityPerMinute !== '' &&
@@ -1584,14 +1600,18 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       ? lastRate : null;
     const playMetric = candidateMetricSnapshot(item, ['play_count', 'plays', 'playCount']);
     const viewMetric = candidateMetricSnapshot(item, ['visit_count', 'view_count', 'views', 'visits']);
+    const shareMetric = candidateMetricSnapshot(item, ['share_count', 'shares', 'shareCount', 'forward_count', 'forwards']);
     const momentum = currentRates[code] || recentSavedRate || {
       viewsPerMinute: null,
       playsPerMinute: null,
+      sharesPerMinute: null,
       viewsAccelerationPerMinute: 0,
       playsAccelerationPerMinute: 0,
+      sharesAccelerationPerMinute: 0,
       accelerationPerMinute: 0,
       playsAvailable: playMetric.available,
       playCounterPresent: playMetric.available,
+      sharesAvailable: shareMetric.available,
       sampleCount: 1
     };
     const audienceFit = classifyAudienceFit(item);
@@ -1602,6 +1622,8 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       num(momentum.playsPerMinute) > 0);
     const hasPositiveViewGrowth = Boolean(momentum.viewsPerMinute !== null &&
       momentum.viewsPerMinute !== undefined && num(momentum.viewsPerMinute) > 0);
+    const hasPositiveShareGrowth = Boolean(momentum.sharesPerMinute !== null &&
+      momentum.sharesPerMinute !== undefined && num(momentum.sharesPerMinute) > 0);
     const ageEvidence = reliableFeedAgeBounds(item, nowMs);
     const age = ageEvidence ? ageEvidence.centerHours : Number.POSITIVE_INFINITY;
     const feedHintScore = feedGateHintScore(item);
@@ -1641,12 +1663,14 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       momentum,
       playMetric,
       viewMetric,
+      shareMetric,
       playCounterZeroStalled,
       ageHours: age,
       ageEvidence,
       hasPositivePlayGrowth,
       hasPositiveViewGrowth,
-      hasMeasuredGrowth: hasPositivePlayGrowth || hasPositiveViewGrowth,
+      hasPositiveShareGrowth,
+      hasMeasuredGrowth: hasPositivePlayGrowth || hasPositiveViewGrowth || hasPositiveShareGrowth,
       rankingMetric,
       selectionMode,
       rankingTier,
@@ -1679,7 +1703,8 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     entry.hasPositiveViewAcceleration = entry.accelerationEvidence.metric === 'views' && entry.hasPositiveAcceleration;
     const hasQualifiedAcceleration = entry.accelerationEvidence.passed === true;
     entry.rankingTier = hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'plays' ? 4
-      : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'views' ? 3 : 0;
+      : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'views' ? 3
+        : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'shares' ? 2 : 0;
     entry.momentumScore = candidateMomentumScore(entry);
     return entry;
   }).filter(entry => {
@@ -1724,8 +1749,8 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       rankingScore: Math.round(rankingScore * 100) / 100
     };
   }).sort((a, b) => {
-    // Only candidates with measured positive play acceleration (or the explicit
-    // view fallback) receive a momentum tier; cumulative counters are never a tier.
+    // Tiers are strict: measured play velocity, then view velocity, then share velocity.
+    // Cumulative counters are only a popularity fallback and never receive a momentum tier.
     if (a.rankingTier !== b.rankingTier) return b.rankingTier - a.rankingTier;
     if (Math.abs(b.rankingScore - a.rankingScore) > 0.001) {
       return b.rankingScore - a.rankingScore;
@@ -1736,6 +1761,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     }
     if (a.playMetric.value !== b.playMetric.value) return b.playMetric.value - a.playMetric.value;
     if (a.viewMetric.value !== b.viewMetric.value) return b.viewMetric.value - a.viewMetric.value;
+    if (a.shareMetric.value !== b.shareMetric.value) return b.shareMetric.value - a.shareMetric.value;
     return b.audienceFitScore - a.audienceFitScore ||
       a.recentCategoryPenalty - b.recentCategoryPenalty ||
       b.durationPreferenceScore - a.durationPreferenceScore ||
