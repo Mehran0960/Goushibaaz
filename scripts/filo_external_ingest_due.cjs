@@ -48,7 +48,8 @@ function evaluateExternalIngestDue({
   now = Date.now(),
   minGapMs = DEFAULT_MIN_PUBLICATION_GAP_MS,
   intervalMs = EXTERNAL_SCAN_INTERVAL_MS,
-  discoveryIntervalMs = GLOBAL_DISCOVERY_INTERVAL_MS
+  discoveryIntervalMs = GLOBAL_DISCOVERY_INTERVAL_MS,
+  enableOriginalFallback = false
 } = {}) {
   const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
   const nativeStatus = String(nativeReport && nativeReport.status || '');
@@ -108,7 +109,10 @@ function evaluateExternalIngestDue({
     minGapMs,
     maxDaily: DEFAULT_MAX_DAILY_PUBLICATIONS
   });
-  const originalFallbackEligible = ORIGINAL_FALLBACK_NATIVE_STATUSES.has(nativeStatus) && cadence.allowed;
+  // In-house generic content is not a trend-led video substitute. Keep this
+  // lane disabled unless explicitly enabled as an emergency operational choice.
+  const originalFallbackEligible = enableOriginalFallback === true &&
+    ORIGINAL_FALLBACK_NATIVE_STATUSES.has(nativeStatus) && cadence.allowed;
 
   const priorCandidates = [
     scheduleState.lastAttemptAt,
@@ -175,7 +179,8 @@ function main() {
     externalState,
     scheduleState,
     globalDiscoveryScheduleState,
-    now: now.getTime()
+    now: now.getTime(),
+    enableOriginalFallback: process.env.FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK === 'true'
   });
 
   if (decision.discoveryDue) {

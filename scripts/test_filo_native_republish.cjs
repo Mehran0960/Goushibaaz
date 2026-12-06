@@ -102,26 +102,69 @@ const measuredCandidate = {
 const hintedCandidateA = {
   item: { video_code: 'Hinted01', can_republish: true },
   ageHours: 18,
-  playMetric: { available: true, value: 5 },
-  viewMetric: { available: false, value: 0 }
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: true, value: 1200 },
+  accelerationEvidence: { metric: null, velocityPerMinute: null, sampleCount: 1 },
+  externalTopicTrendScore: 45,
+  topicDemandScore: 20
 };
-const hintedCandidateB = {
-  item: { video_code: 'Hinted02', can_republish: true },
+const weakMeasuredCandidate = {
+  item: { video_code: 'WeakMeasured01', can_republish: true },
+  ageHours: 30,
+  playMetric: { available: true, value: 25 },
+  viewMetric: { available: true, value: 5000 },
+  accelerationEvidence: { metric: 'views', velocityPerMinute: 0.03, sampleCount: 6 },
+  externalTopicTrendScore: 90,
+  topicDemandScore: 80
+};
+const measuredRateWithoutAcceleration = {
+  item: { video_code: 'MeasuredRate01', can_republish: true },
   ageHours: 30,
   playMetric: { available: false, value: 0 },
-  viewMetric: { available: true, value: 80 }
+  viewMetric: { available: true, value: 5000 },
+  momentum: { playsPerMinute: null, viewsPerMinute: 0.02, viewsSampleCount: 3, sampleCount: 3 },
+  accelerationEvidence: { metric: null, velocityPerMinute: null, sampleCount: 3 },
+  externalTopicTrendScore: 90,
+  topicDemandScore: 80
+};
+const lowTrendCandidate = {
+  item: { video_code: 'LowTrend01', can_republish: true },
+  ageHours: 30,
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: true, value: 5000 },
+  accelerationEvidence: { metric: null, velocityPerMinute: null, sampleCount: 1 },
+  externalTopicTrendScore: 10,
+  topicDemandScore: 12
+};
+const tooOldCandidate = {
+  item: { video_code: 'TooOld01', can_republish: true },
+  ageHours: 80,
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: true, value: 5000 },
+  accelerationEvidence: { metric: null, velocityPerMinute: null, sampleCount: 1 },
+  externalTopicTrendScore: 90,
+  topicDemandScore: 80
 };
 const detailQueueResult = buildCandidateDetailCheckQueue(
-  [measuredCandidate, hintedCandidateA, hintedCandidateB],
+  [measuredCandidate, hintedCandidateA, weakMeasuredCandidate, measuredRateWithoutAcceleration, lowTrendCandidate, tooOldCandidate],
   [measuredCandidate]
 );
 assert.deepEqual(
   detailQueueResult.candidatesForDetailCheck.map(entry => entry.item.video_code),
-  ['Measured01', 'Hinted01', 'Hinted02'],
-  'if a measured candidate is denied, the detail-check queue must continue to other recent permission-hint candidates'
+  ['Measured01', 'Hinted01'],
+  'the detail-check queue may use trend/popularity fallback only when a recent candidate has no measurable velocity'
 );
-assert.equal(detailQueueResult.permissionHintFallback.length, 3,
-  'permission-hint candidates remain available even when measured candidates exist, including a deduplicated measured candidate');
+assert.equal(detailQueueResult.permissionHintFallback.length, 1,
+  'only a recent, high-view candidate with a strong current trend signal may enter the fallback queue');
+assert.equal(isPermissionHintFallbackCandidate(weakMeasuredCandidate), false,
+  'a measured but weak velocity must never bypass the primary growth threshold');
+assert.equal(isPermissionHintFallbackCandidate(measuredRateWithoutAcceleration), false,
+  'an observed view rate must not be reclassified as unavailable merely because acceleration cannot yet be measured');
+assert.equal(isPermissionHintFallbackCandidate(lowTrendCandidate), false,
+  'high absolute views without a meaningful trend signal are insufficient');
+assert.equal(isPermissionHintFallbackCandidate(tooOldCandidate), false,
+  'the trend-only fallback must remain limited to recent material');
+
 
 const rejectionAudit = buildFiloRejectionAuditRecord({
   sourceCode:'AbC1234',
@@ -342,10 +385,13 @@ const permissionHintFallbackEligible = {
   item: { can_republish: 1, title: 'ویدئوی دارای مجوز بازنشر' },
   ageHours: 48,
   playMetric: { available: false, value: null },
-  viewMetric: { available: true, value: 120 }
+  viewMetric: { available: true, value: 1200 },
+  accelerationEvidence: { metric: null, velocityPerMinute: null, sampleCount: 1 },
+  externalTopicTrendScore: 45,
+  topicDemandScore: 20
 };
 assert.equal(isPermissionHintFallbackCandidate(permissionHintFallbackEligible), true,
-  'a recent source with a current counter can proceed to authoritative detail checks when velocity is unavailable');
+  'a recent, high-view source with a strong trend signal can proceed to detail checks when velocity is unavailable');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   item: { ...permissionHintFallbackEligible.item, can_republish: 0 }
@@ -361,12 +407,12 @@ assert.equal(isPermissionHintFallbackCandidate({
 }), false, 'the detail probe must require at least one current numeric source counter');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
-  ageHours: 168
-}), true, 'the detail probe must include reliable sources through the seven-day freshness boundary');
+  ageHours: 72
+}), true, 'the trend-only fallback includes content through the 72-hour freshness boundary');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
-  ageHours: 169
-}), false, 'the detail probe must not include sources older than the seven-day freshness window');
+  ageHours: 73
+}), false, 'the trend-only fallback must exclude sources older than 72 hours');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   ageHours: Number.POSITIVE_INFINITY
@@ -411,6 +457,21 @@ assert.equal(shouldStartPublishingCycle('2026-11-05T04:18:00.000Z',
   Date.parse('2026-11-05T04:17:59.000Z')), false,
   'a future prior-cycle timestamp is rejected to guard against clock skew');
 assert.equal(feedCandidateEligible(valid, { posts: [] }), true);
+const prefilterDuplicateLedger = {
+  posts: [{
+    sourceCode: 'OriginalSource01',
+    status: 'public_verified',
+    sourceTitle: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم',
+    repostTitle: 'پرونده قتل مردی در تهران که همسرش ابتدا مسئولیت آن را برعهده',
+    submittedAt: '2026-12-06T12:55:34.438Z'
+  }]
+};
+assert.equal(feedCandidateEligible({
+  ...valid,
+  video_code: 'DifferentID99',
+  title: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم'
+}, prefilterDuplicateLedger), false,
+'a different source ID must not permit the same story to be republished under a new video code');
 assert.equal(feedCandidateEligible({ ...valid, video_code:'Military01', title:'فیلم/ لحظه رهگیری و انهدام پهپاد MQ۹ آمریکایی در شرق تنگه هرمز' }, { posts:[] }), true,
   'conflict reporting remains discoverable; actual content and Filo permissions are checked later');
 assert.equal(feedCandidateEligible({ ...valid, video_code:'Military02', title:'ویدئوی سرگرم‌کننده', feed_tag_label:'سپاه پاسداران' }, { posts:[] }), true,
@@ -1105,6 +1166,22 @@ assert.equal(topicDuplicateMatch({
 },'روش پخت خورشت بامیه با مرغ',Date.parse('2026-11-04T13:00:00.000Z')).reason,
 'exact_title_already_used',
 'exact titles must remain unique for the retained publication ledger, even after 48 hours');
+const sourceTitleDuplicateState = {
+  posts: [{
+    sourceCode: 'OriginalSource01',
+    status: 'public_verified',
+    sourceTitle: 'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم',
+    repostTitle: 'پرونده قتل مردی در تهران که همسرش ابتدا مسئولیت آن را برعهده',
+    submittedAt: '2026-12-06T12:55:34.438Z'
+  }]
+};
+assert.equal(topicDuplicateMatch(
+  sourceTitleDuplicateState,
+  'اعتراف دختر ۲۷ ساله به قتل پدر با چاقوی آشپزخانه در تهران + فیلم',
+  Date.parse('2026-12-06T15:18:34.770Z')
+).reason, 'exact_title_already_used',
+'exact source titles must be compared even when a different rewritten repost title is stored');
+
 assert.equal(
   topicDuplicateMatch(duplicateState, 'روش پخت خورشت بامیه با مرغ', Date.parse('2026-11-04T13:00:00.000Z')).duplicate,
   false,

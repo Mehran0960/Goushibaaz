@@ -48,8 +48,18 @@ assert.equal(tooSoon.reason, 'external_scan_interval_not_elapsed',
 assert.equal(tooSoon.discoveryDue, false);
 assert.equal(tooSoon.discoveryReason, 'global_discovery_interval_not_elapsed',
   'global catalog discovery should have its own 15-minute cadence');
-assert.equal(tooSoon.originalFallbackDue, true,
-  'the in-house backup can fill a legal slot before the next 15-minute licensed scan');
+assert.equal(tooSoon.originalFallbackDue, false,
+  'generic original puzzles must not auto-publish when the trend-led video sources are empty');
+
+const tooSoonWithExplicitOriginalFallback = evaluateExternalIngestDue({
+  nativeReport,
+  scheduleState: { lastAttemptAt: new Date(now - 10 * 60 * 1000).toISOString() },
+  globalDiscoveryScheduleState: { lastAttemptAt: new Date(now - 10 * 60 * 1000).toISOString() },
+  enableOriginalFallback: true,
+  now
+});
+assert.equal(tooSoonWithExplicitOriginalFallback.originalFallbackDue, true,
+  'the original-content backup remains available only through explicit opt-in');
 
 const crossPathNoLocalGap = evaluateExternalIngestDue({
   nativeReport,

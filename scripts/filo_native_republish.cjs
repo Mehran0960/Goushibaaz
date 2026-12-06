@@ -535,6 +535,11 @@ function feedCandidateEligible(item, ledger) {
   if (isSourceAlreadyAttempted(ledger, code)) return false;
   if (policyTextRiskReason(item)) return false;
 
+  // Different Filo IDs can point to the same underlying story or clip.
+  // Check all stored title variants before spending detail/API calls or publishing.
+  const sourceTitle = String(item.title || item.video_title || item.name || '').trim();
+  if (sourceTitle && topicDuplicateMatch(ledger, sourceTitle).duplicate) return false;
+
   // Feed flags are hints, not authorization. Every candidate still passes
   // detailGate() and the immediate pre-submission permission recheck.
   return true;
@@ -1181,22 +1186,41 @@ function candidateAccelerationEvidence(entry) {
     velocityPerMinute: null, accelerationPerMinute: null, accelerationAvailable: false
   };
 }
-const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = 7 * 24;
+const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = 72;
 const MAX_PERMISSION_HINT_FALLBACK_CANDIDATES = 12;
+const MIN_TREND_FALLBACK_VIEW_COUNT = 500;
+const MIN_TREND_FALLBACK_SCORE = 35;
 
-// Public feed permission flags and counters can be stale. If the measured-
-// velocity path finds nothing, probe only a small, recent set with a current
-// numeric play/view counter. A positive feed permission hint is prioritized,
-// but neither true nor false is treated as authorization. This path only
-// fetches authoritative detail: detailGate() and the immediate pre-submit
-// permission recheck remain mandatory for every publication.
+// Tier three is only for cases where independent velocity cannot be measured.
+// Never let a weak measured rate bypass the primary growth gate. The fallback
+// still requires a recent, popular item backed by a current platform trend signal.
 function isPermissionHintFallbackCandidate(entry) {
   if (!entry || !entry.item) return false;
   const age = Number(entry.ageHours);
   if (!Number.isFinite(age) || age < 0 || age > MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS) return false;
-  return [entry.playMetric, entry.viewMetric].some(metric =>
-    metric && metric.available === true && Number.isFinite(Number(metric.value))
+
+  const acceleration = entry.accelerationEvidence && typeof entry.accelerationEvidence === 'object'
+    ? entry.accelerationEvidence : {};
+  const momentum = entry.momentum && typeof entry.momentum === 'object' ? entry.momentum : {};
+  const measuredVelocity = acceleration.velocityPerMinute;
+  const measuredSampleCount = Math.trunc(num(acceleration.sampleCount, 0));
+  const hasQualifiedAccelerationRate = acceleration.metric != null &&
+    Number.isFinite(Number(measuredVelocity)) && measuredSampleCount >= MIN_ACCELERATION_SAMPLES;
+  const hasMeasuredPlayVelocity = Number.isFinite(Number(momentum.playsPerMinute)) &&
+    Math.trunc(num(momentum.playsSampleCount ?? momentum.sampleCount, 0)) >= 2;
+  const hasMeasuredViewVelocity = Number.isFinite(Number(momentum.viewsPerMinute)) &&
+    Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= 2;
+  if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity || hasMeasuredViewVelocity) return false;
+
+  const views = entry.viewMetric;
+  if (!views || views.available !== true || !Number.isFinite(Number(views.value)) ||
+      Number(views.value) < MIN_TREND_FALLBACK_VIEW_COUNT) return false;
+
+  const trendScore = Math.max(
+    num(entry.externalTopicTrendScore, 0),
+    num(entry.topicDemandScore, 0)
   );
+  return trendScore >= MIN_TREND_FALLBACK_SCORE;
 }
 
 function buildCandidateDetailCheckQueue(ranked = [], accelerationQualified = []) {
@@ -2011,18 +2035,22 @@ function topicDuplicateMatch(state,title,now=Date.now()) {
   const allPosts=state&&Array.isArray(state.posts)?state.posts:[];
   const titleKey=normalizeComparable(title);
   const acceptedStatuses=new Set(['public_verified','submitted_pending_approval','submitted_unconfirmed']);
+  const titleVariants=post=>[post.repostTitle,post.title,post.sourceTitle]
+    .map(value=>String(value||'').trim()).filter(Boolean);
 
-  // Exact title reuse is never allowed, even after the 48-hour topic window.
+  // Exact source or rewritten titles are never reused, even after the 48-hour
+  // semantic-duplicate window. A source title must not be hidden by repostTitle.
   for(const post of allPosts){
     if(!post||!acceptedStatuses.has(post.status))continue;
-    const previousTitle=post.repostTitle||post.title||post.sourceTitle||'';
-    if(titleKey&&normalizeComparable(previousTitle)===titleKey){
-      return {
-        duplicate:true,reason:'exact_title_already_used',
-        matchedTitle:String(previousTitle).slice(0,180),
-        matchedSourceCode:post.sourceCode||null,
-        jaccard:1,characterSimilarity:1
-      };
+    for(const previousTitle of titleVariants(post)){
+      if(titleKey&&normalizeComparable(previousTitle)===titleKey){
+        return {
+          duplicate:true,reason:'exact_title_already_used',
+          matchedTitle:previousTitle.slice(0,180),
+          matchedSourceCode:post.sourceCode||null,
+          jaccard:1,characterSimilarity:1
+        };
+      }
     }
   }
 
@@ -2037,24 +2065,25 @@ function topicDuplicateMatch(state,title,now=Date.now()) {
     })
     .sort((a,b)=>Date.parse(b.submittedAt||b.verifiedAt||b.at||'')-Date.parse(a.submittedAt||a.verifiedAt||a.at||''));
   for(const post of recent){
-    const previousTitle=post.repostTitle||post.title||post.sourceTitle||'';
-    const previous=new Set(editorialTitleTokens(previousTitle));
-    if(previous.size<3)continue;
-    const common=[...current].filter(token=>previous.has(token));
-    const unionSize=new Set([...current,...previous]).size;
-    const jaccard=common.length/unionSize;
-    const smallerSetCoverage=common.length/Math.min(current.size,previous.size);
-    const characterSimilarity=characterBigramDice(title,previousTitle);
-    const sameSpecificTopic=common.length>=3&&jaccard>=0.65&&smallerSetCoverage>=0.9;
-    const nearlySameTitle=characterSimilarity>=0.91;
-    if(sameSpecificTopic||nearlySameTitle){
-      return {
-        duplicate:true,reason:'recent_topic_duplicate',
-        matchedTitle:String(previousTitle).slice(0,180),
-        matchedSourceCode:post.sourceCode||null,commonTokens:common.slice(0,8),
-        jaccard:Math.round(jaccard*100)/100,
-        characterSimilarity:Math.round(characterSimilarity*100)/100
-      };
+    for(const previousTitle of titleVariants(post)){
+      const previous=new Set(editorialTitleTokens(previousTitle));
+      if(previous.size<3)continue;
+      const common=[...current].filter(token=>previous.has(token));
+      const unionSize=new Set([...current,...previous]).size;
+      const jaccard=common.length/unionSize;
+      const smallerSetCoverage=common.length/Math.min(current.size,previous.size);
+      const characterSimilarity=characterBigramDice(title,previousTitle);
+      const sameSpecificTopic=common.length>=3&&jaccard>=0.65&&smallerSetCoverage>=0.9;
+      const nearlySameTitle=characterSimilarity>=0.91;
+      if(sameSpecificTopic||nearlySameTitle){
+        return {
+          duplicate:true,reason:'recent_topic_duplicate',
+          matchedTitle:previousTitle.slice(0,180),
+          matchedSourceCode:post.sourceCode||null,commonTokens:common.slice(0,8),
+          jaccard:Math.round(jaccard*100)/100,
+          characterSimilarity:Math.round(characterSimilarity*100)/100
+        };
+      }
     }
   }
   return {duplicate:false};
