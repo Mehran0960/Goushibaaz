@@ -586,7 +586,11 @@ function editorialCandidatePrefilterReason(item) {
   if (/(?:تبلیغ|اسپانسر|کد\s*تخفیف|فروش\s*ویژه|لینک\s*خرید|برای\s*خرید|ثبت.?نام\s*کنید|sponsored|affiliate|promo\s*code|buy\s*now|shop\s*now)/iu.test(text)) {
     return 'promotional_or_advertising_content';
   }
-  if (/(?:سریال.{0,35}قسمت\s*[0-9۰-۹]+|قسمت\s*[0-9۰-۹]+.{0,35}(?:سریال|زیرنویس|قسمت)|پارت\s*[0-9۰-۹]+|episode\s*[0-9]+|full\s*episode|full\s*movie)/iu.test(text)) {
+  const explicitFullLengthMovie = /(?:فیلم\s*کامل|انیمیشن\s*کامل|نسخه\s*کامل|تماشای\s*کامل|full\s*(?:movie|film))/iu.test(text);
+  const PersianCinemaLabel = /(?:فیلم\s*سینمایی|انیمیشن\s*سینمایی|کارتون\s*سینمایی)/iu.test(text);
+  const shortExcerptMarker = /(?:تریلر|تیزر|پیش.?نمایش|سکانس|پشت.?صحنه|کلیپ\s*کوتاه|بخشی\s+از|صحنه(?:‌ای)?\s+از|preview|trailer|behind\s*the\s*scenes)/iu.test(text);
+  if (/(?:سریال.{0,35}قسمت\s*[0-9۰-۹]+|قسمت\s*[0-9۰-۹]+.{0,35}(?:سریال|زیرنویس|قسمت)|پارت\s*[0-9۰-۹]+|episode\s*[0-9]+|full\s*episode)/iu.test(text) ||
+      explicitFullLengthMovie || (PersianCinemaLabel && !shortExcerptMarker)) {
     return 'episodic_or_full_length_content';
   }
   if (/(?:کلیپ\s*استوری\s*تولد|تبریک\s*تولد\s*متولدین|متولدین\s*[0-9۰-۹]+.{0,25}تولدت|ویدئوی\s*جدید\s*و\s*جذاب|کلیپ\s*جدید\s*و\s*جذاب)/iu.test(text)) {
