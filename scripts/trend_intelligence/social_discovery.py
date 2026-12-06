@@ -1472,7 +1472,7 @@ def main(force_fallback=False, _quota_ledger=None, _previous_payload=None):
                     if source_tag == "telegram_native_video"
                     else "unverified_search_result_text"
                 ),
-                "query": qidx,
+                "query": str((x.get("raw") or {}).get("search_query") or ""),
             })
         results.extend(discover_youtube_with_budget(now, quota_ledger))
         results.extend(discover_youtube_global_charts(now))
