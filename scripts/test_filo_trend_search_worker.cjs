@@ -6,6 +6,10 @@ const {
   compactVideo,
   combineQuerySearchResults,
   candidateRetentionScore,
+  candidateAgeHours,
+  candidateGrowthEvidence,
+  compareGrowthFirst,
+  pruneCandidates,
   refreshQueryDefinitions,
   selectQueriesForRun,
   applyQueryResult
@@ -182,5 +186,109 @@ assert.equal(completedQuery.complete, true, 'a fresh first-page sweep should com
 assert.equal(completedQuery.nextPage, 1, 'a refresh cycle must not overwrite the full-search pagination cursor');
 assert.equal(completedQuery.refreshOnly, false);
 assert.ok(completedQuery.lastRefreshAt);
+
+
+const cacheNow = Date.parse('2026-12-06T12:00:00.000Z');
+assert.equal(candidateAgeHours({ create_date: '۳ روز پیش' }, cacheNow), 72);
+assert.equal(candidateAgeHours({ create_date: '3 years ago' }, cacheNow), 3 * 365 * 24);
+assert.equal(candidateAgeHours({ created_at: '2026-12-05T12:00:00.000Z' }, cacheNow), 24);
+assert.equal(candidateAgeHours({ title: 'تاریخ نامشخص' }, cacheNow), null);
+
+const measuredState = {};
+const metricBaseAt = Date.parse('2026-12-05T10:00:00.000Z');
+const metricItem = (views, plays, minutesAfterBase) => ({
+  video_code: 'Speed01',
+  title: 'ویدئوی آزمایشی با رشد بازدید و پخش',
+  visit_count: views,
+  play_count: plays,
+  created_at: new Date(metricBaseAt - 24 * 3600000).toISOString(),
+  lastMetricsFetchedAt: new Date(metricBaseAt + minutesAfterBase * 60000).toISOString(),
+  globalTrendSearch: { query: 'ترند آزمایشی', trendTitle: 'ترند آزمایشی' }
+});
+mergeCandidate(measuredState, metricItem(1000, 100, 0));
+assert.equal(candidateGrowthEvidence(measuredState.Speed01, cacheNow).metric, 'views_per_age_proxy',
+  'before two independent snapshots, only the lower-confidence age proxy is available');
+mergeCandidate(measuredState, metricItem(1500, 180, 5));
+assert.equal(measuredState.Speed01.viewMetricHistory.length, 1,
+  'overlapping query results inside 15 minutes must not become independent metric samples');
+mergeCandidate(measuredState, metricItem(1600, 200, 60));
+assert.equal(measuredState.Speed01.viewMetricHistory.length, 2);
+assert.equal(measuredState.Speed01.playMetricHistory.length, 2);
+assert.equal(candidateGrowthEvidence(measuredState.Speed01, cacheNow).metric, 'plays');
+assert.equal(candidateGrowthEvidence(measuredState.Speed01, cacheNow).tier, 4,
+  'measured play velocity must outrank measured view velocity and popularity proxies');
+assert.equal(candidateGrowthEvidence(measuredState.Speed01, cacheNow).velocityPerHour, 100);
+
+mergeCandidate(measuredState, metricItem(2500, 330, 120));
+const measuredGrowth = candidateGrowthEvidence(measuredState.Speed01, cacheNow);
+assert.equal(measuredGrowth.metric, 'plays');
+assert.equal(measuredGrowth.velocityPerHour, 130);
+assert.equal(measuredGrowth.accelerationPerHour2, 30,
+  'measured acceleration must be computed from three independent observations');
+
+const viewOnlyState = {};
+const viewOnlyItem = (views, minutesAfterBase) => ({
+  video_code: 'ViewOnly1',
+  title: 'ویدئوی دارای شمارنده بازدید',
+  visit_count: views,
+  created_at: new Date(metricBaseAt - 24 * 3600000).toISOString(),
+  lastMetricsFetchedAt: new Date(metricBaseAt + minutesAfterBase * 60000).toISOString()
+});
+mergeCandidate(viewOnlyState, viewOnlyItem(500, 0));
+mergeCandidate(viewOnlyState, viewOnlyItem(900, 60));
+assert.equal(candidateGrowthEvidence(viewOnlyState.ViewOnly1, cacheNow).metric, 'views',
+  'view velocity is the fallback when the source provides no play counter');
+assert.equal(candidateGrowthEvidence(viewOnlyState.ViewOnly1, cacheNow).velocityPerHour, 400);
+
+const flatState = {};
+mergeCandidate(flatState, viewOnlyItem(5000, 0));
+mergeCandidate(flatState, viewOnlyItem(5000, 60));
+assert.equal(candidateGrowthEvidence(flatState.ViewOnly1, cacheNow).tier, 0,
+  'a measured flat view counter must not be rescued by lifetime popularity per age');
+
+const cache = {
+  OldViral01: {
+    video_code: 'OldViral01', title: 'ویدئوی قدیمی بسیار پربازدید',
+    visit_count: 9000000, create_date: '۳ سال پیش',
+    lastTrendMatchedAt: new Date(cacheNow).toISOString()
+  },
+  FreshSmall1: {
+    video_code: 'FreshSmall1', title: 'ویدئوی تازه کم بازدید',
+    visit_count: 80, created_at: new Date(cacheNow - 12 * 3600000).toISOString(),
+    lastTrendMatchedAt: new Date(cacheNow).toISOString()
+  },
+  UnknownDate1: {
+    video_code: 'UnknownDate1', title: 'نامزد با تاریخ نامشخص',
+    visit_count: 50, lastTrendMatchedAt: new Date(cacheNow).toISOString()
+  }
+};
+assert.equal(pruneCandidates(cache, cacheNow), 2);
+assert.deepEqual(Object.keys(cache).sort(), ['FreshSmall1', 'UnknownDate1'],
+  'known stale items beyond 30 days are evicted even if highly popular; unknown dates are retained only as discovery leads');
+assert.equal(candidateGrowthEvidence(cache.FreshSmall1, cacheNow).tier, 2);
+
+const rankingCache = {
+  PersianButSlow: {
+    video_code: 'PersianButSlow', title: 'ویدئوی بسیار محبوب قدیمی‌تر',
+    visit_count: 1000000, created_at: new Date(cacheNow - 24 * 3600000).toISOString(),
+    viewMetricHistory: [
+      { at: new Date(cacheNow - 2 * 3600000).toISOString(), value: 1000 },
+      { at: new Date(cacheNow - 1 * 3600000).toISOString(), value: 1100 }
+    ]
+  },
+  FastMeasured: {
+    video_code: 'FastMeasured', title: 'ویدئوی کم‌محبوب اما سریع',
+    visit_count: 100, created_at: new Date(cacheNow - 24 * 3600000).toISOString(),
+    viewMetricHistory: [
+      { at: new Date(cacheNow - 2 * 3600000).toISOString(), value: 100 },
+      { at: new Date(cacheNow - 1 * 3600000).toISOString(), value: 500 }
+    ]
+  }
+};
+assert.equal(
+  Object.entries(rankingCache).sort((a, b) => compareGrowthFirst(a[1], b[1], cacheNow))[0][0],
+  'FastMeasured',
+  'fresh observed velocity must outrank cumulative popularity when retaining the capped cache'
+);
 
 console.log('FILO_TREND_SEARCH_WORKER_TESTS_PASSED');

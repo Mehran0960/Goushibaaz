@@ -13,7 +13,8 @@ const {
 const {
   login,
   fetchFiloGlobalSearchPage,
-  normalizeVideoFeedItem
+  normalizeVideoFeedItem,
+  ageHours: filoAgeHours
 } = require('./filo_native_republish.cjs');
 
 const BASE = 'https://ifilo.net';
@@ -25,6 +26,9 @@ const MAX_QUERIES_PER_RUN = 24;
 const PAGES_PER_QUERY_PER_RUN = 20;
 const SEARCH_CONCURRENCY = 4;
 const MAX_CACHED_CANDIDATES = 5000;
+const MAX_CACHED_CANDIDATE_AGE_HOURS = 30 * 24;
+const MIN_METRIC_SAMPLE_INTERVAL_MS = 15 * 60 * 1000;
+const MAX_METRIC_HISTORY_SAMPLES = 6;
 const QUERY_RETRY_COOLDOWN_MS = 4 * 60 * 1000;
 const COMPLETED_QUERY_REFRESH_MS = 60 * 60 * 1000;
 const REFRESH_TOP_PAGES = 5;
@@ -90,6 +94,122 @@ function compactVideo(item) {
   return output;
 }
 
+function nullableNumber(value) {
+  if (value === undefined || value === null || value === '') return null;
+  const normalized = String(value).replace(/[۰-۹٠-٩]/g, ch => {
+    const fa = '۰۱۲۳۴۵۶۷۸۹';
+    const ar = '٠١٢٣٤٥٦٧٨٩';
+    const i = fa.indexOf(ch);
+    return String(i >= 0 ? i : ar.indexOf(ch));
+  }).replace(/,/g, '').trim();
+  const number = Number(normalized);
+  return Number.isFinite(number) ? number : null;
+}
+
+function counterValue(item, keys) {
+  for (const key of keys) {
+    if (!item || item[key] === undefined || item[key] === null || item[key] === '') continue;
+    const value = nullableNumber(item[key]);
+    if (value !== null && value >= 0) return value;
+  }
+  return null;
+}
+
+function candidateAgeHours(item, now = Date.now()) {
+  const age = filoAgeHours(item || {}, now);
+  return Number.isFinite(age) && age >= 0 ? age : null;
+}
+
+function appendMetricObservation(previous, current, historyKey, keys, observedAt) {
+  const history = (Array.isArray(previous && previous[historyKey]) ? previous[historyKey] : [])
+    .filter(sample => sample && Number.isFinite(Date.parse(sample.at)) && nullableNumber(sample.value) !== null)
+    .map(sample => ({ at: new Date(Date.parse(sample.at)).toISOString(), value: nullableNumber(sample.value) }))
+    .slice(-MAX_METRIC_HISTORY_SAMPLES);
+  const currentValue = counterValue(current, keys);
+  if (currentValue === null || !Number.isFinite(observedAt)) return history;
+
+  if (!history.length) {
+    const previousAt = Date.parse(previous && previous.lastMetricsFetchedAt || '');
+    const previousValue = counterValue(previous, keys);
+    if (previousValue !== null && Number.isFinite(previousAt) && previousAt < observedAt) {
+      history.push({ at: new Date(previousAt).toISOString(), value: previousValue });
+    }
+  }
+
+  const last = history.at(-1);
+  if (!last) {
+    history.push({ at: new Date(observedAt).toISOString(), value: currentValue });
+  } else {
+    const lastAt = Date.parse(last.at);
+    if (observedAt > lastAt && observedAt - lastAt >= MIN_METRIC_SAMPLE_INTERVAL_MS) {
+      history.push({ at: new Date(observedAt).toISOString(), value: currentValue });
+    }
+  }
+  return history.slice(-MAX_METRIC_HISTORY_SAMPLES);
+}
+
+function metricHistoryEvidence(history) {
+  const samples = (Array.isArray(history) ? history : [])
+    .map(sample => ({ at: Date.parse(sample && sample.at || ''), value: nullableNumber(sample && sample.value) }))
+    .filter(sample => Number.isFinite(sample.at) && sample.value !== null)
+    .sort((a, b) => a.at - b.at)
+    .slice(-3);
+  if (samples.length < 2) return null;
+
+  const previous = samples.at(-2);
+  const latest = samples.at(-1);
+  const elapsedHours = (latest.at - previous.at) / 3600000;
+  if (!(elapsedHours > 0)) return null;
+  const velocityPerHour = (latest.value - previous.value) / elapsedHours;
+  let accelerationPerHour2 = null;
+  if (samples.length >= 3) {
+    const first = samples[0];
+    const previousElapsedHours = (previous.at - first.at) / 3600000;
+    if (previousElapsedHours > 0) {
+      const previousVelocity = (previous.value - first.value) / previousElapsedHours;
+      const averageIntervalHours = (elapsedHours + previousElapsedHours) / 2;
+      if (averageIntervalHours > 0) accelerationPerHour2 = (velocityPerHour - previousVelocity) / averageIntervalHours;
+    }
+  }
+  return { velocityPerHour, accelerationPerHour2, sampleCount: samples.length, latestAt: new Date(latest.at).toISOString() };
+}
+
+function candidateGrowthEvidence(item, now = Date.now()) {
+  const candidate = item || {};
+  const playEvidence = metricHistoryEvidence(candidate.playMetricHistory);
+  const viewEvidence = metricHistoryEvidence(candidate.viewMetricHistory);
+  if (playEvidence && playEvidence.velocityPerHour > 0) return { tier: 4, metric: 'plays', ...playEvidence };
+  if (viewEvidence && viewEvidence.velocityPerHour > 0) return { tier: 3, metric: 'views', ...viewEvidence };
+  if (playEvidence || viewEvidence) {
+    const evidence = playEvidence || viewEvidence;
+    return { tier: 0, metric: playEvidence ? 'plays' : 'views', ...evidence };
+  }
+
+  const age = candidateAgeHours(candidate, now);
+  const views = counterValue(candidate, ['visit_count', 'view_count', 'views', 'visits']);
+  if (age !== null && age > 0 && age <= MAX_CACHED_CANDIDATE_AGE_HOURS && views !== null && views > 0) {
+    return { tier: 2, metric: 'views_per_age_proxy', velocityPerHour: views / age, accelerationPerHour2: null, sampleCount: 0, latestAt: null };
+  }
+  return { tier: 1, metric: 'unmeasured', velocityPerHour: -1, accelerationPerHour2: null, sampleCount: 0, latestAt: null };
+}
+
+function compareGrowthFirst(a, b, now = Date.now()) {
+  const growthA = candidateGrowthEvidence(a, now);
+  const growthB = candidateGrowthEvidence(b, now);
+  if (growthA.tier !== growthB.tier) return growthB.tier - growthA.tier;
+  if (growthA.velocityPerHour !== growthB.velocityPerHour) return growthB.velocityPerHour - growthA.velocityPerHour;
+  const accelerationA = growthA.accelerationPerHour2 ?? Number.NEGATIVE_INFINITY;
+  const accelerationB = growthB.accelerationPerHour2 ?? Number.NEGATIVE_INFINITY;
+  if (accelerationA !== accelerationB) return accelerationB - accelerationA;
+  const ageA = candidateAgeHours(a, now);
+  const ageB = candidateAgeHours(b, now);
+  if (ageA === null && ageB !== null) return 1;
+  if (ageA !== null && ageB === null) return -1;
+  if (ageA !== null && ageB !== null && ageA !== ageB) return ageA - ageB;
+  return candidateRetentionScore(b) - candidateRetentionScore(a) ||
+    String(b && b.lastTrendMatchedAt || '').localeCompare(String(a && a.lastTrendMatchedAt || ''));
+}
+
 function candidateRetentionScore(item) {
   const views = Math.max(safeNumber(item.visit_count), safeNumber(item.views), safeNumber(item.view_count), safeNumber(item.visits));
   const plays = Math.max(safeNumber(item.play_count), safeNumber(item.plays), safeNumber(item.playCount));
@@ -121,27 +241,35 @@ function mergeCandidate(itemsByCode, incoming) {
     )) matches.push(currentMatch);
   }
 
+  const observedAt = Date.parse(compact.lastMetricsFetchedAt || '') || Date.now();
+  const viewMetricHistory = appendMetricObservation(
+    previous, compact, 'viewMetricHistory', ['visit_count', 'view_count', 'views', 'visits'], observedAt
+  );
+  const playMetricHistory = appendMetricObservation(
+    previous, compact, 'playMetricHistory', ['play_count', 'plays', 'playCount'], observedAt
+  );
   itemsByCode[code] = {
     ...previous,
     ...compact,
+    viewMetricHistory,
+    playMetricHistory,
     globalTrendSearchMatches: matches.slice(-12),
-    // Timestamp the actual Filo API observation, not the time a cached result is read.
     lastMetricsFetchedAt: compact.lastMetricsFetchedAt || isoNow(),
     lastTrendMatchedAt: isoNow()
   };
   return true;
 }
 
-function pruneCandidates(itemsByCode) {
+function pruneCandidates(itemsByCode, now = Date.now()) {
+  for (const [code, item] of Object.entries(itemsByCode)) {
+    const age = candidateAgeHours(item, now);
+    if (age !== null && age > MAX_CACHED_CANDIDATE_AGE_HOURS) delete itemsByCode[code];
+  }
   const entries = Object.entries(itemsByCode);
   if (entries.length <= MAX_CACHED_CANDIDATES) return entries.length;
-  entries.sort((a, b) =>
-    candidateRetentionScore(b[1]) - candidateRetentionScore(a[1]) ||
-    String(b[1].lastTrendMatchedAt || '').localeCompare(String(a[1].lastTrendMatchedAt || ''))
-  );
-  const keep = entries.slice(0, MAX_CACHED_CANDIDATES);
+  entries.sort((a, b) => compareGrowthFirst(a[1], b[1], now));
   for (const [code] of entries.slice(MAX_CACHED_CANDIDATES)) delete itemsByCode[code];
-  return keep.length;
+  return Math.min(entries.length, MAX_CACHED_CANDIDATES);
 }
 
 function refreshQueryDefinitions(state, trends, now = Date.now()) {
@@ -414,7 +542,28 @@ async function main() {
       report.search.queriesInProgress = Object.values(state.queries).filter(query => !query.complete).length;
       report.search.queriesCompleteTotal = Object.values(state.queries).filter(query => query.complete).length;
       report.search.queriesTotal = Object.keys(state.queries).length;
-      report.search.candidatesRetained = pruneCandidates(state.items);
+      const candidateValues = Object.values(state.items);
+      const cycleAt = Date.parse(report.createdAt);
+      report.search.staleCandidatesPruned = candidateValues.filter(item => {
+        const age = candidateAgeHours(item, cycleAt);
+        return age !== null && age > MAX_CACHED_CANDIDATE_AGE_HOURS;
+      }).length;
+      report.search.freshCandidatesBeforePrune = candidateValues.filter(item => {
+        const age = candidateAgeHours(item, cycleAt);
+        return age !== null && age <= MAX_CACHED_CANDIDATE_AGE_HOURS;
+      }).length;
+      report.search.measuredPlayVelocityCandidates = candidateValues.filter(item => {
+        const evidence = candidateGrowthEvidence(item, cycleAt);
+        return evidence.metric === 'plays' && evidence.tier === 4;
+      }).length;
+      report.search.measuredViewVelocityCandidates = candidateValues.filter(item => {
+        const evidence = candidateGrowthEvidence(item, cycleAt);
+        return evidence.metric === 'views' && evidence.tier === 3;
+      }).length;
+      report.search.proxyVelocityCandidates = candidateValues.filter(item =>
+        candidateGrowthEvidence(item, cycleAt).tier === 2
+      ).length;
+      report.search.candidatesRetained = pruneCandidates(state.items, cycleAt);
       report.status = 'search_batch_completed';
     }
   } catch (error) {
@@ -449,6 +598,10 @@ if (require.main === module) {
 module.exports = {
   compactVideo,
   candidateRetentionScore,
+  candidateAgeHours,
+  metricHistoryEvidence,
+  candidateGrowthEvidence,
+  compareGrowthFirst,
   mergeCandidate,
   combineQuerySearchResults,
   pruneCandidates,

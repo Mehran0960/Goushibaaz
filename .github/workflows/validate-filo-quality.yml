@@ -5,6 +5,8 @@ on:
     paths:
       - "scripts/build_filo_candidate_reserve.cjs"
       - "scripts/test_filo_candidate_reserve.cjs"
+      - "scripts/filo_trend_search_worker.cjs"
+      - "scripts/test_filo_trend_search_worker.cjs"
       - "scripts/platform_scout.cjs"
       - "scripts/platform_scout_ranking.cjs"
       - "scripts/test_platform_scout_ranking.cjs"
@@ -19,6 +21,8 @@ on:
     paths:
       - "scripts/build_filo_candidate_reserve.cjs"
       - "scripts/test_filo_candidate_reserve.cjs"
+      - "scripts/filo_trend_search_worker.cjs"
+      - "scripts/test_filo_trend_search_worker.cjs"
       - "scripts/platform_scout.cjs"
       - "scripts/platform_scout_ranking.cjs"
       - "scripts/test_platform_scout_ranking.cjs"
@@ -42,6 +46,10 @@ jobs:
         with:
           node-version: 22
           package-manager-cache: false
+      - name: Install Playwright module required by the Filo worker import
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright >/dev/null
       - name: Validate source syntax
         run: |
           node --check scripts/build_filo_candidate_reserve.cjs
@@ -51,6 +59,11 @@ jobs:
           node --check scripts/test_platform_scout_ranking.cjs
       - name: Test reserve freshness, ranking and de-duplication
         run: node scripts/test_filo_candidate_reserve.cjs
+      - name: Test Filo global-search freshness and observed velocity
+        run: |
+          node --check scripts/filo_trend_search_worker.cjs
+          node --check scripts/test_filo_trend_search_worker.cjs
+          node scripts/test_filo_trend_search_worker.cjs
       - name: Test velocity-first platform scout ranking
         run: node scripts/test_platform_scout_ranking.cjs
       - uses: actions/setup-python@v6
