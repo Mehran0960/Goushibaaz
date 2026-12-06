@@ -554,9 +554,9 @@ function editorialQualityAssessment(item) {
     item && item.category_name,
     item && item.category_title,
     item && item.feed_tag_label
-  ].filter(Boolean).join(' ').replace(/\\s+/g, ' ').trim();
-  const persianCharacters = (text.match(/[\\u0600-\\u06FF]/g) || []).length;
-  const titleTokens = title.match(/[\\p{L}\\p{N}]+/gu) || [];
+  ].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
+  const persianCharacters = (text.match(/[\u0600-\u06FF]/g) || []).length;
+  const titleTokens = title.match(/[\p{L}\p{N}]+/gu) || [];
   const substantiveTokens = titleTokens.filter(token => token.length > 1);
   let score = 55;
   const reasons = [];
@@ -592,7 +592,7 @@ function editorialQualityAssessment(item) {
     score -= 25;
     reasons.push('current_affairs_not_primary_entertainment');
   }
-  if (/(?:سریال.{0,30}قسمت|قسمت\\s*[0-9۰-۹]+|قسمت جدید|قسمت کامل|فیلم کامل|پخش کامل|full episode|episode \\d+|full movie)/i.test(text)) {
+  if (/(?:سریال.{0,30}قسمت|قسمت\s*[0-9۰-۹]+|قسمت جدید|قسمت کامل|فیلم کامل|پخش کامل|full episode|episode \d+|full movie)/i.test(text)) {
     score -= 35;
     reasons.push('episodic_or_full_length_content');
   }
