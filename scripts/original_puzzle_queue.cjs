@@ -111,10 +111,28 @@ function selectNextOriginalPuzzleCandidate({ state = {}, puzzles = bank.puzzles,
   };
 }
 
+
+function buildFiloPublicationCandidates({
+  rankedCandidates = [],
+  originalBackupCandidate = null,
+  originalFallbackEnabled = false,
+  originalContentOnly = false
+} = {}) {
+  const externalCandidates = Array.isArray(rankedCandidates)
+    ? rankedCandidates.slice(0, 8)
+    : [];
+  if (!originalFallbackEnabled) return originalContentOnly ? [] : externalCandidates;
+  if (originalContentOnly) return originalBackupCandidate ? [originalBackupCandidate] : [];
+  return originalBackupCandidate
+    ? [...externalCandidates, originalBackupCandidate]
+    : externalCandidates;
+}
+
 module.exports = {
   bank,
   ORIGINAL_SOURCE_ROOT,
   validateOriginalPuzzle,
   validateOriginalPuzzleBank,
-  selectNextOriginalPuzzleCandidate
+  selectNextOriginalPuzzleCandidate,
+  buildFiloPublicationCandidates
 };

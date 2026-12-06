@@ -17,7 +17,7 @@ const {
 } = require('./filo_publication_cadence.cjs');
 const { inspectFiloUrlImportCandidate, isVerticalMediaForUrlImport } = require('./filo_url_import.cjs');
 const { DEFAULT_LOOKBACK_HOURS, isPublishedWithinLookback, parsePublicationTimestamp } = require('./recent_publication.cjs');
-const { selectNextOriginalPuzzleCandidate } = require('./original_puzzle_queue.cjs');
+const { selectNextOriginalPuzzleCandidate, buildFiloPublicationCandidates } = require('./original_puzzle_queue.cjs');
 const { buildOriginalPuzzleVideo } = require('./original_puzzle_video.cjs');
 const ACCOUNT = 'https://ifilo.net';
 const CC0_LICENSE_URL = 'https://creativecommons.org/publicdomain/zero/1.0/';
@@ -37,6 +37,8 @@ const MAX_SOURCE_BYTES = 45_000_000;
 const CONTENT_POLICY = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'config', 'content-policy.json'), 'utf8'));
 const DRY_RUN = /^(1|true|yes)$/i.test(process.env.DRY_RUN || '');
 const ORIGINAL_CONTENT_ONLY = /^(1|true|yes)$/i.test(process.env.ORIGINAL_CONTENT_ONLY || '');
+const ORIGINAL_PUZZLE_FALLBACK_ENABLED =
+  /^(1|true|yes)$/i.test(process.env.FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK || '');
 const PEXELS_AUTOMATED_REPUBLISH_APPROVED =
   /^(1|true|yes)$/i.test(process.env.PEXELS_AUTOMATED_REPUBLISH_APPROVED || '');
 const FILO_PROFILE = CONTENT_POLICY.platform_profiles && CONTENT_POLICY.platform_profiles.filo || {};
@@ -1461,9 +1463,12 @@ async function main() {
   if (originalBackupCandidate) {
     originalBackupCandidate.descriptionText = descriptionForCandidate(originalBackupCandidate);
   }
-  const publicationCandidates = ORIGINAL_CONTENT_ONLY
-    ? (originalBackupCandidate ? [originalBackupCandidate] : [])
-    : [...candidates.slice(0, 8), ...(originalBackupCandidate ? [originalBackupCandidate] : [])];
+  const publicationCandidates = buildFiloPublicationCandidates({
+    rankedCandidates: candidates,
+    originalBackupCandidate,
+    originalFallbackEnabled: ORIGINAL_PUZZLE_FALLBACK_ENABLED,
+    originalContentOnly: ORIGINAL_CONTENT_ONLY
+  });
   console.log('FILO_EDITORIAL_RANKING', JSON.stringify({
     trendWeights,
     topCandidates: candidates.slice(0, 8).map(item => ({
@@ -1492,6 +1497,7 @@ async function main() {
     candidates_available_for_this_publication_cycle: publishableWithinSevenDays.length,
     unique_eligible_sources: candidates.length,
     original_backup_available: Boolean(originalBackupCandidate),
+    original_backup_publication_enabled: ORIGINAL_PUZZLE_FALLBACK_ENABLED,
     original_backup_puzzle_id: originalBackupCandidate && originalBackupCandidate.puzzleId || null,
     original_content_only_mode: ORIGINAL_CONTENT_ONLY,
     lookback_hours: LOOKBACK_HOURS
@@ -1583,6 +1589,7 @@ async function main() {
       candidateCount: candidates.length,
       discoveryOnlyPexelsCandidateCount: pexelsCandidates.length - publishablePexelsCandidates.length,
       originalBackupAvailable: Boolean(originalBackupCandidate),
+      originalBackupEnabled: ORIGINAL_PUZZLE_FALLBACK_ENABLED,
       originalBackupPuzzleId: originalBackupCandidate && originalBackupCandidate.puzzleId || null,
       preparationFailures: preparationErrors.slice(0, 8),
       note: 'No licensed external or in-house original video passed preparation checks; nothing was published.'
