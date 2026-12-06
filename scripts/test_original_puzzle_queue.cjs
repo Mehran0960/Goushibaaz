@@ -22,6 +22,7 @@ assert.equal(first.puzzleId, bank.puzzles[0].id);
 assert.equal(first.options.length, 3);
 
 const second = selectNextOriginalPuzzleCandidate({
+  puzzles: bank.puzzles.slice(0, 2),
   state: {
     posts: [{
       puzzleId: first.puzzleId,
