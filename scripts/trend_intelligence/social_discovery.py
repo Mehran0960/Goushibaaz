@@ -1389,26 +1389,13 @@ def main(force_fallback=False, _quota_ledger=None, _previous_payload=None):
         # Use Bing only if Firecrawl's keyless/API request actually fails.
         # Firecrawl keyless currently provides a free monthly search allowance.
         # This is discovery-only; media acquisition still happens downstream.
-        # The free scanner is scheduled every two hours. Rotate on that cadence,
-        # not the 15-minute source-batch window; otherwise every run lands on the
-        # same index because 8 windows × 3 queries = 24 (the pool size).
-        qidx = rotating_query_index(
-            now, len(QUERIES), window_seconds=BING_ROTATION_WINDOW_SECONDS
-        )
-        query_variants = [
-            'site:instagram.com/reel/ (خنده OR طنز OR سوتی OR واکنش انسانی OR بامزه OR غافلگیر OR احساسی OR مهربانی)',
-            'site:instagram.com/reel/ (آشپزی OR دستور پخت OR ترفند کاربردی OR تمیزکاری OR قبل و بعد OR دست ساز)',
-            'site:instagram.com/reel/ (حیوانات OR گربه OR سگ OR حیات وحش OR طبیعت OR ورزش OR بسکتبال OR شوت تماشایی)',
-            QUERIES[qidx],
-            'site:youtube.com/shorts (فارسی OR ایرانی OR ایران) ("هوش مصنوعی" OR تکنولوژی OR "آزمایش علمی" OR علم OR DIY OR کاردستی)',
-            'site:youtube.com/shorts (فارسی OR ایرانی OR ایران) (حیوانات OR طنز OR ورزش OR آشپزی OR طبیعت OR ترفند OR رقص OR نوازندگی)',
-            'site:aparat.com/v (ایران OR ایرانی OR فارسی) (غذا OR آشپزی OR ترفند کاربردی OR معما OR آزمایش OR حیات وحش OR ورزش OR کاردستی OR قبل و بعد) (بازدید OR وایرال OR پربازدید)',
-        ]
+        # Search the complete multi-platform web pool. Rotate on the free
+        # scanner's two-hour schedule (not the 15-minute source-batch window),
+        # while preserving a Persian-first mix in every three-query batch.
         found = telegram_repost_candidates()
-        # Rotate a small free-search batch too, to reduce rate-limit risk when
-        # Firecrawl is unavailable or its monthly budget is reached.
         fallback_queries = select_language_weighted_queries(
-            query_variants, now, BING_FALLBACK_SEARCHES_PER_RUN, window_seconds=TREND_SCAN_WINDOW_SECONDS
+            QUERIES, now, BING_FALLBACK_SEARCHES_PER_RUN,
+            window_seconds=BING_ROTATION_WINDOW_SECONDS,
         )
         for q in fallback_queries:
             try:
