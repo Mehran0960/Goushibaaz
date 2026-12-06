@@ -154,11 +154,11 @@ const detailQueueResult = buildCandidateDetailCheckQueue(
 );
 assert.deepEqual(
   detailQueueResult.candidatesForDetailCheck.map(entry => entry.item.video_code),
-  ['Measured01', 'Hinted01'],
-  'the detail-check queue may use trend/popularity fallback only when a recent candidate has no measurable velocity'
+  ['Measured01', 'Hinted01', 'TooOld01'],
+  'the detail-check queue prioritizes measured velocity, then allows a dated popular back-catalog candidate with a fresh trend signal'
 );
-assert.equal(detailQueueResult.permissionHintFallback.length, 1,
-  'only a recent, high-view candidate with a strong current trend signal may enter the fallback queue');
+assert.equal(detailQueueResult.permissionHintFallback.length, 2,
+  'recent or back-catalog high-view candidates with a strong current trend signal may enter the bounded fallback queue');
 assert.equal(isPermissionHintFallbackCandidate(weakMeasuredCandidate), false,
   'a measured but weak velocity must never bypass the primary growth threshold');
 assert.equal(isPermissionHintFallbackCandidate(measuredRateWithoutAcceleration), false,
