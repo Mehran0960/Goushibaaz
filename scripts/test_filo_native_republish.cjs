@@ -366,6 +366,14 @@ assert.equal(shareAccelerationFallback.metric,'shares',
   'observed share velocity is the third metric only when both play and view counters are unavailable');
 assert.equal(shareAccelerationFallback.passed,true,
   'one or more measured shares per hour across independent samples can qualify as the final counter fallback');
+const shareTopicDemand = summarizeTopicDemand([
+  { topicKey:'share-topic', accelerationEvidence:shareAccelerationFallback,
+    momentum:{sharesPerMinute:0.05,sharesAccelerationPerMinute:0.01} }
+])['share-topic'];
+assert.equal(shareTopicDemand.averageVelocity,0.05,
+  'topic-level summaries must report shares per minute for share-qualified candidates');
+assert.equal(shareTopicDemand.averageAcceleration,0.01,
+  'topic-level summaries must report share acceleration rather than reading a missing view rate');
 assert.equal(candidateRecencyMomentumEvidence({
   ageHours:4,
   accelerationEvidence:shareAccelerationFallback
@@ -1202,6 +1210,10 @@ assert.equal(editorialTitleQualityReason('لطفا تا انتهای ویدئو 
   'unfinished calls to watch must be rejected as promotional titles');
 assert.equal(hasIncompleteEditorialTitle('هر وقت من پست میذارم شما'), true,
   'a dangling pronoun at the end of a title must be detected');
+assert.equal(hasIncompleteEditorialTitle('پرونده قتل مردی در تهران که همسرش ابتدا مسئولیت آن را برعهده'), true,
+  'an unfinished compound preposition at the end of a title must be detected');
+assert.equal(fitFiloTitleLength('پرونده قتل مردی در تهران که همسرش ابتدا مسئولیت آن را برعهده'), '',
+  'a title ending with an incomplete compound preposition must fail the final Filo title fitter');
 assert.equal(hasIncompleteEditorialTitle('انیمیشن جزیره فراموش‌شده با دوبله فارسی'), false);
 assert.equal(fitFiloTitleLength('یک عنوان خبری بلند که بدون نقطه یا مرز طبیعی از حد هشتاد نویسه عبور می‌کند و نباید در میانه جمله بریده شود'), '',
   'a title that exceeds the UI limit without a natural clause boundary must be rejected, not truncated');
@@ -1303,6 +1315,17 @@ assert.equal(topicDuplicateMatch({
 },'روش پخت خورشت بامیه با مرغ',Date.parse('2026-11-04T13:00:00.000Z')).reason,
 'exact_title_already_used',
 'exact titles must remain unique for the retained publication ledger, even after 48 hours');
+const duplicateFeedLedger = { posts: [{
+  sourceCode:'FoodOriginal01', status:'public_verified',
+  sourceTitle:'روش پخت خورشت بامیه با مرغ',
+  repostTitle:'روش پخت خورشت بامیه با مرغ',
+  submittedAt:'2026-12-06T12:55:34.438Z'
+}] };
+assert.equal(feedCandidateEligible({
+  video_code:'FoodDuplicateNewId01',
+  title:'روش پخت خورشت بامیه با مرغ'
+}, duplicateFeedLedger), false,
+'a different source ID carrying an already-published exact title must be rejected before detail checks');
 const sourceTitleDuplicateState = {
   posts: [{
     sourceCode: 'OriginalSource01',
