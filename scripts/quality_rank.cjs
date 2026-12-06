@@ -6,10 +6,15 @@ const AUDIENCE_WEIGHTS = CONTENT_POLICY.audience_priority_weights || {};
 
 const CONTENT_EXCLUSIONS = [
   { key: 'graphic_or_exploitative_content', pattern: /gore|graphic violence|dismemberment|self.?harm|suicide|porn|explicit sexual|rape|sexual exploitation|صحنه دلخراش|تصاویر دلخراش|قطع عضو|خونریزی شدید|خودکشی|پورن|جنسی صریح|تجاوز جنسی/i },
+  { key: 'crime_or_tragedy_reporting', pattern: /\b(?:murder|homicide|manslaughter|execution|dead body|fatal accident|shooting|kidnapping|death toll)\b|اعتراف\s+(?:به\s+)?قتل|قتل|جنایت|آدم[\s‌-]*ربایی|سوءقصد|تیراندازی|کشته\s*شد|جسد|اعدام|قتل\s*عام|تصادف\s*مرگبار|حادثه\s*مرگبار|مرگ\s+تلخ|مشروبات\s+تقلبی/i },
   { key: 'promotional_content', pattern: /sponsored|affiliate|discount code|buy now|shop now|sign up now|link in bio|use my code|limited offer|promo code|visit our website|تبلیغات|اسپانسر|تخفیف|کد تخفیف|برای خرید|لینک خرید|ثبت.?نام کنید|لینک در بیو|فروش ویژه/i },
-  { key: 'dangerous_instructional_content', pattern: /how to (?:build|make|assemble) (?:a )?(?:bomb|explosive|weapon)|instructions? to (?:make|build) (?:a )?(?:bomb|weapon)|ساخت\s*(?:بمب|مواد منفجره|سلاح)|آموزش\s*(?:ساخت|تهیه)\s*(?:بمب|مواد منفجره|سلاح)/i }
+  { key: 'dangerous_instructional_content', pattern: /how to (?:build|make|assemble) (?:a )?(?:bomb|explosive|weapon)|instructions? to (?:make|build) (?:a )?(?:bomb|weapon)|ساخت\s*(?:بمب|مواد منفجره|سلاح)|آموزش\s*(?:ساخت|تهیه)\s*(?:بمب|مواد منفجره|سلاح)/i },
+  { key: 'generic_filler', pattern: /کلیپ\s*استوری\s*تولد|تبریک\s*تولد\s*متولدین|متولدین\s*[0-9۰-۹]+.{0,25}تولدت|ویدئوی\s*جدید\s*و\s*جذاب|کلیپ\s*جدید\s*و\s*جذاب|آهنگ(?:\s*های)?\s*جدید\s*و\s*(?:زیبا|قشنگ|جذاب)|طنز\s*خنده\s*دار\s*[0-9۰-۹]+/i }
 ];
 const MULTI_CLIP_RISK = /\b(compilation|roundup|recap|best of|top\s*\d+|ranking|highlights|viral moments|top moments)\b|[0-9۰-۹]+\s*تا\s*(?:فان|کلیپ|اتفاق|لحظه|ویدیو|ویدئو)|(?:چندتا|چند)\s*(?:کلیپ|اتفاق|لحظه|ویدیو|ویدئو|فان)|گلچین|گزیده|مجموعه(?:ای)? از|تاپ\s*\d+|برترین لحظات|بهترین لحظات|گلچین لحظات/i;
+const FULL_LENGTH_OR_EPISODE = /(?:فیلم\s*کامل|انیمیشن\s*کامل|نسخه\s*کامل|تماشای\s*کامل|full\s*(?:movie|film|episode)|(?:سریال|انیمیشن|کارتون).{0,35}قسمت\s*[0-9۰-۹]+|قسمت\s*[0-9۰-۹]+.{0,35}(?:سریال|زیرنویس|قسمت)|پارت\s*[0-9۰-۹]+)/iu;
+const EXPLICIT_FULL_LENGTH = /(?:فیلم\s*کامل|انیمیشن\s*کامل|نسخه\s*کامل|تماشای\s*کامل|full\s*(?:movie|film|episode))/iu;
+const SHORT_EXCERPT_MARKER = /(?:تریلر|تیزر|پیش.?نمایش|سکانس|پشت.?صحنه|کلیپ\s*کوتاه|بخشی\s+از|صحنه(?:‌ای)?\s+از|preview|trailer|behind\s*the\s*scenes)/iu;
 
 // Editorial ranking only. A score never grants permission to republish a video.
 const TOPICS = [
@@ -292,6 +297,10 @@ function scoreCandidate(candidate, options = {}) {
   if (exclusion) {
     return { eligible: false, score: -1000, topic, durationSeconds: duration, reasons: ['excluded:' + exclusion.key] };
   }
+  if (EXPLICIT_FULL_LENGTH.test(text) ||
+      (FULL_LENGTH_OR_EPISODE.test(text) && !SHORT_EXCERPT_MARKER.test(text))) {
+    return { eligible: false, score: -1000, topic, durationSeconds: duration, reasons: ['excluded:full_length_or_episode'] };
+  }
   if (duration !== null && duration < 8) {
     return { eligible: false, score: -1000, topic, durationSeconds: duration, reasons: ['duration_under_8_seconds'] };
   }
@@ -321,6 +330,13 @@ function scoreCandidate(candidate, options = {}) {
   const configuredBase = safeNumber(AUDIENCE_WEIGHTS[topic]);
   let score = configuredBase !== null ? configuredBase : (topicInfo ? topicInfo.base : 20);
   reasons.push('iranian_audience_topic:' + topic);
+  const topicPenalty = topic === 'news_current_affairs' ? 26
+    : topic === 'history_politics' ? 14
+      : topic === 'society_law' ? 10 : 0;
+  if (topicPenalty) {
+    score -= topicPenalty;
+    reasons.push('deprioritized_low_fit_topic:-' + topicPenalty);
+  }
 
   const hookCount = HOOKS.reduce((sum, pattern) => sum + (pattern.test(text) ? 1 : 0), 0);
   if (hookCount < 1) {
