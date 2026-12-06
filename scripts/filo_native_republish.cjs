@@ -1335,6 +1335,81 @@ function buildCandidateDetailCheckQueue(ranked = [], accelerationQualified = [])
   return { permissionHintFallback, candidatesForDetailCheck: queue };
 }
 
+function buildCandidateReserve(state, ranked = [], now = Date.now()) {
+  const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
+  const prior = Array.isArray(state && state.candidateReserve) ? state.candidateReserve : [];
+  const byCode = new Map();
+  const statusPriority = {
+    measured_velocity_qualified: 4,
+    trend_popularity_fallback: 3,
+    measured_velocity_watch: 2,
+    awaiting_independent_samples: 1
+  };
+
+  for (const previous of prior) {
+    const code = String(previous && previous.sourceCode || '').trim();
+    const observedAt = Date.parse(previous && previous.lastObservedAt || '');
+    if (!code || !Number.isFinite(observedAt) || observedAt > nowMs ||
+        nowMs - observedAt > 6 * 60 * 60 * 1000) continue;
+    byCode.set(code, { ...previous, observedThisCycle: false });
+  }
+
+  for (const entry of Array.isArray(ranked) ? ranked : []) {
+    const code = String(entry && entry.item && entry.item.video_code || '').trim();
+    if (!/^[A-Za-z0-9_-]{5,40}$/.test(code)) continue;
+    const fallbackEligible = isPermissionHintFallbackCandidate(entry);
+    const velocityQualified = Boolean(entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed);
+    const acceleration = entry.accelerationEvidence || {};
+    const reserveStatus = velocityQualified
+      ? 'measured_velocity_qualified'
+      : fallbackEligible
+        ? 'trend_popularity_fallback'
+        : acceleration.metric
+          ? 'measured_velocity_watch'
+          : 'awaiting_independent_samples';
+    const sampleCount = Math.max(
+      Math.trunc(num(entry.momentum && entry.momentum.playsSampleCount, 0)),
+      Math.trunc(num(entry.momentum && entry.momentum.viewsSampleCount, 0)),
+      Math.trunc(num(acceleration.sampleCount, 0))
+    );
+    byCode.set(code, {
+      sourceCode: code,
+      sourceTitle: String(entry.item.title || '').slice(0, 180),
+      sourceUrl: 'https://ifilo.net/v/' + encodeURIComponent(code),
+      feedTag: String(entry.item.feed_tag || ''),
+      feedTagLabel: String(entry.item.feed_tag_label || entry.item.category_name || ''),
+      ageHours: Number.isFinite(Number(entry.ageHours)) ? Math.round(Number(entry.ageHours) * 100) / 100 : null,
+      playCount: entry.playMetric && entry.playMetric.available ? entry.playMetric.value : null,
+      viewCount: entry.viewMetric && entry.viewMetric.available ? entry.viewMetric.value : null,
+      measuredMetric: acceleration.metric || null,
+      velocityPerMinute: Number.isFinite(Number(acceleration.velocityPerMinute))
+        ? Number(acceleration.velocityPerMinute) : null,
+      accelerationPerMinute: Number.isFinite(Number(acceleration.accelerationPerMinute))
+        ? Number(acceleration.accelerationPerMinute) : null,
+      sampleCount,
+      externalTopicKey: entry.externalTopicKey || null,
+      externalTopicTrendScore: Number(entry.externalTopicTrendScore) || 0,
+      topicDemandScore: Number(entry.topicDemandScore) || 0,
+      editorialQualityScore: Number(entry.editorialQualityScore ?? (entry.editorialQuality && entry.editorialQuality.score)) || 0,
+      rankingScore: Number(entry.rankingScore) || 0,
+      reserveStatus,
+      requiresLiveDetailAndPermissionRecheck: true,
+      observedThisCycle: true,
+      lastObservedAt: new Date(nowMs).toISOString()
+    });
+  }
+
+  const reserve = [...byCode.values()]
+    .sort((a, b) =>
+      (statusPriority[b.reserveStatus] || 0) - (statusPriority[a.reserveStatus] || 0) ||
+      Number(b.rankingScore || 0) - Number(a.rankingScore || 0) ||
+      Date.parse(b.lastObservedAt || '') - Date.parse(a.lastObservedAt || '')
+    )
+    .slice(0, MAX_CANDIDATE_RESERVE_ITEMS);
+  if (state && typeof state === 'object') state.candidateReserve = reserve;
+  return reserve;
+}
+
 function candidateRecencyMomentumEvidence(entry) {
   const age = Number(entry && entry.ageHours);
   const ageKnown = Number.isFinite(age) && age >= 0;
@@ -4263,6 +4338,29 @@ async function main() {
     // denials must not end the cycle while other sources may still be authorized.
     const { permissionHintFallback, candidatesForDetailCheck } =
       buildCandidateDetailCheckQueue(ranked, accelerationQualified);
+    const candidateReserve = buildCandidateReserve(state, ranked, cycleAt);
+    const reserveStatusCounts = candidateReserve.reduce((counts, item) => {
+      counts[item.reserveStatus] = (counts[item.reserveStatus] || 0) + 1;
+      return counts;
+    }, {});
+    report.discovery.reserveQueue = {
+      candidateCount: candidateReserve.length,
+      maximumRetained: MAX_CANDIDATE_RESERVE_ITEMS,
+      retentionHoursWithoutFreshObservation: 6,
+      statusCounts: reserveStatusCounts,
+      topCandidates: candidateReserve.slice(0, 10).map(item => ({
+        sourceCode: item.sourceCode,
+        title: item.sourceTitle,
+        status: item.reserveStatus,
+        measuredMetric: item.measuredMetric,
+        velocityPerMinute: item.velocityPerMinute,
+        views: item.viewCount,
+        plays: item.playCount,
+        trendScore: item.externalTopicTrendScore,
+        editorialQualityScore: item.editorialQualityScore,
+        observedThisCycle: item.observedThisCycle
+      }))
+    };
     report.discovery.rankedCandidates = ranked.length;
     report.discovery.measuredCandidates = ranked.filter(entry => entry.hasMeasuredGrowth).length;
     report.discovery.accelerationFilter = {
@@ -4780,7 +4878,10 @@ module.exports = {
   shouldStartPublishingCycle,
   ageHours,
   isWithinFiloLookback,
+  isWithinFiloTrendBackfillWindow,
   feedCandidateEligible,
+  editorialQualityAssessment,
+  buildCandidateReserve,
   isMetadataValidationRejectionReason,
   hasRetryableMetadataRejection,
   isSourceAlreadyAttempted,
