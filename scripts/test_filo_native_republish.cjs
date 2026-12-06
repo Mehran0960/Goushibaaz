@@ -384,6 +384,18 @@ const staleStrongMomentum = candidateRecencyMomentumEvidence({
   accelerationEvidence: { passed:true, velocityPerMinute:0.13, accelerationPerMinute:0.02, sampleCount:6, metric:'views' }
 });
 assert.equal(staleStrongMomentum.passed,true);
+const sevenDayBoundaryMomentum = candidateRecencyMomentumEvidence({
+  ageHours: 168,
+  accelerationEvidence: { passed:true, velocityPerMinute:0.05, accelerationPerMinute:-0.05, sampleCount:3, metric:'views' }
+});
+assert.equal(sevenDayBoundaryMomentum.passed,true,
+  'dated content at the seven-day edge meets the documented base velocity floor; acceleration is a bonus, not a hard veto');
+const belowVelocityFloor = candidateRecencyMomentumEvidence({
+  ageHours: 96,
+  accelerationEvidence: { passed:true, velocityPerMinute:0.049, accelerationPerMinute:0.2, sampleCount:6, metric:'views' }
+});
+assert.equal(belowVelocityFloor.passed,false,
+  'positive acceleration must not rescue a measured velocity below the minimum floor');
 
 const permissionHintFallbackEligible = {
   item: { can_republish: 1, title: 'ویدئوی دارای مجوز بازنشر' },
