@@ -7,6 +7,14 @@ on:
       - ".github/workflows/validate-filo-publisher.yml"
       - ".github/workflows/filo-native-republish.yml"
       - "scripts/filo_publish_cc0.cjs"
+      - "scripts/original_puzzle_queue.cjs"
+      - "scripts/test_original_puzzle_queue.cjs"
+      - "scripts/original_puzzle_video.cjs"
+      - "scripts/original_puzzle_queue.cjs"
+      - "scripts/test_original_puzzle_queue.cjs"
+      - "content/original-puzzle-bank.json"
+      - "scripts/test_original_puzzle_video.cjs"
+      - "content/original-puzzle-bank.json"
       - "scripts/trend_discovery.cjs"
       - "scripts/test_trend_discovery.cjs"
       - "scripts/filo_global_search.cjs"
@@ -79,10 +87,14 @@ jobs:
       - name: Install FFmpeg and Persian fonts for end-card regression
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-noto-core
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core espeak-ng
       - name: Validate JavaScript and shell syntax
         run: |
           node --check scripts/filo_publish_cc0.cjs
+          node --check scripts/original_puzzle_queue.cjs
+          node --check scripts/original_puzzle_video.cjs
+          node --check scripts/test_original_puzzle_queue.cjs
+          node --check scripts/test_original_puzzle_video.cjs
           node --check scripts/filo_url_import.cjs
           node --check scripts/test_filo_url_import.cjs
           node --check scripts/editorial_content.cjs
@@ -116,6 +128,8 @@ jobs:
       - name: Run JavaScript regression tests
         run: |
           node scripts/test_filo_url_import.cjs
+          node scripts/test_original_puzzle_queue.cjs
+          node scripts/test_original_puzzle_video.cjs
           node scripts/test_editorial_content.cjs
           node scripts/test_filo_endcard.cjs
           node scripts/test_shared_publish.cjs
