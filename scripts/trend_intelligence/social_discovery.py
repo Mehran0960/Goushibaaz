@@ -46,10 +46,9 @@ YOUTUBE_SEARCH_INTERVAL_SECONDS = 48 * 60
 YOUTUBE_DAILY_SEARCH_BUDGET = 30
 TELEGRAM_CHANNELS_PER_SCAN = 24
 YOUTUBE_CHART_BUCKETS_PER_SCAN = 24
-TREND_SCAN_WINDOW_SECONDS = 15 * 60
-# The scheduled free scanner runs every two hours; using its actual cadence avoids
-# selecting the same base web query after an exact multiple of 15-minute buckets.
-BING_ROTATION_WINDOW_SECONDS = 2 * 60 * 60
+TREND_SCAN_WINDOW_SECONDS = 60 * 60
+# Keep all rotating source batches aligned with the actual hourly GitHub schedule.
+BING_ROTATION_WINDOW_SECONDS = 60 * 60
 # One-time conservative estimate for quota already spent before the ledger existed.
 # The saved ledger carries forward afterward; the estimate is only used if no ledger exists.
 QUOTA_BOOTSTRAP_MONTH = "2026-10"
@@ -1389,9 +1388,8 @@ def main(force_fallback=False, _quota_ledger=None, _previous_payload=None):
         # Use Bing only if Firecrawl's keyless/API request actually fails.
         # Firecrawl keyless currently provides a free monthly search allowance.
         # This is discovery-only; media acquisition still happens downstream.
-        # Search the complete multi-platform web pool. Rotate on the free
-        # scanner's two-hour schedule (not the 15-minute source-batch window),
-        # while preserving a Persian-first mix in every three-query batch.
+        # Search the complete multi-platform web pool. Rotate on the scanner's
+        # hourly schedule while preserving a Persian-first mix in every three-query batch.
         found = telegram_repost_candidates()
         fallback_queries = select_language_weighted_queries(
             QUERIES, now, BING_FALLBACK_SEARCHES_PER_RUN,
