@@ -250,7 +250,6 @@ const socialState = {};
 const socialItem = (shares, likes, minutesAfterBase) => ({
   video_code: 'Social01',
   title: 'ویدئوی فارسی با تعامل اجتماعی',
-  visit_count: 10000,
   share_count: shares,
   favorite_count: likes,
   created_at: new Date(metricBaseAt - 24 * 3600000).toISOString(),
@@ -268,7 +267,6 @@ const likesOnlyState = {};
 const likesOnlyItem = (likes, minutesAfterBase) => ({
   video_code: 'Likes001',
   title: 'ویدئوی فارسی با پسندیدن بالا',
-  visit_count: 10000,
   favorite_count: likes,
   created_at: new Date(metricBaseAt - 24 * 3600000).toISOString(),
   lastMetricsFetchedAt: new Date(metricBaseAt + minutesAfterBase * 60000).toISOString()
