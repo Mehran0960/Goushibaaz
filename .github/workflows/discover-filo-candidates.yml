@@ -5,6 +5,7 @@ on:
   schedule:
     - cron: "17 */2 * * *"
   push:
+    branches: [main]
     paths:
       - ".github/workflows/discover-filo-candidates.yml"
       - "scripts/platform_scout.cjs"
@@ -542,11 +543,13 @@ jobs:
         run: |
           node --check scripts/merge_short_candidates.cjs
           node scripts/merge_short_candidates.cjs
+          mkdir -p state
+          cp out/shorts-priority.json state/shorts-priority.json
       - name: Commit trend snapshots
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/trends.json state/platform-trends.json
+          git add state/trends.json state/platform-trends.json state/shorts-priority.json
           if ! git diff --cached --quiet; then
             git commit -m "Update Persian-first Shorts trend snapshots"
           fi
