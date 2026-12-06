@@ -74,6 +74,30 @@ const trendIntelligence = {
       rights_status: 'not_assessed'
     },
     {
+      platform: 'telegram',
+      source: 'telegram_share_count',
+      title: 'ویدئوی فارسی با تعداد اشتراک‌گذاری بالا',
+      url: 'https://t.me/example/share-tier',
+      published_at: '2026-12-06T15:30:00.000Z',
+      discovered_at: '2026-12-06T16:20:00.000Z',
+      views: 850,
+      shares: 80,
+      rights_status: 'not_assessed'
+    },
+    {
+      platform: 'youtube',
+      source: 'youtube_view_velocity',
+      title: 'ویدئوی فارسی با سرعت بازدید و اشتراک بالا',
+      url: 'https://www.youtube.com/watch?v=view-tier-share',
+      published_at: '2026-12-06T15:30:00.000Z',
+      discovered_at: '2026-12-06T16:20:00.000Z',
+      views: 85000,
+      shares: 900,
+      views_velocity_per_hour: 420,
+      views_velocity_kind: 'observed',
+      rights_status: 'not_assessed'
+    },
+    {
       platform: 'youtube',
       source: 'youtube_global_chart',
       title: 'He is so good.🔥 #shorts',
@@ -152,6 +176,19 @@ assert.equal(reserve.candidates.some(item => item.title === 'ویدئوی قدی
   'relative publication ages such as three years ago must be parsed and excluded');
 assert.equal(reserve.candidates.some(item => item.candidateTier === 'trend_plus_popularity'), true,
   'high current views plus a strong trend signal must be retained when trusted velocity samples are unavailable');
+const shareFallbackCandidate = reserve.candidates.find(item => item.url === 'https://t.me/example/share-tier');
+assert.ok(shareFallbackCandidate,
+  'a Persian candidate with high shares and no measured play/view velocity must remain in the cross-platform reserve');
+assert.equal(shareFallbackCandidate.candidateTier, 'share_popularity_fallback');
+assert.equal(shareFallbackCandidate.rankTier, 3);
+assert.equal(shareFallbackCandidate.shares, 80);
+const viewVelocityBeatsShares = reserve.candidates.find(item => item.url === 'https://www.youtube.com/watch?v=view-tier-share');
+assert.ok(viewVelocityBeatsShares);
+assert.equal(viewVelocityBeatsShares.candidateTier, 'view_velocity',
+  'measured view velocity must outrank even a much higher cumulative share count');
+assert.equal(reserve.candidates.indexOf(shareFallbackCandidate) <
+  reserve.candidates.findIndex(item => item.candidateTier === 'trend_plus_popularity'), true,
+  'share fallback must rank above trend-plus-popularity fallback');
 assert.equal(reserve.summary.publicationReady, 0,
   'social discovery or a trend score alone must never authorize publication');
 assert.equal(reserve.summary.rightsPending, reserve.candidates.length);
@@ -254,6 +291,7 @@ const shortsAndNativeReserve = buildCandidateReserve({
       ageHours: 1,
       viewCount: 4000,
       playCount: 1700,
+      shareCount: 65,
       measuredMetric: 'plays',
       velocityPerMinute: 4,
       lastObservedAt: '2026-12-06T16:25:00.000Z'
@@ -287,6 +325,8 @@ const nativeCandidate = shortsAndNativeReserve.candidates.find(item => item.url 
 assert.ok(nativeCandidate);
 assert.equal(nativeCandidate.platform, 'filo');
 assert.equal(nativeCandidate.candidateTier, 'play_velocity');
+assert.equal(nativeCandidate.shares, 65,
+  'native share counts must be carried into the shared multi-platform candidate reserve');
 assert.equal(nativeCandidate.publicationReady, false,
   'native permission hints are discovery evidence only; the Filo detail endpoint still owns publication authorization');
 
