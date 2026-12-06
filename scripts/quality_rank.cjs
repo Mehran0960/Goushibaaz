@@ -247,7 +247,7 @@ function candidateGrowthEvidence(candidate) {
   // with a flattering view counter or cumulative-popularity proxy.
   if (playMeasured) {
     return {
-      tier: playRate > 0 ? 4 : 0,
+      tier: playRate > 0 ? 4 : -1,
       metric: 'plays',
       velocity: playRate,
       acceleration: playAcceleration ?? Number.NEGATIVE_INFINITY
@@ -255,7 +255,7 @@ function candidateGrowthEvidence(candidate) {
   }
   if (viewMeasured) {
     return {
-      tier: viewRate > 0 ? 3 : 0,
+      tier: viewRate > 0 ? 3 : -1,
       metric: 'views',
       velocity: viewRate,
       acceleration: viewAcceleration ?? Number.NEGATIVE_INFINITY
@@ -264,7 +264,7 @@ function candidateGrowthEvidence(candidate) {
 
   if (shareMeasured) {
     return {
-      tier: shareRate > 0 ? 2 : 0,
+      tier: shareRate > 0 ? 2 : -1,
       metric: 'shares',
       velocity: shareRate,
       acceleration: shareAcceleration ?? Number.NEGATIVE_INFINITY
