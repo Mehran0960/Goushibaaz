@@ -184,16 +184,16 @@ function candidateGrowthEvidence(item, now = Date.now()) {
   // A measured higher-priority counter is authoritative even when flat or
   // negative. Do not let a lower-priority metric or popularity proxy hide it.
   if (playEvidence) {
-    return { tier: playEvidence.velocityPerHour > 0 ? 6 : 0, metric: 'plays', ...playEvidence };
+    return { tier: playEvidence.velocityPerHour > 0 ? 6 : -1, metric: 'plays', ...playEvidence };
   }
   if (viewEvidence) {
-    return { tier: viewEvidence.velocityPerHour > 0 ? 5 : 0, metric: 'views', ...viewEvidence };
+    return { tier: viewEvidence.velocityPerHour > 0 ? 5 : -1, metric: 'views', ...viewEvidence };
   }
   if (shareEvidence) {
-    return { tier: shareEvidence.velocityPerHour > 0 ? 4 : 0, metric: 'shares', ...shareEvidence };
+    return { tier: shareEvidence.velocityPerHour > 0 ? 4 : -1, metric: 'shares', ...shareEvidence };
   }
   if (likeEvidence) {
-    return { tier: likeEvidence.velocityPerHour > 0 ? 3 : 0, metric: 'likes', ...likeEvidence };
+    return { tier: likeEvidence.velocityPerHour > 0 ? 3 : -1, metric: 'likes', ...likeEvidence };
   }
 
   const views = counterValue(candidate, ['visit_count', 'view_count', 'views', 'visits']);
