@@ -108,6 +108,34 @@ const reserve = buildReserve({
       }
     }
   },
+  shortsPriority: {
+    generated_at: current,
+    candidates: [
+      {
+        source_platform: 'youtube_shorts',
+        source_url: 'https://www.youtube.com/shorts/shorts001',
+        title: 'ویدئوی فارسی از رادار شورتز با سرعت مشاهده‌شده',
+        views: 33000,
+        age_hours: 5,
+        observed_views_per_hour: 140,
+        views_per_hour_proxy: 500,
+        rights_decision: 'pending_rights_review',
+        republish_eligible: false
+      },
+      {
+        source_platform: 'social',
+        source: 'web_indexed_reel',
+        source_url: 'https://www.instagram.com/reel/insta001',
+        title: 'واکنش غیرمنتظره در یک ویدئوی ترند فارسی',
+        views: 62000,
+        age_hours: 3,
+        trend_score: 5,
+        views_per_hour_proxy: 800,
+        rights_decision: 'pending_rights_review',
+        republish_eligible: false
+      }
+    ]
+  },
   nativeLedger: {
     updatedAt: current,
     candidateReserve: [{
@@ -139,6 +167,23 @@ assert.equal(external.publicationAuthorized, false);
 assert.equal(external.publicationStatus, 'discovery_only_rights_pending');
 assert.equal(external.requiresIndependentRightsCheck, true,
   'external platform popularity must not grant Filo reuse rights');
+
+const youtubeShort = reserve.items.find(item => item.canonicalUrl === 'https://youtube.com/shorts/shorts001');
+assert.equal(youtubeShort.platform, 'youtube');
+assert.equal(youtubeShort.metricType, 'views');
+assert.equal(youtubeShort.velocityPerHour, 140,
+  'the observed Shorts view-rate field is trusted as view velocity');
+assert.equal(youtubeShort.publicationAuthorized, false,
+  'Shorts candidates remain rights-gated even when they have observed view velocity');
+
+const instagramReel = reserve.items.find(item => item.canonicalUrl === 'https://instagram.com/reel/insta001');
+assert.equal(instagramReel.platform, 'instagram',
+  'social source platform must be inferred from its source URL when the record only says social');
+assert.equal(instagramReel.rankingTier, 3,
+  'a trend-marked, high-view Shorts-scout lead can enter the third fallback tier');
+assert.equal(instagramReel.metricType, null,
+  'a views-per-hour proxy must never be treated as observed velocity');
+assert.equal(instagramReel.publicationStatus, 'discovery_only_rights_pending');
 
 const native = reserve.items.find(item => item.canonicalUrl === 'https://ifilo.net/v/Native01');
 assert.equal(native.publicationStatus, 'native_permission_hint_only_requires_live_detail_check');
