@@ -686,7 +686,7 @@ const stalledViewShareBase = {
   video_code:'ShareAfterFlatView01',
   title:'مهارت ورزشی با رشد اشتراک',
   create_date:'۲ ساعت پیش',
-  play_count:0,
+  play_count:200,
   visit_count:100,
   share_count:0
 };
@@ -703,6 +703,9 @@ const stalledViewShareRank = rankCandidatesByMomentum(
 assert.equal(stalledViewShareRank.length,1);
 assert.equal(stalledViewShareRank[0].viewCounterStalled,true,
   'a view counter unchanged across three independent samples must be marked stalled');
+assert.equal(stalledViewShareRank[0].playCounterStalled,true,
+  'a nonzero play counter unchanged across the full trailing window must be marked stalled');
+assert.equal(stalledViewShareRank[0].playCounterZeroStalled,false);
 assert.equal(stalledViewShareRank[0].accelerationEvidence.metric,'shares',
   'measured share velocity may be used when play count is zero-stalled and views are demonstrably flat');
 assert.equal(stalledViewShareRank[0].growthGatePassed,true);
@@ -712,7 +715,7 @@ const likesMetricBase = {
   video_code:'LikeRate01',
   title:'ویدئوی فارسی با رشد علاقه‌مندی',
   create_date:'۲ ساعت پیش',
-  play_count:0,
+  play_count:200,
   visit_count:100,
   share_count:20,
   favorite_count:0
@@ -736,6 +739,8 @@ const likeFallbackRank = rankCandidatesByMomentum(
 assert.equal(likeFallbackRank.length,1);
 assert.equal(likeFallbackRank[0].viewCounterStalled,true);
 assert.equal(likeFallbackRank[0].shareCounterStalled,true);
+assert.equal(likeFallbackRank[0].playCounterStalled,true,
+  'a nonzero flat play counter must allow the lower-priority like fallback');
 assert.equal(likeFallbackRank[0].accelerationEvidence.metric,'likes');
 assert.equal(likeFallbackRank[0].growthGatePassed,true,
   'a measured like breakout may qualify only after play, view and share counters are flat');
