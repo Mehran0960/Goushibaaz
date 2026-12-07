@@ -40,9 +40,8 @@ const COVER_FILE = path.join(VIDEO_DIR, 'filo-video-cover.jpg');
 const MAX_SOURCE_BYTES = 45_000_000;
 const CONTENT_POLICY = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'config', 'content-policy.json'), 'utf8'));
 const DRY_RUN = /^(1|true|yes)$/i.test(process.env.DRY_RUN || '');
-const ORIGINAL_CONTENT_ONLY = /^(1|true|yes)$/i.test(process.env.ORIGINAL_CONTENT_ONLY || '');
-const ORIGINAL_PUZZLE_FALLBACK_ENABLED =
-  /^(1|true|yes)$/i.test(process.env.FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK || '');
+const ORIGINAL_CONTENT_ONLY = false; // Owner instruction: only previously published third-party videos.
+const ORIGINAL_PUZZLE_FALLBACK_ENABLED = false; // Hard-disabled: no in-house generated content.
 const PEXELS_AUTOMATED_REPUBLISH_APPROVED =
   /^(1|true|yes)$/i.test(process.env.PEXELS_AUTOMATED_REPUBLISH_APPROVED || '');
 const FILO_PROFILE = CONTENT_POLICY.platform_profiles && CONTENT_POLICY.platform_profiles.filo || {};

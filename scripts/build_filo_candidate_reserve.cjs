@@ -23,7 +23,7 @@ const MIN_HISTORY_SAMPLES = 3;
 const MIN_HISTORY_SPAN_MS = 10 * 60 * 1000;
 const MAX_ACCELERATION_BURST_GAP_MS = 2 * 60 * 1000;
 const MIN_ACCELERATION_INTERVAL_MS = 4 * 60 * 1000;
-const MAX_RESERVE_CANDIDATES = 200;
+const MAX_RESERVE_CANDIDATES = 500;
 const PERSIAN_LETTER = /[\u0600-\u06FF]/u;
 
 function firstDefined(object, keys) {
@@ -504,56 +504,54 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     : null;
   const hasHighSocialEngagement = socialEngagementRatePercent !== null &&
     socialEngagementRatePercent >= 1;
-  let rankTier = 8;
+  let rankTier = 12;
   let candidateTier = 'watchlist';
   if (!hasRankingAge && hasPositiveMeasuredVelocity) {
     candidateTier = 'measured_velocity_age_unverified';
   }
-  // Strict order: measured plays > measured views > measured shares > measured likes.
-  // A trusted flat higher-priority counter blocks lower-priority fallbacks. If
-  // no velocity is measurable, weighted social engagement precedes trend/popularity.
-  if (hasRankingAge && playMetricAvailable) {
-    if (playGrowthVerified) {
-      rankTier = 1;
-      candidateTier = 'play_velocity';
-    } else {
-      candidateTier = 'no_positive_play_velocity';
-    }
-  } else if (hasRankingAge && viewMetricAvailable) {
-    if (viewGrowthVerified) {
-      rankTier = 2;
-      candidateTier = 'view_velocity';
-    } else {
-      candidateTier = 'no_positive_view_velocity';
-    }
-  } else if (hasRankingAge && shareMetricAvailable) {
-    if (shareGrowthVerified) {
-      rankTier = 3;
-      candidateTier = 'share_velocity';
-    } else {
-      candidateTier = 'no_positive_share_velocity';
-    }
-  } else if (hasRankingAge && likeMetricAvailable) {
-    if (likeGrowthVerified) {
-      rankTier = 4;
-      candidateTier = 'like_velocity';
-    } else {
-      candidateTier = 'no_positive_like_velocity';
-    }
-  } else if (hasRankingAge && hasHighSocialEngagement && !staleSignal) {
+
+  // Positive measured velocity comes first. If no positive measured rate is
+  // available, use current seven-day cumulative counters in the same hierarchy.
+  // A flat/stalled higher-priority counter must not suppress a useful fallback.
+  if (hasRankingAge && playGrowthVerified) {
+    rankTier = 1;
+    candidateTier = 'play_velocity';
+  } else if (hasRankingAge && viewGrowthVerified) {
+    rankTier = 2;
+    candidateTier = 'view_velocity';
+  } else if (hasRankingAge && shareGrowthVerified) {
+    rankTier = 3;
+    candidateTier = 'share_velocity';
+  } else if (hasRankingAge && likeGrowthVerified) {
+    rankTier = 4;
+    candidateTier = 'like_velocity';
+  } else if (hasFreshAge && plays !== null && plays > 0) {
     rankTier = 5;
+    candidateTier = 'cumulative_play_fallback';
+  } else if (hasFreshAge && views !== null && views > 0) {
+    rankTier = 6;
+    candidateTier = 'cumulative_view_fallback';
+  } else if (hasFreshAge && shares !== null && shares > 0) {
+    rankTier = 7;
+    candidateTier = 'cumulative_share_fallback';
+  } else if (hasFreshAge && likes !== null && likes > 0) {
+    rankTier = 8;
+    candidateTier = 'cumulative_like_fallback';
+  } else if (hasRankingAge && hasHighSocialEngagement && !staleSignal) {
+    rankTier = 9;
     candidateTier = 'social_engagement';
   } else if (hasRankingAge && views !== null && views >= MIN_TREND_FALLBACK_VIEWS &&
       trendScore >= MIN_TREND_FALLBACK_SCORE && !staleSignal) {
-    rankTier = 6;
+    rankTier = 10;
     candidateTier = 'trend_plus_popularity';
   } else if (isShortsDiscoveryLead && hasFreshAge && views !== null &&
       views >= MIN_POPULAR_SHORTS_WATCHLIST_VIEWS && !staleSignal) {
-    rankTier = 7;
+    rankTier = 11;
     candidateTier = 'popular_shorts_watchlist';
   }
 
-  const signalEligible = rankTier <= 7 || (!hasRankingAge && hasPositiveMeasuredVelocity);
+  const signalEligible = rankTier <= 11 || (!hasRankingAge && hasPositiveMeasuredVelocity);
+  if (!signalEligible) return null;  const signalEligible = rankTier <= 7 || (!hasRankingAge && hasPositiveMeasuredVelocity);
   if (!signalEligible) return null;
 
   const rawRightsStatus = rightsState(item);
@@ -633,10 +631,20 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
 
 function candidateSort(a, b) {
   if (a.rankTier !== b.rankTier) return a.rankTier - b.rankTier;
-  for (const key of ['playsPerHour', 'viewsPerHour', 'sharesPerHour', 'likesPerHour', 'socialEngagementRatePercent']) {
-    const rateA = a[key] ?? -1;
-    const rateB = b[key] ?? -1;
-    if (rateA !== rateB) return rateB - rateA;
+  const cumulativeMetricByTier = { 5: 'plays', 6: 'views', 7: 'shares', 8: 'likes' };
+  const cumulativeMetric = cumulativeMetricByTier[a.rankTier];
+  if (cumulativeMetric) {
+    const countA = a[cumulativeMetric] ?? -1;
+    const countB = b[cumulativeMetric] ?? -1;
+    if (countA !== countB) return countB - countA;
+    const ageA = a.contentAgeHoursAtObservation ?? Number.POSITIVE_INFINITY;
+    const ageB = b.contentAgeHoursAtObservation ?? Number.POSITIVE_INFINITY;
+    if (ageA !== ageB) return ageA - ageB;
+  } else {
+    for (const key of ['playsPerHour', 'viewsPerHour', 'sharesPerHour', 'likesPerHour']) {
+      const rateA = a[key] ?? -1, rateB = b[key] ?? -1;
+      if (rateA !== rateB) return rateB - rateA;
+    }
   }
   const accelerationA = a.momentumAccelerationPerHour2 ?? Number.NEGATIVE_INFINITY;
   const accelerationB = b.momentumAccelerationPerHour2 ?? Number.NEGATIVE_INFINITY;

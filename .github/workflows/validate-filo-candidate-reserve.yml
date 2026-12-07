@@ -1,9 +1,24 @@
 name: Validate Filo candidate reserve
 
 on:
+  push:
+    paths:
+      - "scripts/build_filo_candidate_reserve.cjs"
+      - "scripts/test_filo_candidate_reserve.cjs"
+      - "scripts/filo_candidate_ranking.py"
+      - "scripts/test_filo_candidate_ranking.py"
+      - "scripts/filo_native_republish.cjs"
+      - "scripts/test_filo_native_republish.cjs"
+      - ".github/workflows/validate-filo-candidate-reserve.yml"
   pull_request:
     paths:
       - "scripts/build_filo_candidate_reserve.cjs"
+      - "scripts/test_filo_candidate_reserve.cjs"
+      - "scripts/filo_candidate_ranking.py"
+      - "scripts/test_filo_candidate_ranking.py"
+      - "scripts/filo_native_republish.cjs"
+      - "scripts/test_filo_native_republish.cjs"
+      - ".github/workflows/validate-filo-candidate-reserve.yml"
       - "scripts/test_filo_candidate_reserve.cjs"
       - ".github/workflows/refresh-filo-candidate-reserve.yml"
       - ".github/workflows/validate-filo-candidate-reserve.yml"
@@ -33,3 +48,5 @@ jobs:
           node scripts/test_filo_candidate_reserve.cjs
           node --check scripts/filo_native_republish.cjs
           node scripts/test_filo_native_republish.cjs
+          python -m py_compile scripts/filo_candidate_ranking.py scripts/test_filo_candidate_ranking.py
+          python scripts/test_filo_candidate_ranking.py

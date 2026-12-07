@@ -331,16 +331,19 @@ const shortsPopularityReserve = buildCandidateReserve({
   },
   now
 });
-assert.equal(shortsPopularityReserve.candidates.length, 1,
-  'only recent high-popularity Shorts enter the lower-priority watchlist without verified velocity');
-assert.equal(shortsPopularityReserve.candidates[0].candidateTier, 'popular_shorts_watchlist');
-assert.equal(shortsPopularityReserve.candidates[0].rankTier, 7);
+assert.equal(shortsPopularityReserve.candidates.length, 2,
+  'recent Shorts with positive cumulative views remain in the popularity fallback reserve even when measured velocity is unavailable');
+assert.equal(shortsPopularityReserve.candidates[0].candidateTier, 'cumulative_view_fallback');
+assert.equal(shortsPopularityReserve.candidates[0].rankTier, 6);
+assert.equal(shortsPopularityReserve.candidates[1].candidateTier, 'cumulative_view_fallback');
 assert.equal(shortsPopularityReserve.candidates[0].viewsPerHour, null,
   'an estimated view-rate proxy must not be relabelled as measured growth');
 assert.equal(shortsPopularityReserve.candidates[0].viewsPerHourProxy, 10166.7);
 assert.equal(shortsPopularityReserve.candidates[0].publicationReady, false,
   'the Shorts watchlist is discovery-only until item-level rights and import checks pass');
-assert.ok(shortsPopularityReserve.candidates[0].publicationBlockers.includes('item_level_republication_rights_not_verified'));
+assert.ok(shortsPopularityReserve.candidates.every(item =>
+  item.publicationBlockers.includes('item_level_republication_rights_not_verified')),
+  'higher cumulative views only improve reserve rank and never bypass item-level rights');
 
 const duplicateTitleReserve = buildCandidateReserve({
   trendIntelligence: {
@@ -498,11 +501,11 @@ assert.equal(byTitle('ویدئوی فارسی با تاریخچه پسندیدن
 assert.equal(byTitle('ویدئوی فارسی با شتاب اشتراک‌گذاری بالا').candidateTier, 'share_velocity');
 assert.equal(byTitle('ویدئوی فارسی با شتاب اشتراک‌گذاری بالا').sharesPerHour, 12);
 assert.equal(byTitle('ویدئوی فارسی با شتاب پسندیدن بالا').candidateTier, 'like_velocity');
-assert.equal(byTitle('ویدئوی فارسی با تعامل اجتماعی بالا').candidateTier, 'social_engagement');
+assert.equal(byTitle('ویدئوی فارسی با تعامل اجتماعی بالا').candidateTier, 'cumulative_view_fallback');
 assert.equal(byTitle('ویدئوی فارسی با تعامل اجتماعی بالا').socialEngagementRatePercent, 5);
-assert.equal(byTitle('ویدئوی فارسی با ترند و بازدید بالا').candidateTier, 'trend_plus_popularity');
-assert.equal(byTitle('شمارنده پخش ثابت و آمار بازدید بالاتر'), undefined,
-  'a trusted flat play counter must not fall through to views, engagement, or trend fallback');
+assert.equal(byTitle('ویدئوی فارسی با ترند و بازدید بالا').candidateTier, 'cumulative_view_fallback');
+assert.equal(byTitle('شمارنده پخش ثابت و آمار بازدید بالاتر').candidateTier, 'view_velocity',
+  'a flat play counter must not suppress positive measured view velocity');
 assert.equal(engagementFallbackReserve.summary.publicationReady, 0,
   'engagement and trend evidence must never authorize republication');
 

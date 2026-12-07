@@ -153,6 +153,15 @@ const tooOldCandidate = {
   externalTopicTrendScore: 90,
   topicDemandScore: 80
 };
+const stalledHighViewsFallbackCandidate = {
+  item: { video_code: 'StalledHighViews01', can_republish: true },
+  ageHours: 18,
+  playMetric: { available: true, value: 0 },
+  viewMetric: { available: true, value: 120000 },
+  viewCounterStalled: true,
+  accelerationEvidence: { metric: 'views', velocityPerMinute: 0, sampleCount: 6 },
+  recencyMomentumEvidence: { passed: false, reason: 'age_adjusted_velocity_below_minimum' }
+};
 const highLikesFallbackCandidate = {
   item: { video_code: 'LikeFallback01', can_republish: true },
   ageHours: 18,
@@ -190,17 +199,21 @@ const highAgeWeakPopularityCandidate = {
   topicDemandScore: 0
 };
 const detailQueueResult = buildCandidateDetailCheckQueue(
-  [measuredCandidate, hintedCandidateA, weakMeasuredCandidate, measuredRateWithoutAcceleration, lowTrendCandidate, tooOldCandidate, highLikesFallbackCandidate, highSharesFallbackCandidate, highAgeWeakPopularityCandidate],
+  [measuredCandidate, hintedCandidateA, weakMeasuredCandidate, measuredRateWithoutAcceleration, lowTrendCandidate, tooOldCandidate, stalledHighViewsFallbackCandidate, highLikesFallbackCandidate, highSharesFallbackCandidate, highAgeWeakPopularityCandidate],
   [measuredCandidate]
 );
 assert.deepEqual(
   detailQueueResult.candidatesForDetailCheck.map(entry => entry.item.video_code),
-  ['Measured01', 'WeakMeasured01', 'MeasuredRate01', 'LowTrend01', 'TooOld01', 'Hinted01', 'ShareFallback01', 'LikeFallback01'],
+  ['Measured01', 'WeakMeasured01', 'StalledHighViews01', 'MeasuredRate01', 'LowTrend01', 'TooOld01', 'Hinted01', 'ShareFallback01', 'LikeFallback01'],
   'measured velocity stays first; otherwise rank by plays, views, shares, then likes using the strongest current counter'
 );
-assert.equal(detailQueueResult.permissionHintFallback.length, 7,
+assert.equal(detailQueueResult.permissionHintFallback.length, 8,
   'fallback accepts positive current counters even when measured velocity or trend score is weak');
 assert.deepEqual(absoluteEngagementSnapshot(weakMeasuredCandidate), { metric: 'plays', value: 25 });
+assert.deepEqual(absoluteEngagementSnapshot(stalledHighViewsFallbackCandidate), { metric: 'views', value: 120000 },
+  'a positive cumulative view count stays eligible when the source counter has stalled');
+assert.equal(isPermissionHintFallbackCandidate(stalledHighViewsFallbackCandidate), true,
+  'a stalled counter is not a hard publication-selection veto; live detail permission remains required');
 assert.equal(detailQueueResult.permissionHintFallback[0].item.video_code, 'WeakMeasured01',
   'the highest-priority positive counter leads the fallback queue');
 assert.equal(isPermissionHintFallbackCandidate(highLikesFallbackCandidate), true,

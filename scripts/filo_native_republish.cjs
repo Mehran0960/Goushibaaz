@@ -75,8 +75,8 @@ const CATEGORY_SCAN_BUDGET_MS = 4 * 60 * 1000;
 // back-catalog items may enter a separate trend/velocity review for up to 30 days.
 const CATEGORY_LOOKBACK_HOURS = 7 * 24;
 const CATEGORY_TREND_BACKFILL_HOURS = 30 * 24;
-const MAX_CANDIDATE_RESERVE_ITEMS = 100;
-const CANDIDATE_RESERVE_TTL_MS = 6 * 60 * 60 * 1000;
+const MAX_CANDIDATE_RESERVE_ITEMS = 200;
+const CANDIDATE_RESERVE_TTL_MS = 24 * 60 * 60 * 1000;
 // Suppress overlapping starts while keeping the five-minute discovery cadence.
 const MIN_CYCLE_INTERVAL_MS = 4 * 60 * 1000;
 // 64 first pages + 57 categories x 2 rotating depth pages = 178/180; keep two requests in reserve.
@@ -1482,8 +1482,8 @@ function candidateAccelerationEvidence(entry) {
   };
 }
 const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = CATEGORY_LOOKBACK_HOURS;
-const MAX_PERMISSION_HINT_FALLBACK_CANDIDATES = 12;
-const MAX_PERSISTED_RESERVE_DETAIL_CHECKS = 5;
+const MAX_PERMISSION_HINT_FALLBACK_CANDIDATES = 36;
+const MAX_PERSISTED_RESERVE_DETAIL_CHECKS = 20;
 const MIN_TREND_FALLBACK_VIEW_COUNT = 500;
 const MIN_TREND_FALLBACK_SHARE_COUNT = 20;
 const MIN_TREND_FALLBACK_LIKE_COUNT = 100;
@@ -1521,7 +1521,7 @@ function absoluteEngagementSnapshot(entry = {}) {
     { metric: 'likes', snapshot: entry.likeMetric, stalled: entry.likeCounterStalled === true }
   ];
   for (const counter of counters) {
-    if (counter.stalled || !counter.snapshot || counter.snapshot.available !== true) continue;
+    if (!counter.snapshot || counter.snapshot.available !== true) continue;
     const value = num(counter.snapshot.value, 0);
     if (value > 0) return { metric: counter.metric, value };
   }

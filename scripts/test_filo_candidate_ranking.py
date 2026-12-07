@@ -2,108 +2,68 @@ from filo_candidate_ranking import candidate_sort_key, growth_evidence
 
 
 def main():
-    measured = {
-        "id": "measured-fast",
-        "observed_views_per_hour": 140,
-        "observed_views_acceleration_per_hour2": 4,
-        "views_per_hour_proxy": 180,
+    measured_views = {
+        "id": "measured-views", "observed_views_per_hour": 140,
+        "observed_views_acceleration_per_hour2": 4, "views_per_hour_proxy": 180,
+        "age_hours": 24, "views": 5000,
+    }
+    measured_plays = {
+        "id": "measured-plays", "observed_plays_per_hour": 8,
+        "observed_views_per_hour": 9000, "plays": 100, "views": 900000,
         "age_hours": 24,
-        "vertical_fit": "shorts_vertical_candidate",
-        "format_fit": "language_neutral_candidate",
-        "language_priority": "language-neutral candidate",
-        "content_locality_score": 0,
-        "title": "Unexpected sports skill",
-        "views": 5000,
     }
-    local_proxy = {
-        "id": "popular-proxy",
-        "observed_views_per_hour": None,
-        "views_per_hour_proxy": 10166,
-        "age_hours": 48,
-        "vertical_fit": "shorts_vertical_candidate",
-        "format_fit": "persian_priority",
-        "language_priority": "persian",
-        "content_locality_score": 4,
-        "title": "طنز و خنده و دوربین مخفی",
-        "views": 500000,
+    popular_views = {
+        "id": "popular-views", "observed_views_per_hour": 0,
+        "views_per_hour_proxy": 10166, "views": 500000, "age_hours": 48,
     }
-    no_signal = {
-        "id": "no-signal",
-        "observed_views_per_hour": None,
-        "views_per_hour_proxy": None,
-        "age_hours": 1,
-        "vertical_fit": "shorts_vertical_candidate",
-        "format_fit": "persian_priority",
-        "language_priority": "persian",
-        "content_locality_score": 4,
-        "title": "طنز و خنده",
-        "views": 100,
+    stalled_high_views = {
+        "id": "stalled-high-views", "observed_views_per_hour": 0,
+        "views_per_hour_proxy": 999999, "views": 800000, "age_hours": 12,
     }
-    flat = {
-        **local_proxy,
-        "id": "flat",
-        "observed_views_per_hour": 0,
-        "views_per_hour_proxy": 999999,
+    cumulative_plays = {
+        "id": "cumulative-plays", "observed_plays_per_hour": 0,
+        "plays": 2000, "views": 10000, "age_hours": 12,
     }
-    ordered = sorted([local_proxy, no_signal, flat, measured], key=candidate_sort_key, reverse=True)
-    assert [item["id"] for item in ordered] == [
-        "measured-fast", "popular-proxy", "no-signal", "flat"
-    ], "measured growth must lead; proxy is used only when measured velocity is absent; flat is lowest"
-    assert growth_evidence(measured)[0] == 4
-    assert growth_evidence(local_proxy)[0] == 0
-    assert growth_evidence(no_signal)[0] == -2
-    assert growth_evidence(flat)[0] == -3
+    cumulative_shares = {"id": "cumulative-shares", "shares": 250, "age_hours": 12}
+    cumulative_likes = {"id": "cumulative-likes", "likes": 700, "age_hours": 12}
+    proxy_only = {"id": "proxy-only", "views_per_hour_proxy": 8000, "age_hours": 24}
+    no_signal = {"id": "no-signal", "age_hours": 1}
 
-    same_rate_low = {**measured, "id": "same-low", "observed_views_per_hour": 100, "observed_views_acceleration_per_hour2": 1}
-    same_rate_high = {**measured, "id": "same-high", "observed_views_per_hour": 100, "observed_views_acceleration_per_hour2": 8}
-    assert sorted([same_rate_low, same_rate_high], key=candidate_sort_key, reverse=True)[0]["id"] == "same-high",         "measured acceleration must break ties after measured velocity"
-
-    fallback = sorted([no_signal, local_proxy], key=candidate_sort_key, reverse=True)
-    assert fallback[0]["id"] == "popular-proxy", "popularity proxy is useful when direct velocity is unavailable"
-    # If sources expose multiple counters, the measured hierarchy is strict:
-    # plays, views, shares, likes, weighted social engagement, then popularity proxy.
-    plays = {
-        **measured, "id": "plays", "observed_plays_per_hour": 80,
-        "observed_views_per_hour": 5000, "observed_shares_per_hour": 700,
-    }
-    views = {
-        **measured, "id": "views", "observed_plays_per_hour": None,
-        "observed_views_per_hour": 50, "observed_shares_per_hour": 700,
-    }
-    shares = {
-        **measured, "id": "shares", "observed_plays_per_hour": None,
-        "observed_views_per_hour": None, "observed_shares_per_hour": 5,
-        "views_per_hour_proxy": 100000,
-    }
-    likes = {
-        **measured, "id": "likes", "observed_plays_per_hour": None,
-        "observed_views_per_hour": None, "observed_shares_per_hour": None,
-        "observed_likes_per_hour": 8, "views_per_hour_proxy": 100000,
-    }
-    engagement = {
-        **measured, "id": "engagement", "observed_plays_per_hour": None,
-        "observed_views_per_hour": None, "observed_shares_per_hour": None,
-        "observed_likes_per_hour": None, "views_per_hour_proxy": 100000,
-        "views": 10000, "shares": 100, "likes": 200,
-    }
-    proxy = {
-        **measured, "id": "proxy", "observed_plays_per_hour": None,
-        "observed_views_per_hour": None, "observed_shares_per_hour": None,
-        "observed_likes_per_hour": None, "views_per_hour_proxy": 100000,
-    }
-    flat_views = {
-        **measured, "id": "flat-views", "observed_plays_per_hour": None,
-        "observed_views_per_hour": 0, "observed_shares_per_hour": 500,
-        "views_per_hour_proxy": 1000000,
-    }
-    priority_order = sorted(
-        [proxy, engagement, likes, shares, views, plays, flat_views],
-        key=candidate_sort_key, reverse=True
+    ordered = sorted(
+        [popular_views, measured_views, no_signal, stalled_high_views,
+         measured_plays, cumulative_plays, cumulative_shares, cumulative_likes, proxy_only],
+        key=candidate_sort_key, reverse=True,
     )
-    assert [item["id"] for item in priority_order] == [
-        "plays", "views", "shares", "likes", "engagement", "proxy", "flat-views"
-    ], "measured play/view/share/like growth must precede engagement and popularity fallback"
+    assert [item["id"] for item in ordered] == [
+        "measured-plays", "measured-views", "cumulative-plays",
+        "stalled-high-views", "popular-views", "cumulative-shares",
+        "cumulative-likes", "proxy-only", "no-signal",
+    ]
 
+    assert growth_evidence(measured_plays)[0] == 5
+    assert growth_evidence(measured_views)[0] == 4
+    assert growth_evidence(cumulative_plays)[0] == 1
+    assert growth_evidence(popular_views)[0] == 0
+    assert growth_evidence(cumulative_shares)[0] == -1
+    assert growth_evidence(cumulative_likes)[0] == -2
+    assert growth_evidence(proxy_only)[0] == -4
+    assert growth_evidence(no_signal)[0] == -5
+
+    zero_play_rate = {
+        "id": "zero-play-rate", "observed_plays_per_hour": 0,
+        "observed_views_per_hour": 50, "plays": 0, "views": 900,
+    }
+    assert growth_evidence(zero_play_rate)[0] == 4
+
+    same_rate_low = {
+        "id": "same-low", "observed_views_per_hour": 100,
+        "observed_views_acceleration_per_hour2": 1,
+    }
+    same_rate_high = {
+        "id": "same-high", "observed_views_per_hour": 100,
+        "observed_views_acceleration_per_hour2": 8,
+    }
+    assert sorted([same_rate_low, same_rate_high], key=candidate_sort_key, reverse=True)[0]["id"] == "same-high"
     print("FILO_CANDIDATE_RANKING_TESTS_PASSED")
 
 

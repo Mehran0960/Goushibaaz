@@ -269,7 +269,7 @@ jobs:
         run: bash scripts/persist_state_file.sh state/filo-published.json "Record read-only Filo external source discovery [skip ci]"
 
       - name: Install media tools for external or original backup publication
-        if: steps.external_due.outputs.due == 'true' || steps.external_due.outputs.original_fallback_due == 'true'
+        if: steps.external_due.outputs.due == 'true'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-core espeak-ng
@@ -291,7 +291,7 @@ jobs:
         run: bash scripts/persist_state_file.sh state/filo-external-ingest-schedule.json "Record Filo external ingestion scan cadence [skip ci]"
 
       - name: Persist licensed external publication ledger
-        if: always() && (steps.external_due.outputs.due == 'true' || steps.external_due.outputs.original_fallback_due == 'true')
+        if: always() && steps.external_due.outputs.due == 'true'
         run: bash scripts/persist_state_file.sh state/filo-published.json "Record Filo licensed external publication state [skip ci]"
 
       - name: Persist idempotency ledger after a submission
