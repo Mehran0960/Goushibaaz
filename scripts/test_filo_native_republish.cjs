@@ -174,8 +174,20 @@ const highSharesFallbackCandidate = {
   externalTopicTrendScore: 46,
   topicDemandScore: 0
 };
+const highAgeWeakPopularityCandidate = {
+  item: { video_code: 'OldWeakPopularity01', can_republish: true },
+  ageHours: 240,
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: true, value: 10000 },
+  shareMetric: { available: false, value: 0 },
+  likeMetric: { available: false, value: 0 },
+  momentum: { playsPerMinute: null, viewsPerMinute: null, sharesPerMinute: null, sampleCount: 1 },
+  accelerationEvidence: { metric: null, velocityPerMinute: null, sampleCount: 1 },
+  externalTopicTrendScore: 90,
+  topicDemandScore: 0
+};
 const detailQueueResult = buildCandidateDetailCheckQueue(
-  [measuredCandidate, hintedCandidateA, weakMeasuredCandidate, measuredRateWithoutAcceleration, lowTrendCandidate, tooOldCandidate, highLikesFallbackCandidate, highSharesFallbackCandidate],
+  [measuredCandidate, hintedCandidateA, weakMeasuredCandidate, measuredRateWithoutAcceleration, lowTrendCandidate, tooOldCandidate, highLikesFallbackCandidate, highSharesFallbackCandidate, highAgeWeakPopularityCandidate],
   [measuredCandidate]
 );
 assert.deepEqual(
@@ -194,6 +206,8 @@ assert.equal(isPermissionHintFallbackCandidate({
   likeMetric: { available: true, value: 1000 },
   momentum: { playsPerMinute: null, viewsPerMinute: 0.02, viewsSampleCount: 3, sampleCount: 3 }
 }), false, 'high likes must not bypass a measured but sub-threshold view rate');
+assert.equal(isPermissionHintFallbackCandidate(highAgeWeakPopularityCandidate), false,
+  'a 10-day-old video with only 10,000 cumulative views must not pass the age-adaptive popularity fallback');
 assert.equal(isPermissionHintFallbackCandidate(weakMeasuredCandidate), false,
   'a measured but weak velocity must never bypass the primary growth threshold');
 assert.equal(isPermissionHintFallbackCandidate(measuredRateWithoutAcceleration), false,
@@ -212,7 +226,7 @@ const persistedReserveCandidates = buildPersistedReserveFallbackCandidates([
     feedTag:'q-طنز',
     feedTagLabel:'طنز',
     ageHours:28,
-    viewCount:900,
+    viewCount:1600,
     measuredMetric:null,
     velocityPerMinute:null,
     sampleCount:1,
@@ -248,7 +262,7 @@ const persistedReserveCandidates = buildPersistedReserveFallbackCandidates([
     ageHours:26,
     viewCount:null,
     shareCount:null,
-    likeCount:140,
+    likeCount:320,
     measuredMetric:null,
     externalTopicTrendScore:48,
     rankingScore:39,
@@ -261,11 +275,25 @@ const persistedReserveCandidates = buildPersistedReserveFallbackCandidates([
     sourceTitle:'ویدیوی محبوب با اشتراک بالا',
     ageHours:26,
     viewCount:null,
-    shareCount:24,
+    shareCount:55,
     likeCount:null,
     measuredMetric:null,
     externalTopicTrendScore:46,
     rankingScore:35,
+    reserveStatus:'trend_plus_popularity_fallback',
+    requiresLiveDetailAndPermissionRecheck:true,
+    lastObservedAt:'2026-12-07T05:00:00.000Z'
+  },
+  {
+    sourceCode:'ReserveOldWeak01',
+    sourceTitle:'ویدیوی قدیمی با بازدید تجمعی متوسط',
+    ageHours:240,
+    viewCount:10000,
+    shareCount:null,
+    likeCount:null,
+    measuredMetric:null,
+    externalTopicTrendScore:90,
+    rankingScore:90,
     reserveStatus:'trend_plus_popularity_fallback',
     requiresLiveDetailAndPermissionRecheck:true,
     lastObservedAt:'2026-12-07T05:00:00.000Z'
@@ -313,10 +341,12 @@ assert.equal(persistedReserveCandidates[0].accelerationEvidence.passed, true,
   'a persisted measured-velocity candidate retains its measured qualification for live detail recheck');
 assert.equal(persistedReserveCandidates[1].item.can_republish, false,
   'persisted reserve metadata is not treated as authorization');
-assert.equal(persistedReserveCandidates[2].likeMetric.value, 140,
+assert.equal(persistedReserveCandidates[2].likeMetric.value, 320,
   'the persistent reserve preserves a high-like counter for live detail recheck');
-assert.equal(persistedReserveCandidates[3].shareMetric.value, 24,
+assert.equal(persistedReserveCandidates[3].shareMetric.value, 55,
   'the persistent reserve preserves a high-share counter for live detail recheck');
+assert.equal(persistedReserveCandidates.some(entry => entry.item.video_code === 'ReserveOldWeak01'), false,
+  'a stale low-popularity candidate must not re-enter from the persistent reserve');
 assert.equal(persistedReserveCandidates[1].ageHours, 28 + (10 / 60),
   'the reserve candidate age advances while the candidate is retained');
 
