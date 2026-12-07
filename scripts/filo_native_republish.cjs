@@ -1313,6 +1313,7 @@ function candidateAccelerationEvidence(entry) {
   const momentum = entry && entry.momentum && typeof entry.momentum === 'object' ? entry.momentum : {};
   const playCounterAvailable = Boolean(entry && entry.playMetric && entry.playMetric.available);
   const playCounterZeroStalled = Boolean(entry && entry.playCounterZeroStalled === true);
+  const playCounterStalled = Boolean(entry && entry.playCounterStalled === true) || playCounterZeroStalled;
   const viewCounterAvailable = Boolean(entry && entry.viewMetric && entry.viewMetric.available);
   const viewCounterStalled = Boolean(entry && entry.viewCounterStalled === true);
   const shareCounterAvailable = Boolean(entry && entry.shareMetric && entry.shareMetric.available);
@@ -1338,7 +1339,7 @@ function candidateAccelerationEvidence(entry) {
 
   // Velocity needs an independent three-sample window. Acceleration is an
   // optional ranking bonus; lack of a prior rate must never veto positive velocity.
-  const usablePlayVelocity = playCounterAvailable && !playCounterZeroStalled &&
+  const usablePlayVelocity = playCounterAvailable && !playCounterStalled &&
     playSampleCount >= MIN_ACCELERATION_SAMPLES && Number.isFinite(playVelocity);
   const usableViewVelocity = viewSampleCount >= MIN_ACCELERATION_SAMPLES &&
     Number.isFinite(viewVelocity);
@@ -1366,7 +1367,7 @@ function candidateAccelerationEvidence(entry) {
   // Views are the first fallback when plays are unavailable, stalled or not yet
   // measurable. A positive measured play rate above always remains authoritative.
   if (usableViewVelocity && !viewCounterStalled &&
-      (!playCounterAvailable || playCounterZeroStalled || !usablePlayVelocity)) {
+      (!playCounterAvailable || playCounterStalled || !usablePlayVelocity)) {
     const accelerationAvailable = momentum.viewsAccelerationAvailable === true &&
       Number.isFinite(viewAcceleration);
     const acceleration = accelerationAvailable ? viewAcceleration : 0;
@@ -1388,7 +1389,7 @@ function candidateAccelerationEvidence(entry) {
   // or demonstrably stalled. A positive but weak view rate cannot be bypassed.
   if (usableShareVelocity && !shareCounterStalled &&
       (!viewCounterAvailable || viewCounterStalled) &&
-      (!playCounterAvailable || playCounterZeroStalled)) {
+      (!playCounterAvailable || playCounterStalled)) {
     const accelerationAvailable = momentum.sharesAccelerationAvailable === true &&
       Number.isFinite(shareAcceleration);
     const acceleration = accelerationAvailable ? shareAcceleration : 0;
@@ -1414,7 +1415,7 @@ function candidateAccelerationEvidence(entry) {
   if (usableLikeVelocity && !likeCounterStalled &&
       (!viewCounterAvailable || viewCounterStalled) &&
       (!shareCounterAvailable || shareCounterStalled || !shareRateObserved) &&
-      (!playCounterAvailable || playCounterZeroStalled)) {
+      (!playCounterAvailable || playCounterStalled)) {
     const accelerationAvailable = momentum.likesAccelerationAvailable === true &&
       Number.isFinite(likeAcceleration);
     const acceleration = accelerationAvailable ? likeAcceleration : 0;
@@ -1434,7 +1435,7 @@ function candidateAccelerationEvidence(entry) {
     };
   }
 
-  const reason = playCounterAvailable && !playCounterZeroStalled
+  const reason = playCounterAvailable && !playCounterStalled
     ? playSampleCount < MIN_ACCELERATION_SAMPLES ? 'insufficient_play_samples'
       : 'play_acceleration_unavailable_and_view_acceleration_unavailable'
     : viewCounterAvailable && !viewCounterStalled
@@ -1523,7 +1524,8 @@ function isPermissionHintFallbackCandidate(entry) {
     Number.isFinite(Number(momentum.likesPerMinute)) &&
     Math.trunc(num(momentum.likesSampleCount ?? momentum.sampleCount, 0)) >= 2 &&
     entry.likeCounterStalled !== true;
-  const hasMeasuredPlayVelocity = hasMeasuredPlayVelocityRaw && entry.playCounterZeroStalled !== true;
+  const hasMeasuredPlayVelocity = hasMeasuredPlayVelocityRaw &&
+    entry.playCounterStalled !== true && entry.playCounterZeroStalled !== true;
   const hasMeasuredViewVelocity = hasMeasuredViewVelocityRaw && entry.viewCounterStalled !== true;
   if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity || hasMeasuredViewVelocity ||
       hasMeasuredShareVelocity || hasMeasuredLikeVelocity) return false;
@@ -1979,6 +1981,8 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       recentPlaySamples.length >= MIN_ACCELERATION_SAMPLES &&
       recentPlaySamples.every(sample => num(sample.plays, -1) === 0)
     );
+    const playCounterStalled = Boolean(playMetric.available &&
+      isStalledCounter('plays', 'playsAvailable'));
     const viewCounterStalled = Boolean(viewMetric.available &&
       isStalledCounter('views', 'viewsAvailable'));
     const shareCounterStalled = Boolean(shareMetric.available &&
@@ -1991,12 +1995,12 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     const hasPositiveViewGrowth = Boolean(momentum.viewsPerMinute !== null &&
       momentum.viewsPerMinute !== undefined && num(momentum.viewsPerMinute) > 0);
     const hasPositiveShareGrowth = Boolean((!viewMetric.available || viewCounterStalled) &&
-      (!playMetric.available || playCounterZeroStalled) &&
+      (!playMetric.available || playCounterStalled || playCounterZeroStalled) &&
       momentum.sharesPerMinute !== null && momentum.sharesPerMinute !== undefined &&
       num(momentum.sharesPerMinute) > 0);
     const hasPositiveLikeGrowth = Boolean((!viewMetric.available || viewCounterStalled) &&
       (!shareMetric.available || shareCounterStalled) &&
-      (!playMetric.available || playCounterZeroStalled) &&
+      (!playMetric.available || playCounterStalled || playCounterZeroStalled) &&
       momentum.likesPerMinute !== null && momentum.likesPerMinute !== undefined &&
       num(momentum.likesPerMinute) > 0);
     const ageEvidence = reliableFeedAgeBounds(item, nowMs);
@@ -2037,6 +2041,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       shareMetric,
       likeMetric,
       playCounterZeroStalled,
+      playCounterStalled,
       viewCounterStalled,
       shareCounterStalled,
       likeCounterStalled,
