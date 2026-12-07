@@ -2215,6 +2215,16 @@ const stableVelocity = accelerationThird.find(entry => entry.item.video_code ===
 const viewAccelerator = accelerationThird.find(entry => entry.item.video_code === 'AccelViews');
 const zeroPlayViewFallback = accelerationThird.find(entry => entry.item.video_code === 'ZeroPlayView');
 const flatPlayView = accelerationThird.find(entry => entry.item.video_code === 'FlatPlayView');
+console.log('FLAT_PLAY_DEBUG', JSON.stringify({
+  playMetric: flatPlayView.playMetric,
+  viewMetric: flatPlayView.viewMetric,
+  playCounterZeroStalled: flatPlayView.playCounterZeroStalled,
+  playCounterStalled: flatPlayView.playCounterStalled,
+  viewCounterStalled: flatPlayView.viewCounterStalled,
+  momentum: flatPlayView.momentum,
+  accelerationEvidence: flatPlayView.accelerationEvidence,
+  samples: accelerationState.candidateMomentum.FlatPlayView.samples
+}));
 const stableView = accelerationThird.find(entry => entry.item.video_code === 'StableView');
 assert.equal(playAccelerator.accelerationEvidence.metric, 'plays');
 assert.equal(playAccelerator.hasPositiveAcceleration, true,
