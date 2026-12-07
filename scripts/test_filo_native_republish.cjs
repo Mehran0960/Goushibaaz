@@ -61,6 +61,7 @@ const {
   candidateRecencyMomentumEvidence,
   isPermissionHintFallbackCandidate,
   buildCandidateDetailCheckQueue,
+  buildPersistedReserveFallbackCandidates,
   isInsufficientAccelerationSampleReason,
   classifyAudienceFit,
   durationPreferenceScore,
@@ -169,6 +170,108 @@ assert.equal(isPermissionHintFallbackCandidate(lowTrendCandidate), false,
 assert.equal(isPermissionHintFallbackCandidate(tooOldCandidate), true,
   'a dated popular back-catalog item with a strong fresh trend signal can enter the 30-day fallback');
 
+
+const persistedReserveNow = Date.parse('2026-12-07T05:10:00.000Z');
+const persistedReserveCandidates = buildPersistedReserveFallbackCandidates([
+  {
+    sourceCode:'ReserveTrend01',
+    sourceTitle:'ویدیوی فارسی محبوب با روند تازه',
+    feedTag:'q-طنز',
+    feedTagLabel:'طنز',
+    ageHours:28,
+    viewCount:900,
+    measuredMetric:null,
+    velocityPerMinute:null,
+    sampleCount:1,
+    externalTopicTrendScore:61,
+    topicDemandScore:0,
+    rankingScore:42,
+    reserveStatus:'trend_plus_popularity_fallback',
+    requiresLiveDetailAndPermissionRecheck:true,
+    lastObservedAt:'2026-12-07T05:00:00.000Z'
+  },
+  {
+    sourceCode:'ReserveMeasured01',
+    sourceTitle:'ویدیوی فارسی با سرعت اندازه‌گیری‌شده',
+    feedTag:'q-آموزش',
+    feedTagLabel:'آموزش',
+    ageHours:30,
+    playCount:1200,
+    viewCount:5000,
+    measuredMetric:'plays',
+    velocityPerMinute:0.4,
+    accelerationPerMinute:0.02,
+    sampleCount:4,
+    externalTopicTrendScore:20,
+    topicDemandScore:0,
+    rankingScore:65,
+    reserveStatus:'measured_velocity_qualified',
+    requiresLiveDetailAndPermissionRecheck:true,
+    lastObservedAt:'2026-12-07T05:00:00.000Z'
+  },
+  {
+    sourceCode:'ReserveStale01',
+    sourceTitle:'نامزد منقضی',
+    ageHours:24,
+    viewCount:900,
+    measuredMetric:null,
+    externalTopicTrendScore:90,
+    reserveStatus:'trend_plus_popularity_fallback',
+    requiresLiveDetailAndPermissionRecheck:true,
+    lastObservedAt:'2026-12-06T22:00:00.000Z'
+  },
+  {
+    sourceCode:'ReserveWeakTrend01',
+    sourceTitle:'نامزد بدون سیگنال روند کافی',
+    ageHours:24,
+    viewCount:900,
+    measuredMetric:null,
+    externalTopicTrendScore:12,
+    reserveStatus:'trend_plus_popularity_fallback',
+    requiresLiveDetailAndPermissionRecheck:true,
+    lastObservedAt:'2026-12-07T05:00:00.000Z'
+  },
+  {
+    sourceCode:'ReserveNoRecheck01',
+    sourceTitle:'نامزد بدون الزام بازبینی زنده',
+    ageHours:24,
+    viewCount:900,
+    measuredMetric:null,
+    externalTopicTrendScore:90,
+    reserveStatus:'trend_plus_popularity_fallback',
+    requiresLiveDetailAndPermissionRecheck:false,
+    lastObservedAt:'2026-12-07T05:00:00.000Z'
+  }
+], persistedReserveNow);
+assert.deepEqual(
+  persistedReserveCandidates.map(entry => entry.item.video_code),
+  ['ReserveMeasured01','ReserveTrend01'],
+  'the recent persistent reserve rechecks previously qualified metrics and strict trend/popularity fallbacks only'
+);
+assert.equal(persistedReserveCandidates[0].accelerationEvidence.passed, true,
+  'a persisted measured-velocity candidate retains its measured qualification for live detail recheck');
+assert.equal(persistedReserveCandidates[1].item.can_republish, false,
+  'persisted reserve metadata is not treated as authorization');
+assert.equal(persistedReserveCandidates[1].ageHours, 28 + (10 / 60),
+  'the reserve candidate age advances while the candidate is retained');
+
+const attemptedReserveCandidates = buildPersistedReserveFallbackCandidates([
+  {
+    sourceCode:'ReserveAlreadyPosted',
+    sourceTitle:'قبلاً ارسال شده',
+    ageHours:24,
+    viewCount:900,
+    measuredMetric:null,
+    externalTopicTrendScore:90,
+    reserveStatus:'trend_plus_popularity_fallback',
+    requiresLiveDetailAndPermissionRecheck:true,
+    lastObservedAt:'2026-12-07T05:00:00.000Z'
+  }
+], persistedReserveNow, 5, {
+  posts:[{sourceCode:'ReserveAlreadyPosted',status:'public_verified'}]
+});
+assert.equal(attemptedReserveCandidates.length, 0,
+  'a source already submitted or published must never be revived from reserve');
 
 const rejectionAudit = buildFiloRejectionAuditRecord({
   sourceCode:'AbC1234',
