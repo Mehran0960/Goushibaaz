@@ -704,8 +704,9 @@ assert.equal(isPermissionHintFallbackCandidate({
 }), true, 'the trend-only fallback includes content through the 72-hour freshness boundary');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
-  ageHours: 73
-}), true, 'the trend-only fallback can include dated popular content beyond 72 hours');
+  ageHours: 73,
+  viewMetric: { available: true, value: 6000 }
+}), true, 'the trend-only fallback can include dated popular content beyond 72 hours only with the higher age-adjusted view threshold');
 assert.equal(isPermissionHintFallbackCandidate({
   ...permissionHintFallbackEligible,
   ageHours: 30 * 24 + 1
