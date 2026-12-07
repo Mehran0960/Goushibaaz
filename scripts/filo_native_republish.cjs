@@ -1892,15 +1892,51 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     const audienceFit = classifyAudienceFit(item);
     const categoryId = item && (item.feed_tag || item.category_id != null)
       ? String(item.feed_tag || item.category_id) : '';
+    const metricHistory = state && state.candidateMomentum &&
+      state.candidateMomentum[code] && Array.isArray(state.candidateMomentum[code].samples)
+      ? state.candidateMomentum[code].samples : [];
+    const recentSamplesFor = (valueKey, availableKey) => metricHistory
+      .filter(sample => sample && sample[availableKey] === true &&
+        sample[valueKey] !== undefined && sample[valueKey] !== null &&
+        Number.isFinite(Number(sample[valueKey])))
+      .slice(-MIN_ACCELERATION_SAMPLES);
+    const isStalledCounter = (valueKey, availableKey) => {
+      const samples = recentSamplesFor(valueKey, availableKey);
+      if (samples.length < MIN_ACCELERATION_SAMPLES) return false;
+      const firstValue = num(samples[0][valueKey], NaN);
+      const lastAt = Date.parse(samples.at(-1).at || '');
+      const firstAt = Date.parse(samples[0].at || '');
+      return Number.isFinite(firstValue) &&
+        samples.every(sample => num(sample[valueKey], NaN) === firstValue) &&
+        Number.isFinite(firstAt) && Number.isFinite(lastAt) &&
+        lastAt - firstAt >= (MIN_ACCELERATION_SAMPLES - 1) * CANDIDATE_METRIC_SAMPLE_INTERVAL_MS;
+    };
+    const recentPlaySamples = recentSamplesFor('plays', 'playsAvailable');
+    const playCounterZeroStalled = Boolean(
+      playMetric.available && playMetric.value === 0 &&
+      recentPlaySamples.length >= MIN_ACCELERATION_SAMPLES &&
+      recentPlaySamples.every(sample => num(sample.plays, -1) === 0)
+    );
+    const viewCounterStalled = Boolean(viewMetric.available &&
+      isStalledCounter('views', 'viewsAvailable'));
+    const shareCounterStalled = Boolean(shareMetric.available &&
+      isStalledCounter('shares', 'sharesAvailable'));
+    const likeCounterStalled = Boolean(likeMetric.available &&
+      isStalledCounter('likes', 'likesAvailable'));
     const hasPositivePlayGrowth = Boolean(momentum.playsAvailable === true &&
       momentum.playsPerMinute !== null && momentum.playsPerMinute !== undefined &&
       num(momentum.playsPerMinute) > 0);
     const hasPositiveViewGrowth = Boolean(momentum.viewsPerMinute !== null &&
       momentum.viewsPerMinute !== undefined && num(momentum.viewsPerMinute) > 0);
-    const hasPositiveShareGrowth = Boolean(!viewMetric.available &&
-      (!playMetric.available || num(playMetric.value, 0) === 0) &&
+    const hasPositiveShareGrowth = Boolean((!viewMetric.available || viewCounterStalled) &&
+      (!playMetric.available || playCounterZeroStalled) &&
       momentum.sharesPerMinute !== null && momentum.sharesPerMinute !== undefined &&
       num(momentum.sharesPerMinute) > 0);
+    const hasPositiveLikeGrowth = Boolean((!viewMetric.available || viewCounterStalled) &&
+      (!shareMetric.available || shareCounterStalled) &&
+      (!playMetric.available || playCounterZeroStalled) &&
+      momentum.likesPerMinute !== null && momentum.likesPerMinute !== undefined &&
+      num(momentum.likesPerMinute) > 0);
     const ageEvidence = reliableFeedAgeBounds(item, nowMs);
     const age = ageEvidence ? ageEvidence.centerHours : Number.POSITIVE_INFINITY;
     const feedHintScore = feedGateHintScore(item);
@@ -1915,6 +1951,9 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     } else if (hasPositiveShareGrowth) {
       rankingMetric = 'shares';
       selectionMode = 'measured_share_growth';
+    } else if (hasPositiveLikeGrowth) {
+      rankingMetric = 'likes';
+      selectionMode = 'measured_like_growth';
     } else if (playMetric.available && playMetric.value > 0) {
       rankingMetric = 'cumulative_plays';
       selectionMode = 'cumulative_play_fallback';
@@ -1925,20 +1964,9 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     const rankingTier = hasPositivePlayGrowth ? 4
       : hasPositiveViewGrowth ? 3
         : hasPositiveShareGrowth ? 2
-          : playMetric.available && playMetric.value > 0 ? 1
-            : viewMetric.available && viewMetric.value > 0 ? 0 : -1;
-    const metricHistory = state && state.candidateMomentum &&
-      state.candidateMomentum[code] && Array.isArray(state.candidateMomentum[code].samples)
-      ? state.candidateMomentum[code].samples : [];
-    const recentPlaySamples = metricHistory
-      .filter(sample => sample && sample.playsAvailable === true && Number.isFinite(Number(sample.plays)))
-      .slice(-MIN_ACCELERATION_SAMPLES);
-    const playCounterZeroStalled = Boolean(
-      playMetric.available && playMetric.value === 0 &&
-      recentPlaySamples.length >= MIN_ACCELERATION_SAMPLES &&
-      recentPlaySamples.every(sample => sample && sample.playsAvailable === true &&
-        num(sample.plays, -1) === 0)
-    );
+          : hasPositiveLikeGrowth ? 1
+            : playMetric.available && playMetric.value > 0 ? 1
+              : viewMetric.available && viewMetric.value > 0 ? 0 : -1;
     const entry = {
       item,
       momentum,
@@ -1947,11 +1975,15 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       shareMetric,
       likeMetric,
       playCounterZeroStalled,
+      viewCounterStalled,
+      shareCounterStalled,
+      likeCounterStalled,
       ageHours: age,
       ageEvidence,
       hasPositivePlayGrowth,
       hasPositiveViewGrowth,
-      hasMeasuredGrowth: hasPositivePlayGrowth || hasPositiveViewGrowth || hasPositiveShareGrowth,
+      hasMeasuredGrowth: hasPositivePlayGrowth || hasPositiveViewGrowth ||
+        hasPositiveShareGrowth || hasPositiveLikeGrowth,
       rankingMetric,
       selectionMode,
       rankingTier,
@@ -1978,14 +2010,21 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       ? 'measured_play_acceleration'
       : entry.accelerationEvidence.metric === 'views'
         ? 'measured_view_acceleration_fallback'
-        : 'awaiting_independent_acceleration';
+        : entry.accelerationEvidence.metric === 'shares'
+          ? 'measured_share_velocity_fallback'
+          : entry.accelerationEvidence.metric === 'likes'
+            ? 'measured_like_velocity_fallback'
+            : 'awaiting_independent_acceleration';
     entry.hasPositiveAcceleration = num(entry.accelerationEvidence.accelerationPerMinute, 0) > 0;
     entry.hasPositivePlayAcceleration = entry.accelerationEvidence.metric === 'plays' && entry.hasPositiveAcceleration;
     entry.hasPositiveViewAcceleration = entry.accelerationEvidence.metric === 'views' && entry.hasPositiveAcceleration;
+    entry.hasPositiveShareAcceleration = entry.accelerationEvidence.metric === 'shares' && entry.hasPositiveAcceleration;
+    entry.hasPositiveLikeAcceleration = entry.accelerationEvidence.metric === 'likes' && entry.hasPositiveAcceleration;
     const hasQualifiedAcceleration = entry.accelerationEvidence.passed === true;
     entry.rankingTier = hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'plays' ? 4
       : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'views' ? 3
-        : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'shares' ? 2 : 0;
+        : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'shares' ? 2
+          : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'likes' ? 1 : 0;
     entry.momentumScore = candidateMomentumScore(entry);
     return entry;
   }).filter(entry => {
