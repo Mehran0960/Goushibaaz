@@ -675,6 +675,26 @@ for (const [minute, likes] of [[0,0],[5,10],[10,25],[15,50]]) {
   }],shareMetricStart+minute*60000);
 }
 const likeRate = likesMetricState.candidateMomentum.LikeRate01?.lastRate;
+assert.equal(likeRate.likesAvailable,true);
+assert.equal(likeRate.likesSampleCount,4);
+assert.ok(likeRate.likesPerMinute >= 0.1,
+  'likes must have a positive, measured rate before entering the fourth fallback tier');
+assert.equal(likeRate.playsPerMinute,0);
+const likeFallbackRank = rankCandidatesByMomentum(
+  [{...likesMetricBase,favorite_count:50}],
+  likesMetricState,
+  shareMetricStart+15*60000
+);
+assert.equal(likeFallbackRank.length,1);
+assert.equal(likeFallbackRank[0].viewCounterStalled,true);
+assert.equal(likeFallbackRank[0].shareCounterStalled,true);
+assert.equal(likeFallbackRank[0].accelerationEvidence.metric,'likes');
+assert.equal(likeFallbackRank[0].growthGatePassed,true,
+  'a measured like breakout may qualify only after play, view and share counters are flat');
+assert.equal(candidateRecencyMomentumEvidence({
+  ageHours:2,accelerationEvidence:likeFallbackRank[0].accelerationEvidence
+}).passed,true);
+
 const negativePlayAcceleration = candidateAccelerationEvidence({
   playMetric:{available:true,value:500}, playCounterZeroStalled:false,
   momentum:{playsSampleCount:3,playsPerMinute:2,playsAccelerationAvailable:true,playsAccelerationPerMinute:-0.2,
