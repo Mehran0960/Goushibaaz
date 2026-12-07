@@ -102,7 +102,7 @@ const fourLeads = buildTrendSearches({
   ...snapshot
 }, { nowMs: now, limit: 4 });
 assert.equal(fourLeads.length, 4);
-assert.ok(fourLeads.every(item => /[\\u0600-\\u06FF]/u.test(item.trendTitle) || /\\b(?:persian|farsi)\\b/i.test(item.trendTitle)),
+assert.ok(fourLeads.every(item => /[\u0600-\u06FF]/u.test(item.trendTitle) || /\b(?:persian|farsi)\b/i.test(item.trendTitle)),
   'external trend leads must be Persian-language rather than foreign-language high-velocity clips');
 assert.ok(fourLeads.some(item => item.trendAcceleration > 0));
 assert.ok(fourLeads.some(item => item.trendUrl.includes('aparat.com')));
