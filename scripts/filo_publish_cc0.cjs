@@ -48,7 +48,7 @@ const COVER_WIDTH = Number(FILO_PROFILE.cover_width) || 720;
 const COVER_HEIGHT = Number(FILO_PROFILE.cover_height) || 1280;
 const WORK_HEIGHT = 1080;
 const WORK_WIDTH = Math.round(WORK_HEIGHT * TARGET_WIDTH / TARGET_HEIGHT);
-// Fail closed on reuse rights: only explicit CC0 1.0 or CC BY 4.0 license metadata is accepted.
+// Fail closed on reuse rights: item-level CC0 1.0, CC BY 4.0 or CC BY-SA 4.0 metadata is required; Pexels remains separately opt-in.
 const MAX_DAILY_PUBLICATIONS = DEFAULT_MAX_DAILY_PUBLICATIONS;
 const MIN_PUBLICATION_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
 const MIN_DURATION_SECONDS = 8;
