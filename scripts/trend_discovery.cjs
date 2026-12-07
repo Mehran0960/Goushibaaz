@@ -73,8 +73,12 @@ function buildTrendSearches(snapshot = readTrendSnapshot(), options = {}) {
     if (!entries || typeof entries !== 'object') continue;
     for (const [id, item] of Object.entries(entries)) {
       if (!item || typeof item !== 'object' || item.velocity_kind !== 'observed') continue;
+      const title = String(item.title || '').trim();
+      // Trend velocity is useful only when the lead itself is Persian-language;
+      // do not send unrelated Turkish/Portuguese/English clips into Persian discovery.
+      if (!/[\\u0600-\\u06FF]/u.test(title) && !/\\b(?:persian|farsi)\\b/i.test(title)) continue;
       const lane = String(item.lane || '').trim().toLowerCase();
-      if (UNSAFE_TITLE.test(String(item.title || ''))) continue;
+      if (UNSAFE_TITLE.test(title)) continue;
       const seenAt = Date.parse(item.last_seen_at || item.updated_at || '');
       if (!Number.isFinite(seenAt) || seenAt > nowMs + 5 * 60000 || nowMs - seenAt > 36 * 3600000) continue;
       const velocity = Number(item.velocity_per_hour);
