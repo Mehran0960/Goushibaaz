@@ -1359,6 +1359,8 @@ const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = CATEGORY_TREND_BACKFILL_HOURS;
 const MAX_PERMISSION_HINT_FALLBACK_CANDIDATES = 12;
 const MAX_PERSISTED_RESERVE_DETAIL_CHECKS = 5;
 const MIN_TREND_FALLBACK_VIEW_COUNT = 500;
+const MIN_TREND_FALLBACK_SHARE_COUNT = 20;
+const MIN_TREND_FALLBACK_LIKE_COUNT = 100;
 const MIN_TREND_FALLBACK_SCORE = 35;
 
 // Tier three is only for cases where independent velocity cannot be measured.
@@ -1391,8 +1393,15 @@ function isPermissionHintFallbackCandidate(entry) {
   if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity || hasMeasuredViewVelocity || hasMeasuredShareVelocity) return false;
 
   const views = entry.viewMetric;
-  if (!views || views.available !== true || !Number.isFinite(Number(views.value)) ||
-      Number(views.value) < MIN_TREND_FALLBACK_VIEW_COUNT) return false;
+  const shares = entry.shareMetric;
+  const likes = entry.likeMetric;
+  const hasPopularViews = Boolean(views && views.available === true &&
+    Number.isFinite(Number(views.value)) && Number(views.value) >= MIN_TREND_FALLBACK_VIEW_COUNT);
+  const hasPopularShares = Boolean(shares && shares.available === true &&
+    Number.isFinite(Number(shares.value)) && Number(shares.value) >= MIN_TREND_FALLBACK_SHARE_COUNT);
+  const hasPopularLikes = Boolean(likes && likes.available === true &&
+    Number.isFinite(Number(likes.value)) && Number(likes.value) >= MIN_TREND_FALLBACK_LIKE_COUNT);
+  if (!hasPopularViews && !hasPopularShares && !hasPopularLikes) return false;
 
   const trendScore = Math.max(
     num(entry.externalTopicTrendScore, 0),
@@ -1458,9 +1467,13 @@ function buildPersistedReserveFallbackCandidates(
       velocity >= (metric === 'shares'
         ? MIN_SHARES_VELOCITY_PER_MINUTE
         : ageHours > 72 ? MIN_STALE_MEASURED_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE);
+    const shareCount = Number(saved.shareCount);
+    const likeCount = Number(saved.likeCount);
+    const hasPopularCounter = (Number.isFinite(viewCount) && viewCount >= MIN_TREND_FALLBACK_VIEW_COUNT) ||
+      (Number.isFinite(shareCount) && shareCount >= MIN_TREND_FALLBACK_SHARE_COUNT) ||
+      (Number.isFinite(likeCount) && likeCount >= MIN_TREND_FALLBACK_LIKE_COUNT);
     const trendPopularityFallback = status === 'trend_plus_popularity_fallback' &&
-      Number.isFinite(viewCount) && viewCount >= MIN_TREND_FALLBACK_VIEW_COUNT &&
-      trendScore >= MIN_TREND_FALLBACK_SCORE && !metric;
+      hasPopularCounter && trendScore >= MIN_TREND_FALLBACK_SCORE && !metric;
     if (!measuredQualified && !trendPopularityFallback) continue;
 
     const title = String(saved.sourceTitle || '').trim();
@@ -1503,6 +1516,7 @@ function buildPersistedReserveFallbackCandidates(
       playMetric: { available: saved.playCount !== null && saved.playCount !== undefined, value: num(saved.playCount, 0) },
       viewMetric: { available: saved.viewCount !== null && saved.viewCount !== undefined, value: num(saved.viewCount, 0) },
       shareMetric: { available: saved.shareCount !== null && saved.shareCount !== undefined, value: num(saved.shareCount, 0) },
+      likeMetric: { available: saved.likeCount !== null && saved.likeCount !== undefined, value: num(saved.likeCount, 0) },
       momentum: {
         playsPerMinute: metric === 'plays' ? velocity : null,
         viewsPerMinute: metric === 'views' ? velocity : null,
@@ -1586,6 +1600,7 @@ function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
       playCount: entry.playMetric && entry.playMetric.available ? entry.playMetric.value : null,
       viewCount: entry.viewMetric && entry.viewMetric.available ? entry.viewMetric.value : null,
       shareCount: entry.shareMetric && entry.shareMetric.available ? entry.shareMetric.value : null,
+      likeCount: entry.likeMetric && entry.likeMetric.available ? entry.likeMetric.value : null,
       measuredMetric: acceleration.metric || null,
       velocityPerMinute: acceleration.velocityPerMinute !== null &&
         acceleration.velocityPerMinute !== undefined && acceleration.velocityPerMinute !== '' &&
@@ -1770,6 +1785,10 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     const shareMetric = candidateMetricSnapshot(item, [
       'share_count', 'shareCount', 'shares_count', 'sharesCount', 'forward_count', 'forwardCount', 'forwards'
     ]);
+    const likeMetric = candidateMetricSnapshot(item, [
+      'favorite_count', 'favoriteCount', 'favorites_count', 'favoritesCount',
+      'like_count', 'likeCount', 'likes_count', 'likesCount', 'favorites', 'likes'
+    ]);
     const momentum = currentRates[code] || recentSavedRate || {
       viewsPerMinute: null,
       playsPerMinute: null,
@@ -1837,6 +1856,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       playMetric,
       viewMetric,
       shareMetric,
+      likeMetric,
       playCounterZeroStalled,
       ageHours: age,
       ageEvidence,
@@ -3478,6 +3498,8 @@ function normalizeVideoFeedItem(item) {
   alias('duration', ['du']);
   alias('visit_count', ['view_count', 'views', 'vc']);
   alias('play_count', ['plays', 'playCount', 'pd']);
+  alias('share_count', ['shareCount', 'shares_count', 'sharesCount', 'forward_count', 'forwardCount', 'forwards']);
+  alias('favorite_count', ['favoriteCount', 'favorites_count', 'favoritesCount', 'like_count', 'likeCount', 'likes_count', 'likesCount', 'favorites', 'likes']);
   const dateSource = FEED_DATE_FIELDS.find(key =>
     item[key] !== undefined && item[key] !== null && item[key] !== ''
   );
@@ -4747,6 +4769,10 @@ async function main() {
       feedCanRepublishHint: isFlag(entry.item.can_republish),
       currentPlayCounterAvailable: entry.playMetric.available === true,
       currentViewCounterAvailable: entry.viewMetric.available === true,
+      currentShareCounterAvailable: entry.shareMetric.available === true,
+      currentLikeCounterAvailable: entry.likeMetric.available === true,
+      cumulativeShares: entry.shareMetric.value,
+      cumulativeLikes: entry.likeMetric.value,
       ageHours: entry.ageHours,
       feedTag: entry.item.feed_tag_label || entry.item.feed_tag || null
     }));
@@ -4761,6 +4787,8 @@ async function main() {
       feedHintScore: entry.feedHintScore,
       cumulativePlays: entry.playMetric.value,
       cumulativeViews: entry.viewMetric.value,
+      cumulativeShares: entry.shareMetric.value,
+      cumulativeLikes: entry.likeMetric.value,
       rankingMetric: entry.rankingMetric,
       hasPlayCounter: entry.momentum.playCounterPresent === true,
       playsPerMinute: entry.momentum.playsPerMinute,
