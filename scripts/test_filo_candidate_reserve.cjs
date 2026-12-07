@@ -276,8 +276,8 @@ const instagramReel = shortsAndNativeReserve.candidates.find(item => item.url ==
 assert.ok(instagramReel);
 assert.equal(instagramReel.platform, 'instagram',
   'social source platform must be inferred from its URL when the record only says social');
-assert.equal(instagramReel.candidateTier, 'trend_plus_popularity',
-  'a fresh trend-marked high-view Reel can enter the popularity fallback tier');
+assert.equal(instagramReel.candidateTier, 'cumulative_view_fallback',
+  'a fresh high-view Reel remains in the absolute-view fallback tier even without measured velocity');
 assert.equal(instagramReel.viewsPerHour, null,
   'a views-per-hour proxy must never be treated as observed velocity');
 assert.equal(instagramReel.viewsPerHourProxy, 800);
