@@ -1,0 +1,33 @@
+name: Filo native publisher watchdog
+
+on:
+  schedule:
+    # Backup trigger only: the native publisher's own five-minute schedule remains primary.
+    - cron: "7,17,27,37,47,57 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: filo-native-publisher-watchdog
+  cancel-in-progress: false
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Dispatch native Filo only when overdue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          node --check scripts/dispatch_filo_native_due.cjs
+          node scripts/dispatch_filo_native_due.cjs
