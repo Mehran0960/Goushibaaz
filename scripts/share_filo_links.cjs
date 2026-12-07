@@ -37,6 +37,38 @@ function buildMessage(post) {
     '\nویدئوهای بیشتر: https://ifilo.net/funtime24';
 }
 
+function buildStepSummary(results, eligibleCount, generatedAt = new Date().toISOString()) {
+  const lines = [
+    "## Filo link distribution",
+    "",
+    "- Checked at (UTC): " + generatedAt,
+    "- Eligible public Filo links: " + Math.max(0, Number(eligibleCount) || 0),
+    "- This job only shares public Filo URLs to configured owned channels; it does not publish to Filo or play videos.",
+    ""
+  ];
+  for (const result of Array.isArray(results) ? results : []) {
+    const status = String(result.status || "unknown");
+    const detail = status === "sent"
+      ? "video " + String(result.videoCode || "unknown")
+      : status === "error"
+        ? String(result.error || "unspecified error").replace(/[\\r\\n]+/g, " ").slice(0, 180)
+        : status;
+    lines.push("- **" + String(result.platform || "channel") + ":** " + detail);
+  }
+  return lines.join("\\n") + "\\n";
+}
+
+function appendStepSummary(file, results, eligibleCount, generatedAt) {
+  if (!file) return false;
+  try {
+    fs.appendFileSync(file, buildStepSummary(results, eligibleCount, generatedAt), "utf8");
+    return true;
+  } catch (error) {
+    console.warn("FILO_LINK_SHARE_SUMMARY_WRITE_FAILED " + String(error && error.message || error).slice(0, 160));
+    return false;
+  }
+}
+
 function readJson(file, fallback) {
   try { return JSON.parse(fs.readFileSync(file, 'utf8')); }
   catch (error) {
@@ -104,6 +136,10 @@ async function main(env = process.env) {
   const posts = eligiblePosts(ledger);
   if (!posts.length) {
     console.log('FILO_LINK_SHARE_NO_ELIGIBLE_PUBLIC_POST');
+    appendStepSummary(env.GITHUB_STEP_SUMMARY, [
+      { platform: 'telegram', status: 'not_attempted_no_eligible_post' },
+      { platform: 'bale', status: 'not_attempted_no_eligible_post' }
+    ], 0);
     return;
   }
 
@@ -120,10 +156,15 @@ async function main(env = process.env) {
       results.push(result);
       if (result.status === 'sent') changed = true;
     } catch (error) {
-      results.push({ platform: config.platform, status: 'error', error: String(error.message || error).slice(0, 220) });
+      let safeError = String(error.message || error).slice(0, 220);
+      for (const secret of [config.token, config.chatId]) {
+        if (secret) safeError = safeError.split(String(secret)).join("[redacted]");
+      }
+      results.push({ platform: config.platform, status: 'error', error: safeError });
     }
   }
   if (changed) writeJsonAtomic(STATE, state);
+  appendStepSummary(env.GITHUB_STEP_SUMMARY, results, posts.length, new Date(now).toISOString());
   console.log('FILO_LINK_SHARE_RESULT ' + JSON.stringify(results));
   if (results.some(item => item.status === 'error')) process.exitCode = 1;
 }
@@ -135,4 +176,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { MIN_INTERVAL_MS, eligiblePosts, selectNextPost, buildMessage };
+module.exports = { MIN_INTERVAL_MS, eligiblePosts, selectNextPost, buildMessage, buildStepSummary, appendStepSummary };
