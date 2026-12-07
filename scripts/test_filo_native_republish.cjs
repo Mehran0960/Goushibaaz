@@ -150,17 +150,50 @@ const tooOldCandidate = {
   externalTopicTrendScore: 90,
   topicDemandScore: 80
 };
+const highLikesFallbackCandidate = {
+  item: { video_code: 'LikeFallback01', can_republish: true },
+  ageHours: 18,
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: false, value: 0 },
+  shareMetric: { available: false, value: 0 },
+  likeMetric: { available: true, value: 140 },
+  momentum: { playsPerMinute: null, viewsPerMinute: null, sharesPerMinute: null, sampleCount: 1 },
+  accelerationEvidence: { metric: null, velocityPerMinute: null, sampleCount: 1 },
+  externalTopicTrendScore: 48,
+  topicDemandScore: 0
+};
+const highSharesFallbackCandidate = {
+  item: { video_code: 'ShareFallback01', can_republish: true },
+  ageHours: 20,
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: false, value: 0 },
+  shareMetric: { available: true, value: 24 },
+  likeMetric: { available: false, value: 0 },
+  momentum: { playsPerMinute: null, viewsPerMinute: null, sharesPerMinute: null, sampleCount: 1 },
+  accelerationEvidence: { metric: null, velocityPerMinute: null, sampleCount: 1 },
+  externalTopicTrendScore: 46,
+  topicDemandScore: 0
+};
 const detailQueueResult = buildCandidateDetailCheckQueue(
-  [measuredCandidate, hintedCandidateA, weakMeasuredCandidate, measuredRateWithoutAcceleration, lowTrendCandidate, tooOldCandidate],
+  [measuredCandidate, hintedCandidateA, weakMeasuredCandidate, measuredRateWithoutAcceleration, lowTrendCandidate, tooOldCandidate, highLikesFallbackCandidate, highSharesFallbackCandidate],
   [measuredCandidate]
 );
 assert.deepEqual(
   detailQueueResult.candidatesForDetailCheck.map(entry => entry.item.video_code),
-  ['Measured01', 'Hinted01', 'TooOld01'],
+  ['Measured01', 'Hinted01', 'TooOld01', 'LikeFallback01', 'ShareFallback01'],
   'the detail-check queue uses measured velocity first, then a dated popular back-catalog candidate with a fresh trend signal'
 );
-assert.equal(detailQueueResult.permissionHintFallback.length, 2,
-  'the bounded fallback queue may include both a recent and a back-catalog popular trend candidate');
+assert.equal(detailQueueResult.permissionHintFallback.length, 4,
+  'fallback may include recent and back-catalog view-, like- or share-popular candidates with fresh trend evidence');
+assert.equal(isPermissionHintFallbackCandidate(highLikesFallbackCandidate), true,
+  'high likes plus current trend evidence may enter fallback when no trustworthy play/view rate exists');
+assert.equal(isPermissionHintFallbackCandidate(highSharesFallbackCandidate), true,
+  'high shares plus current trend evidence may enter fallback when no trustworthy play/view rate exists');
+assert.equal(isPermissionHintFallbackCandidate({
+  ...highLikesFallbackCandidate,
+  likeMetric: { available: true, value: 1000 },
+  momentum: { playsPerMinute: null, viewsPerMinute: 0.02, viewsSampleCount: 3, sampleCount: 3 }
+}), false, 'high likes must not bypass a measured but sub-threshold view rate');
 assert.equal(isPermissionHintFallbackCandidate(weakMeasuredCandidate), false,
   'a measured but weak velocity must never bypass the primary growth threshold');
 assert.equal(isPermissionHintFallbackCandidate(measuredRateWithoutAcceleration), false,
@@ -210,6 +243,34 @@ const persistedReserveCandidates = buildPersistedReserveFallbackCandidates([
     lastObservedAt:'2026-12-07T05:00:00.000Z'
   },
   {
+    sourceCode:'ReserveLike01',
+    sourceTitle:'ویدیوی محبوب با لایک بالا',
+    ageHours:26,
+    viewCount:null,
+    shareCount:null,
+    likeCount:140,
+    measuredMetric:null,
+    externalTopicTrendScore:48,
+    rankingScore:39,
+    reserveStatus:'trend_plus_popularity_fallback',
+    requiresLiveDetailAndPermissionRecheck:true,
+    lastObservedAt:'2026-12-07T05:00:00.000Z'
+  },
+  {
+    sourceCode:'ReserveShare01',
+    sourceTitle:'ویدیوی محبوب با اشتراک بالا',
+    ageHours:26,
+    viewCount:null,
+    shareCount:24,
+    likeCount:null,
+    measuredMetric:null,
+    externalTopicTrendScore:46,
+    rankingScore:35,
+    reserveStatus:'trend_plus_popularity_fallback',
+    requiresLiveDetailAndPermissionRecheck:true,
+    lastObservedAt:'2026-12-07T05:00:00.000Z'
+  },
+  {
     sourceCode:'ReserveStale01',
     sourceTitle:'نامزد منقضی',
     ageHours:24,
@@ -245,13 +306,17 @@ const persistedReserveCandidates = buildPersistedReserveFallbackCandidates([
 ], persistedReserveNow);
 assert.deepEqual(
   persistedReserveCandidates.map(entry => entry.item.video_code),
-  ['ReserveMeasured01','ReserveTrend01'],
+  ['ReserveMeasured01','ReserveTrend01','ReserveLike01','ReserveShare01'],
   'the recent persistent reserve rechecks previously qualified metrics and strict trend/popularity fallbacks only'
 );
 assert.equal(persistedReserveCandidates[0].accelerationEvidence.passed, true,
   'a persisted measured-velocity candidate retains its measured qualification for live detail recheck');
 assert.equal(persistedReserveCandidates[1].item.can_republish, false,
   'persisted reserve metadata is not treated as authorization');
+assert.equal(persistedReserveCandidates[2].likeMetric.value, 140,
+  'the persistent reserve preserves a high-like counter for live detail recheck');
+assert.equal(persistedReserveCandidates[3].shareMetric.value, 24,
+  'the persistent reserve preserves a high-share counter for live detail recheck');
 assert.equal(persistedReserveCandidates[1].ageHours, 28 + (10 / 60),
   'the reserve candidate age advances while the candidate is retained');
 
@@ -2206,6 +2271,8 @@ const nativeReserveEntries = buildNativeCandidateReserve(reserveState, [{
   ageHours: 18,
   playMetric: { available:true, value:1200 },
   viewMetric: { available:true, value:3400 },
+  shareMetric: { available:true, value:35 },
+  likeMetric: { available:true, value:175 },
   accelerationEvidence: { passed:true, metric:'plays', velocityPerMinute:0.8, accelerationPerMinute:0, sampleCount:3 },
   recencyMomentumEvidence: { passed:true },
   momentum: { playsSampleCount:3, viewsSampleCount:3 },
@@ -2217,6 +2284,8 @@ const nativeReserveEntries = buildNativeCandidateReserve(reserveState, [{
 assert.equal(nativeReserveEntries.length, 1);
 assert.equal(nativeReserveEntries[0].reserveStatus, 'measured_velocity_qualified');
 assert.equal(nativeReserveEntries[0].requiresLiveDetailAndPermissionRecheck, true);
+assert.equal(nativeReserveEntries[0].shareCount, 35);
+assert.equal(nativeReserveEntries[0].likeCount, 175);
 assert.equal(reserveState.candidateReserve.length, 1);
 const retainedNativeReserve = buildNativeCandidateReserve(reserveState, [], reserveNow + 60 * 60 * 1000);
 assert.equal(retainedNativeReserve.length, 1, 'a recently observed candidate must remain in the reserve across a missed scan');
