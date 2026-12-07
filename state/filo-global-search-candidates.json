@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-07T04:56:10.769Z",
-  "trendsFetchedAt": "2026-12-07T04:55:30.951Z",
+  "updatedAt": "2026-12-07T05:16:01.647Z",
+  "trendsFetchedAt": "2026-12-07T05:15:30.071Z",
   "trends": [
     {
       "title": "موتورسواری",
@@ -11,7 +11,16 @@
       ],
       "traffic": 10000,
       "publishedAt": "Sun, 6 Dec 2026 20:10:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.1
+    },
+    {
+      "title": "بودجه",
+      "keywords": [
+        "بودجه"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 6 Dec 2026 20:20:00 -0800",
+      "ageHours": 0.9
     },
     {
       "title": "محمدحسین اسلامی",
@@ -21,15 +30,30 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 6 Dec 2026 20:00:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.3
     },
     {
-      "title": "بودجه",
+      "title": "عملیات آبی خاکی",
       "keywords": [
-        "بودجه"
+        "عملیات",
+        "آبی",
+        "خاکی"
       ],
       "traffic": 100,
-      "publishedAt": "Sun, 6 Dec 2026 20:20:00 -0800",
+      "publishedAt": "Sun, 6 Dec 2026 20:40:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "ثبت نام خودرو وارداتی ۱۴۰۵",
+      "keywords": [
+        "ثبت",
+        "نام",
+        "خودرو",
+        "وارداتی",
+        "۱۴۰۵"
+      ],
+      "traffic": 100,
+      "publishedAt": "Sun, 6 Dec 2026 20:40:00 -0800",
       "ageHours": 0.6
     },
     {
@@ -39,7 +63,19 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 6 Dec 2026 20:10:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.1
+    },
+    {
+      "title": "متن تبریک روز دانشجو",
+      "keywords": [
+        "متن",
+        "تبریک",
+        "روز",
+        "دانشجو"
+      ],
+      "traffic": 100,
+      "publishedAt": "Sun, 6 Dec 2026 19:50:00 -0800",
+      "ageHours": 1.4
     },
     {
       "title": "نیروگاه",
@@ -48,26 +84,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 6 Dec 2026 19:30:00 -0800",
-      "ageHours": 1.4
-    },
-    {
-      "title": "فؤاد حسین",
-      "keywords": [
-        "فؤاد",
-        "حسین"
-      ],
-      "traffic": 100,
-      "publishedAt": "Sun, 6 Dec 2026 19:10:00 -0800",
       "ageHours": 1.8
-    },
-    {
-      "title": "آلمان",
-      "keywords": [
-        "آلمان"
-      ],
-      "traffic": 100,
-      "publishedAt": "Sun, 6 Dec 2026 19:00:00 -0800",
-      "ageHours": 1.9
     }
   ],
   "queries": {
@@ -740,29 +757,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-05T16:15:45.515Z"
     },
-    "قالیباف درگذشت مادر سرداران شهید محمود و جواد باقری و همسر سردار شهید فرودی را تسلیت گفت": {
-      "query": "قالیباف درگذشت مادر سرداران شهید محمود و جواد باقری و همسر سردار شهید فرودی را تسلیت گفت",
-      "normalized": "قالیباف درگذشت مادر سرداران شهید محمود و جواد باقری و همسر سردار شهید فرودی را تسلیت گفت",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-03T16:59:23.919Z",
-      "lastAttemptAt": "2026-12-04T05:14:47.764Z",
-      "lastError": null,
-      "trendTitle": "شهید",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 19:30:00 -0800",
-      "trendKeywords": [
-        "شهید"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T05:14:47.764Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T05:14:47.764Z"
-    },
     "بازی gta vi": {
       "query": "بازی gta vi",
       "normalized": "بازی gta vi",
@@ -952,58 +946,12 @@
         "محمدحسین",
         "اسلامی"
       ],
-      "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-07T04:36:30.638Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-07T04:36:30.638Z"
-    },
-    "شهید": {
-      "query": "شهید",
-      "normalized": "شهید",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 361,
-      "createdAt": "2026-12-04T03:53:59.354Z",
-      "lastAttemptAt": "2026-12-04T05:14:47.767Z",
-      "lastError": null,
-      "trendTitle": "شهید",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 19:30:00 -0800",
-      "trendKeywords": [
-        "شهید"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T05:14:47.767Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T05:14:47.767Z"
-    },
-    "عکس حضور سردار سید مجید موسوی در مراسم ختم مادر شهیدان باقری": {
-      "query": "عکس/ حضور سردار سید مجید موسوی در مراسم ختم مادر شهیدان باقری",
-      "normalized": "عکس حضور سردار سید مجید موسوی در مراسم ختم مادر شهیدان باقری",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T03:53:59.354Z",
-      "lastAttemptAt": "2026-12-04T05:14:47.767Z",
-      "lastError": null,
-      "trendTitle": "شهید",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 19:30:00 -0800",
-      "trendKeywords": [
-        "شهید"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T05:14:47.767Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T05:14:47.767Z"
     },
     "خلاصه بازی رئال بارسلونا اتلتیکو مادرید ۲ ۱ هفته بیست وسوم لالیگا اسپانیا دیجی کالا مگ": {
       "query": "خلاصه بازی رئال بارسلونا – اتلتیکو مادرید؛ ۲ – ۱ (هفته بیست‌وسوم لالیگا اسپانیا) • دیجی‌کالا مگ",
@@ -1067,27 +1015,6 @@
         "بنزین"
       ],
       "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T04:34:52.289Z"
-    },
-    "توئیت جدید معاون پزشکیان درباره وضعیت بنزین": {
-      "query": "توئیت جدید معاون پزشکیان درباره وضعیت بنزین",
-      "normalized": "توئیت جدید معاون پزشکیان درباره وضعیت بنزین",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T04:34:09.446Z",
-      "lastAttemptAt": "2026-12-04T04:34:52.289Z",
-      "lastError": null,
-      "trendTitle": "بنزین",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Thu, 3 Dec 2026 20:10:00 -0800",
-      "trendKeywords": [
-        "بنزین"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:14:00.997Z",
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T04:34:52.289Z"
@@ -1614,10 +1541,10 @@
       "normalized": "در روز صد و سی و دوم نه جنگ نه صلح چه گذشت ۱۲ آذر ۱۴۰۵ ادعای جنسن هوانگ رئیس شرکت انویدیا نمی دانم تراشه های شرکت ما چگونه به دست ایران رسیده اند سی ان ان کاخ سفید و رهبران جمهوری خواه و دموکرات کنگره در حال مذاکره جدی درباره لایحه ای هستند که قرار است شامل",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 296,
+      "pagesFetched": 298,
       "videosSeen": 0,
       "createdAt": "2026-12-04T06:24:02.981Z",
-      "lastAttemptAt": "2026-12-07T04:56:10.623Z",
+      "lastAttemptAt": "2026-12-07T05:16:01.551Z",
       "lastError": "http_error",
       "trendTitle": "نیروی هوایی اسرائیل",
       "trendTraffic": 5000,
@@ -11129,10 +11056,10 @@
       "normalized": "دختر رئیس جمهور ازبکستان رهبر حزب حاکم شد به نقل از رسانه های ازبکستان دومین کنگره حزب لیبرال دموکرات ازبکستان روز جمعه ۱۳ قوس در شهر تاشکند برگزار شد و اعضای کنگره با رأی گیری سعیده میرضیایف را به عنوان رئیس حزب برگزیدند عبدالله عارف اف نخ",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 270,
+      "pagesFetched": 272,
       "videosSeen": 0,
       "createdAt": "2026-12-05T07:15:15.407Z",
-      "lastAttemptAt": "2026-12-07T04:56:10.623Z",
+      "lastAttemptAt": "2026-12-07T05:16:01.551Z",
       "lastError": "http_error",
       "trendTitle": "سعیده میرضیایف",
       "trendTraffic": 100,
@@ -11198,10 +11125,10 @@
       "normalized": "دختر رئیس جمهور ازبکستان رهبر حزب حاکم شد به نقل از رسانه های ازبکستان دومین کنگره حزب لیبرال دموکرات ازبکستان روز جمعه ۱۳ قوس در شهر تاشکند برگزار شد و اعضای کنگره با رأی گیری سعیده میرضیایف را به عنوان رئیس حزب برگزیدند عبدالله عارف اف نخست وزیر ازبکستان و عضو شورای سیاسی این حزب نامزدی میرضیایف را برای این سمت پیشنهاد کرده بود نمایندگان کنگره نیز به اتفاق آرا با این پیشنهاد موافقت کردند در این کنگره نام حزب لیبرال دموکرات ازبکستان نیز به حزب ازبکستان نوین تغییر یافت و برنامه سیاسی اساس نامه و نمادهای جدید آن به تصویب رسید این حزب در برنامه تازه خود پنج محور اساسی از جمله توسعه سرمایه انسانی رشد اقتصادی و حمایت از کارآفرینی حاکمیت قانون توسعه سبز و نوآوری و تقویت صلح و امنیت را در اولویت قرار داده است سعیده میرضیایف از جون ۲۰۲۵ ریاست اداره ریاست جمهوری ازبکستان را برعهده دارد او پیش از این نیز در بخش های مختلف اداره ریاست جمهوری فعالیت کرده است حزب لیبرال دموکرات ازبکستان در سال ۲۰۰۳ تأسیس شد و در انتخابات ریاست جمهوری سال های ۲۰۱۶ ۲۰۲۱ و ۲۰۲۳ از نامزد",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 264,
+      "pagesFetched": 266,
       "videosSeen": 0,
       "createdAt": "2026-12-05T07:35:22.652Z",
-      "lastAttemptAt": "2026-12-07T04:56:10.623Z",
+      "lastAttemptAt": "2026-12-07T05:16:01.551Z",
       "lastError": "http_error",
       "trendTitle": "سعیده میرضیایف",
       "trendTraffic": 100,
@@ -15358,12 +15285,12 @@
       "lastAttemptAt": "2026-12-07T04:56:10.602Z",
       "lastError": null,
       "trendTitle": "بودجه",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 6 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "بودجه"
       ],
-      "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-07T04:56:10.602Z",
@@ -26872,25 +26799,29 @@
     "آغاز مرحله جدید فروش خودروهای وارداتی از برند تویوتا ولوو و فولکس واگن در اتونوین جزئیات ثبت نام": {
       "query": "آغاز مرحله جدید فروش خودروهای وارداتی از برند تویوتا، ولوو و فولکس واگن در اتونوین + جزئیات ثبت نام",
       "normalized": "آغاز مرحله جدید فروش خودروهای وارداتی از برند تویوتا ولوو و فولکس واگن در اتونوین جزئیات ثبت نام",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-06T18:36:01.686Z",
-      "lastAttemptAt": "2026-12-06T18:36:42.887Z",
+      "lastAttemptAt": "2026-12-07T05:16:01.547Z",
       "lastError": null,
-      "trendTitle": "ثبت نام خودرو",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 09:40:00 -0800",
+      "trendTitle": "ثبت نام خودرو وارداتی ۱۴۰۵",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 6 Dec 2026 20:40:00 -0800",
       "trendKeywords": [
         "ثبت",
         "نام",
-        "خودرو"
+        "خودرو",
+        "وارداتی",
+        "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-06T18:36:01.686Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T18:36:42.887Z"
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-07T05:16:01.547Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-07T05:16:01.547Z"
     },
     "تازه ترین خبر های جنگ وقوع انفجار در برج الفیصلیه ریاض سپاه دهمین پهپاد آمریکایی شکار و سالم به غنیمت گرفته شد": {
       "query": "تازه‌ترین خبر‌های جنگ | وقوع انفجار در برج الفیصلیه ریاض | سپاه:دهمین پهپاد آمریکایی شکار و سالم به غنیمت گرفته شد",
@@ -29511,7 +29442,7 @@
       "trendKeywords": [
         "کیک"
       ],
-      "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.652Z"
@@ -29532,7 +29463,7 @@
       "trendKeywords": [
         "کیک"
       ],
-      "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.652Z"
@@ -29553,7 +29484,7 @@
       "trendKeywords": [
         "کیک"
       ],
-      "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.652Z"
@@ -29575,7 +29506,7 @@
         "محمدحسین",
         "اسلامی"
       ],
-      "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.665Z"
@@ -29597,7 +29528,7 @@
         "محمدحسین",
         "اسلامی"
       ],
-      "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.665Z"
@@ -29620,7 +29551,7 @@
         "حسین"
       ],
       "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.673Z"
     },
@@ -29642,7 +29573,7 @@
         "حسین"
       ],
       "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.673Z"
     },
@@ -29664,7 +29595,7 @@
         "حسین"
       ],
       "lastTrendSeenAt": "2026-12-07T04:55:31.356Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.673Z"
     },
@@ -29685,7 +29616,7 @@
         "آلمان"
       ],
       "lastTrendSeenAt": "2026-12-07T04:55:31.356Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.682Z"
     },
@@ -29706,7 +29637,7 @@
         "آلمان"
       ],
       "lastTrendSeenAt": "2026-12-07T04:55:31.356Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.682Z"
     },
@@ -29727,7 +29658,7 @@
         "آلمان"
       ],
       "lastTrendSeenAt": "2026-12-07T04:55:31.356Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.682Z"
     },
@@ -29747,7 +29678,7 @@
       "trendKeywords": [
         "موتورسواری"
       ],
-      "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:56:10.610Z"
@@ -29768,7 +29699,7 @@
       "trendKeywords": [
         "موتورسواری"
       ],
-      "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:56:10.611Z"
@@ -29790,7 +29721,7 @@
         "موتورسواری"
       ],
       "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:56:10.611Z"
     },
@@ -29805,12 +29736,12 @@
       "lastAttemptAt": "2026-12-07T04:56:10.619Z",
       "lastError": null,
       "trendTitle": "بودجه",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 6 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "بودجه"
       ],
-      "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:56:10.619Z"
@@ -29826,12 +29757,12 @@
       "lastAttemptAt": "2026-12-07T04:56:10.619Z",
       "lastError": null,
       "trendTitle": "بودجه",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 6 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "بودجه"
       ],
-      "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:56:10.619Z"
@@ -29852,7 +29783,7 @@
       "trendKeywords": [
         "نیروگاه"
       ],
-      "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:56:10.623Z"
@@ -29874,7 +29805,7 @@
         "نیروگاه"
       ],
       "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:56:10.623Z"
     },
@@ -29895,9 +29826,215 @@
         "نیروگاه"
       ],
       "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:56:10.623Z"
+    },
+    "آقایان ممنون که نگذاشتید موضوع گواهینامه موتورسیکلت زنان به بحران احتماعی تبدیل شود": {
+      "query": "آقایان! ممنون که نگذاشتید موضوع گواهینامه موتورسیکلت زنان به بحران احتماعی تبدیل شود",
+      "normalized": "آقایان ممنون که نگذاشتید موضوع گواهینامه موتورسیکلت زنان به بحران احتماعی تبدیل شود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-07T05:15:30.681Z",
+      "lastAttemptAt": "2026-12-07T05:16:01.547Z",
+      "lastError": null,
+      "trendTitle": "موتورسواری",
+      "trendTraffic": 10000,
+      "trendPublishedAt": "Sun, 6 Dec 2026 20:10:00 -0800",
+      "trendKeywords": [
+        "موتورسواری"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:16:01.547Z"
+    },
+    "عملیات آبی خاکی": {
+      "query": "عملیات آبی خاکی",
+      "normalized": "عملیات آبی خاکی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 4,
+      "videosSeen": 24,
+      "createdAt": "2026-12-07T05:15:30.681Z",
+      "lastAttemptAt": "2026-12-07T05:16:01.548Z",
+      "lastError": null,
+      "trendTitle": "عملیات آبی خاکی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 6 Dec 2026 20:40:00 -0800",
+      "trendKeywords": [
+        "عملیات",
+        "آبی",
+        "خاکی"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:16:01.548Z"
+    },
+    "جابه جایی ناوگان آبی خاکی آمریکا در میانه تنش با ایران ۴۲۰۰ نیروی تازه نفس وارد منطقه عملیاتی سنتکام شدند": {
+      "query": "جابه‌جایی ناوگان آبی‌-خاکی آمریکا در میانه تنش با ایران؛ ۴۲۰۰ نیروی تازه‌نفس وارد منطقه عملیاتی سنتکام شدند",
+      "normalized": "جابه جایی ناوگان آبی خاکی آمریکا در میانه تنش با ایران ۴۲۰۰ نیروی تازه نفس وارد منطقه عملیاتی سنتکام شدند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-07T05:15:30.681Z",
+      "lastAttemptAt": "2026-12-07T05:16:01.548Z",
+      "lastError": null,
+      "trendTitle": "عملیات آبی خاکی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 6 Dec 2026 20:40:00 -0800",
+      "trendKeywords": [
+        "عملیات",
+        "آبی",
+        "خاکی"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:16:01.548Z"
+    },
+    "سنتکام از ورود یک ناوشکن دیگر آمریکایی به دریای عرب خبر داد": {
+      "query": "سنتکام از ورود یک ناوشکن دیگر آمریکایی به دریای عرب خبر داد",
+      "normalized": "سنتکام از ورود یک ناوشکن دیگر آمریکایی به دریای عرب خبر داد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-07T05:15:30.681Z",
+      "lastAttemptAt": "2026-12-07T05:16:01.548Z",
+      "lastError": null,
+      "trendTitle": "عملیات آبی خاکی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 6 Dec 2026 20:40:00 -0800",
+      "trendKeywords": [
+        "عملیات",
+        "آبی",
+        "خاکی"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:16:01.548Z"
+    },
+    "ثبت نام خودرو وارداتی ۱۴۰۵": {
+      "query": "ثبت نام خودرو وارداتی ۱۴۰۵",
+      "normalized": "ثبت نام خودرو وارداتی ۱۴۰۵",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 3,
+      "createdAt": "2026-12-07T05:15:30.681Z",
+      "lastAttemptAt": "2026-12-07T05:16:01.548Z",
+      "lastError": null,
+      "trendTitle": "ثبت نام خودرو وارداتی ۱۴۰۵",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 6 Dec 2026 20:40:00 -0800",
+      "trendKeywords": [
+        "ثبت",
+        "نام",
+        "خودرو",
+        "وارداتی",
+        "۱۴۰۵"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:16:01.548Z"
+    },
+    "ثبت نام فولکس id unyx سه میلیارد ارزان تر از بازار ۱۵ آذر": {
+      "query": "ثبت‌نام فولکس ID.UNYX سه میلیارد ارزان‌تر از بازار – ۱۵ آذر",
+      "normalized": "ثبت نام فولکس id unyx سه میلیارد ارزان تر از بازار ۱۵ آذر",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-07T05:15:30.681Z",
+      "lastAttemptAt": "2026-12-07T05:16:01.549Z",
+      "lastError": null,
+      "trendTitle": "ثبت نام خودرو وارداتی ۱۴۰۵",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 6 Dec 2026 20:40:00 -0800",
+      "trendKeywords": [
+        "ثبت",
+        "نام",
+        "خودرو",
+        "وارداتی",
+        "۱۴۰۵"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:16:01.549Z"
+    },
+    "متن تبریک روز دانشجو": {
+      "query": "متن تبریک روز دانشجو",
+      "normalized": "متن تبریک روز دانشجو",
+      "nextPage": 9,
+      "complete": true,
+      "pagesFetched": 8,
+      "videosSeen": 130,
+      "createdAt": "2026-12-07T05:15:30.681Z",
+      "lastAttemptAt": "2026-12-07T05:16:01.551Z",
+      "lastError": null,
+      "trendTitle": "متن تبریک روز دانشجو",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 6 Dec 2026 19:50:00 -0800",
+      "trendKeywords": [
+        "متن",
+        "تبریک",
+        "روز",
+        "دانشجو"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:16:01.551Z"
+    },
+    "تسهیلات نیروگاه های خورشیدی خانگی به ۶۰۰ میلیون تومان رسید": {
+      "query": "تسهیلات نیروگاه‌های خورشیدی خانگی به ۶۰۰ میلیون تومان رسید",
+      "normalized": "تسهیلات نیروگاه های خورشیدی خانگی به ۶۰۰ میلیون تومان رسید",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-07T05:15:30.681Z",
+      "lastAttemptAt": "2026-12-07T05:16:01.551Z",
+      "lastError": null,
+      "trendTitle": "نیروگاه",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 6 Dec 2026 19:30:00 -0800",
+      "trendKeywords": [
+        "نیروگاه"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:16:01.551Z"
+    },
+    "بهره برداری از ۵۲۸ مگاوات ظرفیت جدید انرژی های تجدیدپذیر": {
+      "query": "بهره‌برداری از ۵۲۸ مگاوات ظرفیت جدید انرژی‌های تجدیدپذیر",
+      "normalized": "بهره برداری از ۵۲۸ مگاوات ظرفیت جدید انرژی های تجدیدپذیر",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-07T05:15:30.681Z",
+      "lastAttemptAt": "2026-12-07T05:16:01.551Z",
+      "lastError": null,
+      "trendTitle": "نیروگاه",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 6 Dec 2026 19:30:00 -0800",
+      "trendKeywords": [
+        "نیروگاه"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:16:01.551Z"
     }
   },
   "items": {
@@ -59150,6 +59287,6 @@
       "lastTrendMatchedAt": "2026-12-07T04:56:10.619Z"
     }
   },
-  "totalPagesFetched": 32041,
-  "totalVideosSeen": 469874
+  "totalPagesFetched": 32075,
+  "totalVideosSeen": 470031
 }
