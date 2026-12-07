@@ -1319,68 +1319,79 @@ function candidateAccelerationEvidence(entry) {
   const shareCounterStalled = Boolean(entry && entry.shareCounterStalled === true);
   const likeCounterAvailable = Boolean(entry && entry.likeMetric && entry.likeMetric.available);
   const likeCounterStalled = Boolean(entry && entry.likeCounterStalled === true);
+
   const playSampleCount = Math.trunc(num(momentum.playsSampleCount ?? momentum.sampleCount, 0));
   const viewSampleCount = Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0));
   const shareSampleCount = Math.trunc(num(momentum.sharesSampleCount ?? momentum.sampleCount, 0));
   const likeSampleCount = Math.trunc(num(momentum.likesSampleCount ?? momentum.sampleCount, 0));
+
   const playVelocity = momentum.playsPerMinute == null ? null : Number(momentum.playsPerMinute);
   const viewVelocity = momentum.viewsPerMinute == null ? null : Number(momentum.viewsPerMinute);
   const shareVelocity = momentum.sharesPerMinute == null ? null : Number(momentum.sharesPerMinute);
   const likeVelocity = momentum.likesPerMinute == null ? null : Number(momentum.likesPerMinute);
+
   const playAcceleration = momentum.playsAccelerationPerMinute == null ? null : Number(momentum.playsAccelerationPerMinute);
   const viewAccelerationRaw = momentum.viewsAccelerationPerMinute ?? momentum.accelerationPerMinute;
   const viewAcceleration = viewAccelerationRaw == null ? null : Number(viewAccelerationRaw);
   const shareAcceleration = momentum.sharesAccelerationPerMinute == null ? null : Number(momentum.sharesAccelerationPerMinute);
   const likeAcceleration = momentum.likesAccelerationPerMinute == null ? null : Number(momentum.likesAccelerationPerMinute);
-  const usablePlayAcceleration = playCounterAvailable && !playCounterZeroStalled &&
-    playSampleCount >= MIN_ACCELERATION_SAMPLES && momentum.playsAccelerationAvailable === true &&
-    Number.isFinite(playVelocity) && Number.isFinite(playAcceleration);
-  const usableViewAcceleration = viewSampleCount >= MIN_ACCELERATION_SAMPLES &&
-    momentum.viewsAccelerationAvailable === true && Number.isFinite(viewVelocity) &&
-    Number.isFinite(viewAcceleration);
-  const usableShareAcceleration = shareCounterAvailable && shareSampleCount >= MIN_ACCELERATION_SAMPLES &&
-    momentum.sharesAccelerationAvailable === true && Number.isFinite(shareVelocity) &&
-    Number.isFinite(shareAcceleration);
-  const usableLikeAcceleration = likeCounterAvailable && likeSampleCount >= MIN_ACCELERATION_SAMPLES &&
-    momentum.likesAccelerationAvailable === true && Number.isFinite(likeVelocity) &&
-    Number.isFinite(likeAcceleration);
 
-  if (usablePlayAcceleration) {
+  // Velocity needs an independent three-sample window. Acceleration is an
+  // optional ranking bonus; lack of a prior rate must never veto positive velocity.
+  const usablePlayVelocity = playCounterAvailable && !playCounterZeroStalled &&
+    playSampleCount >= MIN_ACCELERATION_SAMPLES && Number.isFinite(playVelocity);
+  const usableViewVelocity = viewSampleCount >= MIN_ACCELERATION_SAMPLES &&
+    Number.isFinite(viewVelocity);
+  const usableShareVelocity = shareCounterAvailable && shareSampleCount >= MIN_ACCELERATION_SAMPLES &&
+    Number.isFinite(shareVelocity);
+  const usableLikeVelocity = likeCounterAvailable && likeSampleCount >= MIN_ACCELERATION_SAMPLES &&
+    Number.isFinite(likeVelocity);
+
+  if (usablePlayVelocity) {
+    const accelerationAvailable = momentum.playsAccelerationAvailable === true &&
+      Number.isFinite(playAcceleration);
+    const acceleration = accelerationAvailable ? playAcceleration : 0;
     const passed = playVelocity >= MIN_MEASURED_VELOCITY_PER_MINUTE;
     return {
       passed,
       reason: !passed ? 'play_velocity_below_minimum'
-        : playAcceleration > 0 ? 'positive_play_acceleration'
+        : accelerationAvailable && acceleration > 0 ? 'positive_play_acceleration'
           : 'positive_play_velocity_without_acceleration_bonus',
       metric: 'plays', sampleCount: playSampleCount, minimumSamples: MIN_ACCELERATION_SAMPLES,
       minimumVelocityPerMinute: MIN_MEASURED_VELOCITY_PER_MINUTE,
-      velocityPerMinute: playVelocity, accelerationPerMinute: playAcceleration, accelerationAvailable: true
+      velocityPerMinute: playVelocity, accelerationPerMinute: acceleration, accelerationAvailable
     };
   }
 
-  // A measured play counter remains authoritative unless it is absent or demonstrably
-  // stuck at zero. Views are the first fallback and acceleration remains a ranking bonus.
-  if (usableViewAcceleration && !viewCounterStalled &&
-      (!playCounterAvailable || playCounterZeroStalled || !usablePlayAcceleration)) {
+  // Views are the first fallback when plays are unavailable, stalled or not yet
+  // measurable. A positive measured play rate above always remains authoritative.
+  if (usableViewVelocity && !viewCounterStalled &&
+      (!playCounterAvailable || playCounterZeroStalled || !usablePlayVelocity)) {
+    const accelerationAvailable = momentum.viewsAccelerationAvailable === true &&
+      Number.isFinite(viewAcceleration);
+    const acceleration = accelerationAvailable ? viewAcceleration : 0;
     const passed = viewVelocity >= MIN_MEASURED_VELOCITY_PER_MINUTE;
     const fallbackReason = playCounterZeroStalled ? 'play_counter_zero_stalled'
-      : playCounterAvailable ? 'play_acceleration_unavailable' : 'play_counter_unavailable';
+      : playCounterAvailable ? 'play_velocity_unavailable' : 'play_counter_unavailable';
     return {
       passed,
       reason: !passed ? 'view_velocity_below_minimum'
-        : viewAcceleration > 0 ? 'positive_view_acceleration_fallback'
+        : accelerationAvailable && acceleration > 0 ? 'positive_view_acceleration_fallback'
           : 'positive_view_velocity_without_acceleration_bonus',
       metric: 'views', fallbackReason, sampleCount: viewSampleCount,
       minimumSamples: MIN_ACCELERATION_SAMPLES, minimumVelocityPerMinute: MIN_MEASURED_VELOCITY_PER_MINUTE,
-      velocityPerMinute: viewVelocity, accelerationPerMinute: viewAcceleration, accelerationAvailable: true
+      velocityPerMinute: viewVelocity, accelerationPerMinute: acceleration, accelerationAvailable
     };
   }
 
-  // Shares may be used only when both the play and view signals are absent or
-  // demonstrably stalled. A positive but weak measured view rate remains authoritative.
-  if (usableShareAcceleration && !shareCounterStalled &&
+  // Shares are a third-tier fallback only when play and view counters are absent
+  // or demonstrably stalled. A positive but weak view rate cannot be bypassed.
+  if (usableShareVelocity && !shareCounterStalled &&
       (!viewCounterAvailable || viewCounterStalled) &&
       (!playCounterAvailable || playCounterZeroStalled)) {
+    const accelerationAvailable = momentum.sharesAccelerationAvailable === true &&
+      Number.isFinite(shareAcceleration);
+    const acceleration = accelerationAvailable ? shareAcceleration : 0;
     const passed = shareVelocity >= MIN_SHARES_VELOCITY_PER_MINUTE;
     const fallbackReason = playCounterZeroStalled
       ? 'play_counter_zero_stalled_and_view_counter_unavailable_or_stalled'
@@ -1388,22 +1399,25 @@ function candidateAccelerationEvidence(entry) {
     return {
       passed,
       reason: !passed ? 'share_velocity_below_minimum'
-        : shareAcceleration > 0 ? 'positive_share_acceleration_fallback'
+        : accelerationAvailable && acceleration > 0 ? 'positive_share_acceleration_fallback'
           : 'positive_share_velocity_without_acceleration_bonus',
       metric: 'shares', fallbackReason, sampleCount: shareSampleCount,
       minimumSamples: MIN_ACCELERATION_SAMPLES,
       minimumVelocityPerMinute: MIN_SHARES_VELOCITY_PER_MINUTE,
-      velocityPerMinute: shareVelocity, accelerationPerMinute: shareAcceleration, accelerationAvailable: true
+      velocityPerMinute: shareVelocity, accelerationPerMinute: acceleration, accelerationAvailable
     };
   }
 
-  // Likes are the fourth and final velocity signal. They cannot override a usable
+  // Likes are the fourth and final signal. They cannot override a usable
   // play/view/share rate; a flat higher-priority counter must be proven by samples.
   const shareRateObserved = Number.isFinite(shareVelocity) && shareSampleCount >= 2;
-  if (usableLikeAcceleration && !likeCounterStalled &&
+  if (usableLikeVelocity && !likeCounterStalled &&
       (!viewCounterAvailable || viewCounterStalled) &&
       (!shareCounterAvailable || shareCounterStalled || !shareRateObserved) &&
       (!playCounterAvailable || playCounterZeroStalled)) {
+    const accelerationAvailable = momentum.likesAccelerationAvailable === true &&
+      Number.isFinite(likeAcceleration);
+    const acceleration = accelerationAvailable ? likeAcceleration : 0;
     const passed = likeVelocity >= MIN_LIKES_VELOCITY_PER_MINUTE;
     const fallbackReason = playCounterZeroStalled
       ? 'play_counter_zero_stalled_and_view_share_counters_unavailable_or_stalled'
@@ -1411,12 +1425,12 @@ function candidateAccelerationEvidence(entry) {
     return {
       passed,
       reason: !passed ? 'like_velocity_below_minimum'
-        : likeAcceleration > 0 ? 'positive_like_acceleration_fallback'
+        : accelerationAvailable && acceleration > 0 ? 'positive_like_acceleration_fallback'
           : 'positive_like_velocity_without_acceleration_bonus',
       metric: 'likes', fallbackReason, sampleCount: likeSampleCount,
       minimumSamples: MIN_ACCELERATION_SAMPLES,
       minimumVelocityPerMinute: MIN_LIKES_VELOCITY_PER_MINUTE,
-      velocityPerMinute: likeVelocity, accelerationPerMinute: likeAcceleration, accelerationAvailable: true
+      velocityPerMinute: likeVelocity, accelerationPerMinute: acceleration, accelerationAvailable
     };
   }
 
@@ -1425,13 +1439,13 @@ function candidateAccelerationEvidence(entry) {
       : 'play_acceleration_unavailable_and_view_acceleration_unavailable'
     : viewCounterAvailable && !viewCounterStalled
       ? viewSampleCount < MIN_ACCELERATION_SAMPLES ? 'insufficient_view_samples'
-        : 'view_acceleration_unavailable'
+        : 'view_velocity_unavailable'
       : shareCounterAvailable && !shareCounterStalled
         ? shareSampleCount < MIN_ACCELERATION_SAMPLES ? 'insufficient_share_samples'
-          : 'share_acceleration_unavailable'
+          : 'share_velocity_unavailable'
         : likeCounterAvailable
           ? likeSampleCount < MIN_ACCELERATION_SAMPLES ? 'insufficient_like_samples'
-            : 'like_acceleration_unavailable'
+            : 'like_velocity_unavailable'
           : 'insufficient_independent_samples';
   return {
     passed: false,
