@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const {
   bank,
   validateOriginalPuzzleBank,
+  isPermanentlyExcludedPuzzle,
   selectNextOriginalPuzzleCandidate,
   buildFiloPublicationCandidates
 } = require('./original_puzzle_queue.cjs');
@@ -11,6 +12,35 @@ const {
 const validation = validateOriginalPuzzleBank();
 assert.equal(validation.ok, true, JSON.stringify(validation.errors));
 assert.equal(validation.total, 48, 'The ready original content bank should contain 48 distinct items');
+
+const permanentlyBlockedPuzzle = bank.puzzles.find(puzzle => puzzle.id === 'upside_six_24');
+assert.ok(permanentlyBlockedPuzzle);
+assert.equal(permanentlyBlockedPuzzle.enabled, false);
+assert.equal(isPermanentlyExcludedPuzzle(permanentlyBlockedPuzzle), true);
+assert.equal(
+  isPermanentlyExcludedPuzzle({
+    id: 'paraphrased-number-flip',
+    title: 'یک سؤال عددی',
+    question: 'چه رقمی را اگر برعکس کنیم به عدد بزرگ‌تری تبدیل می‌شود؟',
+    topic: 'معمای دیداری'
+  }),
+  true,
+  'number-reversal variants must remain excluded even when the wording changes'
+);
+assert.equal(
+  isPermanentlyExcludedPuzzle({
+    id: 'ordinary-science-question',
+    title: 'داغ‌ترین سیاره کدام است؟',
+    question: 'کدام سیاره در منظومه شمسی داغ‌ترین است؟',
+    topic: 'دانستنی علمی'
+  }),
+  false
+);
+assert.equal(
+  selectNextOriginalPuzzleCandidate({ puzzles: [permanentlyBlockedPuzzle], state: {} }),
+  null,
+  'a permanently excluded puzzle must never enter the original fallback queue'
+);
 
 const first = selectNextOriginalPuzzleCandidate({
   state: {},
