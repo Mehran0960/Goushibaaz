@@ -78,7 +78,7 @@ function validateOriginalPuzzleBank(puzzles = bank.puzzles) {
   };
 }
 
-function selectNextOriginalPuzzleCandidate({ state = {}, puzzles = bank.puzzles, now = Date.now() } = {}) {
+function availableOriginalPuzzles({ state = {}, puzzles = bank.puzzles } = {}) {
   const validation = validateOriginalPuzzleBank(puzzles);
   if (!validation.ok) {
     throw new Error('original_puzzle_bank_invalid:' + JSON.stringify(validation.errors.slice(0, 8)));
@@ -94,17 +94,27 @@ function selectNextOriginalPuzzleCandidate({ state = {}, puzzles = bank.puzzles,
     if (topic) usedTopicCounts.set(topic, (usedTopicCounts.get(topic) || 0) + 1);
   }
 
-  const available = puzzles.filter(puzzle => {
-    const sourcePage = ORIGINAL_SOURCE_ROOT + encodeURIComponent(puzzle.id);
-    return !isPermanentlyExcludedPuzzle(puzzle) &&
-      !usedIds.has(puzzle.id) &&
-      !usedSources.has(sourcePage);
-  });
-  if (!available.length) return null;
+  return puzzles
+    .filter(puzzle => {
+      const sourcePage = ORIGINAL_SOURCE_ROOT + encodeURIComponent(puzzle.id);
+      return !isPermanentlyExcludedPuzzle(puzzle) &&
+        !usedIds.has(puzzle.id) &&
+        !usedSources.has(sourcePage);
+    })
+    .slice()
+    .sort((a, b) =>
+      (usedTopicCounts.get(a.topic) || 0) - (usedTopicCounts.get(b.topic) || 0)
+    );
+}
 
-  const selected = available.slice().sort((a, b) =>
-    (usedTopicCounts.get(a.topic) || 0) - (usedTopicCounts.get(b.topic) || 0)
-  )[0];
+function countAvailableOriginalPuzzles({ state = {}, puzzles = bank.puzzles } = {}) {
+  return availableOriginalPuzzles({ state, puzzles }).length;
+}
+
+function selectNextOriginalPuzzleCandidate({ state = {}, puzzles = bank.puzzles, now = Date.now() } = {}) {
+  const selected = availableOriginalPuzzles({ state, puzzles })[0];
+  if (!selected) return null;
+
   const checkedAt = new Date(Number.isFinite(Number(now)) ? Number(now) : Date.now()).toISOString();
   const sourcePage = ORIGINAL_SOURCE_ROOT + encodeURIComponent(selected.id);
   return {
@@ -140,7 +150,6 @@ function selectNextOriginalPuzzleCandidate({ state = {}, puzzles = bank.puzzles,
   };
 }
 
-
 function buildFiloPublicationCandidates({
   rankedCandidates = [],
   originalBackupCandidate = null,
@@ -164,6 +173,8 @@ module.exports = {
   validateOriginalPuzzleBank,
   isPermanentlyExcludedPuzzle,
   PERMANENTLY_EXCLUDED_PUZZLE_IDS,
+  availableOriginalPuzzles,
+  countAvailableOriginalPuzzles,
   selectNextOriginalPuzzleCandidate,
   buildFiloPublicationCandidates
 };
