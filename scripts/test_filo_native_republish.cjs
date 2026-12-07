@@ -61,6 +61,7 @@ const {
   candidateRecencyMomentumEvidence,
   isPermissionHintFallbackCandidate,
   buildCandidateDetailCheckQueue,
+  buildPermissionHintMetricProbeQueue,
   buildPersistedReserveFallbackCandidates,
   isInsufficientAccelerationSampleReason,
   classifyAudienceFit,
@@ -751,6 +752,81 @@ assert.equal(likeFallbackRank[0].growthGatePassed,true,
 assert.equal(candidateRecencyMomentumEvidence({
   ageHours:2,accelerationEvidence:likeFallbackRank[0].accelerationEvidence
 }).passed,true);
+
+
+const permissionProbeNow = Date.parse('2026-12-07T10:00:00.000Z');
+const probeCandidate = {
+  item: {
+    video_code: 'ProbeFresh01',
+    title: 'ویدئوی تازه با مجوز پیشنهادی',
+    can_republish: 1,
+    create_date: new Date(permissionProbeNow - 2 * 60 * 60 * 1000).toISOString()
+  },
+  ageHours: 2,
+  feedHintScore: 5,
+  rankingScore: 50
+};
+const permissionProbeQueue = buildPermissionHintMetricProbeQueue([
+  probeCandidate,
+  {
+    ...probeCandidate,
+    item: { ...probeCandidate.item, video_code: 'ProbeFresh02', create_date: new Date(permissionProbeNow - 5 * 60 * 60 * 1000).toISOString() },
+    ageHours: 5,
+    feedHintScore: 4
+  },
+  {
+    ...probeCandidate,
+    item: { ...probeCandidate.item, video_code: 'ProbeNoPermission', can_republish: 0 }
+  },
+  {
+    ...probeCandidate,
+    item: { ...probeCandidate.item, video_code: 'ProbeOld', create_date: new Date(permissionProbeNow - 8 * 24 * 60 * 60 * 1000).toISOString() },
+    ageHours: 192
+  },
+  {
+    ...probeCandidate,
+    item: { ...probeCandidate.item, video_code: 'ProbeAlreadyQueued' }
+  },
+  {
+    ...probeCandidate,
+    item: { ...probeCandidate.item, video_code: 'ProbeAlreadyAttempted' }
+  }
+], [
+  { item: { video_code: 'ProbeAlreadyQueued' } }
+], {
+  posts: [{ sourceCode: 'ProbeAlreadyAttempted', status: 'submitted_pending_approval' }]
+}, permissionProbeNow, 4);
+assert.deepEqual(permissionProbeQueue.map(entry => entry.item.video_code), [
+  'ProbeFresh01', 'ProbeFresh02'
+], 'only fresh, feed-permission-hinted, non-duplicate candidates may enter the bounded detail-probe lane');
+assert.ok(permissionProbeQueue.every(entry => entry.detailProbeOnly === true));
+assert.ok(permissionProbeQueue.every(entry => entry.selectionMode === 'explicit_permission_metric_probe'));
+assert.ok(permissionProbeQueue.every(entry => !entry.recencyMomentumEvidence || entry.recencyMomentumEvidence.passed !== true),
+  'a probe hint must not be presented as measured growth or publication authorization');
+
+const detailEnrichmentState = { candidateMomentum: {} };
+const detailEnrichmentNow = permissionProbeNow + 5 * 60 * 1000;
+updateCandidateMomentum(detailEnrichmentState, [{
+  video_code: 'DetailEnrich01',
+  visit_count: 100,
+  play_count: 0
+}], detailEnrichmentNow);
+assert.equal(detailEnrichmentState.candidateMomentum.DetailEnrich01.samples.length, 1);
+const detailEnrichedRates = updateCandidateMomentum(detailEnrichmentState, [{
+  video_code: 'DetailEnrich01',
+  visit_count: 100,
+  play_count: 0,
+  share_count: 18,
+  favorite_count: 42
+}], detailEnrichmentNow);
+assert.equal(detailEnrichmentState.candidateMomentum.DetailEnrich01.samples.length, 1,
+  'detail counters enrich the same cycle sample and must not manufacture a second observation');
+assert.equal(detailEnrichmentState.candidateMomentum.DetailEnrich01.samples[0].shares, 18);
+assert.equal(detailEnrichmentState.candidateMomentum.DetailEnrich01.samples[0].sharesAvailable, true);
+assert.equal(detailEnrichmentState.candidateMomentum.DetailEnrich01.samples[0].likes, 42);
+assert.equal(detailEnrichmentState.candidateMomentum.DetailEnrich01.samples[0].likesAvailable, true);
+assert.equal(detailEnrichedRates.DetailEnrich01.sharesSampleCount, 1);
+assert.equal(detailEnrichedRates.DetailEnrich01.likesSampleCount, 1);
 
 const negativePlayAcceleration = candidateAccelerationEvidence({
   playMetric:{available:true,value:500}, playCounterZeroStalled:false,
