@@ -678,7 +678,7 @@ const permissionHintFallbackEligible = {
   item: { can_republish: 1, title: 'ویدئوی دارای مجوز بازنشر' },
   ageHours: 48,
   playMetric: { available: false, value: null },
-  viewMetric: { available: true, value: 1200 },
+  viewMetric: { available: true, value: 1600 },
   accelerationEvidence: { metric: null, velocityPerMinute: null, sampleCount: 1 },
   externalTopicTrendScore: 45,
   topicDemandScore: 20
