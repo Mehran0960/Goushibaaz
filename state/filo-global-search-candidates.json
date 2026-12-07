@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-07T05:16:01.647Z",
-  "trendsFetchedAt": "2026-12-07T05:15:30.071Z",
+  "updatedAt": "2026-12-07T05:36:07.348Z",
+  "trendsFetchedAt": "2026-12-07T05:35:41.763Z",
   "trends": [
     {
       "title": "موتورسواری",
@@ -11,7 +11,28 @@
       ],
       "traffic": 10000,
       "publishedAt": "Sun, 6 Dec 2026 20:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
+    },
+    {
+      "title": "صندوق رفاه دانشجویی",
+      "keywords": [
+        "صندوق",
+        "رفاه",
+        "دانشجویی"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Sun, 6 Dec 2026 21:10:00 -0800",
+      "ageHours": 0.4
+    },
+    {
+      "title": "محمدحسین اسلامی",
+      "keywords": [
+        "محمدحسین",
+        "اسلامی"
+      ],
+      "traffic": 500,
+      "publishedAt": "Sun, 6 Dec 2026 20:00:00 -0800",
+      "ageHours": 1.6
     },
     {
       "title": "بودجه",
@@ -20,17 +41,29 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 6 Dec 2026 20:20:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.3
     },
     {
-      "title": "محمدحسین اسلامی",
+      "title": "هیلاری کلینتون",
       "keywords": [
-        "محمدحسین",
-        "اسلامی"
+        "هیلاری",
+        "کلینتون"
       ],
       "traffic": 200,
       "publishedAt": "Sun, 6 Dec 2026 20:00:00 -0800",
-      "ageHours": 1.3
+      "ageHours": 1.6
+    },
+    {
+      "title": "متن تبریک روز دانشجو",
+      "keywords": [
+        "متن",
+        "تبریک",
+        "روز",
+        "دانشجو"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 6 Dec 2026 19:50:00 -0800",
+      "ageHours": 1.8
     },
     {
       "title": "عملیات آبی خاکی",
@@ -41,7 +74,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 6 Dec 2026 20:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "ثبت نام خودرو وارداتی ۱۴۰۵",
@@ -54,7 +87,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 6 Dec 2026 20:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "کیک",
@@ -63,55 +96,10 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 6 Dec 2026 20:10:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "متن تبریک روز دانشجو",
-      "keywords": [
-        "متن",
-        "تبریک",
-        "روز",
-        "دانشجو"
-      ],
-      "traffic": 100,
-      "publishedAt": "Sun, 6 Dec 2026 19:50:00 -0800",
       "ageHours": 1.4
-    },
-    {
-      "title": "نیروگاه",
-      "keywords": [
-        "نیروگاه"
-      ],
-      "traffic": 100,
-      "publishedAt": "Sun, 6 Dec 2026 19:30:00 -0800",
-      "ageHours": 1.8
     }
   ],
   "queries": {
-    "hava durumu": {
-      "query": "hava durumu",
-      "normalized": "hava durumu",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 26,
-      "createdAt": "2026-12-01T05:13:59.227Z",
-      "lastAttemptAt": "2026-12-04T05:14:47.764Z",
-      "lastError": null,
-      "trendTitle": "hava durumu",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "hava",
-        "durumu"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T05:14:47.764Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T05:14:47.764Z"
-    },
     "بنیاد شهید و امور ایثارگران": {
       "query": "بنیاد شهید و امور ایثارگران",
       "normalized": "بنیاد شهید و امور ایثارگران",
@@ -374,30 +362,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-05T15:36:04.960Z"
     },
-    "لامین یامال": {
-      "query": "لامین یامال",
-      "normalized": "لامین یامال",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 31,
-      "videosSeen": 509,
-      "createdAt": "2026-12-03T00:29:04.847Z",
-      "lastAttemptAt": "2026-12-04T05:34:56.298Z",
-      "lastError": null,
-      "trendTitle": "لامین یامال",
-      "trendTraffic": 20000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 19:50:00 -0800",
-      "trendKeywords": [
-        "لامین",
-        "یامال"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T05:34:56.298Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T05:34:56.298Z"
-    },
     "افزایش حقوق کارمندان": {
       "query": "افزایش حقوق کارمندان",
       "normalized": "افزایش حقوق کارمندان",
@@ -499,27 +463,6 @@
       "completedAt": "2026-12-05T05:56:10.375Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-05T05:56:10.375Z"
-    },
-    "مجلس": {
-      "query": "مجلس",
-      "normalized": "مجلس",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 266,
-      "createdAt": "2026-12-03T06:55:20.001Z",
-      "lastAttemptAt": "2026-12-04T04:54:57.027Z",
-      "lastError": null,
-      "trendTitle": "مجلس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 3 Dec 2026 20:10:00 -0800",
-      "trendKeywords": [
-        "مجلس"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T04:54:57.027Z"
     },
     "ریکاردو سا پینتو": {
       "query": "ریکاردو سا پینتو",
@@ -940,13 +883,13 @@
       "lastAttemptAt": "2026-12-07T04:36:30.638Z",
       "lastError": null,
       "trendTitle": "محمدحسین اسلامی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 6 Dec 2026 20:00:00 -0800",
       "trendKeywords": [
         "محمدحسین",
         "اسلامی"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-07T04:36:30.638Z",
@@ -975,112 +918,6 @@
       "completedAt": "2026-12-05T21:35:06.057Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-05T21:35:06.057Z"
-    },
-    "چه بخواید چه نخواید بهترین ترکیب در نبود بازیکنان کلیدی همینه ولی فلیک با لجبازی تمام تیمو اینجوری نمیچینه": {
-      "query": "چه بخواید چه نخواید بهترین ترکیب در نبود بازیکنان کلیدی همینه ولی فلیک با لجبازی تمام تیمو اینجوری نمیچینه😡",
-      "normalized": "چه بخواید چه نخواید بهترین ترکیب در نبود بازیکنان کلیدی همینه ولی فلیک با لجبازی تمام تیمو اینجوری نمیچینه",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T04:14:02.746Z",
-      "lastAttemptAt": "2026-12-04T04:34:52.285Z",
-      "lastError": null,
-      "trendTitle": "لامین یامال",
-      "trendTraffic": 20000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 19:50:00 -0800",
-      "trendKeywords": [
-        "لامین",
-        "یامال"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T04:34:52.285Z"
-    },
-    "بنزین": {
-      "query": "بنزین",
-      "normalized": "بنزین",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 280,
-      "createdAt": "2026-12-04T04:34:09.446Z",
-      "lastAttemptAt": "2026-12-04T04:34:52.289Z",
-      "lastError": null,
-      "trendTitle": "بنزین",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 20:10:00 -0800",
-      "trendKeywords": [
-        "بنزین"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T04:34:52.289Z"
-    },
-    "قائم پناه امسال رشد سالانه مصرف بنزین معکوس شده است": {
-      "query": "قائم پناه: امسال رشد سالانه مصرف بنزین معکوس شده است",
-      "normalized": "قائم پناه امسال رشد سالانه مصرف بنزین معکوس شده است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T04:34:09.446Z",
-      "lastAttemptAt": "2026-12-04T04:34:52.289Z",
-      "lastError": null,
-      "trendTitle": "بنزین",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 20:10:00 -0800",
-      "trendKeywords": [
-        "بنزین"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T04:34:52.289Z"
-    },
-    "انتخاب أعضاء مجلس إدارة الخلیج الدولیة": {
-      "query": "انتخاب أعضاء مجلس إدارة الخليج الدولية",
-      "normalized": "انتخاب أعضاء مجلس إدارة الخلیج الدولیة",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T04:54:07.545Z",
-      "lastAttemptAt": "2026-12-04T04:54:57.027Z",
-      "lastError": null,
-      "trendTitle": "مجلس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 3 Dec 2026 20:10:00 -0800",
-      "trendKeywords": [
-        "مجلس"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T04:54:57.027Z"
-    },
-    "الخلیج التکافلی انتخاب أعضاء مجلس الإدارة": {
-      "query": "الخليج التكافلي: انتخاب أعضاء مجلس الإدارة",
-      "normalized": "الخلیج التکافلی انتخاب أعضاء مجلس الإدارة",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T04:54:07.545Z",
-      "lastAttemptAt": "2026-12-04T04:54:57.027Z",
-      "lastError": null,
-      "trendTitle": "مجلس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 3 Dec 2026 20:10:00 -0800",
-      "trendKeywords": [
-        "مجلس"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T04:54:57.027Z"
     },
     "کنگره ایالات متحده آمریکا": {
       "query": "کنگره ایالات متحده آمریکا",
@@ -1177,50 +1014,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-04T06:24:51.061Z"
     },
-    "nevşehir de 4 aralık 2026 hava durumu günlük tahmin": {
-      "query": "Nevşehir’de 4 Aralık 2026 hava durumu: Günlük tahmin",
-      "normalized": "nevşehir de 4 aralık 2026 hava durumu günlük tahmin",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T05:14:00.997Z",
-      "lastAttemptAt": "2026-12-04T05:14:47.781Z",
-      "lastError": null,
-      "trendTitle": "hava durumu",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "hava",
-        "durumu"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T05:14:47.781Z"
-    },
-    "nevşehir buz kesecek i lçelerde termometreler 14 ü görecek": {
-      "query": "Nevşehir Buz Kesecek! İlçelerde Termometreler -14’ü Görecek",
-      "normalized": "nevşehir buz kesecek i lçelerde termometreler 14 ü görecek",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T05:14:00.997Z",
-      "lastAttemptAt": "2026-12-04T05:14:47.781Z",
-      "lastError": null,
-      "trendTitle": "hava durumu",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "hava",
-        "durumu"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T05:14:47.781Z"
-    },
     "ایرنا": {
       "query": "ایرنا",
       "normalized": "ایرنا",
@@ -1243,48 +1036,6 @@
       "completedAt": "2026-12-05T05:16:10.329Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-05T05:16:10.329Z"
-    },
-    "فوتبال": {
-      "query": "فوتبال",
-      "normalized": "فوتبال",
-      "nextPage": 18,
-      "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 277,
-      "createdAt": "2026-12-04T05:34:08.274Z",
-      "lastAttemptAt": "2026-12-04T05:34:56.302Z",
-      "lastError": null,
-      "trendTitle": "فوتبال",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "فوتبال"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T05:34:56.302Z"
-    },
-    "تیم منتخب 50 تقابل پرسپولیس سپاهان پرافتخارترین های تاریخ لیگ برتر": {
-      "query": "تیم منتخب 50 تقابل پرسپولیس - سپاهان؛ پرافتخارترین‌های تاریخ لیگ برتر",
-      "normalized": "تیم منتخب 50 تقابل پرسپولیس سپاهان پرافتخارترین های تاریخ لیگ برتر",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T05:34:08.274Z",
-      "lastAttemptAt": "2026-12-04T05:34:56.302Z",
-      "lastError": null,
-      "trendTitle": "فوتبال",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "فوتبال"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T05:34:56.302Z"
     },
     "الکلاسیکوی ایران ۳ طلسم عجیب و یک بحران احتمالی": {
       "query": "الکلاسیکوی ایران؛ ۳ طلسم عجیب و یک بحران احتمالی!",
@@ -1311,93 +1062,6 @@
       "completedAt": "2026-12-04T11:05:41.091Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-04T11:05:41.091Z"
-    },
-    "قائم پناه نقشه شوم آمریکا برای ایجاد بحران ناشی از کمبود بنزین نقش برآب شد": {
-      "query": "قائم پناه: نقشه شوم آمریکا برای ایجاد بحران ناشی از کمبود بنزین نقش برآب شد",
-      "normalized": "قائم پناه نقشه شوم آمریکا برای ایجاد بحران ناشی از کمبود بنزین نقش برآب شد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T05:34:08.274Z",
-      "lastAttemptAt": "2026-12-04T05:34:56.302Z",
-      "lastError": null,
-      "trendTitle": "بنزین",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 3 Dec 2026 20:10:00 -0800",
-      "trendKeywords": [
-        "بنزین"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T05:34:56.302Z"
-    },
-    "اسکات بسنت": {
-      "query": "اسکات بسنت",
-      "normalized": "اسکات بسنت",
-      "nextPage": 16,
-      "complete": true,
-      "pagesFetched": 15,
-      "videosSeen": 256,
-      "createdAt": "2026-12-04T05:34:08.274Z",
-      "lastAttemptAt": "2026-12-04T05:34:56.307Z",
-      "lastError": null,
-      "trendTitle": "اسکات بسنت",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 20:00:00 -0800",
-      "trendKeywords": [
-        "اسکات",
-        "بسنت"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T05:34:56.307Z"
-    },
-    "گزارش آمریکا از یکصدمین روز طرد اقتصادی ایران تجارت نفت متوقف ارزش ریال در پایین ترین سطح": {
-      "query": "گزارش آمریکا از یکصدمین روز «طرد اقتصادی ایران»: تجارت نفت متوقف، ارزش ریال در پایین‌ترین سطح",
-      "normalized": "گزارش آمریکا از یکصدمین روز طرد اقتصادی ایران تجارت نفت متوقف ارزش ریال در پایین ترین سطح",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T05:34:08.274Z",
-      "lastAttemptAt": "2026-12-04T05:34:56.307Z",
-      "lastError": null,
-      "trendTitle": "اسکات بسنت",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 20:00:00 -0800",
-      "trendKeywords": [
-        "اسکات",
-        "بسنت"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T05:34:56.307Z"
-    },
-    "واکنش بسنت به اظهارات بقایی در مورد مقایسه عملکرد آمریکا با حکومت نازی": {
-      "query": "واکنش بسنت به اظهارات بقایی در مورد مقایسه عملکرد آمریکا با حکومت نازی",
-      "normalized": "واکنش بسنت به اظهارات بقایی در مورد مقایسه عملکرد آمریکا با حکومت نازی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T05:34:08.274Z",
-      "lastAttemptAt": "2026-12-04T05:34:56.307Z",
-      "lastError": null,
-      "trendTitle": "اسکات بسنت",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 3 Dec 2026 20:00:00 -0800",
-      "trendKeywords": [
-        "اسکات",
-        "بسنت"
-      ],
-      "lastTrendSeenAt": "2026-12-04T05:34:08.274Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T05:34:56.307Z"
     },
     "الوصل امارات": {
       "query": "الوصل امارات",
@@ -1541,10 +1205,10 @@
       "normalized": "در روز صد و سی و دوم نه جنگ نه صلح چه گذشت ۱۲ آذر ۱۴۰۵ ادعای جنسن هوانگ رئیس شرکت انویدیا نمی دانم تراشه های شرکت ما چگونه به دست ایران رسیده اند سی ان ان کاخ سفید و رهبران جمهوری خواه و دموکرات کنگره در حال مذاکره جدی درباره لایحه ای هستند که قرار است شامل",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 298,
+      "pagesFetched": 300,
       "videosSeen": 0,
       "createdAt": "2026-12-04T06:24:02.981Z",
-      "lastAttemptAt": "2026-12-07T05:16:01.551Z",
+      "lastAttemptAt": "2026-12-07T05:36:07.194Z",
       "lastError": "http_error",
       "trendTitle": "نیروی هوایی اسرائیل",
       "trendTraffic": 5000,
@@ -11056,10 +10720,10 @@
       "normalized": "دختر رئیس جمهور ازبکستان رهبر حزب حاکم شد به نقل از رسانه های ازبکستان دومین کنگره حزب لیبرال دموکرات ازبکستان روز جمعه ۱۳ قوس در شهر تاشکند برگزار شد و اعضای کنگره با رأی گیری سعیده میرضیایف را به عنوان رئیس حزب برگزیدند عبدالله عارف اف نخ",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 272,
+      "pagesFetched": 274,
       "videosSeen": 0,
       "createdAt": "2026-12-05T07:15:15.407Z",
-      "lastAttemptAt": "2026-12-07T05:16:01.551Z",
+      "lastAttemptAt": "2026-12-07T05:36:07.194Z",
       "lastError": "http_error",
       "trendTitle": "سعیده میرضیایف",
       "trendTraffic": 100,
@@ -11125,10 +10789,10 @@
       "normalized": "دختر رئیس جمهور ازبکستان رهبر حزب حاکم شد به نقل از رسانه های ازبکستان دومین کنگره حزب لیبرال دموکرات ازبکستان روز جمعه ۱۳ قوس در شهر تاشکند برگزار شد و اعضای کنگره با رأی گیری سعیده میرضیایف را به عنوان رئیس حزب برگزیدند عبدالله عارف اف نخست وزیر ازبکستان و عضو شورای سیاسی این حزب نامزدی میرضیایف را برای این سمت پیشنهاد کرده بود نمایندگان کنگره نیز به اتفاق آرا با این پیشنهاد موافقت کردند در این کنگره نام حزب لیبرال دموکرات ازبکستان نیز به حزب ازبکستان نوین تغییر یافت و برنامه سیاسی اساس نامه و نمادهای جدید آن به تصویب رسید این حزب در برنامه تازه خود پنج محور اساسی از جمله توسعه سرمایه انسانی رشد اقتصادی و حمایت از کارآفرینی حاکمیت قانون توسعه سبز و نوآوری و تقویت صلح و امنیت را در اولویت قرار داده است سعیده میرضیایف از جون ۲۰۲۵ ریاست اداره ریاست جمهوری ازبکستان را برعهده دارد او پیش از این نیز در بخش های مختلف اداره ریاست جمهوری فعالیت کرده است حزب لیبرال دموکرات ازبکستان در سال ۲۰۰۳ تأسیس شد و در انتخابات ریاست جمهوری سال های ۲۰۱۶ ۲۰۲۱ و ۲۰۲۳ از نامزد",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 266,
+      "pagesFetched": 268,
       "videosSeen": 0,
       "createdAt": "2026-12-05T07:35:22.652Z",
-      "lastAttemptAt": "2026-12-07T05:16:01.551Z",
+      "lastAttemptAt": "2026-12-07T05:36:07.194Z",
       "lastError": "http_error",
       "trendTitle": "سعیده میرضیایف",
       "trendTraffic": 100,
@@ -15290,7 +14954,7 @@
       "trendKeywords": [
         "بودجه"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-07T04:56:10.602Z",
@@ -26816,7 +26480,7 @@
         "وارداتی",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-07T05:16:01.547Z",
@@ -29442,7 +29106,7 @@
       "trendKeywords": [
         "کیک"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.652Z"
@@ -29463,7 +29127,7 @@
       "trendKeywords": [
         "کیک"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.652Z"
@@ -29484,7 +29148,7 @@
       "trendKeywords": [
         "کیک"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.652Z"
@@ -29500,13 +29164,13 @@
       "lastAttemptAt": "2026-12-07T04:36:30.665Z",
       "lastError": null,
       "trendTitle": "محمدحسین اسلامی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 6 Dec 2026 20:00:00 -0800",
       "trendKeywords": [
         "محمدحسین",
         "اسلامی"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.665Z"
@@ -29522,13 +29186,13 @@
       "lastAttemptAt": "2026-12-07T04:36:30.665Z",
       "lastError": null,
       "trendTitle": "محمدحسین اسلامی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 6 Dec 2026 20:00:00 -0800",
       "trendKeywords": [
         "محمدحسین",
         "اسلامی"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:36:30.665Z"
@@ -29678,7 +29342,7 @@
       "trendKeywords": [
         "موتورسواری"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:56:10.610Z"
@@ -29699,7 +29363,7 @@
       "trendKeywords": [
         "موتورسواری"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:56:10.611Z"
@@ -29720,8 +29384,8 @@
       "trendKeywords": [
         "موتورسواری"
       ],
-      "lastTrendSeenAt": "2026-12-07T04:55:31.355Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:56:10.611Z"
     },
@@ -29741,7 +29405,7 @@
       "trendKeywords": [
         "بودجه"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:56:10.619Z"
@@ -29762,7 +29426,7 @@
       "trendKeywords": [
         "بودجه"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:56:10.619Z"
@@ -29784,7 +29448,7 @@
         "نیروگاه"
       ],
       "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-07T04:56:10.623Z"
     },
@@ -29847,7 +29511,7 @@
         "موتورسواری"
       ],
       "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-07T05:16:01.547Z"
     },
@@ -29869,7 +29533,7 @@
         "آبی",
         "خاکی"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T05:16:01.548Z"
@@ -29892,7 +29556,7 @@
         "آبی",
         "خاکی"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T05:16:01.548Z"
@@ -29915,7 +29579,7 @@
         "آبی",
         "خاکی"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T05:16:01.548Z"
@@ -29940,7 +29604,7 @@
         "وارداتی",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T05:16:01.548Z"
@@ -29965,7 +29629,7 @@
         "وارداتی",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T05:16:01.549Z"
@@ -29981,7 +29645,7 @@
       "lastAttemptAt": "2026-12-07T05:16:01.551Z",
       "lastError": null,
       "trendTitle": "متن تبریک روز دانشجو",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 6 Dec 2026 19:50:00 -0800",
       "trendKeywords": [
         "متن",
@@ -29989,7 +29653,7 @@
         "روز",
         "دانشجو"
       ],
-      "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T05:16:01.551Z"
@@ -30011,7 +29675,7 @@
         "نیروگاه"
       ],
       "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-07T05:16:01.551Z"
     },
@@ -30032,9 +29696,144 @@
         "نیروگاه"
       ],
       "lastTrendSeenAt": "2026-12-07T05:15:30.681Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-07T05:16:01.551Z"
+    },
+    "صندوق رفاه دانشجویی": {
+      "query": "صندوق رفاه دانشجویی",
+      "normalized": "صندوق رفاه دانشجویی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 6,
+      "createdAt": "2026-12-07T05:35:42.139Z",
+      "lastAttemptAt": "2026-12-07T05:36:07.191Z",
+      "lastError": null,
+      "trendTitle": "صندوق رفاه دانشجویی",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 6 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "صندوق",
+        "رفاه",
+        "دانشجویی"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:36:07.191Z"
+    },
+    "ثبت نام وام های شهریه و ضروری از فردا آغاز می شود": {
+      "query": "ثبت نام وام‌های شهریه و ضروری از فردا آغاز می‌شود",
+      "normalized": "ثبت نام وام های شهریه و ضروری از فردا آغاز می شود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-07T05:35:42.139Z",
+      "lastAttemptAt": "2026-12-07T05:36:07.191Z",
+      "lastError": null,
+      "trendTitle": "صندوق رفاه دانشجویی",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 6 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "صندوق",
+        "رفاه",
+        "دانشجویی"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:36:07.191Z"
+    },
+    "ثبت نام وام های شهریه و ضروری صندوق رفاه دانشجویان وزارت علوم از فردا آغاز می شود": {
+      "query": "ثبت‌نام وام‌های شهریه و ضروری صندوق رفاه دانشجویان وزارت علوم از فردا آغاز می‌شود",
+      "normalized": "ثبت نام وام های شهریه و ضروری صندوق رفاه دانشجویان وزارت علوم از فردا آغاز می شود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-07T05:35:42.139Z",
+      "lastAttemptAt": "2026-12-07T05:36:07.191Z",
+      "lastError": null,
+      "trendTitle": "صندوق رفاه دانشجویی",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 6 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "صندوق",
+        "رفاه",
+        "دانشجویی"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:36:07.191Z"
+    },
+    "هیلاری کلینتون": {
+      "query": "هیلاری کلینتون",
+      "normalized": "هیلاری کلینتون",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 5,
+      "videosSeen": 49,
+      "createdAt": "2026-12-07T05:35:42.139Z",
+      "lastAttemptAt": "2026-12-07T05:36:07.194Z",
+      "lastError": null,
+      "trendTitle": "هیلاری کلینتون",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 6 Dec 2026 20:00:00 -0800",
+      "trendKeywords": [
+        "هیلاری",
+        "کلینتون"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:36:07.194Z"
+    },
+    "farsnews انتقاد کلینتون از سانسور خسارات وارده به آمریکا در جنگ با ایران": {
+      "query": "Farsnews | انتقاد کلینتون از سانسور خسارات وارده به آمریکا در جنگ با ایران",
+      "normalized": "farsnews انتقاد کلینتون از سانسور خسارات وارده به آمریکا در جنگ با ایران",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-07T05:35:42.139Z",
+      "lastAttemptAt": "2026-12-07T05:36:07.194Z",
+      "lastError": null,
+      "trendTitle": "هیلاری کلینتون",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 6 Dec 2026 20:00:00 -0800",
+      "trendKeywords": [
+        "هیلاری",
+        "کلینتون"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:36:07.194Z"
+    },
+    "هیلاری کلینتون کشورهای خلیج فارس باید برای پایان جنگ ایران متحد شوند": {
+      "query": "هیلاری کلینتون: کشورهای خلیج فارس باید برای پایان جنگ ایران متحد شوند",
+      "normalized": "هیلاری کلینتون کشورهای خلیج فارس باید برای پایان جنگ ایران متحد شوند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-07T05:35:42.139Z",
+      "lastAttemptAt": "2026-12-07T05:36:07.194Z",
+      "lastError": null,
+      "trendTitle": "هیلاری کلینتون",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 6 Dec 2026 20:00:00 -0800",
+      "trendKeywords": [
+        "هیلاری",
+        "کلینتون"
+      ],
+      "lastTrendSeenAt": "2026-12-07T05:35:42.139Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T05:36:07.194Z"
     }
   },
   "items": {
@@ -59285,8 +59084,46 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-07T04:56:10.619Z"
+    },
+    "WnKTlSP": {
+      "video_code": "WnKTlSP",
+      "title": "کلینتون ترامپ را مهره دست نشانده پوتین توصیف کرد!",
+      "sender_name": "دانلود ویدیو - blackflyer.ir",
+      "category_id": 1,
+      "duration": 23,
+      "visit_count": 45,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-07T05:36:02.365Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-07T05:36:02.365Z",
+          "value": 45
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "هیلاری کلینتون",
+          "trendTitle": "هیلاری کلینتون",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 6 Dec 2026 20:00:00 -0800",
+          "trendKeywords": [
+            "هیلاری",
+            "کلینتون"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-07T05:36:07.192Z"
     }
   },
-  "totalPagesFetched": 32075,
-  "totalVideosSeen": 470031
+  "totalPagesFetched": 32097,
+  "totalVideosSeen": 470086
 }
