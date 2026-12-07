@@ -5,6 +5,8 @@ on:
     paths:
       - "scripts/filo_native_republish.cjs"
       - "scripts/test_filo_native_republish.cjs"
+      - "scripts/dispatch_filo_native_due.cjs"
+      - "scripts/test_dispatch_filo_native_due.cjs"
       - "scripts/recent_publication.cjs"
       - "scripts/test_recent_publication.cjs"
       - "scripts/pexels_source.cjs"
@@ -22,6 +24,7 @@ on:
       - "scripts/test_filo_external_ingest_due.cjs"
       - ".github/workflows/publish-approved-video-to-filo.yml"
       - ".github/workflows/filo-native-republish.yml"
+      - ".github/workflows/dispatch-filo-native-watchdog.yml"
       - "docs/FILO-INBOUND-INGESTION-ROADMAP.md"
       - "docs/FILO-NATIVE-REPUBLICATION.md"
       - "docs/CHANGELOG.md"
@@ -42,6 +45,8 @@ on:
     paths:
       - "scripts/filo_native_republish.cjs"
       - "scripts/test_filo_native_republish.cjs"
+      - "scripts/dispatch_filo_native_due.cjs"
+      - "scripts/test_dispatch_filo_native_due.cjs"
       - "scripts/recent_publication.cjs"
       - "scripts/test_recent_publication.cjs"
       - "scripts/pexels_source.cjs"
@@ -112,6 +117,8 @@ jobs:
           node --check scripts/test_filo_publication_cadence.cjs
           node --check scripts/test_filo_external_ingest_due.cjs
           node scripts/test_filo_native_republish.cjs
+          node --check scripts/dispatch_filo_native_due.cjs
+          node scripts/test_dispatch_filo_native_due.cjs
           node scripts/test_filo_publication_cadence.cjs
           node scripts/test_filo_external_ingest_due.cjs
           node --check scripts/quality_rank.cjs
