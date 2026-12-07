@@ -17,7 +17,11 @@ const {
 } = require('./filo_publication_cadence.cjs');
 const { inspectFiloUrlImportCandidate, isVerticalMediaForUrlImport } = require('./filo_url_import.cjs');
 const { DEFAULT_LOOKBACK_HOURS, isPublishedWithinLookback, parsePublicationTimestamp } = require('./recent_publication.cjs');
-const { selectNextOriginalPuzzleCandidate, buildFiloPublicationCandidates } = require('./original_puzzle_queue.cjs');
+const {
+  selectNextOriginalPuzzleCandidate,
+  countAvailableOriginalPuzzles,
+  buildFiloPublicationCandidates
+} = require('./original_puzzle_queue.cjs');
 const { buildOriginalPuzzleVideo } = require('./original_puzzle_video.cjs');
 const ACCOUNT = 'https://ifilo.net';
 const CC0_LICENSE_URL = 'https://creativecommons.org/publicdomain/zero/1.0/';
@@ -53,6 +57,7 @@ const MAX_DAILY_PUBLICATIONS = DEFAULT_MAX_DAILY_PUBLICATIONS;
 const MIN_PUBLICATION_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
 const MIN_DURATION_SECONDS = 8;
 const MAX_DURATION_SECONDS = 180;
+const ORIGINAL_BACKUP_RESERVE_TARGET = 36;
 const ACTIVE_SOURCE_STATUSES = new Set([
   'published', 'submitted_pending_approval', 'submit_started',
   'submitted_unconfirmed', 'submit_result_unconfirmed', 'upload_staged_unpublished', 'rejected_by_filo'
@@ -1390,6 +1395,13 @@ async function main() {
   }
 
   const originalBackupCandidate = selectNextOriginalPuzzleCandidate({ state, now: Date.now() });
+  const originalBackupRemainingCount = countAvailableOriginalPuzzles({ state });
+  console.log('FILO_ORIGINAL_BACKUP_RESERVE', JSON.stringify({
+    remaining: originalBackupRemainingCount,
+    target: ORIGINAL_BACKUP_RESERVE_TARGET,
+    healthy: originalBackupRemainingCount >= ORIGINAL_BACKUP_RESERVE_TARGET,
+    nextPuzzleId: originalBackupCandidate && originalBackupCandidate.puzzleId || null
+  }));
   const usedSources = new Set((state.posts || [])
     .filter(item => ACTIVE_SOURCE_STATUSES.has(item.status) || item.status === 'ineligible_source')
     .map(item => item.sourcePage));
@@ -1502,6 +1514,9 @@ async function main() {
     original_backup_available: Boolean(originalBackupCandidate),
     original_backup_publication_enabled: ORIGINAL_PUZZLE_FALLBACK_ENABLED,
     original_backup_puzzle_id: originalBackupCandidate && originalBackupCandidate.puzzleId || null,
+    original_backup_remaining_count: originalBackupRemainingCount,
+    original_backup_reserve_target: ORIGINAL_BACKUP_RESERVE_TARGET,
+    original_backup_reserve_healthy: originalBackupRemainingCount >= ORIGINAL_BACKUP_RESERVE_TARGET,
     original_content_only_mode: ORIGINAL_CONTENT_ONLY,
     lookback_hours: LOOKBACK_HOURS
   };
@@ -1594,6 +1609,9 @@ async function main() {
       originalBackupAvailable: Boolean(originalBackupCandidate),
       originalBackupEnabled: ORIGINAL_PUZZLE_FALLBACK_ENABLED,
       originalBackupPuzzleId: originalBackupCandidate && originalBackupCandidate.puzzleId || null,
+      originalBackupRemainingCount: originalBackupRemainingCount,
+      originalBackupReserveTarget: ORIGINAL_BACKUP_RESERVE_TARGET,
+      originalBackupReserveHealthy: originalBackupRemainingCount >= ORIGINAL_BACKUP_RESERVE_TARGET,
       preparationFailures: preparationErrors.slice(0, 8),
       note: 'No licensed external or in-house original video passed preparation checks; nothing was published.'
     };

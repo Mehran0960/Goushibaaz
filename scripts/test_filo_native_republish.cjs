@@ -60,6 +60,7 @@ const {
   candidateAccelerationEvidence,
   candidateRecencyMomentumEvidence,
   isPermissionHintFallbackCandidate,
+  absoluteEngagementSnapshot,
   buildCandidateDetailCheckQueue,
   buildPermissionHintMetricProbeQueue,
   buildPersistedReserveFallbackCandidates,
@@ -103,7 +104,8 @@ const measuredCandidate = {
   item: { video_code: 'Measured01', can_republish: false },
   ageHours: 12,
   playMetric: { available: true, value: 10 },
-  viewMetric: { available: true, value: 100 }
+  viewMetric: { available: true, value: 100 },
+  recencyMomentumEvidence: { passed: true }
 };
 const hintedCandidateA = {
   item: { video_code: 'Hinted01', can_republish: true },
@@ -193,11 +195,14 @@ const detailQueueResult = buildCandidateDetailCheckQueue(
 );
 assert.deepEqual(
   detailQueueResult.candidatesForDetailCheck.map(entry => entry.item.video_code),
-  ['Measured01', 'Hinted01', 'TooOld01', 'LikeFallback01', 'ShareFallback01'],
-  'the detail-check queue uses measured velocity first, then a dated popular back-catalog candidate with a fresh trend signal'
+  ['Measured01', 'WeakMeasured01', 'MeasuredRate01', 'LowTrend01', 'TooOld01', 'Hinted01', 'ShareFallback01', 'LikeFallback01'],
+  'measured velocity stays first; otherwise rank by plays, views, shares, then likes using the strongest current counter'
 );
-assert.equal(detailQueueResult.permissionHintFallback.length, 4,
-  'fallback may include recent and back-catalog view-, like- or share-popular candidates with fresh trend evidence');
+assert.equal(detailQueueResult.permissionHintFallback.length, 7,
+  'fallback accepts positive current counters even when measured velocity or trend score is weak');
+assert.deepEqual(absoluteEngagementSnapshot(weakMeasuredCandidate), { metric: 'plays', value: 25 });
+assert.equal(detailQueueResult.permissionHintFallback[0].item.video_code, 'WeakMeasured01',
+  'the highest-priority positive counter leads the fallback queue');
 assert.equal(isPermissionHintFallbackCandidate(highLikesFallbackCandidate), true,
   'high likes plus current trend evidence may enter fallback when no trustworthy play/view rate exists');
 assert.equal(isPermissionHintFallbackCandidate(highSharesFallbackCandidate), true,
@@ -206,17 +211,19 @@ assert.equal(isPermissionHintFallbackCandidate({
   ...highLikesFallbackCandidate,
   likeMetric: { available: true, value: 1000 },
   momentum: { playsPerMinute: null, viewsPerMinute: 0.02, viewsSampleCount: 3, sampleCount: 3 }
-}), false, 'high likes must not bypass a measured but sub-threshold view rate');
+}), true, 'high likes remain eligible as an absolute-counter fallback when the measured view rate is sub-threshold');
 assert.equal(isPermissionHintFallbackCandidate(highAgeWeakPopularityCandidate), false,
   'a 10-day-old video with only 10,000 cumulative views must not pass the age-adaptive popularity fallback');
-assert.equal(isPermissionHintFallbackCandidate(weakMeasuredCandidate), false,
-  'a measured but weak velocity must never bypass the primary growth threshold');
-assert.equal(isPermissionHintFallbackCandidate(measuredRateWithoutAcceleration), false,
-  'an observed view rate must not be reclassified as unavailable merely because acceleration cannot yet be measured');
-assert.equal(isPermissionHintFallbackCandidate(lowTrendCandidate), false,
-  'high absolute views without a meaningful trend signal are insufficient');
+assert.equal(isPermissionHintFallbackCandidate(weakMeasuredCandidate), true,
+  'a weak measured rate falls back to its strongest observed counter');
+assert.equal(isPermissionHintFallbackCandidate(measuredRateWithoutAcceleration), true,
+  'a measured but sub-threshold view rate may fall back to its absolute counter');
+assert.equal(isPermissionHintFallbackCandidate(lowTrendCandidate), true,
+  'a positive view counter does not need a separate trend score in the fallback');
 assert.equal(isPermissionHintFallbackCandidate(tooOldCandidate), true,
-  'a dated popular back-catalog item with a strong fresh trend signal can enter the 30-day fallback');
+  'an 80-hour-old item remains inside the seven-day fallback window');
+assert.equal(isPermissionHintFallbackCandidate(highAgeWeakPopularityCandidate), false,
+  'an item outside the seven-day publication window cannot enter the fallback');
 
 
 const persistedReserveNow = Date.parse('2026-12-07T05:10:00.000Z');
@@ -335,17 +342,19 @@ const persistedReserveCandidates = buildPersistedReserveFallbackCandidates([
 ], persistedReserveNow);
 assert.deepEqual(
   persistedReserveCandidates.map(entry => entry.item.video_code),
-  ['ReserveMeasured01','ReserveTrend01','ReserveLike01','ReserveShare01'],
-  'the recent persistent reserve rechecks previously qualified metrics and strict trend/popularity fallbacks only'
+  ['ReserveMeasured01','ReserveTrend01','ReserveWeakTrend01','ReserveShare01','ReserveLike01'],
+  'the persisted reserve ranks measured velocity first, then the best seven-day absolute counters even without a trend score'
 );
 assert.equal(persistedReserveCandidates[0].accelerationEvidence.passed, true,
   'a persisted measured-velocity candidate retains its measured qualification for live detail recheck');
 assert.equal(persistedReserveCandidates[1].item.can_republish, false,
   'persisted reserve metadata is not treated as authorization');
-assert.equal(persistedReserveCandidates[2].likeMetric.value, 320,
-  'the persistent reserve preserves a high-like counter for live detail recheck');
+assert.deepEqual(persistedReserveCandidates[1].absoluteEngagement, { metric: 'views', value: 1600 });
+assert.deepEqual(persistedReserveCandidates[2].absoluteEngagement, { metric: 'views', value: 900 });
 assert.equal(persistedReserveCandidates[3].shareMetric.value, 55,
   'the persistent reserve preserves a high-share counter for live detail recheck');
+assert.equal(persistedReserveCandidates[4].likeMetric.value, 320,
+  'the persistent reserve preserves a high-like counter for live detail recheck');
 assert.equal(persistedReserveCandidates.some(entry => entry.item.video_code === 'ReserveOldWeak01'), false,
   'a stale low-popularity candidate must not re-enter from the persistent reserve');
 assert.equal(persistedReserveCandidates[1].ageHours, 28 + (10 / 60),
