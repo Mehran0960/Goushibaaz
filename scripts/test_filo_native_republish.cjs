@@ -632,6 +632,49 @@ assert.equal(shareRank.length,1);
 assert.equal(shareRank[0].accelerationEvidence.metric,'shares');
 assert.equal(shareRank[0].growthGatePassed,true,
   'a candidate with no play/view counters may qualify through measured share growth only');
+
+const stalledViewShareState = { candidateMomentum:{} };
+const stalledViewShareBase = {
+  video_code:'ShareAfterFlatView01',
+  title:'مهارت ورزشی با رشد اشتراک',
+  create_date:'۲ ساعت پیش',
+  play_count:0,
+  visit_count:100,
+  share_count:0
+};
+for (const [minute, shares] of [[0,0],[5,5],[10,20],[15,45]]) {
+  updateCandidateMomentum(stalledViewShareState,[{
+    ...stalledViewShareBase, share_count:shares
+  }],shareMetricStart+minute*60000);
+}
+const stalledViewShareRank = rankCandidatesByMomentum(
+  [{...stalledViewShareBase,share_count:45}],
+  stalledViewShareState,
+  shareMetricStart+15*60000
+);
+assert.equal(stalledViewShareRank.length,1);
+assert.equal(stalledViewShareRank[0].viewCounterStalled,true,
+  'a view counter unchanged across three independent samples must be marked stalled');
+assert.equal(stalledViewShareRank[0].accelerationEvidence.metric,'shares',
+  'measured share velocity may be used when play count is zero-stalled and views are demonstrably flat');
+assert.equal(stalledViewShareRank[0].growthGatePassed,true);
+
+const likesMetricState = { candidateMomentum:{} };
+const likesMetricBase = {
+  video_code:'LikeRate01',
+  title:'ویدئوی فارسی با رشد علاقه‌مندی',
+  create_date:'۲ ساعت پیش',
+  play_count:0,
+  visit_count:100,
+  share_count:20,
+  favorite_count:0
+};
+for (const [minute, likes] of [[0,0],[5,10],[10,25],[15,50]]) {
+  updateCandidateMomentum(likesMetricState,[{
+    ...likesMetricBase, favorite_count:likes
+  }],shareMetricStart+minute*60000);
+}
+const likeRate = likesMetricState.candidateMomentum.LikeRate01?.lastRate;
 const negativePlayAcceleration = candidateAccelerationEvidence({
   playMetric:{available:true,value:500}, playCounterZeroStalled:false,
   momentum:{playsSampleCount:3,playsPerMinute:2,playsAccelerationAvailable:true,playsAccelerationPerMinute:-0.2,
