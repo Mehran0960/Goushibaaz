@@ -131,7 +131,7 @@ const MAX_TRACKED_CANDIDATE_METRICS = 5000;
 const MAX_TRACKED_24H_CANDIDATES = 5000;
 const MIN_ACCELERATION_SAMPLES = 3;
 const MIN_MEASURED_VELOCITY_PER_MINUTE = 0.05; // Fresh measured play/view floor: 3 per hour.
-const MIN_STALE_MEASURED_VELOCITY_PER_MINUTE = 0.12; // Back-catalog items (>72h) need at least 7.2 measured plays/views per hour.
+const MIN_STALE_MEASURED_VELOCITY_PER_MINUTE = 0.08; // Back-catalog items (>72h) need at least 4.8 measured plays/views per hour; still requires three independent samples.
 // Share counters are a last-resort observed signal; require at least one share/hour.
 const MIN_SHARES_VELOCITY_PER_MINUTE = 1 / 60;
 // Likes are a fourth-tier signal: lower priority than play, view and share velocity.
