@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import worker, { sanitizeCatalog, safeThumbnailUrl } from "../cloudflare/goushibaaz-video-hub/index.mjs";
 
 const validThumbnail = "https://star.ifilo.net/filo/video/a/b/thumb.webp";
+const verificationToken = "gsc-test-token-1234567890";
 const sanitized = sanitizeCatalog({
   schemaVersion: 2,
   videos: [
@@ -46,7 +47,7 @@ globalThis.fetch = async (input, init) => {
 
 try {
   const request = new Request("https://hub.example/");
-  const response = await worker.fetch(request, {}, { waitUntil() {} });
+  const response = await worker.fetch(request, { GOOGLE_SITE_VERIFICATION: verificationToken }, { waitUntil() {} });
   assert.equal(response.status, 200);
   assert.equal(fetchCalls.length, 3);
   assert.ok(fetchCalls[0].url.includes("api.github.com/repos/Mehran0960/Goushibaaz/contents/public/filo-hub-catalog.json"));
@@ -68,14 +69,16 @@ try {
   assert.match(html, /https:\/\/star\.ifilo\.net\/filo\/video\/a\/b\/thumb\.webp/);
   assert.doesNotMatch(html, /<iframe[^>]+src=/i);
   assert.match(html, /robots" content="index,follow"/);
+  assert.match(html, new RegExp('<meta name="google-site-verification" content="' + verificationToken + '">'));
 
-  const detail = await worker.fetch(new Request("https://hub.example/video/Abc_123"));
+  const detail = await worker.fetch(new Request("https://hub.example/video/Abc_123"), { GOOGLE_SITE_VERIFICATION: verificationToken });
   assert.equal(detail.status, 200);
   const detailHtml = await detail.text();
   assert.match(detailHtml, /<h1>عنوان تستی<\/h1>/);
   assert.match(detailHtml, /<iframe src="https:\/\/ifilo\.net\/embed\/Abc_123"/);
   assert.match(detailHtml, /property="og:image"/);
   assert.match(detailHtml, /twitter:card" content="summary_large_image"/);
+  assert.match(detailHtml, new RegExp('<meta name="google-site-verification" content="' + verificationToken + '">'));
   const jsonLdMatch = detailHtml.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
   assert.ok(jsonLdMatch, "detail page should expose JSON-LD");
   const structuredData = JSON.parse(jsonLdMatch[1]);
@@ -86,6 +89,9 @@ try {
   assert.equal(videoObject.embedUrl, "https://ifilo.net/embed/Abc_123");
   assert.equal(videoObject.uploadDate, "2026-12-05T12:00:00.000Z");
   assert.ok(structuredData.some(item => item["@type"] === "BreadcrumbList"));
+
+  const invalidVerification = await worker.fetch(new Request("https://hub.example/"), { GOOGLE_SITE_VERIFICATION: '" onload="alert(1)' });
+  assert.doesNotMatch(await invalidVerification.text(), /google-site-verification/);
 
   const notFound = await worker.fetch(new Request("https://hub.example/video/Unknown_1"));
   assert.equal(notFound.status, 404);
