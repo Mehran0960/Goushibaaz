@@ -6,6 +6,33 @@ const { validateFiloTitleForSubmit } = require('./editorial_content.cjs');
 const ORIGINAL_SOURCE_ROOT =
   'https://github.com/Mehran0960/Goushibaaz/blob/main/content/original-puzzle-bank.json#';
 
+const PERMANENTLY_EXCLUDED_PUZZLE_IDS = new Set(
+  (Array.isArray(bank.permanently_excluded_puzzle_ids)
+    ? bank.permanently_excluded_puzzle_ids
+    : [])
+    .map(value => String(value || '').trim())
+    .filter(Boolean)
+);
+
+const PERMANENTLY_EXCLUDED_PUZZLE_PATTERNS = [
+  /(?:عدد|رقم)[\\s\\S]{0,80}(?:وارونه|برعکس|معکوس|چرخش|بچرخان|سر\\s*و\\s*ته)|(?:وارونه|برعکس|معکوس|چرخش|بچرخان|سر\\s*و\\s*ته)[\\s\\S]{0,80}(?:عدد|رقم)/u,
+  /(?:number|digit)[\\s\\S]{0,80}(?:reverse|invert|rotate)|(?:reverse|invert|rotate)[\\s\\S]{0,80}(?:number|digit)/iu
+];
+
+function isPermanentlyExcludedPuzzle(puzzle) {
+  if (!puzzle || typeof puzzle !== 'object') return false;
+  const id = String(puzzle.id || '').trim();
+  if (puzzle.enabled === false || PERMANENTLY_EXCLUDED_PUZZLE_IDS.has(id)) return true;
+  const searchableText = [puzzle.title, puzzle.question, puzzle.topic]
+    .map(value => String(value || ''))
+    .join(' ')
+    .normalize('NFKC')
+    .replace(/[\\u200c\\u200e\\u200f]/gu, ' ')
+    .replace(/\\s+/gu, ' ')
+    .toLocaleLowerCase('fa');
+  return PERMANENTLY_EXCLUDED_PUZZLE_PATTERNS.some(pattern => pattern.test(searchableText));
+}
+
 function validateOriginalPuzzle(puzzle) {
   if (!puzzle || typeof puzzle !== 'object') return { ok: false, reason: 'puzzle_not_object' };
   const id = String(puzzle.id || '').trim();
@@ -69,7 +96,9 @@ function selectNextOriginalPuzzleCandidate({ state = {}, puzzles = bank.puzzles,
 
   const available = puzzles.filter(puzzle => {
     const sourcePage = ORIGINAL_SOURCE_ROOT + encodeURIComponent(puzzle.id);
-    return !usedIds.has(puzzle.id) && !usedSources.has(sourcePage);
+    return !isPermanentlyExcludedPuzzle(puzzle) &&
+      !usedIds.has(puzzle.id) &&
+      !usedSources.has(sourcePage);
   });
   if (!available.length) return null;
 
@@ -133,6 +162,8 @@ module.exports = {
   ORIGINAL_SOURCE_ROOT,
   validateOriginalPuzzle,
   validateOriginalPuzzleBank,
+  isPermanentlyExcludedPuzzle,
+  PERMANENTLY_EXCLUDED_PUZZLE_IDS,
   selectNextOriginalPuzzleCandidate,
   buildFiloPublicationCandidates
 };
