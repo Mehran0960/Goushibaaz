@@ -130,8 +130,8 @@ const CANDIDATE_CATALOG_24H_TTL_MS = 24 * 60 * 60 * 1000;
 const MAX_TRACKED_CANDIDATE_METRICS = 5000;
 const MAX_TRACKED_24H_CANDIDATES = 5000;
 const MIN_ACCELERATION_SAMPLES = 3;
-const MIN_MEASURED_VELOCITY_PER_MINUTE = 0.05; // Fresh measured play/view floor: 3 per hour.
-const MIN_STALE_MEASURED_VELOCITY_PER_MINUTE = 0.08; // Back-catalog items (>72h) need at least 4.8 measured plays/views per hour; still requires three independent samples.
+const MIN_MEASURED_VELOCITY_PER_MINUTE = 0.05; // Used only by the trend-popularity backfill, not as a hard gate for dated 7-day candidates.
+const MIN_STALE_MEASURED_VELOCITY_PER_MINUTE = 0.08; // Legacy ranking/backfill reference; dated 7-day candidates need only positive measured velocity.
 // Share counters are a last-resort observed signal; require at least one share/hour.
 const MIN_SHARES_VELOCITY_PER_MINUTE = 1 / 60;
 // Likes are a fourth-tier signal: lower priority than play, view and share velocity.
@@ -1354,8 +1354,8 @@ function candidateAccelerationEvidence(entry) {
   const shareAcceleration = momentum.sharesAccelerationPerMinute == null ? null : Number(momentum.sharesAccelerationPerMinute);
   const likeAcceleration = momentum.likesAccelerationPerMinute == null ? null : Number(momentum.likesAccelerationPerMinute);
 
-  // Velocity needs an independent three-sample window. Acceleration is an
-  // optional ranking bonus; lack of a prior rate must never veto positive velocity.
+  // Require three independent samples, but do not impose an arbitrary minimum rate.
+  // Acceleration is a ranking bonus; the best positive measured rate proceeds to detail checks.
   const usablePlayVelocity = playCounterAvailable && !playCounterZeroStalled &&
     playSampleCount >= MIN_ACCELERATION_SAMPLES && Number.isFinite(playVelocity);
   const usableViewVelocity = viewSampleCount >= MIN_ACCELERATION_SAMPLES &&
@@ -1369,14 +1369,14 @@ function candidateAccelerationEvidence(entry) {
     const accelerationAvailable = momentum.playsAccelerationAvailable === true &&
       Number.isFinite(playAcceleration);
     const acceleration = accelerationAvailable ? playAcceleration : 0;
-    const passed = playVelocity >= MIN_MEASURED_VELOCITY_PER_MINUTE;
+    const passed = playVelocity > 0;
     return {
       passed,
-      reason: !passed ? 'play_velocity_below_minimum'
+      reason: !passed ? 'non_positive_play_velocity'
         : accelerationAvailable && acceleration > 0 ? 'positive_play_acceleration'
           : 'positive_play_velocity_without_acceleration_bonus',
       metric: 'plays', sampleCount: playSampleCount, minimumSamples: MIN_ACCELERATION_SAMPLES,
-      minimumVelocityPerMinute: MIN_MEASURED_VELOCITY_PER_MINUTE,
+      minimumVelocityPerMinute: 0,
       velocityPerMinute: playVelocity, accelerationPerMinute: acceleration, accelerationAvailable
     };
   }
@@ -1388,16 +1388,16 @@ function candidateAccelerationEvidence(entry) {
     const accelerationAvailable = momentum.viewsAccelerationAvailable === true &&
       Number.isFinite(viewAcceleration);
     const acceleration = accelerationAvailable ? viewAcceleration : 0;
-    const passed = viewVelocity >= MIN_MEASURED_VELOCITY_PER_MINUTE;
+    const passed = viewVelocity > 0;
     const fallbackReason = playCounterZeroStalled ? 'play_counter_zero_stalled'
       : playCounterAvailable ? 'play_velocity_unavailable' : 'play_counter_unavailable';
     return {
       passed,
-      reason: !passed ? 'view_velocity_below_minimum'
+      reason: !passed ? 'non_positive_view_velocity'
         : accelerationAvailable && acceleration > 0 ? 'positive_view_acceleration_fallback'
           : 'positive_view_velocity_without_acceleration_bonus',
       metric: 'views', fallbackReason, sampleCount: viewSampleCount,
-      minimumSamples: MIN_ACCELERATION_SAMPLES, minimumVelocityPerMinute: MIN_MEASURED_VELOCITY_PER_MINUTE,
+      minimumSamples: MIN_ACCELERATION_SAMPLES, minimumVelocityPerMinute: 0,
       velocityPerMinute: viewVelocity, accelerationPerMinute: acceleration, accelerationAvailable
     };
   }
@@ -1410,18 +1410,18 @@ function candidateAccelerationEvidence(entry) {
     const accelerationAvailable = momentum.sharesAccelerationAvailable === true &&
       Number.isFinite(shareAcceleration);
     const acceleration = accelerationAvailable ? shareAcceleration : 0;
-    const passed = shareVelocity >= MIN_SHARES_VELOCITY_PER_MINUTE;
+    const passed = shareVelocity > 0;
     const fallbackReason = playCounterZeroStalled
       ? 'play_counter_zero_stalled_and_view_counter_unavailable_or_stalled'
       : 'play_and_view_counters_unavailable_or_stalled';
     return {
       passed,
-      reason: !passed ? 'share_velocity_below_minimum'
+      reason: !passed ? 'non_positive_share_velocity'
         : accelerationAvailable && acceleration > 0 ? 'positive_share_acceleration_fallback'
           : 'positive_share_velocity_without_acceleration_bonus',
       metric: 'shares', fallbackReason, sampleCount: shareSampleCount,
       minimumSamples: MIN_ACCELERATION_SAMPLES,
-      minimumVelocityPerMinute: MIN_SHARES_VELOCITY_PER_MINUTE,
+      minimumVelocityPerMinute: 0,
       velocityPerMinute: shareVelocity, accelerationPerMinute: acceleration, accelerationAvailable
     };
   }
@@ -1436,18 +1436,18 @@ function candidateAccelerationEvidence(entry) {
     const accelerationAvailable = momentum.likesAccelerationAvailable === true &&
       Number.isFinite(likeAcceleration);
     const acceleration = accelerationAvailable ? likeAcceleration : 0;
-    const passed = likeVelocity >= MIN_LIKES_VELOCITY_PER_MINUTE;
+    const passed = likeVelocity > 0;
     const fallbackReason = playCounterZeroStalled
       ? 'play_counter_zero_stalled_and_view_share_counters_unavailable_or_stalled'
       : 'play_view_share_counters_unavailable_or_stalled';
     return {
       passed,
-      reason: !passed ? 'like_velocity_below_minimum'
+      reason: !passed ? 'non_positive_like_velocity'
         : accelerationAvailable && acceleration > 0 ? 'positive_like_acceleration_fallback'
           : 'positive_like_velocity_without_acceleration_bonus',
       metric: 'likes', fallbackReason, sampleCount: likeSampleCount,
       minimumSamples: MIN_ACCELERATION_SAMPLES,
-      minimumVelocityPerMinute: MIN_LIKES_VELOCITY_PER_MINUTE,
+      minimumVelocityPerMinute: 0,
       velocityPerMinute: likeVelocity, accelerationPerMinute: acceleration, accelerationAvailable
     };
   }
@@ -1650,10 +1650,7 @@ function buildPersistedReserveFallbackCandidates(
     const measuredQualified = status === 'measured_velocity_qualified' &&
       ['plays', 'views', 'shares', 'likes'].includes(metric) &&
       Number.isFinite(velocity) && sampleCount >= MIN_ACCELERATION_SAMPLES &&
-      velocity >= (metric === 'shares'
-        ? MIN_SHARES_VELOCITY_PER_MINUTE
-        : metric === 'likes' ? MIN_LIKES_VELOCITY_PER_MINUTE
-          : ageHours > 72 ? MIN_STALE_MEASURED_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE);
+      velocity > 0;
     if (!measuredQualified && !absoluteEngagement) continue;
 
     const title = String(saved.sourceTitle || '').trim();
@@ -1674,10 +1671,7 @@ function buildPersistedReserveFallbackCandidates(
       accelerationPerMinute: num(saved.accelerationPerMinute, 0),
       sampleCount,
       minimumSamples: MIN_ACCELERATION_SAMPLES,
-      minimumVelocityPerMinute: metric === 'shares'
-        ? MIN_SHARES_VELOCITY_PER_MINUTE
-        : metric === 'likes' ? MIN_LIKES_VELOCITY_PER_MINUTE
-          : ageHours > 72 ? MIN_STALE_MEASURED_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE,
+      minimumVelocityPerMinute: 0,
       accelerationAvailable: true
     } : {
       passed: false,
@@ -1835,14 +1829,14 @@ function candidateRecencyMomentumEvidence(entry) {
     ? MIN_SHARES_VELOCITY_PER_MINUTE
     : acceleration.metric === 'likes' ? MIN_LIKES_VELOCITY_PER_MINUTE
       : MIN_MEASURED_VELOCITY_PER_MINUTE;
-  // A low trickle on an old upload is not a current trend. Keep the more
-  // sensitive share floor, but require a stronger measured play/view rate
-  // after 72 hours; acceleration remains a ranking bonus, not a hard veto.
+  // For dated candidates inside the seven-day publication window, any
+  // positive rate confirmed by three independent samples is eligible.
+  // Acceleration is a ranking bonus; it is not a minimum-rate or growth gate.
+  // Unknown-age candidates retain a conservative floor and remain subject
+  // to the separate reliable-date admission policy.
   const minimumVelocityPerMinute = ageBand === 'unknown_age'
     ? Math.max(0.12, metricMinimumVelocity)
-    : ageBand === 'older_than_72h' && !['shares', 'likes'].includes(acceleration.metric)
-      ? Math.max(MIN_STALE_MEASURED_VELOCITY_PER_MINUTE, metricMinimumVelocity)
-      : metricMinimumVelocity;
+    : 0;
   // Playback/view velocity is the primary signal. Acceleration is a ranking
   // bonus and must not veto an otherwise positive three-sample rate.
   const requiresPositiveAcceleration = false;
@@ -1852,7 +1846,7 @@ function candidateRecencyMomentumEvidence(entry) {
   let reason = 'age_adaptive_velocity_passed';
   if (acceleration.passed !== true) reason = acceleration.reason || 'base_velocity_gate_failed';
   else if (sampleCount < MIN_ACCELERATION_SAMPLES) reason = 'insufficient_independent_samples';
-  else if (velocityPerMinute < minimumVelocityPerMinute) reason = 'age_adjusted_velocity_below_minimum';
+  else if (velocityPerMinute <= 0) reason = 'non_positive_measured_velocity';
   return {
     passed: reason === 'age_adaptive_velocity_passed',
     reason,

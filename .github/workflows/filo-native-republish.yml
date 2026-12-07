@@ -292,7 +292,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || vars.PEXELS_API_KEY }}
           WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED: "true"
           PEXELS_AUTOMATED_REPUBLISH_APPROVED: ${{ vars.PEXELS_AUTOMATED_REPUBLISH_APPROVED || 'false' }}
-          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "false"
+          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "true"
         run: node scripts/filo_publish_cc0.cjs
 
       - name: Persist external scan cadence
