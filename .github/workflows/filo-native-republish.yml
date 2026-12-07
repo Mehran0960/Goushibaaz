@@ -237,7 +237,7 @@ jobs:
         id: external_due
         if: steps.republish.outcome == 'success'
         env:
-          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "true"
+          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "false"
         run: node scripts/filo_external_ingest_due.cjs
 
       - name: Search Filo global catalog using current Iranian trends
@@ -274,15 +274,6 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-core espeak-ng
 
-
-      - name: Publish original Goushibaaz backup when native Filo has no eligible candidate
-        if: steps.external_due.outputs.original_fallback_due == 'true'
-        env:
-          FILO_USER: ${{ secrets.FILO_USER }}
-          FILO_PASS: ${{ secrets.FILO_PASS }}
-          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "true"
-          ORIGINAL_CONTENT_ONLY: "true"
-        run: node scripts/filo_publish_cc0.cjs
 
       - name: Independently search Persian trend-led open-license sources and publish one eligible video
         if: steps.external_due.outputs.due == 'true'
