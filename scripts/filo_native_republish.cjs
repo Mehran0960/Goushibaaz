@@ -1465,19 +1465,28 @@ function isPermissionHintFallbackCandidate(entry) {
   const measuredSampleCount = Math.trunc(num(acceleration.sampleCount, 0));
   const hasQualifiedAccelerationRate = acceleration.metric != null &&
     Number.isFinite(Number(measuredVelocity)) && measuredSampleCount >= MIN_ACCELERATION_SAMPLES;
-  const hasMeasuredPlayVelocity = momentum.playsPerMinute !== null &&
+  const hasMeasuredPlayVelocityRaw = momentum.playsPerMinute !== null &&
     momentum.playsPerMinute !== undefined && momentum.playsPerMinute !== '' &&
     Number.isFinite(Number(momentum.playsPerMinute)) &&
     Math.trunc(num(momentum.playsSampleCount ?? momentum.sampleCount, 0)) >= 2;
-  const hasMeasuredViewVelocity = momentum.viewsPerMinute !== null &&
+  const hasMeasuredViewVelocityRaw = momentum.viewsPerMinute !== null &&
     momentum.viewsPerMinute !== undefined && momentum.viewsPerMinute !== '' &&
     Number.isFinite(Number(momentum.viewsPerMinute)) &&
     Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0)) >= 2;
   const hasMeasuredShareVelocity = momentum.sharesPerMinute !== null &&
     momentum.sharesPerMinute !== undefined && momentum.sharesPerMinute !== '' &&
     Number.isFinite(Number(momentum.sharesPerMinute)) &&
-    Math.trunc(num(momentum.sharesSampleCount ?? momentum.sampleCount, 0)) >= 2;
-  if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity || hasMeasuredViewVelocity || hasMeasuredShareVelocity) return false;
+    Math.trunc(num(momentum.sharesSampleCount ?? momentum.sampleCount, 0)) >= 2 &&
+    entry.shareCounterStalled !== true;
+  const hasMeasuredLikeVelocity = momentum.likesPerMinute !== null &&
+    momentum.likesPerMinute !== undefined && momentum.likesPerMinute !== '' &&
+    Number.isFinite(Number(momentum.likesPerMinute)) &&
+    Math.trunc(num(momentum.likesSampleCount ?? momentum.sampleCount, 0)) >= 2 &&
+    entry.likeCounterStalled !== true;
+  const hasMeasuredPlayVelocity = hasMeasuredPlayVelocityRaw && entry.playCounterZeroStalled !== true;
+  const hasMeasuredViewVelocity = hasMeasuredViewVelocityRaw && entry.viewCounterStalled !== true;
+  if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity || hasMeasuredViewVelocity ||
+      hasMeasuredShareVelocity || hasMeasuredLikeVelocity) return false;
 
   const thresholds = trendPopularityFallbackThresholds(age);
   const views = entry.viewMetric;
@@ -1739,13 +1748,15 @@ function candidateRecencyMomentumEvidence(entry) {
   const acceleration = entry && entry.accelerationEvidence && typeof entry.accelerationEvidence === 'object'
     ? entry.accelerationEvidence : {};
   const metricMinimumVelocity = acceleration.metric === 'shares'
-    ? MIN_SHARES_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE;
+    ? MIN_SHARES_VELOCITY_PER_MINUTE
+    : acceleration.metric === 'likes' ? MIN_LIKES_VELOCITY_PER_MINUTE
+      : MIN_MEASURED_VELOCITY_PER_MINUTE;
   // A low trickle on an old upload is not a current trend. Keep the more
   // sensitive share floor, but require a stronger measured play/view rate
   // after 72 hours; acceleration remains a ranking bonus, not a hard veto.
   const minimumVelocityPerMinute = ageBand === 'unknown_age'
     ? Math.max(0.12, metricMinimumVelocity)
-    : ageBand === 'older_than_72h' && acceleration.metric !== 'shares'
+    : ageBand === 'older_than_72h' && !['shares', 'likes'].includes(acceleration.metric)
       ? Math.max(MIN_STALE_MEASURED_VELOCITY_PER_MINUTE, metricMinimumVelocity)
       : metricMinimumVelocity;
   // Playback/view velocity is the primary signal. Acceleration is a ranking
