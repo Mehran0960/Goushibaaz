@@ -179,6 +179,11 @@ function playerScript() {
     "</script>";
 }
 
+function normalizeGoogleSiteVerification(value) {
+  const token = typeof value === "string" ? value.trim() : "";
+  return /^[A-Za-z0-9_-]{20,128}$/.test(token) ? token : "";
+}
+
 function layout(options) {
   const title = escapeHtml(options.title);
   const description = escapeHtml(options.description);
@@ -189,6 +194,8 @@ function layout(options) {
     '<meta name="color-scheme" content="dark"><meta name="theme-color" content="#10182b">' +
     '<meta name="description" content="' + description + '">' +
     '<meta name="robots" content="' + robots + '">' +
+    (normalizeGoogleSiteVerification(options.googleSiteVerification)
+      ? '<meta name="google-site-verification" content="' + normalizeGoogleSiteVerification(options.googleSiteVerification) + '">' : "") +
     '<link rel="canonical" href="' + canonical + '">' +
     '<meta property="og:type" content="' + escapeHtml(options.type || "website") + '"><meta property="og:title" content="' + title + '">' +
     '<meta property="og:description" content="' + description + '"><meta property="og:site_name" content="گوشی‌باز"><meta property="og:locale" content="fa_IR"><meta property="og:url" content="' + canonical + '">' +
@@ -226,7 +233,7 @@ function layout(options) {
     playerScript() + "</body></html>";
 }
 
-function renderHome(catalog, canonical, catalogError) {
+function renderHome(catalog, canonical, catalogError, googleSiteVerification) {
   const cards = catalog.videos.map(videoCard).join("");
   const status = catalogError
     ? '<p class="empty">فهرست موقتاً در دسترس نیست؛ کانال اصلی فیلو را باز کنید.</p>'
@@ -246,11 +253,12 @@ function renderHome(catalog, canonical, catalogError) {
     title: "ویدئوهای تازهٔ گوشی‌باز | فیلو",
     description: "فهرست و پخش انتخابی ویدئوهای عمومی گوشی‌باز؛ با پلیر رسمی فیلو.",
     canonical,
+    googleSiteVerification,
     body
   });
 }
 
-function renderDetail(video, canonical) {
+function renderDetail(video, canonical, googleSiteVerification) {
   const title = escapeHtml(video.title);
   const description = escapeHtml(video.description || video.title);
   const code = escapeHtml(video.videoCode);
@@ -297,6 +305,7 @@ function renderDetail(video, canonical) {
     canonical,
     image: video.thumbnailUrl,
     type: "video.other",
+    googleSiteVerification,
     head: '<script type="application/ld+json">' + safeJsonLd(structuredData) + "</script>",
     body
   });
@@ -319,10 +328,11 @@ function response(body, status, contentType, headOnly) {
   });
 }
 
-export { safeThumbnailUrl };
+export { safeThumbnailUrl, normalizeGoogleSiteVerification };
 
 export default {
-  async fetch(request) {
+  async fetch(request, env = {}) {
+    const googleSiteVerification = normalizeGoogleSiteVerification(env && env.GOOGLE_SITE_VERIFICATION);
     const url = new URL(request.url);
     const origin = url.origin;
 
@@ -371,14 +381,14 @@ export default {
       if (!video) {
         return response("Not Found", 404, "text/plain; charset=utf-8", request.method === "HEAD");
       }
-      return response(renderDetail(video, origin + "/video/" + video.videoCode), 200, "text/html; charset=utf-8", request.method === "HEAD");
+      return response(renderDetail(video, origin + "/video/" + video.videoCode, googleSiteVerification), 200, "text/html; charset=utf-8", request.method === "HEAD");
     }
 
     if (url.pathname !== "/" && url.pathname !== "") {
       return response("Not Found", 404, "text/plain; charset=utf-8", request.method === "HEAD");
     }
 
-    return response(renderHome(catalog, origin + "/", loaded.error), 200, "text/html; charset=utf-8", request.method === "HEAD");
+    return response(renderHome(catalog, origin + "/", loaded.error, googleSiteVerification), 200, "text/html; charset=utf-8", request.method === "HEAD");
   }
 };
 
