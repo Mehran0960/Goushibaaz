@@ -3,6 +3,9 @@ name: Validate Filo native republisher
 on:
   push:
     paths:
+      - "scripts/original_puzzle_queue.cjs"
+      - "scripts/test_original_puzzle_queue.cjs"
+      - "content/original-puzzle-bank.json"
       - "scripts/filo_native_republish.cjs"
       - "scripts/test_filo_native_republish.cjs"
       - "scripts/dispatch_filo_native_due.cjs"
@@ -43,6 +46,9 @@ on:
       - ".github/workflows/validate-filo-native-republish.yml"
   pull_request:
     paths:
+      - "scripts/original_puzzle_queue.cjs"
+      - "scripts/test_original_puzzle_queue.cjs"
+      - "content/original-puzzle-bank.json"
       - "scripts/filo_native_republish.cjs"
       - "scripts/test_filo_native_republish.cjs"
       - "scripts/dispatch_filo_native_due.cjs"
@@ -99,6 +105,8 @@ jobs:
           npx playwright install --with-deps chromium >/dev/null
       - name: Validate the Filo publishers and shared cadence
         run: |
+          node --check scripts/original_puzzle_queue.cjs
+          node scripts/test_original_puzzle_queue.cjs
           node --check scripts/filo_native_republish.cjs
           node --check scripts/filo_publish_cc0.cjs
           node --check scripts/recent_publication.cjs
