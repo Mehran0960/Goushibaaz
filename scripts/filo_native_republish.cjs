@@ -1586,11 +1586,12 @@ function buildPersistedReserveFallbackCandidates(
     const sampleCount = Math.trunc(num(saved.sampleCount, 0));
 
     const measuredQualified = status === 'measured_velocity_qualified' &&
-      ['plays', 'views', 'shares'].includes(metric) &&
+      ['plays', 'views', 'shares', 'likes'].includes(metric) &&
       Number.isFinite(velocity) && sampleCount >= MIN_ACCELERATION_SAMPLES &&
       velocity >= (metric === 'shares'
         ? MIN_SHARES_VELOCITY_PER_MINUTE
-        : ageHours > 72 ? MIN_STALE_MEASURED_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE);
+        : metric === 'likes' ? MIN_LIKES_VELOCITY_PER_MINUTE
+          : ageHours > 72 ? MIN_STALE_MEASURED_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE);
     const shareCount = Number(saved.shareCount);
     const likeCount = Number(saved.likeCount);
     const hasPopularCounter = (Number.isFinite(viewCount) && viewCount >= thresholds.views) ||
@@ -1620,7 +1621,8 @@ function buildPersistedReserveFallbackCandidates(
       minimumSamples: MIN_ACCELERATION_SAMPLES,
       minimumVelocityPerMinute: metric === 'shares'
         ? MIN_SHARES_VELOCITY_PER_MINUTE
-        : ageHours > 72 ? MIN_STALE_MEASURED_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE,
+        : metric === 'likes' ? MIN_LIKES_VELOCITY_PER_MINUTE
+          : ageHours > 72 ? MIN_STALE_MEASURED_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE,
       accelerationAvailable: true
     } : {
       passed: false,
@@ -1645,12 +1647,15 @@ function buildPersistedReserveFallbackCandidates(
         playsPerMinute: metric === 'plays' ? velocity : null,
         viewsPerMinute: metric === 'views' ? velocity : null,
         sharesPerMinute: metric === 'shares' ? velocity : null,
+        likesPerMinute: metric === 'likes' ? velocity : null,
         playsAccelerationPerMinute: metric === 'plays' ? num(saved.accelerationPerMinute, 0) : 0,
         viewsAccelerationPerMinute: metric === 'views' ? num(saved.accelerationPerMinute, 0) : 0,
         sharesAccelerationPerMinute: metric === 'shares' ? num(saved.accelerationPerMinute, 0) : 0,
+        likesAccelerationPerMinute: metric === 'likes' ? num(saved.accelerationPerMinute, 0) : 0,
         playsSampleCount: metric === 'plays' ? sampleCount : 0,
         viewsSampleCount: metric === 'views' ? sampleCount : 0,
         sharesSampleCount: metric === 'shares' ? sampleCount : 0,
+        likesSampleCount: metric === 'likes' ? sampleCount : 0,
         sampleCount
       },
       accelerationEvidence,
