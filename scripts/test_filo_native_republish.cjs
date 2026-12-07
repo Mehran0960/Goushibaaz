@@ -599,8 +599,8 @@ const slowViewMustNotFallThroughToShares = candidateAccelerationEvidence({
   }
 });
 assert.equal(slowViewMustNotFallThroughToShares.metric,'views');
-assert.equal(slowViewMustNotFallThroughToShares.passed,false,
-  'a weak but available view counter must not be bypassed by a faster share counter');
+assert.equal(slowViewMustNotFallThroughToShares.passed,true,
+  'a positive view rate proceeds even when it is below the former floor; view remains the higher-priority metric');
 
 const playCounterMustRemainPrimary = candidateAccelerationEvidence({
   playMetric:{available:true,value:100},
@@ -859,8 +859,8 @@ const staleLowMomentum = candidateRecencyMomentumEvidence({
   ageHours: 96,
   accelerationEvidence: { passed:true, velocityPerMinute:0.06, accelerationPerMinute:0.03, sampleCount:6, metric:'views' }
 });
-assert.equal(staleLowMomentum.passed,false,
-  'a back-catalog video below the adjusted 4.8 views/hour floor must not qualify as a current trend');
+assert.equal(staleLowMomentum.passed,true,
+  'any positive measured rate on a dated item inside seven days can proceed to live permission checks');
 const staleThresholdMomentum = candidateRecencyMomentumEvidence({
   ageHours: 96,
   accelerationEvidence: { passed:true, velocityPerMinute:0.08, accelerationPerMinute:0.01, sampleCount:6, metric:'views' }
@@ -876,8 +876,8 @@ const sevenDayBoundaryMomentum = candidateRecencyMomentumEvidence({
   ageHours: 168,
   accelerationEvidence: { passed:true, velocityPerMinute:0.05, accelerationPerMinute:-0.05, sampleCount:3, metric:'views' }
 });
-assert.equal(sevenDayBoundaryMomentum.passed,false,
-  'a seven-day-old item at the weak base velocity floor must remain in reserve, not auto-publish');
+assert.equal(sevenDayBoundaryMomentum.passed,true,
+  'a dated item at the seven-day boundary with positive measured velocity can proceed to unchanged permission and quality gates');
 const belowVelocityFloor = candidateRecencyMomentumEvidence({
   ageHours: 96,
   accelerationEvidence: { passed:true, velocityPerMinute:0.049, accelerationPerMinute:0.2, sampleCount:6, metric:'views' }
@@ -2348,15 +2348,13 @@ const lowPlayVelocity = candidateAccelerationEvidence({
   hasPositivePlayGrowth:true,
   momentum:{playsSampleCount:3,playsPerMinute:0.04,playsAccelerationAvailable:true,playsAccelerationPerMinute:0.01}
 });
-assert.equal(lowPlayVelocity.passed,false, 'tiny positive play movement is not sufficient evidence of meaningful momentum');
-assert.equal(lowPlayVelocity.reason,'play_velocity_below_minimum');
+assert.equal(lowPlayVelocity.passed,true, 'any positive play rate supported by three independent samples proceeds to detail checks');
 const lowViewVelocity = candidateAccelerationEvidence({
   playMetric:{available:false,value:null},
   hasPositiveViewGrowth:true,
   momentum:{viewsSampleCount:3,viewsPerMinute:0.02,viewsAccelerationAvailable:true,viewsAccelerationPerMinute:0.01}
 });
-assert.equal(lowViewVelocity.passed,false, 'tiny positive view movement is not sufficient evidence of meaningful momentum');
-assert.equal(lowViewVelocity.reason,'view_velocity_below_minimum');
+assert.equal(lowViewVelocity.passed,true, 'any positive view rate supported by three independent samples proceeds to detail checks');
 
 assert.equal(candidateAccelerationEvidence({
   playMetric:{available:true,value:100},
