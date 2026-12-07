@@ -2560,8 +2560,12 @@ assert.equal(reserveState.candidateReserve.length, 1);
 const retainedNativeReserve = buildNativeCandidateReserve(reserveState, [], reserveNow + 60 * 60 * 1000);
 assert.equal(retainedNativeReserve.length, 1, 'a recently observed candidate must remain in the reserve across a missed scan');
 assert.equal(retainedNativeReserve[0].observedThisCycle, false);
-const expiredNativeReserve = buildNativeCandidateReserve(reserveState, [], reserveNow + 7 * 60 * 60 * 1000);
-assert.equal(expiredNativeReserve.length, 0, 'native reserve candidates must expire without a fresh observation');
+const sevenHourNativeReserve = buildNativeCandidateReserve(reserveState, [], reserveNow + 7 * 60 * 60 * 1000);
+assert.equal(sevenHourNativeReserve.length, 1,
+  'a candidate observed seven hours ago remains inside the new 24-hour native reserve window');
+const expiredNativeReserve = buildNativeCandidateReserve(reserveState, [], reserveNow + 25 * 60 * 60 * 1000);
+assert.equal(expiredNativeReserve.length, 0,
+  'native reserve candidates must expire after 24 hours without a fresh observation');
 
 const quotaMessage = 'سقف بازنشر شما تموم شده؛ ساعاتی بعد برای بازنشر مراجعه کن';
 assert.equal(isAccountRepublishQuotaMessage(quotaMessage), true,
