@@ -1,3 +1,11 @@
+## Watchdog زمان‌بندی ناشر native
+
+- گردش‌کار `.github/workflows/dispatch-filo-native-watchdog.yml` هر ۱۰ دقیقه یک بررسی سبک انجام می‌دهد.
+- اگر اجرای native در وضعیت queued/in_progress باشد، یا آخرین اجرای native کمتر از ۸ دقیقه قبل شروع شده باشد، dispatch انجام نمی‌شود.
+- در غیر این صورت watchdog فقط `workflow_dispatch` را به `filo-native-republish.yml` می‌فرستد؛ ارسال مستقیم ویدئو انجام نمی‌دهد.
+- cron اصلی پنج‌دقیقه‌ای همچنان مسیر اصلی است. watchdog فقط جبران‌کنندهٔ جاافتادن اجرای cron است.
+- قفل `concurrency`، گیت داخلی چرخه و cadence انتشار مشترک native/external دست‌نخورده‌اند؛ بنابراین watchdog حق انتشار بیشتر از یک عملیات در هر ۴۰ دقیقه یا بیش از ۳۶ عملیات در پنجرهٔ شناور ۲۴ساعته ایجاد نمی‌کند.
+
 # سند مرجع پروژه: بازنشر بومی مجاز فیلو
 
 - **مخزن:** [Mehran0960/Goushibaaz](https://github.com/Mehran0960/Goushibaaz)
