@@ -1846,7 +1846,8 @@ function candidateRecencyMomentumEvidence(entry) {
   let reason = 'age_adaptive_velocity_passed';
   if (acceleration.passed !== true) reason = acceleration.reason || 'base_velocity_gate_failed';
   else if (sampleCount < MIN_ACCELERATION_SAMPLES) reason = 'insufficient_independent_samples';
-  else if (velocityPerMinute <= 0) reason = 'non_positive_measured_velocity';
+  else if (velocityPerMinute <= 0 || velocityPerMinute < minimumVelocityPerMinute) reason = ageBand === 'unknown_age'
+    ? 'unknown_age_velocity_below_minimum' : 'non_positive_measured_velocity';
   return {
     passed: reason === 'age_adaptive_velocity_passed',
     reason,
