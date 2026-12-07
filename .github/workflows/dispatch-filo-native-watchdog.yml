@@ -3,7 +3,7 @@ name: Filo native publisher watchdog
 on:
   schedule:
     # Backup trigger only: the native publisher's own five-minute schedule remains primary.
-    - cron: "0,10,20,30,40,50 * * * *"
+    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions:
