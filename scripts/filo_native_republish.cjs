@@ -113,6 +113,9 @@ const MIN_PUBLISH_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
 // Wait up to four minutes for that imminent slot; longer waits defer to the next poll.
 const MAX_PACING_WAIT_MS = 4 * 60 * 1000;
 const MAX_DETAIL_CHECKS = 90;
+// Up to four fresh, explicitly republish-enabled items may be probed for
+// missing detail counters. This is observation only, never publish authorization.
+const MAX_PERMISSION_HINT_METRIC_PROBES = 4;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 8;
 const TITLE_REWRITE_POLICY_VERSION = 20;
@@ -1056,6 +1059,21 @@ function updateCandidateMomentum(state, items, now = Date.now()) {
         likesAvailable: likeMetric.available
       });
       samples = samples.slice(-CANDIDATE_METRIC_HISTORY_SAMPLES);
+    } else if (!hasSourceObservation && Number.isFinite(lastSampleAt) &&
+        Math.abs(lastSampleAt - nowMs) <= 1000 && samples.length) {
+      // The detail endpoint may expose engagement counters omitted from the
+      // feed. Enrich this exact cycle sample without inventing another observation.
+      const currentSample = samples.at(-1);
+      const enrich = (key, metric) => {
+        if (metric.available) {
+          currentSample[key] = metric.value;
+          currentSample[key + 'Available'] = true;
+        }
+      };
+      enrich('views', viewMetric);
+      enrich('plays', playMetric);
+      enrich('shares', shareMetric);
+      enrich('likes', likeMetric);
     }
 
     const views = trailingMetricRate(samples, 'views', 'viewsAvailable');
@@ -1564,6 +1582,40 @@ function buildCandidateDetailCheckQueue(ranked = [], accelerationQualified = [])
     queue.push(entry);
   }
   return { permissionHintFallback, candidatesForDetailCheck: queue };
+}
+
+function buildPermissionHintMetricProbeQueue(
+  ranked = [], alreadyQueued = [], ledger = {}, now = Date.now(),
+  limit = MAX_PERMISSION_HINT_METRIC_PROBES
+) {
+  const maxItems = Math.max(0, Math.min(MAX_PERMISSION_HINT_METRIC_PROBES,
+    Math.trunc(num(limit, MAX_PERMISSION_HINT_METRIC_PROBES))));
+  if (!maxItems || !Array.isArray(ranked)) return [];
+  const seen = new Set((Array.isArray(alreadyQueued) ? alreadyQueued : [])
+    .map(entry => String(entry && entry.item && entry.item.video_code || '').trim())
+    .filter(Boolean));
+
+  return ranked
+    .filter(entry => {
+      const item = entry && entry.item;
+      const code = String(item && item.video_code || '').trim();
+      if (!/^[A-Za-z0-9_-]{5,40}$/.test(code) || seen.has(code)) return false;
+      if (!isFlag(item.can_republish) || isSourceAlreadyAttempted(ledger, code)) return false;
+      if (!Number.isFinite(Number(entry.ageHours)) || entry.ageHours < 0 ||
+          entry.ageHours > CATEGORY_LOOKBACK_HOURS) return false;
+      return isWithinFiloLookback(item, now, CATEGORY_LOOKBACK_HOURS);
+    })
+    .sort((a, b) =>
+      Number(b.feedHintScore || 0) - Number(a.feedHintScore || 0) ||
+      Number(a.ageHours) - Number(b.ageHours) ||
+      Number(b.rankingScore || 0) - Number(a.rankingScore || 0)
+    )
+    .slice(0, maxItems)
+    .map(entry => ({
+      ...entry,
+      detailProbeOnly: true,
+      selectionMode: 'explicit_permission_metric_probe'
+    }));
 }
 
 function buildPersistedReserveFallbackCandidates(
@@ -4849,11 +4901,21 @@ async function main() {
       detailQueueSeen.add(code);
       return true;
     });
+    const permissionHintMetricProbeQueue = buildPermissionHintMetricProbeQueue(
+      ranked,
+      [...currentDetailQueue, ...persistedDetailQueue],
+      state,
+      cycleAt,
+      MAX_PERMISSION_HINT_METRIC_PROBES
+    );
     const candidatesForDetailCheck = [
       ...currentDetailQueue,
-      ...persistedDetailQueue
+      ...persistedDetailQueue,
+      ...permissionHintMetricProbeQueue
     ].slice(0, MAX_DETAIL_CHECKS);
     report.discovery.persistedReserveFallbackCandidates = persistedDetailQueue.length;
+    report.discovery.permissionHintMetricProbeCandidates = permissionHintMetricProbeQueue.length;
+    report.discovery.permissionHintMetricProbeMaximum = MAX_PERMISSION_HINT_METRIC_PROBES;
     report.discovery.topPersistedReserveFallback = persistedDetailQueue.slice(0, 5).map(entry => ({
       code: entry.item.video_code,
       title: entry.item.title,
@@ -4902,6 +4964,8 @@ async function main() {
       },
       positiveAccelerationRequiredBeyond24Hours: false,
       accelerationIsRankingBonusOnly: true,
+      permissionHintMetricProbeCandidates: permissionHintMetricProbeQueue.length,
+      permissionHintMetricProbeIsPublishAuthorization: false,
       candidatesEvaluated: ranked.length,
       candidatesBelowMinimumVelocity: ranked.filter(entry =>
         entry.recencyMomentumEvidence.reason === 'age_adjusted_velocity_below_minimum'
@@ -4961,6 +5025,7 @@ async function main() {
       currentViewCounterAvailable: entry.viewMetric.available === true,
       currentShareCounterAvailable: entry.shareMetric.available === true,
       currentLikeCounterAvailable: entry.likeMetric.available === true,
+      detailProbeOnly: entry.detailProbeOnly === true,
       cumulativeShares: entry.shareMetric.value,
       cumulativeLikes: entry.likeMetric.value,
       ageHours: entry.ageHours,
@@ -5189,6 +5254,49 @@ async function main() {
         continue;
       }
 
+      let effectiveEntry = entry;
+      if (entry.detailProbeOnly === true) {
+        const detailMetricsItem = normalizeVideoFeedItem({
+          ...(detail.root && typeof detail.root === 'object' ? detail.root : {}),
+          ...(detail.video && typeof detail.video === 'object' ? detail.video : {}),
+          video_code: code,
+          create_date: entry.item.create_date,
+          styled_create_date: entry.item.styled_create_date
+        });
+        delete detailMetricsItem.sourceObservationAt;
+        const detailRates = updateCandidateMomentum(state, [detailMetricsItem], cycleAt);
+        const detailRank = rankCandidatesByMomentum(
+          [detailMetricsItem], state, cycleAt, platformTopicWeights, detailRates
+        )[0] || null;
+        if (!detailRank || !detailRank.recencyMomentumEvidence ||
+            detailRank.recencyMomentumEvidence.passed !== true) {
+          check.gate = 'creator_permission_confirmed_waiting_for_measured_growth';
+          check.detailProbeOnly = true;
+          check.detailMetricAvailability = {
+            plays: candidateMetricSnapshot(detailMetricsItem, ['play_count', 'plays', 'playCount']).available,
+            views: candidateMetricSnapshot(detailMetricsItem, ['visit_count', 'view_count', 'views', 'visits']).available,
+            shares: candidateMetricSnapshot(detailMetricsItem, ['share_count', 'shareCount', 'shares_count', 'sharesCount', 'forward_count', 'forwardCount', 'forwards']).available,
+            likes: candidateMetricSnapshot(detailMetricsItem, ['favorite_count', 'favoriteCount', 'favorites_count', 'favoritesCount', 'like_count', 'likeCount', 'likes_count', 'likesCount', 'favorites', 'likes']).available
+          };
+          check.detailMetricSamples = {
+            plays: detailRates[code] && detailRates[code].playsSampleCount || 0,
+            views: detailRates[code] && detailRates[code].viewsSampleCount || 0,
+            shares: detailRates[code] && detailRates[code].sharesSampleCount || 0,
+            likes: detailRates[code] && detailRates[code].likesSampleCount || 0
+          };
+          continue;
+        }
+        effectiveEntry = {
+          ...detailRank,
+          detailProbeOnly: false,
+          selectionMode: 'measured_velocity_after_detail_metric_enrichment'
+        };
+        check.selectionMode = effectiveEntry.selectionMode;
+        check.rankingMetric = effectiveEntry.rankingMetric;
+        check.detailMetricEnriched = true;
+        check.recencyMomentumEvidence = effectiveEntry.recencyMomentumEvidence;
+      }
+
       let candidateMetadata;
       try {
         candidateMetadata = createRepostMetadata(detail.video, code);
@@ -5215,7 +5323,17 @@ async function main() {
         continue;
       }
 
-      const candidate = { ...entry.item, editorialScore: entry.rankingScore, scoreDetails: entry.momentum, momentum: entry.momentum, rankingMetric: entry.rankingMetric, selectionMode: entry.selectionMode, audienceFit: entry.audienceFit, ageHours: entry.ageHours, detail };
+      const candidate = {
+        ...effectiveEntry.item,
+        editorialScore: effectiveEntry.rankingScore,
+        scoreDetails: effectiveEntry.momentum,
+        momentum: effectiveEntry.momentum,
+        rankingMetric: effectiveEntry.rankingMetric,
+        selectionMode: effectiveEntry.selectionMode,
+        audienceFit: effectiveEntry.audienceFit,
+        ageHours: effectiveEntry.ageHours,
+        detail
+      };
       let attemptResult;
       try {
         attemptResult = await prepareAndPublish(page, candidate, candidate.detail, report, async () => {
@@ -5484,6 +5602,7 @@ module.exports = {
   candidateRecencyMomentumEvidence,
   isPermissionHintFallbackCandidate,
   buildCandidateDetailCheckQueue,
+  buildPermissionHintMetricProbeQueue,
   buildPersistedReserveFallbackCandidates,
   isInsufficientAccelerationSampleReason,
   classifyAudienceFit,
