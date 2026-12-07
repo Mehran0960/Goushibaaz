@@ -1,7 +1,7 @@
 'use strict';
 
 const WORKFLOW_FILE = 'filo-native-republish.yml';
-const DEFAULT_MINIMUM_INTERVAL_MS = 8 * 60 * 1000;
+const DEFAULT_MINIMUM_INTERVAL_MS = 4 * 60 * 1000;
 
 function evaluateWatchdogDecision({
   workflowRuns = [],

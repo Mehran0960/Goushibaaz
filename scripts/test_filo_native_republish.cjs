@@ -851,7 +851,13 @@ const staleLowMomentum = candidateRecencyMomentumEvidence({
   accelerationEvidence: { passed:true, velocityPerMinute:0.06, accelerationPerMinute:0.03, sampleCount:6, metric:'views' }
 });
 assert.equal(staleLowMomentum.passed,false,
-  'a back-catalog video with only three views per hour must not qualify as a current trend');
+  'a back-catalog video below the adjusted 4.8 views/hour floor must not qualify as a current trend');
+const staleThresholdMomentum = candidateRecencyMomentumEvidence({
+  ageHours: 96,
+  accelerationEvidence: { passed:true, velocityPerMinute:0.08, accelerationPerMinute:0.01, sampleCount:6, metric:'views' }
+});
+assert.equal(staleThresholdMomentum.passed,true,
+  'a back-catalog video at the adjusted measured-velocity floor may proceed to the unchanged permission and quality gates');
 const staleStrongMomentum = candidateRecencyMomentumEvidence({
   ageHours: 96,
   accelerationEvidence: { passed:true, velocityPerMinute:0.13, accelerationPerMinute:0.02, sampleCount:6, metric:'views' }

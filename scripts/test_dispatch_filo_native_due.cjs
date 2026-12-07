@@ -22,22 +22,22 @@ assert.deepEqual(activeDecision.activeRunIds, [12]);
 const recentDecision = evaluateWatchdogDecision({
   nowMs: now,
   workflowRuns: [
-    { id: 21, status: 'completed', created_at: '2026-12-07T05:53:00.000Z' }
+    { id: 21, status: 'completed', created_at: '2026-12-07T05:57:00.000Z' }
   ]
 });
 assert.equal(recentDecision.shouldDispatch, false);
 assert.equal(recentDecision.reason, 'native_cycle_started_recently');
-assert.equal(recentDecision.elapsedMs, 7 * 60 * 1000);
+assert.equal(recentDecision.elapsedMs, 3 * 60 * 1000);
 
 const dueDecision = evaluateWatchdogDecision({
   nowMs: now,
   workflowRuns: [
-    { id: 31, status: 'completed', created_at: '2026-12-07T05:51:00.000Z' }
+    { id: 31, status: 'completed', created_at: '2026-12-07T05:55:00.000Z' }
   ]
 });
 assert.equal(dueDecision.shouldDispatch, true);
 assert.equal(dueDecision.reason, 'native_cycle_is_overdue');
-assert.equal(dueDecision.elapsedMs, 9 * 60 * 1000);
+assert.equal(dueDecision.elapsedMs, 5 * 60 * 1000);
 
 const noRunDecision = evaluateWatchdogDecision({ nowMs: now, workflowRuns: [] });
 assert.equal(noRunDecision.shouldDispatch, true);
