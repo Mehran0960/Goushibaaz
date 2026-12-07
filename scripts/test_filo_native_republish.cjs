@@ -643,12 +643,12 @@ const likeMetricBase = {
 for (const [minute, likes] of [[0,0],[5,5],[10,20],[15,45]]) {
   updateCandidateMomentum(likeMetricState,[{...likeMetricBase,favorite_count:likes}],shareMetricStart+minute*60000);
 }
-const likeRate = likeMetricState.candidateMomentum.LikeRate01.lastRate;
-assert.equal(likeRate.likesAvailable,true);
-assert.equal(likeRate.likesSampleCount,4);
-assert.ok(likeRate.likesPerMinute > 0);
-assert.equal(likeRate.playsPerMinute,null);
-assert.equal(likeRate.viewsPerMinute,null);
+const unopposedLikeRate = likeMetricState.candidateMomentum.LikeRate01.lastRate;
+assert.equal(unopposedLikeRate.likesAvailable,true);
+assert.equal(unopposedLikeRate.likesSampleCount,4);
+assert.ok(unopposedLikeRate.likesPerMinute > 0);
+assert.equal(unopposedLikeRate.playsPerMinute,null);
+assert.equal(unopposedLikeRate.viewsPerMinute,null);
 const likeRank = rankCandidatesByMomentum(
   [{...likeMetricBase,favorite_count:45}],
   likeMetricState,
@@ -662,24 +662,27 @@ assert.equal(likeRank[0].growthGatePassed,true,
 const likeCannotBypassViewState = { candidateMomentum:{} };
 const likeCannotBypassViewBase = {
   video_code:'LikeNoViewOverride01',
-  title:'رشد لایک اما بازدید ثابت',
+  title:'رشد لایک اما بازدید با سرعت پایین',
   create_date:'۲ ساعت پیش',
   visit_count:100,
   favorite_count:0
 };
-for (const [minute, likes] of [[0,0],[5,5],[10,20],[15,45]]) {
+for (const [minute, likes, views] of [[0,0,100],[10,10,100],[20,25,100],[30,50,101]]) {
   updateCandidateMomentum(likeCannotBypassViewState,[{
-    ...likeCannotBypassViewBase,favorite_count:likes
+    ...likeCannotBypassViewBase,favorite_count:likes,visit_count:views
   }],shareMetricStart+minute*60000);
 }
 const likeCannotBypassViewRank = rankCandidatesByMomentum(
-  [{...likeCannotBypassViewBase,favorite_count:45}],
+  [{...likeCannotBypassViewBase,favorite_count:50,visit_count:101}],
   likeCannotBypassViewState,
-  shareMetricStart+15*60000
+  shareMetricStart+30*60000
 );
 assert.equal(likeCannotBypassViewRank.length,1);
+assert.equal(likeCannotBypassViewRank[0].viewCounterStalled,false);
+assert.ok(likeCannotBypassViewRank[0].momentum.viewsPerMinute > 0);
+assert.ok(likeCannotBypassViewRank[0].momentum.viewsPerMinute < 0.05);
 assert.equal(likeCannotBypassViewRank[0].accelerationEvidence.metric,null,
-  'likes must not bypass a present, non-stalled view counter even when view velocity is below threshold');
+  'likes must not bypass a present, non-stalled view counter even when measured view velocity is below threshold');
 
 const stalledViewShareState = { candidateMomentum:{} };
 const stalledViewShareBase = {
