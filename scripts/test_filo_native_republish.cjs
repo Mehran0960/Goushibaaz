@@ -320,15 +320,26 @@ const persistedReserveCandidates = buildPersistedReserveFallbackCandidates([
     lastObservedAt:'2026-12-07T05:00:00.000Z'
   },
   {
-    sourceCode:'ReserveStale01',
-    sourceTitle:'نامزد منقضی',
+    sourceCode:'ReserveRetainedWithin24h01',
+    sourceTitle:'نامزد مشاهده‌شده در ۲۴ ساعت اخیر',
     ageHours:24,
     viewCount:900,
     measuredMetric:null,
     externalTopicTrendScore:90,
-    reserveStatus:'trend_plus_popularity_fallback',
+    reserveStatus:'absolute_engagement_fallback',
     requiresLiveDetailAndPermissionRecheck:true,
     lastObservedAt:'2026-12-06T22:00:00.000Z'
+  },
+  {
+    sourceCode:'ReserveExpired01',
+    sourceTitle:'نامزد منقضی‌شده بیش از ۲۴ ساعت',
+    ageHours:24,
+    viewCount:2000,
+    measuredMetric:null,
+    externalTopicTrendScore:90,
+    reserveStatus:'absolute_engagement_fallback',
+    requiresLiveDetailAndPermissionRecheck:true,
+    lastObservedAt:'2026-12-06T04:00:00.000Z'
   },
   {
     sourceCode:'ReserveWeakTrend01',
@@ -355,8 +366,8 @@ const persistedReserveCandidates = buildPersistedReserveFallbackCandidates([
 ], persistedReserveNow);
 assert.deepEqual(
   persistedReserveCandidates.map(entry => entry.item.video_code),
-  ['ReserveMeasured01','ReserveTrend01','ReserveWeakTrend01','ReserveShare01','ReserveLike01'],
-  'the persisted reserve ranks measured velocity first, then the best seven-day absolute counters even without a trend score'
+  ['ReserveMeasured01','ReserveTrend01','ReserveWeakTrend01','ReserveRetainedWithin24h01','ReserveShare01','ReserveLike01'],
+  'the persisted reserve ranks measured velocity first, keeps observations inside 24 hours, then checks the strongest cumulative counters'
 );
 assert.equal(persistedReserveCandidates[0].accelerationEvidence.passed, true,
   'a persisted measured-velocity candidate retains its measured qualification for live detail recheck');
@@ -364,9 +375,13 @@ assert.equal(persistedReserveCandidates[1].item.can_republish, false,
   'persisted reserve metadata is not treated as authorization');
 assert.deepEqual(persistedReserveCandidates[1].absoluteEngagement, { metric: 'views', value: 1600 });
 assert.deepEqual(persistedReserveCandidates[2].absoluteEngagement, { metric: 'views', value: 900 });
-assert.equal(persistedReserveCandidates[3].shareMetric.value, 55,
+assert.deepEqual(persistedReserveCandidates[3].absoluteEngagement, { metric: 'views', value: 900 },
+  'a reserve candidate observed seven hours ago remains inside the new 24-hour retention window');
+assert.equal(persistedReserveCandidates.some(entry => entry.item.video_code === 'ReserveExpired01'), false,
+  'a candidate whose last observation is older than 24 hours is expired from the reserve');
+assert.equal(persistedReserveCandidates[4].shareMetric.value, 55,
   'the persistent reserve preserves a high-share counter for live detail recheck');
-assert.equal(persistedReserveCandidates[4].likeMetric.value, 320,
+assert.equal(persistedReserveCandidates[5].likeMetric.value, 320,
   'the persistent reserve preserves a high-like counter for live detail recheck');
 assert.equal(persistedReserveCandidates.some(entry => entry.item.video_code === 'ReserveOldWeak01'), false,
   'a stale low-popularity candidate must not re-enter from the persistent reserve');
