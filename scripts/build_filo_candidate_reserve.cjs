@@ -504,6 +504,7 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     : null;
   const hasHighSocialEngagement = socialEngagementRatePercent !== null &&
     socialEngagementRatePercent >= 1;
+  // Owner policy (2026-12-07): when positive measured velocity is unavailable, retain and rank fresh candidates by cumulative plays, views, shares, then likes. This is discovery priority only; publication rights are checked independently.
   let rankTier = 12;
   let candidateTier = 'watchlist';
   if (!hasRankingAge && hasPositiveMeasuredVelocity) {
