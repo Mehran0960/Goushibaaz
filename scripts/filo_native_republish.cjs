@@ -1938,7 +1938,13 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
         Number.isFinite(Number(sample[valueKey])))
       .slice(-MIN_ACCELERATION_SAMPLES);
     const isStalledCounter = (valueKey, availableKey) => {
-      const samples = recentSamplesFor(valueKey, availableKey);
+      // Evaluate the full trailing regression window. Three flat tail samples
+      // must not erase a positive rise still present in the wider six-sample window.
+      const samples = metricHistory
+        .filter(sample => sample && sample[availableKey] === true &&
+          sample[valueKey] !== undefined && sample[valueKey] !== null &&
+          Number.isFinite(Number(sample[valueKey])))
+        .slice(-CANDIDATE_METRIC_RATE_WINDOW_SAMPLES);
       if (samples.length < MIN_ACCELERATION_SAMPLES) return false;
       const firstValue = num(samples[0][valueKey], NaN);
       const lastAt = Date.parse(samples.at(-1).at || '');
