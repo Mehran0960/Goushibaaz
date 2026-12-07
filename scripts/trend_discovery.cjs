@@ -76,7 +76,7 @@ function buildTrendSearches(snapshot = readTrendSnapshot(), options = {}) {
       const title = String(item.title || '').trim();
       // Trend velocity is useful only when the lead itself is Persian-language;
       // do not send unrelated Turkish/Portuguese/English clips into Persian discovery.
-      if (!/[\\u0600-\\u06FF]/u.test(title) && !/\\b(?:persian|farsi)\\b/i.test(title)) continue;
+      if (!/[\u0600-\u06FF]/u.test(title) && !/\b(?:persian|farsi)\b/i.test(title)) continue;
       const lane = String(item.lane || '').trim().toLowerCase();
       if (UNSAFE_TITLE.test(title)) continue;
       const seenAt = Date.parse(item.last_seen_at || item.updated_at || '');
