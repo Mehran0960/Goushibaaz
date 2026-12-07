@@ -1363,6 +1363,25 @@ const MIN_TREND_FALLBACK_SHARE_COUNT = 20;
 const MIN_TREND_FALLBACK_LIKE_COUNT = 100;
 const MIN_TREND_FALLBACK_SCORE = 35;
 
+// Popularity thresholds rise with content age: cumulative totals must not make
+// a month-old upload look like a current breakout. These are conservative
+// guardrails, not substitutes for measured per-minute velocity.
+function trendPopularityFallbackThresholds(ageHours) {
+  const age = Number(ageHours);
+  if (!Number.isFinite(age) || age < 0) {
+    return { views: Infinity, shares: Infinity, likes: Infinity, trend: Infinity };
+  }
+  if (age > 168) return { views: 25000, shares: 500, likes: 2500, trend: 50 };
+  if (age > 72) return { views: 5000, shares: 150, likes: 750, trend: 40 };
+  if (age > 24) return { views: 1500, shares: 50, likes: 300, trend: 35 };
+  return {
+    views: MIN_TREND_FALLBACK_VIEW_COUNT,
+    shares: MIN_TREND_FALLBACK_SHARE_COUNT,
+    likes: MIN_TREND_FALLBACK_LIKE_COUNT,
+    trend: MIN_TREND_FALLBACK_SCORE
+  };
+}
+
 // Tier three is only for cases where independent velocity cannot be measured.
 // Never let a weak measured rate bypass the primary growth gate. The fallback
 // still requires a recent, popular item backed by a current platform trend signal.
@@ -1392,22 +1411,23 @@ function isPermissionHintFallbackCandidate(entry) {
     Math.trunc(num(momentum.sharesSampleCount ?? momentum.sampleCount, 0)) >= 2;
   if (hasQualifiedAccelerationRate || hasMeasuredPlayVelocity || hasMeasuredViewVelocity || hasMeasuredShareVelocity) return false;
 
+  const thresholds = trendPopularityFallbackThresholds(age);
   const views = entry.viewMetric;
   const shares = entry.shareMetric;
   const likes = entry.likeMetric;
   const hasPopularViews = Boolean(views && views.available === true &&
-    Number.isFinite(Number(views.value)) && Number(views.value) >= MIN_TREND_FALLBACK_VIEW_COUNT);
+    Number.isFinite(Number(views.value)) && Number(views.value) >= thresholds.views);
   const hasPopularShares = Boolean(shares && shares.available === true &&
-    Number.isFinite(Number(shares.value)) && Number(shares.value) >= MIN_TREND_FALLBACK_SHARE_COUNT);
+    Number.isFinite(Number(shares.value)) && Number(shares.value) >= thresholds.shares);
   const hasPopularLikes = Boolean(likes && likes.available === true &&
-    Number.isFinite(Number(likes.value)) && Number(likes.value) >= MIN_TREND_FALLBACK_LIKE_COUNT);
+    Number.isFinite(Number(likes.value)) && Number(likes.value) >= thresholds.likes);
   if (!hasPopularViews && !hasPopularShares && !hasPopularLikes) return false;
 
   const trendScore = Math.max(
     num(entry.externalTopicTrendScore, 0),
     num(entry.topicDemandScore, 0)
   );
-  return trendScore >= MIN_TREND_FALLBACK_SCORE;
+  return trendScore >= thresholds.trend;
 }
 
 function buildCandidateDetailCheckQueue(ranked = [], accelerationQualified = []) {
@@ -1457,6 +1477,7 @@ function buildPersistedReserveFallbackCandidates(
       num(saved.externalTopicTrendScore, 0),
       num(saved.topicDemandScore, 0)
     );
+    const thresholds = trendPopularityFallbackThresholds(ageHours);
     const metric = String(saved.measuredMetric || '');
     const velocity = Number(saved.velocityPerMinute);
     const sampleCount = Math.trunc(num(saved.sampleCount, 0));
@@ -1469,11 +1490,11 @@ function buildPersistedReserveFallbackCandidates(
         : ageHours > 72 ? MIN_STALE_MEASURED_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE);
     const shareCount = Number(saved.shareCount);
     const likeCount = Number(saved.likeCount);
-    const hasPopularCounter = (Number.isFinite(viewCount) && viewCount >= MIN_TREND_FALLBACK_VIEW_COUNT) ||
-      (Number.isFinite(shareCount) && shareCount >= MIN_TREND_FALLBACK_SHARE_COUNT) ||
-      (Number.isFinite(likeCount) && likeCount >= MIN_TREND_FALLBACK_LIKE_COUNT);
+    const hasPopularCounter = (Number.isFinite(viewCount) && viewCount >= thresholds.views) ||
+      (Number.isFinite(shareCount) && shareCount >= thresholds.shares) ||
+      (Number.isFinite(likeCount) && likeCount >= thresholds.likes);
     const trendPopularityFallback = status === 'trend_plus_popularity_fallback' &&
-      hasPopularCounter && trendScore >= MIN_TREND_FALLBACK_SCORE && !metric;
+      hasPopularCounter && trendScore >= thresholds.trend && !metric;
     if (!measuredQualified && !trendPopularityFallback) continue;
 
     const title = String(saved.sourceTitle || '').trim();
