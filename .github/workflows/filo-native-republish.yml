@@ -9,6 +9,8 @@ on:
       - "scripts/original_puzzle_video.cjs"
       - "content/original-puzzle-bank.json"
       - "scripts/test_filo_native_republish.cjs"
+      - "scripts/dispatch_filo_native_due.cjs"
+      - "scripts/test_dispatch_filo_native_due.cjs"
       - "scripts/recent_publication.cjs"
       - "scripts/test_recent_publication.cjs"
       - "scripts/pexels_source.cjs"
@@ -29,6 +31,7 @@ on:
       - ".github/workflows/publish-approved-video-to-filo.yml"
       - "docs/FILO-INBOUND-INGESTION-ROADMAP.md"
       - ".github/workflows/filo-native-republish.yml"
+      - ".github/workflows/dispatch-filo-native-watchdog.yml"
       - ".github/workflows/validate-filo-native-republish.yml"
       - "docs/FILO-NATIVE-REPUBLICATION.md"
       - "docs/CHANGELOG.md"
@@ -66,7 +69,7 @@ jobs:
         run: |
           set -euo pipefail
           git diff --name-only "$BASE_SHA...$HEAD_SHA" > "$RUNNER_TEMP/filo-changed-files.txt"
-          if grep -Eq '^(scripts/filo_native_republish\.cjs|scripts/test_filo_native_republish\.cjs|scripts/original_puzzle_queue\.cjs|scripts/test_original_puzzle_queue\.cjs|scripts/original_puzzle_video\.cjs|content/original-puzzle-bank\.json|scripts/filo_publish_cc0\.cjs|scripts/archive_search\.cjs|scripts/test_archive_search\.cjs|scripts/editorial_content\.cjs|scripts/test_editorial_content\.cjs|scripts/filo_publication_cadence\.cjs|scripts/filo_thumbnail_overlay\.cjs|scripts/test_filo_thumbnail_overlay\.cjs|scripts/filo_external_ingest_due\.cjs|scripts/filo_url_import\.cjs|scripts/test_filo_url_import\.cjs|scripts/test_filo_publication_cadence\.cjs|scripts/test_filo_external_ingest_due\.cjs|\.github/workflows/filo-native-republish\.yml|\.github/workflows/validate-filo-native-republish\.yml|\.github/workflows/publish-approved-video-to-filo\.yml)$' "$RUNNER_TEMP/filo-changed-files.txt"; then
+          if grep -Eq '^(scripts/filo_native_republish\.cjs|scripts/test_filo_native_republish\.cjs|scripts/original_puzzle_queue\.cjs|scripts/test_original_puzzle_queue\.cjs|scripts/original_puzzle_video\.cjs|content/original-puzzle-bank\.json|scripts/filo_publish_cc0\.cjs|scripts/archive_search\.cjs|scripts/test_archive_search\.cjs|scripts/editorial_content\.cjs|scripts/test_editorial_content\.cjs|scripts/filo_publication_cadence\.cjs|scripts/filo_thumbnail_overlay\.cjs|scripts/test_filo_thumbnail_overlay\.cjs|scripts/filo_external_ingest_due\.cjs|scripts/filo_url_import\.cjs|scripts/test_filo_url_import\.cjs|scripts/test_filo_publication_cadence\.cjs|scripts/test_filo_external_ingest_due\.cjs|scripts/dispatch_filo_native_due\.cjs|scripts/test_dispatch_filo_native_due\.cjs|\.github/workflows/dispatch-filo-native-watchdog\.yml|\.github/workflows/filo-native-republish\.yml|\.github/workflows/validate-filo-native-republish\.yml|\.github/workflows/publish-approved-video-to-filo\.yml)$' "$RUNNER_TEMP/filo-changed-files.txt"; then
             if ! grep -Fxq 'docs/CHANGELOG.md' "$RUNNER_TEMP/filo-changed-files.txt"; then
               echo "::error::Native Filo code/workflow changes require an entry in docs/CHANGELOG.md."
               exit 1
@@ -83,6 +86,8 @@ jobs:
           node --check scripts/original_puzzle_queue.cjs
           node scripts/test_original_puzzle_queue.cjs
           node scripts/test_filo_native_republish.cjs
+          node --check scripts/dispatch_filo_native_due.cjs
+          node scripts/test_dispatch_filo_native_due.cjs
           node --check scripts/archive_search.cjs
           node scripts/test_archive_search.cjs
           node --check scripts/filo_publish_cc0.cjs
@@ -196,6 +201,8 @@ jobs:
           node --check scripts/filo_url_import.cjs
           node scripts/test_filo_url_import.cjs
           node scripts/test_filo_native_republish.cjs
+          node --check scripts/dispatch_filo_native_due.cjs
+          node scripts/test_dispatch_filo_native_due.cjs
           node --check scripts/filo_trend_search_worker.cjs
           node scripts/test_filo_trend_search_worker.cjs
           node scripts/test_editorial_content.cjs
