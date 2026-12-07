@@ -34,9 +34,11 @@
     ]
   },
   "ranking_order": [
-    "Verified candidate-level play-count velocity; measured play-count acceleration breaks ties",
-    "Verified candidate-level view-count velocity only when play-count velocity is unavailable or independently confirmed stalled",
-    "When direct candidate velocity is unavailable, use bounded views-per-hour proxies and corroborated topic growth as lower-confidence discovery signals",
+    "Verified candidate-level play-count velocity; play count is the primary signal and a nonzero measured play counter remains authoritative even when flat or below the velocity floor",
+    "Verified candidate-level view-count velocity only when play count is unavailable, has fewer than three independent samples, or is a zero counter proven stalled across repeated observations",
+    "Verified candidate-level share/forward velocity only when play count is unavailable or zero-stalled and view count is unavailable or demonstrably flat across the full trailing observation window",
+    "Verified candidate-level like/favorite velocity only when higher-priority play and view counters are unavailable or stalled and share velocity is unavailable or stalled; likes never override a live higher-priority counter",
+    "When direct candidate velocity cannot be measured, use bounded views-per-hour proxies and corroborated topic growth as lower-confidence discovery signals; cumulative popularity alone never proves acceleration",
     "Freshness and vertical/format suitability",
     "Persian-audience relevance, source-specific hook, watchability, and editorial quality",
     "Measured trend demand and category diversity"
@@ -47,7 +49,14 @@
     "measured_acceleration_is_a_tiebreaker": true,
     "popularity_proxy_only_when_candidate_velocity_is_unavailable": true,
     "editorial_quality_floor_remains_mandatory": true,
-    "rights_verification_remains_a_hard_publication_gate": true
+    "rights_verification_remains_a_hard_publication_gate": true,
+    "measured_share_velocity_is_third_tier_fallback": true,
+    "measured_like_velocity_is_fourth_tier_fallback": true,
+    "fallback_requires_three_independent_samples": true,
+    "stalled_counter_requires_full_trailing_window": true,
+    "lower_priority_metrics_cannot_override_measurable_higher_priority_velocity": true,
+    "nonzero_flat_play_counter_remains_authoritative": true,
+    "measured_acceleration_is_a_ranking_tiebreaker_not_a_hard_gate": true
   },
   "rights_gate": {
     "require_verified_republication_rights": true,
