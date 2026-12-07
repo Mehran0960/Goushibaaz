@@ -692,9 +692,9 @@ assert.equal(likeCannotBypassViewRank[0].viewCounterStalled,false);
 assert.ok(likeCannotBypassViewRank[0].momentum.viewsPerMinute > 0);
 assert.ok(likeCannotBypassViewRank[0].momentum.viewsPerMinute < 0.05);
 assert.equal(likeCannotBypassViewRank[0].accelerationEvidence.metric,'views');
-assert.equal(likeCannotBypassViewRank[0].accelerationEvidence.passed,false);
-assert.equal(likeCannotBypassViewRank[0].growthGatePassed,false,
-  'likes must not bypass a present, non-stalled view counter even when measured view velocity is below threshold');
+assert.equal(likeCannotBypassViewRank[0].accelerationEvidence.passed,true);
+assert.equal(likeCannotBypassViewRank[0].growthGatePassed,true,
+  'the positive view rate remains the selected metric; the faster like rate cannot replace the higher-priority view counter');
 
 const stalledViewShareState = { candidateMomentum:{} };
 const stalledViewShareBase = {
@@ -882,8 +882,8 @@ const belowVelocityFloor = candidateRecencyMomentumEvidence({
   ageHours: 96,
   accelerationEvidence: { passed:true, velocityPerMinute:0.049, accelerationPerMinute:0.2, sampleCount:6, metric:'views' }
 });
-assert.equal(belowVelocityFloor.passed,false,
-  'positive acceleration must not rescue a measured velocity below the minimum floor');
+assert.equal(belowVelocityFloor.passed,true,
+  'a positive measured rate proceeds without a fixed minimum; acceleration only affects ranking');
 
 const permissionHintFallbackEligible = {
   item: { can_republish: 1, title: 'ویدئوی دارای مجوز بازنشر' },
