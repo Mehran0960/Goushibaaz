@@ -633,6 +633,54 @@ assert.equal(shareRank[0].accelerationEvidence.metric,'shares');
 assert.equal(shareRank[0].growthGatePassed,true,
   'a candidate with no play/view counters may qualify through measured share growth only');
 
+const likeMetricState = { candidateMomentum:{} };
+const likeMetricBase = {
+  video_code:'LikeRate01',
+  title:'واکنش طنز با رشد لایک',
+  create_date:'۲ ساعت پیش',
+  favorite_count:0
+};
+for (const [minute, likes] of [[0,0],[5,5],[10,20],[15,45]]) {
+  updateCandidateMomentum(likeMetricState,[{...likeMetricBase,favorite_count:likes}],shareMetricStart+minute*60000);
+}
+const likeRate = likeMetricState.candidateMomentum.LikeRate01.lastRate;
+assert.equal(likeRate.likesAvailable,true);
+assert.equal(likeRate.likesSampleCount,4);
+assert.ok(likeRate.likesPerMinute > 0);
+assert.equal(likeRate.playsPerMinute,null);
+assert.equal(likeRate.viewsPerMinute,null);
+const likeRank = rankCandidatesByMomentum(
+  [{...likeMetricBase,favorite_count:45}],
+  likeMetricState,
+  shareMetricStart+15*60000
+);
+assert.equal(likeRank.length,1);
+assert.equal(likeRank[0].accelerationEvidence.metric,'likes');
+assert.equal(likeRank[0].growthGatePassed,true,
+  'measured like velocity may qualify only after play, view and share counters are unavailable');
+
+const likeCannotBypassViewState = { candidateMomentum:{} };
+const likeCannotBypassViewBase = {
+  video_code:'LikeNoViewOverride01',
+  title:'رشد لایک اما بازدید ثابت',
+  create_date:'۲ ساعت پیش',
+  visit_count:100,
+  favorite_count:0
+};
+for (const [minute, likes] of [[0,0],[5,5],[10,20],[15,45]]) {
+  updateCandidateMomentum(likeCannotBypassViewState,[{
+    ...likeCannotBypassViewBase,favorite_count:likes
+  }],shareMetricStart+minute*60000);
+}
+const likeCannotBypassViewRank = rankCandidatesByMomentum(
+  [{...likeCannotBypassViewBase,favorite_count:45}],
+  likeCannotBypassViewState,
+  shareMetricStart+15*60000
+);
+assert.equal(likeCannotBypassViewRank.length,1);
+assert.equal(likeCannotBypassViewRank[0].accelerationEvidence.metric,null,
+  'likes must not bypass a present, non-stalled view counter even when view velocity is below threshold');
+
 const stalledViewShareState = { candidateMomentum:{} };
 const stalledViewShareBase = {
   video_code:'ShareAfterFlatView01',
