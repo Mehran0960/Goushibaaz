@@ -230,7 +230,7 @@ jobs:
         id: external_due
         if: steps.republish.outcome == 'success'
         env:
-          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: ${{ vars.FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK || 'false' }}
+          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: ${{ vars.FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK || 'true' }}
         run: node scripts/filo_external_ingest_due.cjs
 
       - name: Search Filo global catalog using current Iranian trends
@@ -273,7 +273,7 @@ jobs:
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
-          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: ${{ vars.FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK || 'false' }}
+          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: ${{ vars.FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK || 'true' }}
           ORIGINAL_CONTENT_ONLY: "true"
         run: node scripts/filo_publish_cc0.cjs
 
@@ -284,7 +284,7 @@ jobs:
           FILO_PASS: ${{ secrets.FILO_PASS }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || vars.PEXELS_API_KEY }}
           PEXELS_AUTOMATED_REPUBLISH_APPROVED: ${{ vars.PEXELS_AUTOMATED_REPUBLISH_APPROVED || 'false' }}
-          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: ${{ vars.FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK || 'false' }}
+          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: ${{ vars.FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK || 'true' }}
         run: node scripts/filo_publish_cc0.cjs
 
       - name: Persist external scan cadence
