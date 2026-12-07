@@ -37,6 +37,13 @@ on:
       - "docs/CHANGELOG.md"
       - ".github/pull_request_template.md"
       - "README.md"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/filo-native-republish.yml"
+      - "scripts/original_puzzle_queue.cjs"
+      - "scripts/test_original_puzzle_queue.cjs"
+      - "content/original-puzzle-bank.json"
   # GitHub's minimum scheduled polling interval; publishing still has an independent 40-minute / 36-per-rolling-day guard.
   schedule:
     - cron: "2-57/5 * * * *"
@@ -103,7 +110,7 @@ jobs:
           node scripts/test_filo_external_ingest_due.cjs
 
   republish:
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' }}
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || github.event_name == 'push' }}
     permissions:
       contents: write
     runs-on: ubuntu-latest
