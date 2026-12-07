@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-07T13:36:29.739Z",
-  "trendsFetchedAt": "2026-12-07T13:35:35.319Z",
+  "updatedAt": "2026-12-07T13:55:51.020Z",
+  "trendsFetchedAt": "2026-12-07T13:55:22.814Z",
   "trends": [
     {
       "title": "زمان واریز سود سهام عدالت",
@@ -13,9 +13,9 @@
         "سهام",
         "عدالت"
       ],
-      "traffic": 5000,
+      "traffic": 10000,
       "publishedAt": "Mon, 7 Dec 2026 04:40:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.3
     },
     {
       "title": "پاختاکور مقابل تراکتور",
@@ -24,9 +24,20 @@
         "مقابل",
         "تراکتور"
       ],
-      "traffic": 2000,
+      "traffic": 5000,
       "publishedAt": "Mon, 7 Dec 2026 05:10:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.8
+    },
+    {
+      "title": "pakhtakor vs tractor",
+      "keywords": [
+        "pakhtakor",
+        "vs",
+        "tractor"
+      ],
+      "traffic": 500,
+      "publishedAt": "Mon, 7 Dec 2026 05:10:00 -0800",
+      "ageHours": 0.8
     },
     {
       "title": "محمدجواد ظریف",
@@ -36,28 +47,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Mon, 7 Dec 2026 04:40:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "ژوزه موریرا",
-      "keywords": [
-        "ژوزه",
-        "موریرا"
-      ],
-      "traffic": 500,
-      "publishedAt": "Mon, 7 Dec 2026 04:00:00 -0800",
-      "ageHours": 1.6
-    },
-    {
-      "title": "pakhtakor vs tractor",
-      "keywords": [
-        "pakhtakor",
-        "vs",
-        "tractor"
-      ],
-      "traffic": 200,
-      "publishedAt": "Mon, 7 Dec 2026 05:10:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 1.3
     },
     {
       "title": "ترکیب استقلال مقابل نفتچی",
@@ -67,18 +57,29 @@
         "مقابل",
         "نفتچی"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Mon, 7 Dec 2026 04:30:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     },
     {
-      "title": "امنیت",
+      "title": "ژوزه موریرا",
       "keywords": [
-        "امنیت"
+        "ژوزه",
+        "موریرا"
       ],
-      "traffic": 200,
-      "publishedAt": "Mon, 7 Dec 2026 04:30:00 -0800",
-      "ageHours": 1.1
+      "traffic": 500,
+      "publishedAt": "Mon, 7 Dec 2026 04:00:00 -0800",
+      "ageHours": 1.9
+    },
+    {
+      "title": "علیرضا کاظمی",
+      "keywords": [
+        "علیرضا",
+        "کاظمی"
+      ],
+      "traffic": 500,
+      "publishedAt": "Mon, 7 Dec 2026 03:40:00 -0800",
+      "ageHours": 2.3
     },
     {
       "title": "جان کری",
@@ -88,7 +89,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Mon, 7 Dec 2026 05:10:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.8
     },
     {
       "title": "غلامحسین پیروانی",
@@ -98,7 +99,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Mon, 7 Dec 2026 05:00:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     }
   ],
   "queries": {
@@ -153,29 +154,6 @@
       "completedAt": "2026-12-05T14:56:39.922Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-05T14:56:39.922Z"
-    },
-    "قطر": {
-      "query": "قطر",
-      "normalized": "قطر",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 384,
-      "createdAt": "2026-12-02T03:14:14.912Z",
-      "lastAttemptAt": "2026-12-04T13:55:51.893Z",
-      "lastError": null,
-      "trendTitle": "قطر",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Fri, 4 Dec 2026 05:10:00 -0800",
-      "trendKeywords": [
-        "قطر"
-      ],
-      "lastTrendSeenAt": "2026-12-04T13:55:02.070Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-04T13:55:51.893Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-04T13:55:51.893Z"
     },
     "هوای مشهد": {
       "query": "هوای مشهد",
@@ -1054,48 +1032,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-06T06:15:45.992Z"
     },
-    "یک هواپیمای پر از دلار وارد ایران شد ویدیو": {
-      "query": "یک هواپیمای پر از دلار وارد ایران شد؟ +ویدیو",
-      "normalized": "یک هواپیمای پر از دلار وارد ایران شد ویدیو",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T13:55:02.070Z",
-      "lastAttemptAt": "2026-12-04T13:55:51.896Z",
-      "lastError": null,
-      "trendTitle": "قطر",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Fri, 4 Dec 2026 05:10:00 -0800",
-      "trendKeywords": [
-        "قطر"
-      ],
-      "lastTrendSeenAt": "2026-12-04T13:55:02.070Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T13:55:51.896Z"
-    },
-    "قطر اخیرا صدها میلیون دلار به ایران منتقل کرده و احتمالا در آینده نزدیک نیز انتقال مبالغ بیشتری انجام": {
-      "query": "قطر اخیراً صدها میلیون دلار به ایران منتقل کرده و احتمالاً در آینده نزدیک نیز انتقال مبالغ بیشتری انجام...",
-      "normalized": "قطر اخیرا صدها میلیون دلار به ایران منتقل کرده و احتمالا در آینده نزدیک نیز انتقال مبالغ بیشتری انجام",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T13:55:02.070Z",
-      "lastAttemptAt": "2026-12-04T13:55:51.896Z",
-      "lastError": null,
-      "trendTitle": "قطر",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Fri, 4 Dec 2026 05:10:00 -0800",
-      "trendKeywords": [
-        "قطر"
-      ],
-      "lastTrendSeenAt": "2026-12-04T13:55:02.070Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T13:55:51.896Z"
-    },
     "بازی gta vi برای pc": {
       "query": "بازی gta vi برای pc",
       "normalized": "بازی gta vi برای pc",
@@ -1188,72 +1124,6 @@
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T13:55:51.898Z"
-    },
-    "فوتبال زنده": {
-      "query": "فوتبال زنده",
-      "normalized": "فوتبال زنده",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 279,
-      "createdAt": "2026-12-04T13:55:02.070Z",
-      "lastAttemptAt": "2026-12-04T13:55:51.908Z",
-      "lastError": null,
-      "trendTitle": "فوتبال زنده",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Fri, 4 Dec 2026 05:10:00 -0800",
-      "trendKeywords": [
-        "فوتبال",
-        "زنده"
-      ],
-      "lastTrendSeenAt": "2026-12-04T13:55:02.070Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-04T13:55:51.908Z"
-    },
-    "نکونام عضو باشگاه فولاد بوده و هستم می توانستیم راحت ببریم": {
-      "query": "نکونام: عضو باشگاه فولاد بوده و هستم/ می‌توانستیم راحت ببریم",
-      "normalized": "نکونام عضو باشگاه فولاد بوده و هستم می توانستیم راحت ببریم",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T13:55:02.070Z",
-      "lastAttemptAt": "2026-12-05T04:56:06.724Z",
-      "lastError": null,
-      "trendTitle": "فوتبال زنده",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Fri, 4 Dec 2026 05:10:00 -0800",
-      "trendKeywords": [
-        "فوتبال",
-        "زنده"
-      ],
-      "lastTrendSeenAt": "2026-12-04T13:55:02.070Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T04:56:06.724Z"
-    },
-    "چالش های نکونام و مطهری برای پیکار سرنوشت ساز بقای جواد در گروی موفقیت مقابل تیم محبوب": {
-      "query": "چالش‌های نکونام و مطهری برای پیکار سرنوشت‌ساز؛ بقای جواد در گروی موفقیت مقابل تیم محبوب",
-      "normalized": "چالش های نکونام و مطهری برای پیکار سرنوشت ساز بقای جواد در گروی موفقیت مقابل تیم محبوب",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T13:55:02.070Z",
-      "lastAttemptAt": "2026-12-05T04:56:06.724Z",
-      "lastError": null,
-      "trendTitle": "فوتبال زنده",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Fri, 4 Dec 2026 05:10:00 -0800",
-      "trendKeywords": [
-        "فوتبال",
-        "زنده"
-      ],
-      "lastTrendSeenAt": "2026-12-04T13:55:02.070Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T04:56:06.724Z"
     },
     "کسری طاهری": {
       "query": "کسری طاهری",
@@ -1538,72 +1408,6 @@
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-04T14:35:39.498Z"
-    },
-    "فوتبال برتر": {
-      "query": "فوتبال برتر",
-      "normalized": "فوتبال برتر",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 271,
-      "createdAt": "2026-12-04T13:55:02.070Z",
-      "lastAttemptAt": "2026-12-05T04:56:06.727Z",
-      "lastError": null,
-      "trendTitle": "فوتبال برتر",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 4 Dec 2026 05:00:00 -0800",
-      "trendKeywords": [
-        "فوتبال",
-        "برتر"
-      ],
-      "lastTrendSeenAt": "2026-12-04T13:55:02.070Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T04:56:06.727Z"
-    },
-    "حمله خداداد عزیزی به میثاقی اتهام سنگین مدیر تراکتور به مجری فوتبال برتر": {
-      "query": "حمله خداداد عزیزی به میثاقی/ اتهام سنگین مدیر تراکتور به مجری فوتبال برتر",
-      "normalized": "حمله خداداد عزیزی به میثاقی اتهام سنگین مدیر تراکتور به مجری فوتبال برتر",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T13:55:02.070Z",
-      "lastAttemptAt": "2026-12-05T04:56:06.727Z",
-      "lastError": null,
-      "trendTitle": "فوتبال برتر",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 4 Dec 2026 05:00:00 -0800",
-      "trendKeywords": [
-        "فوتبال",
-        "برتر"
-      ],
-      "lastTrendSeenAt": "2026-12-04T13:55:02.070Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T04:56:06.727Z"
-    },
-    "رکورد ویژه خداداد عزیزی درباره عبارت آقای زنوزی": {
-      "query": "رکورد ویژه خداداد عزیزی درباره عبارت «آقای زنوزی»",
-      "normalized": "رکورد ویژه خداداد عزیزی درباره عبارت آقای زنوزی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-04T13:55:02.070Z",
-      "lastAttemptAt": "2026-12-05T04:56:06.727Z",
-      "lastError": null,
-      "trendTitle": "فوتبال برتر",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 4 Dec 2026 05:00:00 -0800",
-      "trendKeywords": [
-        "فوتبال",
-        "برتر"
-      ],
-      "lastTrendSeenAt": "2026-12-04T13:55:02.070Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T04:56:06.727Z"
     },
     "بارش": {
       "query": "بارش",
@@ -7647,10 +7451,10 @@
       "normalized": "دختر رئیس جمهور ازبکستان رهبر حزب حاکم شد به نقل از رسانه های ازبکستان دومین کنگره حزب لیبرال دموکرات ازبکستان روز جمعه ۱۳ قوس در شهر تاشکند برگزار شد و اعضای کنگره با رأی گیری سعیده میرضیایف را به عنوان رئیس حزب برگزیدند عبدالله عارف اف نخ",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 322,
+      "pagesFetched": 324,
       "videosSeen": 0,
       "createdAt": "2026-12-05T07:15:15.407Z",
-      "lastAttemptAt": "2026-12-07T13:36:29.502Z",
+      "lastAttemptAt": "2026-12-07T13:55:50.846Z",
       "lastError": "http_error",
       "trendTitle": "سعیده میرضیایف",
       "trendTraffic": 100,
@@ -7716,10 +7520,10 @@
       "normalized": "دختر رئیس جمهور ازبکستان رهبر حزب حاکم شد به نقل از رسانه های ازبکستان دومین کنگره حزب لیبرال دموکرات ازبکستان روز جمعه ۱۳ قوس در شهر تاشکند برگزار شد و اعضای کنگره با رأی گیری سعیده میرضیایف را به عنوان رئیس حزب برگزیدند عبدالله عارف اف نخست وزیر ازبکستان و عضو شورای سیاسی این حزب نامزدی میرضیایف را برای این سمت پیشنهاد کرده بود نمایندگان کنگره نیز به اتفاق آرا با این پیشنهاد موافقت کردند در این کنگره نام حزب لیبرال دموکرات ازبکستان نیز به حزب ازبکستان نوین تغییر یافت و برنامه سیاسی اساس نامه و نمادهای جدید آن به تصویب رسید این حزب در برنامه تازه خود پنج محور اساسی از جمله توسعه سرمایه انسانی رشد اقتصادی و حمایت از کارآفرینی حاکمیت قانون توسعه سبز و نوآوری و تقویت صلح و امنیت را در اولویت قرار داده است سعیده میرضیایف از جون ۲۰۲۵ ریاست اداره ریاست جمهوری ازبکستان را برعهده دارد او پیش از این نیز در بخش های مختلف اداره ریاست جمهوری فعالیت کرده است حزب لیبرال دموکرات ازبکستان در سال ۲۰۰۳ تأسیس شد و در انتخابات ریاست جمهوری سال های ۲۰۱۶ ۲۰۲۱ و ۲۰۲۳ از نامزد",
       "nextPage": 6,
       "complete": false,
-      "pagesFetched": 316,
+      "pagesFetched": 318,
       "videosSeen": 0,
       "createdAt": "2026-12-05T07:35:22.652Z",
-      "lastAttemptAt": "2026-12-07T13:36:29.502Z",
+      "lastAttemptAt": "2026-12-07T13:55:50.846Z",
       "lastError": "http_error",
       "trendTitle": "سعیده میرضیایف",
       "trendTraffic": 100,
@@ -13059,7 +12863,7 @@
         "محمدجواد",
         "ظریف"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-07T13:16:06.702Z",
@@ -18204,7 +18008,7 @@
         "امنیت"
       ],
       "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-07T12:56:28.057Z",
       "refreshOnly": false,
@@ -20254,10 +20058,10 @@
       "normalized": "ژوزه موریرا",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 9,
-      "videosSeen": 82,
+      "pagesFetched": 13,
+      "videosSeen": 123,
       "createdAt": "2026-12-06T14:35:16.847Z",
-      "lastAttemptAt": "2026-12-07T12:36:06.391Z",
+      "lastAttemptAt": "2026-12-07T13:55:50.843Z",
       "lastError": null,
       "trendTitle": "ژوزه موریرا",
       "trendTraffic": 500,
@@ -20266,12 +20070,12 @@
         "ژوزه",
         "موریرا"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-07T12:36:06.391Z",
+      "completedAt": "2026-12-07T13:55:50.843Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-07T12:36:06.391Z"
+      "lastRefreshAt": "2026-12-07T13:55:50.843Z"
     },
     "مربی جدید پرسپولیس از چهارشنبه در تمرین": {
       "query": "مربی جدید پرسپولیس از چهارشنبه در تمرین",
@@ -28268,14 +28072,14 @@
       "lastAttemptAt": "2026-12-07T12:56:28.057Z",
       "lastError": null,
       "trendTitle": "علیرضا کاظمی",
-      "trendTraffic": 1000,
+      "trendTraffic": 500,
       "trendPublishedAt": "Mon, 7 Dec 2026 03:40:00 -0800",
       "trendKeywords": [
         "علیرضا",
         "کاظمی"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:15:25.401Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-07T12:56:28.057Z",
       "refreshOnly": false,
@@ -28558,7 +28362,7 @@
       "lastAttemptAt": "2026-12-07T13:36:29.463Z",
       "lastError": null,
       "trendTitle": "زمان واریز سود سهام عدالت",
-      "trendTraffic": 5000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Mon, 7 Dec 2026 04:40:00 -0800",
       "trendKeywords": [
         "زمان",
@@ -28567,7 +28371,7 @@
         "سهام",
         "عدالت"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-07T13:36:29.463Z",
@@ -28697,7 +28501,7 @@
       "lastAttemptAt": "2026-12-07T13:36:29.466Z",
       "lastError": null,
       "trendTitle": "زمان واریز سود سهام عدالت",
-      "trendTraffic": 5000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Mon, 7 Dec 2026 04:40:00 -0800",
       "trendKeywords": [
         "زمان",
@@ -28706,7 +28510,7 @@
         "سهام",
         "عدالت"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-07T13:36:29.466Z",
@@ -28819,7 +28623,7 @@
         "امنیت"
       ],
       "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-07T12:56:28.057Z",
       "refreshOnly": false,
@@ -28842,7 +28646,7 @@
         "امنیت"
       ],
       "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-07T12:56:28.057Z",
       "refreshOnly": false,
@@ -29509,12 +29313,12 @@
     "farsnews زمان تمرین پرسپولیس با مربی جدید": {
       "query": "Farsnews | زمان تمرین پرسپولیس با مربی جدید",
       "normalized": "farsnews زمان تمرین پرسپولیس با مربی جدید",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-07T12:35:40.807Z",
-      "lastAttemptAt": "2026-12-07T12:36:06.403Z",
+      "lastAttemptAt": "2026-12-07T13:55:50.843Z",
       "lastError": null,
       "trendTitle": "ژوزه موریرا",
       "trendTraffic": 500,
@@ -29523,20 +29327,22 @@
         "ژوزه",
         "موریرا"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-07T12:36:06.403Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-07T13:55:50.843Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-07T13:55:50.843Z"
     },
     "بابایی برای صرفه جویی ارزی با حضور کوکو در پرسپولیس موافقت کردیم": {
       "query": "بابایی: برای صرفه‌جویی ارزی با حضور کوکو در پرسپولیس موافقت کردیم",
       "normalized": "بابایی برای صرفه جویی ارزی با حضور کوکو در پرسپولیس موافقت کردیم",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-07T12:35:40.807Z",
-      "lastAttemptAt": "2026-12-07T12:36:06.403Z",
+      "lastAttemptAt": "2026-12-07T13:55:50.843Z",
       "lastError": null,
       "trendTitle": "ژوزه موریرا",
       "trendTraffic": 500,
@@ -29545,10 +29351,12 @@
         "ژوزه",
         "موریرا"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-07T12:36:06.403Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-07T13:55:50.843Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-07T13:55:50.843Z"
     },
     "علیرضا کاظمی": {
       "query": "علیرضا کاظمی",
@@ -29561,14 +29369,14 @@
       "lastAttemptAt": "2026-12-07T12:56:28.080Z",
       "lastError": null,
       "trendTitle": "علیرضا کاظمی",
-      "trendTraffic": 1000,
+      "trendTraffic": 500,
       "trendPublishedAt": "Mon, 7 Dec 2026 03:40:00 -0800",
       "trendKeywords": [
         "علیرضا",
         "کاظمی"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:15:25.401Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T12:56:28.080Z"
     },
@@ -29605,7 +29413,7 @@
       "lastAttemptAt": "2026-12-07T12:56:28.081Z",
       "lastError": null,
       "trendTitle": "ترکیب استقلال مقابل نفتچی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Mon, 7 Dec 2026 04:30:00 -0800",
       "trendKeywords": [
         "ترکیب",
@@ -29613,7 +29421,7 @@
         "مقابل",
         "نفتچی"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T12:56:28.081Z"
@@ -29653,7 +29461,7 @@
       "lastAttemptAt": "2026-12-07T12:56:28.081Z",
       "lastError": null,
       "trendTitle": "ترکیب استقلال مقابل نفتچی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Mon, 7 Dec 2026 04:30:00 -0800",
       "trendKeywords": [
         "ترکیب",
@@ -29661,7 +29469,7 @@
         "مقابل",
         "نفتچی"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T12:56:28.081Z"
@@ -29683,7 +29491,7 @@
         "محمدجواد",
         "ظریف"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:16:06.709Z"
@@ -29735,15 +29543,15 @@
     "زمان واریز سود سهام عدالت": {
       "query": "زمان واریز سود سهام عدالت",
       "normalized": "زمان واریز سود سهام عدالت",
-      "nextPage": 10,
-      "complete": false,
-      "pagesFetched": 9,
-      "videosSeen": 139,
+      "nextPage": 11,
+      "complete": true,
+      "pagesFetched": 15,
+      "videosSeen": 226,
       "createdAt": "2026-12-07T13:35:35.750Z",
-      "lastAttemptAt": "2026-12-07T13:36:29.474Z",
+      "lastAttemptAt": "2026-12-07T13:55:50.846Z",
       "lastError": null,
       "trendTitle": "زمان واریز سود سهام عدالت",
-      "trendTraffic": 5000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Mon, 7 Dec 2026 04:40:00 -0800",
       "trendKeywords": [
         "زمان",
@@ -29752,9 +29560,10 @@
         "سهام",
         "عدالت"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
-      "termination": "pagination_no_new_results"
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T13:55:50.846Z"
     },
     "پاختاکور مقابل تراکتور": {
       "query": "پاختاکور مقابل تراکتور",
@@ -29767,14 +29576,14 @@
       "lastAttemptAt": "2026-12-07T13:36:29.480Z",
       "lastError": null,
       "trendTitle": "پاختاکور مقابل تراکتور",
-      "trendTraffic": 2000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Mon, 7 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "پاختاکور",
         "مقابل",
         "تراکتور"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:36:29.480Z"
@@ -29790,14 +29599,14 @@
       "lastAttemptAt": "2026-12-07T13:36:29.480Z",
       "lastError": null,
       "trendTitle": "پاختاکور مقابل تراکتور",
-      "trendTraffic": 2000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Mon, 7 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "پاختاکور",
         "مقابل",
         "تراکتور"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:36:29.480Z"
@@ -29813,14 +29622,14 @@
       "lastAttemptAt": "2026-12-07T13:36:29.480Z",
       "lastError": null,
       "trendTitle": "پاختاکور مقابل تراکتور",
-      "trendTraffic": 2000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Mon, 7 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "پاختاکور",
         "مقابل",
         "تراکتور"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:36:29.480Z"
@@ -29842,7 +29651,7 @@
         "محمدجواد",
         "ظریف"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:36:29.480Z"
@@ -29858,14 +29667,14 @@
       "lastAttemptAt": "2026-12-07T13:36:29.480Z",
       "lastError": null,
       "trendTitle": "pakhtakor vs tractor",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Mon, 7 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "pakhtakor",
         "vs",
         "tractor"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:36:29.480Z"
@@ -29881,14 +29690,14 @@
       "lastAttemptAt": "2026-12-07T13:36:29.480Z",
       "lastError": null,
       "trendTitle": "pakhtakor vs tractor",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Mon, 7 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "pakhtakor",
         "vs",
         "tractor"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:36:29.480Z"
@@ -29904,14 +29713,14 @@
       "lastAttemptAt": "2026-12-07T13:36:29.480Z",
       "lastError": null,
       "trendTitle": "pakhtakor vs tractor",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Mon, 7 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "pakhtakor",
         "vs",
         "tractor"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:36:29.480Z"
@@ -29927,7 +29736,7 @@
       "lastAttemptAt": "2026-12-07T13:36:29.480Z",
       "lastError": null,
       "trendTitle": "ترکیب استقلال مقابل نفتچی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Mon, 7 Dec 2026 04:30:00 -0800",
       "trendKeywords": [
         "ترکیب",
@@ -29935,7 +29744,7 @@
         "مقابل",
         "نفتچی"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:36:29.480Z"
@@ -29957,7 +29766,7 @@
         "جان",
         "کری"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:36:29.492Z"
@@ -29979,7 +29788,7 @@
         "جان",
         "کری"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:36:29.492Z"
@@ -30001,7 +29810,7 @@
         "جان",
         "کری"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:36:29.492Z"
@@ -30023,7 +29832,7 @@
         "غلامحسین",
         "پیروانی"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:36:29.502Z"
@@ -30046,7 +29855,7 @@
         "پیروانی"
       ],
       "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:36:29.502Z"
     },
@@ -30067,10 +29876,54 @@
         "غلامحسین",
         "پیروانی"
       ],
-      "lastTrendSeenAt": "2026-12-07T13:35:35.750Z",
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-07T13:36:29.502Z"
+    },
+    "کاظمی آموزش وپرورش در هیچ دولتی تا این اندازه در اولویت نبوده است": {
+      "query": "کاظمی: آموزش‌وپرورش در هیچ دولتی تا این اندازه در اولویت نبوده است",
+      "normalized": "کاظمی آموزش وپرورش در هیچ دولتی تا این اندازه در اولویت نبوده است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-07T13:55:23.313Z",
+      "lastAttemptAt": "2026-12-07T13:55:50.846Z",
+      "lastError": null,
+      "trendTitle": "علیرضا کاظمی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Mon, 7 Dec 2026 03:40:00 -0800",
+      "trendKeywords": [
+        "علیرضا",
+        "کاظمی"
+      ],
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T13:55:50.846Z"
+    },
+    "گزارش تصویری عیادت رییس فدراسیون از ۲ پیشکسوت فوتبال": {
+      "query": "گزارش تصویری/ عیادت رییس فدراسیون از ۲ پیشکسوت فوتبال",
+      "normalized": "گزارش تصویری عیادت رییس فدراسیون از ۲ پیشکسوت فوتبال",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-07T13:55:23.313Z",
+      "lastAttemptAt": "2026-12-07T13:55:50.846Z",
+      "lastError": null,
+      "trendTitle": "غلامحسین پیروانی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 7 Dec 2026 05:00:00 -0800",
+      "trendKeywords": [
+        "غلامحسین",
+        "پیروانی"
+      ],
+      "lastTrendSeenAt": "2026-12-07T13:55:23.313Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-07T13:55:50.846Z"
     }
   },
   "items": {
@@ -35033,7 +34886,7 @@
       "visit_count": 18,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-07T12:36:01.337Z",
+      "lastMetricsFetchedAt": "2026-12-07T13:55:43.650Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -35049,6 +34902,10 @@
         },
         {
           "at": "2026-12-07T12:36:01.337Z",
+          "value": 18
+        },
+        {
+          "at": "2026-12-07T13:55:43.650Z",
           "value": 18
         }
       ],
@@ -35076,7 +34933,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-07T12:36:06.387Z",
+      "lastTrendMatchedAt": "2026-12-07T13:55:50.842Z",
       "shareMetricHistory": [],
       "favoriteMetricHistory": []
     },
@@ -76499,7 +76356,7 @@
       "visit_count": 18,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-07T13:35:56.594Z",
+      "lastMetricsFetchedAt": "2026-12-07T13:55:43.295Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -76515,6 +76372,10 @@
         },
         {
           "at": "2026-12-07T13:35:56.594Z",
+          "value": 18
+        },
+        {
+          "at": "2026-12-07T13:55:43.295Z",
           "value": 18
         }
       ],
@@ -76563,7 +76424,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-07T13:36:29.466Z"
+      "lastTrendMatchedAt": "2026-12-07T13:55:50.843Z"
     },
     "yPuMJfT": {
       "video_code": "yPuMJfT",
@@ -93606,6 +93467,6 @@
       "lastTrendMatchedAt": "2026-12-07T13:36:29.494Z"
     }
   },
-  "totalPagesFetched": 33136,
-  "totalVideosSeen": 480337
+  "totalPagesFetched": 33156,
+  "totalVideosSeen": 480465
 }
