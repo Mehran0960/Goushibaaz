@@ -150,8 +150,8 @@ assert.equal(oldMeasuredCandidate.publicationReady, false,
 assert.ok(oldMeasuredCandidate.publicationBlockers.includes('publication_age_not_verified_within_seven_days'));
 assert.equal(reserve.candidates.some(item => item.title === 'ویدئوی قدیمی فیلو با آمار بالا'), false,
   'relative publication ages such as three years ago must be parsed and excluded');
-assert.equal(reserve.candidates.some(item => item.candidateTier === 'trend_plus_popularity'), true,
-  'high current views plus a strong trend signal must be retained when trusted velocity samples are unavailable');
+assert.equal(reserve.candidates.some(item => item.candidateTier === 'cumulative_view_fallback'), true,
+  'high current views remain in the reserve as an absolute-engagement fallback when trusted velocity samples are unavailable');
 assert.equal(reserve.summary.publicationReady, 0,
   'social discovery or a trend score alone must never authorize publication');
 assert.equal(reserve.summary.rightsPending, reserve.candidates.length);
