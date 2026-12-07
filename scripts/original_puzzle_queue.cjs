@@ -15,8 +15,8 @@ const PERMANENTLY_EXCLUDED_PUZZLE_IDS = new Set(
 );
 
 const PERMANENTLY_EXCLUDED_PUZZLE_PATTERNS = [
-  /(?:عدد|رقم)[\\s\\S]{0,80}(?:وارونه|برعکس|معکوس|چرخش|بچرخان|سر\\s*و\\s*ته)|(?:وارونه|برعکس|معکوس|چرخش|بچرخان|سر\\s*و\\s*ته)[\\s\\S]{0,80}(?:عدد|رقم)/u,
-  /(?:number|digit)[\\s\\S]{0,80}(?:reverse|invert|rotate)|(?:reverse|invert|rotate)[\\s\\S]{0,80}(?:number|digit)/iu
+  /(?:عدد|رقم)[\s\S]{0,80}(?:وارونه|برعکس|معکوس|چرخش|بچرخان|سر\s*و\s*ته)|(?:وارونه|برعکس|معکوس|چرخش|بچرخان|سر\s*و\s*ته)[\s\S]{0,80}(?:عدد|رقم)/u,
+  /(?:number|digit)[\s\S]{0,80}(?:reverse|invert|rotate)|(?:reverse|invert|rotate)[\s\S]{0,80}(?:number|digit)/iu
 ];
 
 function isPermanentlyExcludedPuzzle(puzzle) {
@@ -27,8 +27,8 @@ function isPermanentlyExcludedPuzzle(puzzle) {
     .map(value => String(value || ''))
     .join(' ')
     .normalize('NFKC')
-    .replace(/[\\u200c\\u200e\\u200f]/gu, ' ')
-    .replace(/\\s+/gu, ' ')
+    .replace(/[\u200c\u200e\u200f]/gu, ' ')
+    .replace(/\s+/gu, ' ')
     .toLocaleLowerCase('fa');
   return PERMANENTLY_EXCLUDED_PUZZLE_PATTERNS.some(pattern => pattern.test(searchableText));
 }
