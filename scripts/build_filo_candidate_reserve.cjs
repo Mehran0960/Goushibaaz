@@ -551,7 +551,6 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   }
 
   const signalEligible = rankTier <= 11 || (!hasRankingAge && hasPositiveMeasuredVelocity);
-  if (!signalEligible) return null;  const signalEligible = rankTier <= 7 || (!hasRankingAge && hasPositiveMeasuredVelocity);
   if (!signalEligible) return null;
 
   const rawRightsStatus = rightsState(item);
