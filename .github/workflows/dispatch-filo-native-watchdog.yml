@@ -1,6 +1,10 @@
 name: Filo native publisher watchdog
 
 on:
+  workflow_run:
+    workflows:
+      - "Validate Filo native republisher"
+    types: [completed]
   schedule:
     # Backup trigger only: the native publisher's own five-minute schedule remains primary.
     - cron: "*/10 * * * *"
@@ -16,6 +20,7 @@ concurrency:
 
 jobs:
   dispatch:
+    if: ${{ github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main') }}
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:

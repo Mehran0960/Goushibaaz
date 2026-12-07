@@ -1,10 +1,6 @@
 name: Filo native authorized republisher
 
 on:
-  workflow_run:
-    workflows:
-      - "Validate Filo native republisher"
-    types: [completed]
   pull_request:
     paths:
       - "scripts/filo_native_republish.cjs"
@@ -107,7 +103,7 @@ jobs:
           node scripts/test_filo_external_ingest_due.cjs
 
   republish:
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main') }}
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' }}
     permissions:
       contents: write
     runs-on: ubuntu-latest
