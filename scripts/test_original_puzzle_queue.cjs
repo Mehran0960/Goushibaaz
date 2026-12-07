@@ -12,13 +12,13 @@ const {
 
 const validation = validateOriginalPuzzleBank();
 assert.equal(validation.ok, true, JSON.stringify(validation.errors));
-assert.equal(validation.total, 48, 'The ready original content bank should contain 48 distinct items');
-assert.equal(countAvailableOriginalPuzzles(), 47,
+assert.equal(validation.total, 84, 'The ready original content bank should contain 84 distinct items');
+assert.equal(countAvailableOriginalPuzzles(), 83,
   'the inventory excludes the permanently disabled puzzle');
 const usedPuzzles = bank.puzzles.filter(puzzle => !isPermanentlyExcludedPuzzle(puzzle)).slice(0, 7);
 assert.equal(countAvailableOriginalPuzzles({
   state: { posts: [{ puzzleId: 'upside_six_24' }, ...usedPuzzles.map(puzzle => ({ puzzleId: puzzle.id }))] }
-}), 40,
+}), 76,
   'the reserve count reflects unique unused original items after the publication ledger');
 
 const permanentlyBlockedPuzzle = bank.puzzles.find(puzzle => puzzle.id === 'upside_six_24');
