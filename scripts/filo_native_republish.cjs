@@ -1203,14 +1203,16 @@ function summarizeTopicDemand(entries) {
       const metric = entry.accelerationEvidence.metric;
       return metric === 'plays' ? num(entry.momentum.playsPerMinute)
         : metric === 'views' ? num(entry.momentum.viewsPerMinute)
-          : num(entry.momentum.sharesPerMinute);
+          : metric === 'shares' ? num(entry.momentum.sharesPerMinute)
+            : num(entry.momentum.likesPerMinute);
     });
     const accelerations = growing.map(entry => {
       const metric = entry.accelerationEvidence.metric;
       return metric === 'plays' ? num(entry.momentum.playsAccelerationPerMinute)
         : metric === 'views'
           ? num(entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute)
-          : num(entry.momentum.sharesAccelerationPerMinute);
+          : metric === 'shares' ? num(entry.momentum.sharesAccelerationPerMinute)
+            : num(entry.momentum.likesAccelerationPerMinute);
     });
     const averageVelocity = velocities.length
       ? velocities.reduce((sum, value) => sum + value, 0) / velocities.length : 0;
@@ -1221,15 +1223,17 @@ function summarizeTopicDemand(entries) {
       const metric = entry.accelerationEvidence.metric;
       const velocity = metric === 'plays' ? num(entry.momentum.playsPerMinute)
         : metric === 'views' ? num(entry.momentum.viewsPerMinute)
-          : num(entry.momentum.sharesPerMinute);
+          : metric === 'shares' ? num(entry.momentum.sharesPerMinute)
+            : num(entry.momentum.likesPerMinute);
       const acceleration = metric === 'plays' ? num(entry.momentum.playsAccelerationPerMinute)
         : metric === 'views'
           ? num(entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute)
-          : num(entry.momentum.sharesAccelerationPerMinute);
-      // Share rates are naturally much smaller than play/view rates; normalize
-      // them against their own score scale so the third-tier signal is not erased.
-      const velocityCeiling = metric === 'shares' ? 1 : 20;
-      const accelerationCeiling = metric === 'shares' ? 0.25 : 5;
+          : metric === 'shares' ? num(entry.momentum.sharesAccelerationPerMinute)
+            : num(entry.momentum.likesAccelerationPerMinute);
+      // Shares and likes have smaller natural counts than play/view counters;
+      // normalize each against its own scale so a valid lower-tier signal remains visible.
+      const velocityCeiling = metric === 'shares' ? 1 : metric === 'likes' ? 10 : 20;
+      const accelerationCeiling = metric === 'shares' ? 0.25 : metric === 'likes' ? 2 : 5;
       return 0.6 * logScaleScore(velocity, velocityCeiling) +
         0.4 * logScaleScore(Math.max(0, acceleration), accelerationCeiling);
     });
@@ -1279,7 +1283,8 @@ function isInsufficientAccelerationSampleReason(reason) {
     'insufficient_independent_samples',
     'insufficient_play_samples',
     'insufficient_view_samples',
-    'insufficient_share_samples'
+    'insufficient_share_samples',
+    'insufficient_like_samples'
   ].includes(String(reason || ''));
 }
 
