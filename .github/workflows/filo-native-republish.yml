@@ -43,7 +43,7 @@ on:
       - "README.md"
   # GitHub's minimum scheduled polling interval; publishing still has an independent 40-minute / 36-per-rolling-day guard.
   schedule:
-    - cron: "2-57/5 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
