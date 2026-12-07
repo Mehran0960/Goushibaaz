@@ -11,7 +11,7 @@ const now = Date.parse('2026-10-30T16:00:00.000Z');
 const snapshot = {
   telegram: {
     comedy: {
-      title: 'Unexpected football legend trick shot in Tehran #shorts',
+      title: 'ویدیوی فارسی؛ ترفند فوتبالی و حرکت غیرمنتظره در تهران',
       url: 'https://t.me/example/100',
       lane: 'comedy',
       velocity_kind: 'observed',
@@ -19,7 +19,7 @@ const snapshot = {
       last_seen_at: new Date(now).toISOString()
     },
     politics: {
-      title: 'Election rally unexpected footage',
+      title: 'تجمع انتخاباتی و واکنش غیرمنتظره مردم',
       url: 'https://t.me/example/101',
       lane: 'news_or_current_affairs',
       velocity_kind: 'observed',
@@ -43,7 +43,7 @@ const snapshot = {
       last_seen_at: new Date(now).toISOString()
     },
     comedy2: {
-      title: 'Funny cooking surprise reveal',
+      title: 'غافلگیری طنز در آشپزی؛ واکنش خنده‌دار',
       url: 'https://t.me/example/104',
       lane: 'food_cooking',
       velocity_kind: 'observed',
@@ -69,6 +69,13 @@ assert.equal(buildTrendSearches({telegram:{harmful:{
 }}},{nowMs:now,limit:4}).length,0,
   'graphic content remains excluded independently of its topic');
 
+assert.equal(buildTrendSearches({youtube_cc:{foreign:{
+  title:'QUANDO VOCÊ CRESCEU COM PAIS SUPERPROTETORES',
+  lane:'comedy', velocity_kind:'observed', velocity_per_hour:999999,
+  last_seen_at:new Date(now).toISOString()
+}}},{nowMs:now,limit:4}).length,0,
+  'foreign-language high velocity must not enter Persian trend discovery');
+
 const fourLeads = buildTrendSearches({
   aparat: {
     aparat1: {
@@ -83,7 +90,7 @@ const fourLeads = buildTrendSearches({
   },
   social: {
     social1: {
-      title: 'Unexpected satisfying restoration reveal',
+      title: 'بازسازی دیدنی؛ نتیجهٔ قبل و بعد',
       url: 'https://www.instagram.com/reel/ABC123/',
       lane: 'transformation_or_satisfying',
       velocity_kind: 'observed',
@@ -95,6 +102,8 @@ const fourLeads = buildTrendSearches({
   ...snapshot
 }, { nowMs: now, limit: 4 });
 assert.equal(fourLeads.length, 4);
+assert.ok(fourLeads.every(item => /[\\u0600-\\u06FF]/u.test(item.trendTitle) || /\\b(?:persian|farsi)\\b/i.test(item.trendTitle)),
+  'external trend leads must be Persian-language rather than foreign-language high-velocity clips');
 assert.ok(fourLeads.some(item => item.trendAcceleration > 0));
 assert.ok(fourLeads.some(item => item.trendUrl.includes('aparat.com')));
 
