@@ -681,7 +681,9 @@ assert.equal(likeCannotBypassViewRank.length,1);
 assert.equal(likeCannotBypassViewRank[0].viewCounterStalled,false);
 assert.ok(likeCannotBypassViewRank[0].momentum.viewsPerMinute > 0);
 assert.ok(likeCannotBypassViewRank[0].momentum.viewsPerMinute < 0.05);
-assert.equal(likeCannotBypassViewRank[0].accelerationEvidence.metric,null,
+assert.equal(likeCannotBypassViewRank[0].accelerationEvidence.metric,'views');
+assert.equal(likeCannotBypassViewRank[0].accelerationEvidence.passed,false);
+assert.equal(likeCannotBypassViewRank[0].growthGatePassed,false,
   'likes must not bypass a present, non-stalled view counter even when measured view velocity is below threshold');
 
 const stalledViewShareState = { candidateMomentum:{} };
