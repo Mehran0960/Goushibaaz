@@ -413,7 +413,12 @@
       "chatId": "c0EHrgB0fb431bf54ac2552d95d29b86",
       "uploadedAt": "2026-12-05T03:53:55.199Z",
       "messageId": "1993471150035781160",
-      "publishedAt": "2026-12-05T03:53:57.865Z"
+      "publishedAt": "2026-12-05T03:53:57.865Z",
+      "deleteAttempts": 1,
+      "lastDeleteAttemptAt": "2026-12-07T09:13:44.458Z",
+      "retentionStatus": "deleted",
+      "deletedAt": "2026-12-07T09:13:44.458Z",
+      "retentionFailure": null
     },
     {
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Kin_Wikipedia_25_Anthem_90%22_9x16.webm",
@@ -427,7 +432,12 @@
       "chatId": "c0EHrgB0fb431bf54ac2552d95d29b86",
       "uploadedAt": "2026-12-05T09:13:17.950Z",
       "messageId": "1993727266642781160",
-      "publishedAt": "2026-12-05T09:13:19.923Z"
+      "publishedAt": "2026-12-05T09:13:19.923Z",
+      "deleteAttempts": 1,
+      "lastDeleteAttemptAt": "2026-12-07T09:13:44.458Z",
+      "retentionStatus": "deleted",
+      "deletedAt": "2026-12-07T09:13:44.458Z",
+      "retentionFailure": null
     },
     {
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Kin_Wikipedia_25_Anthem_15%22_16x9.webm",
@@ -480,8 +490,8 @@
     "sha256": "e6c00cd299725038f47547331d9a5fbb4e5c96e82af5991dd4a0a0831d5759df"
   },
   "lastRetentionRun": {
-    "checkedAt": "2026-12-07T00:47:40.913Z",
-    "deleted": 1,
+    "checkedAt": "2026-12-07T09:13:44.458Z",
+    "deleted": 2,
     "outsideApiWindow": 0,
     "failed": 0
   }
