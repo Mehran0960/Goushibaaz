@@ -647,9 +647,30 @@ function summarizeFeedGateSignals(items, ledger) {
     flags: Object.fromEntries(fields.map(field => [field, { true: 0, false: 0, missing: 0 }])),
     duration: { meetsMinimum: 0, belowMinimum: 0, missing: 0 },
     status: { publishable: 0, other: 0, missing: 0 },
+    counters: {
+      plays: { available: 0, positive: 0 },
+      views: { available: 0, positive: 0 },
+      shares: { available: 0, positive: 0 },
+      likes: { available: 0, positive: 0 }
+    },
     hardPrefilter: { invalidCode: 0, duplicateOrAlreadyAttempted: 0, metadataPolicyRetryEligible: 0, sparseText: 0, policyRisk: 0, editorialQualityRejected: 0, passed: 0 }
   };
   for (const item of Array.isArray(items) ? items : []) {
+    const currentCounters = {
+      plays: candidateMetricSnapshot(item, ['play_count', 'plays', 'playCount']),
+      views: candidateMetricSnapshot(item, ['visit_count', 'view_count', 'views', 'visits']),
+      shares: candidateMetricSnapshot(item, [
+        'share_count', 'shareCount', 'shares_count', 'sharesCount', 'forward_count', 'forwardCount', 'forwards'
+      ]),
+      likes: candidateMetricSnapshot(item, [
+        'favorite_count', 'favoriteCount', 'favorites_count', 'favoritesCount',
+        'like_count', 'likeCount', 'likes_count', 'likesCount', 'favorites', 'likes'
+      ])
+    };
+    for (const [metric, snapshot] of Object.entries(currentCounters)) {
+      if (snapshot.available) summary.counters[metric].available++;
+      if (snapshot.available && snapshot.value > 0) summary.counters[metric].positive++;
+    }
     for (const field of fields) {
       const value = item && item[field];
       if (value === undefined || value === null || value === '') summary.flags[field].missing++;
