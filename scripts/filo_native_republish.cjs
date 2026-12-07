@@ -131,6 +131,8 @@ const MIN_MEASURED_VELOCITY_PER_MINUTE = 0.05; // Fresh measured play/view floor
 const MIN_STALE_MEASURED_VELOCITY_PER_MINUTE = 0.12; // Back-catalog items (>72h) need at least 7.2 measured plays/views per hour.
 // Share counters are a last-resort observed signal; require at least one share/hour.
 const MIN_SHARES_VELOCITY_PER_MINUTE = 1 / 60;
+// Likes are a fourth-tier signal: lower priority than play, view and share velocity.
+const MIN_LIKES_VELOCITY_PER_MINUTE = 0.1; // 6 likes per hour.
 const FEED_DATE_FIELDS = [
   'create_date', 'styled_create_date', 'created_at', 'createdAt', 'created',
   'created_time', 'create_time', 'created_date', 'createdDate', 'date_created', 'dateCreated',
@@ -980,6 +982,10 @@ function updateCandidateMomentum(state, items, now = Date.now()) {
     const shareMetric = candidateMetricSnapshot(item, [
       'share_count', 'shareCount', 'shares_count', 'sharesCount', 'forward_count', 'forwardCount', 'forwards'
     ]);
+    const likeMetric = candidateMetricSnapshot(item, [
+      'favorite_count', 'favoriteCount', 'favorites_count', 'favoritesCount',
+      'like_count', 'likeCount', 'likes_count', 'likesCount', 'favorites', 'likes'
+    ]);
     const entry = history[code] && typeof history[code] === 'object' ? history[code] : {};
     let samples = Array.isArray(entry.samples) ? entry.samples.filter(sample => {
       const at = Date.parse(sample && sample.at || '');
@@ -1024,7 +1030,9 @@ function updateCandidateMomentum(state, items, now = Date.now()) {
         plays: playMetric.value,
         playsAvailable: playMetric.available,
         shares: shareMetric.value,
-        sharesAvailable: shareMetric.available
+        sharesAvailable: shareMetric.available,
+        likes: likeMetric.value,
+        likesAvailable: likeMetric.available
       });
       samples = samples.slice(-CANDIDATE_METRIC_HISTORY_SAMPLES);
     }
@@ -1032,6 +1040,7 @@ function updateCandidateMomentum(state, items, now = Date.now()) {
     const views = trailingMetricRate(samples, 'views', 'viewsAvailable');
     const plays = trailingMetricRate(samples, 'plays', 'playsAvailable');
     const shares = trailingMetricRate(samples, 'shares', 'sharesAvailable');
+    const likes = trailingMetricRate(samples, 'likes', 'likesAvailable');
     const previousRate = entry.lastRate && typeof entry.lastRate === 'object'
       ? entry.lastRate : null;
     const viewsAccelerationAvailable = views.ratePerMinute !== null && previousRate &&
@@ -1043,12 +1052,17 @@ function updateCandidateMomentum(state, items, now = Date.now()) {
     const sharesAccelerationAvailable = shares.ratePerMinute !== null && previousRate &&
       previousRate.sharesPerMinute !== null && previousRate.sharesPerMinute !== undefined &&
       Number.isFinite(Number(previousRate.sharesPerMinute));
+    const likesAccelerationAvailable = likes.ratePerMinute !== null && previousRate &&
+      previousRate.likesPerMinute !== null && previousRate.likesPerMinute !== undefined &&
+      Number.isFinite(Number(previousRate.likesPerMinute));
     const viewsAcceleration = viewsAccelerationAvailable
       ? views.ratePerMinute - num(previousRate.viewsPerMinute) : 0;
     const playsAcceleration = playsAccelerationAvailable
       ? plays.ratePerMinute - num(previousRate.playsPerMinute) : 0;
     const sharesAcceleration = sharesAccelerationAvailable
       ? shares.ratePerMinute - num(previousRate.sharesPerMinute) : 0;
+    const likesAcceleration = likesAccelerationAvailable
+      ? likes.ratePerMinute - num(previousRate.likesPerMinute) : 0;
 
     const rate = {
       viewsPerMinute: views.ratePerMinute === null
@@ -1057,24 +1071,31 @@ function updateCandidateMomentum(state, items, now = Date.now()) {
         ? null : Math.round(plays.ratePerMinute * 100) / 100,
       sharesPerMinute: shares.ratePerMinute === null
         ? null : Math.round(shares.ratePerMinute * 100) / 100,
+      likesPerMinute: likes.ratePerMinute === null
+        ? null : Math.round(likes.ratePerMinute * 100) / 100,
       viewsAccelerationPerMinute: Math.round(viewsAcceleration * 100) / 100,
       playsAccelerationPerMinute: Math.round(playsAcceleration * 100) / 100,
       sharesAccelerationPerMinute: Math.round(sharesAcceleration * 100) / 100,
+      likesAccelerationPerMinute: Math.round(likesAcceleration * 100) / 100,
       viewsAccelerationAvailable: Boolean(viewsAccelerationAvailable),
       playsAccelerationAvailable: Boolean(playsAccelerationAvailable),
       sharesAccelerationAvailable: Boolean(sharesAccelerationAvailable),
+      likesAccelerationAvailable: Boolean(likesAccelerationAvailable),
       accelerationPerMinute: Math.round(viewsAcceleration * 100) / 100,
       playsAvailable: playMetric.available,
       playCounterPresent: playMetric.available,
       viewsAvailable: viewMetric.available,
       sharesAvailable: shareMetric.available,
+      likesAvailable: likeMetric.available,
       playsSampleCount: plays.sampleCount,
       viewsSampleCount: views.sampleCount,
       sharesSampleCount: shares.sampleCount,
+      likesSampleCount: likes.sampleCount,
       sampleCount: samples.length,
       viewsWindowMinutes: Math.round(views.windowMinutes * 100) / 100,
       playsWindowMinutes: Math.round(plays.windowMinutes * 100) / 100,
-      sharesWindowMinutes: Math.round(shares.windowMinutes * 100) / 100
+      sharesWindowMinutes: Math.round(shares.windowMinutes * 100) / 100,
+      likesWindowMinutes: Math.round(likes.windowMinutes * 100) / 100
     };
 
     const nextEntry = { ...entry, samples, lastSeenAt: nowIso, lastRate: { ...rate, at: nowIso } };
@@ -1245,6 +1266,10 @@ function candidateMomentumScore(entry) {
   if (evidence.metric === 'shares') {
     return 0.70 * logScaleScore(entry.momentum.sharesPerMinute, 1) +
       0.30 * logScaleScore(Math.max(0, entry.momentum.sharesAccelerationPerMinute), 0.25);
+  }
+  if (evidence.metric === 'likes') {
+    return 0.70 * logScaleScore(entry.momentum.likesPerMinute, 10) +
+      0.30 * logScaleScore(Math.max(0, entry.momentum.likesAccelerationPerMinute), 2);
   }
   return 0;
 }
