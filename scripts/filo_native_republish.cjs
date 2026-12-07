@@ -1357,6 +1357,7 @@ function candidateAccelerationEvidence(entry) {
 }
 const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = CATEGORY_TREND_BACKFILL_HOURS;
 const MAX_PERMISSION_HINT_FALLBACK_CANDIDATES = 12;
+const MAX_PERSISTED_RESERVE_DETAIL_CHECKS = 5;
 const MIN_TREND_FALLBACK_VIEW_COUNT = 500;
 const MIN_TREND_FALLBACK_SCORE = 35;
 
@@ -1417,6 +1418,130 @@ function buildCandidateDetailCheckQueue(ranked = [], accelerationQualified = [])
     queue.push(entry);
   }
   return { permissionHintFallback, candidatesForDetailCheck: queue };
+}
+
+function buildPersistedReserveFallbackCandidates(
+  reserve = [], now = Date.now(), limit = MAX_PERSISTED_RESERVE_DETAIL_CHECKS, ledger = {}
+) {
+  const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
+  const maxItems = Math.max(0, Math.min(MAX_PERSISTED_RESERVE_DETAIL_CHECKS,
+    Math.trunc(num(limit, MAX_PERSISTED_RESERVE_DETAIL_CHECKS))));
+  if (!maxItems || !Array.isArray(reserve)) return [];
+
+  const candidates = [];
+  for (const saved of reserve) {
+    if (!saved || saved.requiresLiveDetailAndPermissionRecheck !== true) continue;
+    const code = String(saved.sourceCode || '').trim();
+    if (!/^[A-Za-z0-9_-]{5,40}$/.test(code) || isSourceAlreadyAttempted(ledger, code)) continue;
+    const observedAt = Date.parse(saved.lastObservedAt || '');
+    if (!Number.isFinite(observedAt) || observedAt > nowMs ||
+        nowMs - observedAt > CANDIDATE_RESERVE_TTL_MS) continue;
+
+    const originalAgeHours = Number(saved.ageHours);
+    if (!Number.isFinite(originalAgeHours) || originalAgeHours < 0) continue;
+    const ageHours = originalAgeHours + (nowMs - observedAt) / 3600000;
+    if (ageHours > MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS) continue;
+
+    const status = String(saved.reserveStatus || '');
+    const viewCount = Number(saved.viewCount);
+    const trendScore = Math.max(
+      num(saved.externalTopicTrendScore, 0),
+      num(saved.topicDemandScore, 0)
+    );
+    const metric = String(saved.measuredMetric || '');
+    const velocity = Number(saved.velocityPerMinute);
+    const sampleCount = Math.trunc(num(saved.sampleCount, 0));
+
+    const measuredQualified = status === 'measured_velocity_qualified' &&
+      ['plays', 'views', 'shares'].includes(metric) &&
+      Number.isFinite(velocity) && sampleCount >= MIN_ACCELERATION_SAMPLES &&
+      velocity >= (metric === 'shares'
+        ? MIN_SHARES_VELOCITY_PER_MINUTE
+        : ageHours > 72 ? MIN_STALE_MEASURED_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE);
+    const trendPopularityFallback = status === 'trend_plus_popularity_fallback' &&
+      Number.isFinite(viewCount) && viewCount >= MIN_TREND_FALLBACK_VIEW_COUNT &&
+      trendScore >= MIN_TREND_FALLBACK_SCORE && !metric;
+    if (!measuredQualified && !trendPopularityFallback) continue;
+
+    const title = String(saved.sourceTitle || '').trim();
+    if (!title) continue;
+    const item = {
+      video_code: code,
+      title,
+      feed_tag: saved.feedTag || '',
+      feed_tag_label: saved.feedTagLabel || '',
+      // This metadata is never treated as proof of the creator's permission.
+      can_republish: false
+    };
+    const accelerationEvidence = measuredQualified ? {
+      passed: true,
+      reason: 'persisted_recent_measured_velocity_revalidated_live',
+      metric,
+      velocityPerMinute: velocity,
+      accelerationPerMinute: num(saved.accelerationPerMinute, 0),
+      sampleCount,
+      minimumSamples: MIN_ACCELERATION_SAMPLES,
+      minimumVelocityPerMinute: metric === 'shares'
+        ? MIN_SHARES_VELOCITY_PER_MINUTE
+        : ageHours > 72 ? MIN_STALE_MEASURED_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE,
+      accelerationAvailable: true
+    } : {
+      passed: false,
+      reason: 'persisted_recent_trend_popularity_fallback_revalidated_live',
+      metric: null,
+      velocityPerMinute: null,
+      accelerationPerMinute: null,
+      sampleCount,
+      minimumSamples: MIN_ACCELERATION_SAMPLES,
+      minimumVelocityPerMinute: MIN_MEASURED_VELOCITY_PER_MINUTE,
+      accelerationAvailable: false
+    };
+
+    candidates.push({
+      item,
+      ageHours,
+      playMetric: { available: saved.playCount !== null && saved.playCount !== undefined, value: num(saved.playCount, 0) },
+      viewMetric: { available: saved.viewCount !== null && saved.viewCount !== undefined, value: num(saved.viewCount, 0) },
+      shareMetric: { available: saved.shareCount !== null && saved.shareCount !== undefined, value: num(saved.shareCount, 0) },
+      momentum: {
+        playsPerMinute: metric === 'plays' ? velocity : null,
+        viewsPerMinute: metric === 'views' ? velocity : null,
+        sharesPerMinute: metric === 'shares' ? velocity : null,
+        playsAccelerationPerMinute: metric === 'plays' ? num(saved.accelerationPerMinute, 0) : 0,
+        viewsAccelerationPerMinute: metric === 'views' ? num(saved.accelerationPerMinute, 0) : 0,
+        sharesAccelerationPerMinute: metric === 'shares' ? num(saved.accelerationPerMinute, 0) : 0,
+        playsSampleCount: metric === 'plays' ? sampleCount : 0,
+        viewsSampleCount: metric === 'views' ? sampleCount : 0,
+        sharesSampleCount: metric === 'shares' ? sampleCount : 0,
+        sampleCount
+      },
+      accelerationEvidence,
+      recencyMomentumEvidence: {
+        passed: measuredQualified,
+        reason: measuredQualified ? 'persisted_recent_measured_velocity' : 'persisted_recent_trend_popularity_fallback',
+        ageHours,
+        metric: measuredQualified ? metric : null,
+        velocityPerMinute: measuredQualified ? velocity : null,
+        sampleCount
+      },
+      selectionMode: measuredQualified ? 'persisted_measured_velocity' : 'persisted_trend_popularity_fallback',
+      rankingMetric: measuredQualified ? metric : 'trend_popularity',
+      rankingScore: num(saved.rankingScore, 0),
+      externalTopicTrendScore: num(saved.externalTopicTrendScore, 0),
+      topicDemandScore: num(saved.topicDemandScore, 0),
+      audienceFit: saved.editorialAudienceFit || 'general',
+      feedHintScore: 0,
+      persistedReserve: true
+    });
+  }
+
+  return candidates
+    .sort((a, b) =>
+      Number(b.accelerationEvidence.passed) - Number(a.accelerationEvidence.passed) ||
+      b.rankingScore - a.rankingScore ||
+      b.externalTopicTrendScore - a.externalTopicTrendScore
+    )
+    .slice(0, maxItems);
 }
 
 function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
@@ -4494,11 +4619,37 @@ async function main() {
     const accelerationQualified = ranked.filter(entry =>
       entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed
     );
-    // Keep permission-hint fallbacks behind measured candidates. Candidate-specific
-    // denials must not end the cycle while other sources may still be authorized.
-    const { permissionHintFallback, candidatesForDetailCheck } =
+    // Current measured candidates go first, then current permission-hint candidates,
+    // then a bounded recent-reserve probe. Every reserve candidate still goes through
+    // authoritative live detail permission checks and the immediate pre-submit recheck.
+    const { permissionHintFallback, candidatesForDetailCheck: currentDetailQueue } =
       buildCandidateDetailCheckQueue(ranked, accelerationQualified);
     const nativeCandidateReserve = buildNativeCandidateReserve(state, ranked, cycleAt);
+    const persistedReserveCandidates = buildPersistedReserveFallbackCandidates(
+      nativeCandidateReserve, cycleAt, MAX_PERSISTED_RESERVE_DETAIL_CHECKS, state
+    );
+    const detailQueueSeen = new Set(currentDetailQueue.map(entry =>
+      String(entry && entry.item && entry.item.video_code || '')
+    ));
+    const persistedDetailQueue = persistedReserveCandidates.filter(entry => {
+      const code = String(entry && entry.item && entry.item.video_code || '');
+      if (!code || detailQueueSeen.has(code)) return false;
+      detailQueueSeen.add(code);
+      return true;
+    });
+    const candidatesForDetailCheck = [
+      ...currentDetailQueue,
+      ...persistedDetailQueue
+    ].slice(0, MAX_DETAIL_CHECKS);
+    report.discovery.persistedReserveFallbackCandidates = persistedDetailQueue.length;
+    report.discovery.topPersistedReserveFallback = persistedDetailQueue.slice(0, 5).map(entry => ({
+      code: entry.item.video_code,
+      title: entry.item.title,
+      mode: entry.selectionMode,
+      ageHours: Math.round(entry.ageHours * 100) / 100,
+      velocityMetric: entry.accelerationEvidence.metric,
+      velocityPerMinute: entry.accelerationEvidence.velocityPerMinute
+    }));
     const nativeReserveStatusCounts = nativeCandidateReserve.reduce((counts, item) => {
       counts[item.reserveStatus] = (counts[item.reserveStatus] || 0) + 1;
       return counts;
@@ -4581,12 +4732,15 @@ async function main() {
     };
     report.discovery.accelerationQualifiedCandidates = accelerationQualified.length;
     report.discovery.permissionHintFallbackCandidates = permissionHintFallback.length;
-    report.discovery.selectionFallbackUsed = !accelerationQualified.length && permissionHintFallback.length > 0;
+    report.discovery.selectionFallbackUsed = !accelerationQualified.length &&
+      (permissionHintFallback.length > 0 || persistedDetailQueue.length > 0);
     report.discovery.selectionMode = accelerationQualified.length
       ? 'measured_velocity'
       : permissionHintFallback.length
         ? 'explicit_republish_permission_hint_after_metric_stall'
-        : 'no_publish_candidate';
+        : persistedDetailQueue.length
+          ? 'persisted_recent_candidate_reserve_revalidation'
+          : 'no_publish_candidate';
     report.discovery.topPermissionHintFallback = permissionHintFallback.slice(0, 10).map(entry => ({
       code: String(entry.item.video_code),
       title: String(entry.item.title || '').slice(0, 160),
@@ -4661,7 +4815,7 @@ async function main() {
     report.discovery.legacy403QuotaProbeTriggered = Boolean(legacy403ProbeCode);
     fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n', 'utf8');
 
-    if (!ranked.length) {
+    if (!ranked.length && !persistedDetailQueue.length) {
       report.status = feedCandidates.length ? 'no_recent_feed_candidates' : 'no_feed_candidates_after_safety_filters';
       report.result = {
         status: report.status,
@@ -4691,7 +4845,7 @@ async function main() {
       report.status = 'no_candidate_passed_measured_velocity_gate';
       report.result = {
         status: report.status,
-        reason: `No candidate passed measured velocity, and no source had a reliable age within ${MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS} hours plus a current numeric play/view counter for the bounded detail-only probe. Feed permission flags are prioritization hints only; authoritative detail and pre-submit permission checks remain mandatory.`,
+        reason: `No current-feed candidate passed measured velocity or the trend/popularity fallback, and no recent reserve candidate was eligible for a bounded live-detail recheck. Feed permission flags are prioritization hints only; authoritative detail and pre-submit permission checks remain mandatory.`,
         retryOnNextScheduledRun: true,
         discoveryContinues: true
       };
@@ -5112,6 +5266,7 @@ module.exports = {
   candidateRecencyMomentumEvidence,
   isPermissionHintFallbackCandidate,
   buildCandidateDetailCheckQueue,
+  buildPersistedReserveFallbackCandidates,
   isInsufficientAccelerationSampleReason,
   classifyAudienceFit,
   extractCategoryIds,
