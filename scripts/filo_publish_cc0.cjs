@@ -57,6 +57,7 @@ const ACTIVE_SOURCE_STATUSES = new Set([
   'published', 'submitted_pending_approval', 'submit_started',
   'submitted_unconfirmed', 'submit_result_unconfirmed', 'upload_staged_unpublished', 'rejected_by_filo'
 ]);
+const COMMONS_SEARCH_SORT = 'create_timestamp_desc';
 const COMMONS_SEARCHES = [
   // Persian-first entertainment discovery mirrors the useful content lanes surfaced by TrendsUpLoader.
   { key: 'iranian-hidden-camera', query: 'filetype:video ایران دوربین مخفی', localPriority: true },
@@ -428,6 +429,7 @@ async function discoverCommercialCandidates(state) {
     api.searchParams.set('gsrnamespace', '6');
     api.searchParams.set('gsrlimit', '50');
     api.searchParams.set('gsrsearch', search.query);
+    api.searchParams.set('gsrsort', COMMONS_SEARCH_SORT);
     api.searchParams.set('prop', 'imageinfo');
     api.searchParams.set('iiprop', 'url|mime|size|timestamp|extmetadata|commonmetadata');
     const response = await fetch(api, {
@@ -1483,6 +1485,7 @@ async function main() {
   const sourceCoverage = {
     wikimedia_commons_enabled: WIKIMEDIA_COMMONS_DISCOVERY_ENABLED,
     wikimedia_commons_queries: WIKIMEDIA_COMMONS_DISCOVERY_ENABLED ? COMMONS_SEARCHES.length : 0,
+    wikimedia_commons_search_sort: COMMONS_SEARCH_SORT,
     wikimedia_commons_automated_republication_approved: WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED,
     internet_archive_queries_per_cycle: 3 + 5 + 4,
     eligible_commons: commonsCandidates.length,
