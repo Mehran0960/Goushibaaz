@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-08T16:16:31.317Z",
-  "trendsFetchedAt": "2026-12-08T16:15:40.231Z",
+  "updatedAt": "2026-12-08T16:36:16.402Z",
+  "trendsFetchedAt": "2026-12-08T16:35:41.712Z",
   "trends": [
     {
       "title": "الغرافه مقابل النصر",
@@ -11,9 +11,18 @@
         "مقابل",
         "النصر"
       ],
-      "traffic": 2000,
+      "traffic": 5000,
       "publishedAt": "Tue, 8 Dec 2026 07:30:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.1
+    },
+    {
+      "title": "داور",
+      "keywords": [
+        "داور"
+      ],
+      "traffic": 2000,
+      "publishedAt": "Tue, 8 Dec 2026 07:00:00 -0800",
+      "ageHours": 1.6
     },
     {
       "title": "اوستون اورونوف استقلال",
@@ -24,25 +33,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Tue, 8 Dec 2026 07:10:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "داور",
-      "keywords": [
-        "داور"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Tue, 8 Dec 2026 07:00:00 -0800",
-      "ageHours": 1.3
-    },
-    {
-      "title": "موتورسواری",
-      "keywords": [
-        "موتورسواری"
-      ],
-      "traffic": 200,
-      "publishedAt": "Tue, 8 Dec 2026 07:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 1.4
     },
     {
       "title": "al-gharafa vs al-nassr",
@@ -52,18 +43,18 @@
         "vs",
         "nassr"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Tue, 8 Dec 2026 07:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
-      "title": "همتی",
+      "title": "موتورسواری",
       "keywords": [
-        "همتی"
+        "موتورسواری"
       ],
       "traffic": 200,
-      "publishedAt": "Tue, 8 Dec 2026 06:50:00 -0800",
-      "ageHours": 1.4
+      "publishedAt": "Tue, 8 Dec 2026 07:50:00 -0800",
+      "ageHours": 0.8
     },
     {
       "title": "تجارت نیوز",
@@ -71,9 +62,18 @@
         "تجارت",
         "نیوز"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Tue, 8 Dec 2026 07:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.8
+    },
+    {
+      "title": "دادگاه",
+      "keywords": [
+        "دادگاه"
+      ],
+      "traffic": 100,
+      "publishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "ناپولی",
@@ -82,7 +82,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 8 Dec 2026 07:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.8
     },
     {
       "title": "جاده هراز",
@@ -92,7 +92,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 8 Dec 2026 07:20:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.3
     }
   ],
   "queries": {
@@ -165,30 +165,6 @@
       "completedAt": "2026-12-05T22:15:49.582Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-05T22:15:49.582Z"
-    },
-    "منچستر یونایتد": {
-      "query": "منچستر یونایتد",
-      "normalized": "منچستر یونایتد",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 336,
-      "createdAt": "2026-12-02T23:44:04.650Z",
-      "lastAttemptAt": "2026-12-05T15:36:04.960Z",
-      "lastError": null,
-      "trendTitle": "منچستر یونایتد",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 5 Dec 2026 07:10:00 -0800",
-      "trendKeywords": [
-        "منچستر",
-        "یونایتد"
-      ],
-      "lastTrendSeenAt": "2026-12-05T16:35:29.755Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-05T15:36:04.960Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-05T15:36:04.960Z"
     },
     "ریکاردو سا پینتو": {
       "query": "ریکاردو سا پینتو",
@@ -1038,28 +1014,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-06T09:55:38.791Z"
     },
-    "تجمع هواداران خشمگین یونایتد اتوبوس تیم راه عبور پیدا نکرد": {
-      "query": "تجمع هواداران خشمگین یونایتد؛ اتوبوس تیم راه عبور پیدا نکرد",
-      "normalized": "تجمع هواداران خشمگین یونایتد اتوبوس تیم راه عبور پیدا نکرد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-05T15:35:11.177Z",
-      "lastAttemptAt": "2026-12-05T15:36:04.960Z",
-      "lastError": null,
-      "trendTitle": "منچستر یونایتد",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 5 Dec 2026 07:10:00 -0800",
-      "trendKeywords": [
-        "منچستر",
-        "یونایتد"
-      ],
-      "lastTrendSeenAt": "2026-12-05T16:35:29.755Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T15:36:04.960Z"
-    },
     "rayman legends retold": {
       "query": "rayman legends retold",
       "normalized": "rayman legends retold",
@@ -1291,28 +1245,6 @@
       "termination": "empty_page",
       "completedAt": "2026-12-05T15:56:28.555Z"
     },
-    "تجمع اعتراضی هواداران منچستریونایتد پوچتینو با معترضان مذاکره کرد": {
-      "query": "تجمع اعتراضی هواداران منچستریونایتد؛ پوچتینو با معترضان مذاکره کرد",
-      "normalized": "تجمع اعتراضی هواداران منچستریونایتد پوچتینو با معترضان مذاکره کرد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-05T16:15:17.717Z",
-      "lastAttemptAt": "2026-12-05T16:15:45.515Z",
-      "lastError": null,
-      "trendTitle": "منچستر یونایتد",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 5 Dec 2026 07:10:00 -0800",
-      "trendKeywords": [
-        "منچستر",
-        "یونایتد"
-      ],
-      "lastTrendSeenAt": "2026-12-05T16:35:29.755Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T16:15:45.515Z"
-    },
     "شناسایی ۲۵۹ مبتلا به اچ آی وی در کردستان ۵۷ درصد مبتلایان از بیماری خود اطلاع ندارند": {
       "query": "شناسایی ۲۵۹ مبتلا به اچ‌آی‌وی در کردستان/ ۵۷ درصد مبتلایان از بیماری خود اطلاع ندارند",
       "normalized": "شناسایی ۲۵۹ مبتلا به اچ آی وی در کردستان ۵۷ درصد مبتلایان از بیماری خود اطلاع ندارند",
@@ -1355,29 +1287,6 @@
       "termination": "empty_page",
       "completedAt": "2026-12-05T16:15:45.515Z"
     },
-    "سود سپرده و وام در مسیر تغییر نقشه جدید بانک مرکزی چیست": {
-      "query": "سود سپرده و وام در مسیر تغییر؛ نقشه جدید بانک مرکزی چیست؟",
-      "normalized": "سود سپرده و وام در مسیر تغییر نقشه جدید بانک مرکزی چیست",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-05T16:15:17.717Z",
-      "lastAttemptAt": "2026-12-05T16:15:45.515Z",
-      "lastError": null,
-      "trendTitle": "نرخ سود بانکی",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sat, 5 Dec 2026 07:30:00 -0800",
-      "trendKeywords": [
-        "نرخ",
-        "سود",
-        "بانکی"
-      ],
-      "lastTrendSeenAt": "2026-12-05T16:35:29.755Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T16:15:45.515Z"
-    },
     "سهم": {
       "query": "سهم",
       "normalized": "سهم",
@@ -1400,48 +1309,6 @@
       "completedAt": "2026-12-05T18:16:34.958Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-05T18:16:34.958Z"
-    },
-    "عرضه بلوک ۴۰ ۳۵ درصدی بیمه نوین کلید خورد واگذاری بیش از ۲ میلیارد سهم در فرابورس توسط ونوین": {
-      "query": "عرضه بلوک ۴۰.۳۵ درصدی بیمه نوین کلید خورد؛ واگذاری بیش از ۲ میلیارد سهم در فرابورس توسط «ونوین",
-      "normalized": "عرضه بلوک ۴۰ ۳۵ درصدی بیمه نوین کلید خورد واگذاری بیش از ۲ میلیارد سهم در فرابورس توسط ونوین",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-05T16:35:29.755Z",
-      "lastAttemptAt": "2026-12-05T16:36:14.739Z",
-      "lastError": null,
-      "trendTitle": "سهم",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 5 Dec 2026 08:10:00 -0800",
-      "trendKeywords": [
-        "سهم"
-      ],
-      "lastTrendSeenAt": "2026-12-05T16:35:29.755Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T16:36:14.739Z"
-    },
-    "عرضه عمده ۱۸ ۴۹ درصد از سهام بیمه دی در فرابورس زمان واگذاری اعلام شد": {
-      "query": "عرضه عمده ۱۸.۴۹ درصد از سهام بیمه دی در فرابورس؛ زمان واگذاری اعلام شد",
-      "normalized": "عرضه عمده ۱۸ ۴۹ درصد از سهام بیمه دی در فرابورس زمان واگذاری اعلام شد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-05T16:35:29.755Z",
-      "lastAttemptAt": "2026-12-05T16:36:14.739Z",
-      "lastError": null,
-      "trendTitle": "سهم",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 5 Dec 2026 08:10:00 -0800",
-      "trendKeywords": [
-        "سهم"
-      ],
-      "lastTrendSeenAt": "2026-12-05T16:35:29.755Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-05T16:36:14.739Z"
     },
     "یوبیسافت از برنامه انتشار محتوای رایگان بازی rayman legends retold رونمایی کرد": {
       "query": "یوبیسافت از برنامه انتشار محتوای رایگان بازی Rayman Legends Retold رونمایی کرد",
@@ -15998,7 +15865,7 @@
       "trendKeywords": [
         "موتورسواری"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.612Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-08T16:16:30.796Z",
@@ -16831,7 +16698,7 @@
       "trendKeywords": [
         "موتورسواری"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.612Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-08T16:16:30.796Z",
@@ -29282,7 +29149,7 @@
         "همتی"
       ],
       "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-08T15:16:25.106Z"
     },
@@ -29303,7 +29170,7 @@
         "همتی"
       ],
       "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-08T15:16:25.106Z"
     },
@@ -29324,7 +29191,7 @@
         "همتی"
       ],
       "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-08T15:16:25.106Z"
     },
@@ -29368,7 +29235,7 @@
         "اورونوف",
         "استقلال"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.612Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T15:36:19.083Z"
@@ -29391,7 +29258,7 @@
         "اورونوف",
         "استقلال"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.612Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T15:36:19.083Z"
@@ -29414,7 +29281,7 @@
         "اورونوف",
         "استقلال"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.612Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T15:36:19.083Z"
@@ -29430,12 +29297,12 @@
       "lastAttemptAt": "2026-12-08T15:36:19.094Z",
       "lastError": null,
       "trendTitle": "داور",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Tue, 8 Dec 2026 07:00:00 -0800",
       "trendKeywords": [
         "داور"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.612Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T15:36:19.094Z"
@@ -29451,12 +29318,12 @@
       "lastAttemptAt": "2026-12-08T15:36:19.094Z",
       "lastError": null,
       "trendTitle": "داور",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Tue, 8 Dec 2026 07:00:00 -0800",
       "trendKeywords": [
         "داور"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.612Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T15:36:19.094Z"
@@ -29472,12 +29339,12 @@
       "lastAttemptAt": "2026-12-08T15:36:19.094Z",
       "lastError": null,
       "trendTitle": "داور",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Tue, 8 Dec 2026 07:00:00 -0800",
       "trendKeywords": [
         "داور"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.612Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T15:36:19.094Z"
@@ -29515,14 +29382,14 @@
       "lastAttemptAt": "2026-12-08T15:56:28.659Z",
       "lastError": null,
       "trendTitle": "الغرافه مقابل النصر",
-      "trendTraffic": 2000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Tue, 8 Dec 2026 07:30:00 -0800",
       "trendKeywords": [
         "الغرافه",
         "مقابل",
         "النصر"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.612Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T15:56:28.659Z"
@@ -29538,14 +29405,14 @@
       "lastAttemptAt": "2026-12-08T15:56:28.659Z",
       "lastError": null,
       "trendTitle": "الغرافه مقابل النصر",
-      "trendTraffic": 2000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Tue, 8 Dec 2026 07:30:00 -0800",
       "trendKeywords": [
         "الغرافه",
         "مقابل",
         "النصر"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.612Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T15:56:28.659Z"
@@ -29561,14 +29428,14 @@
       "lastAttemptAt": "2026-12-08T15:56:28.659Z",
       "lastError": null,
       "trendTitle": "الغرافه مقابل النصر",
-      "trendTraffic": 2000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Tue, 8 Dec 2026 07:30:00 -0800",
       "trendKeywords": [
         "الغرافه",
         "مقابل",
         "النصر"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.612Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T15:56:28.659Z"
@@ -29633,7 +29500,7 @@
       "trendKeywords": [
         "موتورسواری"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.612Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T16:16:30.796Z"
@@ -29649,7 +29516,7 @@
       "lastAttemptAt": "2026-12-08T16:16:30.796Z",
       "lastError": null,
       "trendTitle": "al-gharafa vs al-nassr",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Tue, 8 Dec 2026 07:40:00 -0800",
       "trendKeywords": [
         "al",
@@ -29657,7 +29524,7 @@
         "vs",
         "nassr"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T16:16:30.796Z"
@@ -29673,7 +29540,7 @@
       "lastAttemptAt": "2026-12-08T16:16:30.796Z",
       "lastError": null,
       "trendTitle": "al-gharafa vs al-nassr",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Tue, 8 Dec 2026 07:40:00 -0800",
       "trendKeywords": [
         "al",
@@ -29681,7 +29548,7 @@
         "vs",
         "nassr"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T16:16:30.796Z"
@@ -29706,7 +29573,7 @@
         "nassr"
       ],
       "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-08T16:16:30.796Z"
     },
@@ -29721,13 +29588,13 @@
       "lastAttemptAt": "2026-12-08T16:16:30.809Z",
       "lastError": null,
       "trendTitle": "تجارت نیوز",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 8 Dec 2026 07:50:00 -0800",
       "trendKeywords": [
         "تجارت",
         "نیوز"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T16:16:30.809Z"
@@ -29743,13 +29610,13 @@
       "lastAttemptAt": "2026-12-08T16:16:30.809Z",
       "lastError": null,
       "trendTitle": "تجارت نیوز",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 8 Dec 2026 07:50:00 -0800",
       "trendKeywords": [
         "تجارت",
         "نیوز"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T16:16:30.809Z"
@@ -29765,13 +29632,13 @@
       "lastAttemptAt": "2026-12-08T16:16:30.809Z",
       "lastError": null,
       "trendTitle": "تجارت نیوز",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 8 Dec 2026 07:50:00 -0800",
       "trendKeywords": [
         "تجارت",
         "نیوز"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T16:16:30.809Z"
@@ -29792,7 +29659,7 @@
       "trendKeywords": [
         "ناپولی"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T16:16:30.817Z"
@@ -29813,7 +29680,7 @@
       "trendKeywords": [
         "ناپولی"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T16:16:30.817Z"
@@ -29834,7 +29701,7 @@
       "trendKeywords": [
         "ناپولی"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T16:16:30.817Z"
@@ -29856,7 +29723,7 @@
         "جاده",
         "هراز"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T16:16:30.825Z"
@@ -29878,7 +29745,7 @@
         "جاده",
         "هراز"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T16:16:30.825Z"
@@ -29900,10 +29767,97 @@
         "جاده",
         "هراز"
       ],
-      "lastTrendSeenAt": "2026-12-08T16:15:40.613Z",
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-08T16:16:30.825Z"
+    },
+    "preview al gharafa sc qat v al nassr club ksa": {
+      "query": "Preview: Al Gharafa SC (QAT) v Al Nassr Club (KSA)",
+      "normalized": "preview al gharafa sc qat v al nassr club ksa",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-08T16:35:41.994Z",
+      "lastAttemptAt": "2026-12-08T16:36:16.102Z",
+      "lastError": null,
+      "trendTitle": "al-gharafa vs al-nassr",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 8 Dec 2026 07:40:00 -0800",
+      "trendKeywords": [
+        "al",
+        "gharafa",
+        "vs",
+        "nassr"
+      ],
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-08T16:36:16.102Z"
+    },
+    "دادگاه": {
+      "query": "دادگاه",
+      "normalized": "دادگاه",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 288,
+      "createdAt": "2026-12-08T16:35:41.994Z",
+      "lastAttemptAt": "2026-12-08T16:36:16.110Z",
+      "lastError": null,
+      "trendTitle": "دادگاه",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+      "trendKeywords": [
+        "دادگاه"
+      ],
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-08T16:36:16.110Z"
+    },
+    "میلیاردر فرانسوی در بدو ورود به دادگاه رسیدگی به اتهامات فساد مالی سیلی خورد": {
+      "query": "میلیاردر فرانسوی در بدو ورود به دادگاه رسیدگی به اتهامات فساد مالی سیلی خورد",
+      "normalized": "میلیاردر فرانسوی در بدو ورود به دادگاه رسیدگی به اتهامات فساد مالی سیلی خورد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-08T16:35:41.994Z",
+      "lastAttemptAt": "2026-12-08T16:36:16.110Z",
+      "lastError": null,
+      "trendTitle": "دادگاه",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+      "trendKeywords": [
+        "دادگاه"
+      ],
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-08T16:36:16.110Z"
+    },
+    "لحظه سیلی خوردن میلیاردر معروف از یک شهروند": {
+      "query": "لحظه سیلی‌ خوردن میلیاردر معروف از یک شهروند!",
+      "normalized": "لحظه سیلی خوردن میلیاردر معروف از یک شهروند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-08T16:35:41.994Z",
+      "lastAttemptAt": "2026-12-08T16:36:16.110Z",
+      "lastError": null,
+      "trendTitle": "دادگاه",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+      "trendKeywords": [
+        "دادگاه"
+      ],
+      "lastTrendSeenAt": "2026-12-08T16:35:41.994Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-08T16:36:16.110Z"
     }
   },
   "items": {
@@ -226024,8 +225978,1782 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-08T16:16:30.824Z"
+    },
+    "UYc3abi": {
+      "video_code": "UYc3abi",
+      "title": "یک نکته از دادگاه شهلا جاهد که بعد از ۲۴ سال توجه برانگیز شد",
+      "sender_name": "زهره شاه حیدری",
+      "category_id": 1,
+      "duration": 94,
+      "visit_count": 10,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 10
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "Gn1UxKb": {
+      "video_code": "Gn1UxKb",
+      "title": "سریال کارتونی دادگاه حیوانات.این قسمت خرگوش قاتل",
+      "sender_name": "هوش مصنوعی /فیلم و سریال",
+      "category_id": 21,
+      "duration": 49,
+      "visit_count": 24,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 24
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "xmEcrgd": {
+      "video_code": "xmEcrgd",
+      "title": "سریال کارتونی دادگاه حیوانات قسمت اول",
+      "sender_name": "هوش مصنوعی /فیلم و سریال",
+      "category_id": 21,
+      "duration": 59,
+      "visit_count": 38,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 38
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "ug76ld5": {
+      "video_code": "ug76ld5",
+      "title": "سریال دادگاه فصل۱ قسمت۹ بازیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 2642,
+      "visit_count": 14,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 14
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "kFaVsgB": {
+      "video_code": "kFaVsgB",
+      "title": "سیسترلی/قسمت جدید/ساعت ۳ نصف شب ،سعیده رو تو پارک متروکه تنها گذاشتم/دادگاه",
+      "sender_name": "خدیجه",
+      "duration": 1226,
+      "visit_count": 783,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 783
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "1Gm3lDr": {
+      "video_code": "1Gm3lDr",
+      "title": "سریال کارتونی دادگاه حیوانات قسمت دوم",
+      "sender_name": "هوش مصنوعی /فیلم و سریال",
+      "category_id": 21,
+      "duration": 58,
+      "visit_count": 175,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 175
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "lMGe0Rh": {
+      "video_code": "lMGe0Rh",
+      "title": "سریال کارتونی دادگاه حیوانات . قسمت ۳/این قسمت هرکول پوآرو",
+      "sender_name": "هوش مصنوعی /فیلم و سریال",
+      "category_id": 21,
+      "duration": 59,
+      "visit_count": 18,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 18
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "l7sqUzb": {
+      "video_code": "l7sqUzb",
+      "title": "سریال دادگاه فصل۱ قسمت۱۱ بازیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 2837,
+      "visit_count": 14,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 14
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "jKZU23r": {
+      "video_code": "jKZU23r",
+      "title": "سریال دادگاه فصل۱ قسمت۸ بازیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 2699,
+      "visit_count": 12,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 12
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "Mn45RU7": {
+      "video_code": "Mn45RU7",
+      "title": "سریال دادگاه فصل۱ قسمت ۱ بازیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 2589,
+      "visit_count": 24,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 24
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "tmgIzWp": {
+      "video_code": "tmgIzWp",
+      "title": "سریال دادگاه فصل۱ قسمت۵بازیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 2573,
+      "visit_count": 13,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 13
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "el6ZjhY": {
+      "video_code": "el6ZjhY",
+      "title": "سریال دادگاه فصل۱ قسمت۱۰ بازیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 2790,
+      "visit_count": 14,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 14
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "nbGqzq2": {
+      "video_code": "nbGqzq2",
+      "title": "سریال دادگاه فصل۱ قسمت۳ بازیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 2574,
+      "visit_count": 19,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 19
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "Fc3BFgD": {
+      "video_code": "Fc3BFgD",
+      "title": "سریال دادگاه فصل۱قسمت ۷ بازیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 2738,
+      "visit_count": 13,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 13
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "MfSc6rT": {
+      "video_code": "MfSc6rT",
+      "title": "قسمت ۱۶ سریال چینی دادگاه بی رحم با زیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 955,
+      "visit_count": 23,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 23
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "4RDdj9K": {
+      "video_code": "4RDdj9K",
+      "title": "بنیامین رفتیم دادگاه دعوا شد",
+      "sender_name": "فیلم کده",
+      "category_id": 1,
+      "duration": 2811,
+      "visit_count": 26,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 26
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "6Aai3hu": {
+      "video_code": "6Aai3hu",
+      "title": "قسمت ۱۸ سریال چینی دادگاه بی رحم با زیرنویس فارسی",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 995,
+      "visit_count": 75,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 75
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "uTxfzhk": {
+      "video_code": "uTxfzhk",
+      "title": "سریال دادگاه فصل۱ قسمت۴ بازیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 2607,
+      "visit_count": 10,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 10
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "l55Z9gU": {
+      "video_code": "l55Z9gU",
+      "title": "سریال دادگاه فصل۱ قسمت۶ بازیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 2677,
+      "visit_count": 11,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "fhHJm0K": {
+      "video_code": "fhHJm0K",
+      "title": "قسمت ۱۷ سریال چینی دادگاه بی رحم با زیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 870,
+      "visit_count": 18,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:01.326Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:01.326Z",
+          "value": 18
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "mimUyRS": {
+      "video_code": "mimUyRS",
+      "title": "سریال دادگاه فصل۱ قسمت۱۲ بازیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 2672,
+      "visit_count": 14,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 14
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "Br7l2Ce": {
+      "video_code": "Br7l2Ce",
+      "title": "قسمت ۱۴ سریال چینی دادگاه بی رحم با زیرنویس فارسی",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 753,
+      "visit_count": 88,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 88
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "HCEBiXt": {
+      "video_code": "HCEBiXt",
+      "title": "قسمت ۲۴(قسمت آخر)سریال چینی دادگاه بی رحم با زیرنویس فارسی■■",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 967,
+      "visit_count": 41,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 41
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "FuhAPmt": {
+      "video_code": "FuhAPmt",
+      "title": "آشوب در لهستان؛ نخست وزیر رئیس دادگاه قانون اساسی را تعلیق کرد + فیلم - A",
+      "sender_name": "دانلود ویدیو - blackflyer.ir",
+      "category_id": 3,
+      "duration": 19,
+      "visit_count": 9,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 9
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "XMfsbH1": {
+      "video_code": "XMfsbH1",
+      "title": "فیلم/ یک دادگاه حقوقی چگونه می تواند تبدیل به دادگاه کیفری شود؟",
+      "sender_name": "امیر",
+      "category_id": 7,
+      "duration": 92,
+      "visit_count": 16,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 16
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "2t2PY2L": {
+      "video_code": "2t2PY2L",
+      "title": "فیلم/ یک دادگاه حقوقی چگونه می تواند تبدیل به دادگاه کیفری شود؟",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 92,
+      "visit_count": 15,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 15
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.103Z"
+    },
+    "Uylx3ut": {
+      "video_code": "Uylx3ut",
+      "title": "قسمت ۱۵ سریال چینی دادگاه بی رحم با زیرنویس فارسی",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 1018,
+      "visit_count": 81,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 81
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "vSY1YlD": {
+      "video_code": "vSY1YlD",
+      "title": "فیلم/ کاسه ای زیر نیم کاسه در دادگاه آقای قاضی!",
+      "sender_name": "امیر",
+      "category_id": 3,
+      "duration": 169,
+      "visit_count": 99,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 99
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "slRL6dQ": {
+      "video_code": "slRL6dQ",
+      "title": "فیلم سینمایی دوبله فارسی دادگاه دولت : علیه هیچ کس ۲۰۲۵ هندی اکشن ماجراجویی جنایی",
+      "sender_name": "دنیای فیلم",
+      "category_id": 3,
+      "duration": 8847,
+      "visit_count": 40,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 40
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "BEnqRvM": {
+      "video_code": "BEnqRvM",
+      "title": "فیلم/ برگزاری دادگاه رسیدگی به پرونده جنگ ۱۲ روزه",
+      "sender_name": "امیر",
+      "category_id": 3,
+      "duration": 30,
+      "visit_count": 9,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 9
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "AVx0onI": {
+      "video_code": "AVx0onI",
+      "title": "قسمت ۱۹ سریال چینی دادگاه بی رحم با زیرنویس فارسی",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 846,
+      "visit_count": 98,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 98
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "v0JbKzl": {
+      "video_code": "v0JbKzl",
+      "title": "انیمیشن هوش مصنوعی داستان جدید دادگاه",
+      "sender_name": "filmbbaazz",
+      "category_id": 21,
+      "duration": 37,
+      "visit_count": 20,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 20
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "f5TnqN0": {
+      "video_code": "f5TnqN0",
+      "title": "قسمت ۲۴ (قسمت آخر)سریال چینی دادگاه بی رحم با زیرنویس فارسی",
+      "sender_name": "خدیجه",
+      "duration": 967,
+      "visit_count": 49,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 49
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "lUSYDLz": {
+      "video_code": "lUSYDLz",
+      "title": "آشوب در لهستان؛ نخست وزیر رئیس دادگاه قانون اساسی را تعلیق کرد + فیلم - B",
+      "sender_name": "دانلود ویدیو - blackflyer.ir",
+      "category_id": 3,
+      "duration": 9,
+      "visit_count": 22,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 22
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "6sdrUzW": {
+      "video_code": "6sdrUzW",
+      "title": "آشوب در لهستان؛ نخست وزیر رئیس دادگاه قانون اساسی را تعلیق کرد + فیلم",
+      "sender_name": "دانلود ویدیو - blackflyer.ir",
+      "category_id": 1,
+      "duration": 13,
+      "visit_count": 22,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 22
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "mjShyWG": {
+      "video_code": "mjShyWG",
+      "title": "قسمت ۲۳ سریال چینی دادگاه بی رحم با زیرنویس فارسی",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 826,
+      "visit_count": 87,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 87
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "TZxqoT8": {
+      "video_code": "TZxqoT8",
+      "title": "انیمیشن هوش مصنوعی داستان جدید دادگاه اندام بدن خوراکی",
+      "sender_name": "filmbbaazz",
+      "category_id": 21,
+      "duration": 44,
+      "visit_count": 83,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 83
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "a8bGqZ5": {
+      "video_code": "a8bGqZ5",
+      "title": "بنیامین رفتیم دادگاه دعوا شد",
+      "sender_name": "فیلم کده",
+      "category_id": 1,
+      "duration": 2811,
+      "visit_count": 75,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 75
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "ae0b7Rl": {
+      "video_code": "ae0b7Rl",
+      "title": "جنون زن ۶۷ ساله مست پشت فرمان؛ چرخش های خطرناک مقابل دادگاه + فیلم",
+      "sender_name": "امیر",
+      "category_id": 3,
+      "duration": 50,
+      "visit_count": 74,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:02.455Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:02.455Z",
+          "value": 74
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "wpVSkSm": {
+      "video_code": "wpVSkSm",
+      "title": "حسن روحانی در دادگاه خیابانی محاکمه شد",
+      "sender_name": "زهره شاه حیدری",
+      "category_id": 1,
+      "duration": 46,
+      "visit_count": 32,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:03.735Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:03.735Z",
+          "value": 32
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "qXIY5z8": {
+      "video_code": "qXIY5z8",
+      "title": "حسن روحانی در دادگاه خیابانی محاکمه شد",
+      "sender_name": "امیرسالم",
+      "category_id": 1,
+      "duration": 46,
+      "visit_count": 23,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:03.735Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:03.735Z",
+          "value": 23
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "ML4yJPj": {
+      "video_code": "ML4yJPj",
+      "title": "قسمت ۱۶ سریال چینی دادگاه بی رحم با زیرنویس فارسی",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 955,
+      "visit_count": 84,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:03.735Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:03.735Z",
+          "value": 84
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "sIMmnq2": {
+      "video_code": "sIMmnq2",
+      "title": "قسمت ۱۷ سریال چینی دادگاه بی رحم با زیرنویس فارسی",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 870,
+      "visit_count": 126,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:03.735Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:03.735Z",
+          "value": 126
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "x5xOjMK": {
+      "video_code": "x5xOjMK",
+      "title": "فیلم/ اخطار قانونی قاضی دادگاه منافقین به دولت های اروپایی",
+      "sender_name": "امیر",
+      "category_id": 3,
+      "duration": 65,
+      "visit_count": 61,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:03.735Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:03.735Z",
+          "value": 61
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "qtjgrI0": {
+      "video_code": "qtjgrI0",
+      "title": "قسمت ۲۰ سریال چینی دادگاه بی رحم با زیرنویس فارسی",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 828,
+      "visit_count": 61,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:03.735Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:03.735Z",
+          "value": 61
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "7SABNQG": {
+      "video_code": "7SABNQG",
+      "title": "قسمت ۲۱ سریال چینی دادگاه بی رحم با زیرنویس فارسی",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 860,
+      "visit_count": 41,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:03.735Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:03.735Z",
+          "value": 41
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "JXTmonF": {
+      "video_code": "JXTmonF",
+      "title": "قسمت ۲۲ سریال چینی دادگاه بی رحم با زیرنویس فارسی■■",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 692,
+      "visit_count": 64,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:03.735Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:03.735Z",
+          "value": 64
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
+    },
+    "cADeALO": {
+      "video_code": "cADeALO",
+      "title": "یک راه کار برای احقاق حق و حقوق بدون مراجعه به دادگاه.",
+      "sender_name": "F",
+      "category_id": 1,
+      "duration": 119,
+      "visit_count": 39,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-08T16:36:04.823Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-08T16:36:04.823Z",
+          "value": 39
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دادگاه",
+          "trendTitle": "دادگاه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 8 Dec 2026 08:00:00 -0800",
+          "trendKeywords": [
+            "دادگاه"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-08T16:36:16.104Z"
     }
   },
-  "totalPagesFetched": 36128,
-  "totalVideosSeen": 512164
+  "totalPagesFetched": 36150,
+  "totalVideosSeen": 512452
 }
