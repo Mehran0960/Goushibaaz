@@ -236,7 +236,10 @@
       "attemptedAt": "2026-12-06T16:53:07.091Z",
       "chatId": "-1004484936700",
       "messageId": "19",
-      "publishedAt": "2026-12-06T16:53:09.452Z"
+      "publishedAt": "2026-12-06T16:53:09.452Z",
+      "retentionStatus": "outside_api_window",
+      "retentionFailure": "platform_bot_api_cannot_delete_messages_at_or_after_48_hours",
+      "retentionCheckedAt": "2026-12-08T21:11:39.858Z"
     },
     {
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Kin_Wikipedia_25_Anthem_15%22_16x9_Caption.webm",
@@ -285,9 +288,9 @@
     "sha256": "f1426a442db4591350130c088fd4a0499453d3b1a4c09498ee923b82710d4227"
   },
   "lastRetentionRun": {
-    "checkedAt": "2026-12-07T09:13:44.458Z",
+    "checkedAt": "2026-12-08T21:11:39.858Z",
     "deleted": 0,
-    "outsideApiWindow": 2,
+    "outsideApiWindow": 1,
     "failed": 0
   }
 }
