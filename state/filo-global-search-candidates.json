@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-09T15:57:45.818Z",
-  "trendsFetchedAt": "2026-12-09T15:57:10.626Z",
+  "updatedAt": "2026-12-09T16:17:55.808Z",
+  "trendsFetchedAt": "2026-12-09T16:16:11.226Z",
   "trends": [
     {
-      "title": "بانک مرکزی",
+      "title": "شهلا ریاحی",
       "keywords": [
-        "بانک",
-        "مرکزی"
+        "شهلا",
+        "ریاحی"
       ],
       "traffic": 1000,
-      "publishedAt": "Wed, 9 Dec 2026 06:10:00 -0800",
-      "ageHours": 1.8
+      "publishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
+      "ageHours": 1.6
     },
     {
       "title": "قیمت ریپل",
@@ -22,26 +22,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Wed, 9 Dec 2026 06:50:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "شهلا ریاحی",
-      "keywords": [
-        "شهلا",
-        "ریاحی"
-      ],
-      "traffic": 500,
-      "publishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-      "ageHours": 1.3
-    },
-    {
-      "title": "دستمزد",
-      "keywords": [
-        "دستمزد"
-      ],
-      "traffic": 200,
-      "publishedAt": "Wed, 9 Dec 2026 07:10:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.4
     },
     {
       "title": "گل گهر",
@@ -51,7 +32,25 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 9 Dec 2026 07:10:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.1
+    },
+    {
+      "title": "دستمزد",
+      "keywords": [
+        "دستمزد"
+      ],
+      "traffic": 200,
+      "publishedAt": "Wed, 9 Dec 2026 07:10:00 -0800",
+      "ageHours": 1.1
+    },
+    {
+      "title": "اریکسن",
+      "keywords": [
+        "اریکسن"
+      ],
+      "traffic": 200,
+      "publishedAt": "Wed, 9 Dec 2026 07:00:00 -0800",
+      "ageHours": 1.3
     },
     {
       "title": "دوحه",
@@ -60,7 +59,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-      "ageHours": 1.3
+      "ageHours": 1.6
     },
     {
       "title": "مت ریوز",
@@ -70,16 +69,17 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-      "ageHours": 1.3
+      "ageHours": 1.6
     },
     {
-      "title": "اریکسن",
+      "title": "بهرام افشاری",
       "keywords": [
-        "اریکسن"
+        "بهرام",
+        "افشاری"
       ],
       "traffic": 100,
-      "publishedAt": "Wed, 9 Dec 2026 07:00:00 -0800",
-      "ageHours": 1
+      "publishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "اوکراین",
@@ -88,7 +88,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Wed, 9 Dec 2026 07:00:00 -0800",
-      "ageHours": 1
+      "ageHours": 1.3
     },
     {
       "title": "مصاحبه عراقچی با تاکر کارلسون",
@@ -100,7 +100,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Wed, 9 Dec 2026 06:20:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     }
   ],
   "queries": {
@@ -843,23 +843,23 @@
       "query": "دوحه",
       "normalized": "دوحه",
       "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 36,
-      "videosSeen": 615,
+      "complete": false,
+      "pagesFetched": 38,
+      "videosSeen": 634,
       "createdAt": "2026-12-06T07:54:55.236Z",
-      "lastAttemptAt": "2026-12-09T15:01:07.960Z",
-      "lastError": null,
+      "lastAttemptAt": "2026-12-09T16:17:53.475Z",
+      "lastError": "page.evaluate: TimeoutError: signal timed out",
       "trendTitle": "دوحه",
       "trendTraffic": 200,
       "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
       "trendKeywords": [
         "دوحه"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
-      "termination": "recent_first_pages_refreshed",
+      "termination": "request_failed",
       "completedAt": "2026-12-09T15:01:07.960Z",
-      "refreshOnly": false,
+      "refreshOnly": true,
       "lastRefreshAt": "2026-12-09T15:01:07.960Z"
     },
     "خلاصه بازی النصر ۱ ۰ القادسیه بردن دوئل بالای جدول با گل ۹۸۸ cr7": {
@@ -1080,52 +1080,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-08T11:40:21.322Z"
     },
-    "هشدار بارش برف و باران از فردا در استان تهران": {
-      "query": "هشدار بارش برف و باران از فردا در استان تهران",
-      "normalized": "هشدار بارش برف و باران از فردا در استان تهران",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T13:55:16.648Z",
-      "lastAttemptAt": "2026-12-06T15:19:27.893Z",
-      "lastError": null,
-      "trendTitle": "تهران",
-      "trendTraffic": 200000,
-      "trendPublishedAt": "Sun, 6 Dec 2026 06:50:00 -0800",
-      "trendKeywords": [
-        "تهران"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-06T15:19:27.893Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-06T15:19:27.893Z"
-    },
-    "وضعیت هوای فردا در تهران پیش بینی هواشناسی روز دوشنبه ۱۶ آذر دیجی کالا مگ": {
-      "query": "وضعیت هوای فردا در تهران؛ پیش‌بینی هواشناسی روز دوشنبه ۱۶ آذر • دیجی‌کالا مگ",
-      "normalized": "وضعیت هوای فردا در تهران پیش بینی هواشناسی روز دوشنبه ۱۶ آذر دیجی کالا مگ",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T13:55:16.648Z",
-      "lastAttemptAt": "2026-12-06T15:19:27.893Z",
-      "lastError": null,
-      "trendTitle": "تهران",
-      "trendTraffic": 200000,
-      "trendPublishedAt": "Sun, 6 Dec 2026 06:50:00 -0800",
-      "trendKeywords": [
-        "تهران"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-06T15:19:27.893Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-06T15:19:27.893Z"
-    },
     "آیزنکوت یک شنبه موفقیت در تشکیل دولت اسرائیل را اعلام می کند": {
       "query": "آیزنکوت یک‌شنبه موفقیت در تشکیل دولت اسرائیل را اعلام می‌کند",
       "normalized": "آیزنکوت یک شنبه موفقیت در تشکیل دولت اسرائیل را اعلام می کند",
@@ -1222,296 +1176,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-07T19:10:41.627Z"
     },
-    "تهران": {
-      "query": "تهران",
-      "normalized": "تهران",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 242,
-      "createdAt": "2026-12-06T15:18:35.849Z",
-      "lastAttemptAt": "2026-12-06T15:19:27.899Z",
-      "lastError": null,
-      "trendTitle": "تهران",
-      "trendTraffic": 200000,
-      "trendPublishedAt": "Sun, 6 Dec 2026 06:50:00 -0800",
-      "trendKeywords": [
-        "تهران"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:19:27.899Z"
-    },
-    "أتلتیک بیلباو ضد الریال": {
-      "query": "أتلتيك بيلباو ضد الريال",
-      "normalized": "أتلتیک بیلباو ضد الریال",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:18:35.849Z",
-      "lastAttemptAt": "2026-12-06T15:19:27.900Z",
-      "lastError": null,
-      "trendTitle": "أتلتيك بيلباو ضد الريال",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:00:00 -0800",
-      "trendKeywords": [
-        "أتلتیک",
-        "بیلباو",
-        "ضد",
-        "الریال"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:19:27.900Z"
-    },
-    "مشاهدة مباراة ریال مدرید وأتلتیک بلباو real madrid vs bilbao علی قناة bein sports 3 فی الدوری الإسبانی": {
-      "query": "مشاهدة مباراة ريال مدريد وأتلتيك بلباو real madrid vs bilbao علي قناة beIN SPORTS 3 في الدوري الإسباني",
-      "normalized": "مشاهدة مباراة ریال مدرید وأتلتیک بلباو real madrid vs bilbao علی قناة bein sports 3 فی الدوری الإسبانی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:18:35.849Z",
-      "lastAttemptAt": "2026-12-06T15:19:27.900Z",
-      "lastError": null,
-      "trendTitle": "أتلتيك بيلباو ضد الريال",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:00:00 -0800",
-      "trendKeywords": [
-        "أتلتیک",
-        "بیلباو",
-        "ضد",
-        "الریال"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:19:27.900Z"
-    },
-    "معاهده": {
-      "query": "معاهده",
-      "normalized": "معاهده",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 245,
-      "createdAt": "2026-12-06T15:18:35.849Z",
-      "lastAttemptAt": "2026-12-06T15:19:27.908Z",
-      "lastError": null,
-      "trendTitle": "معاهده",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sun, 6 Dec 2026 06:40:00 -0800",
-      "trendKeywords": [
-        "معاهده"
-      ],
-      "lastTrendSeenAt": "2026-12-06T15:58:39.933Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:19:27.908Z"
-    },
-    "ابلاغ قانون الحاق به توافق همکاری سه جانبه عربستان ترکیه پاکستان": {
-      "query": "ابلاغ قانون الحاق به توافق همکاری سه جانبه عربستان، ترکیه پاکستان",
-      "normalized": "ابلاغ قانون الحاق به توافق همکاری سه جانبه عربستان ترکیه پاکستان",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:18:35.849Z",
-      "lastAttemptAt": "2026-12-06T15:19:27.908Z",
-      "lastError": null,
-      "trendTitle": "معاهده",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sun, 6 Dec 2026 06:40:00 -0800",
-      "trendKeywords": [
-        "معاهده"
-      ],
-      "lastTrendSeenAt": "2026-12-06T15:58:39.933Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:19:27.908Z"
-    },
-    "معاهده مکه با توافق دفاعی مکه چه تفاوتی دارد": {
-      "query": "معاهده مکه با توافق دفاعی مکه چه تفاوتی دارد؟",
-      "normalized": "معاهده مکه با توافق دفاعی مکه چه تفاوتی دارد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:18:35.849Z",
-      "lastAttemptAt": "2026-12-06T15:19:27.908Z",
-      "lastError": null,
-      "trendTitle": "معاهده",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sun, 6 Dec 2026 06:40:00 -0800",
-      "trendKeywords": [
-        "معاهده"
-      ],
-      "lastTrendSeenAt": "2026-12-06T15:58:39.933Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:19:27.908Z"
-    },
-    "نساجی مازندران": {
-      "query": "نساجی مازندران",
-      "normalized": "نساجی مازندران",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 260,
-      "createdAt": "2026-12-06T15:18:35.849Z",
-      "lastAttemptAt": "2026-12-06T15:19:27.917Z",
-      "lastError": null,
-      "trendTitle": "نساجی مازندران",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sun, 6 Dec 2026 06:50:00 -0800",
-      "trendKeywords": [
-        "نساجی",
-        "مازندران"
-      ],
-      "lastTrendSeenAt": "2026-12-06T15:58:39.933Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:19:27.917Z"
-    },
-    "طلسم گل شماره 250 در قائمشهر شکست پنالتی به یادماندنی": {
-      "query": "طلسم گل شماره 250 در قائمشهر شکست؛ پنالتی به یادماندنی",
-      "normalized": "طلسم گل شماره 250 در قائمشهر شکست پنالتی به یادماندنی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:18:35.849Z",
-      "lastAttemptAt": "2026-12-06T15:19:27.917Z",
-      "lastError": null,
-      "trendTitle": "نساجی مازندران",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sun, 6 Dec 2026 06:50:00 -0800",
-      "trendKeywords": [
-        "نساجی",
-        "مازندران"
-      ],
-      "lastTrendSeenAt": "2026-12-06T15:58:39.933Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:19:27.917Z"
-    },
-    "دقیقی سهم من از پیروزی نساجی کم ترین بود بازیکنانم فوق العاده تلاش کردند": {
-      "query": "دقیقی: سهم من از پیروزی نساجی کم‌ترین بود/ بازیکنانم فوق‌العاده تلاش کردند",
-      "normalized": "دقیقی سهم من از پیروزی نساجی کم ترین بود بازیکنانم فوق العاده تلاش کردند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:18:35.849Z",
-      "lastAttemptAt": "2026-12-06T15:19:27.917Z",
-      "lastError": null,
-      "trendTitle": "نساجی مازندران",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sun, 6 Dec 2026 06:50:00 -0800",
-      "trendKeywords": [
-        "نساجی",
-        "مازندران"
-      ],
-      "lastTrendSeenAt": "2026-12-06T15:58:39.933Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:19:27.917Z"
-    },
-    "تاتنهام مقابل آرسنال": {
-      "query": "تاتنهام مقابل آرسنال",
-      "normalized": "تاتنهام مقابل آرسنال",
-      "nextPage": 11,
-      "complete": true,
-      "pagesFetched": 10,
-      "videosSeen": 156,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.711Z",
-      "lastError": null,
-      "trendTitle": "تاتنهام مقابل آرسنال",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:40:00 -0800",
-      "trendKeywords": [
-        "تاتنهام",
-        "مقابل",
-        "آرسنال"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.711Z"
-    },
-    "تجربه آرتتا آرزوی دزربی صندلی بازی در شمال لندن": {
-      "query": "تجربه آرتتا، آرزوی دزربی؛ «صندلی‌بازی» در شمال لندن",
-      "normalized": "تجربه آرتتا آرزوی دزربی صندلی بازی در شمال لندن",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.711Z",
-      "lastError": null,
-      "trendTitle": "تاتنهام مقابل آرسنال",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:40:00 -0800",
-      "trendKeywords": [
-        "تاتنهام",
-        "مقابل",
-        "آرسنال"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.711Z"
-    },
-    "ضعیف ترین کورس قهرمانی سال های اخیر آرسنال تنها رقیب خودش": {
-      "query": "ضعیف‌ترین کورس قهرمانی سال‌های اخیر/ آرسنال تنها رقیب خودش",
-      "normalized": "ضعیف ترین کورس قهرمانی سال های اخیر آرسنال تنها رقیب خودش",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.711Z",
-      "lastError": null,
-      "trendTitle": "تاتنهام مقابل آرسنال",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:40:00 -0800",
-      "trendKeywords": [
-        "تاتنهام",
-        "مقابل",
-        "آرسنال"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.711Z"
-    },
-    "spurs vs arsenal": {
-      "query": "spurs vs arsenal",
-      "normalized": "spurs vs arsenal",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.711Z",
-      "lastError": null,
-      "trendTitle": "spurs vs arsenal",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:40:00 -0800",
-      "trendKeywords": [
-        "spurs",
-        "vs",
-        "arsenal"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.711Z"
-    },
     "team news rice havertz and eze start the derby": {
       "query": "Team news: Rice, Havertz and Eze start the derby",
       "normalized": "team news rice havertz and eze start the derby",
@@ -1538,240 +1202,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-06T20:16:19.307Z"
     },
-    "antonin kinsky says tottenham approach will not change against champions arsenal": {
-      "query": "Antonin Kinsky says Tottenham approach will not change against champions Arsenal",
-      "normalized": "antonin kinsky says tottenham approach will not change against champions arsenal",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.711Z",
-      "lastError": null,
-      "trendTitle": "spurs vs arsenal",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:40:00 -0800",
-      "trendKeywords": [
-        "spurs",
-        "vs",
-        "arsenal"
-      ],
-      "lastTrendSeenAt": "2026-12-06T15:58:39.933Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.711Z"
-    },
-    "بازی رئال مادرید امشب": {
-      "query": "بازی رئال مادرید امشب",
-      "normalized": "بازی رئال مادرید امشب",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 12,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.712Z",
-      "lastError": null,
-      "trendTitle": "بازی رئال مادرید امشب",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:30:00 -0800",
-      "trendKeywords": [
-        "بازی",
-        "رئال",
-        "مادرید",
-        "امشب"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.712Z"
-    },
-    "برجام با اجرای محمدرضا احمدی و فیروز کریمی": {
-      "query": "برجام با اجرای محمدرضا احمدی و فیروز کریمی",
-      "normalized": "برجام با اجرای محمدرضا احمدی و فیروز کریمی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.712Z",
-      "lastError": null,
-      "trendTitle": "بازی رئال مادرید امشب",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:30:00 -0800",
-      "trendKeywords": [
-        "بازی",
-        "رئال",
-        "مادرید",
-        "امشب"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.712Z"
-    },
-    "ساعت پخش برنامه برجام اعلام شد": {
-      "query": "ساعت پخش برنامه برجام اعلام شد",
-      "normalized": "ساعت پخش برنامه برجام اعلام شد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.712Z",
-      "lastError": null,
-      "trendTitle": "بازی رئال مادرید امشب",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:30:00 -0800",
-      "trendKeywords": [
-        "بازی",
-        "رئال",
-        "مادرید",
-        "امشب"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.712Z"
-    },
-    "مباراة athletic vs real madrid مبابی علی مقاعد البدلاء": {
-      "query": "مباراة athletic vs real madrid.. مبابي على مقاعد البدلاء",
-      "normalized": "مباراة athletic vs real madrid مبابی علی مقاعد البدلاء",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.712Z",
-      "lastError": null,
-      "trendTitle": "أتلتيك بيلباو ضد الريال",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:00:00 -0800",
-      "trendKeywords": [
-        "أتلتیک",
-        "بیلباو",
-        "ضد",
-        "الریال"
-      ],
-      "lastTrendSeenAt": "2026-12-06T15:58:39.933Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.712Z"
-    },
-    "لاتزیو": {
-      "query": "لاتزیو",
-      "normalized": "لاتزیو",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 277,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.715Z",
-      "lastError": null,
-      "trendTitle": "لاتزیو",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:40:00 -0800",
-      "trendKeywords": [
-        "لاتزیو"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.715Z"
-    },
-    "رقابت لاتزیو و ناپولی برای جذب هافبک چلسی": {
-      "query": "رقابت لاتزیو و ناپولی برای جذب هافبک چلسی",
-      "normalized": "رقابت لاتزیو و ناپولی برای جذب هافبک چلسی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.715Z",
-      "lastError": null,
-      "trendTitle": "لاتزیو",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:40:00 -0800",
-      "trendKeywords": [
-        "لاتزیو"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.715Z"
-    },
-    "لغزش مدعیان به سود لاتسیو فرصت طلایی برای پرواز عقاب ها": {
-      "query": "لغزش مدعیان به سود لاتسیو؛ فرصت طلایی برای پرواز عقاب‌ها",
-      "normalized": "لغزش مدعیان به سود لاتسیو فرصت طلایی برای پرواز عقاب ها",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.715Z",
-      "lastError": null,
-      "trendTitle": "لاتزیو",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:40:00 -0800",
-      "trendKeywords": [
-        "لاتزیو"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.715Z"
-    },
-    "ثبت نام ایران خودرو آذر ۱۴۰۵": {
-      "query": "ثبت نام ایران خودرو آذر ۱۴۰۵",
-      "normalized": "ثبت نام ایران خودرو آذر ۱۴۰۵",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 5,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.715Z",
-      "lastError": null,
-      "trendTitle": "ثبت نام ایران خودرو آذر ۱۴۰۵",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:30:00 -0800",
-      "trendKeywords": [
-        "ثبت",
-        "نام",
-        "ایران",
-        "خودرو",
-        "آذر",
-        "۱۴۰۵"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.715Z"
-    },
-    "ثبت نام ایران خودرو آذر": {
-      "query": "ثبت نام ایران خودرو آذر",
-      "normalized": "ثبت نام ایران خودرو آذر",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 57,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.716Z",
-      "lastError": null,
-      "trendTitle": "ثبت نام ایران خودرو آذر ۱۴۰۵",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:30:00 -0800",
-      "trendKeywords": [
-        "ثبت",
-        "نام",
-        "ایران",
-        "خودرو",
-        "آذر",
-        "۱۴۰۵"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.716Z"
-    },
     "آغاز دور جدید ثبت نام خودروهای وارداتی از امروز ۱۵ آذر ۱۴۰۵": {
       "query": "آغاز دور جدید ثبت‌نام خودروهای وارداتی از امروز ۱۵ آذر ۱۴۰۵",
       "normalized": "آغاز دور جدید ثبت نام خودروهای وارداتی از امروز ۱۵ آذر ۱۴۰۵",
@@ -1796,232 +1226,6 @@
       "completedAt": "2026-12-06T18:36:42.876Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-06T18:36:42.876Z"
-    },
-    "سوگل خلیق": {
-      "query": "سوگل خلیق",
-      "normalized": "سوگل خلیق",
-      "nextPage": 14,
-      "complete": true,
-      "pagesFetched": 13,
-      "videosSeen": 199,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.719Z",
-      "lastError": null,
-      "trendTitle": "سوگل خلیق",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:00:00 -0800",
-      "trendKeywords": [
-        "سوگل",
-        "خلیق"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.719Z"
-    },
-    "چند قاب دلنشین از سوگل خلیق در حال وهوای پاییز": {
-      "query": "چند قاب دلنشین از سوگل خلیق در حال‌وهوای پاییز",
-      "normalized": "چند قاب دلنشین از سوگل خلیق در حال وهوای پاییز",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T15:58:39.933Z",
-      "lastAttemptAt": "2026-12-06T15:59:30.719Z",
-      "lastError": null,
-      "trendTitle": "سوگل خلیق",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:00:00 -0800",
-      "trendKeywords": [
-        "سوگل",
-        "خلیق"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T15:59:30.719Z"
-    },
-    "بازی رئال": {
-      "query": "بازی رئال",
-      "normalized": "بازی رئال",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 233,
-      "createdAt": "2026-12-06T16:15:31.572Z",
-      "lastAttemptAt": "2026-12-06T16:16:08.160Z",
-      "lastError": null,
-      "trendTitle": "بازی رئال",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:50:00 -0800",
-      "trendKeywords": [
-        "بازی",
-        "رئال"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T16:16:08.160Z"
-    },
-    "فوتبال اتلتیک بیلبائو رئال مادرید گزارش علیرضا رحیم زاده": {
-      "query": "فوتبال اتلتیک بیلبائو - رئال مادرید (گزارش علیرضا رحیم زاده)",
-      "normalized": "فوتبال اتلتیک بیلبائو رئال مادرید گزارش علیرضا رحیم زاده",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T16:15:31.572Z",
-      "lastAttemptAt": "2026-12-06T16:16:08.160Z",
-      "lastError": null,
-      "trendTitle": "بازی رئال",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:50:00 -0800",
-      "trendKeywords": [
-        "بازی",
-        "رئال"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T16:16:08.160Z"
-    },
-    "خلاصه بازی ویارئال ٣ رئال سوسیداد ۱": {
-      "query": "خلاصه بازی ویارئال ٣ - رئال سوسیداد ۱",
-      "normalized": "خلاصه بازی ویارئال ٣ رئال سوسیداد ۱",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 2,
-      "createdAt": "2026-12-06T16:15:31.572Z",
-      "lastAttemptAt": "2026-12-06T16:16:08.160Z",
-      "lastError": null,
-      "trendTitle": "بازی رئال",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:50:00 -0800",
-      "trendKeywords": [
-        "بازی",
-        "رئال"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T16:16:08.160Z"
-    },
-    "سقوط اف ۱۶": {
-      "query": "سقوط اف ۱۶",
-      "normalized": "سقوط اف ۱۶",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 6,
-      "videosSeen": 81,
-      "createdAt": "2026-12-06T16:15:31.572Z",
-      "lastAttemptAt": "2026-12-06T16:16:08.162Z",
-      "lastError": null,
-      "trendTitle": "سقوط اف ۱۶",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:50:00 -0800",
-      "trendKeywords": [
-        "سقوط",
-        "اف",
-        "۱۶"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T16:16:08.162Z"
-    },
-    "سقوط جنگنده آمریکایی در تنگه هرمز و غافلگیری مقامات ایرانی آمریکا احتمال آتش خودی را بررسی می کند": {
-      "query": "سقوط جنگنده آمریکایی در تنگه هرمز و «غافلگیری» مقامات ایرانی؛ آمریکا احتمال آتش خودی را بررسی می‌کند",
-      "normalized": "سقوط جنگنده آمریکایی در تنگه هرمز و غافلگیری مقامات ایرانی آمریکا احتمال آتش خودی را بررسی می کند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T16:15:31.572Z",
-      "lastAttemptAt": "2026-12-06T16:16:08.162Z",
-      "lastError": null,
-      "trendTitle": "سقوط اف ۱۶",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:50:00 -0800",
-      "trendKeywords": [
-        "سقوط",
-        "اف",
-        "۱۶"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T16:16:08.162Z"
-    },
-    "سی ان ان شنود مکالمات مقامات جمهوری اسلامی نشان می دهد آنان از سقوط اف ۱۶ غافلگیر شدند": {
-      "query": "سی‌ان‌ان: شنود مکالمات مقامات جمهوری اسلامی نشان می‌دهد آنان از سقوط اف-۱۶ غافلگیر شدند",
-      "normalized": "سی ان ان شنود مکالمات مقامات جمهوری اسلامی نشان می دهد آنان از سقوط اف ۱۶ غافلگیر شدند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T16:15:31.572Z",
-      "lastAttemptAt": "2026-12-06T16:16:08.162Z",
-      "lastError": null,
-      "trendTitle": "سقوط اف ۱۶",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:50:00 -0800",
-      "trendKeywords": [
-        "سقوط",
-        "اف",
-        "۱۶"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T16:16:08.162Z"
-    },
-    "paddy power tottenham v arsenal offer get 50 1 for over 0 5 goals": {
-      "query": "Paddy Power Tottenham v Arsenal Offer | Get 50/1 for Over 0.5 Goals",
-      "normalized": "paddy power tottenham v arsenal offer get 50 1 for over 0 5 goals",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T16:15:31.572Z",
-      "lastAttemptAt": "2026-12-06T16:16:08.162Z",
-      "lastError": null,
-      "trendTitle": "spurs vs arsenal",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:40:00 -0800",
-      "trendKeywords": [
-        "spurs",
-        "vs",
-        "arsenal"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T16:16:08.162Z"
-    },
-    "مشاهدة مباراة ریال مدرید وأتلتیک بیلباو الیوم الموعد والقنوات الناقلة": {
-      "query": "مشاهدة مباراة ريال مدريد وأتلتيك بيلباو اليوم.. الموعد والقنوات الناقلة",
-      "normalized": "مشاهدة مباراة ریال مدرید وأتلتیک بیلباو الیوم الموعد والقنوات الناقلة",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T16:15:31.572Z",
-      "lastAttemptAt": "2026-12-06T16:16:08.163Z",
-      "lastError": null,
-      "trendTitle": "أتلتيك بيلباو ضد الريال",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 07:00:00 -0800",
-      "trendKeywords": [
-        "أتلتیک",
-        "بیلباو",
-        "ضد",
-        "الریال"
-      ],
-      "lastTrendSeenAt": "2026-12-06T16:15:31.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T16:16:08.163Z"
     },
     "تعطیلی مدارس دوشنبه ۱۶ آذر ۱۴۰۵": {
       "query": "تعطیلی مدارس دوشنبه ۱۶ آذر ۱۴۰۵",
@@ -2724,24 +1928,25 @@
     "بهرام افشاری": {
       "query": "بهرام افشاری",
       "normalized": "بهرام افشاری",
-      "nextPage": 18,
-      "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 292,
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 20,
+      "videosSeen": 331,
       "createdAt": "2026-12-06T17:35:19.019Z",
-      "lastAttemptAt": "2026-12-06T17:36:07.027Z",
-      "lastError": null,
+      "lastAttemptAt": "2026-12-09T16:17:53.477Z",
+      "lastError": "page.evaluate: TimeoutError: signal timed out",
       "trendTitle": "بهرام افشاری",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 6 Dec 2026 09:00:00 -0800",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
       "trendKeywords": [
         "بهرام",
         "افشاری"
       ],
-      "lastTrendSeenAt": "2026-12-06T17:35:19.019Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T17:36:07.027Z"
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
+      "activeInLatestFeed": true,
+      "termination": "request_failed",
+      "completedAt": "2026-12-06T17:36:07.027Z",
+      "refreshOnly": true
     },
     "بازیگران سریال پایتخت برای آغاز ساخت فصل هشتم به تاجیکستان رفتند ببینید": {
       "query": "بازیگران سریال «پایتخت» برای آغاز ساخت فصل هشتم به تاجیکستان رفتند | ببینید",
@@ -19709,7 +18914,7 @@
         "قیمت",
         "ریپل"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.108Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T15:16:31.662Z",
@@ -19733,7 +18938,7 @@
         "قیمت",
         "ریپل"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.108Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T15:16:31.662Z",
@@ -24152,7 +23357,7 @@
         "گل",
         "گهر"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T15:37:34.306Z",
@@ -29642,7 +28847,7 @@
         "مرکزی"
       ],
       "lastTrendSeenAt": "2026-12-09T15:57:11.108Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T15:57:44.124Z",
       "refreshOnly": false,
@@ -29695,68 +28900,73 @@
     "شهلا ریاحی": {
       "query": "شهلا ریاحی",
       "normalized": "شهلا ریاحی",
-      "nextPage": 16,
-      "complete": true,
-      "pagesFetched": 15,
-      "videosSeen": 234,
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 18,
+      "videosSeen": 273,
       "createdAt": "2026-12-09T14:59:56.398Z",
-      "lastAttemptAt": "2026-12-09T15:01:07.984Z",
-      "lastError": null,
+      "lastAttemptAt": "2026-12-09T16:17:53.478Z",
+      "lastError": "page.evaluate: TimeoutError: signal timed out",
       "trendTitle": "شهلا ریاحی",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
       "trendKeywords": [
         "شهلا",
         "ریاحی"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.108Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-09T15:01:07.984Z"
+      "termination": "request_failed",
+      "completedAt": "2026-12-09T15:01:07.984Z",
+      "refreshOnly": true
     },
     "شهلا ریاحی در ۸۹سالگی و در حاشیه یک مراسم سال ۱۳۹۴": {
       "query": "«شهلا ریاحی» در ۸۹سالگی و در حاشیه یک مراسم؛ سال ۱۳۹۴",
       "normalized": "شهلا ریاحی در ۸۹سالگی و در حاشیه یک مراسم سال ۱۳۹۴",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-09T14:59:56.398Z",
-      "lastAttemptAt": "2026-12-09T15:01:07.984Z",
+      "lastAttemptAt": "2026-12-09T16:17:53.478Z",
       "lastError": null,
       "trendTitle": "شهلا ریاحی",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
       "trendKeywords": [
         "شهلا",
         "ریاحی"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.108Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-09T15:01:07.984Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-09T16:17:53.478Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-09T16:17:53.478Z"
     },
     "عکس سفر زمان شهلا ریاحی با تیپ و ظاهر متفاوت در دهه ۷۰ شمسی": {
       "query": "عکس| سفر زمان؛ «شهلا ریاحی» با تیپ و ظاهر متفاوت در دهه ۷۰ شمسی",
       "normalized": "عکس سفر زمان شهلا ریاحی با تیپ و ظاهر متفاوت در دهه ۷۰ شمسی",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-09T14:59:56.398Z",
-      "lastAttemptAt": "2026-12-09T15:01:07.985Z",
+      "lastAttemptAt": "2026-12-09T16:17:53.478Z",
       "lastError": null,
       "trendTitle": "شهلا ریاحی",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
       "trendKeywords": [
         "شهلا",
         "ریاحی"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-09T15:01:07.985Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-09T16:17:53.478Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-09T16:17:53.478Z"
     },
     "رئیس جمهوری ۲ عضو جدید در هیئت عالی بانک مرکزی منصوب کرد": {
       "query": "رئیس‌جمهوری ۲ عضو جدید در هیئت عالی بانک مرکزی منصوب کرد",
@@ -29847,13 +29057,13 @@
     "مت ریوز": {
       "query": "مت ریوز",
       "normalized": "مت ریوز",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 282,
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 18,
+      "videosSeen": 302,
       "createdAt": "2026-12-09T14:59:56.398Z",
-      "lastAttemptAt": "2026-12-09T15:01:07.995Z",
-      "lastError": null,
+      "lastAttemptAt": "2026-12-09T16:17:53.479Z",
+      "lastError": "page.evaluate: TimeoutError: signal timed out",
       "trendTitle": "مت ریوز",
       "trendTraffic": 200,
       "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
@@ -29861,10 +29071,11 @@
         "مت",
         "ریوز"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-09T15:01:07.995Z"
+      "termination": "request_failed",
+      "completedAt": "2026-12-09T15:01:07.995Z",
+      "refreshOnly": true
     },
     "اختلاف مت ریوز با جیمز گان بر سر حضور رابرت پتینسون در دنیای سینمایی دی سی فاش شد": {
       "query": "اختلاف مت ریوز با جیمز گان بر سر حضور رابرت پتینسون در دنیای سینمایی دی‌سی فاش شد",
@@ -29891,12 +29102,12 @@
     "ماجرای دعوای پشت پرده بتمن مت ریوز منتظر اخراج جیمز گان از دی سی بود": {
       "query": "ماجرای دعوای پشت‌پرده بتمن؛ مت ریوز منتظر اخراج جیمز گان از دی‌سی بود",
       "normalized": "ماجرای دعوای پشت پرده بتمن مت ریوز منتظر اخراج جیمز گان از دی سی بود",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-09T14:59:56.398Z",
-      "lastAttemptAt": "2026-12-09T15:01:07.995Z",
+      "lastAttemptAt": "2026-12-09T16:17:53.479Z",
       "lastError": null,
       "trendTitle": "مت ریوز",
       "trendTraffic": 200,
@@ -29905,21 +29116,23 @@
         "مت",
         "ریوز"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-09T15:01:07.995Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-09T16:17:53.479Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-09T16:17:53.479Z"
     },
     "مصاحبه عراقچی با تاکر کارلسون": {
       "query": "مصاحبه عراقچی با تاکر کارلسون",
       "normalized": "مصاحبه عراقچی با تاکر کارلسون",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 4,
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 5,
       "videosSeen": 26,
       "createdAt": "2026-12-09T14:59:56.398Z",
-      "lastAttemptAt": "2026-12-09T15:01:07.996Z",
-      "lastError": null,
+      "lastAttemptAt": "2026-12-09T16:17:53.479Z",
+      "lastError": "page.evaluate: TimeoutError: signal timed out",
       "trendTitle": "مصاحبه عراقچی با تاکر کارلسون",
       "trendTraffic": 100,
       "trendPublishedAt": "Wed, 9 Dec 2026 06:20:00 -0800",
@@ -29929,21 +29142,22 @@
         "تاکر",
         "کارلسون"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-09T15:01:07.996Z"
+      "termination": "request_failed",
+      "completedAt": "2026-12-09T15:01:07.996Z",
+      "refreshOnly": true
     },
     "مصاحبه عراقچی تاکر کارلسون": {
       "query": "مصاحبه عراقچی تاکر کارلسون",
       "normalized": "مصاحبه عراقچی تاکر کارلسون",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 4,
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 5,
       "videosSeen": 27,
       "createdAt": "2026-12-09T14:59:56.398Z",
-      "lastAttemptAt": "2026-12-09T15:01:07.997Z",
-      "lastError": null,
+      "lastAttemptAt": "2026-12-09T16:17:53.479Z",
+      "lastError": "page.evaluate: TimeoutError: signal timed out",
       "trendTitle": "مصاحبه عراقچی با تاکر کارلسون",
       "trendTraffic": 100,
       "trendPublishedAt": "Wed, 9 Dec 2026 06:20:00 -0800",
@@ -29953,20 +29167,21 @@
         "تاکر",
         "کارلسون"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-09T15:01:07.997Z"
+      "termination": "request_failed",
+      "completedAt": "2026-12-09T15:01:07.997Z",
+      "refreshOnly": true
     },
     "عراقچی زمان آن است که آمریکا تصمیم خود را بگیرد ترامپ نیازی به تعامل با ایران نداریم": {
       "query": "عراقچی: زمان آن است که آمریکا تصمیم خود را بگیرد؛ ترامپ: نیازی به تعامل با ایران نداریم",
       "normalized": "عراقچی زمان آن است که آمریکا تصمیم خود را بگیرد ترامپ نیازی به تعامل با ایران نداریم",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-09T14:59:56.398Z",
-      "lastAttemptAt": "2026-12-09T15:01:07.997Z",
+      "lastAttemptAt": "2026-12-09T16:17:53.479Z",
       "lastError": null,
       "trendTitle": "مصاحبه عراقچی با تاکر کارلسون",
       "trendTraffic": 100,
@@ -29977,10 +29192,12 @@
         "تاکر",
         "کارلسون"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-09T15:01:07.997Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-09T16:17:53.479Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-09T16:17:53.479Z"
     },
     "قطر وهولندا توقعان 3 مذکرات تفاهم بحضور الأمیر والملک فی الدوحة": {
       "query": "قطر وهولندا توقعان 3 مذكرات تفاهم بحضور الأمير والملك في الدوحة",
@@ -29999,7 +29216,7 @@
         "دوحه"
       ],
       "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:16:31.662Z"
     },
@@ -30020,7 +29237,7 @@
         "دوحه"
       ],
       "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:16:31.662Z"
     },
@@ -30041,7 +29258,7 @@
         "مت",
         "ریوز"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:16:31.662Z"
@@ -30062,7 +29279,7 @@
       "trendKeywords": [
         "دستمزد"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:37:34.312Z"
@@ -30083,7 +29300,7 @@
       "trendKeywords": [
         "دستمزد"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:37:34.312Z"
@@ -30104,7 +29321,7 @@
       "trendKeywords": [
         "دستمزد"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:37:34.312Z"
@@ -30126,7 +29343,7 @@
         "گل",
         "گهر"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:37:34.322Z"
@@ -30169,7 +29386,7 @@
       "trendKeywords": [
         "اوکراین"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:37:34.326Z"
@@ -30190,7 +29407,7 @@
       "trendKeywords": [
         "اوکراین"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:37:34.326Z"
@@ -30227,12 +29444,12 @@
       "lastAttemptAt": "2026-12-09T15:37:34.327Z",
       "lastError": null,
       "trendTitle": "اریکسن",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Wed, 9 Dec 2026 07:00:00 -0800",
       "trendKeywords": [
         "اریکسن"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:37:34.327Z"
@@ -30297,7 +29514,7 @@
         "مرکزی"
       ],
       "lastTrendSeenAt": "2026-12-09T15:57:11.108Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:57:44.124Z"
     },
@@ -30319,7 +29536,7 @@
         "مرکزی"
       ],
       "lastTrendSeenAt": "2026-12-09T15:57:11.108Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:57:44.124Z"
     },
@@ -30340,7 +29557,7 @@
         "گل",
         "گهر"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:57:44.124Z"
@@ -30356,12 +29573,12 @@
       "lastAttemptAt": "2026-12-09T15:57:44.124Z",
       "lastError": null,
       "trendTitle": "اریکسن",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Wed, 9 Dec 2026 07:00:00 -0800",
       "trendKeywords": [
         "اریکسن"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:57:44.124Z"
@@ -30377,12 +29594,12 @@
       "lastAttemptAt": "2026-12-09T15:57:44.124Z",
       "lastError": null,
       "trendTitle": "اریکسن",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Wed, 9 Dec 2026 07:00:00 -0800",
       "trendKeywords": [
         "اریکسن"
       ],
-      "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:57:44.124Z"
@@ -30404,9 +29621,116 @@
         "اوکراین"
       ],
       "lastTrendSeenAt": "2026-12-09T15:57:11.109Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-09T15:57:44.124Z"
+    },
+    "أبو ریدة اتفاق مبدئی مع قطر لاستضافة السوبر المصری": {
+      "query": "أبو ريدة: اتفاق مبدئي مع قطر لاستضافة السوبر المصري",
+      "normalized": "أبو ریدة اتفاق مبدئی مع قطر لاستضافة السوبر المصری",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-09T16:16:11.702Z",
+      "lastAttemptAt": "2026-12-09T16:17:53.479Z",
+      "lastError": null,
+      "trendTitle": "دوحه",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
+      "trendKeywords": [
+        "دوحه"
+      ],
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-09T16:17:53.479Z"
+    },
+    "شوبیر الأهلی العقبة الوحیدة فی السوبر المصری حتی الآن": {
+      "query": "شوبير: الأهلي العقبة الوحيدة في السوبر المصري حتى الآن...",
+      "normalized": "شوبیر الأهلی العقبة الوحیدة فی السوبر المصری حتی الآن",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-09T16:16:11.702Z",
+      "lastAttemptAt": "2026-12-09T16:17:53.479Z",
+      "lastError": null,
+      "trendTitle": "دوحه",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
+      "trendKeywords": [
+        "دوحه"
+      ],
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-09T16:17:53.479Z"
+    },
+    "محسن تنابنده ساخت فصل هشتم پایتخت را تایید کرد سفر نقی و ارسطو به کشور تاجیکستان": {
+      "query": "محسن تنابنده ساخت فصل هشتم «پایتخت» را تایید کرد | سفر نقی و ارسطو به کشور تاجیکستان",
+      "normalized": "محسن تنابنده ساخت فصل هشتم پایتخت را تایید کرد سفر نقی و ارسطو به کشور تاجیکستان",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-09T16:16:11.702Z",
+      "lastAttemptAt": "2026-12-09T16:17:53.479Z",
+      "lastError": null,
+      "trendTitle": "بهرام افشاری",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+      "trendKeywords": [
+        "بهرام",
+        "افشاری"
+      ],
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-09T16:17:53.479Z"
+    },
+    "کلاه های تاجیکی بر سر پایتختی ها": {
+      "query": "کلاه‌های تاجیکی بر سر «پایتختی‌ها»",
+      "normalized": "کلاه های تاجیکی بر سر پایتختی ها",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-09T16:16:11.702Z",
+      "lastAttemptAt": "2026-12-09T16:17:53.479Z",
+      "lastError": null,
+      "trendTitle": "بهرام افشاری",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+      "trendKeywords": [
+        "بهرام",
+        "افشاری"
+      ],
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-09T16:17:53.479Z"
+    },
+    "پوتین هدف تصرف کامل زاپوریژیا و دونتسک است حملات شبانه به اوکراین چهار کشته برجای گذاشت": {
+      "query": "پوتین: هدف تصرف کامل زاپوریژیا و دونتسک است؛ حملات شبانه به اوکراین چهار کشته برجای گذاشت",
+      "normalized": "پوتین هدف تصرف کامل زاپوریژیا و دونتسک است حملات شبانه به اوکراین چهار کشته برجای گذاشت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-09T16:16:11.702Z",
+      "lastAttemptAt": "2026-12-09T16:17:53.479Z",
+      "lastError": null,
+      "trendTitle": "اوکراین",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 9 Dec 2026 07:00:00 -0800",
+      "trendKeywords": [
+        "اوکراین"
+      ],
+      "lastTrendSeenAt": "2026-12-09T16:16:11.702Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-09T16:17:53.479Z"
     }
   },
   "items": {
@@ -75608,7 +74932,7 @@
       "visit_count": 75,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:33.317Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:49.229Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -75620,6 +74944,10 @@
         },
         {
           "at": "2026-12-09T15:00:33.317Z",
+          "value": 75
+        },
+        {
+          "at": "2026-12-09T16:16:49.229Z",
           "value": 75
         }
       ],
@@ -75650,7 +74978,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.972Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.477Z"
     },
     "i21UcAL": {
       "video_code": "i21UcAL",
@@ -86394,10 +85722,10 @@
       "sender_name": "زهره شاه حیدری",
       "category_id": 6,
       "duration": 64,
-      "visit_count": 20,
+      "visit_count": 21,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T05:36:30.068Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -86418,6 +85746,10 @@
         {
           "at": "2026-12-09T05:36:30.068Z",
           "value": 20
+        },
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 21
         }
       ],
       "playMetricHistory": [],
@@ -86445,9 +85777,20 @@
             "نیکخواه"
           ],
           "page": 2
+        },
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T05:36:37.868Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.475Z"
     },
     "s3kVh2X": {
       "video_code": "s3kVh2X",
@@ -86736,7 +86079,7 @@
       "visit_count": 8,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T05:36:32.706Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -86756,6 +86099,10 @@
         },
         {
           "at": "2026-12-09T05:36:32.706Z",
+          "value": 8
+        },
+        {
+          "at": "2026-12-09T16:16:46.857Z",
           "value": 8
         }
       ],
@@ -86784,9 +86131,20 @@
             "نیکخواه"
           ],
           "page": 4
+        },
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T05:36:37.870Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.475Z"
     },
     "v7DTqID": {
       "video_code": "v7DTqID",
@@ -101834,47 +101192,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-08T08:17:34.948Z"
     },
-    "Tz3WsLX": {
-      "video_code": "Tz3WsLX",
-      "title": "آهنگ عاشقانه لری / آهنگ عاشقانه خدا دونه دلم تنگه / آهنگ لری",
-      "sender_name": "عاشقانه ها",
-      "category_id": 9,
-      "duration": 59,
-      "visit_count": 15,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:23.298Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T16:35:56.848Z",
-          "value": 15
-        },
-        {
-          "at": "2026-12-09T15:00:23.298Z",
-          "value": 15
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دوحه",
-          "trendTitle": "دوحه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 7 Dec 2026 08:00:00 -0800",
-          "trendKeywords": [
-            "دوحه"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.957Z"
-    },
     "xZklzjG": {
       "video_code": "xZklzjG",
       "title": "ترانه یک دونه خدا بالا سرمه",
@@ -101995,7 +101312,7 @@
       "visit_count": 22,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-07T16:35:58.402Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:51.448Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -102003,6 +101320,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-07T16:35:58.402Z",
+          "value": 22
+        },
+        {
+          "at": "2026-12-09T16:16:51.448Z",
           "value": 22
         }
       ],
@@ -102021,7 +101342,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-07T16:36:12.151Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.475Z"
     },
     "nkHMUFs": {
       "video_code": "nkHMUFs",
@@ -103173,88 +102494,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-09T15:01:07.957Z"
     },
-    "KiynEQP": {
-      "video_code": "KiynEQP",
-      "title": "آموزش قلاب بافی آویز دونه برفی رنگی برای کریسمس",
-      "sender_name": "ساعت بافتنی",
-      "category_id": 7,
-      "duration": 253,
-      "visit_count": 13,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:23.298Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T17:47:17.658Z",
-          "value": 13
-        },
-        {
-          "at": "2026-12-09T15:00:23.298Z",
-          "value": 13
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دوحه",
-          "trendTitle": "دوحه",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 7 Dec 2026 08:00:00 -0800",
-          "trendKeywords": [
-            "دوحه"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.957Z"
-    },
-    "T2wrCWR": {
-      "video_code": "T2wrCWR",
-      "title": "دوره اوت لوک 2019 - تقویم های اضافی را ایجاد و به اشتراک بگذارید...",
-      "sender_name": "فیلم باز",
-      "category_id": 7,
-      "duration": 192,
-      "visit_count": 11,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:26.058Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T17:47:20.670Z",
-          "value": 11
-        },
-        {
-          "at": "2026-12-09T15:00:26.058Z",
-          "value": 11
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دوحه",
-          "trendTitle": "دوحه",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 7 Dec 2026 08:00:00 -0800",
-          "trendKeywords": [
-            "دوحه"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.958Z"
-    },
     "4yp3s9j": {
       "video_code": "4yp3s9j",
       "title": "کلیپ هوش مصنوعی / موسیقی/ آهنگ / آرامشبخش/موزیک ویدیو / ریمیکس / نوحه",
@@ -103264,7 +102503,7 @@
       "visit_count": 25,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:21.521Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:51.448Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -103277,6 +102516,10 @@
         {
           "at": "2026-12-09T15:00:21.521Z",
           "value": 25
+        },
+        {
+          "at": "2026-12-09T16:16:51.448Z",
+          "value": 25
         }
       ],
       "playMetricHistory": [],
@@ -103294,130 +102537,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.956Z"
-    },
-    "MwEQm8d": {
-      "video_code": "MwEQm8d",
-      "title": "هوش مصنوعی / موسیقی/ آهنگ / آرامشبخش/موزیک ویدیو / ریمیکس / نوحه 50",
-      "sender_name": "گوشی باز",
-      "category_id": 9,
-      "duration": 15,
-      "visit_count": 3,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:27.374Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T17:47:21.720Z",
-          "value": 3
-        },
-        {
-          "at": "2026-12-09T15:00:27.374Z",
-          "value": 3
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دوحه",
-          "trendTitle": "دوحه",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 7 Dec 2026 08:00:00 -0800",
-          "trendKeywords": [
-            "دوحه"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.960Z"
-    },
-    "Pwyo8L3": {
-      "video_code": "Pwyo8L3",
-      "title": "بازخوانی نوحه با نوای کاروان",
-      "sender_name": "محمدرضا اسدی",
-      "category_id": 8,
-      "duration": 149,
-      "visit_count": 10,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:27.374Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T17:47:21.720Z",
-          "value": 10
-        },
-        {
-          "at": "2026-12-09T15:00:27.374Z",
-          "value": 10
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دوحه",
-          "trendTitle": "دوحه",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 7 Dec 2026 08:00:00 -0800",
-          "trendKeywords": [
-            "دوحه"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.960Z"
-    },
-    "kUlA1Uq": {
-      "video_code": "kUlA1Uq",
-      "title": "کلیپ هوش مصنوعی / موسیقی/ آهنگ / آرامشبخش/موزیک ویدیو / ریمیکس / نوحه 2",
-      "sender_name": "x._.zahra79._.x",
-      "category_id": 9,
-      "duration": 19,
-      "visit_count": 16,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:27.374Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T17:47:21.720Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-09T15:00:27.374Z",
-          "value": 16
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دوحه",
-          "trendTitle": "دوحه",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 7 Dec 2026 08:00:00 -0800",
-          "trendKeywords": [
-            "دوحه"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.960Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.475Z"
     },
     "zWeX5BH": {
       "video_code": "zWeX5BH",
@@ -103501,47 +102621,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-09T15:01:07.960Z"
     },
-    "uUTfu8S": {
-      "video_code": "uUTfu8S",
-      "title": "کلیپ هوش مصنوعی / موسیقی/ آهنگ / آرامشبخش/موزیک ویدیو / ریمیکس / نوحه 41",
-      "sender_name": "فیلو فیلو",
-      "category_id": 9,
-      "duration": 15,
-      "visit_count": 17,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:27.374Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T17:47:21.720Z",
-          "value": 17
-        },
-        {
-          "at": "2026-12-09T15:00:27.374Z",
-          "value": 17
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دوحه",
-          "trendTitle": "دوحه",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 7 Dec 2026 08:00:00 -0800",
-          "trendKeywords": [
-            "دوحه"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.960Z"
-    },
     "Zvfi2Fu": {
       "video_code": "Zvfi2Fu",
       "title": "کلیپ هوش مصنوعی / موسیقی/ آهنگ / آرامشبخش/موزیک ویدیو / ریمیکس / نوحه 42",
@@ -103564,47 +102643,6 @@
         {
           "at": "2026-12-09T15:00:27.374Z",
           "value": 22
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دوحه",
-          "trendTitle": "دوحه",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 7 Dec 2026 08:00:00 -0800",
-          "trendKeywords": [
-            "دوحه"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.960Z"
-    },
-    "9hdO83w": {
-      "video_code": "9hdO83w",
-      "title": "کلیپ هوش مصنوعی / موسیقی/ آهنگ / آرامشبخش/موزیک ویدیو / ریمیکس / نوحه 43",
-      "sender_name": "فیلو فیلو",
-      "category_id": 9,
-      "duration": 12,
-      "visit_count": 11,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:27.374Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T17:47:21.720Z",
-          "value": 11
-        },
-        {
-          "at": "2026-12-09T15:00:27.374Z",
-          "value": 11
         }
       ],
       "playMetricHistory": [],
@@ -126092,59 +125130,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-08T07:37:11.332Z"
-    },
-    "eBcnawj": {
-      "video_code": "eBcnawj",
-      "title": "اجرای گروه 6797_0912004 موسیقی تهران . گروه موزیک زنده سنتور نوازی ویالن دف تمبک خواننده",
-      "sender_name": "عادل عبدالله پور",
-      "category_id": 9,
-      "duration": 60,
-      "visit_count": 14,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T14:20:21.755Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T07:36:34.155Z",
-          "value": 14
-        },
-        {
-          "at": "2026-12-09T14:20:21.755Z",
-          "value": 14
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "تعطیلی تهران",
-          "trendTitle": "تعطیلی تهران",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Mon, 7 Dec 2026 23:00:00 -0800",
-          "trendKeywords": [
-            "تعطیلی",
-            "تهران"
-          ],
-          "page": 8
-        },
-        {
-          "query": "دمای تهران",
-          "trendTitle": "دمای تهران",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:00:00 -0800",
-          "trendKeywords": [
-            "دمای",
-            "تهران"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T14:20:26.169Z"
     },
     "GZFzmXo": {
       "video_code": "GZFzmXo",
@@ -167753,59 +166738,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-08T16:16:30.820Z"
-    },
-    "WTMnPhi": {
-      "video_code": "WTMnPhi",
-      "title": "دیجی ها در جاده مخصوص تمام تهران را به لرزه درآورده اند.mp4",
-      "sender_name": "محمد",
-      "category_id": 25,
-      "duration": 18,
-      "visit_count": 14,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T14:20:16.008Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T16:16:21.106Z",
-          "value": 14
-        },
-        {
-          "at": "2026-12-09T14:20:16.008Z",
-          "value": 14
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "جاده هراز",
-          "trendTitle": "جاده هراز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 8 Dec 2026 07:20:00 -0800",
-          "trendKeywords": [
-            "جاده",
-            "هراز"
-          ],
-          "page": 7
-        },
-        {
-          "query": "دمای تهران",
-          "trendTitle": "دمای تهران",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:00:00 -0800",
-          "trendKeywords": [
-            "دمای",
-            "تهران"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T14:20:26.166Z"
     },
     "yhpoaoX": {
       "video_code": "yhpoaoX",
@@ -240350,48 +239282,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-09T14:20:26.171Z"
     },
-    "pynwJHk": {
-      "video_code": "pynwJHk",
-      "title": "دیدنی 1558 ماجرای ارزی که بانک مرکزی به بالای",
-      "sender_name": "قاسم",
-      "category_id": 1,
-      "duration": 178,
-      "visit_count": 5,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:57:35.637Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T14:36:03.556Z",
-          "value": 5
-        },
-        {
-          "at": "2026-12-09T15:57:35.637Z",
-          "value": 5
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بانک مرکزی",
-          "trendTitle": "بانک مرکزی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:10:00 -0800",
-          "trendKeywords": [
-            "بانک",
-            "مرکزی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:57:44.121Z"
-    },
     "eDjDtpm": {
       "video_code": "eDjDtpm",
       "title": "کنترلر مرکزی خانه هوشمند اینوگی مدل 10286681",
@@ -240827,7 +239717,7 @@
       "visit_count": 12,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:21.521Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:51.448Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -240835,6 +239725,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-09T15:00:21.521Z",
+          "value": 12
+        },
+        {
+          "at": "2026-12-09T16:16:51.448Z",
           "value": 12
         }
       ],
@@ -240853,7 +239747,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.955Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.474Z"
     },
     "rUXvrne": {
       "video_code": "rUXvrne",
@@ -240864,7 +239758,7 @@
       "visit_count": 35,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:21.521Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:51.448Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -240872,6 +239766,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-09T15:00:21.521Z",
+          "value": 35
+        },
+        {
+          "at": "2026-12-09T16:16:51.448Z",
           "value": 35
         }
       ],
@@ -240890,7 +239788,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.955Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.474Z"
     },
     "p4D6N4r": {
       "video_code": "p4D6N4r",
@@ -240901,7 +239799,7 @@
       "visit_count": 14,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:21.521Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:51.448Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -240909,6 +239807,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-09T15:00:21.521Z",
+          "value": 14
+        },
+        {
+          "at": "2026-12-09T16:16:51.448Z",
           "value": 14
         }
       ],
@@ -240927,7 +239829,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.955Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.474Z"
     },
     "TiKfu91": {
       "video_code": "TiKfu91",
@@ -240938,7 +239840,7 @@
       "visit_count": 28,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:21.521Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:51.448Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -240946,6 +239848,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-09T15:00:21.521Z",
+          "value": 28
+        },
+        {
+          "at": "2026-12-09T16:16:51.448Z",
           "value": 28
         }
       ],
@@ -240964,7 +239870,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.955Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.474Z"
     },
     "4zqvGcz": {
       "video_code": "4zqvGcz",
@@ -240975,7 +239881,7 @@
       "visit_count": 6,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:21.521Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:51.448Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -240983,6 +239889,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-09T15:00:21.521Z",
+          "value": 6
+        },
+        {
+          "at": "2026-12-09T16:16:51.448Z",
           "value": 6
         }
       ],
@@ -241001,44 +239911,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.955Z"
-    },
-    "CNQa9lF": {
-      "video_code": "CNQa9lF",
-      "title": "کلیپ هوش مصنوعی / موسیقی/ آهنگ / آرامشبخش/موزیک ویدیو / ریمیکس / نوحه 54",
-      "sender_name": "فیلو فیلو",
-      "category_id": 9,
-      "duration": 26,
-      "visit_count": 18,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:21.521Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T15:00:21.521Z",
-          "value": 18
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دوحه",
-          "trendTitle": "دوحه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "دوحه"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.955Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.474Z"
     },
     "vRK5KLU": {
       "video_code": "vRK5KLU",
@@ -241049,7 +239922,7 @@
       "visit_count": 10,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:21.521Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:51.448Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -241057,6 +239930,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-09T15:00:21.521Z",
+          "value": 10
+        },
+        {
+          "at": "2026-12-09T16:16:51.448Z",
           "value": 10
         }
       ],
@@ -241075,7 +239952,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.955Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.474Z"
     },
     "9SVT7gd": {
       "video_code": "9SVT7gd",
@@ -241086,7 +239963,7 @@
       "visit_count": 15,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:21.521Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:51.448Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -241094,6 +239971,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-09T15:00:21.521Z",
+          "value": 15
+        },
+        {
+          "at": "2026-12-09T16:16:51.448Z",
           "value": 15
         }
       ],
@@ -241112,7 +239993,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.955Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.474Z"
     },
     "PFVVDGD": {
       "video_code": "PFVVDGD",
@@ -241123,7 +240004,7 @@
       "visit_count": 11,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:21.521Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:51.448Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -241131,6 +240012,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-09T15:00:21.521Z",
+          "value": 11
+        },
+        {
+          "at": "2026-12-09T16:16:51.448Z",
           "value": 11
         }
       ],
@@ -241149,7 +240034,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.956Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.475Z"
     },
     "vBTWSVU": {
       "video_code": "vBTWSVU",
@@ -241160,7 +240045,7 @@
       "visit_count": 20,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:21.521Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:51.448Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -241168,6 +240053,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-09T15:00:21.521Z",
+          "value": 20
+        },
+        {
+          "at": "2026-12-09T16:16:51.448Z",
           "value": 20
         }
       ],
@@ -241186,44 +240075,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.956Z"
-    },
-    "DulPGUv": {
-      "video_code": "DulPGUv",
-      "title": "دوره اوت لوک 2019 - تقویم های اضافی را ایجاد و به اشتراک بگذارید...",
-      "sender_name": "فیلو باز",
-      "category_id": 2,
-      "duration": 192,
-      "visit_count": 14,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:21.521Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T15:00:21.521Z",
-          "value": 14
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دوحه",
-          "trendTitle": "دوحه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "دوحه"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.956Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.475Z"
     },
     "rR7BaFm": {
       "video_code": "rR7BaFm",
@@ -241299,43 +240151,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-09T15:01:07.958Z"
     },
-    "KznpZWc": {
-      "video_code": "KznpZWc",
-      "title": "کلیپ هوش مصنوعی / موسیقی/ آهنگ / آرامشبخش/موزیک ویدیو / ریمیکس / نوحه 52",
-      "sender_name": "فیلو فیلو",
-      "category_id": 9,
-      "duration": 11,
-      "visit_count": 15,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:26.058Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T15:00:26.058Z",
-          "value": 15
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دوحه",
-          "trendTitle": "دوحه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "دوحه"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.958Z"
-    },
     "RUf39YO": {
       "video_code": "RUf39YO",
       "title": "آهنگ عاشقانه لری / آهنگ عاشقانه خدا دونه دلم تنگه / آهنگ لری",
@@ -241354,43 +240169,6 @@
         {
           "at": "2026-12-09T15:00:26.058Z",
           "value": 18
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دوحه",
-          "trendTitle": "دوحه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "دوحه"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.959Z"
-    },
-    "2fm9y1f": {
-      "video_code": "2fm9y1f",
-      "title": "کلیپ هوش مصنوعی / موسیقی/ آهنگ / آرامشبخش/موزیک ویدیو / ریمیکس / نوحه 57",
-      "sender_name": "فیلو فیلو",
-      "category_id": 9,
-      "duration": 10,
-      "visit_count": 13,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:26.058Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T15:00:26.058Z",
-          "value": 13
         }
       ],
       "playMetricHistory": [],
@@ -241484,44 +240262,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-09T15:01:07.960Z"
     },
-    "UYc3abi": {
-      "video_code": "UYc3abi",
-      "title": "یک نکته از دادگاه شهلا جاهد که بعد از ۲۴ سال توجه برانگیز شد",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 1,
-      "duration": 94,
-      "visit_count": 10,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:33.317Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T15:00:33.317Z",
-          "value": 10
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "شهلا ریاحی",
-          "trendTitle": "شهلا ریاحی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "شهلا",
-            "ریاحی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.970Z"
-    },
     "z59re3j": {
       "video_code": "z59re3j",
       "title": "کتایون ریاحی ومدیری",
@@ -241531,7 +240271,7 @@
       "visit_count": 3,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:33.317Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:49.229Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -241539,6 +240279,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-09T15:00:33.317Z",
+          "value": 3
+        },
+        {
+          "at": "2026-12-09T16:16:49.229Z",
           "value": 3
         }
       ],
@@ -241558,83 +240302,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.971Z"
-    },
-    "Vz4LGFY": {
-      "video_code": "Vz4LGFY",
-      "title": "بهنوش طباطبایی از عشقش به تختی و شهلا توکلی گفت",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 4,
-      "duration": 43,
-      "visit_count": 8,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:33.317Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T15:00:33.317Z",
-          "value": 8
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "شهلا ریاحی",
-          "trendTitle": "شهلا ریاحی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "شهلا",
-            "ریاحی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.971Z"
-    },
-    "WUqZXVI": {
-      "video_code": "WUqZXVI",
-      "title": "رونمایی دو کتاب تالیفی دکتر شهلا رضایی با موضوع زندگی نامه دو خیر مدرسه ساز (6آبان1405)",
-      "sender_name": "دکتر بهنام اسدی",
-      "category_id": 30,
-      "duration": 95,
-      "visit_count": 6,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:33.317Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T15:00:33.317Z",
-          "value": 6
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "شهلا ریاحی",
-          "trendTitle": "شهلا ریاحی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "شهلا",
-            "ریاحی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.971Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.477Z"
     },
     "Op01PtY": {
       "video_code": "Op01PtY",
@@ -241645,7 +240313,7 @@
       "visit_count": 58,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:43.061Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:17:14.069Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -241653,6 +240321,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-09T15:00:43.061Z",
+          "value": 58
+        },
+        {
+          "at": "2026-12-09T16:17:14.069Z",
           "value": 58
         }
       ],
@@ -241672,7 +240344,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.985Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.478Z"
     },
     "RWDdQS4": {
       "video_code": "RWDdQS4",
@@ -241683,7 +240355,7 @@
       "visit_count": 39,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:43.061Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:17:14.069Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -241691,6 +240363,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-09T15:00:43.061Z",
+          "value": 39
+        },
+        {
+          "at": "2026-12-09T16:17:14.069Z",
           "value": 39
         }
       ],
@@ -241710,7 +240386,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.985Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.478Z"
     },
     "MifX7YH": {
       "video_code": "MifX7YH",
@@ -241721,7 +240397,7 @@
       "visit_count": 7,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:43.061Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:17:14.069Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -241729,6 +240405,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-09T15:00:43.061Z",
+          "value": 7
+        },
+        {
+          "at": "2026-12-09T16:17:14.069Z",
           "value": 7
         }
       ],
@@ -241748,7 +240428,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.985Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.478Z"
     },
     "iMojiLb": {
       "video_code": "iMojiLb",
@@ -241758,7 +240438,7 @@
       "visit_count": 286,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:43.061Z",
+      "lastMetricsFetchedAt": "2026-12-09T16:17:14.069Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -241766,6 +240446,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-09T15:00:43.061Z",
+          "value": 286
+        },
+        {
+          "at": "2026-12-09T16:17:14.069Z",
           "value": 286
         }
       ],
@@ -241785,233 +240469,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.985Z"
-    },
-    "dvlUE2h": {
-      "video_code": "dvlUE2h",
-      "title": "هی روزگار روز ما هم میرسه",
-      "sender_name": "fificlub",
-      "duration": 18,
-      "visit_count": 11,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:43.061Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T15:00:43.061Z",
-          "value": 11
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مت ریوز",
-          "trendTitle": "مت ریوز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "مت",
-            "ریوز"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.985Z"
-    },
-    "d03XigM": {
-      "video_code": "d03XigM",
-      "title": "روز از نو...😂😂لایک و فالو از شما تولید محتوا از ما🙂😍",
-      "sender_name": "N.e",
-      "duration": 48,
-      "visit_count": 1,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:43.061Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T15:00:43.061Z",
-          "value": 1
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مت ریوز",
-          "trendTitle": "مت ریوز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "مت",
-            "ریوز"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.985Z"
-    },
-    "hfsYmDd": {
-      "video_code": "hfsYmDd",
-      "title": "غذای خوشمزه همان چیزی است که می تواند روز خسته کننده ات را تبدیل به یک جشن کوچک کند،",
-      "sender_name": "shiva ۵۱",
-      "category_id": 29,
-      "duration": 25,
-      "visit_count": 9,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:43.061Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T15:00:43.061Z",
-          "value": 9
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مت ریوز",
-          "trendTitle": "مت ریوز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "مت",
-            "ریوز"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.985Z"
-    },
-    "m4VwdoE": {
-      "video_code": "m4VwdoE",
-      "title": "فرق مشتری های هر روز ما فروشنده ها..منو دنبال کن خوشمیگذره😋💞",
-      "sender_name": "𐙚 ˚ᴋɪᴍsʏ",
-      "category_id": 6,
-      "duration": 20,
-      "visit_count": 6,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:43.061Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T15:00:43.061Z",
-          "value": 6
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مت ریوز",
-          "trendTitle": "مت ریوز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "مت",
-            "ریوز"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.986Z"
-    },
-    "sNDqYs2": {
-      "video_code": "sNDqYs2",
-      "title": "در روز محشر چه اتفاقی برای ما خواهد افتاد؟ دیدن این ویدیو جیگر میخواد !",
-      "sender_name": "کلیپ خنددار و حوادث و دانستنی",
-      "category_id": 8,
-      "duration": 1344,
-      "visit_count": 18,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:43.061Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T15:00:43.061Z",
-          "value": 18
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مت ریوز",
-          "trendTitle": "مت ریوز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "مت",
-            "ریوز"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.986Z"
-    },
-    "DzQZVm8": {
-      "video_code": "DzQZVm8",
-      "title": "نمونه قالب آماده تم پاورپوینت در موضوع برنامه ریز سالانه قابل تنظیم برای معلمان",
-      "sender_name": "فایل سحرآمیز",
-      "category_id": 7,
-      "duration": 86,
-      "visit_count": 33,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-09T15:00:44.317Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T15:00:44.317Z",
-          "value": 33
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مت ریوز",
-          "trendTitle": "مت ریوز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "مت",
-            "ریوز"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T15:01:07.986Z"
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.479Z"
     },
     "Z5mHREg": {
       "video_code": "Z5mHREg",
@@ -242772,8 +241230,918 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-09T15:57:44.121Z"
+    },
+    "MlHjPFl": {
+      "video_code": "MlHjPFl",
+      "title": "بهت زدگی بهرام افشاری در دیدار با بهروز وثوقی",
+      "sender_name": "زهره شاه حیدری",
+      "category_id": 1,
+      "duration": 92,
+      "visit_count": 17,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 17
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.475Z"
+    },
+    "i8DHoYj": {
+      "video_code": "i8DHoYj",
+      "title": "کلیپ جنجالی بهرام افشاری",
+      "sender_name": "احسان",
+      "category_id": 3,
+      "duration": 119,
+      "visit_count": 9,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 9
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.475Z"
+    },
+    "DJkDmV7": {
+      "video_code": "DJkDmV7",
+      "title": "تیزر نخستین سریال بهرام افشاری منتشر شد",
+      "sender_name": "امیرسالم",
+      "duration": 26,
+      "visit_count": 215,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 215
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "SNFlC1d": {
+      "video_code": "SNFlC1d",
+      "title": "فیلم کوتاه ایرانی ( تله آسفالت ) با هنرمندی بهرام افشاری",
+      "sender_name": "علیرضا",
+      "category_id": 3,
+      "duration": 2129,
+      "visit_count": 103,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 103
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "caw0fmv": {
+      "video_code": "caw0fmv",
+      "title": "کلیپ طنز و خنده با بهرام افشاری",
+      "sender_name": "احسان",
+      "category_id": 6,
+      "duration": 58,
+      "visit_count": 153,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 153
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "czJ65FV": {
+      "video_code": "czJ65FV",
+      "title": "سکانس زیبا و جنجالی از بهرام افشاری",
+      "sender_name": "احسان",
+      "category_id": 3,
+      "duration": 37,
+      "visit_count": 18,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 18
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "EO4s8FS": {
+      "video_code": "EO4s8FS",
+      "title": "کلیپ طنز و خنده سکانس عالی از بهرام افشاری",
+      "sender_name": "احسان",
+      "category_id": 6,
+      "duration": 59,
+      "visit_count": 11,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "NgBROXm": {
+      "video_code": "NgBROXm",
+      "title": "کلیپ های طنز و خنده/ بهرام افشاری",
+      "sender_name": "احسان",
+      "category_id": 6,
+      "duration": 52,
+      "visit_count": 110,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 110
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "EDnOqYx": {
+      "video_code": "EDnOqYx",
+      "title": "سکانس های بهرام افشاری",
+      "sender_name": "احسان",
+      "category_id": 3,
+      "duration": 105,
+      "visit_count": 40,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 40
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "KtZp092": {
+      "video_code": "KtZp092",
+      "title": "سکانس خنده دار از بهرام افشاری..",
+      "sender_name": "احسان",
+      "category_id": 3,
+      "duration": 58,
+      "visit_count": 140,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 140
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "cxdNTD5": {
+      "video_code": "cxdNTD5",
+      "title": "کلیپ های طنز و خنده//بهرام افشاری",
+      "sender_name": "احسان",
+      "category_id": 6,
+      "duration": 62,
+      "visit_count": 158,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 158
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "1t1G2b2": {
+      "video_code": "1t1G2b2",
+      "title": "سکانس های جنجالی بهرام افشاری",
+      "sender_name": "احسان",
+      "category_id": 3,
+      "duration": 59,
+      "visit_count": 31,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 31
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "Bd69Y0g": {
+      "video_code": "Bd69Y0g",
+      "title": "سکانس خنده بهرام افشاری",
+      "sender_name": "ایران کلیپ",
+      "category_id": 6,
+      "duration": 65,
+      "visit_count": 19,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 19
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "KkYrlJq": {
+      "video_code": "KkYrlJq",
+      "title": "های طنز و خنده//بهرام افشاری",
+      "sender_name": "گوشی باز",
+      "category_id": 6,
+      "duration": 62,
+      "visit_count": 15,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:46.857Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:46.857Z",
+          "value": 15
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "3r8K5kV": {
+      "video_code": "3r8K5kV",
+      "title": "ذوق زیاد بهرام افشاری از هدیه اسپانسر برنامه همرفیق",
+      "sender_name": "احسان",
+      "category_id": 6,
+      "duration": 155,
+      "visit_count": 41,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:52.499Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:52.499Z",
+          "value": 41
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "D8sLwB3": {
+      "video_code": "D8sLwB3",
+      "title": "سکانس های بهرام افشاری.",
+      "sender_name": "احسان",
+      "category_id": 3,
+      "duration": 59,
+      "visit_count": 40,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:52.499Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:52.499Z",
+          "value": 40
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "LMFNcEs": {
+      "video_code": "LMFNcEs",
+      "title": "طنز و خنده. بهرام افشاری",
+      "sender_name": "احسان",
+      "category_id": 6,
+      "duration": 176,
+      "visit_count": 17,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:52.499Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:52.499Z",
+          "value": 17
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "xNX7qEw": {
+      "video_code": "xNX7qEw",
+      "title": "سکانس های زیبا بهرام افشاری",
+      "sender_name": "احسان",
+      "category_id": 3,
+      "duration": 53,
+      "visit_count": 18,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:52.499Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:52.499Z",
+          "value": 18
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "CUyJEUp": {
+      "video_code": "CUyJEUp",
+      "title": "کلیپ طنز و خنده دار بهرام افشاری",
+      "sender_name": "احسان",
+      "category_id": 6,
+      "duration": 18,
+      "visit_count": 50,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:52.499Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:52.499Z",
+          "value": 50
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "jgxcoCZ": {
+      "video_code": "jgxcoCZ",
+      "title": "های طنز و خنده/بهرام افشاری",
+      "sender_name": "گوشی باز",
+      "category_id": 6,
+      "duration": 35,
+      "visit_count": 2,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:52.499Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:52.499Z",
+          "value": 2
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "dzN71l0": {
+      "video_code": "dzN71l0",
+      "title": "تیزر نخستین سریال بهرام افشاری منتشر شد.mp4",
+      "sender_name": "محمد",
+      "duration": 26,
+      "visit_count": 39,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:52.499Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:52.499Z",
+          "value": 39
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "UUwkR8M": {
+      "video_code": "UUwkR8M",
+      "title": "کلیپ های طنز و خنده/بهرام افشاری",
+      "sender_name": "احسان",
+      "category_id": 6,
+      "duration": 35,
+      "visit_count": 57,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:52.499Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:52.499Z",
+          "value": 57
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "oRx3wbA": {
+      "video_code": "oRx3wbA",
+      "title": "🔴یادی کنیم از شوخی و حرکت بامزه مهران غفوریان با میکروفون و قد بلند بهرام افشاری در جشن حافظ!😅",
+      "sender_name": "کلیپ اینستا و فیلم کوتاه",
+      "category_id": 6,
+      "duration": 47,
+      "visit_count": 33,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:16:52.499Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:16:52.499Z",
+          "value": 33
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام افشاری",
+          "trendTitle": "بهرام افشاری",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 9 Dec 2026 07:50:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "افشاری"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.476Z"
+    },
+    "IDTqd26": {
+      "video_code": "IDTqd26",
+      "title": "بتمنThe Batman 2021 فیلم ابرقهرمانی به کارگردانی مت ریوز و بازی رابرت",
+      "sender_name": "ویدیو کده",
+      "category_id": 3,
+      "duration": 153,
+      "visit_count": 41,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-09T16:17:14.069Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-09T16:17:14.069Z",
+          "value": 41
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "مت ریوز",
+          "trendTitle": "مت ریوز",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Wed, 9 Dec 2026 06:40:00 -0800",
+          "trendKeywords": [
+            "مت",
+            "ریوز"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-09T16:17:53.479Z"
     }
   },
-  "totalPagesFetched": 38820,
-  "totalVideosSeen": 541945
+  "totalPagesFetched": 38846,
+  "totalVideosSeen": 542062
 }
