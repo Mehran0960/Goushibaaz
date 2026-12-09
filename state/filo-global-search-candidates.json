@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-09T11:38:35.827Z",
-  "trendsFetchedAt": "2026-12-09T11:37:57.675Z",
+  "updatedAt": "2026-12-09T11:56:05.588Z",
+  "trendsFetchedAt": "2026-12-09T11:55:38.976Z",
   "trends": [
     {
       "title": "گفتوگو",
@@ -11,7 +11,7 @@
       ],
       "traffic": 5000,
       "publishedAt": "Wed, 9 Dec 2026 01:40:00 -0800",
-      "ageHours": 2
+      "ageHours": 2.3
     },
     {
       "title": "قیمت خودرو امروز",
@@ -21,7 +21,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Wed, 9 Dec 2026 01:20:00 -0800",
-      "ageHours": 2.3
+      "ageHours": 2.6
     },
     {
       "title": "باشگاه فوتبال پیکان",
@@ -32,7 +32,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Wed, 9 Dec 2026 02:50:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.1
     },
     {
       "title": "جاسوسی",
@@ -41,7 +41,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Wed, 9 Dec 2026 02:00:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "قیمت درهم",
@@ -51,7 +51,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Wed, 9 Dec 2026 02:00:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "مرد عنکبوتی فراتر از دنیای عنکبوتی",
@@ -63,7 +63,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Wed, 9 Dec 2026 01:40:00 -0800",
-      "ageHours": 2
+      "ageHours": 2.3
     },
     {
       "title": "کلیولند",
@@ -72,7 +72,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Wed, 9 Dec 2026 01:00:00 -0800",
-      "ageHours": 2.6
+      "ageHours": 2.9
     },
     {
       "title": "فرانک میلر",
@@ -82,7 +82,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 9 Dec 2026 00:50:00 -0800",
-      "ageHours": 2.8
+      "ageHours": 3.1
     },
     {
       "title": "جام جهانی زیر ۱۷ سال",
@@ -95,7 +95,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Wed, 9 Dec 2026 02:20:00 -0800",
-      "ageHours": 1.3
+      "ageHours": 1.6
     }
   ],
   "queries": {
@@ -544,7 +544,7 @@
       "trendKeywords": [
         "گفتوگو"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T11:38:33.882Z",
@@ -1056,31 +1056,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-06T14:36:09.152Z"
     },
-    "مدارس کدام استان ها فردا غیرحضوری هستند": {
-      "query": "مدارس کدام استان‌ها فردا غیرحضوری هستند؟",
-      "normalized": "مدارس کدام استان ها فردا غیرحضوری هستند",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-06T10:35:07.066Z",
-      "lastAttemptAt": "2026-12-06T11:56:08.123Z",
-      "lastError": null,
-      "trendTitle": "ایا فردا مدارس تعطیل است",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sun, 6 Dec 2026 01:40:00 -0800",
-      "trendKeywords": [
-        "ایا",
-        "مدارس",
-        "تعطیل"
-      ],
-      "lastTrendSeenAt": "2026-12-06T11:55:16.190Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-06T11:56:08.123Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-06T11:56:08.123Z"
-    },
     "شورای عالی فضای مجازی": {
       "query": "شورای عالی فضای مجازی",
       "normalized": "شورای عالی فضای مجازی",
@@ -1295,52 +1270,6 @@
       "completedAt": "2026-12-06T12:16:09.545Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-06T12:16:09.545Z"
-    },
-    "ایا فردا مدارس تعطیل است": {
-      "query": "ایا فردا مدارس تعطیل است",
-      "normalized": "ایا فردا مدارس تعطیل است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 13,
-      "createdAt": "2026-12-06T11:35:20.938Z",
-      "lastAttemptAt": "2026-12-06T11:36:04.215Z",
-      "lastError": null,
-      "trendTitle": "ایا فردا مدارس تعطیل است",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sun, 6 Dec 2026 01:40:00 -0800",
-      "trendKeywords": [
-        "ایا",
-        "مدارس",
-        "تعطیل"
-      ],
-      "lastTrendSeenAt": "2026-12-06T11:55:16.190Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T11:36:04.215Z"
-    },
-    "ایا مدارس تعطیل": {
-      "query": "ایا مدارس تعطیل",
-      "normalized": "ایا مدارس تعطیل",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 6,
-      "videosSeen": 67,
-      "createdAt": "2026-12-06T11:35:20.938Z",
-      "lastAttemptAt": "2026-12-06T11:36:04.218Z",
-      "lastError": null,
-      "trendTitle": "ایا فردا مدارس تعطیل است",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sun, 6 Dec 2026 01:40:00 -0800",
-      "trendKeywords": [
-        "ایا",
-        "مدارس",
-        "تعطیل"
-      ],
-      "lastTrendSeenAt": "2026-12-06T11:55:16.190Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-06T11:36:04.218Z"
     },
     "۷ برنامه تحول کلید خورد آغاز فرآیند حذف محصولات آمریکایی": {
       "query": "۷ برنامه تحول کلید خورد/ آغاز فرآیند حذف محصولات آمریکایی",
@@ -30113,7 +30042,7 @@
         "فرانک",
         "میلر"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T11:38:33.884Z",
@@ -30137,7 +30066,7 @@
         "فرانک",
         "میلر"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T11:38:33.884Z",
@@ -30162,7 +30091,7 @@
         "میلر"
       ],
       "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T11:38:33.884Z",
       "refreshOnly": false,
@@ -30185,7 +30114,7 @@
         "قیمت",
         "خودرو"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T10:58:12.287Z",
@@ -30209,7 +30138,7 @@
         "قیمت",
         "خودرو"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T10:58:12.293Z",
@@ -30254,7 +30183,7 @@
       "trendKeywords": [
         "کلیولند"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T10:58:12.295Z",
@@ -30264,23 +30193,25 @@
     "east cleveland homeowner defends property as neighbors call for action mayor cites safety concerns": {
       "query": "East Cleveland homeowner defends property as neighbors call for action; mayor cites safety concerns",
       "normalized": "east cleveland homeowner defends property as neighbors call for action mayor cites safety concerns",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-09T09:36:37.621Z",
-      "lastAttemptAt": "2026-12-09T09:37:16.311Z",
+      "lastAttemptAt": "2026-12-09T11:56:05.116Z",
       "lastError": null,
       "trendTitle": "کلیولند",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Wed, 9 Dec 2026 01:00:00 -0800",
       "trendKeywords": [
         "کلیولند"
       ],
-      "lastTrendSeenAt": "2026-12-09T09:55:41.909Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-09T09:37:16.311Z"
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-09T11:56:05.116Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-09T11:56:05.116Z"
     },
     "cleveland music icon passes away at 95": {
       "query": "Cleveland music icon passes away at 95",
@@ -30306,24 +30237,26 @@
     "قیمت محصولات ایران خودرو امروز چهارشنبه ۱۸ آذر ۱۴۰۵": {
       "query": "قیمت محصولات ایران خودرو امروز چهارشنبه، ۱۸ آذر ۱۴۰۵",
       "normalized": "قیمت محصولات ایران خودرو امروز چهارشنبه ۱۸ آذر ۱۴۰۵",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-09T10:17:04.525Z",
-      "lastAttemptAt": "2026-12-09T10:18:04.006Z",
+      "lastAttemptAt": "2026-12-09T11:56:05.116Z",
       "lastError": null,
       "trendTitle": "قیمت خودرو امروز",
-      "trendTraffic": 20000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Wed, 9 Dec 2026 01:20:00 -0800",
       "trendKeywords": [
         "قیمت",
         "خودرو"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:15:25.785Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-09T10:18:04.006Z"
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-09T11:56:05.116Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-09T11:56:05.116Z"
     },
     "فواد حسین وزیران خارجه منطقه برای گفت وگو با مقام های ایران به تهران می آیند": {
       "query": "فواد حسین: وزیران خارجه منطقه برای گفت‌وگو با مقام‌های ایران به تهران می‌آیند",
@@ -30341,7 +30274,7 @@
       "trendKeywords": [
         "گفتوگو"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T11:38:33.884Z",
@@ -30364,7 +30297,7 @@
       "trendKeywords": [
         "گفتوگو"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T11:38:33.884Z",
@@ -30430,7 +30363,7 @@
         "قیمت",
         "درهم"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T11:38:33.887Z",
@@ -30476,7 +30409,7 @@
         "قیمت",
         "درهم"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T11:38:33.887Z",
@@ -30502,7 +30435,7 @@
         "فراتر",
         "دنیای"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T11:38:33.888Z",
@@ -30528,7 +30461,7 @@
         "فراتر",
         "دنیای"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T11:38:33.892Z",
@@ -30617,7 +30550,7 @@
       "trendKeywords": [
         "جاسوسی"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T11:38:33.894Z",
@@ -30641,7 +30574,7 @@
         "جاسوسی"
       ],
       "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T11:38:33.894Z",
       "refreshOnly": false,
@@ -30773,7 +30706,7 @@
         "قیمت",
         "درهم"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T10:58:12.295Z"
@@ -30797,7 +30730,7 @@
         "فراتر",
         "دنیای"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T10:58:12.295Z"
@@ -30819,7 +30752,7 @@
         "کلیولند"
       ],
       "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-09T10:58:12.295Z"
     },
@@ -30864,7 +30797,7 @@
         "۱۷",
         "سال"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T10:58:12.301Z"
@@ -30889,7 +30822,7 @@
         "۱۷",
         "سال"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T10:58:12.301Z"
@@ -30914,7 +30847,7 @@
         "۱۷",
         "سال"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T10:58:12.301Z"
@@ -30935,7 +30868,7 @@
       "trendKeywords": [
         "جاسوسی"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T10:58:12.301Z"
@@ -30958,7 +30891,7 @@
         "فوتبال",
         "پیکان"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T11:15:58.278Z"
@@ -30981,7 +30914,7 @@
         "فوتبال",
         "پیکان"
       ],
-      "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-09T11:15:58.278Z"
@@ -31005,7 +30938,7 @@
         "پیکان"
       ],
       "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-09T11:15:58.278Z"
     },
@@ -31027,7 +30960,7 @@
         "خودرو"
       ],
       "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-09T11:38:33.894Z"
     },
@@ -31048,9 +30981,96 @@
         "کلیولند"
       ],
       "lastTrendSeenAt": "2026-12-09T11:37:58.029Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-09T11:38:33.894Z"
+    },
+    "پیشنهاد بارسلونا رسمی بود مطرح ترین مشتری بازیکن پیکان اماراتی است": {
+      "query": "پیشنهاد بارسلونا رسمی بود؟/ مطرح‌ترین مشتری بازیکن پیکان اماراتی است",
+      "normalized": "پیشنهاد بارسلونا رسمی بود مطرح ترین مشتری بازیکن پیکان اماراتی است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-09T11:55:39.456Z",
+      "lastAttemptAt": "2026-12-09T11:56:05.116Z",
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال پیکان",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Wed, 9 Dec 2026 02:50:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "پیکان"
+      ],
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-09T11:56:05.116Z"
+    },
+    "اتهام جاسوسی از کارکنان وزارت خارجه بریتانیا برای ایران سفیر تهران در لندن احضار شد": {
+      "query": "اتهام جاسوسی از کارکنان وزارت خارجه بریتانیا برای ایران؛ سفیر تهران در لندن احضار شد",
+      "normalized": "اتهام جاسوسی از کارکنان وزارت خارجه بریتانیا برای ایران سفیر تهران در لندن احضار شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-09T11:55:39.456Z",
+      "lastAttemptAt": "2026-12-09T11:56:05.116Z",
+      "lastError": null,
+      "trendTitle": "جاسوسی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Wed, 9 Dec 2026 02:00:00 -0800",
+      "trendKeywords": [
+        "جاسوسی"
+      ],
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-09T11:56:05.116Z"
+    },
+    "contract standoff cleveland clinic may stop accepting anthem blue cross and blue shield jan 1": {
+      "query": "Contract standoff: Cleveland Clinic may stop accepting Anthem Blue Cross and Blue Shield Jan. 1",
+      "normalized": "contract standoff cleveland clinic may stop accepting anthem blue cross and blue shield jan 1",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-09T11:55:39.456Z",
+      "lastAttemptAt": "2026-12-09T11:56:05.116Z",
+      "lastError": null,
+      "trendTitle": "کلیولند",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Wed, 9 Dec 2026 01:00:00 -0800",
+      "trendKeywords": [
+        "کلیولند"
+      ],
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-09T11:56:05.116Z"
+    },
+    "فرانک میلر درگذشت": {
+      "query": "فرانک میلر درگذشت",
+      "normalized": "فرانک میلر درگذشت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 1,
+      "createdAt": "2026-12-09T11:55:39.456Z",
+      "lastAttemptAt": "2026-12-09T11:56:05.117Z",
+      "lastError": null,
+      "trendTitle": "فرانک میلر",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 9 Dec 2026 00:50:00 -0800",
+      "trendKeywords": [
+        "فرانک",
+        "میلر"
+      ],
+      "lastTrendSeenAt": "2026-12-09T11:55:39.456Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-09T11:56:05.117Z"
     }
   },
   "items": {
@@ -241786,6 +241806,6 @@
       "lastTrendMatchedAt": "2026-12-09T11:38:33.886Z"
     }
   },
-  "totalPagesFetched": 38346,
-  "totalVideosSeen": 536710
+  "totalPagesFetched": 38357,
+  "totalVideosSeen": 536711
 }
