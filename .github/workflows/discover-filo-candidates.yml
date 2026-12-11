@@ -46,6 +46,8 @@ jobs:
         run: |
           python -m py_compile scripts/filo_candidate_ranking.py scripts/test_filo_candidate_ranking.py
           python scripts/test_filo_candidate_ranking.py
+          node --check scripts/merge_short_candidates.cjs
+          node scripts/test_merge_short_candidates.cjs
       - name: Render and collect public Persian Shorts metadata
         run: |
           mkdir -p out state
