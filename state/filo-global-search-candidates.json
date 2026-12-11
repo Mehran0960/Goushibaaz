@@ -1,9 +1,20 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-11T09:05:51.457Z",
-  "trendsFetchedAt": "2026-12-11T09:05:20.739Z",
+  "updatedAt": "2026-12-11T09:26:17.344Z",
+  "trendsFetchedAt": "2026-12-11T09:25:31.160Z",
   "trends": [
+    {
+      "title": "تعطیلی ادارات تهران",
+      "keywords": [
+        "تعطیلی",
+        "ادارات",
+        "تهران"
+      ],
+      "traffic": 5000,
+      "publishedAt": "Fri, 11 Dec 2026 00:20:00 -0800",
+      "ageHours": 1.1
+    },
     {
       "title": "محمدباقر قالیباف",
       "keywords": [
@@ -12,7 +23,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
-      "ageHours": 2.6
+      "ageHours": 2.9
     },
     {
       "title": "باشگاه فوتبال بارسلونا",
@@ -23,25 +34,26 @@
       ],
       "traffic": 2000,
       "publishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
-      "ageHours": 2.8
-    },
-    {
-      "title": "کالابرگ",
-      "keywords": [
-        "کالابرگ"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
-      "ageHours": 3.3
+      "ageHours": 3.1
     },
     {
       "title": "جریمه",
       "keywords": [
         "جریمه"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Thu, 10 Dec 2026 23:10:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.3
+    },
+    {
+      "title": "روستای موئیل",
+      "keywords": [
+        "روستای",
+        "موئیل"
+      ],
+      "traffic": 200,
+      "publishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+      "ageHours": 2.6
     },
     {
       "title": "تیم ملی فوتبال ایران",
@@ -53,20 +65,17 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 10 Dec 2026 22:00:00 -0800",
-      "ageHours": 3.1
+      "ageHours": 3.4
     },
     {
-      "title": "فرماندهی مرکزی ایالات متحده آمریکا",
+      "title": "روبرتو مارتینس",
       "keywords": [
-        "فرماندهی",
-        "مرکزی",
-        "ایالات",
-        "متحده",
-        "آمریکا"
+        "روبرتو",
+        "مارتینس"
       ],
-      "traffic": 200,
-      "publishedAt": "Thu, 10 Dec 2026 21:00:00 -0800",
-      "ageHours": 4.1
+      "traffic": 100,
+      "publishedAt": "Fri, 11 Dec 2026 00:50:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "تعطیلی مدارس خراسان رضوی",
@@ -78,17 +87,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 11 Dec 2026 00:00:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "روستای موئیل",
-      "keywords": [
-        "روستای",
-        "موئیل"
-      ],
-      "traffic": 100,
-      "publishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
-      "ageHours": 2.3
+      "ageHours": 1.4
     },
     {
       "title": "جیتیای",
@@ -97,7 +96,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
-      "ageHours": 2.8
+      "ageHours": 3.1
     }
   ],
   "queries": {
@@ -1368,30 +1367,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-09T06:17:20.439Z"
     },
-    "سخنگوی دولت": {
-      "query": "سخنگوی دولت",
-      "normalized": "سخنگوی دولت",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 365,
-      "createdAt": "2026-12-08T07:36:04.041Z",
-      "lastAttemptAt": "2026-12-08T09:15:54.864Z",
-      "lastError": null,
-      "trendTitle": "سخنگوی دولت",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:10:00 -0800",
-      "trendKeywords": [
-        "سخنگوی",
-        "دولت"
-      ],
-      "lastTrendSeenAt": "2026-12-08T09:15:20.314Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-08T09:15:54.864Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-08T09:15:54.864Z"
-    },
     "دانشجویان دانشگاه امیرکبیر همزمان با روز دانشجو تجمع اعتراضی برگزار کردند": {
       "query": "دانشجویان دانشگاه امیرکبیر همزمان با «روز دانشجو» تجمع اعتراضی برگزار کردند",
       "normalized": "دانشجویان دانشگاه امیرکبیر همزمان با روز دانشجو تجمع اعتراضی برگزار کردند",
@@ -1541,103 +1516,30 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-10T19:16:22.982Z"
     },
-    "متن سوزناک پوریا پورسرخ در سوگ مادرش": {
-      "query": "متن سوزناک پوریا پورسرخ در سوگ مادرش",
-      "normalized": "متن سوزناک پوریا پورسرخ در سوگ مادرش",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T07:36:04.041Z",
-      "lastAttemptAt": "2026-12-08T08:57:44.627Z",
-      "lastError": null,
-      "trendTitle": "پوریا پورسرخ",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:10:00 -0800",
-      "trendKeywords": [
-        "پوریا",
-        "پورسرخ"
-      ],
-      "lastTrendSeenAt": "2026-12-08T09:15:20.314Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-08T08:57:44.627Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-08T08:57:44.627Z"
-    },
-    "عکس سفر زمان پوریا پورسرخ در کنار مادرش سال ۱۴۰۰": {
-      "query": "عکس| سفر زمان؛ «پوریا پورسرخ» در کنار مادرش؛ سال ۱۴۰۰",
-      "normalized": "عکس سفر زمان پوریا پورسرخ در کنار مادرش سال ۱۴۰۰",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T07:36:04.041Z",
-      "lastAttemptAt": "2026-12-08T08:57:44.627Z",
-      "lastError": null,
-      "trendTitle": "پوریا پورسرخ",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:10:00 -0800",
-      "trendKeywords": [
-        "پوریا",
-        "پورسرخ"
-      ],
-      "lastTrendSeenAt": "2026-12-08T09:15:20.314Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-08T08:57:44.627Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-08T08:57:44.627Z"
-    },
-    "فرار پژمان جمشیدی از دست خانم بازیگر در یک مراسم": {
-      "query": "فرار پژمان جمشیدی از دست خانم بازیگر در یک مراسم!",
-      "normalized": "فرار پژمان جمشیدی از دست خانم بازیگر در یک مراسم",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T07:55:18.759Z",
-      "lastAttemptAt": "2026-12-08T08:57:44.627Z",
-      "lastError": null,
-      "trendTitle": "نعیمه نظام دوست",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:20:00 -0800",
-      "trendKeywords": [
-        "نعیمه",
-        "نظام",
-        "دوست"
-      ],
-      "lastTrendSeenAt": "2026-12-08T09:15:20.314Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-08T08:57:44.627Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-08T08:57:44.627Z"
-    },
     "تعطیلی ادارات تهران": {
       "query": "تعطیلی ادارات تهران",
       "normalized": "تعطیلی ادارات تهران",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 11,
-      "videosSeen": 144,
+      "pagesFetched": 16,
+      "videosSeen": 216,
       "createdAt": "2026-12-08T08:16:37.414Z",
-      "lastAttemptAt": "2026-12-08T09:38:46.260Z",
+      "lastAttemptAt": "2026-12-11T09:26:15.605Z",
       "lastError": null,
       "trendTitle": "تعطیلی ادارات تهران",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:30:00 -0800",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Fri, 11 Dec 2026 00:20:00 -0800",
       "trendKeywords": [
         "تعطیلی",
         "ادارات",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-08T09:37:41.371Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-08T09:38:46.260Z",
+      "completedAt": "2026-12-11T09:26:15.605Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-08T09:38:46.260Z"
+      "lastRefreshAt": "2026-12-11T09:26:15.605Z"
     },
     "تعطیلی مدارس ادارات و بانک های طالقان و آسارا در روزهای شنبه و یکشنبه": {
       "query": "تعطیلی مدارس، ادارات و بانک‌های طالقان و آسارا در روزهای شنبه و یکشنبه",
@@ -1663,29 +1565,6 @@
       "completedAt": "2026-12-08T09:38:46.260Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-08T09:38:46.260Z"
-    },
-    "تعطیلی ادارات فردا یکشنبه ۱۵ آذر ۱۴۰۵ کارمندان کدام استان ها دورکار شدند": {
-      "query": "تعطیلی ادارات فردا یکشنبه ۱۵ آذر ۱۴۰۵ / کارمندان کدام استان‌ها دورکار شدند؟",
-      "normalized": "تعطیلی ادارات فردا یکشنبه ۱۵ آذر ۱۴۰۵ کارمندان کدام استان ها دورکار شدند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T08:16:37.414Z",
-      "lastAttemptAt": "2026-12-08T08:17:34.963Z",
-      "lastError": null,
-      "trendTitle": "تعطیلی ادارات تهران",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:30:00 -0800",
-      "trendKeywords": [
-        "تعطیلی",
-        "ادارات",
-        "تهران"
-      ],
-      "lastTrendSeenAt": "2026-12-08T09:15:20.314Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-08T08:17:34.963Z"
     },
     "الهام چرخنده": {
       "query": "الهام چرخنده",
@@ -1900,27 +1779,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-08T09:38:46.271Z"
     },
-    "مبارکه مبارکه بازدید نظارتی کارشناسان استان از اداره بهزیستی شهرستان و مراکز اقامتی میان مدت": {
-      "query": "مبارکه| مبارکه | بازدید نظارتی کارشناسان استان از اداره بهزیستی شهرستان و مراکز اقامتی میان‌مدت",
-      "normalized": "مبارکه مبارکه بازدید نظارتی کارشناسان استان از اداره بهزیستی شهرستان و مراکز اقامتی میان مدت",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T08:57:10.324Z",
-      "lastAttemptAt": "2026-12-08T08:57:44.627Z",
-      "lastError": null,
-      "trendTitle": "فارس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:40:00 -0800",
-      "trendKeywords": [
-        "فارس"
-      ],
-      "lastTrendSeenAt": "2026-12-08T09:15:20.314Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-08T08:57:44.627Z"
-    },
     "بیبیسی": {
       "query": "بیبیسی",
       "normalized": "بیبیسی",
@@ -1990,48 +1848,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-08T10:18:55.702Z"
     },
-    "فسا جلسه نظارت شبانه بر عملکرد اداره بهزیستی و مراکز غیردولتی توسط کارشناسان اداره کل بهزیستی فارس": {
-      "query": "فسا|جلسه نظارت شبانه بر عملکرد اداره بهزیستی و مراکز غیردولتی توسط کارشناسان اداره کل بهزیستی فارس",
-      "normalized": "فسا جلسه نظارت شبانه بر عملکرد اداره بهزیستی و مراکز غیردولتی توسط کارشناسان اداره کل بهزیستی فارس",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T09:15:20.314Z",
-      "lastAttemptAt": "2026-12-08T09:15:54.865Z",
-      "lastError": null,
-      "trendTitle": "فارس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:40:00 -0800",
-      "trendKeywords": [
-        "فارس"
-      ],
-      "lastTrendSeenAt": "2026-12-08T09:15:20.314Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-08T09:15:54.865Z"
-    },
-    "مهاجرانی": {
-      "query": "مهاجرانی",
-      "normalized": "مهاجرانی",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 277,
-      "createdAt": "2026-12-08T09:15:20.314Z",
-      "lastAttemptAt": "2026-12-08T09:15:54.870Z",
-      "lastError": null,
-      "trendTitle": "مهاجرانی",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:20:00 -0800",
-      "trendKeywords": [
-        "مهاجرانی"
-      ],
-      "lastTrendSeenAt": "2026-12-08T09:15:20.314Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-08T09:15:54.870Z"
-    },
     "مهاجرانی کارت سوخت جایگاه ها در ۱۱ استان جمع آوری شده و برای جمع آوری در سایر استان ها برنامه ای نداریم": {
       "query": "مهاجرانی: کارت سوخت جایگاه‌ها در ۱۱ استان جمع‌آوری شده و برای جمع‌آوری در سایر استان‌ها برنامه‌ای نداریم",
       "normalized": "مهاجرانی کارت سوخت جایگاه ها در ۱۱ استان جمع آوری شده و برای جمع آوری در سایر استان ها برنامه ای نداریم",
@@ -2059,27 +1875,6 @@
       "completedAt": "2026-12-08T14:56:18.959Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-08T14:56:18.959Z"
-    },
-    "مهاجرانی برنامه ای برای جمع آوری کارت جایگاه سایر استان ها نداریم": {
-      "query": "مهاجرانی: برنامه‌ای برای جمع‌آوری کارت جایگاه سایر استان‌ها نداریم",
-      "normalized": "مهاجرانی برنامه ای برای جمع آوری کارت جایگاه سایر استان ها نداریم",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T09:15:20.314Z",
-      "lastAttemptAt": "2026-12-08T09:15:54.870Z",
-      "lastError": null,
-      "trendTitle": "مهاجرانی",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:20:00 -0800",
-      "trendKeywords": [
-        "مهاجرانی"
-      ],
-      "lastTrendSeenAt": "2026-12-08T09:15:20.314Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-08T09:15:54.870Z"
     },
     "سخنگوی دولت طرح محاصره را خواهیم شکست هفته ای ۵ هزار واحد مسکونی تحویل می شود": {
       "query": "سخنگوی دولت: طرح محاصره را خواهیم شکست/ هفته‌ای ۵ هزار واحد مسکونی تحویل می‌شود",
@@ -4244,10 +4039,10 @@
       "normalized": "محمدباقر قالیباف",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 27,
-      "videosSeen": 429,
+      "pagesFetched": 32,
+      "videosSeen": 508,
       "createdAt": "2026-12-08T14:15:54.854Z",
-      "lastAttemptAt": "2026-12-11T08:06:01.606Z",
+      "lastAttemptAt": "2026-12-11T09:26:15.607Z",
       "lastError": null,
       "trendTitle": "محمدباقر قالیباف",
       "trendTraffic": 2000,
@@ -4256,12 +4051,12 @@
         "محمدباقر",
         "قالیباف"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.483Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T08:06:01.606Z",
+      "completedAt": "2026-12-11T09:26:15.607Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T08:06:01.606Z"
+      "lastRefreshAt": "2026-12-11T09:26:15.607Z"
     },
     "قالیباف مذاکره را یک روش مبارزه می دانم مکلفم به دولت کمک کنم": {
       "query": "قالیباف: مذاکره را یک روش مبارزه می‌دانم/ مکلفم به دولت کمک کنم",
@@ -4404,10 +4199,10 @@
       "normalized": "قالیباف با اتکا به جزئیات نظامی و دیپلماتیک می گویم در جنگ پیروز شدیم",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
+      "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-08T14:35:54.568Z",
-      "lastAttemptAt": "2026-12-11T08:06:01.606Z",
+      "lastAttemptAt": "2026-12-11T09:26:15.607Z",
       "lastError": null,
       "trendTitle": "محمدباقر قالیباف",
       "trendTraffic": 2000,
@@ -4416,12 +4211,12 @@
         "محمدباقر",
         "قالیباف"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.483Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T08:06:01.606Z",
+      "completedAt": "2026-12-11T09:26:15.607Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T08:06:01.606Z"
+      "lastRefreshAt": "2026-12-11T09:26:15.607Z"
     },
     "چرا کالابرگ ۵۰۰ هزار تومانی آبان واریز نشده": {
       "query": "چرا کالابرگ ۵۰۰ هزار تومانی آبان واریز نشده",
@@ -26450,7 +26245,7 @@
         "خراسان",
         "رضوی"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:25:53.911Z",
@@ -28892,7 +28687,7 @@
         "کالابرگ"
       ],
       "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T09:05:49.736Z",
       "refreshOnly": false,
@@ -28936,7 +28731,7 @@
         "کالابرگ"
       ],
       "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T09:05:49.736Z",
       "refreshOnly": false,
@@ -29037,10 +28832,10 @@
       "normalized": "گرامیداشت روز دانشجو در دانشگاه شهید بهشتی",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-11T06:45:46.402Z",
-      "lastAttemptAt": "2026-12-11T08:06:01.607Z",
+      "lastAttemptAt": "2026-12-11T09:26:15.607Z",
       "lastError": null,
       "trendTitle": "محمدباقر قالیباف",
       "trendTraffic": 2000,
@@ -29049,22 +28844,22 @@
         "محمدباقر",
         "قالیباف"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.483Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T08:06:01.607Z",
+      "completedAt": "2026-12-11T09:26:15.607Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T08:06:01.607Z"
+      "lastRefreshAt": "2026-12-11T09:26:15.607Z"
     },
     "باشگاه فوتبال بارسلونا": {
       "query": "باشگاه فوتبال بارسلونا",
       "normalized": "باشگاه فوتبال بارسلونا",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 356,
+      "pagesFetched": 26,
+      "videosSeen": 445,
       "createdAt": "2026-12-11T06:45:46.402Z",
-      "lastAttemptAt": "2026-12-11T08:06:01.608Z",
+      "lastAttemptAt": "2026-12-11T09:26:15.609Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال بارسلونا",
       "trendTraffic": 2000,
@@ -29074,12 +28869,12 @@
         "فوتبال",
         "بارسلونا"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.483Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T08:06:01.608Z",
+      "completedAt": "2026-12-11T09:26:15.609Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T08:06:01.608Z"
+      "lastRefreshAt": "2026-12-11T09:26:15.609Z"
     },
     "آقایی رئال و بارسا در اروپا مسیر هموار تا فینال تاریخی": {
       "query": "آقایی رئال و بارسا در اروپا؛ مسیر هموار تا فینال تاریخی",
@@ -29111,10 +28906,10 @@
       "normalized": "جیتیای",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 10,
+      "pagesFetched": 7,
+      "videosSeen": 15,
       "createdAt": "2026-12-11T06:45:46.402Z",
-      "lastAttemptAt": "2026-12-11T08:06:01.609Z",
+      "lastAttemptAt": "2026-12-11T09:26:15.610Z",
       "lastError": null,
       "trendTitle": "جیتیای",
       "trendTraffic": 100,
@@ -29122,22 +28917,22 @@
       "trendKeywords": [
         "جیتیای"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T08:06:01.609Z",
+      "completedAt": "2026-12-11T09:26:15.610Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T08:06:01.609Z"
+      "lastRefreshAt": "2026-12-11T09:26:15.610Z"
     },
     "تیم ملی فوتبال ایران": {
       "query": "تیم ملی فوتبال ایران",
       "normalized": "تیم ملی فوتبال ایران",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 356,
+      "pagesFetched": 26,
+      "videosSeen": 454,
       "createdAt": "2026-12-11T06:45:46.402Z",
-      "lastAttemptAt": "2026-12-11T08:06:01.612Z",
+      "lastAttemptAt": "2026-12-11T09:26:15.614Z",
       "lastError": null,
       "trendTitle": "تیم ملی فوتبال ایران",
       "trendTraffic": 200,
@@ -29148,22 +28943,22 @@
         "فوتبال",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T08:06:01.612Z",
+      "completedAt": "2026-12-11T09:26:15.614Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T08:06:01.611Z"
+      "lastRefreshAt": "2026-12-11T09:26:15.614Z"
     },
     "تلاش می کنیم تیم به بهترین شکل تدارک ببیند نام حریفان در جام ملت ها نباید برای شما مهم باشد": {
       "query": "تلاش می‌کنیم تیم به بهترین شکل تدارک ببیند/ نام حریفان در جام‌ ملت‌ها نباید برای شما مهم باشد",
       "normalized": "تلاش می کنیم تیم به بهترین شکل تدارک ببیند نام حریفان در جام ملت ها نباید برای شما مهم باشد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-11T06:45:46.402Z",
-      "lastAttemptAt": "2026-12-11T08:06:01.612Z",
+      "lastAttemptAt": "2026-12-11T09:26:15.614Z",
       "lastError": null,
       "trendTitle": "تیم ملی فوتبال ایران",
       "trendTraffic": 200,
@@ -29174,22 +28969,22 @@
         "فوتبال",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T08:06:01.612Z",
+      "completedAt": "2026-12-11T09:26:15.614Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T08:06:01.612Z"
+      "lastRefreshAt": "2026-12-11T09:26:15.614Z"
     },
     "جلالی شانس صعود داریم به شرط آنکه بازی های تدارکاتی در دستور کار باشد": {
       "query": "جلالی: شانس صعود داریم به شرط آنکه بازی‌های تدارکاتی در دستور کار باشد",
       "normalized": "جلالی شانس صعود داریم به شرط آنکه بازی های تدارکاتی در دستور کار باشد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-11T06:45:46.402Z",
-      "lastAttemptAt": "2026-12-11T08:06:01.612Z",
+      "lastAttemptAt": "2026-12-11T09:26:15.614Z",
       "lastError": null,
       "trendTitle": "تیم ملی فوتبال ایران",
       "trendTraffic": 200,
@@ -29200,12 +28995,12 @@
         "فوتبال",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T08:06:01.612Z",
+      "completedAt": "2026-12-11T09:26:15.614Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T08:06:01.612Z"
+      "lastRefreshAt": "2026-12-11T09:26:15.614Z"
     },
     "فرماندهی مرکزی ایالات متحده آمریکا": {
       "query": "فرماندهی مرکزی ایالات متحده آمریکا",
@@ -29228,7 +29023,7 @@
         "آمریکا"
       ],
       "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:25:53.912Z",
       "refreshOnly": false,
@@ -29255,7 +29050,7 @@
         "آمریکا"
       ],
       "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:25:53.912Z",
       "refreshOnly": false,
@@ -29354,7 +29149,7 @@
         "فوتبال",
         "بارسلونا"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.483Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T09:05:49.736Z",
@@ -29414,12 +29209,12 @@
       "lastAttemptAt": "2026-12-11T09:05:49.738Z",
       "lastError": null,
       "trendTitle": "جریمه",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Thu, 10 Dec 2026 23:10:00 -0800",
       "trendKeywords": [
         "جریمه"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T09:05:49.738Z",
@@ -29437,12 +29232,12 @@
       "lastAttemptAt": "2026-12-11T09:05:49.738Z",
       "lastError": null,
       "trendTitle": "جریمه",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Thu, 10 Dec 2026 23:10:00 -0800",
       "trendKeywords": [
         "جریمه"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T09:05:49.738Z",
@@ -29460,12 +29255,12 @@
       "lastAttemptAt": "2026-12-11T09:05:49.738Z",
       "lastError": null,
       "trendTitle": "جریمه",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Thu, 10 Dec 2026 23:10:00 -0800",
       "trendKeywords": [
         "جریمه"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T09:05:49.738Z",
@@ -29535,7 +29330,7 @@
         "خراسان",
         "رضوی"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T08:25:53.912Z"
@@ -29559,7 +29354,7 @@
         "خراسان",
         "رضوی"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T08:25:53.912Z"
@@ -29575,13 +29370,13 @@
       "lastAttemptAt": "2026-12-11T08:25:53.918Z",
       "lastError": null,
       "trendTitle": "روستای موئیل",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
       "trendKeywords": [
         "روستای",
         "موئیل"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T08:25:53.918Z"
@@ -29706,13 +29501,13 @@
       "lastAttemptAt": "2026-12-11T08:45:45.432Z",
       "lastError": null,
       "trendTitle": "روستای موئیل",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
       "trendKeywords": [
         "روستای",
         "موئیل"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T08:45:45.432Z"
@@ -29728,13 +29523,13 @@
       "lastAttemptAt": "2026-12-11T08:45:45.432Z",
       "lastError": null,
       "trendTitle": "روستای موئیل",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
       "trendKeywords": [
         "روستای",
         "موئیل"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T08:45:45.432Z"
@@ -29757,7 +29552,7 @@
         "فوتبال",
         "بارسلونا"
       ],
-      "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T09:05:49.738Z"
@@ -29779,7 +29574,7 @@
         "کالابرگ"
       ],
       "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-11T09:05:49.738Z"
     },
@@ -29804,9 +29599,121 @@
         "آمریکا"
       ],
       "lastTrendSeenAt": "2026-12-11T09:05:21.484Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-11T09:05:49.738Z"
+    },
+    "کمبود انرژی و شیوع آنفلوانزا مراکز تحصیلی بیشتر نقاط ایران تا آخر آذر تعطیل شدند": {
+      "query": "کمبود انرژی و شیوع آنفلوانزا؛ مراکز تحصیلی بیشتر نقاط ایران تا آخر آذر تعطیل شدند",
+      "normalized": "کمبود انرژی و شیوع آنفلوانزا مراکز تحصیلی بیشتر نقاط ایران تا آخر آذر تعطیل شدند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T09:25:31.747Z",
+      "lastAttemptAt": "2026-12-11T09:26:15.615Z",
+      "lastError": null,
+      "trendTitle": "تعطیلی ادارات تهران",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Fri, 11 Dec 2026 00:20:00 -0800",
+      "trendKeywords": [
+        "تعطیلی",
+        "ادارات",
+        "تهران"
+      ],
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T09:26:15.615Z"
+    },
+    "جمهوری اسلامی برای اداره کشور به تعطیلی آن روی آورده است": {
+      "query": "جمهوری اسلامی برای اداره کشور به تعطیلی آن روی آورده است",
+      "normalized": "جمهوری اسلامی برای اداره کشور به تعطیلی آن روی آورده است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T09:25:31.747Z",
+      "lastAttemptAt": "2026-12-11T09:26:15.615Z",
+      "lastError": null,
+      "trendTitle": "تعطیلی ادارات تهران",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Fri, 11 Dec 2026 00:20:00 -0800",
+      "trendKeywords": [
+        "تعطیلی",
+        "ادارات",
+        "تهران"
+      ],
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T09:26:15.615Z"
+    },
+    "روبرتو مارتینس": {
+      "query": "روبرتو مارتینس",
+      "normalized": "روبرتو مارتینس",
+      "nextPage": 10,
+      "complete": true,
+      "pagesFetched": 9,
+      "videosSeen": 157,
+      "createdAt": "2026-12-11T09:25:31.747Z",
+      "lastAttemptAt": "2026-12-11T09:26:15.618Z",
+      "lastError": null,
+      "trendTitle": "روبرتو مارتینس",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 11 Dec 2026 00:50:00 -0800",
+      "trendKeywords": [
+        "روبرتو",
+        "مارتینس"
+      ],
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T09:26:15.618Z"
+    },
+    "آمریکا نه مارتینز پس از پرتغال سرمربی تیم ملی قطر می شود": {
+      "query": "آمریکا نه؛ مارتینز، پس از پرتغال، سرمربی تیم ملی قطر می‌شود",
+      "normalized": "آمریکا نه مارتینز پس از پرتغال سرمربی تیم ملی قطر می شود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T09:25:31.747Z",
+      "lastAttemptAt": "2026-12-11T09:26:15.618Z",
+      "lastError": null,
+      "trendTitle": "روبرتو مارتینس",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 11 Dec 2026 00:50:00 -0800",
+      "trendKeywords": [
+        "روبرتو",
+        "مارتینس"
+      ],
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T09:26:15.618Z"
+    },
+    "پایان همکاری لوپتگی با قطر فقط آمده بود ایران را ببرد": {
+      "query": "پایان همکاری لوپتگی با قطر؛ فقط آمده بود ایران را ببرد!",
+      "normalized": "پایان همکاری لوپتگی با قطر فقط آمده بود ایران را ببرد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T09:25:31.747Z",
+      "lastAttemptAt": "2026-12-11T09:26:15.618Z",
+      "lastError": null,
+      "trendTitle": "روبرتو مارتینس",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 11 Dec 2026 00:50:00 -0800",
+      "trendKeywords": [
+        "روبرتو",
+        "مارتینس"
+      ],
+      "lastTrendSeenAt": "2026-12-11T09:25:31.747Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T09:26:15.618Z"
     }
   },
   "items": {
@@ -32103,7 +32010,7 @@
       "visit_count": 10,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:48.294Z",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.203Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -32123,6 +32030,10 @@
         },
         {
           "at": "2026-12-11T08:05:48.294Z",
+          "value": 10
+        },
+        {
+          "at": "2026-12-11T09:25:51.203Z",
           "value": 10
         }
       ],
@@ -32153,7 +32064,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.604Z"
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.605Z"
     },
     "DtKxhNZ": {
       "video_code": "DtKxhNZ",
@@ -39768,61 +39679,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-07T04:36:30.674Z"
-    },
-    "IgqdkXj": {
-      "video_code": "IgqdkXj",
-      "title": "مهران ام کی/قسمت جدید/کارهایی که تو ایران عادیه ولی تو آلمان جریمه داره",
-      "sender_name": "خدیجه",
-      "category_id": 1,
-      "duration": 646,
-      "visit_count": 106,
-      "create_date": " ۴ هفته پیش",
-      "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T09:05:42.872Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T04:36:15.356Z",
-          "value": 100
-        },
-        {
-          "at": "2026-12-11T07:46:07.290Z",
-          "value": 106
-        },
-        {
-          "at": "2026-12-11T09:05:42.872Z",
-          "value": 106
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "آلمان",
-          "trendTitle": "آلمان",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 6 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "آلمان"
-          ],
-          "page": 1
-        },
-        {
-          "query": "جریمه",
-          "trendTitle": "جریمه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 23:10:00 -0800",
-          "trendKeywords": [
-            "جریمه"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T09:05:49.736Z"
     },
     "FCZdvxb": {
       "video_code": "FCZdvxb",
@@ -64038,63 +63894,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-07T16:16:46.537Z"
     },
-    "OdGcA1A": {
-      "video_code": "OdGcA1A",
-      "title": "▪️رونمایی از شهر موشکی جدید با حضور رئیس ستادکل نیروهای مسلح و فرمانده نیروی هوافضای سپاه",
-      "sender_name": "میهن فیلم",
-      "category_id": 2,
-      "duration": 367,
-      "visit_count": 12,
-      "create_date": " ۴ هفته پیش",
-      "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:15.145Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T16:16:20.704Z",
-          "value": 11
-        },
-        {
-          "at": "2026-12-11T05:26:18.161Z",
-          "value": 12
-        },
-        {
-          "at": "2026-12-11T06:46:15.145Z",
-          "value": 12
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "نیروهای مسلح یمن",
-          "trendTitle": "نیروهای مسلح یمن",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 7 Dec 2026 07:40:00 -0800",
-          "trendKeywords": [
-            "نیروهای",
-            "مسلح",
-            "یمن"
-          ],
-          "page": 1
-        },
-        {
-          "query": "سپاه",
-          "trendTitle": "سپاه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 19:50:00 -0800",
-          "trendKeywords": [
-            "سپاه"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.521Z"
-    },
     "QlKXHlJ": {
       "video_code": "QlKXHlJ",
       "title": "آتش سوزی مهیب در پایگاه نیروهای مسلح کانادا + فیلم",
@@ -71494,71 +71293,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-08T04:16:10.326Z"
     },
-    "zQHgYFv": {
-      "video_code": "zQHgYFv",
-      "title": "چه کسانی از افزایش مبلغ کالابرگ بهره مند می شوند؟",
-      "sender_name": "arash",
-      "category_id": 1,
-      "duration": 197,
-      "visit_count": 88,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T09:05:42.893Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T04:35:45.764Z",
-          "value": 85
-        },
-        {
-          "at": "2026-12-08T05:55:40.389Z",
-          "value": 86
-        },
-        {
-          "at": "2026-12-11T06:25:47.908Z",
-          "value": 88
-        },
-        {
-          "at": "2026-12-11T07:46:05.186Z",
-          "value": 88
-        },
-        {
-          "at": "2026-12-11T09:05:42.893Z",
-          "value": 88
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "افزایش کالابرگ آذرماه",
-          "trendTitle": "افزایش کالابرگ آذرماه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 7 Dec 2026 18:50:00 -0800",
-          "trendKeywords": [
-            "افزایش",
-            "کالابرگ",
-            "آذرماه"
-          ],
-          "page": 2
-        },
-        {
-          "query": "کالابرگ",
-          "trendTitle": "کالابرگ",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "کالابرگ"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T09:05:49.734Z"
-    },
     "EGrq2yK": {
       "video_code": "EGrq2yK",
       "title": "ماجرای تمیز کاری خونه با غلام و زری",
@@ -78682,63 +78416,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-08T08:17:34.946Z"
     },
-    "bFp0Kyb": {
-      "video_code": "bFp0Kyb",
-      "title": "✅پیشاپیش روز میلادحضرت فاطمه( س) روز مادر را به تمام مادران و زنان سرزمینم تبریک عرض میکنم",
-      "sender_name": "🌺 ثـــریا 🌺",
-      "category_id": 28,
-      "duration": 46,
-      "visit_count": 46,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:10.678Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T08:16:58.006Z",
-          "value": 42
-        },
-        {
-          "at": "2026-12-11T05:26:17.730Z",
-          "value": 46
-        },
-        {
-          "at": "2026-12-11T06:46:10.678Z",
-          "value": 46
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فاطمه مهاجرانی",
-          "trendTitle": "فاطمه مهاجرانی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 7 Dec 2026 23:10:00 -0800",
-          "trendKeywords": [
-            "فاطمه",
-            "مهاجرانی"
-          ],
-          "page": 1
-        },
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.517Z"
-    },
     "DKQmyQW": {
       "video_code": "DKQmyQW",
       "title": "کلیپ استوری ویژه ولادت حضرت فاطمه",
@@ -79035,63 +78712,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-08T08:17:34.947Z"
     },
-    "XHPt98S": {
-      "video_code": "XHPt98S",
-      "title": "کلیپ روز مادر | استوری ویژه روز مادر | ولادت حضرت فاطمه",
-      "sender_name": "کهکشان سرگرمی",
-      "category_id": 8,
-      "duration": 163,
-      "visit_count": 16,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:13.378Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T08:16:59.300Z",
-          "value": 14
-        },
-        {
-          "at": "2026-12-11T05:26:16.649Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-11T06:46:13.378Z",
-          "value": 16
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فاطمه مهاجرانی",
-          "trendTitle": "فاطمه مهاجرانی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 7 Dec 2026 23:10:00 -0800",
-          "trendKeywords": [
-            "فاطمه",
-            "مهاجرانی"
-          ],
-          "page": 2
-        },
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.518Z"
-    },
     "oGt8M5q": {
       "video_code": "oGt8M5q",
       "title": ":: روز مادر مبارک :: ولادت حضرت فاطمه مبارک",
@@ -79129,63 +78749,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-08T08:17:34.947Z"
-    },
-    "hNmz3q6": {
-      "video_code": "hNmz3q6",
-      "title": "استوری روز مادر | ولادت حضرت فاطمه و روز مادر مبارک",
-      "sender_name": "کهکشان سرگرمی",
-      "category_id": 8,
-      "duration": 59,
-      "visit_count": 11,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:13.378Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T08:16:59.300Z",
-          "value": 9
-        },
-        {
-          "at": "2026-12-11T05:26:16.649Z",
-          "value": 11
-        },
-        {
-          "at": "2026-12-11T06:46:13.378Z",
-          "value": 11
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فاطمه مهاجرانی",
-          "trendTitle": "فاطمه مهاجرانی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 7 Dec 2026 23:10:00 -0800",
-          "trendKeywords": [
-            "فاطمه",
-            "مهاجرانی"
-          ],
-          "page": 2
-        },
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.518Z"
     },
     "Bif1gzZ": {
       "video_code": "Bif1gzZ",
@@ -90928,7 +90491,7 @@
       "visit_count": 11,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:48.294Z",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.203Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -90949,6 +90512,10 @@
         {
           "at": "2026-12-11T08:05:48.294Z",
           "value": 11
+        },
+        {
+          "at": "2026-12-11T09:25:51.203Z",
+          "value": 11
         }
       ],
       "playMetricHistory": [],
@@ -90977,7 +90544,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.604Z"
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.605Z"
     },
     "lgVizWx": {
       "video_code": "lgVizWx",
@@ -90988,7 +90555,7 @@
       "visit_count": 11,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:48.294Z",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.203Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -91009,6 +90576,10 @@
         {
           "at": "2026-12-11T08:05:48.294Z",
           "value": 11
+        },
+        {
+          "at": "2026-12-11T09:25:51.203Z",
+          "value": 11
         }
       ],
       "playMetricHistory": [],
@@ -91037,7 +90608,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.604Z"
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.605Z"
     },
     "XG62KCC": {
       "video_code": "XG62KCC",
@@ -91048,7 +90619,7 @@
       "visit_count": 12,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:48.294Z",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.203Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -91065,6 +90636,10 @@
         {
           "at": "2026-12-11T08:05:48.294Z",
           "value": 12
+        },
+        {
+          "at": "2026-12-11T09:25:51.203Z",
+          "value": 12
         }
       ],
       "playMetricHistory": [],
@@ -91083,7 +90658,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.604Z"
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.605Z"
     },
     "pUJHWfG": {
       "video_code": "pUJHWfG",
@@ -91094,7 +90669,7 @@
       "visit_count": 16,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:48.294Z",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.203Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -91111,6 +90686,10 @@
         {
           "at": "2026-12-11T08:05:48.294Z",
           "value": 16
+        },
+        {
+          "at": "2026-12-11T09:25:51.203Z",
+          "value": 16
         }
       ],
       "playMetricHistory": [],
@@ -91129,7 +90708,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.604Z"
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.605Z"
     },
     "VdyfszI": {
       "video_code": "VdyfszI",
@@ -109822,61 +109401,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-08T18:16:59.230Z"
     },
-    "NdurBlm": {
-      "video_code": "NdurBlm",
-      "title": "فیلم/ چرا سپاه به مردم آمریکا نامه نوشت؟",
-      "sender_name": "امیر",
-      "category_id": 3,
-      "duration": 193,
-      "visit_count": 45,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:18.673Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T18:16:57.134Z",
-          "value": 44
-        },
-        {
-          "at": "2026-12-11T05:26:21.588Z",
-          "value": 45
-        },
-        {
-          "at": "2026-12-11T06:46:18.673Z",
-          "value": 45
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "آمریکا",
-          "trendTitle": "آمریکا",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 8 Dec 2026 09:50:00 -0800",
-          "trendKeywords": [
-            "آمریکا"
-          ],
-          "page": 14
-        },
-        {
-          "query": "سپاه",
-          "trendTitle": "سپاه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 19:50:00 -0800",
-          "trendKeywords": [
-            "سپاه"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.522Z"
-    },
     "Z4BmODT": {
       "video_code": "Z4BmODT",
       "title": "جنایت آمریکا در میناب",
@@ -124659,7 +124183,7 @@
       "visit_count": 46,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:54.457Z",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:54.267Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -124679,6 +124203,10 @@
         },
         {
           "at": "2026-12-11T08:05:54.457Z",
+          "value": 46
+        },
+        {
+          "at": "2026-12-11T09:25:54.267Z",
           "value": 46
         }
       ],
@@ -124721,7 +124249,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.607Z"
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.607Z"
     },
     "TpHkRIB": {
       "video_code": "TpHkRIB",
@@ -188868,66 +188396,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-10T11:06:59.115Z"
     },
-    "P6xQ3Ld": {
-      "video_code": "P6xQ3Ld",
-      "title": "افزایش 50 درصدی اعتبار کالابرگ از ۱۵ مهر",
-      "sender_name": "قبرستون",
-      "category_id": 1,
-      "duration": 85,
-      "visit_count": 23,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T09:05:42.893Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T11:06:47.052Z",
-          "value": 22
-        },
-        {
-          "at": "2026-12-11T06:25:47.908Z",
-          "value": 23
-        },
-        {
-          "at": "2026-12-11T07:46:05.186Z",
-          "value": 23
-        },
-        {
-          "at": "2026-12-11T09:05:42.893Z",
-          "value": 23
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "خبرگزاری مهر",
-          "trendTitle": "خبرگزاری مهر",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 02:50:00 -0800",
-          "trendKeywords": [
-            "خبرگزاری",
-            "مهر"
-          ],
-          "page": 6
-        },
-        {
-          "query": "کالابرگ",
-          "trendTitle": "کالابرگ",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "کالابرگ"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T09:05:49.734Z"
-    },
     "CzVO2z4": {
       "video_code": "CzVO2z4",
       "title": "فقیهه سلطانی از انتقادها به لباسش در جشن حافظ به ستوه آمد!.mp4",
@@ -214682,90 +214150,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T05:26:32.990Z"
     },
-    "CJXMPXA": {
-      "video_code": "CJXMPXA",
-      "title": "استوری تبریک روز مادر/ روز زن و روز مادر مبارک",
-      "sender_name": "🍿فری تایم | freetime 🎬🎧",
-      "category_id": 28,
-      "duration": 10,
-      "visit_count": 111,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:09.364Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T05:26:12.313Z",
-          "value": 111
-        },
-        {
-          "at": "2026-12-11T06:46:09.364Z",
-          "value": 111
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.516Z"
-    },
-    "RlWDchF": {
-      "video_code": "RlWDchF",
-      "title": "کلیپ تبریک روز مادر | روز مادر مبارک",
-      "sender_name": "🍿فری تایم | freetime 🎬🎧",
-      "category_id": 28,
-      "duration": 16,
-      "visit_count": 102,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:09.364Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T05:26:12.313Z",
-          "value": 102
-        },
-        {
-          "at": "2026-12-11T06:46:09.364Z",
-          "value": 102
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.516Z"
-    },
     "F5xqFS1": {
       "video_code": "F5xqFS1",
       "title": "بروزرسانی اخبار روز خاورمیانه و آمریکا",
@@ -214888,90 +214272,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T06:46:38.517Z"
     },
-    "LI5Adkz": {
-      "video_code": "LI5Adkz",
-      "title": "انیمیشن موزیکال برای روز مادر / روز مامانا مبارک",
-      "sender_name": "🍿فری تایم | freetime 🎬🎧",
-      "category_id": 9,
-      "duration": 78,
-      "visit_count": 301,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:10.678Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T05:26:13.904Z",
-          "value": 301
-        },
-        {
-          "at": "2026-12-11T06:46:10.678Z",
-          "value": 301
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.517Z"
-    },
-    "iB0UHD3": {
-      "video_code": "iB0UHD3",
-      "title": "کلیپ روز مادر / آهنگ مادر/ مادر، زیباترین تعریف عشق و لطافت است… روز مادر مبارک",
-      "sender_name": "🍿فری تایم | freetime 🎬🎧",
-      "category_id": 9,
-      "duration": 28,
-      "visit_count": 172,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:10.678Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T05:26:13.904Z",
-          "value": 172
-        },
-        {
-          "at": "2026-12-11T06:46:10.678Z",
-          "value": 172
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.517Z"
-    },
     "NHl44vT": {
       "video_code": "NHl44vT",
       "title": "کلیپ زیبا روز مادر",
@@ -215010,48 +214310,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T05:26:32.997Z"
     },
-    "Dog6ok0": {
-      "video_code": "Dog6ok0",
-      "title": "استوری تبریک روز زن و روز مادر برای رفیق عزیزم",
-      "sender_name": "خدیجه",
-      "category_id": 28,
-      "duration": 10,
-      "visit_count": 100,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:13.378Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T05:26:16.649Z",
-          "value": 100
-        },
-        {
-          "at": "2026-12-11T06:46:13.378Z",
-          "value": 100
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.518Z"
-    },
     "V6mRZUB": {
       "video_code": "V6mRZUB",
       "title": "استوری تبریک روز زن و روز مادر به مادر عزیزم",
@@ -215089,48 +214347,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-11T05:26:32.997Z"
-    },
-    "FnuETrJ": {
-      "video_code": "FnuETrJ",
-      "title": "استوری تبریک روز زن و روز مادر برای مادر شوهر عزیزم",
-      "sender_name": "خدیجه",
-      "category_id": 28,
-      "duration": 11,
-      "visit_count": 99,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:14.412Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T05:26:17.730Z",
-          "value": 99
-        },
-        {
-          "at": "2026-12-11T06:46:14.412Z",
-          "value": 99
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.519Z"
     },
     "iY4S051": {
       "video_code": "iY4S051",
@@ -217506,44 +216722,6 @@
         {
           "at": "2026-12-11T05:26:26.759Z",
           "value": 8
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T05:26:33.003Z"
-    },
-    "BqsctvS": {
-      "video_code": "BqsctvS",
-      "title": "جزئیات تعطیلی ادارات تهران در روز چهارشنبه از زبان سخنگوی دولت + فیلم",
-      "sender_name": "امیر",
-      "category_id": 1,
-      "duration": 47,
-      "visit_count": 7,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T05:26:26.759Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T05:26:26.759Z",
-          "value": 7
         }
       ],
       "playMetricHistory": [],
@@ -221167,51 +220345,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T06:06:19.028Z"
     },
-    "z6FwxnR": {
-      "video_code": "z6FwxnR",
-      "title": "فرصت دوباره برای جاماندگان افزایش اعتبار کالابرگ",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 1,
-      "duration": 53,
-      "visit_count": 28,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T09:05:41.759Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:25:47.908Z",
-          "value": 27
-        },
-        {
-          "at": "2026-12-11T07:46:03.724Z",
-          "value": 28
-        },
-        {
-          "at": "2026-12-11T09:05:41.759Z",
-          "value": 28
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "کالابرگ",
-          "trendTitle": "کالابرگ",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "کالابرگ"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T09:05:49.734Z"
-    },
     "dqYKvvP": {
       "video_code": "dqYKvvP",
       "title": "قالیباف: عبور از زمستان پیش رو نیازمند بسیج ملی است",
@@ -222982,45 +222115,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T07:46:23.505Z"
     },
-    "Eo4Vl0K": {
-      "video_code": "Eo4Vl0K",
-      "title": "فوتبال بارسلونا",
-      "sender_name": "محمد",
-      "category_id": 11,
-      "duration": 168,
-      "visit_count": 50,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:54.457Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T08:05:54.457Z",
-          "value": 50
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "باشگاه فوتبال بارسلونا",
-          "trendTitle": "باشگاه فوتبال بارسلونا",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
-          "trendKeywords": [
-            "باشگاه",
-            "فوتبال",
-            "بارسلونا"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.607Z"
-    },
     "QLGNM1y": {
       "video_code": "QLGNM1y",
       "title": "آشپزی در طبیعت/پخت آش با کلم قمری و نان سنتی در روستای سرسبز ایرانی",
@@ -224780,8 +223874,659 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-11T09:05:49.734Z"
+    },
+    "pa4ddlt": {
+      "video_code": "pa4ddlt",
+      "title": "فیلم/جزئیات تعطیلی ادارات تهران در روز چهارشنبه از زبان سخنگوی دولت",
+      "sender_name": "امیر",
+      "category_id": 1,
+      "duration": 47,
+      "visit_count": 25,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.424Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:51.424Z",
+          "value": 25
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "تعطیلی ادارات تهران",
+          "trendTitle": "تعطیلی ادارات تهران",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Fri, 11 Dec 2026 00:20:00 -0800",
+          "trendKeywords": [
+            "تعطیلی",
+            "ادارات",
+            "تهران"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.602Z"
+    },
+    "e9MjSGG": {
+      "video_code": "e9MjSGG",
+      "title": "کانال حمید رسایی به اظهارات امروز قالیباف پاسخ داد",
+      "sender_name": "حمید فرید",
+      "category_id": 1,
+      "duration": 36,
+      "visit_count": 15,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.203Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:51.203Z",
+          "value": 15
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "محمدباقر قالیباف",
+          "trendTitle": "محمدباقر قالیباف",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
+          "trendKeywords": [
+            "محمدباقر",
+            "قالیباف"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.605Z"
+    },
+    "jkb1hLS": {
+      "video_code": "jkb1hLS",
+      "title": "اگر رهبری در دیدار با قالیباف یک جمله یا حتی يک کلمه از مجلس تقدير کرده بود....",
+      "sender_name": "حمید فرید",
+      "category_id": 1,
+      "duration": 62,
+      "visit_count": 9,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.203Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:51.203Z",
+          "value": 9
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "محمدباقر قالیباف",
+          "trendTitle": "محمدباقر قالیباف",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
+          "trendKeywords": [
+            "محمدباقر",
+            "قالیباف"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.605Z"
+    },
+    "ODksC0J": {
+      "video_code": "ODksC0J",
+      "title": "فیلم/ حضور قالیباف، در مراسم بزرگداشت آیت الله وحید خراسانی",
+      "sender_name": "امیر",
+      "category_id": 8,
+      "duration": 14,
+      "visit_count": 3,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.203Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:51.203Z",
+          "value": 3
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "محمدباقر قالیباف",
+          "trendTitle": "محمدباقر قالیباف",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
+          "trendKeywords": [
+            "محمدباقر",
+            "قالیباف"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.605Z"
+    },
+    "iPzAzFK": {
+      "video_code": "iPzAzFK",
+      "title": "پزشکیان، قالیباف و اژه ای بجهت عدم مدیریت",
+      "sender_name": "FathRise",
+      "category_id": 30,
+      "duration": 148,
+      "visit_count": 17,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.203Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:51.203Z",
+          "value": 17
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "محمدباقر قالیباف",
+          "trendTitle": "محمدباقر قالیباف",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
+          "trendKeywords": [
+            "محمدباقر",
+            "قالیباف"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.605Z"
+    },
+    "x4GAdjB": {
+      "video_code": "x4GAdjB",
+      "title": "مجلس توسط قالیباف شکسته شد / صباغیان",
+      "sender_name": "هوش مصنوعی /فیلم و سریال",
+      "category_id": 1,
+      "duration": 45,
+      "visit_count": 11,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.203Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:51.203Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "محمدباقر قالیباف",
+          "trendTitle": "محمدباقر قالیباف",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
+          "trendKeywords": [
+            "محمدباقر",
+            "قالیباف"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.605Z"
+    },
+    "ei0Y1Qb": {
+      "video_code": "ei0Y1Qb",
+      "title": "واکنش رسمی به کناره گیری قالیباف از مذاکرات",
+      "sender_name": "زهره شاه حیدری",
+      "category_id": 1,
+      "duration": 30,
+      "visit_count": 9,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.203Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:51.203Z",
+          "value": 9
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "محمدباقر قالیباف",
+          "trendTitle": "محمدباقر قالیباف",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
+          "trendKeywords": [
+            "محمدباقر",
+            "قالیباف"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.606Z"
+    },
+    "a1ViHT3": {
+      "video_code": "a1ViHT3",
+      "title": "فیلم/ بقایی: مذاکره کننده ما آقای قالیباف هستند",
+      "sender_name": "امیر",
+      "category_id": 1,
+      "duration": 19,
+      "visit_count": 15,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.203Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:51.203Z",
+          "value": 15
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "محمدباقر قالیباف",
+          "trendTitle": "محمدباقر قالیباف",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
+          "trendKeywords": [
+            "محمدباقر",
+            "قالیباف"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.606Z"
+    },
+    "s3Ad8NR": {
+      "video_code": "s3Ad8NR",
+      "title": "بگومگوی حمزه صفوی و کوشکی بر سر قالیباف و عراقچی",
+      "sender_name": "زهره شاه حیدری",
+      "category_id": 1,
+      "duration": 202,
+      "visit_count": 6,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.203Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:51.203Z",
+          "value": 6
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "محمدباقر قالیباف",
+          "trendTitle": "محمدباقر قالیباف",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
+          "trendKeywords": [
+            "محمدباقر",
+            "قالیباف"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.606Z"
+    },
+    "pwmPOU9": {
+      "video_code": "pwmPOU9",
+      "title": "بگومگوی صفوی و کوشکی بر سر قالیباف و عراقچی",
+      "sender_name": "زهره شاه حیدری",
+      "category_id": 1,
+      "duration": 202,
+      "visit_count": 13,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:51.203Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:51.203Z",
+          "value": 13
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "محمدباقر قالیباف",
+          "trendTitle": "محمدباقر قالیباف",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
+          "trendKeywords": [
+            "محمدباقر",
+            "قالیباف"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.606Z"
+    },
+    "RWHFFvF": {
+      "video_code": "RWHFFvF",
+      "title": "بگومگوی رحیم صفوی و کوشکی بر سر قالیباف و عراقچی",
+      "sender_name": "arash",
+      "category_id": 1,
+      "duration": 202,
+      "visit_count": 8,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:52.569Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:52.569Z",
+          "value": 8
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "محمدباقر قالیباف",
+          "trendTitle": "محمدباقر قالیباف",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
+          "trendKeywords": [
+            "محمدباقر",
+            "قالیباف"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.606Z"
+    },
+    "9mMgApE": {
+      "video_code": "9mMgApE",
+      "title": "اشاره معنادار عراقچی به نقش قالیباف در مذاکره",
+      "sender_name": "زهره شاه حیدری",
+      "category_id": 1,
+      "duration": 247,
+      "visit_count": 4,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:52.569Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:52.569Z",
+          "value": 4
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "محمدباقر قالیباف",
+          "trendTitle": "محمدباقر قالیباف",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
+          "trendKeywords": [
+            "محمدباقر",
+            "قالیباف"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.606Z"
+    },
+    "WWQ2muJ": {
+      "video_code": "WWQ2muJ",
+      "title": "فوتبال / ورزش / بارسلونا / اسپانیا / قهرمان",
+      "sender_name": "مهدی ۱۲",
+      "category_id": 11,
+      "duration": 19,
+      "visit_count": 36,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:54.267Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:54.267Z",
+          "value": 36
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه فوتبال بارسلونا",
+          "trendTitle": "باشگاه فوتبال بارسلونا",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "فوتبال",
+            "بارسلونا"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.607Z"
+    },
+    "L6ydHmQ": {
+      "video_code": "L6ydHmQ",
+      "title": "ادیت مسی / فوتبال / ورزش / بارسلونا / فیلو / گل / نیما تکیدو / ولاد و نیکی",
+      "sender_name": "مهدی ۱۲",
+      "category_id": 21,
+      "duration": 29,
+      "visit_count": 50,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:54.267Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:54.267Z",
+          "value": 50
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه فوتبال بارسلونا",
+          "trendTitle": "باشگاه فوتبال بارسلونا",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "فوتبال",
+            "بارسلونا"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.607Z"
+    },
+    "GdURq3p": {
+      "video_code": "GdURq3p",
+      "title": "فوتبال ساحلی جام ملت های آسیا؛ پیروزی پرگل تیم ملی فوتبال ساحلی ایران برابر لبنان +فیلم",
+      "sender_name": "امیر",
+      "category_id": 11,
+      "duration": 308,
+      "visit_count": 19,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:25:58.534Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:25:58.534Z",
+          "value": 19
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "تیم ملی فوتبال ایران",
+          "trendTitle": "تیم ملی فوتبال ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:00:00 -0800",
+          "trendKeywords": [
+            "تیم",
+            "ملی",
+            "فوتبال",
+            "ایران"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.610Z"
+    },
+    "h2Esgsv": {
+      "video_code": "h2Esgsv",
+      "title": "خودرو لامبورگینی رضا گلزار به همراه روبرتو کارلوس در دبی",
+      "sender_name": "BEST CAR",
+      "category_id": 25,
+      "duration": 25,
+      "visit_count": 55,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:26:03.957Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:26:03.957Z",
+          "value": 55
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روبرتو مارتینس",
+          "trendTitle": "روبرتو مارتینس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 00:50:00 -0800",
+          "trendKeywords": [
+            "روبرتو",
+            "مارتینس"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.615Z"
+    },
+    "7wmi4mZ": {
+      "video_code": "7wmi4mZ",
+      "title": "خودروی لامبورگینی رضا گلزار به همراه روبرتو کارلوس در دبی",
+      "sender_name": "BEST CAR",
+      "category_id": 25,
+      "duration": 25,
+      "visit_count": 56,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T09:26:03.957Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T09:26:03.957Z",
+          "value": 56
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روبرتو مارتینس",
+          "trendTitle": "روبرتو مارتینس",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 00:50:00 -0800",
+          "trendKeywords": [
+            "روبرتو",
+            "مارتینس"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T09:26:15.615Z"
     }
   },
-  "totalPagesFetched": 43069,
-  "totalVideosSeen": 588355
+  "totalPagesFetched": 43112,
+  "totalVideosSeen": 588855
 }
