@@ -1,0 +1,15 @@
+'use strict';
+const assert = require('node:assert/strict');
+const { candidateFrom, score, compare } = require('./merge_short_candidates.cjs');
+const base = {title:'نمونه', source_url:'https://example.com/v', language_priority:'persian'};
+const plays = candidateFrom({...base, observed_plays_per_hour:4, observed_views_per_hour:9000, observed_likes_per_hour:100},'test',new Map());
+const views = candidateFrom({...base, observed_views_per_hour:300, observed_likes_per_hour:900},'test',new Map());
+const likes = candidateFrom({...base, observed_likes_per_hour:80, observed_shares_per_hour:500},'test',new Map());
+const shares = candidateFrom({...base, observed_shares_per_hour:20},'test',new Map());
+assert.ok(compare(plays, views) < 0, 'measured plays must outrank views');
+assert.ok(compare(views, likes) < 0, 'measured views must outrank likes');
+assert.ok(compare(likes, shares) < 0, 'measured likes must outrank shares');
+const localOnly = candidateFrom({...base, local_content_score:4, vertical_score:3, views_per_hour_proxy:1000},'test',new Map());
+assert.ok(compare(shares, localOnly) < 0, 'measured growth must outrank local/format proxies');
+assert.equal(plays.republish_eligible, false, 'unknown rights must remain non-publishable');
+console.log('MERGE_SHORT_CANDIDATE_TESTS_PASSED');
