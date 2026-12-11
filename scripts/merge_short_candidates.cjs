@@ -94,9 +94,19 @@ function candidateFrom(item, origin, licenseLookup) {
     source_aspect_ratio: vertical.ratio,
     vertical_evidence: vertical.evidence,
     target_aspect_ratio: POLICY.vertical_video.aspect_ratio,
+    plays: item.plays ?? item.play_count ?? item.playCount ?? null,
     views: item.views ?? item.view_count ?? null,
+    likes: item.likes ?? item.like_count ?? item.favorites ?? item.favorite_count ?? null,
+    shares: item.shares ?? item.share_count ?? item.forwards ?? item.forward_count ?? null,
     age_hours: age,
+    observed_plays_per_hour: item.observed_plays_per_hour ?? item.observedPlaysPerHour ?? null,
     observed_views_per_hour: observed,
+    observed_likes_per_hour: item.observed_likes_per_hour ?? item.observedLikesPerHour ?? item.observed_favorites_per_hour ?? null,
+    observed_shares_per_hour: item.observed_shares_per_hour ?? item.observedSharesPerHour ?? null,
+    observed_plays_acceleration_per_hour2: item.observed_plays_acceleration_per_hour2 ?? null,
+    observed_views_acceleration_per_hour2: item.observed_views_acceleration_per_hour2 ?? null,
+    observed_likes_acceleration_per_hour2: item.observed_likes_acceleration_per_hour2 ?? null,
+    observed_shares_acceleration_per_hour2: item.observed_shares_acceleration_per_hour2 ?? null,
     views_per_hour_proxy: proxy,
     format_fit: item.format_fit || null,
     license: rights.license_label,
@@ -108,20 +118,34 @@ function candidateFrom(item, origin, licenseLookup) {
   };
 }
 function score(item) {
-  const observed = item.observed_views_per_hour;
-  const velocitySignal = observed !== null && observed >= 100 ? 1 : 0;
-  const measured = velocitySignal ? observed : -1;
-  const age = item.age_hours;
+  const rate = value => Number.isFinite(Number(value)) ? Number(value) : null;
+  const firstPositive = (...values) => values.map(rate).find(value => value !== null && value > 0) ?? null;
+  const playsRate = firstPositive(item.observed_plays_per_hour);
+  const viewsRate = firstPositive(item.observed_views_per_hour);
+  const likesRate = firstPositive(item.observed_likes_per_hour);
+  const sharesRate = firstPositive(item.observed_shares_per_hour);
+  // Match the policy hierarchy: plays > views > likes > shares.
+  // Lower tiers are used only when a higher-priority measured rate is absent or stalled.
+  let tier = 0, measured = -1, acceleration = -1e30;
+  if (playsRate !== null) { tier = 5; measured = playsRate; acceleration = rate(item.observed_plays_acceleration_per_hour2) ?? -1e30; }
+  else if (viewsRate !== null) { tier = 4; measured = viewsRate; acceleration = rate(item.observed_views_acceleration_per_hour2) ?? -1e30; }
+  else if (likesRate !== null) { tier = 3; measured = likesRate; acceleration = rate(item.observed_likes_acceleration_per_hour2) ?? -1e30; }
+  else if (sharesRate !== null) { tier = 2; measured = sharesRate; acceleration = rate(item.observed_shares_acceleration_per_hour2) ?? -1e30; }
+  else {
+    const plays = rate(item.plays) ?? 0;
+    const views = rate(item.views) ?? 0;
+    const likes = rate(item.likes) ?? 0;
+    const shares = rate(item.shares) ?? 0;
+    if (plays > 0) { tier = 1; measured = plays; }
+    else if (views > 0) { tier = 0; measured = views; }
+    else if (likes > 0) { tier = -1; measured = likes; }
+    else if (shares > 0) { tier = -2; measured = shares; }
+    else { tier = -4; measured = rate(item.views_per_hour_proxy) ?? -1; }
+  }
+  const age = rate(item.age_hours);
   const freshness = age === null ? 0 : age <= 48 ? 2 : age <= 168 ? 1 : 0;
-  return [
-    item.local_content_score || 0,
-    item.vertical_score || 0,
-    velocitySignal,
-    measured,
-    freshness,
-    item.views_per_hour_proxy ?? -1,
-    Number(item.views) || -1
-  ];
+  return [tier, measured, acceleration, freshness, item.local_content_score || 0,
+    item.vertical_score || 0, rate(item.views_per_hour_proxy) ?? -1, rate(item.views) ?? -1];
 }
 function compare(a,b) {
   const x = score(a), y = score(b);
@@ -179,7 +203,7 @@ function main() {
     'Generated: ' + report.generated_at,
     '',
     '**No media is downloaded or published by this merge step.**',
-    'Ranking: Persian/Iran-related signal → portrait/Shorts evidence → observed growth → freshness.',
+    'Ranking: measured play velocity → view velocity → like velocity → share velocity; cumulative counters/proxies are lower-confidence fallbacks, then freshness and editorial/format fit.',
     'Target output: 1080×1920 (9:16). Exact source ratio is only confirmed when source dimensions are available.',
     'Unknown rights remain pending review, not falsely labelled as prohibited; pending-review and restricted candidates are not publishable. Only cleared assets are publish-eligible.',
     '',
