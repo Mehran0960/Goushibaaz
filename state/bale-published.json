@@ -331,7 +331,10 @@
       "attemptedAt": "2026-12-08T13:15:57.725Z",
       "chatId": "6119465834",
       "messageId": "3145",
-      "publishedAt": "2026-12-08T13:16:06.705Z"
+      "publishedAt": "2026-12-08T13:16:06.705Z",
+      "retentionStatus": "outside_api_window",
+      "retentionFailure": "platform_bot_api_cannot_delete_messages_at_or_after_48_hours",
+      "retentionCheckedAt": "2026-12-11T03:59:43.341Z"
     }
   ],
   "lastOutcome": {
@@ -342,7 +345,7 @@
     "sha256": "f1426a442db4591350130c088fd4a0499453d3b1a4c09498ee923b82710d4227"
   },
   "lastRetentionRun": {
-    "checkedAt": "2026-12-09T06:16:46.747Z",
+    "checkedAt": "2026-12-11T03:59:43.341Z",
     "deleted": 0,
     "outsideApiWindow": 1,
     "failed": 0
