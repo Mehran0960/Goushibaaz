@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-11T08:06:03.118Z",
-  "trendsFetchedAt": "2026-12-11T08:05:28.601Z",
+  "updatedAt": "2026-12-11T08:25:55.260Z",
+  "trendsFetchedAt": "2026-12-11T08:25:14.032Z",
   "trends": [
     {
       "title": "محمدباقر قالیباف",
@@ -12,17 +12,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
-      "ageHours": 1.6
-    },
-    {
-      "title": "رشیده طلیب",
-      "keywords": [
-        "رشیده",
-        "طلیب"
-      ],
-      "traffic": 2000,
-      "publishedAt": "Thu, 10 Dec 2026 20:50:00 -0800",
-      "ageHours": 3.3
+      "ageHours": 1.9
     },
     {
       "title": "باشگاه فوتبال بارسلونا",
@@ -33,7 +23,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
-      "ageHours": 1.8
+      "ageHours": 2.1
     },
     {
       "title": "کالابرگ",
@@ -42,7 +32,19 @@
       ],
       "traffic": 1000,
       "publishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
-      "ageHours": 2.3
+      "ageHours": 2.6
+    },
+    {
+      "title": "تعطیلی مدارس خراسان رضوی",
+      "keywords": [
+        "تعطیلی",
+        "مدارس",
+        "خراسان",
+        "رضوی"
+      ],
+      "traffic": 200,
+      "publishedAt": "Fri, 11 Dec 2026 00:00:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "جریمه",
@@ -51,7 +53,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 10 Dec 2026 23:10:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.3
     },
     {
       "title": "تیم ملی فوتبال ایران",
@@ -63,19 +65,17 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 10 Dec 2026 22:00:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
-      "title": "حقوق کارمندان در سال ۱۴۰۶",
+      "title": "روستای موئیل",
       "keywords": [
-        "حقوق",
-        "کارمندان",
-        "سال",
-        "۱۴۰۶"
+        "روستای",
+        "موئیل"
       ],
-      "traffic": 200,
-      "publishedAt": "Thu, 10 Dec 2026 20:00:00 -0800",
-      "ageHours": 4.1
+      "traffic": 100,
+      "publishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+      "ageHours": 1.6
     },
     {
       "title": "جیتیای",
@@ -84,7 +84,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
-      "ageHours": 1.8
+      "ageHours": 2.1
     },
     {
       "title": "فرماندهی مرکزی ایالات متحده آمریکا",
@@ -97,7 +97,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 10 Dec 2026 21:00:00 -0800",
-      "ageHours": 3.1
+      "ageHours": 3.4
     }
   ],
   "queries": {
@@ -1731,27 +1731,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-08T08:57:44.627Z"
     },
-    "ادارات و مراکز دولتی ۱۸ آذر تعطیل شدند آموزش مجازی برقرار است": {
-      "query": "ادارات و مراکز دولتی ۱۸ آذر تعطیل شدند/ آموزش‌ مجازی برقرار است",
-      "normalized": "ادارات و مراکز دولتی ۱۸ آذر تعطیل شدند آموزش مجازی برقرار است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T08:16:37.414Z",
-      "lastAttemptAt": "2026-12-08T08:17:34.946Z",
-      "lastError": null,
-      "trendTitle": "تعطیلی فردا",
-      "trendTraffic": 10000,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:00:00 -0800",
-      "trendKeywords": [
-        "تعطیلی"
-      ],
-      "lastTrendSeenAt": "2026-12-08T08:16:37.414Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-08T08:17:34.946Z"
-    },
     "فاطمه مهاجرانی": {
       "query": "فاطمه مهاجرانی",
       "normalized": "فاطمه مهاجرانی",
@@ -1770,48 +1749,6 @@
         "مهاجرانی"
       ],
       "lastTrendSeenAt": "2026-12-08T08:57:10.324Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-08T08:17:34.961Z"
-    },
-    "استاندار فارس اعلام آموزش مجازی و دورکاری تابع ضوابط پزشکی است": {
-      "query": "استاندار فارس: اعلام آموزش مجازی و دورکاری تابع ضوابط پزشکی است",
-      "normalized": "استاندار فارس اعلام آموزش مجازی و دورکاری تابع ضوابط پزشکی است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T08:16:37.414Z",
-      "lastAttemptAt": "2026-12-08T08:17:34.961Z",
-      "lastError": null,
-      "trendTitle": "فارس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:40:00 -0800",
-      "trendKeywords": [
-        "فارس"
-      ],
-      "lastTrendSeenAt": "2026-12-08T08:16:37.414Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-08T08:17:34.961Z"
-    },
-    "فعالیت مدارس فارس از سه شنبه ۱۷ آذر حضوری شد": {
-      "query": "فعالیت مدارس فارس از سه‌شنبه ۱۷ آذر حضوری شد",
-      "normalized": "فعالیت مدارس فارس از سه شنبه ۱۷ آذر حضوری شد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T08:16:37.414Z",
-      "lastAttemptAt": "2026-12-08T08:17:34.961Z",
-      "lastError": null,
-      "trendTitle": "فارس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:40:00 -0800",
-      "trendKeywords": [
-        "فارس"
-      ],
-      "lastTrendSeenAt": "2026-12-08T08:16:37.414Z",
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-08T08:17:34.961Z"
@@ -4543,7 +4480,7 @@
         "محمدباقر",
         "قالیباف"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.606Z",
@@ -4703,7 +4640,7 @@
         "محمدباقر",
         "قالیباف"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.606Z",
@@ -16363,7 +16300,7 @@
         "۱۴۰۶"
       ],
       "lastTrendSeenAt": "2026-12-11T08:05:28.966Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.606Z",
       "refreshOnly": false,
@@ -26723,25 +26660,26 @@
       "normalized": "مدارس خراسان رضوی تا پایان هفته غیرحضوری است هنرستان ها مستثنی شدند",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 6,
+      "pagesFetched": 7,
       "videosSeen": 0,
       "createdAt": "2026-12-10T19:15:36.426Z",
-      "lastAttemptAt": "2026-12-11T00:25:47.031Z",
+      "lastAttemptAt": "2026-12-11T08:25:53.911Z",
       "lastError": null,
-      "trendTitle": "تعطیلی مدارس مشهد",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 10 Dec 2026 10:00:00 -0800",
+      "trendTitle": "تعطیلی مدارس خراسان رضوی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 11 Dec 2026 00:00:00 -0800",
       "trendKeywords": [
         "تعطیلی",
         "مدارس",
-        "مشهد"
+        "خراسان",
+        "رضوی"
       ],
-      "lastTrendSeenAt": "2026-12-11T00:45:21.527Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T00:25:47.031Z",
+      "completedAt": "2026-12-11T08:25:53.911Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T00:25:47.031Z"
+      "lastRefreshAt": "2026-12-11T08:25:53.911Z"
     },
     "جنگنده های جدید رسیده اند از وعده سوخوها تا تصاویر مشهد": {
       "query": "جنگنده‌های جدید رسیده‌اند؟از وعده سوخوها تا تصاویر مشهد",
@@ -28750,7 +28688,7 @@
         "طلیب"
       ],
       "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.606Z",
       "refreshOnly": false,
@@ -28924,7 +28862,7 @@
         "طلیب"
       ],
       "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.606Z",
       "refreshOnly": false,
@@ -28974,7 +28912,7 @@
         "۱۴۰۶"
       ],
       "lastTrendSeenAt": "2026-12-11T08:05:28.966Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.606Z",
       "refreshOnly": false,
@@ -29000,7 +28938,7 @@
         "۱۴۰۶"
       ],
       "lastTrendSeenAt": "2026-12-11T08:05:28.966Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.607Z",
       "refreshOnly": false,
@@ -29177,7 +29115,7 @@
       "trendKeywords": [
         "کالابرگ"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T07:46:23.507Z",
@@ -29310,7 +29248,7 @@
         "طلیب"
       ],
       "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.607Z",
       "refreshOnly": false,
@@ -29333,7 +29271,7 @@
         "محمدباقر",
         "قالیباف"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.607Z",
@@ -29358,7 +29296,7 @@
         "فوتبال",
         "بارسلونا"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.608Z",
@@ -29383,7 +29321,7 @@
         "فوتبال",
         "بارسلونا"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.608Z",
@@ -29406,7 +29344,7 @@
       "trendKeywords": [
         "جیتیای"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.966Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.609Z",
@@ -29432,7 +29370,7 @@
         "فوتبال",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.612Z",
@@ -29458,7 +29396,7 @@
         "فوتبال",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.966Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.612Z",
@@ -29484,7 +29422,7 @@
         "فوتبال",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.612Z",
@@ -29494,12 +29432,12 @@
     "فرماندهی مرکزی ایالات متحده آمریکا": {
       "query": "فرماندهی مرکزی ایالات متحده آمریکا",
       "normalized": "فرماندهی مرکزی ایالات متحده آمریکا",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 2,
+      "pagesFetched": 5,
+      "videosSeen": 4,
       "createdAt": "2026-12-11T07:05:13.317Z",
-      "lastAttemptAt": "2026-12-11T07:05:33.732Z",
+      "lastAttemptAt": "2026-12-11T08:25:53.912Z",
       "lastError": null,
       "trendTitle": "فرماندهی مرکزی ایالات متحده آمریکا",
       "trendTraffic": 100,
@@ -29511,20 +29449,22 @@
         "متحده",
         "آمریکا"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.966Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-11T07:05:33.732Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-11T08:25:53.912Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-11T08:25:53.912Z"
     },
     "رویترز آمریکا خواستار افزایش تردد کشتی ها از تنگه هرمز شده است": {
       "query": "رویترز: آمریکا خواستار افزایش تردد کشتی‌ها از تنگه هرمز شده است",
       "normalized": "رویترز آمریکا خواستار افزایش تردد کشتی ها از تنگه هرمز شده است",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-11T07:05:13.317Z",
-      "lastAttemptAt": "2026-12-11T07:05:33.732Z",
+      "lastAttemptAt": "2026-12-11T08:25:53.912Z",
       "lastError": null,
       "trendTitle": "فرماندهی مرکزی ایالات متحده آمریکا",
       "trendTraffic": 100,
@@ -29536,20 +29476,22 @@
         "متحده",
         "آمریکا"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.966Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-11T07:05:33.732Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-11T08:25:53.912Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-11T08:25:53.912Z"
     },
     "سنتکام می گوید جلوی صادرات ۳۵ میلیارد دلار نفت جمهوری اسلامی را گرفته است": {
       "query": "سنتکام می‌‌گوید جلوی صادرات ۳۵ میلیارد دلار نفت جمهوری اسلامی را گرفته است",
       "normalized": "سنتکام می گوید جلوی صادرات ۳۵ میلیارد دلار نفت جمهوری اسلامی را گرفته است",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-11T07:05:13.317Z",
-      "lastAttemptAt": "2026-12-11T07:05:33.732Z",
+      "lastAttemptAt": "2026-12-11T08:25:53.912Z",
       "lastError": null,
       "trendTitle": "فرماندهی مرکزی ایالات متحده آمریکا",
       "trendTraffic": 100,
@@ -29561,10 +29503,12 @@
         "متحده",
         "آمریکا"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.966Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-11T07:05:33.732Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-11T08:25:53.912Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-11T08:25:53.912Z"
     },
     "لیگ قهرمانان اروپا از صعود قطعی رئال تا احتمال حذف غول های اروپایی": {
       "query": "لیگ قهرمانان اروپا؛ از صعود قطعی رئال تا احتمال حذف غول‌های اروپایی",
@@ -29632,7 +29576,7 @@
         "فوتبال",
         "بارسلونا"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T07:46:23.507Z"
@@ -29653,7 +29597,7 @@
       "trendKeywords": [
         "کالابرگ"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T07:46:23.507Z"
@@ -29674,7 +29618,7 @@
       "trendKeywords": [
         "کالابرگ"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T07:46:23.507Z"
@@ -29695,7 +29639,7 @@
       "trendKeywords": [
         "جریمه"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T07:46:23.514Z"
@@ -29716,7 +29660,7 @@
       "trendKeywords": [
         "جریمه"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T07:46:23.514Z"
@@ -29737,7 +29681,7 @@
       "trendKeywords": [
         "جریمه"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T07:46:23.514Z"
@@ -29785,6 +29729,120 @@
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-11T07:46:23.514Z"
+    },
+    "تعطیلی مدارس خراسان رضوی": {
+      "query": "تعطیلی مدارس خراسان رضوی",
+      "normalized": "تعطیلی مدارس خراسان رضوی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 2,
+      "createdAt": "2026-12-11T08:25:14.238Z",
+      "lastAttemptAt": "2026-12-11T08:25:53.912Z",
+      "lastError": null,
+      "trendTitle": "تعطیلی مدارس خراسان رضوی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 11 Dec 2026 00:00:00 -0800",
+      "trendKeywords": [
+        "تعطیلی",
+        "مدارس",
+        "خراسان",
+        "رضوی"
+      ],
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T08:25:53.912Z"
+    },
+    "خبر تعطیلی مدارس این استان صحت ندارد": {
+      "query": "خبر تعطیلی مدارس این استان صحت ندارد",
+      "normalized": "خبر تعطیلی مدارس این استان صحت ندارد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T08:25:14.238Z",
+      "lastAttemptAt": "2026-12-11T08:25:53.912Z",
+      "lastError": null,
+      "trendTitle": "تعطیلی مدارس خراسان رضوی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 11 Dec 2026 00:00:00 -0800",
+      "trendKeywords": [
+        "تعطیلی",
+        "مدارس",
+        "خراسان",
+        "رضوی"
+      ],
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T08:25:53.912Z"
+    },
+    "روستای موئیل": {
+      "query": "روستای موئیل",
+      "normalized": "روستای موئیل",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 284,
+      "createdAt": "2026-12-11T08:25:14.238Z",
+      "lastAttemptAt": "2026-12-11T08:25:53.918Z",
+      "lastError": null,
+      "trendTitle": "روستای موئیل",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+      "trendKeywords": [
+        "روستای",
+        "موئیل"
+      ],
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T08:25:53.918Z"
+    },
+    "قلعه بالا و موئیل عنوان روستاهای برتر گردشگری جهان را دریافت کردند": {
+      "query": "«قلعه‌بالا» و «موئیل» عنوان روستاهای برتر گردشگری جهان را دریافت کردند",
+      "normalized": "قلعه بالا و موئیل عنوان روستاهای برتر گردشگری جهان را دریافت کردند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T08:25:14.238Z",
+      "lastAttemptAt": "2026-12-11T08:25:53.919Z",
+      "lastError": null,
+      "trendTitle": "روستای موئیل",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+      "trendKeywords": [
+        "روستای",
+        "موئیل"
+      ],
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T08:25:53.919Z"
+    },
+    "روستای موئیل اردبیل در انتظار جهانی شدن": {
+      "query": "روستای موئیل اردبیل در انتظار جهانی‌شدن",
+      "normalized": "روستای موئیل اردبیل در انتظار جهانی شدن",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T08:25:14.238Z",
+      "lastAttemptAt": "2026-12-11T08:25:53.919Z",
+      "lastError": null,
+      "trendTitle": "روستای موئیل",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+      "trendKeywords": [
+        "روستای",
+        "موئیل"
+      ],
+      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T08:25:53.919Z"
     }
   },
   "items": {
@@ -103894,44 +103952,6 @@
         {
           "at": "2026-12-08T16:16:17.773Z",
           "value": 11
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "جاده هراز",
-          "trendTitle": "جاده هراز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 8 Dec 2026 07:20:00 -0800",
-          "trendKeywords": [
-            "جاده",
-            "هراز"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T16:16:30.819Z"
-    },
-    "1ikrXTs": {
-      "video_code": "1ikrXTs",
-      "title": "1405/08/26 جاده اهر کلیبر به طرف روستای گلیزه",
-      "sender_name": "گوشی باز",
-      "category_id": 22,
-      "duration": 179,
-      "visit_count": 9,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T16:16:17.773Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T16:16:17.773Z",
-          "value": 9
         }
       ],
       "playMetricHistory": [],
@@ -214770,48 +214790,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T06:46:38.516Z"
     },
-    "FSY1X13": {
-      "video_code": "FSY1X13",
-      "title": "کلیپ استوری برای روز مادر:: روز مادر مبارک روز زن",
-      "sender_name": "nimshx",
-      "category_id": 28,
-      "duration": 10,
-      "visit_count": 53,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:09.364Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T05:26:12.313Z",
-          "value": 53
-        },
-        {
-          "at": "2026-12-11T06:46:09.364Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.516Z"
-    },
     "RlWDchF": {
       "video_code": "RlWDchF",
       "title": "کلیپ تبریک روز مادر | روز مادر مبارک",
@@ -215186,48 +215164,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T06:46:38.516Z"
     },
-    "SaiLJfL": {
-      "video_code": "SaiLJfL",
-      "title": "روز زن مبارک/ کلیپ تبریک روز مادر و روز زن/۷",
-      "sender_name": "علی",
-      "category_id": 28,
-      "duration": 11,
-      "visit_count": 52,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:10.678Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T05:26:13.904Z",
-          "value": 52
-        },
-        {
-          "at": "2026-12-11T06:46:10.678Z",
-          "value": 52
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.517Z"
-    },
     "rLxrjeH": {
       "video_code": "rLxrjeH",
       "title": "آهنگ زیبای مادر / کلیپ روز مادر / روز مادر مبارک",
@@ -215354,48 +215290,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T06:46:38.517Z"
     },
-    "mSkUFwE": {
-      "video_code": "mSkUFwE",
-      "title": "استوری تبریک روز زن و روز مادر برای همکار",
-      "sender_name": "خدیجه",
-      "category_id": 28,
-      "duration": 10,
-      "visit_count": 63,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:10.678Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T05:26:13.904Z",
-          "value": 63
-        },
-        {
-          "at": "2026-12-11T06:46:10.678Z",
-          "value": 63
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.517Z"
-    },
     "NHl44vT": {
       "video_code": "NHl44vT",
       "title": "کلیپ زیبا روز مادر",
@@ -215456,48 +215350,6 @@
         {
           "at": "2026-12-11T06:46:13.378Z",
           "value": 100
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:46:38.518Z"
-    },
-    "1NlBfh7": {
-      "video_code": "1NlBfh7",
-      "title": "استوری تبریک روز زن و روز مادر به خواهر عزیزم",
-      "sender_name": "خدیجه",
-      "category_id": 28,
-      "duration": 10,
-      "visit_count": 56,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:46:13.378Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T05:26:16.649Z",
-          "value": 56
-        },
-        {
-          "at": "2026-12-11T06:46:13.378Z",
-          "value": 56
         }
       ],
       "playMetricHistory": [],
@@ -221633,129 +221485,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T06:06:19.028Z"
     },
-    "a24S0qW": {
-      "video_code": "a24S0qW",
-      "title": "کالابرگ افراد با حقوق روزانه 70سنت قطع می شود!.mp4",
-      "sender_name": "محمد",
-      "category_id": 1,
-      "duration": 84,
-      "visit_count": 14,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T07:46:03.724Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:25:46.650Z",
-          "value": 14
-        },
-        {
-          "at": "2026-12-11T07:46:03.724Z",
-          "value": 14
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "کالابرگ",
-          "trendTitle": "کالابرگ",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "کالابرگ"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T07:46:23.503Z"
-    },
-    "mqBPsd0": {
-      "video_code": "mqBPsd0",
-      "title": "فیلم / فرصت مجدد جاماندگان کالابرگ تا ۲۶ آبان / برای افزایش اعتبار کالابرگ باید تایید شوید !",
-      "sender_name": "امیرسالم",
-      "category_id": 3,
-      "duration": 99,
-      "visit_count": 13,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T07:46:03.724Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:25:46.650Z",
-          "value": 13
-        },
-        {
-          "at": "2026-12-11T07:46:03.724Z",
-          "value": 13
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "کالابرگ",
-          "trendTitle": "کالابرگ",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "کالابرگ"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T07:46:23.504Z"
-    },
-    "9rsXuvS": {
-      "video_code": "9rsXuvS",
-      "title": "فرصت مجدد جاماندگان کالابرگ تا ۲۶ آبان",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 1,
-      "duration": 99,
-      "visit_count": 12,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T07:46:03.724Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:25:46.650Z",
-          "value": 12
-        },
-        {
-          "at": "2026-12-11T07:46:03.724Z",
-          "value": 12
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "کالابرگ",
-          "trendTitle": "کالابرگ",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "کالابرگ"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T07:46:23.504Z"
-    },
     "z6FwxnR": {
       "video_code": "z6FwxnR",
       "title": "فرصت دوباره برای جاماندگان افزایش اعتبار کالابرگ",
@@ -221796,589 +221525,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-11T07:46:23.504Z"
-    },
-    "zjoAYxm": {
-      "video_code": "zjoAYxm",
-      "title": "خوداظهاری کالابرگ ۱۴۰۵ | چه کسانی مشمول افزایش اعتبار کالابرگ می شوند؟ پیامک اظهارنامه کالابرگ",
-      "sender_name": "نبض تو",
-      "category_id": 1,
-      "duration": 248,
-      "visit_count": 114,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T07:46:05.186Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:25:47.908Z",
-          "value": 114
-        },
-        {
-          "at": "2026-12-11T07:46:05.186Z",
-          "value": 114
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "کالابرگ",
-          "trendTitle": "کالابرگ",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "کالابرگ"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T07:46:23.505Z"
-    },
-    "LCTJ79f": {
-      "video_code": "LCTJ79f",
-      "title": "فرصت دوباره برای جاماندگان افزایش اعتبار کالابرگ",
-      "sender_name": "امیرسالم",
-      "category_id": 1,
-      "duration": 112,
-      "visit_count": 62,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T07:46:05.186Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:25:47.908Z",
-          "value": 62
-        },
-        {
-          "at": "2026-12-11T07:46:05.186Z",
-          "value": 62
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "کالابرگ",
-          "trendTitle": "کالابرگ",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "کالابرگ"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T07:46:23.505Z"
-    },
-    "ZSSSMGz": {
-      "video_code": "ZSSSMGz",
-      "title": "کالابرگ تمدیدمهلت خوداظهاری افزایش مبلغ کالابرگ تاجمعه",
-      "sender_name": "مروارید",
-      "duration": 73,
-      "visit_count": 65,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T07:46:05.186Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:25:47.908Z",
-          "value": 65
-        },
-        {
-          "at": "2026-12-11T07:46:05.186Z",
-          "value": 65
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "کالابرگ",
-          "trendTitle": "کالابرگ",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "کالابرگ"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T07:46:23.505Z"
-    },
-    "JahGaKf": {
-      "video_code": "JahGaKf",
-      "title": "این داستان ۵۰۰هزار تومان کالابرگ / پاسخ خانم مهاجرتی / طنز بامزه",
-      "sender_name": "هوش مصنوعی /فیلم و سریال",
-      "category_id": 6,
-      "duration": 58,
-      "visit_count": 62,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T07:46:06.616Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:25:49.170Z",
-          "value": 62
-        },
-        {
-          "at": "2026-12-11T07:46:06.616Z",
-          "value": 62
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "کالابرگ",
-          "trendTitle": "کالابرگ",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "کالابرگ"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T07:46:23.505Z"
-    },
-    "e9MjSGG": {
-      "video_code": "e9MjSGG",
-      "title": "کانال حمید رسایی به اظهارات امروز قالیباف پاسخ داد",
-      "sender_name": "حمید فرید",
-      "category_id": 1,
-      "duration": 36,
-      "visit_count": 15,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:48.294Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:46:06.673Z",
-          "value": 15
-        },
-        {
-          "at": "2026-12-11T08:05:48.294Z",
-          "value": 15
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمدباقر قالیباف",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.603Z"
-    },
-    "ODksC0J": {
-      "video_code": "ODksC0J",
-      "title": "فیلم/ حضور قالیباف، در مراسم بزرگداشت آیت الله وحید خراسانی",
-      "sender_name": "امیر",
-      "category_id": 8,
-      "duration": 14,
-      "visit_count": 3,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:48.294Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:46:06.673Z",
-          "value": 3
-        },
-        {
-          "at": "2026-12-11T08:05:48.294Z",
-          "value": 3
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمدباقر قالیباف",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.604Z"
-    },
-    "jkb1hLS": {
-      "video_code": "jkb1hLS",
-      "title": "اگر رهبری در دیدار با قالیباف یک جمله یا حتی يک کلمه از مجلس تقدير کرده بود....",
-      "sender_name": "حمید فرید",
-      "category_id": 1,
-      "duration": 62,
-      "visit_count": 9,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:48.294Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:46:06.673Z",
-          "value": 9
-        },
-        {
-          "at": "2026-12-11T08:05:48.294Z",
-          "value": 9
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمدباقر قالیباف",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.604Z"
-    },
-    "iPzAzFK": {
-      "video_code": "iPzAzFK",
-      "title": "پزشکیان، قالیباف و اژه ای بجهت عدم مدیریت",
-      "sender_name": "FathRise",
-      "category_id": 30,
-      "duration": 148,
-      "visit_count": 16,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:48.294Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:46:06.673Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-11T08:05:48.294Z",
-          "value": 16
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمدباقر قالیباف",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.604Z"
-    },
-    "x4GAdjB": {
-      "video_code": "x4GAdjB",
-      "title": "مجلس توسط قالیباف شکسته شد / صباغیان",
-      "sender_name": "هوش مصنوعی /فیلم و سریال",
-      "category_id": 1,
-      "duration": 45,
-      "visit_count": 11,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:48.294Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:46:06.673Z",
-          "value": 11
-        },
-        {
-          "at": "2026-12-11T08:05:48.294Z",
-          "value": 11
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمدباقر قالیباف",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.604Z"
-    },
-    "ei0Y1Qb": {
-      "video_code": "ei0Y1Qb",
-      "title": "واکنش رسمی به کناره گیری قالیباف از مذاکرات",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 1,
-      "duration": 30,
-      "visit_count": 9,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:48.294Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:46:06.673Z",
-          "value": 9
-        },
-        {
-          "at": "2026-12-11T08:05:48.294Z",
-          "value": 9
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمدباقر قالیباف",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.604Z"
-    },
-    "a1ViHT3": {
-      "video_code": "a1ViHT3",
-      "title": "فیلم/ بقایی: مذاکره کننده ما آقای قالیباف هستند",
-      "sender_name": "امیر",
-      "category_id": 1,
-      "duration": 19,
-      "visit_count": 15,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:48.294Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:46:06.673Z",
-          "value": 15
-        },
-        {
-          "at": "2026-12-11T08:05:48.294Z",
-          "value": 15
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمدباقر قالیباف",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.604Z"
-    },
-    "s3Ad8NR": {
-      "video_code": "s3Ad8NR",
-      "title": "بگومگوی حمزه صفوی و کوشکی بر سر قالیباف و عراقچی",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 1,
-      "duration": 202,
-      "visit_count": 6,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:48.294Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:46:06.673Z",
-          "value": 6
-        },
-        {
-          "at": "2026-12-11T08:05:48.294Z",
-          "value": 6
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمدباقر قالیباف",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.604Z"
-    },
-    "pwmPOU9": {
-      "video_code": "pwmPOU9",
-      "title": "بگومگوی صفوی و کوشکی بر سر قالیباف و عراقچی",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 1,
-      "duration": 202,
-      "visit_count": 13,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:49.482Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:46:06.673Z",
-          "value": 13
-        },
-        {
-          "at": "2026-12-11T08:05:49.482Z",
-          "value": 13
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمدباقر قالیباف",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.604Z"
-    },
-    "RWHFFvF": {
-      "video_code": "RWHFFvF",
-      "title": "بگومگوی رحیم صفوی و کوشکی بر سر قالیباف و عراقچی",
-      "sender_name": "arash",
-      "category_id": 1,
-      "duration": 202,
-      "visit_count": 8,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:49.482Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:46:07.891Z",
-          "value": 8
-        },
-        {
-          "at": "2026-12-11T08:05:49.482Z",
-          "value": 8
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمدباقر قالیباف",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.604Z"
     },
     "dqYKvvP": {
       "video_code": "dqYKvvP",
@@ -223833,136 +222979,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T06:46:38.521Z"
     },
-    "WWQ2muJ": {
-      "video_code": "WWQ2muJ",
-      "title": "فوتبال / ورزش / بارسلونا / اسپانیا / قهرمان",
-      "sender_name": "مهدی ۱۲",
-      "category_id": 11,
-      "duration": 19,
-      "visit_count": 36,
-      "create_date": " ۴ هفته پیش",
-      "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:54.457Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:46:18.192Z",
-          "value": 36
-        },
-        {
-          "at": "2026-12-11T08:05:54.457Z",
-          "value": 36
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "باشگاه فوتبال بارسلونا",
-          "trendTitle": "باشگاه فوتبال بارسلونا",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
-          "trendKeywords": [
-            "باشگاه",
-            "فوتبال",
-            "بارسلونا"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.607Z"
-    },
-    "L6ydHmQ": {
-      "video_code": "L6ydHmQ",
-      "title": "ادیت مسی / فوتبال / ورزش / بارسلونا / فیلو / گل / نیما تکیدو / ولاد و نیکی",
-      "sender_name": "مهدی ۱۲",
-      "category_id": 21,
-      "duration": 29,
-      "visit_count": 50,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:54.457Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:46:18.192Z",
-          "value": 50
-        },
-        {
-          "at": "2026-12-11T08:05:54.457Z",
-          "value": 50
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "باشگاه فوتبال بارسلونا",
-          "trendTitle": "باشگاه فوتبال بارسلونا",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
-          "trendKeywords": [
-            "باشگاه",
-            "فوتبال",
-            "بارسلونا"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.607Z"
-    },
-    "GdURq3p": {
-      "video_code": "GdURq3p",
-      "title": "فوتبال ساحلی جام ملت های آسیا؛ پیروزی پرگل تیم ملی فوتبال ساحلی ایران برابر لبنان +فیلم",
-      "sender_name": "امیر",
-      "category_id": 11,
-      "duration": 308,
-      "visit_count": 19,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T08:05:56.200Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:46:21.296Z",
-          "value": 19
-        },
-        {
-          "at": "2026-12-11T08:05:56.200Z",
-          "value": 19
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "تیم ملی فوتبال ایران",
-          "trendTitle": "تیم ملی فوتبال ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 22:00:00 -0800",
-          "trendKeywords": [
-            "تیم",
-            "ملی",
-            "فوتبال",
-            "ایران"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T08:06:01.609Z"
-    },
     "iH5wb4o": {
       "video_code": "iH5wb4o",
       "title": "تیم ملی فوتبال جام جهانی 2026/کلیپ طنز فوتبالی/خنده دار",
@@ -224871,8 +223887,957 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-11T08:06:01.607Z"
+    },
+    "QLGNM1y": {
+      "video_code": "QLGNM1y",
+      "title": "آشپزی در طبیعت/پخت آش با کلم قمری و نان سنتی در روستای سرسبز ایرانی",
+      "sender_name": "خدیجه",
+      "category_id": 29,
+      "duration": 2755,
+      "visit_count": 137,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:36.720Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:36.720Z",
+          "value": 137
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.912Z"
+    },
+    "G5Rra4c": {
+      "video_code": "G5Rra4c",
+      "title": "محتوای هوش مصنوعی/داستان روستای جن زده قسمت۱",
+      "sender_name": "انیمیشن هوش مصنوعی/خنده کده 😅",
+      "category_id": 2,
+      "duration": 109,
+      "visit_count": 34,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:36.720Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:36.720Z",
+          "value": 34
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.912Z"
+    },
+    "CzGuKZW": {
+      "video_code": "CzGuKZW",
+      "title": "یک روستای زیبا در قلب زاگرس ،عجب جاییه",
+      "sender_name": "طبیعتگردی کوردستان",
+      "category_id": 22,
+      "duration": 16,
+      "visit_count": 9,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:36.720Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:36.720Z",
+          "value": 9
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.912Z"
+    },
+    "efGOUgG": {
+      "video_code": "efGOUgG",
+      "title": "استان ها | روستای اصفهک و آدم هایی که از ویرانه زندگی ساختند",
+      "sender_name": "دانلود ویدیو - blackflyer.ir",
+      "category_id": 22,
+      "duration": 469,
+      "visit_count": 19,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:36.720Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:36.720Z",
+          "value": 19
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "cDlumtz": {
+      "video_code": "cDlumtz",
+      "title": "مرزبن روستا مرزبن مرزبان روستا مرزبان روستای مرزبن",
+      "sender_name": "جواد بذرافشان",
+      "category_id": 1,
+      "duration": 25,
+      "visit_count": 1,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:36.720Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:36.720Z",
+          "value": 1
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "vCnNuS1": {
+      "video_code": "vCnNuS1",
+      "title": "فیلم مهربانی مردم روستای قاسم آباد هرمزگان با راننده گرفتار",
+      "sender_name": "زهره شاه حیدری",
+      "category_id": 3,
+      "duration": 51,
+      "visit_count": 10,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:36.720Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:36.720Z",
+          "value": 10
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "21w1DGs": {
+      "video_code": "21w1DGs",
+      "title": "سریال ترسناک روستای نفرین شده",
+      "sender_name": "Reza.mim68",
+      "category_id": 3,
+      "duration": 109,
+      "visit_count": 103,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:36.720Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:36.720Z",
+          "value": 103
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "kUkn6Yk": {
+      "video_code": "kUkn6Yk",
+      "title": "فیلم سینمایی سریالی جدید کانال kkk به نام نفرین روستای خاموش",
+      "sender_name": "Kkk",
+      "category_id": 3,
+      "duration": 106,
+      "visit_count": 25,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:36.720Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:36.720Z",
+          "value": 25
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "xLQfBwC": {
+      "video_code": "xLQfBwC",
+      "title": "اقامتگاه بومگردی بلبر. روستای بلبر منطقه هورامان استان کردستان",
+      "sender_name": "کهکشان سرگرمی",
+      "category_id": 22,
+      "duration": 16,
+      "visit_count": 8,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:36.720Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:36.720Z",
+          "value": 8
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "WrKKBIi": {
+      "video_code": "WrKKBIi",
+      "title": "سریال ترسناک روستای سار قسمت یک",
+      "sender_name": "Reza.mim68",
+      "category_id": 3,
+      "duration": 109,
+      "visit_count": 2480,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:36.720Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:36.720Z",
+          "value": 2480
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "QRpo9Ar": {
+      "video_code": "QRpo9Ar",
+      "title": "سکانس ۱۵ / داستان مینا و پلنگ شمالی / روستای کندلوس",
+      "sender_name": "هوش مصنوعی /فیلم و سریال",
+      "category_id": 3,
+      "duration": 32,
+      "visit_count": 12,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:36.720Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:36.720Z",
+          "value": 12
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "fXsvRJs": {
+      "video_code": "fXsvRJs",
+      "title": "سریال ترسناک روستای سار قسمت دوم",
+      "sender_name": "Reza.mim68",
+      "category_id": 3,
+      "duration": 137,
+      "visit_count": 49,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:36.720Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:36.720Z",
+          "value": 49
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "E874w7j": {
+      "video_code": "E874w7j",
+      "title": "داستان ترسناک:*روستای فقیر نشین روی گنج باستانی*",
+      "sender_name": "سینما در سی نما",
+      "category_id": 3,
+      "duration": 1282,
+      "visit_count": 123,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:36.720Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:36.720Z",
+          "value": 123
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "Pmwxczy": {
+      "video_code": "Pmwxczy",
+      "title": "هم اکنون؛ وقوع سیل و رانش زمین در روستای شیخ علیخان کوهرنگ",
+      "sender_name": "زهره شاه حیدری",
+      "category_id": 1,
+      "duration": 27,
+      "visit_count": 15,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:36.720Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:36.720Z",
+          "value": 15
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "iYVsBWh": {
+      "video_code": "iYVsBWh",
+      "title": "داستان ترسناک روستای قدیمی قسمت اول",
+      "sender_name": "Reza.mim68",
+      "category_id": 3,
+      "duration": 120,
+      "visit_count": 450,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:37.890Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:37.890Z",
+          "value": 450
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "gUKS36W": {
+      "video_code": "gUKS36W",
+      "title": "ایران گشت/روستای آدم کوتوله ها در ایران؛هفتمین روستای شگفت انگیز جهان",
+      "sender_name": "خدیجه",
+      "duration": 515,
+      "visit_count": 24,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:37.890Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:37.890Z",
+          "value": 24
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "xaPcQRt": {
+      "video_code": "xaPcQRt",
+      "title": "نون درست کردن محلی در روستای شمال",
+      "sender_name": "مصطفی سیفی",
+      "category_id": 29,
+      "duration": 60,
+      "visit_count": 44,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:37.890Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:37.890Z",
+          "value": 44
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "EIDAQjU": {
+      "video_code": "EIDAQjU",
+      "title": "کاخ قدیمی و زیبا و دیدنی در کویر زواره روستای امیرآباد",
+      "sender_name": "rezapilehvar",
+      "category_id": 22,
+      "duration": 196,
+      "visit_count": 21,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:37.890Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:37.890Z",
+          "value": 21
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "FcEq3Oa": {
+      "video_code": "FcEq3Oa",
+      "title": "طبیعت زیبای روستای دژن",
+      "sender_name": "طبیعتگردی کوردستان",
+      "category_id": 22,
+      "duration": 43,
+      "visit_count": 38,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:37.890Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:37.890Z",
+          "value": 38
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "wypH20Y": {
+      "video_code": "wypH20Y",
+      "title": "کریپی پاستا ماینکرافت (جان روستای ویلجر)",
+      "sender_name": "ویدیو کده",
+      "category_id": 17,
+      "duration": 364,
+      "visit_count": 87,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:37.890Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:37.890Z",
+          "value": 87
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "wsPjsnJ": {
+      "video_code": "wsPjsnJ",
+      "title": "روستای زیبای کندوان",
+      "sender_name": "محمدرضا اسدی",
+      "category_id": 22,
+      "duration": 27,
+      "visit_count": 37,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:37.890Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:37.890Z",
+          "value": 37
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "Mlx29RP": {
+      "video_code": "Mlx29RP",
+      "title": "مراسم نهارعاشورای1401 روستای پیراسحق",
+      "sender_name": "ویدیو کده",
+      "category_id": 8,
+      "duration": 83,
+      "visit_count": 18,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:39.445Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:39.445Z",
+          "value": 18
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "EF8CD1q": {
+      "video_code": "EF8CD1q",
+      "title": "مراسم دمام زنی در روستای تاریخی و باستانی بیاضه",
+      "sender_name": "موزیک دل 💖",
+      "category_id": 22,
+      "duration": 86,
+      "visit_count": 48,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:39.445Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:39.445Z",
+          "value": 48
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "2k7XAMc": {
+      "video_code": "2k7XAMc",
+      "title": "آشپزی روستایی/پخت زرشک پلو با مرغ در روستای سرسبز ایران",
+      "sender_name": "خدیجه",
+      "category_id": 29,
+      "duration": 643,
+      "visit_count": 46,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:39.445Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:39.445Z",
+          "value": 46
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.913Z"
+    },
+    "q5UyIXw": {
+      "video_code": "q5UyIXw",
+      "title": "سرپهلوان زنده یاد اسماعیل امانی از خطه شهرستان شفت روستای شالما",
+      "sender_name": "منتخب فیلو¹✅",
+      "category_id": 11,
+      "duration": 59,
+      "visit_count": 45,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T08:25:39.445Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T08:25:39.445Z",
+          "value": 45
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "روستای موئیل",
+          "trendTitle": "روستای موئیل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+          "trendKeywords": [
+            "روستای",
+            "موئیل"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T08:25:53.914Z"
     }
   },
-  "totalPagesFetched": 43008,
-  "totalVideosSeen": 587879
+  "totalPagesFetched": 43038,
+  "totalVideosSeen": 588167
 }
