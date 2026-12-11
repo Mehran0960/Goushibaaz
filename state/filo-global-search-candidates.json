@@ -1,18 +1,9 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-11T04:25:45.031Z",
-  "trendsFetchedAt": "2026-12-11T04:25:23.339Z",
+  "updatedAt": "2026-12-11T04:45:51.482Z",
+  "trendsFetchedAt": "2026-12-11T04:45:23.895Z",
   "trends": [
-    {
-      "title": "دادگاه",
-      "keywords": [
-        "دادگاه"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Thu, 10 Dec 2026 19:30:00 -0800",
-      "ageHours": 0.9
-    },
     {
       "title": "سود سهام",
       "keywords": [
@@ -21,7 +12,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Thu, 10 Dec 2026 19:30:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.3
     },
     {
       "title": "واریز مستمری بهزیستی آذر ماه",
@@ -34,7 +25,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Thu, 10 Dec 2026 17:00:00 -0800",
-      "ageHours": 3.4
+      "ageHours": 3.8
     },
     {
       "title": "فردین هدایتی",
@@ -44,7 +35,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 10 Dec 2026 18:20:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "اوقات شرعی قم",
@@ -55,7 +46,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 10 Dec 2026 17:50:00 -0800",
-      "ageHours": 2.6
+      "ageHours": 2.9
     },
     {
       "title": "nba",
@@ -64,7 +55,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 10 Dec 2026 16:40:00 -0800",
-      "ageHours": 3.8
+      "ageHours": 4.1
     },
     {
       "title": "مجلس",
@@ -73,7 +64,16 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 10 Dec 2026 19:30:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.3
+    },
+    {
+      "title": "دادگاه",
+      "keywords": [
+        "دادگاه"
+      ],
+      "traffic": 100,
+      "publishedAt": "Thu, 10 Dec 2026 19:30:00 -0800",
+      "ageHours": 1.3
     },
     {
       "title": "انتقام جویان",
@@ -83,7 +83,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 10 Dec 2026 12:50:00 -0800",
-      "ageHours": 7.6
+      "ageHours": 7.9
     }
   ],
   "queries": {
@@ -460,29 +460,6 @@
       "completedAt": "2026-12-09T03:16:05.499Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-09T03:16:05.499Z"
-    },
-    "محاصره": {
-      "query": "محاصره",
-      "normalized": "محاصره",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 26,
-      "videosSeen": 481,
-      "createdAt": "2026-12-06T02:55:14.257Z",
-      "lastAttemptAt": "2026-12-08T03:55:53.288Z",
-      "lastError": null,
-      "trendTitle": "محاصره",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Mon, 7 Dec 2026 18:30:00 -0800",
-      "trendKeywords": [
-        "محاصره"
-      ],
-      "lastTrendSeenAt": "2026-12-08T04:35:21.351Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-08T03:55:53.288Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-08T03:55:53.288Z"
     },
     "دوحه": {
       "query": "دوحه",
@@ -1353,78 +1330,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-08T10:59:38.764Z"
     },
-    "فال ابجد": {
-      "query": "فال ابجد",
-      "normalized": "فال ابجد",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 26,
-      "videosSeen": 446,
-      "createdAt": "2026-12-08T02:06:18.507Z",
-      "lastAttemptAt": "2026-12-08T04:35:49.175Z",
-      "lastError": null,
-      "trendTitle": "فال ابجد",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Mon, 7 Dec 2026 14:50:00 -0800",
-      "trendKeywords": [
-        "فال",
-        "ابجد"
-      ],
-      "lastTrendSeenAt": "2026-12-08T04:35:21.351Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-08T04:35:49.175Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-08T04:35:49.175Z"
-    },
-    "فال ابجد امروز سه شنبه ۱۷ آذر ۱۴۰۵ تعبیر فال متولدین ماه ها": {
-      "query": "فال ابجد امروز سه‌شنبه ۱۷ آذر ۱۴۰۵؛ تعبیر فال متولدین ماه‌ها",
-      "normalized": "فال ابجد امروز سه شنبه ۱۷ آذر ۱۴۰۵ تعبیر فال متولدین ماه ها",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T02:06:18.507Z",
-      "lastAttemptAt": "2026-12-08T04:35:49.175Z",
-      "lastError": null,
-      "trendTitle": "فال ابجد",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Mon, 7 Dec 2026 14:50:00 -0800",
-      "trendKeywords": [
-        "فال",
-        "ابجد"
-      ],
-      "lastTrendSeenAt": "2026-12-08T04:35:21.351Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-08T04:35:49.175Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-08T04:35:49.175Z"
-    },
-    "فال روزانه ماه تولد دوشنبه ۱۶ آذر ۱۴۰۵": {
-      "query": "فال روزانه ماه تولد - دوشنبه ۱۶ آذر ۱۴۰۵",
-      "normalized": "فال روزانه ماه تولد دوشنبه ۱۶ آذر ۱۴۰۵",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T02:06:18.507Z",
-      "lastAttemptAt": "2026-12-08T04:35:49.175Z",
-      "lastError": null,
-      "trendTitle": "فال ابجد",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Mon, 7 Dec 2026 14:50:00 -0800",
-      "trendKeywords": [
-        "فال",
-        "ابجد"
-      ],
-      "lastTrendSeenAt": "2026-12-08T04:35:21.351Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-08T04:35:49.175Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-08T04:35:49.175Z"
-    },
     "زنجان": {
       "query": "زنجان",
       "normalized": "زنجان",
@@ -1716,48 +1621,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-08T05:36:04.850Z"
     },
-    "منتظر توافق باشیم یا تقابل": {
-      "query": "منتظر توافق باشیم یا تقابل؟",
-      "normalized": "منتظر توافق باشیم یا تقابل",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T04:15:33.499Z",
-      "lastAttemptAt": "2026-12-08T04:16:10.332Z",
-      "lastError": null,
-      "trendTitle": "محاصره",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Mon, 7 Dec 2026 18:30:00 -0800",
-      "trendKeywords": [
-        "محاصره"
-      ],
-      "lastTrendSeenAt": "2026-12-08T04:35:21.351Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-08T04:16:10.332Z"
-    },
-    "تحولات جنگ آمریکا علیه ایران در ۱۲ ساعت گذشته اعتراف سنتکام به خودزنی جنگنده آمریکایی و شکار زنجیره ای پهپادها": {
-      "query": "تحولات جنگ آمریکا علیه ایران در ۱۲ ساعت گذشته؛ اعتراف سنتکام به خودزنی جنگنده آمریکایی و شکار زنجیره‌ای پهپادها",
-      "normalized": "تحولات جنگ آمریکا علیه ایران در ۱۲ ساعت گذشته اعتراف سنتکام به خودزنی جنگنده آمریکایی و شکار زنجیره ای پهپادها",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T04:15:33.499Z",
-      "lastAttemptAt": "2026-12-08T04:16:10.332Z",
-      "lastError": null,
-      "trendTitle": "محاصره",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Mon, 7 Dec 2026 18:30:00 -0800",
-      "trendKeywords": [
-        "محاصره"
-      ],
-      "lastTrendSeenAt": "2026-12-08T04:35:21.351Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-08T04:16:10.332Z"
-    },
     "خلبان": {
       "query": "خلبان",
       "normalized": "خلبان",
@@ -1780,27 +1643,6 @@
       "completedAt": "2026-12-08T05:36:04.853Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-08T05:36:04.853Z"
-    },
-    "کالبدشکافی علمی دکمه اجکت خلبان در جنگنده ها چند ثانیه تا مرگ یا زندگی": {
-      "query": "کالبدشکافی علمی دکمه اجکت خلبان در جنگنده‌ها؛ چند ثانیه تا مرگ یا زندگی",
-      "normalized": "کالبدشکافی علمی دکمه اجکت خلبان در جنگنده ها چند ثانیه تا مرگ یا زندگی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T04:15:33.499Z",
-      "lastAttemptAt": "2026-12-08T04:16:10.342Z",
-      "lastError": null,
-      "trendTitle": "خلبان",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "خلبان"
-      ],
-      "lastTrendSeenAt": "2026-12-08T04:35:21.351Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-08T04:16:10.342Z"
     },
     "قالیباف قانون اصلاح ساعات کاری ادارات را ابلاغ کرد": {
       "query": "قالیباف قانون اصلاح ساعات کاری ادارات را ابلاغ کرد",
@@ -5890,7 +5732,7 @@
         "سود",
         "سهام"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T04:06:26.745Z",
@@ -7391,12 +7233,12 @@
       "lastAttemptAt": "2026-12-11T04:06:26.751Z",
       "lastError": null,
       "trendTitle": "دادگاه",
-      "trendTraffic": 1000,
+      "trendTraffic": 100,
       "trendPublishedAt": "Thu, 10 Dec 2026 19:30:00 -0800",
       "trendKeywords": [
         "دادگاه"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T04:06:26.751Z",
@@ -22677,7 +22519,7 @@
         "شرعی",
         "قم"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T03:45:55.618Z",
@@ -28792,7 +28634,7 @@
         "دادگاه"
       ],
       "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T04:06:26.751Z",
       "refreshOnly": false,
@@ -28971,7 +28813,7 @@
         "انتقام",
         "جویان"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T04:06:26.755Z",
@@ -28995,7 +28837,7 @@
         "انتقام",
         "جویان"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T04:06:26.755Z",
@@ -29019,7 +28861,7 @@
         "انتقام",
         "جویان"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T04:06:26.755Z",
@@ -29234,7 +29076,7 @@
         "دادگاه"
       ],
       "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T04:06:26.755Z",
       "refreshOnly": false,
@@ -29498,7 +29340,7 @@
       "trendKeywords": [
         "nba"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T03:45:55.621Z",
@@ -29633,7 +29475,7 @@
         "آذر",
         "ماه"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T04:06:26.755Z",
@@ -29661,7 +29503,7 @@
         "ماه"
       ],
       "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T04:06:26.755Z",
       "refreshOnly": false,
@@ -29688,7 +29530,7 @@
         "ماه"
       ],
       "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T04:06:26.755Z",
       "refreshOnly": false,
@@ -29882,7 +29724,7 @@
         "شرعی",
         "قم"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T03:45:55.621Z",
@@ -29907,7 +29749,7 @@
         "شرعی",
         "قم"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T03:45:55.621Z",
@@ -29931,7 +29773,7 @@
         "nba"
       ],
       "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T04:06:26.755Z",
       "refreshOnly": false,
@@ -30005,12 +29847,12 @@
     "فردین هدایتی": {
       "query": "فردین هدایتی",
       "normalized": "فردین هدایتی",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 288,
+      "pagesFetched": 21,
+      "videosSeen": 374,
       "createdAt": "2026-12-11T03:25:39.480Z",
-      "lastAttemptAt": "2026-12-11T03:26:16.905Z",
+      "lastAttemptAt": "2026-12-11T04:45:49.717Z",
       "lastError": null,
       "trendTitle": "فردین هدایتی",
       "trendTraffic": 200,
@@ -30019,20 +29861,22 @@
         "فردین",
         "هدایتی"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-11T03:26:16.905Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-11T04:45:49.717Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-11T04:45:49.717Z"
     },
     "با وجود اطلاع علی دبیر فردین هدایتی قهرمان سنگین وزن جهان با مشکل قلبی کشتی گرفت": {
       "query": "با وجود اطلاع علی دبیر؛ فردین هدایتی، قهرمان سنگین‌وزن جهان با «مشکل قلبی» کشتی گرفت",
       "normalized": "با وجود اطلاع علی دبیر فردین هدایتی قهرمان سنگین وزن جهان با مشکل قلبی کشتی گرفت",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-11T03:25:39.480Z",
-      "lastAttemptAt": "2026-12-11T03:26:16.905Z",
+      "lastAttemptAt": "2026-12-11T04:45:49.717Z",
       "lastError": null,
       "trendTitle": "فردین هدایتی",
       "trendTraffic": 200,
@@ -30041,20 +29885,22 @@
         "فردین",
         "هدایتی"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-11T03:26:16.905Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-11T04:45:49.717Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-11T04:45:49.717Z"
     },
     "لحظه تلخ قلب قهرمان نامدار کشتی ایران گرفت و روی تشک افتاد ویدئو": {
       "query": "لحظه تلخ؛‌ قلب قهرمان نامدار کشتی ایران گرفت و روی تشک افتاد + ویدئو",
       "normalized": "لحظه تلخ قلب قهرمان نامدار کشتی ایران گرفت و روی تشک افتاد ویدئو",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-11T03:25:39.480Z",
-      "lastAttemptAt": "2026-12-11T03:26:16.905Z",
+      "lastAttemptAt": "2026-12-11T04:45:49.717Z",
       "lastError": null,
       "trendTitle": "فردین هدایتی",
       "trendTraffic": 200,
@@ -30063,10 +29909,12 @@
         "فردین",
         "هدایتی"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-11T03:26:16.905Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-11T04:45:49.717Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-11T04:45:49.717Z"
     },
     "nba cleveland cavaliers at miami heat": {
       "query": "NBA: Cleveland Cavaliers at Miami Heat",
@@ -30126,7 +29974,7 @@
       "trendKeywords": [
         "مجلس"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T04:06:26.768Z"
@@ -30190,7 +30038,7 @@
         "سود",
         "سهام"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T04:06:26.780Z"
@@ -30212,7 +30060,7 @@
         "سود",
         "سهام"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T04:06:26.780Z"
@@ -30234,7 +30082,7 @@
         "nba"
       ],
       "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-11T04:25:44.645Z"
     },
@@ -30254,7 +30102,7 @@
       "trendKeywords": [
         "مجلس"
       ],
-      "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T04:25:44.645Z"
@@ -30276,9 +30124,114 @@
         "مجلس"
       ],
       "lastTrendSeenAt": "2026-12-11T04:25:23.776Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-11T04:25:44.645Z"
+    },
+    "recap sixers return from five day break with blowout loss": {
+      "query": "Recap: Sixers return from five-day break with blowout loss",
+      "normalized": "recap sixers return from five day break with blowout loss",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T04:45:24.359Z",
+      "lastAttemptAt": "2026-12-11T04:45:49.717Z",
+      "lastError": null,
+      "trendTitle": "nba",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Thu, 10 Dec 2026 16:40:00 -0800",
+      "trendKeywords": [
+        "nba"
+      ],
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T04:45:49.717Z"
+    },
+    "i m not a big fan of it lebron james warning comes back to haunt 76ers as fans boo home team": {
+      "query": "“I’m Not a Big Fan of It”: LeBron James’ Warning Comes Back to Haunt 76ers as Fans Boo Home Team",
+      "normalized": "i m not a big fan of it lebron james warning comes back to haunt 76ers as fans boo home team",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T04:45:24.359Z",
+      "lastAttemptAt": "2026-12-11T04:45:49.717Z",
+      "lastError": null,
+      "trendTitle": "nba",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Thu, 10 Dec 2026 16:40:00 -0800",
+      "trendKeywords": [
+        "nba"
+      ],
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T04:45:49.717Z"
+    },
+    "مجلس نمایندگان آمریکا طرح دیگری برای پایان جنگ علیه ایران تصویب کرد": {
+      "query": "مجلس نمایندگان آمریکا طرح دیگری برای پایان جنگ علیه ایران تصویب کرد",
+      "normalized": "مجلس نمایندگان آمریکا طرح دیگری برای پایان جنگ علیه ایران تصویب کرد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T04:45:24.359Z",
+      "lastAttemptAt": "2026-12-11T04:45:49.717Z",
+      "lastError": null,
+      "trendTitle": "مجلس",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 10 Dec 2026 19:30:00 -0800",
+      "trendKeywords": [
+        "مجلس"
+      ],
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T04:45:49.717Z"
+    },
+    "همراهی دیوان عالی آمریکا با دولت ترامپ در اخراج پناهجویان": {
+      "query": "همراهی دیوان عالی آمریکا با دولت ترامپ در اخراج پناهجویان",
+      "normalized": "همراهی دیوان عالی آمریکا با دولت ترامپ در اخراج پناهجویان",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T04:45:24.359Z",
+      "lastAttemptAt": "2026-12-11T04:45:49.717Z",
+      "lastError": null,
+      "trendTitle": "دادگاه",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 10 Dec 2026 19:30:00 -0800",
+      "trendKeywords": [
+        "دادگاه"
+      ],
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T04:45:49.717Z"
+    },
+    "جنجال اخراج ۲۹ هزار مهاجر به دیوان عالی آمریکا کشیده شد": {
+      "query": "جنجال اخراج ۲۹ هزار مهاجر به دیوان عالی آمریکا کشیده شد",
+      "normalized": "جنجال اخراج ۲۹ هزار مهاجر به دیوان عالی آمریکا کشیده شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T04:45:24.359Z",
+      "lastAttemptAt": "2026-12-11T04:45:49.717Z",
+      "lastError": null,
+      "trendTitle": "دادگاه",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 10 Dec 2026 19:30:00 -0800",
+      "trendKeywords": [
+        "دادگاه"
+      ],
+      "lastTrendSeenAt": "2026-12-11T04:45:24.359Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T04:45:49.717Z"
     }
   },
   "items": {
@@ -195654,7 +195607,7 @@
       "visit_count": 29,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T03:26:01.569Z",
+      "lastMetricsFetchedAt": "2026-12-11T04:45:43.994Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -195666,6 +195619,10 @@
         },
         {
           "at": "2026-12-11T03:26:01.569Z",
+          "value": 29
+        },
+        {
+          "at": "2026-12-11T04:45:43.994Z",
           "value": 29
         }
       ],
@@ -195696,7 +195653,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T03:26:16.896Z"
+      "lastTrendMatchedAt": "2026-12-11T04:45:49.715Z"
     },
     "LAbiojT": {
       "video_code": "LAbiojT",
@@ -219888,7 +219845,7 @@
       "visit_count": 63,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T03:26:01.569Z",
+      "lastMetricsFetchedAt": "2026-12-11T04:45:43.994Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -219896,6 +219853,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-11T03:26:01.569Z",
+          "value": 63
+        },
+        {
+          "at": "2026-12-11T04:45:43.994Z",
           "value": 63
         }
       ],
@@ -219915,7 +219876,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T03:26:16.895Z"
+      "lastTrendMatchedAt": "2026-12-11T04:45:49.715Z"
     },
     "ayPjJUS": {
       "video_code": "ayPjJUS",
@@ -219926,7 +219887,7 @@
       "visit_count": 33,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T03:26:01.569Z",
+      "lastMetricsFetchedAt": "2026-12-11T04:45:43.994Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -219934,6 +219895,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-11T03:26:01.569Z",
+          "value": 33
+        },
+        {
+          "at": "2026-12-11T04:45:43.994Z",
           "value": 33
         }
       ],
@@ -219953,45 +219918,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T03:26:16.895Z"
-    },
-    "MjuO8U7": {
-      "video_code": "MjuO8U7",
-      "title": "کشتی فینال فردين هدایتی در مسابقات جهانی ۲۰۲۶ قزاقستان",
-      "sender_name": "فیلو باز",
-      "category_id": 11,
-      "duration": 93,
-      "visit_count": 22,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T03:26:01.569Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T03:26:01.569Z",
-          "value": 22
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فردین هدایتی",
-          "trendTitle": "فردین هدایتی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 18:20:00 -0800",
-          "trendKeywords": [
-            "فردین",
-            "هدایتی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T03:26:16.896Z"
+      "lastTrendMatchedAt": "2026-12-11T04:45:49.714Z"
     },
     "lD1s72U": {
       "video_code": "lD1s72U",
@@ -220002,7 +219929,7 @@
       "visit_count": 33,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T03:26:01.569Z",
+      "lastMetricsFetchedAt": "2026-12-11T04:45:43.994Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -220010,6 +219937,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-11T03:26:01.569Z",
+          "value": 33
+        },
+        {
+          "at": "2026-12-11T04:45:43.994Z",
           "value": 33
         }
       ],
@@ -220029,7 +219960,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T03:26:16.896Z"
+      "lastTrendMatchedAt": "2026-12-11T04:45:49.715Z"
     },
     "tXnhdp7": {
       "video_code": "tXnhdp7",
@@ -220040,7 +219971,7 @@
       "visit_count": 41,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T03:26:01.569Z",
+      "lastMetricsFetchedAt": "2026-12-11T04:45:43.994Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -220048,6 +219979,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-11T03:26:01.569Z",
+          "value": 41
+        },
+        {
+          "at": "2026-12-11T04:45:43.994Z",
           "value": 41
         }
       ],
@@ -220067,45 +220002,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T03:26:16.896Z"
-    },
-    "WKdxftW": {
-      "video_code": "WKdxftW",
-      "title": "فردین هدایتی کمتر از یک دقیقه طلایی شد",
-      "sender_name": "فیلم باز",
-      "category_id": 1,
-      "duration": 74,
-      "visit_count": 17,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T03:26:01.569Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T03:26:01.569Z",
-          "value": 17
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فردین هدایتی",
-          "trendTitle": "فردین هدایتی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 18:20:00 -0800",
-          "trendKeywords": [
-            "فردین",
-            "هدایتی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T03:26:16.896Z"
+      "lastTrendMatchedAt": "2026-12-11T04:45:49.715Z"
     },
     "cdmB7XM": {
       "video_code": "cdmB7XM",
@@ -220116,7 +220013,7 @@
       "visit_count": 76,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T03:26:01.569Z",
+      "lastMetricsFetchedAt": "2026-12-11T04:45:43.994Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -220124,6 +220021,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-11T03:26:01.569Z",
+          "value": 76
+        },
+        {
+          "at": "2026-12-11T04:45:43.994Z",
           "value": 76
         }
       ],
@@ -220143,7 +220044,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T03:26:16.896Z"
+      "lastTrendMatchedAt": "2026-12-11T04:45:49.715Z"
     },
     "rXw8YKH": {
       "video_code": "rXw8YKH",
@@ -220154,7 +220055,7 @@
       "visit_count": 33,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T03:26:01.569Z",
+      "lastMetricsFetchedAt": "2026-12-11T04:45:43.994Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -220162,6 +220063,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-11T03:26:01.569Z",
+          "value": 33
+        },
+        {
+          "at": "2026-12-11T04:45:43.994Z",
           "value": 33
         }
       ],
@@ -220181,7 +220086,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T03:26:16.896Z"
+      "lastTrendMatchedAt": "2026-12-11T04:45:49.715Z"
     },
     "luEQ3Xl": {
       "video_code": "luEQ3Xl",
@@ -220191,7 +220096,7 @@
       "visit_count": 66,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T03:26:01.569Z",
+      "lastMetricsFetchedAt": "2026-12-11T04:45:43.994Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -220199,6 +220104,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-11T03:26:01.569Z",
+          "value": 66
+        },
+        {
+          "at": "2026-12-11T04:45:43.994Z",
           "value": 66
         }
       ],
@@ -220218,7 +220127,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T03:26:16.896Z"
+      "lastTrendMatchedAt": "2026-12-11T04:45:49.715Z"
     },
     "G3Pjq03": {
       "video_code": "G3Pjq03",
@@ -220229,7 +220138,7 @@
       "visit_count": 78,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T03:26:01.569Z",
+      "lastMetricsFetchedAt": "2026-12-11T04:45:43.994Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -220237,6 +220146,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-11T03:26:01.569Z",
+          "value": 78
+        },
+        {
+          "at": "2026-12-11T04:45:43.994Z",
           "value": 78
         }
       ],
@@ -220256,7 +220169,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T03:26:16.896Z"
+      "lastTrendMatchedAt": "2026-12-11T04:45:49.715Z"
     },
     "a4i2cP9": {
       "video_code": "a4i2cP9",
@@ -224510,8 +224423,84 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-11T04:06:26.779Z"
+    },
+    "TWxc3OB": {
+      "video_code": "TWxc3OB",
+      "title": "📽 فریاد یاعلی علیه السلام فردین_هدایتی پس از قهرمانی",
+      "sender_name": "هوش مصنوعی /فیلم و سریال",
+      "category_id": 8,
+      "duration": 36,
+      "visit_count": 11,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T04:45:43.994Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T04:45:43.994Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فردین هدایتی",
+          "trendTitle": "فردین هدایتی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 10 Dec 2026 18:20:00 -0800",
+          "trendKeywords": [
+            "فردین",
+            "هدایتی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T04:45:49.714Z"
+    },
+    "YWNH2QN": {
+      "video_code": "YWNH2QN",
+      "title": "اولین گفتگو با پرویز که لقب فردین گرفت",
+      "sender_name": "زهره شاه حیدری",
+      "category_id": 0,
+      "duration": 728,
+      "visit_count": 11,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-11T04:45:45.273Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-11T04:45:45.273Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فردین هدایتی",
+          "trendTitle": "فردین هدایتی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Thu, 10 Dec 2026 18:20:00 -0800",
+          "trendKeywords": [
+            "فردین",
+            "هدایتی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-11T04:45:49.716Z"
     }
   },
-  "totalPagesFetched": 42678,
-  "totalVideosSeen": 584248
+  "totalPagesFetched": 42695,
+  "totalVideosSeen": 584334
 }
