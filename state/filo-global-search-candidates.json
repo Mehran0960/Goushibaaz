@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-11T08:25:55.260Z",
-  "trendsFetchedAt": "2026-12-11T08:25:14.032Z",
+  "updatedAt": "2026-12-11T08:45:45.738Z",
+  "trendsFetchedAt": "2026-12-11T08:45:16.124Z",
   "trends": [
     {
       "title": "محمدباقر قالیباف",
@@ -12,7 +12,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.3
     },
     {
       "title": "باشگاه فوتبال بارسلونا",
@@ -21,9 +21,9 @@
         "فوتبال",
         "بارسلونا"
       ],
-      "traffic": 1000,
+      "traffic": 2000,
       "publishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "کالابرگ",
@@ -32,19 +32,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
-      "ageHours": 2.6
-    },
-    {
-      "title": "تعطیلی مدارس خراسان رضوی",
-      "keywords": [
-        "تعطیلی",
-        "مدارس",
-        "خراسان",
-        "رضوی"
-      ],
-      "traffic": 200,
-      "publishedAt": "Fri, 11 Dec 2026 00:00:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 2.9
     },
     {
       "title": "جریمه",
@@ -53,7 +41,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 10 Dec 2026 23:10:00 -0800",
-      "ageHours": 1.3
+      "ageHours": 1.6
     },
     {
       "title": "تیم ملی فوتبال ایران",
@@ -65,26 +53,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 10 Dec 2026 22:00:00 -0800",
-      "ageHours": 2.4
-    },
-    {
-      "title": "روستای موئیل",
-      "keywords": [
-        "روستای",
-        "موئیل"
-      ],
-      "traffic": 100,
-      "publishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
-      "ageHours": 1.6
-    },
-    {
-      "title": "جیتیای",
-      "keywords": [
-        "جیتیای"
-      ],
-      "traffic": 100,
-      "publishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.8
     },
     {
       "title": "فرماندهی مرکزی ایالات متحده آمریکا",
@@ -95,9 +64,40 @@
         "متحده",
         "آمریکا"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Thu, 10 Dec 2026 21:00:00 -0800",
-      "ageHours": 3.4
+      "ageHours": 3.8
+    },
+    {
+      "title": "تعطیلی مدارس خراسان رضوی",
+      "keywords": [
+        "تعطیلی",
+        "مدارس",
+        "خراسان",
+        "رضوی"
+      ],
+      "traffic": 100,
+      "publishedAt": "Fri, 11 Dec 2026 00:00:00 -0800",
+      "ageHours": 0.8
+    },
+    {
+      "title": "روستای موئیل",
+      "keywords": [
+        "روستای",
+        "موئیل"
+      ],
+      "traffic": 100,
+      "publishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+      "ageHours": 1.9
+    },
+    {
+      "title": "جیتیای",
+      "keywords": [
+        "جیتیای"
+      ],
+      "traffic": 100,
+      "publishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
+      "ageHours": 2.4
     }
   ],
   "queries": {
@@ -1175,30 +1175,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-09T03:36:09.279Z"
     },
-    "مدارس شهر تهران سه شنبه غیرحضوری شد": {
-      "query": "مدارس شهر تهران سه‌شنبه غیرحضوری شد",
-      "normalized": "مدارس شهر تهران سه شنبه غیرحضوری شد",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-07T21:15:35.945Z",
-      "lastAttemptAt": "2026-12-08T07:37:11.304Z",
-      "lastError": null,
-      "trendTitle": "تعطیلی تهران",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:00:00 -0800",
-      "trendKeywords": [
-        "تعطیلی",
-        "تهران"
-      ],
-      "lastTrendSeenAt": "2026-12-08T08:35:19.956Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-08T07:37:11.304Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-08T07:37:11.304Z"
-    },
     "شکایت سپاهان از پرسپولیس به خاطر فحاشی های بی سابقه": {
       "query": "شکایت سپاهان از پرسپولیس به خاطر فحاشی‌های بی سابقه",
       "normalized": "شکایت سپاهان از پرسپولیس به خاطر فحاشی های بی سابقه",
@@ -2038,70 +2014,6 @@
       "completedAt": "2026-12-08T09:38:46.271Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-08T09:38:46.271Z"
-    },
-    "سخنگوی دولت دنبال تأمین منابع برای افزایش حقوق ها هستیم": {
-      "query": "سخنگوی دولت: دنبال تأمین منابع برای افزایش حقوق‌ها هستیم",
-      "normalized": "سخنگوی دولت دنبال تأمین منابع برای افزایش حقوق ها هستیم",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T08:35:19.956Z",
-      "lastAttemptAt": "2026-12-08T08:35:41.104Z",
-      "lastError": null,
-      "trendTitle": "فاطمه مهاجرانی",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:10:00 -0800",
-      "trendKeywords": [
-        "فاطمه",
-        "مهاجرانی"
-      ],
-      "lastTrendSeenAt": "2026-12-08T08:35:19.956Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-08T08:35:41.104Z"
-    },
-    "نبرد با بی آبی در ۴۰۰ روستای فارس تلاش برای تحقق جریان پایدار آب": {
-      "query": "نبرد با بی‌آبی در ۴۰۰ روستای فارس؛ تلاش برای تحقق جریان پایدار آب",
-      "normalized": "نبرد با بی آبی در ۴۰۰ روستای فارس تلاش برای تحقق جریان پایدار آب",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T08:35:19.956Z",
-      "lastAttemptAt": "2026-12-08T08:35:41.104Z",
-      "lastError": null,
-      "trendTitle": "فارس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:40:00 -0800",
-      "trendKeywords": [
-        "فارس"
-      ],
-      "lastTrendSeenAt": "2026-12-08T08:35:19.956Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-08T08:35:41.104Z"
-    },
-    "تاکید محمدی بر ضرورت تسریع روند اجرای طرح های آبخیزداری فسا": {
-      "query": "تاکید محمدی بر ضرورت تسریع روند اجرای طرح‌های آبخیزداری فسا",
-      "normalized": "تاکید محمدی بر ضرورت تسریع روند اجرای طرح های آبخیزداری فسا",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T08:35:19.956Z",
-      "lastAttemptAt": "2026-12-08T08:35:41.104Z",
-      "lastError": null,
-      "trendTitle": "فارس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 7 Dec 2026 23:40:00 -0800",
-      "trendKeywords": [
-        "فارس"
-      ],
-      "lastTrendSeenAt": "2026-12-08T08:35:19.956Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-08T08:35:41.104Z"
     },
     "زرین دشت نظارت شبانه بر مرکز اقامتی میان مدت طلوعی دوباره با هدف ارتقای کیفیت خدمات و صیانت از حقوق خدمت گیرندگان": {
       "query": "زرین‌دشت|نظارت شبانه بر مرکز اقامتی میان‌مدت «طلوعی دوباره» با هدف ارتقای کیفیت خدمات و صیانت از حقوق خدمت‌گیرندگان",
@@ -4480,7 +4392,7 @@
         "محمدباقر",
         "قالیباف"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.606Z",
@@ -4641,7 +4553,7 @@
         "قالیباف"
       ],
       "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.606Z",
       "refreshOnly": false,
@@ -26666,7 +26578,7 @@
       "lastAttemptAt": "2026-12-11T08:25:53.911Z",
       "lastError": null,
       "trendTitle": "تعطیلی مدارس خراسان رضوی",
-      "trendTraffic": 200,
+      "trendTraffic": 100,
       "trendPublishedAt": "Fri, 11 Dec 2026 00:00:00 -0800",
       "trendKeywords": [
         "تعطیلی",
@@ -26674,7 +26586,7 @@
         "خراسان",
         "رضوی"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:25:53.911Z",
@@ -29115,7 +29027,7 @@
       "trendKeywords": [
         "کالابرگ"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T07:46:23.507Z",
@@ -29272,7 +29184,7 @@
         "قالیباف"
       ],
       "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.607Z",
       "refreshOnly": false,
@@ -29289,14 +29201,14 @@
       "lastAttemptAt": "2026-12-11T08:06:01.608Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال بارسلونا",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
       "trendKeywords": [
         "باشگاه",
         "فوتبال",
         "بارسلونا"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.608Z",
@@ -29314,14 +29226,14 @@
       "lastAttemptAt": "2026-12-11T08:06:01.608Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال بارسلونا",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
       "trendKeywords": [
         "باشگاه",
         "فوتبال",
         "بارسلونا"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.608Z",
@@ -29344,7 +29256,7 @@
       "trendKeywords": [
         "جیتیای"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.609Z",
@@ -29370,7 +29282,7 @@
         "فوتبال",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.612Z",
@@ -29396,7 +29308,7 @@
         "فوتبال",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.612Z",
@@ -29422,7 +29334,7 @@
         "فوتبال",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:06:01.612Z",
@@ -29440,7 +29352,7 @@
       "lastAttemptAt": "2026-12-11T08:25:53.912Z",
       "lastError": null,
       "trendTitle": "فرماندهی مرکزی ایالات متحده آمریکا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 10 Dec 2026 21:00:00 -0800",
       "trendKeywords": [
         "فرماندهی",
@@ -29449,7 +29361,7 @@
         "متحده",
         "آمریکا"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:25:53.912Z",
@@ -29467,7 +29379,7 @@
       "lastAttemptAt": "2026-12-11T08:25:53.912Z",
       "lastError": null,
       "trendTitle": "فرماندهی مرکزی ایالات متحده آمریکا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 10 Dec 2026 21:00:00 -0800",
       "trendKeywords": [
         "فرماندهی",
@@ -29476,7 +29388,7 @@
         "متحده",
         "آمریکا"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:25:53.912Z",
@@ -29494,7 +29406,7 @@
       "lastAttemptAt": "2026-12-11T08:25:53.912Z",
       "lastError": null,
       "trendTitle": "فرماندهی مرکزی ایالات متحده آمریکا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 10 Dec 2026 21:00:00 -0800",
       "trendKeywords": [
         "فرماندهی",
@@ -29503,7 +29415,7 @@
         "متحده",
         "آمریکا"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T08:25:53.912Z",
@@ -29569,14 +29481,14 @@
       "lastAttemptAt": "2026-12-11T07:46:23.507Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال بارسلونا",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Thu, 10 Dec 2026 22:20:00 -0800",
       "trendKeywords": [
         "باشگاه",
         "فوتبال",
         "بارسلونا"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T07:46:23.507Z"
@@ -29598,7 +29510,7 @@
         "کالابرگ"
       ],
       "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-11T07:46:23.507Z"
     },
@@ -29619,7 +29531,7 @@
         "کالابرگ"
       ],
       "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-11T07:46:23.507Z"
     },
@@ -29639,7 +29551,7 @@
       "trendKeywords": [
         "جریمه"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T07:46:23.514Z"
@@ -29660,7 +29572,7 @@
       "trendKeywords": [
         "جریمه"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T07:46:23.514Z"
@@ -29681,7 +29593,7 @@
       "trendKeywords": [
         "جریمه"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T07:46:23.514Z"
@@ -29741,7 +29653,7 @@
       "lastAttemptAt": "2026-12-11T08:25:53.912Z",
       "lastError": null,
       "trendTitle": "تعطیلی مدارس خراسان رضوی",
-      "trendTraffic": 200,
+      "trendTraffic": 100,
       "trendPublishedAt": "Fri, 11 Dec 2026 00:00:00 -0800",
       "trendKeywords": [
         "تعطیلی",
@@ -29749,7 +29661,7 @@
         "خراسان",
         "رضوی"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T08:25:53.912Z"
@@ -29765,7 +29677,7 @@
       "lastAttemptAt": "2026-12-11T08:25:53.912Z",
       "lastError": null,
       "trendTitle": "تعطیلی مدارس خراسان رضوی",
-      "trendTraffic": 200,
+      "trendTraffic": 100,
       "trendPublishedAt": "Fri, 11 Dec 2026 00:00:00 -0800",
       "trendKeywords": [
         "تعطیلی",
@@ -29773,7 +29685,7 @@
         "خراسان",
         "رضوی"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T08:25:53.912Z"
@@ -29795,7 +29707,7 @@
         "روستای",
         "موئیل"
       ],
-      "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-11T08:25:53.918Z"
@@ -29818,7 +29730,7 @@
         "موئیل"
       ],
       "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-11T08:25:53.919Z"
     },
@@ -29840,9 +29752,118 @@
         "موئیل"
       ],
       "lastTrendSeenAt": "2026-12-11T08:25:14.238Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-11T08:25:53.919Z"
+    },
+    "صدور عمومی گواهینامه موتورسیکلت بانوان از اول دی ماه آغاز می شود": {
+      "query": "صدور عمومی گواهینامه موتورسیکلت بانوان از اول دی‌ماه آغاز می‌شود",
+      "normalized": "صدور عمومی گواهینامه موتورسیکلت بانوان از اول دی ماه آغاز می شود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T08:45:16.525Z",
+      "lastAttemptAt": "2026-12-11T08:45:45.431Z",
+      "lastError": null,
+      "trendTitle": "محمدباقر قالیباف",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
+      "trendKeywords": [
+        "محمدباقر",
+        "قالیباف"
+      ],
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T08:45:45.431Z"
+    },
+    "گواهینامه زنان پشت چراغ قرمز": {
+      "query": "گواهینامه زنان پشت چراغ قرمز!",
+      "normalized": "گواهینامه زنان پشت چراغ قرمز",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 1,
+      "createdAt": "2026-12-11T08:45:16.525Z",
+      "lastAttemptAt": "2026-12-11T08:45:45.432Z",
+      "lastError": null,
+      "trendTitle": "محمدباقر قالیباف",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Thu, 10 Dec 2026 22:30:00 -0800",
+      "trendKeywords": [
+        "محمدباقر",
+        "قالیباف"
+      ],
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T08:45:45.432Z"
+    },
+    "امیدواریم طی همین هفته استیضاح وزیر کار اعلام وصول شود": {
+      "query": "امیدواریم طی همین هفته استیضاح وزیر کار اعلام وصول شود",
+      "normalized": "امیدواریم طی همین هفته استیضاح وزیر کار اعلام وصول شود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T08:45:16.525Z",
+      "lastAttemptAt": "2026-12-11T08:45:45.432Z",
+      "lastError": null,
+      "trendTitle": "کالابرگ",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
+      "trendKeywords": [
+        "کالابرگ"
+      ],
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T08:45:45.432Z"
+    },
+    "موئیل در جمع برترین دهکده های گردشگری جهان قرار گرفت هفتمین روستای جهانی ایران": {
+      "query": "موئیل در جمع برترین دهکده‌های گردشگری جهان قرار گرفت/هفتمین روستای جهانی ایران",
+      "normalized": "موئیل در جمع برترین دهکده های گردشگری جهان قرار گرفت هفتمین روستای جهانی ایران",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T08:45:16.525Z",
+      "lastAttemptAt": "2026-12-11T08:45:45.432Z",
+      "lastError": null,
+      "trendTitle": "روستای موئیل",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+      "trendKeywords": [
+        "روستای",
+        "موئیل"
+      ],
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T08:45:45.432Z"
+    },
+    "قلعه بالای شاهرود در فهرست روستاهای برتر گردشگری جهان قرار گرفت": {
+      "query": "«قلعه‌بالای شاهرود» در فهرست روستاهای برتر گردشگری جهان قرار گرفت",
+      "normalized": "قلعه بالای شاهرود در فهرست روستاهای برتر گردشگری جهان قرار گرفت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-11T08:45:16.525Z",
+      "lastAttemptAt": "2026-12-11T08:45:45.432Z",
+      "lastError": null,
+      "trendTitle": "روستای موئیل",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 10 Dec 2026 22:50:00 -0800",
+      "trendKeywords": [
+        "روستای",
+        "موئیل"
+      ],
+      "lastTrendSeenAt": "2026-12-11T08:45:16.525Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-11T08:45:45.432Z"
     }
   },
   "items": {
@@ -224838,6 +224859,6 @@
       "lastTrendMatchedAt": "2026-12-11T08:25:53.914Z"
     }
   },
-  "totalPagesFetched": 43038,
-  "totalVideosSeen": 588167
+  "totalPagesFetched": 43049,
+  "totalVideosSeen": 588168
 }
