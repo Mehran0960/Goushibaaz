@@ -76,9 +76,15 @@ jobs:
               await user.fill(process.env.FILO_USER);
               await pass.fill(process.env.FILO_PASS);
               const submit = page.locator('button[type="submit"],input[type="submit"],button').filter({ hasText: /ورود|login|sign in/i }).first();
-              if (await submit.count()) await submit.click();
+              // Some Filo login forms validate asynchronously after input; wait for the real enabled state.
+              await page.waitForFunction(() => {
+                const b = [...document.querySelectorAll('button[type="submit"],input[type="submit"],button')]
+                  .find(x => /ورود|login|sign in/i.test(x.innerText || x.value || ''));
+                return Boolean(b && !b.disabled);
+              }, { timeout: 20000 }).catch(() => {});
+              if (await submit.count() && await submit.isEnabled().catch(() => false)) await submit.click();
               else await pass.press('Enter');
-              await sleep(3500);
+              await sleep(5000);
               const body = await page.locator('body').innerText().catch(() => '');
               if (/رمز عبور.*(?:اشتباه|نادرست)|ورود ناموفق/i.test(body)) report.login = 'credentials_rejected';
               else if (await page.locator('input[type="password"]').count()) report.login = 'not_authenticated_or_challenge';
@@ -124,6 +130,11 @@ jobs:
                 inspectedPageCount: report.inspectedPages.length, apiPathCount: report.apiPaths.length,
                 note: report.note
               }));
+            } catch (e) {
+              require('fs').mkdirSync('out', { recursive: true });
+              report.failure = String(e.message||e).slice(0,300);
+              require('fs').writeFileSync('out/filo-video-edit-inspection.json', JSON.stringify(report,null,2));
+              throw e;
             } finally {
               await context.clearCookies();
               await browser.close();
