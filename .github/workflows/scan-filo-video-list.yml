@@ -1,0 +1,69 @@
+name: Scan Filo own-video list (read-only)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/scan-filo-video-list.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: filo-video-list-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Read own-video list API shape only
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright >/dev/null
+          npx playwright install chromium >/dev/null
+          node <<'NODE'
+          const {chromium}=require('playwright');
+          const {login}=require('./scripts/filo_native_republish.cjs');
+          const fs=require('fs');
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            const context=await browser.newContext({locale:'fa-IR'});
+            const page=await context.newPage();
+            try{
+              const auth=await login(page);
+              await page.goto('https://ifilo.net/my/videos',{waitUntil:'domcontentloaded',timeout:20000});
+              await page.waitForTimeout(5000);
+              const result=await page.evaluate(async()=>{
+                const r=await fetch('/api/v1/my/videos',{method:'POST',credentials:'include',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({page:1,rowCount:24,filter:'new',videoType:'all'})});
+                const j=await r.json();
+                const d=j?.data??j;
+                const keys=o=>o&&typeof o==='object'?Object.keys(o):[];
+                let list=[];
+                for(const k of ['items','list','videos','videoList','data']) if(Array.isArray(d?.[k])){list=d[k];break;}
+                if(!list.length&&Array.isArray(d))list=d;
+                return {httpStatus:r.status,rootKeys:keys(j),dataKeys:keys(d),itemCount:list.length,firstItemKeys:keys(list[0]),firstItems:list.slice(0,3).map(v=>({id:v.id??v.i??null,video_code:v.video_code??v.videoCode??v.c??null,title:v.title??v.t??null,status_id:v.status_id??null,keys:keys(v)})),pagination:Object.fromEntries(Object.entries(d||{}).filter(([k,v])=>/page|more|total|count|row/i.test(k)).map(([k,v])=>[k,v]).slice(0,20))};
+              });
+              const report={auth:{authenticated:!!auth.authenticated},result,note:'Read-only. No edit or publication requests.'};
+              fs.mkdirSync('out',{recursive:true});fs.writeFileSync('out/filo-video-list-scan.json',JSON.stringify(report,null,2));
+              console.log('FILO_LIST_SCAN '+JSON.stringify(result));
+            }finally{await context.clearCookies();await browser.close();}
+          })().catch(e=>{console.error('FILO_LIST_SCAN_FAILED '+String(e.message||e));process.exit(1)});
+          NODE
+      - name: Upload read-only list scan
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: filo-video-list-scan-${{ github.run_id }}
+          path: out/filo-video-list-scan.json
+          if-no-files-found: warn
+          retention-days: 7
