@@ -56,7 +56,9 @@ jobs:
             });
             try {
               await page.goto('https://ifilo.net/login?m=3&r=%2Fupload', {waitUntil:'domcontentloaded',timeout:30000});
-              await page.locator('input[type="password"]').first().waitFor({state:'visible',timeout:20000});
+              await page.locator('input[type="password"]').first().waitFor({state:'visible',timeout:15000});
+              await page.waitForLoadState('networkidle',{timeout:10000}).catch(()=>{});
+              await sleep(1200);
               const pick = async selectors => {
                 for (const s of selectors) { const l=page.locator(s).first(); if(await l.isVisible().catch(()=>false)) return l; }
                 return null;
@@ -68,7 +70,13 @@ jobs:
               await pass.fill(process.env.FILO_PASS);
               await pass.press('Tab').catch(()=>{});
               const submit = await pick(['button[type="submit"]','input[type="submit"]']);
-              if(!submit || !(await submit.isEnabled().catch(()=>false))) throw new Error('Login submit not enabled.');
+              if(!submit) throw new Error('Login submit button not found.');
+              await submit.waitFor({state:'visible',timeout:10000});
+              await page.waitForFunction(() => { const b=document.querySelector('button[type="submit"],input[type="submit"]'); return !!b && !b.disabled && b.getAttribute('aria-disabled') !== 'true'; },null,{timeout:15000}).catch(()=>{});
+              if(!(await submit.isEnabled().catch(()=>false))) {
+                report.loginFormEvidence = await page.evaluate(() => ({body:(document.body?.innerText||'').slice(0,1200),inputs:[...document.querySelectorAll('input')].map(e=>({type:e.type,name:e.name,disabled:e.disabled,valueLength:(e.value||'').length})),buttons:[...document.querySelectorAll('button,input[type="submit"]')].map(e=>({text:(e.innerText||e.value||'').trim(),disabled:e.disabled,ariaDisabled:e.getAttribute('aria-disabled')}))}));
+                throw new Error('Login submit remained disabled after waiting for page readiness.');
+              }
               const responsePromise = page.waitForResponse(r => {
                 try { const u=new URL(r.url()); return u.hostname==='ifilo.net' && u.pathname==='/api/v1/users/login' && r.request().method()==='POST'; } catch { return false; }
               },{timeout:20000}).catch(()=>null);
