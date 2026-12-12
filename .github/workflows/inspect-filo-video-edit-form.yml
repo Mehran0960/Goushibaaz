@@ -41,7 +41,7 @@ jobs:
             const context=await browser.newContext({locale:'fa-IR'});
             const page=await context.newPage();
             page.setDefaultTimeout(12000);
-            page.on('request',req=>{try{const u=new URL(req.url());if(u.hostname==='ifilo.net'&&u.pathname.startsWith('/api/'))report.requests.push({method:req.method(),path:u.pathname,postData:(req.postData()||'').slice(0,1200)});}catch{}});
+            page.on('request',req=>{try{const u=new URL(req.url());if(u.hostname==='ifilo.net'&&u.pathname.startsWith('/api/'))report.requests.push({method:req.method(),path:u.pathname});}catch{}});
             try{
               report.login=await login(page);
               await page.goto('https://ifilo.net/my/videos',{waitUntil:'domcontentloaded',timeout:20000});
