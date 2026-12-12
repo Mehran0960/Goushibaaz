@@ -50,7 +50,7 @@ jobs:
               if(!report.authenticated)throw new Error('filo_authentication_not_confirmed');
               const editUrl='https://ifilo.net/video/edit?c='+encodeURIComponent(code);
               await page.goto(editUrl,{waitUntil:'domcontentloaded',timeout:20000});
-              await page.waitForFunction(()=>!!document.querySelector('input[name="title"]')&&!!document.querySelector('#hasComment')&&!!document.querySelector('#madeForKids')&&!!document.querySelector('#over18'),null,{timeout:20000});
+              await page.waitForFunction((targetCode,fragment)=>{const t=document.querySelector('input[name="title"]');const c=document.querySelector('input[name="videoCode"]');return !!t&&t.value.trim().length>0&&t.value.includes(fragment)&&!!c&&c.value===targetCode&&!!document.querySelector('#hasComment')&&!!document.querySelector('#madeForKids')&&!!document.querySelector('#over18');},code,titleFragment,{timeout:30000});
               const read=()=>page.evaluate(()=>({
                 title:document.querySelector('input[name="title"]')?.value||'',
                 videoCode:document.querySelector('input[name="videoCode"]')?.value||'',
@@ -84,7 +84,7 @@ jobs:
                 await page.waitForTimeout(600);
                 report.changed=true;
                 await page.goto(editUrl,{waitUntil:'domcontentloaded',timeout:20000});
-                await page.waitForFunction(()=>!!document.querySelector('input[name="title"]')&&!!document.querySelector('#hasComment')&&!!document.querySelector('#madeForKids')&&!!document.querySelector('#over18'),null,{timeout:20000});
+                await page.waitForFunction((targetCode,fragment)=>{const t=document.querySelector('input[name="title"]');const c=document.querySelector('input[name="videoCode"]');return !!t&&t.value.trim().length>0&&t.value.includes(fragment)&&!!c&&c.value===targetCode&&!!document.querySelector('#hasComment')&&!!document.querySelector('#madeForKids')&&!!document.querySelector('#over18');},code,titleFragment,{timeout:30000});
               }
               report.after=await read();
               report.verified=report.after.videoCode===code&&report.after.title.includes(titleFragment)&&report.after.hasComment===true&&report.after.madeForKids===false&&report.after.over18===false;
