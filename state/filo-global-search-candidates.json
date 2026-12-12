@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-11T23:45:59.584Z",
-  "trendsFetchedAt": "2026-12-11T23:45:38.165Z",
+  "updatedAt": "2026-12-12T00:05:51.155Z",
+  "trendsFetchedAt": "2026-12-12T00:05:16.594Z",
   "trends": [
     {
       "title": "پهپاد رد دراگون",
@@ -13,7 +13,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Fri, 11 Dec 2026 12:00:00 -0800",
-      "ageHours": 3.8
+      "ageHours": 4.1
     },
     {
       "title": "مهدی سلوکی",
@@ -23,7 +23,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-      "ageHours": 4.9
+      "ageHours": 5.3
     },
     {
       "title": "دکلان رایس",
@@ -33,7 +33,17 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-      "ageHours": 4.9
+      "ageHours": 5.3
+    },
+    {
+      "title": "کوچک زاده",
+      "keywords": [
+        "کوچک",
+        "زاده"
+      ],
+      "traffic": 500,
+      "publishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+      "ageHours": 3.9
     },
     {
       "title": "سرزمین مادری",
@@ -43,7 +53,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 11 Dec 2026 11:10:00 -0800",
-      "ageHours": 4.6
+      "ageHours": 4.9
     },
     {
       "title": "هوگو لوریس",
@@ -53,7 +63,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 11 Dec 2026 12:50:00 -0800",
-      "ageHours": 2.9
+      "ageHours": 3.3
     },
     {
       "title": "مکرون",
@@ -62,17 +72,16 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
-      "ageHours": 3.6
+      "ageHours": 3.9
     },
     {
-      "title": "منوچهر هادی",
+      "title": "نماوا",
       "keywords": [
-        "منوچهر",
-        "هادی"
+        "نماوا"
       ],
-      "traffic": 200,
-      "publishedAt": "Fri, 11 Dec 2026 10:10:00 -0800",
-      "ageHours": 5.6
+      "traffic": 100,
+      "publishedAt": "Fri, 11 Dec 2026 15:30:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "کشتی دانیال سهرابی",
@@ -83,7 +92,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 11 Dec 2026 12:00:00 -0800",
-      "ageHours": 3.8
+      "ageHours": 4.1
     },
     {
       "title": "سریال مدیرکل",
@@ -93,16 +102,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-      "ageHours": 4.8
-    },
-    {
-      "title": "مدیرکل",
-      "keywords": [
-        "مدیرکل"
-      ],
-      "traffic": 100,
-      "publishedAt": "Fri, 11 Dec 2026 10:20:00 -0800",
-      "ageHours": 5.4
+      "ageHours": 5.1
     }
   ],
   "queries": {
@@ -129,29 +129,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-09T02:16:01.905Z"
     },
-    "barcelona": {
-      "query": "barcelona",
-      "normalized": "barcelona",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 13,
-      "videosSeen": 160,
-      "createdAt": "2026-12-02T22:04:15.243Z",
-      "lastAttemptAt": "2026-12-09T00:00:43.761Z",
-      "lastError": null,
-      "trendTitle": "barcelona",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Tue, 8 Dec 2026 12:10:00 -0800",
-      "trendKeywords": [
-        "barcelona"
-      ],
-      "lastTrendSeenAt": "2026-12-09T00:00:07.824Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-09T00:00:43.761Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-09T00:00:43.761Z"
-    },
     "سرزمین مادری": {
       "query": "سرزمین مادری",
       "normalized": "سرزمین مادری",
@@ -169,7 +146,7 @@
         "سرزمین",
         "مادری"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:25:45.946Z",
@@ -358,7 +335,7 @@
         "سریال",
         "مدیرکل"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.150Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:06:06.908Z",
@@ -1434,10 +1411,10 @@
       "normalized": "سریال مدیرکل",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 41,
-      "videosSeen": 778,
+      "pagesFetched": 46,
+      "videosSeen": 878,
       "createdAt": "2026-12-08T18:36:18.141Z",
-      "lastAttemptAt": "2026-12-11T22:45:46.384Z",
+      "lastAttemptAt": "2026-12-12T00:05:49.810Z",
       "lastError": null,
       "trendTitle": "سریال مدیرکل",
       "trendTraffic": 100,
@@ -1446,12 +1423,12 @@
         "سریال",
         "مدیرکل"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.150Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T22:45:46.384Z",
+      "completedAt": "2026-12-12T00:05:49.810Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T22:45:46.384Z"
+      "lastRefreshAt": "2026-12-12T00:05:49.810Z"
     },
     "عکس سفر زمان تغییر چهره طارق پسر مدیرکل ٣۱ سال بعد سریال مدیرکل": {
       "query": "عکس| سفر زمان؛ تغییر چهره «طارق، پسر مدیرکل» ٣۱ سال بعد سریال مدیرکل",
@@ -1704,29 +1681,6 @@
         "رودری"
       ],
       "lastTrendSeenAt": "2026-12-09T00:35:40.941Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-09T00:00:43.765Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-09T00:00:43.765Z"
-    },
-    "واکنش رودری به اظهارات مورینیو و جنجال های داوری لالیگا": {
-      "query": "واکنش رودری به اظهارات مورینیو و جنجال‌های داوری لالیگا",
-      "normalized": "واکنش رودری به اظهارات مورینیو و جنجال های داوری لالیگا",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-08T20:37:46.044Z",
-      "lastAttemptAt": "2026-12-09T00:00:43.765Z",
-      "lastError": null,
-      "trendTitle": "رودری",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 8 Dec 2026 12:20:00 -0800",
-      "trendKeywords": [
-        "رودری"
-      ],
-      "lastTrendSeenAt": "2026-12-09T00:00:07.825Z",
       "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-09T00:00:43.765Z",
@@ -2628,90 +2582,6 @@
         "league"
       ],
       "lastTrendSeenAt": "2026-12-09T00:15:34.185Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-09T00:00:43.779Z"
-    },
-    "reviva la victoria del barcelona contra manchester city en la champions league": {
-      "query": "Reviva la victoria del Barcelona contra Manchester City en la Champions League",
-      "normalized": "reviva la victoria del barcelona contra manchester city en la champions league",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-09T00:00:07.824Z",
-      "lastAttemptAt": "2026-12-09T00:00:43.779Z",
-      "lastError": null,
-      "trendTitle": "barcelona",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Tue, 8 Dec 2026 12:10:00 -0800",
-      "trendKeywords": [
-        "barcelona"
-      ],
-      "lastTrendSeenAt": "2026-12-09T00:00:07.824Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-09T00:00:43.779Z"
-    },
-    "raphinha rescata al barça ante el city y le da el liderato de la champions": {
-      "query": "Raphinha rescata al Barça ante el City y le da el liderato de la Champions",
-      "normalized": "raphinha rescata al barça ante el city y le da el liderato de la champions",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-09T00:00:07.824Z",
-      "lastAttemptAt": "2026-12-09T00:00:43.779Z",
-      "lastError": null,
-      "trendTitle": "barcelona",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Tue, 8 Dec 2026 12:10:00 -0800",
-      "trendKeywords": [
-        "barcelona"
-      ],
-      "lastTrendSeenAt": "2026-12-09T00:00:07.824Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-09T00:00:43.779Z"
-    },
-    "ligue des champions le psg arrache un nul miraculeux face à aston villa": {
-      "query": "Ligue des Champions : le PSG arrache un nul miraculeux face à Aston Villa",
-      "normalized": "ligue des champions le psg arrache un nul miraculeux face à aston villa",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-09T00:00:07.825Z",
-      "lastAttemptAt": "2026-12-09T00:00:43.779Z",
-      "lastError": null,
-      "trendTitle": "psg",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 8 Dec 2026 13:10:00 -0800",
-      "trendKeywords": [
-        "psg"
-      ],
-      "lastTrendSeenAt": "2026-12-09T00:00:07.825Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-09T00:00:43.779Z"
-    },
-    "رودری دلتنگ منچستر هستم دیدار با سیتی خاص است": {
-      "query": "رودری: دلتنگ منچستر هستم؛ دیدار با سیتی خاص است",
-      "normalized": "رودری دلتنگ منچستر هستم دیدار با سیتی خاص است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-09T00:00:07.825Z",
-      "lastAttemptAt": "2026-12-09T00:00:43.779Z",
-      "lastError": null,
-      "trendTitle": "رودری",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 8 Dec 2026 12:20:00 -0800",
-      "trendKeywords": [
-        "رودری"
-      ],
-      "lastTrendSeenAt": "2026-12-09T00:00:07.825Z",
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-09T00:00:43.779Z"
@@ -9393,7 +9263,7 @@
         "مدیرکل"
       ],
       "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T22:45:46.386Z",
       "refreshOnly": false,
@@ -9708,7 +9578,7 @@
         "سرزمین",
         "مادری"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:25:45.946Z",
@@ -11273,7 +11143,7 @@
         "دکلان",
         "رایس"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:06:06.911Z",
@@ -14383,24 +14253,24 @@
       "normalized": "کوچک زاده",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 36,
-      "videosSeen": 621,
+      "pagesFetched": 41,
+      "videosSeen": 719,
       "createdAt": "2026-12-10T07:06:06.548Z",
-      "lastAttemptAt": "2026-12-11T22:26:03.831Z",
+      "lastAttemptAt": "2026-12-12T00:05:49.812Z",
       "lastError": null,
       "trendTitle": "کوچک زاده",
-      "trendTraffic": 5000,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
       "trendKeywords": [
         "کوچک",
         "زاده"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:25:20.103Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T22:26:03.831Z",
+      "completedAt": "2026-12-12T00:05:49.812Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T22:26:03.831Z"
+      "lastRefreshAt": "2026-12-12T00:05:49.812Z"
     },
     "کنایه کوچک زاده به مرعشی و فائزه هاشمی فرهنگ دهه ۶۰ یعنی معلوم باشد پسران شما کجا هستند و چه می کنند": {
       "query": "کنایه کوچک‌زاده به مرعشی و فائزه هاشمی: فرهنگ دهه ۶۰ یعنی معلوم باشد پسران شما کجا هستند و چه می‌کنند",
@@ -20883,10 +20753,10 @@
       "normalized": "انتشار فیلم جنجال اول آذر مجلس اختلاف روایت ها درباره علت تعطیلی جلسه",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
+      "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-11T04:05:41.004Z",
-      "lastAttemptAt": "2026-12-11T22:26:03.832Z",
+      "lastAttemptAt": "2026-12-12T00:05:49.812Z",
       "lastError": null,
       "trendTitle": "کوچک زاده",
       "trendTraffic": 500,
@@ -20895,22 +20765,22 @@
         "کوچک",
         "زاده"
       ],
-      "lastTrendSeenAt": "2026-12-11T22:25:26.636Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T22:26:03.832Z",
+      "completedAt": "2026-12-12T00:05:49.812Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T22:26:03.832Z"
+      "lastRefreshAt": "2026-12-12T00:05:49.812Z"
     },
     "از ماجرای تبلت رسایی تا فحاشی قاری قرآن به کوچک زاده در حاشیه مجلس اختلافات درونی و دعوای خودی ها": {
       "query": "از ماجرای تبلت رسایی تا فحاشی قاری قرآن به کوچک‌زاده در حاشیه مجلس؛ اختلافات درونی و دعوای خودی‌ها",
       "normalized": "از ماجرای تبلت رسایی تا فحاشی قاری قرآن به کوچک زاده در حاشیه مجلس اختلافات درونی و دعوای خودی ها",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
+      "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-11T04:05:41.004Z",
-      "lastAttemptAt": "2026-12-11T22:26:03.832Z",
+      "lastAttemptAt": "2026-12-12T00:05:49.812Z",
       "lastError": null,
       "trendTitle": "کوچک زاده",
       "trendTraffic": 500,
@@ -20919,12 +20789,12 @@
         "کوچک",
         "زاده"
       ],
-      "lastTrendSeenAt": "2026-12-11T22:25:26.636Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T22:26:03.832Z",
+      "completedAt": "2026-12-12T00:05:49.812Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T22:26:03.832Z"
+      "lastRefreshAt": "2026-12-12T00:05:49.812Z"
     },
     "سود سهام": {
       "query": "سود سهام",
@@ -22596,7 +22466,7 @@
         "دکلان",
         "رایس"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:25:45.947Z",
@@ -27185,7 +27055,7 @@
         "هادی"
       ],
       "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:06:06.913Z",
       "refreshOnly": false,
@@ -27209,7 +27079,7 @@
         "هادی"
       ],
       "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:06:06.913Z",
       "refreshOnly": false,
@@ -27233,7 +27103,7 @@
         "هادی"
       ],
       "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:06:06.913Z",
       "refreshOnly": false,
@@ -27436,7 +27306,7 @@
         "دکلان",
         "رایس"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:06:06.913Z",
@@ -27665,7 +27535,7 @@
         "رد",
         "دراگون"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:06:06.913Z",
@@ -27689,7 +27559,7 @@
         "سریال",
         "مدیرکل"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.150Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:06:06.913Z",
@@ -27714,7 +27584,7 @@
         "دانیال",
         "سهرابی"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.150Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:06:06.914Z",
@@ -27739,7 +27609,7 @@
         "دانیال",
         "سهرابی"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.150Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:06:06.914Z",
@@ -27764,7 +27634,7 @@
         "دانیال",
         "سهرابی"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.150Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:06:06.914Z",
@@ -27789,7 +27659,7 @@
         "رد",
         "دراگون"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:25:45.947Z",
@@ -27835,7 +27705,7 @@
       "trendKeywords": [
         "مکرون"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:25:45.949Z",
@@ -28001,10 +27871,10 @@
       "normalized": "هوگو لوریس",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 11,
-      "videosSeen": 157,
+      "pagesFetched": 16,
+      "videosSeen": 235,
       "createdAt": "2026-12-11T21:25:21.582Z",
-      "lastAttemptAt": "2026-12-11T22:45:46.388Z",
+      "lastAttemptAt": "2026-12-12T00:05:49.813Z",
       "lastError": null,
       "trendTitle": "هوگو لوریس",
       "trendTraffic": 200,
@@ -28013,22 +27883,22 @@
         "هوگو",
         "لوریس"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T22:45:46.388Z",
+      "completedAt": "2026-12-12T00:05:49.813Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T22:45:46.388Z"
+      "lastRefreshAt": "2026-12-12T00:05:49.813Z"
     },
     "هوگو لوریس کاپیتان تیم ملی فرانسه از فوتبال خداحافظی کرد": {
       "query": "هوگو لوریس، کاپیتان تیم ملی فرانسه از فوتبال خداحافظی کرد",
       "normalized": "هوگو لوریس کاپیتان تیم ملی فرانسه از فوتبال خداحافظی کرد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-11T21:25:21.582Z",
-      "lastAttemptAt": "2026-12-11T22:45:46.388Z",
+      "lastAttemptAt": "2026-12-12T00:05:49.813Z",
       "lastError": null,
       "trendTitle": "هوگو لوریس",
       "trendTraffic": 200,
@@ -28037,12 +27907,12 @@
         "هوگو",
         "لوریس"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T22:45:46.388Z",
+      "completedAt": "2026-12-12T00:05:49.813Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T22:45:46.388Z"
+      "lastRefreshAt": "2026-12-12T00:05:49.813Z"
     },
     "باشگاه آمریکایی خبر داد سنگربان قهرمان جام جهانی خداحافظی کرد": {
       "query": "باشگاه آمریکایی خبر داد: سنگربان قهرمان جام جهانی خداحافظی کرد",
@@ -28061,7 +27931,7 @@
         "هوگو",
         "لوریس"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:06:06.914Z",
@@ -28128,7 +27998,7 @@
         "رد",
         "دراگون"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:06:06.914Z",
@@ -28152,7 +28022,7 @@
         "مهدی",
         "سلوکی"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:25:45.952Z",
@@ -28176,7 +28046,7 @@
         "مهدی",
         "سلوکی"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:25:45.952Z",
@@ -28200,7 +28070,7 @@
         "مهدی",
         "سلوکی"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.149Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:25:45.952Z",
@@ -28223,7 +28093,7 @@
       "trendKeywords": [
         "مکرون"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.150Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:25:45.952Z",
@@ -28246,7 +28116,7 @@
       "trendKeywords": [
         "مکرون"
       ],
-      "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
+      "lastTrendSeenAt": "2026-12-12T00:05:17.150Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-11T23:25:45.952Z",
@@ -28379,7 +28249,7 @@
         "مدیرکل"
       ],
       "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-11T23:45:59.096Z"
     },
@@ -28400,9 +28270,51 @@
         "مدیرکل"
       ],
       "lastTrendSeenAt": "2026-12-11T23:45:38.605Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-11T23:45:59.096Z"
+    },
+    "نماوا": {
+      "query": "نماوا",
+      "normalized": "نماوا",
+      "nextPage": 11,
+      "complete": true,
+      "pagesFetched": 10,
+      "videosSeen": 143,
+      "createdAt": "2026-12-12T00:05:17.150Z",
+      "lastAttemptAt": "2026-12-12T00:05:49.816Z",
+      "lastError": null,
+      "trendTitle": "نماوا",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 11 Dec 2026 15:30:00 -0800",
+      "trendKeywords": [
+        "نماوا"
+      ],
+      "lastTrendSeenAt": "2026-12-12T00:05:17.150Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-12T00:05:49.816Z"
+    },
+    "استعداد جنایت بازی مرگبار میان خالق تام ریپلی و مردی که شاید خود یک قاتل باشد": {
+      "query": "«استعداد جنایت»؛ بازی مرگبار میان خالق تام ریپلی و مردی که شاید خود یک قاتل باشد",
+      "normalized": "استعداد جنایت بازی مرگبار میان خالق تام ریپلی و مردی که شاید خود یک قاتل باشد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-12T00:05:17.150Z",
+      "lastAttemptAt": "2026-12-12T00:05:49.816Z",
+      "lastError": null,
+      "trendTitle": "نماوا",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 11 Dec 2026 15:30:00 -0800",
+      "trendKeywords": [
+        "نماوا"
+      ],
+      "lastTrendSeenAt": "2026-12-12T00:05:17.150Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-12T00:05:49.816Z"
     }
   },
   "items": {
@@ -98337,10 +98249,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2626,
-      "visit_count": 2672,
+      "visit_count": 2673,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:37.773Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -98365,6 +98277,10 @@
         {
           "at": "2026-12-11T22:45:37.773Z",
           "value": 2672
+        },
+        {
+          "at": "2026-12-12T00:05:38.415Z",
+          "value": 2673
         }
       ],
       "playMetricHistory": [],
@@ -98383,7 +98299,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.381Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.808Z"
     },
     "fEF4nYx": {
       "video_code": "fEF4nYx",
@@ -98394,7 +98310,7 @@
       "visit_count": 164,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:37.773Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -98419,6 +98335,10 @@
         {
           "at": "2026-12-11T22:45:37.773Z",
           "value": 164
+        },
+        {
+          "at": "2026-12-12T00:05:38.415Z",
+          "value": 164
         }
       ],
       "playMetricHistory": [],
@@ -98437,7 +98357,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.381Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
     },
     "DF1NSg3": {
       "video_code": "DF1NSg3",
@@ -98445,19 +98365,15 @@
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "category_id": 3,
       "duration": 2368,
-      "visit_count": 552,
+      "visit_count": 554,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:37.773Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-08T18:36:48.221Z",
-          "value": 523
-        },
         {
           "at": "2026-12-09T18:38:12.439Z",
           "value": 526
@@ -98477,6 +98393,10 @@
         {
           "at": "2026-12-11T22:45:37.773Z",
           "value": 552
+        },
+        {
+          "at": "2026-12-12T00:05:38.415Z",
+          "value": 554
         }
       ],
       "playMetricHistory": [],
@@ -98495,7 +98415,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.381Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.808Z"
     },
     "8EfLz5I": {
       "video_code": "8EfLz5I",
@@ -98503,10 +98423,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2368,
-      "visit_count": 621,
+      "visit_count": 622,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T19:26:31.349Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -98523,6 +98443,10 @@
         {
           "at": "2026-12-11T19:26:31.349Z",
           "value": 621
+        },
+        {
+          "at": "2026-12-12T00:05:38.415Z",
+          "value": 622
         }
       ],
       "playMetricHistory": [],
@@ -98541,7 +98465,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T19:26:35.809Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
     },
     "BifYKW4": {
       "video_code": "BifYKW4",
@@ -98549,10 +98473,10 @@
       "sender_name": "پاتوق",
       "category_id": 3,
       "duration": 2434,
-      "visit_count": 76,
+      "visit_count": 78,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T19:26:31.349Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.344Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -98569,6 +98493,10 @@
         {
           "at": "2026-12-11T19:26:31.349Z",
           "value": 76
+        },
+        {
+          "at": "2026-12-12T00:05:41.344Z",
+          "value": 78
         }
       ],
       "playMetricHistory": [],
@@ -98587,7 +98515,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T19:26:35.809Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
     },
     "8lSZTbD": {
       "video_code": "8lSZTbD",
@@ -98916,7 +98844,7 @@
       "visit_count": 192,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:40.005Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:44.852Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -98937,6 +98865,10 @@
         {
           "at": "2026-12-11T22:45:40.005Z",
           "value": 192
+        },
+        {
+          "at": "2026-12-12T00:05:44.852Z",
+          "value": 192
         }
       ],
       "playMetricHistory": [],
@@ -98955,7 +98887,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.382Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
     },
     "nQ17cIC": {
       "video_code": "nQ17cIC",
@@ -99188,7 +99120,7 @@
       "visit_count": 369,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:40.005Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.344Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -99209,6 +99141,10 @@
         {
           "at": "2026-12-11T22:45:40.005Z",
           "value": 369
+        },
+        {
+          "at": "2026-12-12T00:05:41.344Z",
+          "value": 369
         }
       ],
       "playMetricHistory": [],
@@ -99227,7 +99163,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.382Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
     },
     "HElclDS": {
       "video_code": "HElclDS",
@@ -99238,7 +99174,7 @@
       "visit_count": 217,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:40.005Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.344Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -99263,6 +99199,10 @@
         {
           "at": "2026-12-11T22:45:40.005Z",
           "value": 217
+        },
+        {
+          "at": "2026-12-12T00:05:41.344Z",
+          "value": 217
         }
       ],
       "playMetricHistory": [],
@@ -99281,7 +99221,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.382Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
     },
     "ZzmWtBt": {
       "video_code": "ZzmWtBt",
@@ -99292,7 +99232,7 @@
       "visit_count": 293,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:40.005Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.344Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -99313,6 +99253,10 @@
         {
           "at": "2026-12-11T22:45:40.005Z",
           "value": 293
+        },
+        {
+          "at": "2026-12-12T00:05:41.344Z",
+          "value": 293
         }
       ],
       "playMetricHistory": [],
@@ -99331,7 +99275,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.382Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
     },
     "2sgIzQW": {
       "video_code": "2sgIzQW",
@@ -99506,7 +99450,7 @@
       "visit_count": 508,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T21:25:44.513Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.344Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -99531,6 +99475,10 @@
         {
           "at": "2026-12-11T21:25:44.513Z",
           "value": 508
+        },
+        {
+          "at": "2026-12-12T00:05:41.344Z",
+          "value": 508
         }
       ],
       "playMetricHistory": [],
@@ -99549,7 +99497,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T21:25:52.838Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
     },
     "S8WlcF8": {
       "video_code": "S8WlcF8",
@@ -99560,7 +99508,7 @@
       "visit_count": 368,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:40.005Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.344Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -99576,6 +99524,10 @@
         },
         {
           "at": "2026-12-11T22:45:40.005Z",
+          "value": 368
+        },
+        {
+          "at": "2026-12-12T00:05:41.344Z",
           "value": 368
         }
       ],
@@ -99595,7 +99547,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.382Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
     },
     "kKCW5fm": {
       "video_code": "kKCW5fm",
@@ -99603,10 +99555,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2546,
-      "visit_count": 103,
+      "visit_count": 104,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:43.454Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:44.852Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -99619,6 +99571,10 @@
         {
           "at": "2026-12-11T22:45:43.454Z",
           "value": 103
+        },
+        {
+          "at": "2026-12-12T00:05:44.852Z",
+          "value": 104
         }
       ],
       "playMetricHistory": [],
@@ -99637,7 +99593,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.383Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
     },
     "y9WT2jF": {
       "video_code": "y9WT2jF",
@@ -100251,10 +100207,10 @@
       "sender_name": "گوشی باز",
       "category_id": 3,
       "duration": 28,
-      "visit_count": 9,
+      "visit_count": 14,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T18:36:59.520Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:44.852Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -100263,6 +100219,10 @@
         {
           "at": "2026-12-08T18:36:59.520Z",
           "value": 9
+        },
+        {
+          "at": "2026-12-12T00:05:44.852Z",
+          "value": 14
         }
       ],
       "playMetricHistory": [],
@@ -100281,7 +100241,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T18:37:23.202Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
     },
     "7SHAl9i": {
       "video_code": "7SHAl9i",
@@ -100794,7 +100754,7 @@
       "visit_count": 104,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:40.005Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:44.852Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -100810,6 +100770,10 @@
         },
         {
           "at": "2026-12-11T22:45:40.005Z",
+          "value": 104
+        },
+        {
+          "at": "2026-12-12T00:05:44.852Z",
           "value": 104
         }
       ],
@@ -100829,7 +100793,7 @@
           "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.382Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
     },
     "QYM8YYs": {
       "video_code": "QYM8YYs",
@@ -101030,7 +100994,7 @@
       "visit_count": 386,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:43.454Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:44.852Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -101047,6 +101011,10 @@
         {
           "at": "2026-12-11T22:45:43.454Z",
           "value": 386
+        },
+        {
+          "at": "2026-12-12T00:05:44.852Z",
+          "value": 386
         }
       ],
       "playMetricHistory": [],
@@ -101065,7 +101033,7 @@
           "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.383Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
     },
     "0VnqMoI": {
       "video_code": "0VnqMoI",
@@ -101076,7 +101044,7 @@
       "visit_count": 275,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:43.454Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:44.852Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -101093,6 +101061,10 @@
         {
           "at": "2026-12-11T22:45:43.454Z",
           "value": 275
+        },
+        {
+          "at": "2026-12-12T00:05:44.852Z",
+          "value": 275
         }
       ],
       "playMetricHistory": [],
@@ -101111,7 +101083,7 @@
           "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.383Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
     },
     "SlajfTJ": {
       "video_code": "SlajfTJ",
@@ -101157,10 +101129,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2382,
-      "visit_count": 89,
+      "visit_count": 90,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:43.454Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:44.852Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -101177,6 +101149,10 @@
         {
           "at": "2026-12-11T22:45:43.454Z",
           "value": 89
+        },
+        {
+          "at": "2026-12-12T00:05:44.852Z",
+          "value": 90
         }
       ],
       "playMetricHistory": [],
@@ -101195,7 +101171,7 @@
           "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.383Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
     },
     "TIeWC9Y": {
       "video_code": "TIeWC9Y",
@@ -101203,10 +101179,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2607,
-      "visit_count": 95,
+      "visit_count": 108,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T18:37:04.031Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.344Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -101215,6 +101191,10 @@
         {
           "at": "2026-12-08T18:37:04.031Z",
           "value": 95
+        },
+        {
+          "at": "2026-12-12T00:05:41.344Z",
+          "value": 108
         }
       ],
       "playMetricHistory": [],
@@ -101233,7 +101213,7 @@
           "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T18:37:23.203Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
     },
     "n1zAt3V": {
       "video_code": "n1zAt3V",
@@ -135295,10 +135275,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 53,
-      "visit_count": 295,
+      "visit_count": 301,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T18:38:18.941Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:44.852Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -135307,6 +135287,10 @@
         {
           "at": "2026-12-09T18:38:18.941Z",
           "value": 295
+        },
+        {
+          "at": "2026-12-12T00:05:44.852Z",
+          "value": 301
         }
       ],
       "playMetricHistory": [],
@@ -135325,7 +135309,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T18:39:31.869Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
     },
     "MW89lTD": {
       "video_code": "MW89lTD",
@@ -135336,7 +135320,7 @@
       "visit_count": 14,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:43.454Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:44.852Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -135357,6 +135341,10 @@
         {
           "at": "2026-12-11T22:45:43.454Z",
           "value": 14
+        },
+        {
+          "at": "2026-12-12T00:05:44.852Z",
+          "value": 14
         }
       ],
       "playMetricHistory": [],
@@ -135375,7 +135363,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.383Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
     },
     "LioqRpR": {
       "video_code": "LioqRpR",
@@ -152496,44 +152484,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-10T04:06:05.996Z"
     },
-    "1yU0Rv9": {
-      "video_code": "1yU0Rv9",
-      "title": "جونننننن داریم میریم به سوی مشهد بچه های گل نماشا و فیلو",
-      "sender_name": "نگین",
-      "category_id": 8,
-      "duration": 109,
-      "visit_count": 20,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-10T04:05:57.338Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T04:05:57.338Z",
-          "value": 20
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "هوای مشهد",
-          "trendTitle": "هوای مشهد",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 19:30:00 -0800",
-          "trendKeywords": [
-            "هوای",
-            "مشهد"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-10T04:06:05.996Z"
-    },
     "JrCYczs": {
       "video_code": "JrCYczs",
       "title": "کنسرت_همایون_شجریان در هوای بارانی شیراز رویایی شد.mp4",
@@ -162466,7 +162416,7 @@
       "visit_count": 135,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:25:46.431Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -162491,6 +162441,10 @@
         {
           "at": "2026-12-11T22:25:46.431Z",
           "value": 135
+        },
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 135
         }
       ],
       "playMetricHistory": [],
@@ -162509,7 +162463,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:26:03.828Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
     },
     "GlHTDXH": {
       "video_code": "GlHTDXH",
@@ -162555,10 +162509,10 @@
       "sender_name": "کهکشان سرگرمی",
       "category_id": 9,
       "duration": 205,
-      "visit_count": 16,
+      "visit_count": 17,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-10T07:06:34.485Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:42.148Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -162567,6 +162521,10 @@
         {
           "at": "2026-12-10T07:06:34.485Z",
           "value": 16
+        },
+        {
+          "at": "2026-12-12T00:05:42.148Z",
+          "value": 17
         }
       ],
       "playMetricHistory": [],
@@ -162585,7 +162543,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-10T07:06:55.229Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.812Z"
     },
     "vEhcCp4": {
       "video_code": "vEhcCp4",
@@ -162593,10 +162551,10 @@
       "sender_name": "کهکشان سرگرمی",
       "category_id": 9,
       "duration": 188,
-      "visit_count": 83,
+      "visit_count": 102,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-10T07:06:34.485Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:42.148Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -162605,6 +162563,10 @@
         {
           "at": "2026-12-10T07:06:34.485Z",
           "value": 83
+        },
+        {
+          "at": "2026-12-12T00:05:42.148Z",
+          "value": 102
         }
       ],
       "playMetricHistory": [],
@@ -162623,7 +162585,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-10T07:06:55.229Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.812Z"
     },
     "wfmT20O": {
       "video_code": "wfmT20O",
@@ -165525,7 +165487,7 @@
       "visit_count": 13,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T21:06:16.943Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.105Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -165537,6 +165499,10 @@
         },
         {
           "at": "2026-12-11T21:06:16.943Z",
+          "value": 13
+        },
+        {
+          "at": "2026-12-12T00:05:38.105Z",
           "value": 13
         }
       ],
@@ -165556,7 +165522,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T21:06:32.199Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
     },
     "ihJPgeP": {
       "video_code": "ihJPgeP",
@@ -165705,44 +165671,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-10T09:06:03.739Z"
-    },
-    "IQ7VBRU": {
-      "video_code": "IQ7VBRU",
-      "title": "یاد و خاطره سردار بزرگ جنگل، میرزا کوچک خان جنگلی، گرامی باد ، مردی از جنس غیرت، آزادی و وطن دوستی",
-      "sender_name": "DinarTavalod",
-      "category_id": 1,
-      "duration": 32,
-      "visit_count": 9,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-10T09:26:04.801Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T09:26:04.801Z",
-          "value": 9
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "کوچک زاده",
-          "trendTitle": "کوچک زاده",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Wed, 9 Dec 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "کوچک",
-            "زاده"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-10T09:26:28.730Z"
     },
     "HreHLsR": {
       "video_code": "HreHLsR",
@@ -218148,7 +218076,7 @@
       "visit_count": 7,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:25:47.581Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.105Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -218160,6 +218088,10 @@
         },
         {
           "at": "2026-12-11T22:25:47.581Z",
+          "value": 7
+        },
+        {
+          "at": "2026-12-12T00:05:38.105Z",
           "value": 7
         }
       ],
@@ -218179,7 +218111,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:26:03.830Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
     },
     "8Lm1CAs": {
       "video_code": "8Lm1CAs",
@@ -218190,7 +218122,7 @@
       "visit_count": 23,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:25:47.581Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.105Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -218202,6 +218134,10 @@
         },
         {
           "at": "2026-12-11T22:25:47.581Z",
+          "value": 23
+        },
+        {
+          "at": "2026-12-12T00:05:38.105Z",
           "value": 23
         }
       ],
@@ -218221,45 +218157,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:26:03.830Z"
-    },
-    "gUpinOz": {
-      "video_code": "gUpinOz",
-      "title": "فیلم زودپز-شیمیایی زدن عکس العمل طنابنده و محمد زاده",
-      "sender_name": "سینما طنز",
-      "category_id": 3,
-      "duration": 147,
-      "visit_count": 11,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T21:06:16.943Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T21:06:16.943Z",
-          "value": 11
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "کوچک زاده",
-          "trendTitle": "کوچک زاده",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
-          "trendKeywords": [
-            "کوچک",
-            "زاده"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T21:06:32.199Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
     },
     "IXnWbqU": {
       "video_code": "IXnWbqU",
@@ -219410,7 +219308,7 @@
       "visit_count": 9,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:40.005Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.344Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -219422,6 +219320,10 @@
         },
         {
           "at": "2026-12-11T22:45:40.005Z",
+          "value": 9
+        },
+        {
+          "at": "2026-12-12T00:05:41.344Z",
           "value": 9
         }
       ],
@@ -219441,49 +219343,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.382Z"
-    },
-    "e0XGAux": {
-      "video_code": "e0XGAux",
-      "title": "TAFT CAST قسمت جدید/داستان مهدی جهان چیه؟",
-      "sender_name": "خدیجه",
-      "category_id": 0,
-      "duration": 4963,
-      "visit_count": 128,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 128
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 128
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
     },
     "UKrI0yB": {
       "video_code": "UKrI0yB",
@@ -219507,216 +219367,6 @@
         {
           "at": "2026-12-11T23:25:41.451Z",
           "value": 188
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "ZJvuFvU": {
-      "video_code": "ZJvuFvU",
-      "title": "طنز مهدی داب - وقتی فامیل زنگ زده",
-      "sender_name": "فقط برای خنده (only for laugh)",
-      "category_id": 6,
-      "duration": 41,
-      "visit_count": 42,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 42
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 42
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "BwLbSWg": {
-      "video_code": "BwLbSWg",
-      "title": "طنز مهدی داب - کانال زدن برای مامان",
-      "sender_name": "فقط برای خنده (only for laugh)",
-      "category_id": 6,
-      "duration": 89,
-      "visit_count": 58,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 58
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 58
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "zTcCp79": {
-      "video_code": "zTcCp79",
-      "title": "طنز مهدی داب - وقتی بقیه خوابن و نمیخایی سر و صدا بشه",
-      "sender_name": "فقط برای خنده (only for laugh)",
-      "category_id": 6,
-      "duration": 36,
-      "visit_count": 39,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 39
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 39
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "9Nfgp39": {
-      "video_code": "9Nfgp39",
-      "title": "🔴خاطره سام درخشانی از امیر آقایی و مهدی پاکدل🤌🏼🤣 خاطره_بازی",
-      "sender_name": "محمد ارسام",
-      "category_id": 3,
-      "duration": 29,
-      "visit_count": 29,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 29
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 29
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "Ew6l35y": {
-      "video_code": "Ew6l35y",
-      "title": "مهدی داب مهدی دیوب بلاگر طنز",
-      "sender_name": "مهدی نادعلیان",
-      "category_id": 6,
-      "duration": 89,
-      "visit_count": 68,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 68
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 68
         }
       ],
       "playMetricHistory": [],
@@ -219779,636 +219429,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
     },
-    "UjG5DTO": {
-      "video_code": "UjG5DTO",
-      "title": "مهدی جهان/قسمت جدید/ولاگ مزرعه پنبه(اصلا خوش نگذشت)",
-      "sender_name": "خدیجه",
-      "category_id": 3,
-      "duration": 1366,
-      "visit_count": 224,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 224
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 224
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "YpolWTy": {
-      "video_code": "YpolWTy",
-      "title": "ویدیوی ( کلیپ طنز و خنده دار از مهدی داب با عنوان خریدن سگ خانگی)",
-      "sender_name": "شهیده فروتن نیا",
-      "category_id": 6,
-      "duration": 69,
-      "visit_count": 23,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 23
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 23
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "0ot1zNT": {
-      "video_code": "0ot1zNT",
-      "title": "مهدی جهان/قسمت جدید/عاقبت دیس دادن به بادمجون گنگ(گرون ترین میم زندگیم)",
-      "sender_name": "خدیجه",
-      "category_id": 3,
-      "duration": 1385,
-      "visit_count": 250,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 250
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 250
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "XJJYN9i": {
-      "video_code": "XJJYN9i",
-      "title": "قسمت دوم | رضا و مهدی😂🤦🏻",
-      "sender_name": "جعفر",
-      "category_id": 0,
-      "duration": 60,
-      "visit_count": 6,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 6
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 6
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "9GKwXiC": {
-      "video_code": "9GKwXiC",
-      "title": "مهدی احمدوند موزیک عاشقانه ❤️",
-      "sender_name": "دی",
-      "category_id": 9,
-      "duration": 24,
-      "visit_count": 12,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 12
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 12
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "1GZoh6u": {
-      "video_code": "1GZoh6u",
-      "title": "قسمت اول | رضا و مهدی",
-      "sender_name": "جعفر",
-      "category_id": 6,
-      "duration": 30,
-      "visit_count": 11,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 11
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 11
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "aH1V9qc": {
-      "video_code": "aH1V9qc",
-      "title": "قسمت چهارم | رضا و مهدی 💸😂",
-      "sender_name": "جعفر",
-      "category_id": 28,
-      "duration": 117,
-      "visit_count": 7,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 7
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 7
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "0L2ZtEU": {
-      "video_code": "0L2ZtEU",
-      "title": "مهدی و رضا دو دوست صمیمی",
-      "sender_name": "شاهین",
-      "category_id": 6,
-      "duration": 117,
-      "visit_count": 4,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 4
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 4
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "AMPG6Fe": {
-      "video_code": "AMPG6Fe",
-      "title": "آهنگ حالا شد از مهدی احمدوند",
-      "sender_name": "رنگارنگ",
-      "category_id": 9,
-      "duration": 217,
-      "visit_count": 35,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 35
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 35
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "XEe3ET1": {
-      "video_code": "XEe3ET1",
-      "title": "تکليف اديان يهودی و مسيحی بعد از ظهور حضرت مهدی عليه السلام",
-      "sender_name": "یا امام کاظم علیه السلام",
-      "category_id": 11,
-      "duration": 59,
-      "visit_count": 12,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:56.792Z",
-          "value": 12
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 12
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "wBT9pX8": {
-      "video_code": "wBT9pX8",
-      "title": "قسمت سوم | رضا و مهدی💰🤦🏻",
-      "sender_name": "جعفر",
-      "category_id": 1,
-      "duration": 78,
-      "visit_count": 4,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:41.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:58.168Z",
-          "value": 4
-        },
-        {
-          "at": "2026-12-11T23:25:41.451Z",
-          "value": 4
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "pCIdAtX": {
-      "video_code": "pCIdAtX",
-      "title": "اهنگ مهدی مدرس_بازیچه",
-      "sender_name": "اینجا همه چی درهمه",
-      "category_id": 9,
-      "duration": 260,
-      "visit_count": 7,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:42.597Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:58.168Z",
-          "value": 7
-        },
-        {
-          "at": "2026-12-11T23:25:42.597Z",
-          "value": 7
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "Y8c2HJv": {
-      "video_code": "Y8c2HJv",
-      "title": "کولاک مهدی طارمی در صعود الوصل به صدر جدول",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 11,
-      "duration": 42,
-      "visit_count": 6,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:42.597Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:58.168Z",
-          "value": 6
-        },
-        {
-          "at": "2026-12-11T23:25:42.597Z",
-          "value": 6
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "1YeXAxh": {
-      "video_code": "1YeXAxh",
-      "title": "تکليف اديان يهودی و مسيحی بعد از ظهور حضرت مهدی عليه السلام",
-      "sender_name": "یا امیرالمؤمنین علیه السلام",
-      "category_id": 11,
-      "duration": 59,
-      "visit_count": 7,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:42.597Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:58.168Z",
-          "value": 7
-        },
-        {
-          "at": "2026-12-11T23:25:42.597Z",
-          "value": 7
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
-    "dCDM2I4": {
-      "video_code": "dCDM2I4",
-      "title": "گل اول الوصل به الظفره (مهدی طارمی)",
-      "sender_name": "شیرزاد TV",
-      "category_id": 11,
-      "duration": 73,
-      "visit_count": 11,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:42.597Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:58.168Z",
-          "value": 11
-        },
-        {
-          "at": "2026-12-11T23:25:42.597Z",
-          "value": 11
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.949Z"
-    },
     "tkgXyuY": {
       "video_code": "tkgXyuY",
       "title": "مهدی جهان/قسمت جدید/بخندیم کچل میشیم(خیلی واقعی)",
@@ -220450,216 +219470,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-11T23:25:45.950Z"
-    },
-    "zLdRT9v": {
-      "video_code": "zLdRT9v",
-      "title": "آهنگ مورفین از مهدی جهانی",
-      "sender_name": "رنگارنگ",
-      "category_id": 9,
-      "duration": 197,
-      "visit_count": 23,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:42.597Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:58.168Z",
-          "value": 23
-        },
-        {
-          "at": "2026-12-11T23:25:42.597Z",
-          "value": 23
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.950Z"
-    },
-    "kqajy3c": {
-      "video_code": "kqajy3c",
-      "title": "آهنگ جانان _ مهدی یغمایی",
-      "sender_name": "کهکشان سرگرمی",
-      "category_id": 9,
-      "duration": 173,
-      "visit_count": 29,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:42.597Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:58.168Z",
-          "value": 29
-        },
-        {
-          "at": "2026-12-11T23:25:42.597Z",
-          "value": 29
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.950Z"
-    },
-    "GIwJ4Db": {
-      "video_code": "GIwJ4Db",
-      "title": "حاج مهدی تارتار 😁😁",
-      "sender_name": "مجید",
-      "category_id": 8,
-      "duration": 23,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:42.597Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:05:58.168Z",
-          "value": 42
-        },
-        {
-          "at": "2026-12-11T23:25:42.597Z",
-          "value": 42
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.950Z"
-    },
-    "vDEt7jD": {
-      "video_code": "vDEt7jD",
-      "title": "مهدی قربانی: ۲۵ بار از نوید محمدزاده سیلی خوردم!",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 29,
-      "duration": 73,
-      "visit_count": 79,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:42.597Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:06:00.936Z",
-          "value": 79
-        },
-        {
-          "at": "2026-12-11T23:25:42.597Z",
-          "value": 79
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.950Z"
-    },
-    "aPJNtZG": {
-      "video_code": "aPJNtZG",
-      "title": "اجرای_زنده_مهدی_دارابی در جشن حافظ سوژه تمسخردشد!.mp4",
-      "sender_name": "محمد",
-      "category_id": 9,
-      "duration": 77,
-      "visit_count": 45,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T23:25:44.894Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:06:00.936Z",
-          "value": 45
-        },
-        {
-          "at": "2026-12-11T23:25:44.894Z",
-          "value": 45
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی سلوکی",
-          "trendTitle": "مهدی سلوکی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "سلوکی"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T23:25:45.951Z"
     },
     "z52D8j3": {
       "video_code": "z52D8j3",
@@ -221492,120 +220302,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T22:06:14.520Z"
     },
-    "lrt6noa": {
-      "video_code": "lrt6noa",
-      "title": "11 آذر شهادت میرزا کوچک خان / گرامی باد یاد و خاطره میرزا کوچک خان / استوری سالروز شهادت میرزا کوچک",
-      "sender_name": "DinarTavalod",
-      "category_id": 8,
-      "duration": 17,
-      "visit_count": 21,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:25:46.431Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:25:46.431Z",
-          "value": 21
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "کوچک زاده",
-          "trendTitle": "کوچک زاده",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
-          "trendKeywords": [
-            "کوچک",
-            "زاده"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:26:03.829Z"
-    },
-    "Z76M4Ne": {
-      "video_code": "Z76M4Ne",
-      "title": "برای ژوله، این مهمان کوچک از هر سورپرایزی",
-      "sender_name": "ویدئو 24",
-      "category_id": 28,
-      "duration": 43,
-      "visit_count": 1,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:25:47.581Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:25:47.581Z",
-          "value": 1
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "کوچک زاده",
-          "trendTitle": "کوچک زاده",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
-          "trendKeywords": [
-            "کوچک",
-            "زاده"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:26:03.830Z"
-    },
-    "sVdaNxF": {
-      "video_code": "sVdaNxF",
-      "title": "11 آذر شهادت سردار جنگل میرزا یونس معروف به میرزا کوچک خان جنگلی گرامی باد یاد و خاطره اش گرامی",
-      "sender_name": "DinarTavalod",
-      "category_id": 8,
-      "duration": 30,
-      "visit_count": 10,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:25:47.581Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:25:47.581Z",
-          "value": 10
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "کوچک زاده",
-          "trendTitle": "کوچک زاده",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
-          "trendKeywords": [
-            "کوچک",
-            "زاده"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:26:03.830Z"
-    },
     "KqAlreF": {
       "video_code": "KqAlreF",
       "title": "فیلم زاده شب دوبله فارسی ۲۰۲۶ محصول کشور انگلستان",
@@ -222214,44 +220910,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T22:26:03.833Z"
     },
-    "p23La1G": {
-      "video_code": "p23La1G",
-      "title": "سریال عشق کهکشانی قسمت ۲۴",
-      "sender_name": "هجران وطن",
-      "category_id": 3,
-      "duration": 2665,
-      "visit_count": 51,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:37.773Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:37.773Z",
-          "value": 51
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.380Z"
-    },
     "or7LCbP": {
       "video_code": "or7LCbP",
       "title": "معرفی / فیلم / سریال / جدید / سریال کره ای / معرفی کیدرما",
@@ -222261,7 +220919,7 @@
       "visit_count": 285,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:37.773Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -222269,6 +220927,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-11T22:45:37.773Z",
+          "value": 285
+        },
+        {
+          "at": "2026-12-12T00:05:38.415Z",
           "value": 285
         }
       ],
@@ -222288,7 +220950,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.381Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.808Z"
     },
     "YhVjtji": {
       "video_code": "YhVjtji",
@@ -222299,7 +220961,7 @@
       "visit_count": 438,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:37.773Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -222307,6 +220969,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-11T22:45:37.773Z",
+          "value": 438
+        },
+        {
+          "at": "2026-12-12T00:05:38.415Z",
           "value": 438
         }
       ],
@@ -222326,83 +220992,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.381Z"
-    },
-    "441Unc9": {
-      "video_code": "441Unc9",
-      "title": "سریال روح پاک قسمت ۳۰",
-      "sender_name": "حمید فرید",
-      "category_id": 3,
-      "duration": 2598,
-      "visit_count": 13,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:37.773Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:37.773Z",
-          "value": 13
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.381Z"
-    },
-    "YAXtwrU": {
-      "video_code": "YAXtwrU",
-      "title": "سریال شب احمقانه قسمت۳ بازیرنویس فارسی",
-      "sender_name": "امیرسالم",
-      "category_id": 3,
-      "duration": 1525,
-      "visit_count": 55,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:37.773Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:37.773Z",
-          "value": 55
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.381Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
     },
     "W6EU1Xw": {
       "video_code": "W6EU1Xw",
@@ -222410,10 +221000,10 @@
       "sender_name": "همچی _اینجاست ۴",
       "category_id": 3,
       "duration": 24,
-      "visit_count": 345,
+      "visit_count": 348,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:37.773Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -222422,6 +221012,10 @@
         {
           "at": "2026-12-11T22:45:37.773Z",
           "value": 345
+        },
+        {
+          "at": "2026-12-12T00:05:38.415Z",
+          "value": 348
         }
       ],
       "playMetricHistory": [],
@@ -222440,197 +221034,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.381Z"
-    },
-    "DHiTAgp": {
-      "video_code": "DHiTAgp",
-      "title": "سریال هندی داستان ناگفته دوبله فارسی - قسمت 104",
-      "sender_name": "persian tube",
-      "category_id": 3,
-      "duration": 2637,
-      "visit_count": 204,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:37.773Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:37.773Z",
-          "value": 204
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.381Z"
-    },
-    "dBkbOXZ": {
-      "video_code": "dBkbOXZ",
-      "title": "سریال عشق کهکشانی قسمت ۲۶",
-      "sender_name": "هجران وطن",
-      "category_id": 3,
-      "duration": 2613,
-      "visit_count": 31,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:37.773Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:37.773Z",
-          "value": 31
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.382Z"
-    },
-    "GT0mIYF": {
-      "video_code": "GT0mIYF",
-      "title": "سریال عشق کهکشانی قسمت ۲۵",
-      "sender_name": "هجران وطن",
-      "category_id": 3,
-      "duration": 2569,
-      "visit_count": 35,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:40.005Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:40.005Z",
-          "value": 35
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.382Z"
-    },
-    "ZMkLNut": {
-      "video_code": "ZMkLNut",
-      "title": "معرفی / سریال جدید چینی / فیلم / عاشقانه/ معرفی سیدرما",
-      "sender_name": "همچی _اینجاست ۴",
-      "category_id": 3,
-      "duration": 29,
-      "visit_count": 57,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:40.005Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:40.005Z",
-          "value": 57
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.382Z"
-    },
-    "9aec0BK": {
-      "video_code": "9aec0BK",
-      "title": "قسمت ۴ سریال چینی ملودی عشق با زیرنویس فارسی",
-      "sender_name": "خدیجه",
-      "category_id": 3,
-      "duration": 2700,
-      "visit_count": 240,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:40.005Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:40.005Z",
-          "value": 240
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.382Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.808Z"
     },
     "lAhrbbO": {
       "video_code": "lAhrbbO",
@@ -222641,7 +221045,7 @@
       "visit_count": 406,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:40.005Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.344Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -222649,6 +221053,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-11T22:45:40.005Z",
+          "value": 406
+        },
+        {
+          "at": "2026-12-12T00:05:41.344Z",
           "value": 406
         }
       ],
@@ -222668,7 +221076,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.382Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
     },
     "nyq4oYc": {
       "video_code": "nyq4oYc",
@@ -222676,10 +221084,10 @@
       "sender_name": "پاتوق",
       "category_id": 3,
       "duration": 2471,
-      "visit_count": 80,
+      "visit_count": 81,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:40.005Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.344Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -222688,6 +221096,10 @@
         {
           "at": "2026-12-11T22:45:40.005Z",
           "value": 80
+        },
+        {
+          "at": "2026-12-12T00:05:41.344Z",
+          "value": 81
         }
       ],
       "playMetricHistory": [],
@@ -222706,121 +221118,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.382Z"
-    },
-    "EbZFFeb": {
-      "video_code": "EbZFFeb",
-      "title": "سریال دل آویز قسمت ۱۳",
-      "sender_name": "هجران وطن",
-      "category_id": 3,
-      "duration": 2301,
-      "visit_count": 12,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:40.005Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:40.005Z",
-          "value": 12
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.382Z"
-    },
-    "FUPFWY8": {
-      "video_code": "FUPFWY8",
-      "title": "سریال روح پاک قسمت ۲۸",
-      "sender_name": "حمید فرید",
-      "category_id": 3,
-      "duration": 2604,
-      "visit_count": 13,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:43.454Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:43.454Z",
-          "value": 13
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.383Z"
-    },
-    "9UyWj0o": {
-      "video_code": "9UyWj0o",
-      "title": "سریال شب احمقانه قسمت۴ بازیرنویس فارسی",
-      "sender_name": "امیرسالم",
-      "category_id": 3,
-      "duration": 1531,
-      "visit_count": 50,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:43.454Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:43.454Z",
-          "value": 50
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.383Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
     },
     "um5tiUc": {
       "video_code": "um5tiUc",
@@ -222828,10 +221126,10 @@
       "sender_name": "پاتوق",
       "category_id": 3,
       "duration": 2208,
-      "visit_count": 80,
+      "visit_count": 81,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:43.454Z",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:44.852Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -222840,6 +221138,10 @@
         {
           "at": "2026-12-11T22:45:43.454Z",
           "value": 80
+        },
+        {
+          "at": "2026-12-12T00:05:44.852Z",
+          "value": 81
         }
       ],
       "playMetricHistory": [],
@@ -222858,121 +221160,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.383Z"
-    },
-    "mgbjUfq": {
-      "video_code": "mgbjUfq",
-      "title": "سریال دل آویز قسمت ۱۶",
-      "sender_name": "هجران وطن",
-      "category_id": 3,
-      "duration": 2298,
-      "visit_count": 9,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:43.454Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:43.454Z",
-          "value": 9
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.383Z"
-    },
-    "8UodiiO": {
-      "video_code": "8UodiiO",
-      "title": "سریال دل آویز قسمت ۱۴",
-      "sender_name": "هجران وطن",
-      "category_id": 3,
-      "duration": 2219,
-      "visit_count": 10,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:43.454Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:43.454Z",
-          "value": 10
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.383Z"
-    },
-    "4DngYv5": {
-      "video_code": "4DngYv5",
-      "title": "کلیپ فیلم سریال سقوط قسمت ۱",
-      "sender_name": "arman abar ghahreman",
-      "category_id": 3,
-      "duration": 4858,
-      "visit_count": 29,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:43.454Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:43.454Z",
-          "value": 29
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.383Z"
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
     },
     "VJxvNHR": {
       "video_code": "VJxvNHR",
@@ -223011,44 +221199,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-11T22:45:46.383Z"
-    },
-    "s8J5Aqn": {
-      "video_code": "s8J5Aqn",
-      "title": "ادو تویلت مردانه هوگو باس مدل Reversed",
-      "sender_name": "ToFilm",
-      "category_id": 30,
-      "duration": 193,
-      "visit_count": 16,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T22:45:39.029Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T22:45:39.029Z",
-          "value": 16
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "هوگو لوریس",
-          "trendTitle": "هوگو لوریس",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 11 Dec 2026 12:50:00 -0800",
-          "trendKeywords": [
-            "هوگو",
-            "لوریس"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T22:45:46.386Z"
     },
     "MHhwMGN": {
       "video_code": "MHhwMGN",
@@ -224378,8 +222528,1790 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-11T23:25:45.952Z"
+    },
+    "LCanOp0": {
+      "video_code": "LCanOp0",
+      "title": "قسمت ۳۷ سریال نشتر با زیرنویس فارسی",
+      "sender_name": "🍿فری تایم | freetime 🎬🎧",
+      "category_id": 3,
+      "duration": 2365,
+      "visit_count": 569,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.415Z",
+          "value": 569
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.808Z"
+    },
+    "7SaxfRS": {
+      "video_code": "7SaxfRS",
+      "title": "سریال ترکی عومور اوستا قسمت ۸",
+      "sender_name": "هجران وطن",
+      "category_id": 3,
+      "duration": 8098,
+      "visit_count": 39,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.415Z",
+          "value": 39
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.808Z"
+    },
+    "r42gtKW": {
+      "video_code": "r42gtKW",
+      "title": "سریال عشق کهکشانی قسمت ۲۸",
+      "sender_name": "هجران وطن",
+      "category_id": 3,
+      "duration": 2775,
+      "visit_count": 39,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.415Z",
+          "value": 39
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
+    },
+    "YwiS12S": {
+      "video_code": "YwiS12S",
+      "title": "سریال عشق کهکشانی قسمت ۲۳",
+      "sender_name": "هجران وطن",
+      "category_id": 3,
+      "duration": 2752,
+      "visit_count": 24,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.415Z",
+          "value": 24
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
+    },
+    "AuN8KYS": {
+      "video_code": "AuN8KYS",
+      "title": "سریال پاکستانی نشتر قسمت ۳۷ با زیرنویس فارسی",
+      "sender_name": "🍿فری تایم | freetime 🎬🎧",
+      "category_id": 3,
+      "duration": 2365,
+      "visit_count": 913,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.415Z",
+          "value": 913
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
+    },
+    "19e8OTs": {
+      "video_code": "19e8OTs",
+      "title": "سریال عشق کهکشانی قسمت ۲۷",
+      "sender_name": "هجران وطن",
+      "category_id": 3,
+      "duration": 2947,
+      "visit_count": 29,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.415Z",
+          "value": 29
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
+    },
+    "o4qUCON": {
+      "video_code": "o4qUCON",
+      "title": "سریال قیام ارطغرل قسمت ۸۷ دوبله فارسی",
+      "sender_name": "آی‌آرمووی",
+      "category_id": 3,
+      "duration": 7394,
+      "visit_count": 72,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.415Z",
+          "value": 72
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
+    },
+    "4wF4zIW": {
+      "video_code": "4wF4zIW",
+      "title": "سریال ترکی عومور اوستا قسمت ۹",
+      "sender_name": "حمید فرید",
+      "category_id": 3,
+      "duration": 8288,
+      "visit_count": 54,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.415Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.415Z",
+          "value": 54
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
+    },
+    "SeettbV": {
+      "video_code": "SeettbV",
+      "title": "قسمت ۸ سریال چینی داستان ناگفته با زیرنویس فارسی",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 2525,
+      "visit_count": 148,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.344Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:41.344Z",
+          "value": 148
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
+    },
+    "yk4bS84": {
+      "video_code": "yk4bS84",
+      "title": "کلیپ عاشقانه/میکس چینی/سریال نقاب سایه/سیدراما",
+      "sender_name": "نبض عاشقانه",
+      "category_id": 4,
+      "duration": 24,
+      "visit_count": 132,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.344Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:41.344Z",
+          "value": 132
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
+    },
+    "a3PhQDz": {
+      "video_code": "a3PhQDz",
+      "title": "قسمت ۱۳ سریال پاکستانی آنگن با زیرنویس فارسس",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 2418,
+      "visit_count": 65,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.344Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:41.344Z",
+          "value": 65
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
+    },
+    "qO4ATiN": {
+      "video_code": "qO4ATiN",
+      "title": "تیزر سریال گل سنگ / قسمت چهارم",
+      "sender_name": "جعبه ای اسرار",
+      "category_id": 3,
+      "duration": 46,
+      "visit_count": 22,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:44.852Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:44.852Z",
+          "value": 22
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.809Z"
+    },
+    "lEwRP4M": {
+      "video_code": "lEwRP4M",
+      "title": "سریال روانکاو فصل 2 قسمت 14",
+      "sender_name": "پاتوق",
+      "category_id": 3,
+      "duration": 2558,
+      "visit_count": 56,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:44.852Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:44.852Z",
+          "value": 56
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
+    },
+    "gaj8pQP": {
+      "video_code": "gaj8pQP",
+      "title": "سریال دل آویز قسمت ۱۵",
+      "sender_name": "هجران وطن",
+      "category_id": 3,
+      "duration": 2198,
+      "visit_count": 8,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:44.852Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:44.852Z",
+          "value": 8
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
+    },
+    "MMgFkaX": {
+      "video_code": "MMgFkaX",
+      "title": "سریال روانکاو فصل پنجم قسمت ۱۴",
+      "sender_name": "احمدرضا",
+      "category_id": 3,
+      "duration": 2420,
+      "visit_count": 14,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:44.852Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:44.852Z",
+          "value": 14
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سریال مدیرکل",
+          "trendTitle": "سریال مدیرکل",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "سریال",
+            "مدیرکل"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
+    },
+    "4zhkp97": {
+      "video_code": "4zhkp97",
+      "title": "انیمه با اینکه یه دختر اشراف زاده خیلی خجالتی ام قسمت ۹ زیرنویس فارسی",
+      "sender_name": "انیمه فصل",
+      "category_id": 21,
+      "duration": 1420,
+      "visit_count": 102,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 102
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
+    },
+    "Jugqjc4": {
+      "video_code": "Jugqjc4",
+      "title": "هنر آشپزی در دنیای کوچک 🥘🥰",
+      "sender_name": "دنیای متنوع",
+      "category_id": 29,
+      "duration": 26,
+      "visit_count": 86,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 86
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
+    },
+    "VQo6D0p": {
+      "video_code": "VQo6D0p",
+      "title": "آشپزخانه رؤیایی در اندازه کوچک 🩷🤩",
+      "sender_name": "دنیای متنوع",
+      "category_id": 29,
+      "duration": 20,
+      "visit_count": 51,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 51
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
+    },
+    "EGVW4VO": {
+      "video_code": "EGVW4VO",
+      "title": "آهنگ دل مجنون _ حجت اشرف زاده",
+      "sender_name": "کهکشان سرگرمی",
+      "category_id": 9,
+      "duration": 133,
+      "visit_count": 10,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 10
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
+    },
+    "9x31tN8": {
+      "video_code": "9x31tN8",
+      "title": "انیمه نجیب زاده تناسخ یافته، با مهارت ارزیابی به اوج می رسد فصل سوم قسمت 10",
+      "sender_name": "Kon`nichiwa, anime no sekai",
+      "category_id": 21,
+      "duration": 1420,
+      "visit_count": 48,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 48
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
+    },
+    "VoWiHsV": {
+      "video_code": "VoWiHsV",
+      "title": "انیمه به عنوان یک اشراف زاده تناسخ پیدا کردم از مهارت ارزیابیم استفاده کردم فصل 3 قسمت 10 زیرنویس",
+      "sender_name": "アリア_ animechi",
+      "category_id": 21,
+      "duration": 1420,
+      "visit_count": 62,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 62
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
+    },
+    "a3mWSd1": {
+      "video_code": "a3mWSd1",
+      "title": "●تارت توت فرنگی کوچک 😋🍓",
+      "sender_name": "کهکشان سرگرمی",
+      "category_id": 29,
+      "duration": 19,
+      "visit_count": 50,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 50
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
+    },
+    "cexmygb": {
+      "video_code": "cexmygb",
+      "title": "11 یازدهم آذر ماه سالروز شهادت میرزا یونس معروف به میرزا کوچک خان جنگلی گرامی باد",
+      "sender_name": "کلیپ عاشقانه و کلیپ تولد",
+      "category_id": 1,
+      "duration": 20,
+      "visit_count": 11,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "RLZjXoP": {
+      "video_code": "RLZjXoP",
+      "title": "کلیپ استوری شهادت میرزا کوچک خان ، 11 آذر سالروز شهادت سردار جنگل میرزا کوچک خان",
+      "sender_name": "DinarTavalod",
+      "category_id": 28,
+      "duration": 28,
+      "visit_count": 11,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "r8N4j4T": {
+      "video_code": "r8N4j4T",
+      "title": "مردی که میرزا کوچک خان جنگلی را کشت ، سر میرزا کوچک خان را من بریدم!",
+      "sender_name": "DinarTavalod",
+      "category_id": 1,
+      "duration": 25,
+      "visit_count": 7,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 7
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "Lzn5IUy": {
+      "video_code": "Lzn5IUy",
+      "title": "شهادت میرزا کوچک خان جنگلی تسلیت باد",
+      "sender_name": "DinarTavalod",
+      "category_id": 8,
+      "duration": 21,
+      "visit_count": 13,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 13
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "6wwgKHE": {
+      "video_code": "6wwgKHE",
+      "title": "پاندای قرمز یا پاندای کوچک",
+      "sender_name": "علی",
+      "category_id": 13,
+      "duration": 13,
+      "visit_count": 23,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 23
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "XG9Oxqn": {
+      "video_code": "XG9Oxqn",
+      "title": "کلیپ اهنگ یکی یدونه (محسن ابراهیم زاده )",
+      "sender_name": "arman abar ghahreman",
+      "category_id": 9,
+      "duration": 60,
+      "visit_count": 64,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 64
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "cY2QTAQ": {
+      "video_code": "cY2QTAQ",
+      "title": "مردی که میرزا کوچک خان جنگلی را کشت | سر میرزا کوچک خان را من بریدم!",
+      "sender_name": "کلیپ عاشقانه و کلیپ تولد",
+      "duration": 25,
+      "visit_count": 11,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "NPJfFlp": {
+      "video_code": "NPJfFlp",
+      "title": "کلیپ استوری سالروز شهادت میرزا کوچک خان 11 آذر",
+      "sender_name": "کلیپ عاشقانه و کلیپ تولد",
+      "category_id": 28,
+      "duration": 28,
+      "visit_count": 13,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 13
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "knBoCPj": {
+      "video_code": "knBoCPj",
+      "title": "11 آذر سالروز شهادت میرزا کوچک خان جنگلی گرامی باد",
+      "sender_name": "DinarTavalod",
+      "category_id": 28,
+      "duration": 20,
+      "visit_count": 4,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:36.798Z",
+          "value": 4
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "Ht5TMxi": {
+      "video_code": "Ht5TMxi",
+      "title": "11 آذر سالروز شهادت میرزا کوچک خان جنگلی گرامی باد",
+      "sender_name": "کلیپ عاشقانه و کلیپ تولد",
+      "category_id": 8,
+      "duration": 30,
+      "visit_count": 8,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.105Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.105Z",
+          "value": 8
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "ndVK1cA": {
+      "video_code": "ndVK1cA",
+      "title": "یاد و خاطره میرزا کوچک خان جنگلی سردار جنگل های گیلان گرامی باد",
+      "sender_name": "کلیپ عاشقانه و کلیپ تولد",
+      "category_id": 1,
+      "duration": 21,
+      "visit_count": 8,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.105Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.105Z",
+          "value": 8
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "VerTOqF": {
+      "video_code": "VerTOqF",
+      "title": "لب ساحل دریا کوچک چابهار",
+      "sender_name": "فیلم BLC",
+      "category_id": 22,
+      "duration": 45,
+      "visit_count": 20,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.105Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.105Z",
+          "value": 20
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "Ka9B48E": {
+      "video_code": "Ka9B48E",
+      "title": "عنوان: اگر ایمپلنت داری، واترجت رو بشناس! - دکتر احمدی زاده",
+      "sender_name": "دکتر احمدی زاده",
+      "category_id": 30,
+      "duration": 25,
+      "visit_count": 22,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.105Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.105Z",
+          "value": 22
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "SEamXlU": {
+      "video_code": "SEamXlU",
+      "title": "باد و خاطره سردار بزرگ جنگل، میرزا کوچک خان جنگلی، گرامی باد",
+      "sender_name": "کلیپ عاشقانه و کلیپ تولد",
+      "category_id": 8,
+      "duration": 32,
+      "visit_count": 9,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.105Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.105Z",
+          "value": 9
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "SACRQxN": {
+      "video_code": "SACRQxN",
+      "title": "انیمه با اینکه یه دختر اشراف زادهٔ خیلی خجالتی ام قسمت 9",
+      "sender_name": "Kon`nichiwa, anime no sekai",
+      "category_id": 21,
+      "duration": 1420,
+      "visit_count": 149,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.105Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.105Z",
+          "value": 149
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "Jqv2tFo": {
+      "video_code": "Jqv2tFo",
+      "title": "آموزش قلاب بافی آویز لباس دخترانه کوچک برای کریسمس",
+      "sender_name": "ساعت بافتنی",
+      "category_id": 7,
+      "duration": 503,
+      "visit_count": 30,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.105Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.105Z",
+          "value": 30
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "heQ1NCA": {
+      "video_code": "heQ1NCA",
+      "title": "سالروز شهادت مردی از جنس غیرت، آزادی و وطن دوستی میرزا کوچک خان جنگلی گرامی باد",
+      "sender_name": "کلیپ عاشقانه و کلیپ تولد",
+      "category_id": 1,
+      "duration": 42,
+      "visit_count": 11,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.105Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.105Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "GEGUb9r": {
+      "video_code": "GEGUb9r",
+      "title": "آهنگ دل تنگ توام با صدای حجت اشرف زاده",
+      "sender_name": "حمید فرید",
+      "category_id": 9,
+      "duration": 214,
+      "visit_count": 13,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:38.105Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:38.105Z",
+          "value": 13
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "aAsI1Qx": {
+      "video_code": "aAsI1Qx",
+      "title": "ساخت اسپیکر اقتصادی کوچک",
+      "sender_name": "کانال سازه های الکترونیکی",
+      "category_id": 7,
+      "duration": 709,
+      "visit_count": 26,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:39.514Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:39.514Z",
+          "value": 26
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "4LzFBAR": {
+      "video_code": "4LzFBAR",
+      "title": "راز اجداد یوسف زاده ها در رشت راز اجداد یوسف زاده ها در رشت",
+      "sender_name": "آریزیلا گیمز  🌍",
+      "duration": 11,
+      "visit_count": 11,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:42.148Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:42.148Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.811Z"
+    },
+    "Ph9533u": {
+      "video_code": "Ph9533u",
+      "title": "آموزش قلاب بافی آویز و جا کلیدی فرشته های کوچک",
+      "sender_name": "ساعت بافتنی",
+      "category_id": 7,
+      "duration": 1191,
+      "visit_count": 33,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:42.148Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:42.148Z",
+          "value": 33
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.812Z"
+    },
+    "qeXk6X3": {
+      "video_code": "qeXk6X3",
+      "title": "تمجید علامه حسن زاده از امام شهید",
+      "sender_name": "محمدرضا اسدی",
+      "category_id": 8,
+      "duration": 54,
+      "visit_count": 26,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:42.148Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:42.148Z",
+          "value": 26
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "کوچک زاده",
+          "trendTitle": "کوچک زاده",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "کوچک",
+            "زاده"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.812Z"
+    },
+    "Xg2WdBT": {
+      "video_code": "Xg2WdBT",
+      "title": "Hugo فیلم سینمایی خارجی هوگو دوبله»",
+      "sender_name": "هوش مصنوعی /فیلم و سریال",
+      "category_id": 3,
+      "duration": 7581,
+      "visit_count": 56,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:39.877Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:39.877Z",
+          "value": 56
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "هوگو لوریس",
+          "trendTitle": "هوگو لوریس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 11 Dec 2026 12:50:00 -0800",
+          "trendKeywords": [
+            "هوگو",
+            "لوریس"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.812Z"
+    },
+    "JzDU57G": {
+      "video_code": "JzDU57G",
+      "title": "تیزر سریال گنگستر از ۲۷ آذر در نماوا",
+      "sender_name": "فیلمباز",
+      "category_id": 3,
+      "duration": 86,
+      "visit_count": 17,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.030Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:41.030Z",
+          "value": 17
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "نماوا",
+          "trendTitle": "نماوا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 15:30:00 -0800",
+          "trendKeywords": [
+            "نماوا"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.813Z"
+    },
+    "7ta3c8K": {
+      "video_code": "7ta3c8K",
+      "title": "عزیزان من این ویدیو ها تو دو تا سایت میاد فیلو و نماشا آپلود میشه هردو دنبال داشت باشید",
+      "sender_name": "ارش",
+      "category_id": 21,
+      "duration": 16,
+      "visit_count": 10,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-12T00:05:41.030Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T00:05:41.030Z",
+          "value": 10
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "نماوا",
+          "trendTitle": "نماوا",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 11 Dec 2026 15:30:00 -0800",
+          "trendKeywords": [
+            "نماوا"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-12T00:05:49.813Z"
     }
   },
-  "totalPagesFetched": 44802,
-  "totalVideosSeen": 607762
+  "totalPagesFetched": 44832,
+  "totalVideosSeen": 608181
 }
