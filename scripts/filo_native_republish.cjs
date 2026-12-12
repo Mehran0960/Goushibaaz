@@ -3170,12 +3170,36 @@ function serializeFiloPublishRequestBody(parsed) {
 }
 
 async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
-  const checkbox = page.locator(selector).first();
-  await checkbox.waitFor({ state: 'attached', timeout: 12000 });
-  if (!(await checkbox.isVisible().catch(() => false))) {
-    const advancedTab = page.getByText('اطلاعات تکمیلی', { exact: true }).first();
-    if (await advancedTab.isVisible().catch(() => false)) await advancedTab.click();
+  const semanticTarget = selector === '#madeForKids'
+    ? /(?:مخصوص|مناسب|ویژه)?\\s*(?:کودک|کودکان)|ساخته\\s*شده\\s*برای\\s*کودکان/iu
+    : selector === '#over18'
+      ? /(?:زیر|بالای|محدودیت|رده.?سنی).{0,18}(?:۱۸|18)|(?:۱۸|18).{0,18}(?:سال|سن|بزرگسال)/iu
+      : null;
+  const advancedTab = page.getByText('اطلاعات تکمیلی', { exact: true }).first();
+  let checkbox = page.locator(selector).first();
+  let count = await checkbox.count().catch(() => 0);
+  let visible = count > 0 && await checkbox.isVisible().catch(() => false);
+
+  // The upload form has changed markup over time. Prefer the stable id, but
+  // fall back to the accessible label rather than waiting on a stale selector.
+  if (!visible && await advancedTab.isVisible().catch(() => false)) {
+    await advancedTab.click().catch(() => {});
+    await page.waitForTimeout(250);
+    count = await checkbox.count().catch(() => 0);
+    visible = count > 0 && await checkbox.isVisible().catch(() => false);
   }
+  if (!visible && semanticTarget) {
+    checkbox = page.getByLabel(semanticTarget).first();
+    count = await checkbox.count().catch(() => 0);
+    visible = count > 0 && await checkbox.isVisible().catch(() => false);
+  }
+  if (!visible && semanticTarget) {
+    checkbox = page.locator('label').filter({ hasText: semanticTarget })
+      .locator('input[type="checkbox"]').first();
+    count = await checkbox.count().catch(() => 0);
+    visible = count > 0 && await checkbox.isVisible().catch(() => false);
+  }
+  if (!visible) throw new Error('filo_publish_checkbox_not_found:' + selector);
   await checkbox.waitFor({ state: 'visible', timeout: 8000 });
   if ((await checkbox.isChecked()) !== expectedChecked) {
     if (expectedChecked) await checkbox.check({ timeout: 7000 });
