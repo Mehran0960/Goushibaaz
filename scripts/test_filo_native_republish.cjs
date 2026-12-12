@@ -3051,6 +3051,29 @@ async function testNativeAudienceCheckboxes() {
     assert.equal(await page.locator('#over18').isChecked(), false);
     assert.equal(await page.locator('#allowComments').isChecked(), true,
       'the comments permission must remain unchanged');
+
+    // Regression: Filo may rename/remove the old ids while retaining accessible labels.
+    const renamedPage = await browser.newPage();
+    await renamedPage.setContent(`
+      <button type="button" id="more">اطلاعات تکمیلی</button>
+      <section hidden id="extra">
+        <label for="audience-kids">محتوای مناسب برای کودکان</label>
+        <input id="audience-kids" type="checkbox" checked>
+        <label><input id="audience-age" type="checkbox" checked> مناسب افراد زیر ۱۸ سال</label>
+      </section>
+      <script>
+        document.getElementById('more').addEventListener('click', () => {
+          document.getElementById('extra').hidden = false;
+        });
+      </script>
+    `);
+    assert.equal(await setAndVerifyFiloCheckbox(renamedPage, '#madeForKids', false), false,
+      'the kids flag must be found by its accessible label when its id changes');
+    assert.equal(await setAndVerifyFiloCheckbox(renamedPage, '#over18', false), false,
+      'the age flag must be found by its accessible label when its id changes');
+    assert.equal(await renamedPage.locator('#audience-kids').isChecked(), false);
+    assert.equal(await renamedPage.locator('#audience-age').isChecked(), false);
+    await renamedPage.close();
   } finally {
     await browser.close();
   }
