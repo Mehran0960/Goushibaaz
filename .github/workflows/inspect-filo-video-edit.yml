@@ -33,113 +33,85 @@ jobs:
           npx playwright install --with-deps chromium >/dev/null
           node <<'NODE'
           const { chromium } = require('playwright');
+          const fs = require('fs');
           const sleep = ms => new Promise(r => setTimeout(r, ms));
-          const report = {
-            credentialsPresent: Boolean(process.env.FILO_USER && process.env.FILO_PASS),
-            login: 'not_attempted',
-            currentPath: '',
-            candidatePages: [],
-            inspectedPages: [],
-            apiPaths: [],
-            note: 'Read-only inspection only. No video metadata was changed and no publication was submitted.'
-          };
-          const safePath = raw => {
-            try { const u = new URL(raw, 'https://ifilo.net'); return u.origin === 'https://ifilo.net' ? u.pathname : null; }
-            catch { return null; }
-          };
+          const report = { credentialsPresent: Boolean(process.env.FILO_USER && process.env.FILO_PASS), login: 'not_attempted', inspectedPages: [], api: [], note: 'Read-only. No video metadata changed and no publication submitted.' };
           (async () => {
             if (!report.credentialsPresent) throw new Error('Required GitHub Actions secrets are missing.');
             const browser = await chromium.launch({ headless: true });
             const context = await browser.newContext({ locale: 'fa-IR' });
             const page = await context.newPage();
-            page.setDefaultTimeout(10000);
+            page.setDefaultTimeout(15000);
             page.on('request', req => {
-              const p = safePath(req.url());
-              if (p && p.startsWith('/api/')) report.apiPaths.push({ method: req.method(), path: p });
+              try { const u = new URL(req.url()); if (u.hostname === 'ifilo.net' && u.pathname.startsWith('/api/')) report.api.push({method:req.method(),path:u.pathname}); } catch {}
+            });
+            page.on('response', async res => {
+              try {
+                const u = new URL(res.url());
+                if (u.hostname === 'ifilo.net' && u.pathname.startsWith('/api/') && /json/i.test(res.headers()['content-type'] || '')) {
+                  const body = await res.text();
+                  report.api.push({method:res.request().method(),path:u.pathname,status:res.status(),bodyPreview:body.slice(0,1200)});
+                }
+              } catch {}
             });
             try {
-              await page.goto('https://ifilo.net/', { waitUntil: 'domcontentloaded', timeout: 30000 });
-              let user = page.locator('input[autocomplete="username"],input[type="email"],input[name*="user"],input[name*="phone"],input[type="text"]').first();
-              let pass = page.locator('input[type="password"]').first();
-              if (!(await user.count()) || !(await pass.count())) {
-                for (const route of ['/login','/account/login','/user/login']) {
-                  await page.goto('https://ifilo.net' + route, { waitUntil: 'domcontentloaded', timeout: 15000 }).catch(() => {});
-                  user = page.locator('input[autocomplete="username"],input[type="email"],input[name*="user"],input[name*="phone"],input[type="text"]').first();
-                  pass = page.locator('input[type="password"]').first();
-                  if (await user.count() && await pass.count()) break;
-                }
-              }
-              if (!(await user.count()) || !(await pass.count())) {
-                report.login = 'login_form_not_found';
-                throw new Error('Login form could not be located.');
-              }
+              await page.goto('https://ifilo.net/login?m=3&r=%2Fupload', {waitUntil:'domcontentloaded',timeout:30000});
+              await page.locator('input[type="password"]').first().waitFor({state:'visible',timeout:20000});
+              const pick = async selectors => {
+                for (const s of selectors) { const l=page.locator(s).first(); if(await l.isVisible().catch(()=>false)) return l; }
+                return null;
+              };
+              const user = await pick(['input[autocomplete="username"]','input[type="tel"]','input[name*="phone" i]','input[name*="mobile" i]','input[placeholder*="شماره"]','input[placeholder*="موبایل"]','input[placeholder*="ایمیل"]','input[type="email"]','input[name*="user" i]','input[name*="email" i]','input[type="text"]']);
+              const pass = page.locator('input[type="password"]').first();
+              if(!user) throw new Error('Username field not found.');
               await user.fill(process.env.FILO_USER);
               await pass.fill(process.env.FILO_PASS);
-              const submit = page.locator('button[type="submit"],input[type="submit"],button').filter({ hasText: /ورود|login|sign in/i }).first();
-              // Some Filo login forms validate asynchronously after input; wait for the real enabled state.
-              await page.waitForFunction(() => {
-                const b = [...document.querySelectorAll('button[type="submit"],input[type="submit"],button')]
-                  .find(x => /ورود|login|sign in/i.test(x.innerText || x.value || ''));
-                return Boolean(b && !b.disabled);
-              }, { timeout: 20000 }).catch(() => {});
-              if (await submit.count() && await submit.isEnabled().catch(() => false)) await submit.click();
-              else await pass.press('Enter');
-              await sleep(5000);
-              const body = await page.locator('body').innerText().catch(() => '');
-              if (/رمز عبور.*(?:اشتباه|نادرست)|ورود ناموفق/i.test(body)) report.login = 'credentials_rejected';
-              else if (await page.locator('input[type="password"]').count()) report.login = 'not_authenticated_or_challenge';
-              else report.login = 'possibly_authenticated';
-              if (report.login !== 'possibly_authenticated') throw new Error('Authentication was not confirmed; stopping safely.');
-              const links = await page.locator('a[href]').evaluateAll(as => as.map(a => ({
-                text: (a.innerText || a.getAttribute('aria-label') || '').trim().replace(/\\s+/g,' ').slice(0,100),
-                path: (() => { try { const u = new URL(a.href); return u.origin === location.origin ? u.pathname : null; } catch { return null; } })()
-              })));
-              const likely = links.filter(x => x.path && /video|my|profile|channel|dashboard|manage|publish|account|user|ویدئو|ویدیو|انتشار|مدیریت|پروفایل/i.test(x.text + ' ' + x.path));
-              report.candidatePages = [...new Map(likely.map(x => [x.path, x])).values()].slice(0,40);
-              const paths = [...new Set(['/','/profile','/my/videos','/user/videos','/videos/my', ...report.candidatePages.map(x => x.path)])].slice(0,35);
-              for (const path of paths) {
-                try {
-                  await page.goto('https://ifilo.net' + path, { waitUntil: 'domcontentloaded', timeout: 15000 });
-                  await sleep(700);
-                  const snapshot = await page.evaluate(() => ({
-                    path: location.pathname,
-                    title: document.title,
-                    text: (document.body?.innerText || '').slice(0,5000),
-                    links: [...document.querySelectorAll('a[href]')].map(a => ({
-                      text: (a.innerText || a.getAttribute('aria-label') || '').trim().replace(/\\s+/g,' ').slice(0,100),
-                      path: (() => { try { const u=new URL(a.href); return u.origin===location.origin ? u.pathname : null; } catch { return null; } })()
-                    })).filter(a => a.path).slice(0,100),
-                    controls: [...document.querySelectorAll('button,[role="button"],input,select,textarea')].filter(e => {
-                      const r=e.getBoundingClientRect(); return r.width>0 && r.height>0;
-                    }).map(e => ({
-                      tag:e.tagName.toLowerCase(), type:e.type||'', text:(e.innerText||e.getAttribute('aria-label')||e.getAttribute('placeholder')||'').trim().slice(0,100),
-                      name:e.name||'', checked:typeof e.checked==='boolean'?e.checked:null, value:e.type==='password'?'[redacted]':String(e.value||'').slice(0,80)
-                    })).slice(0,100)
-                  }));
-                  report.inspectedPages.push(snapshot);
-                } catch (e) {
-                  report.inspectedPages.push({ path, error: String(e.message||e).slice(0,180) });
-                }
-              }
-              report.apiPaths = [...new Map(report.apiPaths.map(x => [x.method+' '+x.path,x])).values()].slice(0,200);
-              report.currentPath = new URL(page.url()).pathname;
-              require('fs').mkdirSync('out', { recursive: true });
-              require('fs').writeFileSync('out/filo-video-edit-inspection.json', JSON.stringify(report,null,2));
-              console.log('FILO_VIDEO_EDIT_INSPECTION ' + JSON.stringify({
-                login: report.login, candidatePageCount: report.candidatePages.length,
-                inspectedPageCount: report.inspectedPages.length, apiPathCount: report.apiPaths.length,
-                note: report.note
+              await pass.press('Tab').catch(()=>{});
+              const submit = await pick(['button[type="submit"]','input[type="submit"]']);
+              if(!submit || !(await submit.isEnabled().catch(()=>false))) throw new Error('Login submit not enabled.');
+              const responsePromise = page.waitForResponse(r => {
+                try { const u=new URL(r.url()); return u.hostname==='ifilo.net' && u.pathname==='/api/v1/users/login' && r.request().method()==='POST'; } catch { return false; }
+              },{timeout:20000}).catch(()=>null);
+              await submit.click();
+              const loginResponse = await responsePromise;
+              report.loginResponseStatus = loginResponse ? loginResponse.status() : null;
+              if(loginResponse) report.loginResponsePreview = (await loginResponse.text().catch(()=>'')).slice(0,1200);
+              await sleep(1800);
+              const upload = await page.goto('https://ifilo.net/upload',{waitUntil:'domcontentloaded',timeout:30000});
+              await sleep(1000);
+              const evidence = await page.evaluate(() => ({
+                path:location.pathname,title:document.title,
+                body:(document.body?.innerText||'').slice(0,2500),
+                links:[...document.querySelectorAll('a[href]')].map(a=>({text:(a.innerText||a.getAttribute('aria-label')||'').trim().slice(0,100),path:(()=>{try{const u=new URL(a.href);return u.origin===location.origin?u.pathname:null}catch{return null}})()})).filter(x=>x.path).slice(0,120),
+                controls:[...document.querySelectorAll('button,[role="button"],input,select,textarea')].map(e=>({tag:e.tagName.toLowerCase(),type:e.type||'',text:(e.innerText||e.getAttribute('aria-label')||e.placeholder||'').trim().slice(0,80),name:e.name||'',checked:typeof e.checked==='boolean'?e.checked:null})).slice(0,100)
               }));
-            } catch (e) {
-              require('fs').mkdirSync('out', { recursive: true });
-              report.failure = String(e.message||e).slice(0,300);
-              require('fs').writeFileSync('out/filo-video-edit-inspection.json', JSON.stringify(report,null,2));
+              report.uploadStatus = upload ? upload.status() : null;
+              report.authEvidence = evidence;
+              report.cookieNames = (await context.cookies('https://ifilo.net')).map(c=>c.name).filter(n=>!/(csrf|xsrf)/i.test(n));
+              report.login = /\/upload/.test(evidence.path) && !/ورود به حساب|وارد حساب شوید|لطفا وارد شوید|رمز عبور|login required/i.test(evidence.body) ? 'authenticated_route_reached' : 'not_confirmed';
+              if(report.login !== 'authenticated_route_reached') throw new Error('Login could not be verified; stopped without editing.');
+              const paths = [...new Set(['/', '/profile', '/my/videos', '/user/videos', '/videos/my', ...evidence.links.map(x=>x.path)])].slice(0,45);
+              for(const p of paths) {
+                try {
+                  const resp=await page.goto('https://ifilo.net'+p,{waitUntil:'domcontentloaded',timeout:15000});
+                  await sleep(500);
+                  const snap=await page.evaluate(()=>({
+                    path:location.pathname,title:document.title,statusText:(document.body?.innerText||'').slice(0,3500),
+                    links:[...document.querySelectorAll('a[href]')].map(a=>({text:(a.innerText||a.getAttribute('aria-label')||'').trim().slice(0,80),path:(()=>{try{const u=new URL(a.href);return u.origin===location.origin?u.pathname:null}catch{return null}})()})).filter(x=>x.path).slice(0,80),
+                    controls:[...document.querySelectorAll('button,[role="button"],input,select,textarea')].map(e=>({tag:e.tagName.toLowerCase(),type:e.type||'',text:(e.innerText||e.getAttribute('aria-label')||e.placeholder||'').trim().slice(0,80),name:e.name||'',checked:typeof e.checked==='boolean'?e.checked:null})).slice(0,80)
+                  }));
+                  report.inspectedPages.push({httpStatus:resp?.status()||null,...snap});
+                } catch(e) { report.inspectedPages.push({path:p,error:String(e.message||e).slice(0,180)}); }
+              }
+              report.api=[...new Map(report.api.map(x=>[JSON.stringify(x),x])).values()].slice(0,250);
+              fs.mkdirSync('out',{recursive:true}); fs.writeFileSync('out/filo-video-edit-inspection.json',JSON.stringify(report,null,2));
+              console.log('FILO_INSPECTION '+JSON.stringify({login:report.login,pages:report.inspectedPages.length,apiCalls:report.api.length,note:report.note}));
+            } catch(e) {
+              report.failure=String(e.message||e).slice(0,300);
+              fs.mkdirSync('out',{recursive:true}); fs.writeFileSync('out/filo-video-edit-inspection.json',JSON.stringify(report,null,2));
               throw e;
-            } finally {
-              await context.clearCookies();
-              await browser.close();
-            }
-          })().catch(e => { console.error('FILO_VIDEO_EDIT_INSPECTION_FAILED ' + String(e.message||e)); process.exit(1); });
+            } finally { await context.clearCookies(); await browser.close(); }
+          })().catch(e=>{console.error('FILO_INSPECTION_FAILED '+String(e.message||e));process.exit(1)});
           NODE
       - name: Upload read-only inspection report
         if: always()
