@@ -1,4 +1,4 @@
-name: Scan Filo own-video list (read-only)
+name: Scan all Filo own videos (read-only)
 
 on:
   workflow_dispatch:
@@ -16,14 +16,14 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: 22
           package-manager-cache: false
-      - name: Read own-video list API shape only
+      - name: Read all own-video codes and titles (read-only)
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
@@ -42,28 +42,32 @@ jobs:
             try{
               const auth=await login(page);
               await page.goto('https://ifilo.net/my/videos',{waitUntil:'domcontentloaded',timeout:20000});
-              await page.waitForTimeout(5000);
+              await page.waitForTimeout(3000);
               const result=await page.evaluate(async()=>{
-                const r=await fetch('/api/v1/my/videos',{method:'POST',credentials:'include',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({page:1,rowCount:24,filter:'new',videoType:'all'})});
-                const j=await r.json();
-                const d=j?.data??j;
-                const keys=o=>o&&typeof o==='object'?Object.keys(o):[];
-                let list=[];
-                for(const k of ['items','list','videos','videoList','data']) if(Array.isArray(d?.[k])){list=d[k];break;}
-                if(!list.length&&Array.isArray(d))list=d;
-                return {httpStatus:r.status,rootKeys:keys(j),dataKeys:keys(d),itemCount:list.length,firstItemKeys:keys(list[0]),firstItems:list.slice(0,3).map(v=>({id:v.id??v.i??null,video_code:v.video_code??v.videoCode??v.c??null,title:v.title??v.t??null,status_id:v.status_id??null,keys:keys(v)})),pagination:Object.fromEntries(Object.entries(d||{}).filter(([k,v])=>/page|more|total|count|row/i.test(k)).map(([k,v])=>[k,v]).slice(0,20))};
+                const items=[];
+                let pageNo=1,hasMore=1;
+                for(;pageNo<=100&&hasMore;pageNo++){
+                  const r=await fetch('/api/v1/my/videos',{method:'POST',credentials:'include',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({page:pageNo,rowCount:24,filter:'new',videoType:'all'})});
+                  if(!r.ok) throw new Error('own_videos_http_'+r.status+'_page_'+pageNo);
+                  const j=await r.json();
+                  const batch=Array.isArray(j.items)?j.items:[];
+                  for(const v of batch) items.push({id:v.id??null,video_code:v.video_code??null,title:v.title??'',status_id:v.status_id??null,can_edit:v.can_edit??null,create_date:v.create_date??'',create_time:v.create_time??''});
+                  hasMore=Number(j.has_more_load||0);
+                  if(!batch.length) break;
+                }
+                return {pagesFetched:pageNo-1,videoCount:items.length,hasMoreRemaining:hasMore,items};
               });
-              const report={auth:{authenticated:!!auth.authenticated},result,note:'Read-only. No edit or publication requests.'};
-              fs.mkdirSync('out',{recursive:true});fs.writeFileSync('out/filo-video-list-scan.json',JSON.stringify(report,null,2));
-              console.log('FILO_LIST_SCAN '+JSON.stringify(result));
+              const report={authenticated:!!auth.authenticated,result,note:'Read-only catalog scan. No video metadata changed.'};
+              fs.mkdirSync('out',{recursive:true});fs.writeFileSync('out/filo-all-videos.json',JSON.stringify(report,null,2));
+              console.log('FILO_ALL_VIDEOS '+JSON.stringify({pagesFetched:result.pagesFetched,videoCount:result.videoCount,hasMoreRemaining:result.hasMoreRemaining}));
             }finally{await context.clearCookies();await browser.close();}
-          })().catch(e=>{console.error('FILO_LIST_SCAN_FAILED '+String(e.message||e));process.exit(1)});
+          })().catch(e=>{console.error('FILO_ALL_VIDEOS_FAILED '+String(e.message||e));process.exit(1)});
           NODE
-      - name: Upload read-only list scan
+      - name: Upload read-only catalog
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: filo-video-list-scan-${{ github.run_id }}
-          path: out/filo-video-list-scan.json
+          name: filo-all-videos-${{ github.run_id }}
+          path: out/filo-all-videos.json
           if-no-files-found: warn
           retention-days: 7
