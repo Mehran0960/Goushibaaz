@@ -2149,7 +2149,8 @@ const multipartKidsChecked = parseFiloPublishRequestBody([
   'true',
   '--' + multipartBoundary + '--',
   ''
-].join('\\r\\n'), 'multipart/form-data; boundary=' + multipartBoundary);
+].join('\r\n'), 'multipart/form-data; boundary=' + multipartBoundary);
+assert.equal(getPublishBodyParam(multipartKidsChecked.params, 'madeForKids'), 'true');
 assert.equal(setPublishBodyParam(multipartKidsChecked, 'madeForKids', 'false'), false,
   'a checked children-only flag in a multipart request must fail closed');
 
