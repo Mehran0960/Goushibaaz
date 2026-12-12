@@ -1,0 +1,115 @@
+name: Audit and repair latest Filo video flags
+
+on:
+  push:
+    paths:
+      - ".github/workflows/audit-and-repair-latest-filo-video.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: filo-targeted-video-flags-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Inspect and repair only the Santur video
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          TARGET_VIDEO_CODE: "mVXqnNe"
+          TARGET_TITLE_FRAGMENT: "سنتور"
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright >/dev/null
+          npx playwright install chromium >/dev/null
+          node <<'NODE'
+          const {chromium}=require('playwright');
+          const {login}=require('./scripts/filo_native_republish.cjs');
+          const fs=require('fs');
+          const code=process.env.TARGET_VIDEO_CODE;
+          const titleFragment=process.env.TARGET_TITLE_FRAGMENT;
+          const report={targetVideoCode:code,authenticated:false,before:null,after:null,changed:false,verified:false,error:null};
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            const context=await browser.newContext({locale:'fa-IR'});
+            const page=await context.newPage();
+            page.setDefaultTimeout(15000);
+            try{
+              const auth=await login(page);
+              report.authenticated=!!auth.authenticated;
+              if(!report.authenticated)throw new Error('filo_authentication_not_confirmed');
+              const editUrl='https://ifilo.net/video/edit?c='+encodeURIComponent(code);
+              await page.goto(editUrl,{waitUntil:'domcontentloaded',timeout:20000});
+              await page.waitForFunction(()=>!!document.querySelector('input[name="title"]')&&!!document.querySelector('#hasComment')&&!!document.querySelector('#madeForKids')&&!!document.querySelector('#over18'),null,{timeout:20000});
+              const read=()=>page.evaluate(()=>({
+                title:document.querySelector('input[name="title"]')?.value||'',
+                videoCode:document.querySelector('input[name="videoCode"]')?.value||'',
+                hasComment:!!document.querySelector('#hasComment')?.checked,
+                madeForKids:!!document.querySelector('#madeForKids')?.checked,
+                over18:!!document.querySelector('#over18')?.checked
+              }));
+              report.before=await read();
+              if(report.before.videoCode!==code)throw new Error('target_video_code_mismatch');
+              if(!report.before.title.includes(titleFragment))throw new Error('target_title_mismatch:'+report.before.title.slice(0,100));
+              const correct=report.before.hasComment===true&&report.before.madeForKids===false&&report.before.over18===false;
+              if(!correct){
+                await page.evaluate(()=>{
+                  const targets={hasComment:true,madeForKids:false,over18:false};
+                  for(const [id,target] of Object.entries(targets)){
+                    const el=document.getElementById(id);
+                    if(!el)throw new Error('missing_checkbox_'+id);
+                    if(Boolean(el.checked)!==target)el.click();
+                  }
+                });
+                await page.waitForTimeout(250);
+                const toggled=await read();
+                if(toggled.hasComment!==true||toggled.madeForKids!==false||toggled.over18!==false)throw new Error('checkbox_state_mismatch_before_save');
+                const responsePromise=page.waitForResponse(res=>{
+                  try{const u=new URL(res.url());return u.hostname==='ifilo.net'&&u.pathname==='/api/v1/video/edit'&&res.request().method()==='PUT';}
+                  catch{return false;}
+                },{timeout:15000}).catch(()=>null);
+                await page.locator('button.saveEditVideo:visible').first().click();
+                const response=await responsePromise;
+                report.saveHttpStatus=response?response.status():null;
+                await page.waitForTimeout(600);
+                report.changed=true;
+                await page.goto(editUrl,{waitUntil:'domcontentloaded',timeout:20000});
+                await page.waitForFunction(()=>!!document.querySelector('input[name="title"]')&&!!document.querySelector('#hasComment')&&!!document.querySelector('#madeForKids')&&!!document.querySelector('#over18'),null,{timeout:20000});
+              }
+              report.after=await read();
+              report.verified=report.after.videoCode===code&&report.after.title.includes(titleFragment)&&report.after.hasComment===true&&report.after.madeForKids===false&&report.after.over18===false;
+              report.status=report.verified?(report.changed?'corrected_and_verified':'already_correct'):'verification_failed';
+              fs.mkdirSync('out',{recursive:true});
+              fs.writeFileSync('out/filo-targeted-flags-audit.json',JSON.stringify(report,null,2));
+              console.log('FILO_TARGETED_FLAGS '+JSON.stringify({status:report.status,changed:report.changed,before:report.before,after:report.after,saveHttpStatus:report.saveHttpStatus??null}));
+              if(!report.verified)process.exitCode=1;
+            }catch(e){
+              report.error=String(e&&e.message||e).slice(0,400);
+              fs.mkdirSync('out',{recursive:true});
+              fs.writeFileSync('out/filo-targeted-flags-audit.json',JSON.stringify(report,null,2));
+              console.error('FILO_TARGETED_FLAGS_FAILED '+report.error);
+              process.exitCode=1;
+            }finally{
+              await context.clearCookies();
+              await browser.close();
+            }
+          })().catch(e=>{console.error('FILO_TARGETED_FATAL '+String(e&&e.message||e).slice(0,300));process.exitCode=1;});
+          NODE
+      - name: Upload targeted audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: filo-targeted-flags-${{ github.run_id }}
+          path: out/filo-targeted-flags-audit.json
+          if-no-files-found: warn
+          retention-days: 7
