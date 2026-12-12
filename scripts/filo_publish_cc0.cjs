@@ -16,6 +16,7 @@ const {
   evaluatePublicationCadence
 } = require('./filo_publication_cadence.cjs');
 const { inspectFiloUrlImportCandidate, isVerticalMediaForUrlImport } = require('./filo_url_import.cjs');
+const { validateFiloPublishFlags } = require('./filo_publish_flags.cjs');
 const { DEFAULT_LOOKBACK_HOURS, isPublishedWithinLookback, parsePublicationTimestamp } = require('./recent_publication.cjs');
 const {
   selectNextOriginalPuzzleCandidate,
@@ -1123,6 +1124,23 @@ async function login(page) {
       ':http_' + String(loginHttpStatus || 'none') + ':' + pageSignal);
   }
 }
+async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
+  const checkbox = page.locator(selector).first();
+  await checkbox.waitFor({ state: 'attached', timeout: 12000 });
+  if (!(await checkbox.isVisible().catch(() => false))) {
+    const advancedTab = page.getByText('اطلاعات تکمیلی', { exact: true }).first();
+    if (await advancedTab.isVisible().catch(() => false)) await advancedTab.click();
+  }
+  await checkbox.waitFor({ state: 'visible', timeout: 8000 });
+  if ((await checkbox.isChecked()) !== expectedChecked) {
+    if (expectedChecked) await checkbox.check({ timeout: 7000 });
+    else await checkbox.uncheck({ timeout: 7000 });
+  }
+  const verified = await checkbox.isChecked();
+  if (verified !== expectedChecked) throw new Error('filo_publish_checkbox_state_mismatch:' + selector);
+  return verified;
+}
+
 async function visibleFieldReport(page) {
   return page.locator('input, textarea, select, [contenteditable="true"], button, [role="button"], label').evaluateAll(nodes =>
     nodes.slice(0, 150).map(el => {
@@ -1903,6 +1921,15 @@ async function main() {
       return;
     }
 
+    // This workflow republishes licensed third-party media, not self-produced videos.
+    // It only selects general-audience content, so enforce and verify these states explicitly.
+    const publicationCheckboxes = {
+      isMadeByMe: await setAndVerifyFiloCheckbox(page, '#isMadeByMe', false),
+      madeForKids: await setAndVerifyFiloCheckbox(page, '#madeForKids', false),
+      over18: await setAndVerifyFiloCheckbox(page, '#over18', false),
+      canRepublish: await setAndVerifyFiloCheckbox(page, '#canRepublish', true)
+    };
+
     const preSubmitEntry = {
       sourcePage: COMMONS_PAGE,
       author: rights.author,
@@ -1914,10 +1941,39 @@ async function main() {
       contentOrigin: candidate.contentOrigin || 'licensed_external',
       puzzleId: candidate.puzzleId || undefined,
       topic: candidate.topic || undefined,
+      publicationCheckboxes,
       attemptedAt: new Date().toISOString()
     };
     state.posts = [...(state.posts || []), preSubmitEntry].slice(-500);
     fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2), 'utf8');
+
+    const publishFlagsGate = { status: 'not_observed' };
+    let resolvePublishFlagsGate;
+    const publishFlagsGatePromise = new Promise(resolve => { resolvePublishFlagsGate = resolve; });
+    await page.route('**/api/v1/video/publish', async route => {
+      const request = route.request();
+      if (request.method() !== 'POST') {
+        await route.continue();
+        return;
+      }
+      let validation;
+      try {
+        validation = validateFiloPublishFlags(JSON.parse(request.postData() || 'null'));
+      } catch {
+        validation = { ok: false, failures: ['publish_payload_not_valid_json'], flags: null };
+      }
+      Object.assign(publishFlagsGate, {
+        status: validation.ok ? 'verified' : 'blocked',
+        flags: validation.flags || null,
+        failures: validation.failures || []
+      });
+      resolvePublishFlagsGate(validation);
+      if (!validation.ok) {
+        await route.abort('blockedbyclient').catch(() => {});
+        return;
+      }
+      await route.continue();
+    });
 
     const publishResponsePromise = page.waitForResponse(response => {
       try {
@@ -1927,6 +1983,31 @@ async function main() {
       } catch { return false; }
     }, { timeout: 30000 }).catch(() => null);
     await publishButton.click();
+    const publishFlagsValidation = await Promise.race([
+      publishFlagsGatePromise,
+      sleep(7000).then(() => null)
+    ]);
+    if (!publishFlagsValidation || !publishFlagsValidation.ok) {
+      state.posts = (state.posts || []).filter(entry => entry !== preSubmitEntry);
+      state.lastOutcome = {
+        status: 'not_published_publish_flags_validation_failed',
+        checkedAt: new Date().toISOString(),
+        sourcePage: COMMONS_PAGE,
+        failures: publishFlagsGate.failures || ['publish_request_not_observed'],
+        flags: publishFlagsGate.flags || null
+      };
+      fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2), 'utf8');
+      result = {
+        status: 'not_published_publish_flags_validation_failed',
+        title: PERSIAN_TITLE,
+        publicationCheckboxes,
+        flags: publishFlagsGate.flags || null,
+        failures: publishFlagsGate.failures || ['publish_request_not_observed'],
+        note: 'Filo publish request withheld because audience/repost flags could not be verified.'
+      };
+      console.log('FILO_PUBLISH_RESULT', JSON.stringify(result));
+      return;
+    }
     const publishResponse = await publishResponsePromise;
     const publishHttpStatus = publishResponse ? publishResponse.status() : null;
     let publishApiAccepted = false;
