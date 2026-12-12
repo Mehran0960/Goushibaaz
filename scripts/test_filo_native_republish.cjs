@@ -1665,6 +1665,11 @@ assert.equal(fitFiloTitleLength('یک عنوان خبری بلند که بدون
 assert.equal(createDistinctRepostTitle('روز دختر مبارک عضویت تو باعث انگیزه منه'),
   '',
   'a call-to-action source title must fail closed instead of becoming a publishable title');
+assert.equal(
+  createDistinctRepostTitle('کلیپ هوش مصنوعی / موسیقی/ آهنگ / آرامشبخش/موزیک ویدیو / ریمیکس / نوحه 101'),
+  '',
+  'slash-separated keyword lists must not be published as a stitched headline without a factual description'
+);
 assert.equal(editorialTitleQualityReason('خنده دار پارت ۳۲ طنز کمدی'), 'title_generic_episode_label',
   'a generic comedy episode label without a video subject must fail closed');
 assert.equal(editorialTitleQualityReason('یک فیلم بسیار زیبا و رمانتیک که کار رو تموم میکنه'),
