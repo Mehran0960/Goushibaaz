@@ -1,0 +1,74 @@
+name: Inspect Filo edit API safely
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/inspect-filo-video-edit-api.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: filo-video-edit-api-inspection
+  cancel-in-progress: false
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Inspect edit and save API routes without exposing credentials
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright >/dev/null
+          npx playwright install chromium >/dev/null
+          node <<'NODE'
+          const {chromium}=require('playwright');
+          const {login}=require('./scripts/filo_native_republish.cjs');
+          const fs=require('fs');
+          const code='tcGtPGL';
+          const report={code,login:null,requests:[],responses:[],before:null,after:null,note:'Only endpoint paths/status and selected checkbox state are recorded; no credentials or request bodies.'};
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            const context=await browser.newContext({locale:'fa-IR'});
+            const page=await context.newPage();
+            page.setDefaultTimeout(15000);
+            page.on('request',req=>{try{const u=new URL(req.url());if(u.hostname==='ifilo.net'&&u.pathname.startsWith('/api/'))report.requests.push({method:req.method(),path:u.pathname});}catch{}});
+            page.on('response',res=>{try{const u=new URL(res.url());if(u.hostname==='ifilo.net'&&u.pathname.startsWith('/api/'))report.responses.push({method:res.request().method(),path:u.pathname,status:res.status()});}catch{}});
+            try{
+              report.login=await login(page);
+              const url='https://ifilo.net/video/edit?c='+encodeURIComponent(code);
+              await page.goto(url,{waitUntil:'domcontentloaded',timeout:20000});
+              await page.waitForFunction(()=>{const t=document.querySelector('input[name="title"]');return !!t&&t.value.trim().length>0&&!!document.querySelector('#hasComment');},null,{timeout:20000});
+              report.before=await page.evaluate(()=>({title:document.querySelector('input[name="title"]')?.value||'',hasComment:!!document.querySelector('#hasComment')?.checked,madeForKids:!!document.querySelector('#madeForKids')?.checked,over18:!!document.querySelector('#over18')?.checked}));
+              const start=report.requests.length;
+              await page.locator('button.saveEditVideo:visible').first().click();
+              await page.waitForTimeout(2500);
+              report.saveRequests=report.requests.slice(start);
+              report.saveResponses=report.responses.slice(start);
+              await page.goto(url,{waitUntil:'domcontentloaded',timeout:20000});
+              await page.waitForFunction(()=>{const t=document.querySelector('input[name="title"]');return !!t&&t.value.trim().length>0&&!!document.querySelector('#hasComment');},null,{timeout:20000});
+              report.after=await page.evaluate(()=>({title:document.querySelector('input[name="title"]')?.value||'',hasComment:!!document.querySelector('#hasComment')?.checked,madeForKids:!!document.querySelector('#madeForKids')?.checked,over18:!!document.querySelector('#over18')?.checked}));
+              fs.mkdirSync('out',{recursive:true});fs.writeFileSync('out/filo-edit-api.json',JSON.stringify(report,null,2));
+              console.log('FILO_EDIT_API '+JSON.stringify({before:report.before,after:report.after,saveRequests:report.saveRequests,saveResponses:report.saveResponses}));
+            }catch(e){report.failure=String(e.message||e).slice(0,400);fs.mkdirSync('out',{recursive:true});fs.writeFileSync('out/filo-edit-api.json',JSON.stringify(report,null,2));throw e;}
+            finally{await context.clearCookies();await browser.close();}
+          })().catch(e=>{console.error('FILO_EDIT_API_FAILED '+String(e.message||e));process.exit(1)});
+          NODE
+      - name: Upload safe API report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: filo-edit-api-${{ github.run_id }}
+          path: out/filo-edit-api.json
+          if-no-files-found: warn
+          retention-days: 7
