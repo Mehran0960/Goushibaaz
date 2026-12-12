@@ -1,0 +1,94 @@
+name: Repair Filo video flags
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/repair-filo-video-flags.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: filo-video-flags-repair
+  cancel-in-progress: false
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Repair and verify one known non-child video
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright >/dev/null
+          npx playwright install chromium >/dev/null
+          node <<'NODE'
+          const {chromium}=require('playwright');
+          const {login}=require('./scripts/filo_native_republish.cjs');
+          const fs=require('fs');
+          const videoCode='tcGtPGL';
+          const report={videoCode,login:null,before:null,save:null,after:null,target:{hasComment:true,madeForKids:false,over18:false},note:'Only checkbox flags changed; no title, description, thumbnail, or publication was submitted.'};
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            const context=await browser.newContext({locale:'fa-IR'});
+            const page=await context.newPage();
+            page.setDefaultTimeout(15000);
+            try{
+              report.login=await login(page);
+              const editUrl='https://ifilo.net/video/edit?c='+encodeURIComponent(videoCode);
+              await page.goto(editUrl,{waitUntil:'domcontentloaded',timeout:20000});
+              await page.locator('#hasComment').waitFor({state:'attached',timeout:15000});
+              const readFlags=()=>page.evaluate(()=>({
+                title:document.querySelector('input[name="title"]')?.value||'',
+                hasComment:!!document.querySelector('#hasComment')?.checked,
+                madeForKids:!!document.querySelector('#madeForKids')?.checked,
+                over18:!!document.querySelector('#over18')?.checked,
+                videoCode:document.querySelector('input[name="videoCode"]')?.value||''
+              }));
+              report.before=await readFlags();
+              if(report.before.videoCode!==videoCode) throw new Error('Video identity mismatch; refusing to edit.');
+              await page.locator('#hasComment').check();
+              await page.locator('#madeForKids').uncheck();
+              await page.locator('#over18').uncheck();
+              const saveResponsePromise=page.waitForResponse(res=>{
+                try{const u=new URL(res.url());return u.hostname==='ifilo.net'&&u.pathname.startsWith('/api/v1/video/')&&res.request().method()==='POST';}catch{return false;}
+              },{timeout:20000}).catch(()=>null);
+              await page.locator('button.saveEditVideo').first().click();
+              const saveResponse=await saveResponsePromise;
+              if(saveResponse){
+                let parsed=null;
+                try{parsed=await saveResponse.json();}catch{}
+                report.save={path:new URL(saveResponse.url()).pathname,httpStatus:saveResponse.status(),apiStatus:parsed?.status||null,statusCode:parsed?.status_code||null,message:typeof parsed?.message==='string'?parsed.message.slice(0,300):null};
+              }else report.save={responseObserved:false};
+              await page.waitForTimeout(1500);
+              await page.goto(editUrl,{waitUntil:'domcontentloaded',timeout:20000});
+              await page.locator('#hasComment').waitFor({state:'attached',timeout:15000});
+              report.after=await readFlags();
+              report.verified=report.after.videoCode===videoCode&&report.after.hasComment===true&&report.after.madeForKids===false&&report.after.over18===false;
+              fs.mkdirSync('out',{recursive:true});fs.writeFileSync('out/filo-video-flags-repair.json',JSON.stringify(report,null,2));
+              console.log('FILO_FLAG_REPAIR '+JSON.stringify({videoCode,verified:report.verified,before:report.before,after:report.after,save:report.save}));
+              if(!report.verified) throw new Error('Flags did not persist after reload.');
+            }catch(e){
+              report.failure=String(e.message||e).slice(0,400);
+              fs.mkdirSync('out',{recursive:true});fs.writeFileSync('out/filo-video-flags-repair.json',JSON.stringify(report,null,2));
+              throw e;
+            }finally{await context.clearCookies();await browser.close();}
+          })().catch(e=>{console.error('FILO_FLAG_REPAIR_FAILED '+String(e.message||e));process.exit(1)});
+          NODE
+      - name: Upload repair verification
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: filo-video-flags-repair-${{ github.run_id }}
+          path: out/filo-video-flags-repair.json
+          if-no-files-found: warn
+          retention-days: 7
