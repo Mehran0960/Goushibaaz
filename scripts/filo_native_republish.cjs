@@ -3254,7 +3254,27 @@ async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
     }
   }
 
-  throw new Error('filo_publish_checkbox_not_found:' + selector);
+  const diagnostics = await page.evaluate(() => {
+    const controls = [...document.querySelectorAll('input, [role="checkbox"], label, button, [role="tab"]')]
+      .slice(0, 80)
+      .map(element => ({
+        tag: element.tagName,
+        id: element.id || '',
+        type: element.getAttribute('type') || '',
+        role: element.getAttribute('role') || '',
+        name: element.getAttribute('name') || '',
+        checked: typeof element.checked === 'boolean' ? element.checked : null,
+        ariaLabel: element.getAttribute('aria-label') || '',
+        text: String(element.innerText || element.labels && [...element.labels].map(label => label.innerText).join(' ') || element.parentElement && element.parentElement.innerText || '').replace(/\\s+/g, ' ').trim().slice(0, 120)
+      }));
+    return {
+      url: location.pathname,
+      title: document.title,
+      controls,
+      audienceText: String(document.body && document.body.innerText || '').slice(-1800)
+    };
+  }).catch(error => ({ diagnosticError: String(error && error.message || error) }));
+  throw new Error('filo_publish_checkbox_not_found:' + selector + ':diagnostics=' + JSON.stringify(diagnostics).slice(0, 1800));
 }
 
 function buildNativePublishGuardFailures({
