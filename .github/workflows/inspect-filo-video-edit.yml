@@ -42,24 +42,24 @@ jobs:
             const page = await context.newPage();
             page.setDefaultTimeout(12000);
             page.on('request', req => {
-              try { const u=new URL(req.url()); if(u.hostname==='ifilo.net' && u.pathname.startsWith('/api/')) report.api.push({method:req.method(),path:u.pathname}); } catch {}
+              try { const u=new URL(req.url()); if(u.hostname==='ifilo.net' && u.pathname.startsWith('/api/')) report.api.push({kind:'request',method:req.method(),path:u.pathname,postData:(req.postData()||'').slice(0,2000),headers:{'content-type':req.headers()['content-type']||''}}); } catch {}
             });
             page.on('response', async res => {
               try {
                 const u=new URL(res.url());
-                if(u.hostname==='ifilo.net' && u.pathname.startsWith('/api/') && /json/i.test(res.headers()['content-type']||'')) {
+                if(u.hostname==='ifilo.net' && u.pathname.startsWith('/api/')) {
                   const body=await res.text();
-                  report.api.push({method:res.request().method(),path:u.pathname,status:res.status(),bodyPreview:body.slice(0,900)});
+                  report.api.push({kind:'response',method:res.request().method(),path:u.pathname,status:res.status(),contentType:res.headers()['content-type']||'',bodyPreview:body.slice(0,5000)});
                 }
               } catch {}
             });
             try {
               report.login = await login(page);
-              const candidates = ['/','/profile','/my/videos','/user/videos','/videos/my','/dashboard','/studio','/panel','/upload'];
+              const candidates = ['/my/videos','/profile/videos','/my','/upload'];
               for(const p of candidates) {
                 try {
                   const resp=await page.goto('https://ifilo.net'+p,{waitUntil:'domcontentloaded',timeout:18000});
-                  await page.waitForTimeout(500);
+                  await page.waitForTimeout(5000);
                   const snap=await page.evaluate(()=>({
                     path:location.pathname,title:document.title,
                     body:(document.body?.innerText||'').slice(0,2200),
