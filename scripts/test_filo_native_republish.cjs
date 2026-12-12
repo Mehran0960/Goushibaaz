@@ -30,6 +30,7 @@ const {
   parseFiloPublishRequestBody,
   parseMultipartPublishBody,
   getPublishBodyParam,
+  setPublishBodyParam,
   serializeFiloPublishRequestBody,
   setJsonPublishBodyField,
   safeApiDiagnosticValue,
@@ -2053,7 +2054,7 @@ const nonWideCover = imageDimensionsFromDataUrl('data:image/png;base64,' + pngHe
 assert.equal(Math.abs(nonWideCover.width / nonWideCover.height - 16 / 9) <= 0.02, false);
 const safePublishContext={
   sourceCode:'Source01',republishFrom:'Source01',videoCode:'NewVid01',
-  isMadeByMe:'false',canRepublish:'true',canMakeMoney:'true',dontPublish:'0',metadataOk:true
+  isMadeByMe:'false',canRepublish:'true',over18:'false',madeForKids:'false',canMakeMoney:'true',dontPublish:'0',metadataOk:true
 };
 assert.deepEqual(buildNativePublishGuardFailures(safePublishContext),[],
   'a valid source must pass native safety guards');
@@ -2064,8 +2065,11 @@ const urlEncodedPublishBody = parseFiloPublishRequestBody(
 assert.equal(urlEncodedPublishBody.format, 'urlencoded');
 assert.equal(getPublishBodyParam(urlEncodedPublishBody.params, 'republish_from'), 'Source01');
 assert.equal(getPublishBodyParam(urlEncodedPublishBody.params, 'video_code'), 'NewVid01');
+urlEncodedPublishBody.params.set('over18', 'true');
+assert.equal(setPublishBodyParam(urlEncodedPublishBody, 'over18', 'false'), true);
+assert.equal(getPublishBodyParam(urlEncodedPublishBody.params, 'over18'), 'false');
 assert.equal(serializeFiloPublishRequestBody(urlEncodedPublishBody),
-  'republishFrom=Source01&videoCode=NewVid01&canRepublish=true&canMakeMoney=true&isMadeByMe=false&dontPublish=0&title=New+title');
+  'republishFrom=Source01&videoCode=NewVid01&canRepublish=true&canMakeMoney=true&isMadeByMe=false&dontPublish=0&title=New+title&over18=false');
 
 const jsonPublishBody = parseFiloPublishRequestBody(
   JSON.stringify({ data: { republishFrom: 'Source02', videoCode: 'NewVid02', canRepublish: true, canMakeMoney: true } }),
@@ -2077,6 +2081,13 @@ assert.equal(getPublishBodyParam(jsonPublishBody.params, 'video_code'), 'NewVid0
 setJsonPublishBodyField(jsonPublishBody.json, 'selectedFrame', 'data:image/png;base64,AAAA');
 assert.equal(JSON.parse(serializeFiloPublishRequestBody(jsonPublishBody)).data.selectedFrame,
   'data:image/png;base64,AAAA');
+assert.equal(setPublishBodyParam(jsonPublishBody, 'over18', 'false'), true);
+assert.equal(setPublishBodyParam(jsonPublishBody, 'madeForKids', 'false'), true);
+assert.equal(getPublishBodyParam(jsonPublishBody.params, 'over18'), 'false');
+assert.equal(getPublishBodyParam(jsonPublishBody.params, 'madeForKids'), 'false');
+const normalizedJsonPublishBody = JSON.parse(serializeFiloPublishRequestBody(jsonPublishBody));
+assert.equal(normalizedJsonPublishBody.data.over18, 'false');
+assert.equal(normalizedJsonPublishBody.data.madeForKids, 'false');
 
 const multipartBoundary = '----FiloBoundary123';
 const multipartBody = [
@@ -2096,6 +2107,10 @@ const multipartBody = [
   'Content-Disposition: form-data; name="canMakeMoney"',
   '',
   'true',
+  '--' + multipartBoundary,
+  'Content-Disposition: form-data; name="over18"',
+  '',
+  'false',
   '--' + multipartBoundary + '--',
   ''
 ].join('\r\n');
@@ -2106,7 +2121,9 @@ assert.equal(multipartPublishBody.format, 'multipart');
 assert.equal(getPublishBodyParam(multipartPublishBody.params, 'republish_from'), 'Source03');
 assert.equal(getPublishBodyParam(multipartPublishBody.params, 'video_code'), 'NewVid03');
 assert.deepEqual([...parseMultipartPublishBody(multipartBody, multipartBoundary).keys()],
-  ['republishFrom', 'videoCode', 'canRepublish', 'canMakeMoney']);
+  ['republishFrom', 'videoCode', 'canRepublish', 'canMakeMoney', 'over18']);
+assert.equal(setPublishBodyParam(multipartPublishBody, 'over18', 'false'), true);
+assert.equal(setPublishBodyParam(multipartPublishBody, 'over18', 'true'), false);
 
 assert.deepEqual(buildNativePublishGuardFailures({...safePublishContext,metadataOk:false}),
   ['metadata_policy_guard_failed'],
@@ -2117,6 +2134,12 @@ assert.ok(buildNativePublishGuardFailures({...safePublishContext,canMakeMoney:'f
 assert.ok(buildNativePublishGuardFailures({...safePublishContext,canRepublish:'false'})
   .includes('native_republish_permission_missing'),
   'missing native repost permission must remain a hard publishing guard');
+assert.ok(buildNativePublishGuardFailures({...safePublishContext,over18:'true'})
+  .includes('age_restriction_not_disabled'),
+  'general-audience reposts must never submit with the under-18 restriction checked');
+assert.ok(buildNativePublishGuardFailures({...safePublishContext,madeForKids:'true'})
+  .includes('kids_only_flag_unexpected'),
+  'general-audience reposts must never be labelled as made exclusively for children');
 assert.deepEqual(buildNativePublishGuardFailures({
   ...safePublishContext,selectedFramePresent:false,coverAspectOk:false
 }),[],
@@ -2144,6 +2167,14 @@ assert.deepEqual(detailGate({ is_republish: 1, stop_upload: 0 }, {
   can_republish: 1, active: 1, status_id: 1, file_deleted: 0,
   only_in_filo: 0, has_audio: 1, can_make_money: 1, duration: 32
 }), { eligible: true, reason: 'filo_native_republish_permitted' });
+assert.deepEqual(detailGate({ is_republish: 1, stop_upload: 0 }, {
+  can_republish: 1, active: 1, status_id: 1, file_deleted: 0,
+  only_in_filo: 0, has_audio: 1, can_make_money: 1, duration: 32, over18: 1
+}), { eligible: false, reason: 'source_age_restricted' });
+assert.deepEqual(detailGate({ is_republish: 1, stop_upload: 0 }, {
+  can_republish: 1, active: 1, status_id: 1, file_deleted: 0,
+  only_in_filo: 0, has_audio: 1, can_make_money: 1, duration: 32, made_for_kids: 1
+}), { eligible: false, reason: 'source_made_for_kids' });
 
 assert.equal(detailGate({ is_republish: 1 }, { ...valid, can_republish: 0, duration: 32 }).eligible, false);
 assert.equal(detailGate({ is_republish: 0 }, { ...valid, duration: 32 }).eligible, false);
