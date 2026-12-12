@@ -41,8 +41,22 @@ jobs:
             const context = await browser.newContext({locale:'fa-IR'});
             const page = await context.newPage();
             page.setDefaultTimeout(12000);
+            const requests = [];
             page.on('request', req => {
-              try { const u=new URL(req.url()); if(u.hostname==='ifilo.net' && u.pathname.startsWith('/api/')) report.api.push({kind:'request',method:req.method(),path:u.pathname,postData:(req.postData()||'').slice(0,2000),headers:{'content-type':req.headers()['content-type']||''}}); } catch {}
+              try {
+                const u=new URL(req.url());
+                if(u.hostname==='ifilo.net' && u.pathname.startsWith('/api/')) {
+                  requests.push({method:req.method(),path:u.pathname,postData:req.postData()||'',headers:req.headers()});
+                }
+              } catch {}
+            });
+            page.on('response', res => {
+              try {
+                const u=new URL(res.url());
+                if(u.hostname==='ifilo.net' && u.pathname.startsWith('/api/')) report.api.push({method:res.request().method(),path:u.pathname,status:res.status(),contentType:res.headers()['content-type']||''});
+              } catch {}
+            });
+            try { const u=new URL(req.url()); if(u.hostname==='ifilo.net' && u.pathname.startsWith('/api/')) report.api.push({kind:'request',method:req.method(),path:u.pathname,postData:(req.postData()||'').slice(0,2000),headers:{'content-type':req.headers()['content-type']||''}}); } catch {}
             });
             page.on('response', async res => {
               try {
@@ -55,11 +69,11 @@ jobs:
             });
             try {
               report.login = await login(page);
-              const candidates = ['/my/videos','/profile/videos','/my','/upload'];
+              const candidates = ['/my/videos'];
               for(const p of candidates) {
                 try {
                   const resp=await page.goto('https://ifilo.net'+p,{waitUntil:'domcontentloaded',timeout:18000});
-                  await page.waitForTimeout(5000);
+                  await page.waitForTimeout(4000);
                   const snap=await page.evaluate(()=>({
                     path:location.pathname,title:document.title,
                     body:(document.body?.innerText||'').slice(0,2200),
@@ -69,6 +83,7 @@ jobs:
                   report.pages.push({httpStatus:resp?.status()||null,...snap});
                 } catch(e) { report.pages.push({path:p,error:String(e.message||e).slice(0,160)}); }
               }
+              report.requestPayloads = requests.filter(x=>['/api/v1/my/videos','/api/v2/videos/user/video-list','/api/v1/videos/video-status-list'].includes(x.path)).map(x=>({method:x.method,path:x.path,postData:x.postData.slice(0,2000),contentType:x.headers['content-type']||''}));
               report.api=[...new Map(report.api.map(x=>[JSON.stringify(x),x])).values()].slice(0,250);
               fs.mkdirSync('out',{recursive:true});
               fs.writeFileSync('out/filo-video-edit-inspection.json',JSON.stringify(report,null,2));
