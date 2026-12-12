@@ -46,7 +46,7 @@ jobs:
               report.login=await login(page);
               const editUrl='https://ifilo.net/video/edit?c='+encodeURIComponent(videoCode);
               await page.goto(editUrl,{waitUntil:'domcontentloaded',timeout:20000});
-              await page.locator('#hasComment').waitFor({state:'attached',timeout:15000});
+              await page.waitForFunction(()=>{const t=document.querySelector('input[name="title"]');return !!t&&t.value.trim().length>0&&!!document.querySelector('#hasComment')&&!!document.querySelector('#madeForKids')&&!!document.querySelector('#over18');},null,{timeout:20000});
               const readFlags=()=>page.evaluate(()=>({
                 title:document.querySelector('input[name="title"]')?.value||'',
                 hasComment:!!document.querySelector('#hasComment')?.checked,
@@ -56,13 +56,16 @@ jobs:
               }));
               report.before=await readFlags();
               if(report.before.videoCode!==videoCode) throw new Error('Video identity mismatch; refusing to edit.');
-              await page.locator('#hasComment').check();
-              await page.locator('#madeForKids').uncheck();
-              await page.locator('#over18').uncheck();
+              await page.evaluate(()=>{const targets={hasComment:true,madeForKids:false,over18:false};for(const [id,target] of Object.entries(targets)){const el=document.getElementById(id);if(!el)throw new Error('Missing checkbox '+id);if(Boolean(el.checked)!==target)el.click();}});
+              await page.waitForTimeout(500);
+              const toggled=await readFlags();
+              if(toggled.hasComment!==true||toggled.madeForKids!==false||toggled.over18!==false)throw new Error('Checkbox state did not update in page state.');
               const saveResponsePromise=page.waitForResponse(res=>{
                 try{const u=new URL(res.url());return u.hostname==='ifilo.net'&&u.pathname.startsWith('/api/v1/video/')&&res.request().method()==='POST';}catch{return false;}
               },{timeout:20000}).catch(()=>null);
-              await page.locator('button.saveEditVideo').first().click();
+              const saveButton=page.locator('button.saveEditVideo:visible').first();
+              await saveButton.waitFor({state:'visible',timeout:10000});
+              await saveButton.click();
               const saveResponse=await saveResponsePromise;
               if(saveResponse){
                 let parsed=null;
