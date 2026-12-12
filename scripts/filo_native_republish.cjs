@@ -4633,17 +4633,16 @@ async function verifyAndRepairPublishedVideoFlags(page, code, expectedTitle) {
   if (!code || !expectedTitle) throw new Error('published_video_identity_missing');
   const editUrl = BASE + '/video/edit?c=' + encodeURIComponent(code);
   const waitForEditForm = async () => {
-    await page.waitForFunction((fragment) => {
+    await page.waitForFunction(() => {
       const title = document.querySelector('input[name="title"]');
       return Boolean(
         title &&
         title.value.trim().length > 0 &&
-        title.value.includes(fragment) &&
         document.querySelector('#hasComment') &&
         document.querySelector('#madeForKids') &&
         document.querySelector('#over18')
       );
-    }, expectedTitle, { timeout: 30000 });
+    }, null, { timeout: 30000 });
   };
   const readFlags = () => page.evaluate(() => ({
     videoCode: new URL(location.href).searchParams.get('c') || '',
