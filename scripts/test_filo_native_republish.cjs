@@ -2060,12 +2060,12 @@ const nonWideCover = imageDimensionsFromDataUrl('data:image/png;base64,' + pngHe
 assert.equal(Math.abs(nonWideCover.width / nonWideCover.height - 16 / 9) <= 0.02, false);
 const safePublishContext={
   sourceCode:'Source01',republishFrom:'Source01',videoCode:'NewVid01',
-  isMadeByMe:'false',canRepublish:'true',over18:'false',madeForKids:'false',canMakeMoney:'true',dontPublish:'0',metadataOk:true
+  isMadeByMe:'false',canRepublish:'true',hasComment:'true',over18:'false',madeForKids:'false',canMakeMoney:'true',dontPublish:'0',metadataOk:true
 };
 assert.deepEqual(buildNativePublishGuardFailures(safePublishContext),[],
   'a valid source must pass native safety guards');
 const urlEncodedPublishBody = parseFiloPublishRequestBody(
-  'republishFrom=Source01&videoCode=NewVid01&canRepublish=true&canMakeMoney=true&isMadeByMe=false&dontPublish=0&title=New+title',
+  'republishFrom=Source01&videoCode=NewVid01&canRepublish=true&canMakeMoney=true&isMadeByMe=false&dontPublish=0&title=New+title&hasComment=false',
   'application/x-www-form-urlencoded; charset=UTF-8'
 );
 assert.equal(urlEncodedPublishBody.format, 'urlencoded');
@@ -2074,8 +2074,10 @@ assert.equal(getPublishBodyParam(urlEncodedPublishBody.params, 'video_code'), 'N
 urlEncodedPublishBody.params.set('over18', 'true');
 assert.equal(setPublishBodyParam(urlEncodedPublishBody, 'over18', 'false'), true);
 assert.equal(getPublishBodyParam(urlEncodedPublishBody.params, 'over18'), 'false');
+assert.equal(setPublishBodyParam(urlEncodedPublishBody, 'hasComment', 'true'), true);
+assert.equal(getPublishBodyParam(urlEncodedPublishBody.params, 'has_comment'), 'true');
 assert.equal(serializeFiloPublishRequestBody(urlEncodedPublishBody),
-  'republishFrom=Source01&videoCode=NewVid01&canRepublish=true&canMakeMoney=true&isMadeByMe=false&dontPublish=0&title=New+title&over18=false');
+  'republishFrom=Source01&videoCode=NewVid01&canRepublish=true&canMakeMoney=true&isMadeByMe=false&dontPublish=0&title=New+title&hasComment=true&over18=false');
 
 const jsonPublishBody = parseFiloPublishRequestBody(
   JSON.stringify({ data: { republishFrom: 'Source02', videoCode: 'NewVid02', canRepublish: true, canMakeMoney: true } }),
@@ -2089,21 +2091,26 @@ assert.equal(JSON.parse(serializeFiloPublishRequestBody(jsonPublishBody)).data.s
   'data:image/png;base64,AAAA');
 assert.equal(setPublishBodyParam(jsonPublishBody, 'over18', 'false'), true);
 assert.equal(setPublishBodyParam(jsonPublishBody, 'madeForKids', 'false'), true);
+assert.equal(setPublishBodyParam(jsonPublishBody, 'hasComment', 'true'), true);
 assert.equal(getPublishBodyParam(jsonPublishBody.params, 'over18'), 'false');
 assert.equal(getPublishBodyParam(jsonPublishBody.params, 'madeForKids'), 'false');
+assert.equal(getPublishBodyParam(jsonPublishBody.params, 'hasComment'), 'true');
 const normalizedJsonPublishBody = JSON.parse(serializeFiloPublishRequestBody(jsonPublishBody));
 assert.equal(normalizedJsonPublishBody.data.over18, 'false');
 assert.equal(normalizedJsonPublishBody.data.madeForKids, 'false');
+assert.equal(normalizedJsonPublishBody.data.hasComment, 'true');
 
 const snakeCaseJsonPublishBody = parseFiloPublishRequestBody(
-  JSON.stringify({ data: { over_18: 'true', made_for_kids: 'true' } }),
+  JSON.stringify({ data: { over_18: 'true', made_for_kids: 'true', has_comment: 'false' } }),
   'application/json'
 );
 assert.equal(setPublishBodyParam(snakeCaseJsonPublishBody, 'over18', 'false'), true);
 assert.equal(setPublishBodyParam(snakeCaseJsonPublishBody, 'madeForKids', 'false'), true);
+assert.equal(setPublishBodyParam(snakeCaseJsonPublishBody, 'hasComment', 'true'), true);
 const snakeCaseNormalized = JSON.parse(serializeFiloPublishRequestBody(snakeCaseJsonPublishBody));
 assert.equal(snakeCaseNormalized.data.over_18, 'false');
 assert.equal(snakeCaseNormalized.data.made_for_kids, 'false');
+assert.equal(snakeCaseNormalized.data.has_comment, 'true');
 
 const multipartBoundary = '----FiloBoundary123';
 const multipartBody = [
@@ -2124,6 +2131,10 @@ const multipartBody = [
   '',
   'true',
   '--' + multipartBoundary,
+  'Content-Disposition: form-data; name="hasComment"',
+  '',
+  'true',
+  '--' + multipartBoundary,
   'Content-Disposition: form-data; name="over18"',
   '',
   'false',
@@ -2141,7 +2152,8 @@ assert.equal(multipartPublishBody.format, 'multipart');
 assert.equal(getPublishBodyParam(multipartPublishBody.params, 'republish_from'), 'Source03');
 assert.equal(getPublishBodyParam(multipartPublishBody.params, 'video_code'), 'NewVid03');
 assert.deepEqual([...parseMultipartPublishBody(multipartBody, multipartBoundary).keys()],
-  ['republishFrom', 'videoCode', 'canRepublish', 'canMakeMoney', 'over18', 'madeForKids']);
+  ['republishFrom', 'videoCode', 'canRepublish', 'canMakeMoney', 'hasComment', 'over18', 'madeForKids']);
+assert.equal(setPublishBodyParam(multipartPublishBody, 'hasComment', 'true'), true);
 assert.equal(setPublishBodyParam(multipartPublishBody, 'over18', 'false'), true);
 assert.equal(getPublishBodyParam(multipartPublishBody.params, 'madeForKids'), 'false');
 assert.equal(setPublishBodyParam(multipartPublishBody, 'madeForKids', 'false'), true);
@@ -2159,6 +2171,12 @@ assert.equal(getPublishBodyParam(multipartKidsChecked.params, 'madeForKids'), 't
 assert.equal(setPublishBodyParam(multipartKidsChecked, 'madeForKids', 'false'), false,
   'a checked children-only flag in a multipart request must fail closed');
 
+assert.ok(buildNativePublishGuardFailures({...safePublishContext,hasComment:'false'})
+  .includes('comments_permission_not_enabled'),
+  'general-audience reposts must never submit without comments enabled');
+assert.ok(buildNativePublishGuardFailures({...safePublishContext,hasComment:undefined})
+  .includes('comments_permission_not_enabled'),
+  'missing comments permission must fail closed');
 assert.deepEqual(buildNativePublishGuardFailures({...safePublishContext,metadataOk:false}),
   ['metadata_policy_guard_failed'],
   'metadata policy must remain a hard publishing guard');
