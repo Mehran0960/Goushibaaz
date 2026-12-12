@@ -3171,43 +3171,90 @@ function serializeFiloPublishRequestBody(parsed) {
 
 async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
   const semanticTarget = selector === '#madeForKids'
-    ? /(?:مخصوص|مناسب|ویژه)?\s*(?:کودک|کودکان)|ساخته\s*شده\s*برای\s*کودکان/iu
+    ? /(?:مخصوص|مناسب|ویژه)?\\s*(?:کودک|کودکان)|ساخته\\s*شده\\s*برای\\s*کودکان/iu
     : selector === '#over18'
-      ? /(?:زیر|بالای|محدودیت|رده.?سنی).{0,18}(?:۱۸|18)|(?:۱۸|18).{0,18}(?:سال|سن|بزرگسال)/iu
+      ? /(?:زیر|بالای|محدودیت|رده.?سنی).{0,24}(?:۱۸|18)|(?:۱۸|18).{0,24}(?:سال|سن|بزرگسال)/iu
       : null;
-  const advancedTab = page.getByText('اطلاعات تکمیلی', { exact: true }).first();
-  let checkbox = page.locator(selector).first();
-  let count = await checkbox.count().catch(() => 0);
-  let visible = count > 0 && await checkbox.isVisible().catch(() => false);
 
-  // The upload form has changed markup over time. Prefer the stable id, but
-  // fall back to the accessible label rather than waiting on a stale selector.
-  if (!visible && await advancedTab.isVisible().catch(() => false)) {
-    await advancedTab.click().catch(() => {});
-    await page.waitForTimeout(250);
-    count = await checkbox.count().catch(() => 0);
-    visible = count > 0 && await checkbox.isVisible().catch(() => false);
+  const input = page.locator(selector).first();
+  let inputCount = await input.count().catch(() => 0);
+  let inputVisible = inputCount > 0 && await input.isVisible().catch(() => false);
+
+  // The form may put audience controls in a collapsed secondary tab.
+  if (!inputVisible) {
+    for (const tabName of ['اطلاعات تکمیلی', 'اطلاعات بیشتر', 'تنظیمات پیشرفته']) {
+      const tab = page.getByText(tabName, { exact: true }).first();
+      if (await tab.isVisible().catch(() => false)) {
+        await tab.click().catch(() => {});
+        await page.waitForTimeout(250);
+        break;
+      }
+    }
+    inputCount = await input.count().catch(() => 0);
+    inputVisible = inputCount > 0 && await input.isVisible().catch(() => false);
   }
-  if (!visible && semanticTarget) {
-    checkbox = page.getByLabel(semanticTarget).first();
-    count = await checkbox.count().catch(() => 0);
-    visible = count > 0 && await checkbox.isVisible().catch(() => false);
+
+  if (inputCount > 0) {
+    const checked = await input.isChecked().catch(() => null);
+    if (checked === expectedChecked) return checked;
+    if (inputVisible) {
+      if (expectedChecked) await input.check({ timeout: 7000 });
+      else await input.uncheck({ timeout: 7000 });
+      const verified = await input.isChecked();
+      if (verified !== expectedChecked) throw new Error('filo_publish_checkbox_state_mismatch:' + selector);
+      return verified;
+    }
   }
-  if (!visible && semanticTarget) {
-    checkbox = page.locator('label').filter({ hasText: semanticTarget })
-      .locator('input[type="checkbox"]').first();
-    count = await checkbox.count().catch(() => 0);
-    visible = count > 0 && await checkbox.isVisible().catch(() => false);
+
+  if (semanticTarget) {
+    // Filo renders its checkbox inputs visually hidden inside clickable labels.
+    // Playwright correctly reports those inputs as invisible; interact with the
+    // visible label, then verify the real input state rather than guessing.
+    const label = page.locator('label').filter({ hasText: semanticTarget }).first();
+    const labelVisible = await label.isVisible().catch(() => false);
+    if (labelVisible) {
+      let associated = label.locator('input[type="checkbox"]').first();
+      let associatedCount = await associated.count().catch(() => 0);
+      if (associatedCount === 0) {
+        const accessible = page.getByLabel(semanticTarget).first();
+        associatedCount = await accessible.count().catch(() => 0);
+        if (associatedCount > 0) associated = accessible;
+      }
+      if (associatedCount > 0) {
+        const before = await associated.isChecked().catch(() => null);
+        if (before === null) throw new Error('filo_publish_checkbox_state_unreadable:' + selector);
+        if (before !== expectedChecked) await label.click({ timeout: 7000 });
+        const verified = await associated.isChecked();
+        if (verified !== expectedChecked) throw new Error('filo_publish_checkbox_state_mismatch:' + selector);
+        return verified;
+      }
+      // A custom checkbox may expose the label without nesting the input.
+      await label.click({ timeout: 7000 });
+      const accessible = page.getByLabel(semanticTarget).first();
+      if (await accessible.count().catch(() => 0)) {
+        const verified = await accessible.isChecked();
+        if (verified === expectedChecked) return verified;
+      }
+    }
+
+    const roleCheckbox = page.getByRole('checkbox', { name: semanticTarget }).first();
+    if (await roleCheckbox.count().catch(() => 0)) {
+      const visible = await roleCheckbox.isVisible().catch(() => false);
+      if (visible) {
+        const checked = await roleCheckbox.isChecked().catch(() => null);
+        if (checked === null) throw new Error('filo_publish_checkbox_state_unreadable:' + selector);
+        if (checked !== expectedChecked) {
+          if (expectedChecked) await roleCheckbox.check({ timeout: 7000 });
+          else await roleCheckbox.uncheck({ timeout: 7000 });
+        }
+        const verified = await roleCheckbox.isChecked();
+        if (verified !== expectedChecked) throw new Error('filo_publish_checkbox_state_mismatch:' + selector);
+        return verified;
+      }
+    }
   }
-  if (!visible) throw new Error('filo_publish_checkbox_not_found:' + selector);
-  await checkbox.waitFor({ state: 'visible', timeout: 8000 });
-  if ((await checkbox.isChecked()) !== expectedChecked) {
-    if (expectedChecked) await checkbox.check({ timeout: 7000 });
-    else await checkbox.uncheck({ timeout: 7000 });
-  }
-  const verified = await checkbox.isChecked();
-  if (verified !== expectedChecked) throw new Error('filo_publish_checkbox_state_mismatch:' + selector);
-  return verified;
+
+  throw new Error('filo_publish_checkbox_not_found:' + selector);
 }
 
 function buildNativePublishGuardFailures({
