@@ -16,7 +16,7 @@ concurrency:
 jobs:
   repair:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -36,7 +36,7 @@ jobs:
           const {login}=require('./scripts/filo_native_republish.cjs');
           const fs=require('fs');
           const childPattern=/(?:برنامه\s*کودک|کودکانه|آهنگ\s*کودکانه|کارتون|باب\s*اسفنجی|کوکوملون|ناستیا|ولاد\s*و\s*نیکی|نی\s*نی\s*کوچولو|سگهای\s*نگهبان|دختر\s*کفشدوزکی|تام\s*و\s*جری|اسباب\s*بازی|نقاشی\s*کودکانه)/iu;
-          const report={authenticated:false,totalListed:0,processed:[],note:'Pages 8-46 of the remaining archive are checked; clearly child-directed titles are skipped. Child-directed titles are skipped. Only /api/v1/video/edit is used; no publish/repost requests.'};
+          const report={authenticated:false,totalListed:0,pagesFetched:[],listingComplete:false,processed:[],note:'All own-video archive pages are scanned from page 1 to the end. Clearly child-directed videos are skipped to avoid incorrect audience labeling. Only /api/v1/video/edit is used; no publish/repost requests.'};
           (async()=>{
             const browser=await chromium.launch({headless:true});
             const context=await browser.newContext({locale:'fa-IR'});
@@ -47,16 +47,28 @@ jobs:
               report.authenticated=!!auth.authenticated;
               await page.goto('https://ifilo.net/my/videos',{waitUntil:'domcontentloaded',timeout:20000});
               await page.waitForTimeout(2500);
-              const videos=await page.evaluate(async()=>{
+              const listing=await page.evaluate(async()=>{
                 const items=[];
-                for(const pageNo of Array.from({length:39},(_,i)=>i+8)) {
-                  const r=await fetch('/api/v1/my/videos',{method:'POST',credentials:'include',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({page:pageNo,rowCount:24,filter:'new',videoType:'all'})});
+                const pages=[];
+                const rowCount=24;
+                const maxPages=500;
+                let complete=false;
+                for(let pageNo=1;pageNo<=maxPages;pageNo++) {
+                  const r=await fetch('/api/v1/my/videos',{method:'POST',credentials:'include',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({page:pageNo,rowCount,filter:'new',videoType:'all'})});
                   if(!r.ok)throw new Error('own_videos_http_'+r.status+'_page_'+pageNo);
                   const j=await r.json();
-                  for(const v of (j.items||[]))items.push({code:v.video_code,title:v.title||'',canEdit:Number(v.can_edit)===1,pageNo,kidGroupTitle:v.kid_group_title||'',kidGroupId:v.kid_group_id??null});
+                  const batch=Array.isArray(j.items)?j.items:[];
+                  pages.push({pageNo,count:batch.length});
+                  for(const v of batch)items.push({code:v.video_code,title:v.title||'',canEdit:Number(v.can_edit)===1,pageNo,kidGroupTitle:v.kid_group_title||'',kidGroupId:v.kid_group_id??null});
+                  const reportedTotalPages=Number(j.totalPages??j.total_pages??j.pagination?.totalPages??j.pagination?.total_pages??0);
+                  if((Number.isFinite(reportedTotalPages)&&reportedTotalPages>0&&pageNo>=reportedTotalPages)||batch.length<rowCount){complete=true;break;}
                 }
-                return items;
+                if(!complete)throw new Error('own_videos_pagination_safety_limit_reached_'+maxPages);
+                return {items,pages,complete};
               });
+              const videos=listing.items;
+              report.pagesFetched=listing.pages;
+              report.listingComplete=listing.complete;
               report.totalListed=videos.length;
               for(const video of videos){
                 const row={pageNo:video.pageNo,code:video.code,title:video.title,kidGroupTitle:video.kidGroupTitle};
