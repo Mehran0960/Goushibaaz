@@ -2549,6 +2549,8 @@ function primaryEditorialTitleSegment(value) {
 }
 
 function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCode = '') {
+  const sourceTitleText = String(sourceTitle || '');
+  const keywordTagList = sourceTitleText.split(/[\\/|]/u).filter(part => part.trim()).length >= 4;
   let cleaned = '';
   try { cleaned = primaryEditorialTitleSegment(cleanRepostCaptionTitle(sourceTitle)); } catch { cleaned = ''; }
 
@@ -2578,13 +2580,15 @@ function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCo
   ];
 
   const drafts = [];
-  for (const [pattern, rewrite] of rules) {
-    const match = cleaned.match(pattern);
-    if (match) { drafts.push(...rewrite(match)); break; }
+  if (!keywordTagList) {
+    for (const [pattern, rewrite] of rules) {
+      const match = cleaned.match(pattern);
+      if (match) { drafts.push(...rewrite(match)); break; }
+    }
   }
   const descriptionCandidate = descriptionBasedTitleCandidate(sourceDescription, sourceTitle);
   if (descriptionCandidate) drafts.push(descriptionCandidate);
-  if (cleaned && !editorialTitleQualityReason(cleaned) && !policyTextRiskReason({ title: cleaned })) {
+  if (!keywordTagList && cleaned && !editorialTitleQualityReason(cleaned) && !policyTextRiskReason({ title: cleaned })) {
     drafts.push(cleaned);
   }
 
@@ -2634,7 +2638,7 @@ function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCo
   // No fallback may bypass editorial quality. A factual description can still
   // supply the subject, but the final headline is compacted before validation.
   const fallbackDescription = descriptionBasedTitleCandidate(sourceDescription, sourceTitle);
-  for (const fallback of [cleaned, fallbackDescription]) {
+  for (const fallback of [keywordTagList ? '' : cleaned, fallbackDescription]) {
     const candidate = fitFiloTitleLength(compactHookTitle(fallback));
     if (!candidate) continue;
     if (editorialTitleQualityReason(candidate)) continue;
