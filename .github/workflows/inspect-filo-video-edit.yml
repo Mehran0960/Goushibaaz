@@ -16,78 +16,64 @@ concurrency:
 jobs:
   inspect:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: 22
           package-manager-cache: false
-      - name: Inspect authenticated video-management UI (read-only)
+      - name: Inspect authenticated own-videos page (read-only)
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
         run: |
           npm init -y >/dev/null
           npm install --no-save playwright >/dev/null
-          npx playwright install chromium
+          npx playwright install chromium >/dev/null
           node <<'NODE'
           const { chromium } = require('playwright');
           const { login } = require('./scripts/filo_native_republish.cjs');
           const fs = require('fs');
-          const report = { login: null, pages: [], api: [], note: 'Read-only inspection; no edits or publications.' };
+          const report = { login: null, page: null, requests: [], responses: [], note: 'Read-only inspection; no edits or publications.' };
           (async () => {
             const browser = await chromium.launch({headless:true});
             const context = await browser.newContext({locale:'fa-IR'});
             const page = await context.newPage();
             page.setDefaultTimeout(12000);
-            const requests = [];
             page.on('request', req => {
               try {
-                const u=new URL(req.url());
-                if(u.hostname==='ifilo.net' && u.pathname.startsWith('/api/')) {
-                  requests.push({method:req.method(),path:u.pathname,postData:req.postData()||'',headers:req.headers()});
+                const u = new URL(req.url());
+                if (u.hostname === 'ifilo.net' && u.pathname.startsWith('/api/')) {
+                  report.requests.push({method:req.method(),path:u.pathname,postData:(req.postData()||'').slice(0,2000),contentType:req.headers()['content-type']||''});
                 }
               } catch {}
             });
             page.on('response', res => {
               try {
-                const u=new URL(res.url());
-                if(u.hostname==='ifilo.net' && u.pathname.startsWith('/api/')) report.api.push({method:res.request().method(),path:u.pathname,status:res.status(),contentType:res.headers()['content-type']||''});
-              } catch {}
-            });
-            try { const u=new URL(req.url()); if(u.hostname==='ifilo.net' && u.pathname.startsWith('/api/')) report.api.push({kind:'request',method:req.method(),path:u.pathname,postData:(req.postData()||'').slice(0,2000),headers:{'content-type':req.headers()['content-type']||''}}); } catch {}
-            });
-            page.on('response', async res => {
-              try {
-                const u=new URL(res.url());
-                if(u.hostname==='ifilo.net' && u.pathname.startsWith('/api/')) {
-                  const body=await res.text();
-                  report.api.push({kind:'response',method:res.request().method(),path:u.pathname,status:res.status(),contentType:res.headers()['content-type']||'',bodyPreview:body.slice(0,5000)});
+                const u = new URL(res.url());
+                if (u.hostname === 'ifilo.net' && u.pathname.startsWith('/api/')) {
+                  report.responses.push({method:res.request().method(),path:u.pathname,status:res.status(),contentType:res.headers()['content-type']||''});
                 }
               } catch {}
             });
             try {
               report.login = await login(page);
-              const candidates = ['/my/videos'];
-              for(const p of candidates) {
-                try {
-                  const resp=await page.goto('https://ifilo.net'+p,{waitUntil:'domcontentloaded',timeout:18000});
-                  await page.waitForTimeout(4000);
-                  const snap=await page.evaluate(()=>({
-                    path:location.pathname,title:document.title,
-                    body:(document.body?.innerText||'').slice(0,2200),
-                    links:[...document.querySelectorAll('a[href]')].map(a=>({text:(a.innerText||a.getAttribute('aria-label')||'').trim().slice(0,80),path:(()=>{try{const u=new URL(a.href);return u.origin===location.origin?u.pathname:null}catch{return null}})()})).filter(x=>x.path).slice(0,100),
-                    controls:[...document.querySelectorAll('button,[role="button"],input,select,textarea')].map(e=>({tag:e.tagName.toLowerCase(),type:e.type||'',text:(e.innerText||e.getAttribute('aria-label')||e.placeholder||'').trim().slice(0,80),name:e.name||'',checked:typeof e.checked==='boolean'?e.checked:null})).slice(0,80)
-                  }));
-                  report.pages.push({httpStatus:resp?.status()||null,...snap});
-                } catch(e) { report.pages.push({path:p,error:String(e.message||e).slice(0,160)}); }
-              }
-              report.requestPayloads = requests.filter(x=>['/api/v1/my/videos','/api/v2/videos/user/video-list','/api/v1/videos/video-status-list'].includes(x.path)).map(x=>({method:x.method,path:x.path,postData:x.postData.slice(0,2000),contentType:x.headers['content-type']||''}));
-              report.api=[...new Map(report.api.map(x=>[JSON.stringify(x),x])).values()].slice(0,250);
+              const resp = await page.goto('https://ifilo.net/my/videos',{waitUntil:'domcontentloaded',timeout:20000});
+              await page.waitForTimeout(6000);
+              report.page = await page.evaluate(() => ({
+                path:location.pathname,title:document.title,
+                body:(document.body?.innerText||'').slice(0,12000),
+                links:[...document.querySelectorAll('a[href]')].map(a=>({text:(a.innerText||a.getAttribute('aria-label')||'').trim().slice(0,100),href:a.getAttribute('href')||''})).filter(x=>x.href).slice(0,200),
+                buttons:[...document.querySelectorAll('button,[role="button"],a')].map(e=>({tag:e.tagName.toLowerCase(),text:(e.innerText||e.getAttribute('aria-label')||'').trim().slice(0,100),href:e.getAttribute('href')||'',onclick:e.getAttribute('onclick')||'',className:String(e.className||'').slice(0,160)})).filter(x=>/ویرایش|edit/i.test(x.text+' '+x.href+' '+x.onclick)).slice(0,100),
+                controls:[...document.querySelectorAll('input,select,textarea')].map(e=>({tag:e.tagName.toLowerCase(),type:e.type||'',name:e.name||'',value:e.value||'',checked:typeof e.checked==='boolean'?e.checked:null})).slice(0,100)
+              }));
+              report.page.httpStatus = resp ? resp.status() : null;
+              report.videoListRequests = report.requests.filter(x=>['/api/v1/my/videos','/api/v2/videos/user/video-list','/api/v1/videos/video-status-list'].includes(x.path));
+              report.videoListResponses = report.responses.filter(x=>['/api/v1/my/videos','/api/v2/videos/user/video-list','/api/v1/videos/video-status-list'].includes(x.path));
               fs.mkdirSync('out',{recursive:true});
               fs.writeFileSync('out/filo-video-edit-inspection.json',JSON.stringify(report,null,2));
-              console.log('FILO_INSPECTION '+JSON.stringify({authenticated:true,pages:report.pages.length,apiCalls:report.api.length}));
+              console.log('FILO_INSPECTION '+JSON.stringify({authenticated:true,page:report.page.path,videoListRequests:report.videoListRequests.length,editControls:report.page.buttons.length}));
             } catch(e) {
               report.failure=String(e.message||e).slice(0,400);
               fs.mkdirSync('out',{recursive:true});
