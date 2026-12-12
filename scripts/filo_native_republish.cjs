@@ -3315,9 +3315,10 @@ async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
 }
 
 function buildNativePublishGuardFailures({
- sourceCode,republishFrom,videoCode,isMadeByMe,canRepublish,over18,madeForKids,canMakeMoney,dontPublish,metadataOk
+ sourceCode,republishFrom,videoCode,isMadeByMe,canRepublish,hasComment,over18,madeForKids,canMakeMoney,dontPublish,metadataOk
 }) {
  const failures=[];
+ if(String(hasComment)!=='true')failures.push('comments_permission_not_enabled');
  const flagValidation = validateFiloPublishFlags({
   republishFrom,isMadeByMe,canRepublish,over18,madeForKids
  }, { sourceCode });
@@ -4370,6 +4371,7 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     // A native repost is never self-produced; audience labels are explicitly set for this general-content pipeline.
     // detailGate() rejects sources already marked as age-restricted or made exclusively for children.
     setPublishBodyParam(parsedBody, 'isMadeByMe', 'false');
+    setPublishBodyParam(parsedBody, 'hasComment', 'true');
     setPublishBodyParam(parsedBody, 'madeForKids', 'false');
     setPublishBodyParam(parsedBody, 'over18', 'false');
     parsedBody.keys = [...params.keys()];
@@ -4410,6 +4412,7 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     const canRepublish = readParam('canRepublish', 'can_republish');
     const canMakeMoney = readParam('canMakeMoney', 'can_make_money');
     const dontPublish = readParam('dontPublish', 'dont_publish', 'do_not_publish');
+    const hasComment = readParam('hasComment', 'has_comment');
     const over18 = readParam('over18', 'over_18');
     const madeForKids = readParam('madeForKids', 'made_for_kids');
     const outgoingTitle = readParam('title', 'videoTitle', 'video_title') || '';
@@ -4427,7 +4430,7 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
       outgoingDescription.length <= 1100 && !metadataRisk && !hasExternalLink;
     const frameOk = selectedFrame.startsWith('data:image/') && selectedFrame.length > 1000;
     const guardFailures = buildNativePublishGuardFailures({
-      sourceCode:code,republishFrom,videoCode,isMadeByMe,canRepublish,over18,madeForKids,canMakeMoney,dontPublish,metadataOk
+      sourceCode:code,republishFrom,videoCode,isMadeByMe,canRepublish,hasComment,over18,madeForKids,canMakeMoney,dontPublish,metadataOk
     });
     const requestOk = guardFailures.length === 0;
 
@@ -4466,8 +4469,11 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
       republishFrom,
       canRepublish,
       canMakeMoney,
+      hasComment,
       over18,
       madeForKids,
+      publicationFlags: { hasComment, madeForKids, over18 },
+      publicationFlagsValidated: hasComment === 'true' && over18 === 'false' && madeForKids === 'false',
       audienceFlagsValidated: over18 === 'false' && madeForKids === 'false',
       dontPublish,
       guardPassed: requestOk
@@ -4609,10 +4615,102 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     if (publicUrl) {
       result.status = 'public_verified';
       result.publicUrl = publicUrl;
+      result.publicationFlagsRepair = await verifyAndRepairPublishedVideoFlags(
+        page,
+        publishPayload.newVideoCode,
+        repostMetadata.title
+      ).catch(error => ({
+        verified: false,
+        error: String(error && error.message || error).slice(0, 300)
+      }));
     }
   }
 
   return result;
+}
+
+async function verifyAndRepairPublishedVideoFlags(page, code, expectedTitle) {
+  if (!code || !expectedTitle) throw new Error('published_video_identity_missing');
+  const editUrl = BASE + '/video/edit?c=' + encodeURIComponent(code);
+  const waitForEditForm = async () => {
+    await page.waitForFunction((fragment) => {
+      const title = document.querySelector('input[name="title"]');
+      return Boolean(
+        title &&
+        title.value.trim().length > 0 &&
+        title.value.includes(fragment) &&
+        document.querySelector('#hasComment') &&
+        document.querySelector('#madeForKids') &&
+        document.querySelector('#over18')
+      );
+    }, expectedTitle, { timeout: 30000 });
+  };
+  const readFlags = () => page.evaluate(() => ({
+    videoCode: new URL(location.href).searchParams.get('c') || '',
+    title: document.querySelector('input[name="title"]')?.value || '',
+    hasComment: Boolean(document.querySelector('#hasComment')?.checked),
+    madeForKids: Boolean(document.querySelector('#madeForKids')?.checked),
+    over18: Boolean(document.querySelector('#over18')?.checked)
+  }));
+
+  await page.goto(editUrl, { waitUntil: 'domcontentloaded', timeout: 20000 });
+  await waitForEditForm();
+  const before = await readFlags();
+  if (before.videoCode !== code) throw new Error('published_video_edit_code_mismatch');
+  const normalizedExpectedTitle = normalizeComparable(expectedTitle);
+  if (!normalizeComparable(before.title).includes(normalizedExpectedTitle)) {
+    throw new Error('published_video_edit_title_mismatch');
+  }
+
+  const changed = before.hasComment !== true ||
+    before.madeForKids !== false ||
+    before.over18 !== false;
+  let saveHttpStatus = null;
+  if (changed) {
+    await setAndVerifyFiloCheckbox(page, '#hasComment', true);
+    await setAndVerifyFiloCheckbox(page, '#madeForKids', false);
+    await setAndVerifyFiloCheckbox(page, '#over18', false);
+
+    const responsePromise = page.waitForResponse(response => {
+      try {
+        const url = new URL(response.url());
+        return url.hostname === 'ifilo.net' &&
+          url.pathname === '/api/v1/video/edit' &&
+          response.request().method() === 'PUT';
+      } catch { return false; }
+    }, { timeout: 15000 }).catch(() => null);
+
+    const saveButton = page.locator('button.saveEditVideo:visible').first();
+    if (!(await saveButton.isVisible().catch(() => false)) ||
+        !(await saveButton.isEnabled().catch(() => false))) {
+      throw new Error('published_video_edit_save_not_ready');
+    }
+    await saveButton.click();
+    const saveResponse = await responsePromise;
+    saveHttpStatus = saveResponse ? saveResponse.status() : null;
+    if (!saveResponse || saveHttpStatus < 200 || saveHttpStatus >= 400) {
+      throw new Error('published_video_edit_save_unconfirmed');
+    }
+
+    await page.goto(editUrl, { waitUntil: 'domcontentloaded', timeout: 20000 });
+    await waitForEditForm();
+  }
+
+  const after = await readFlags();
+  const verified = after.videoCode === code &&
+    normalizeComparable(after.title).includes(normalizedExpectedTitle) &&
+    after.hasComment === true &&
+    after.madeForKids === false &&
+    after.over18 === false;
+
+  return {
+    videoCode: code,
+    before,
+    after,
+    changed,
+    saveHttpStatus,
+    verified
+  };
 }
 
 async function verifyPublicVideo(page, code, expectedTitle) {
