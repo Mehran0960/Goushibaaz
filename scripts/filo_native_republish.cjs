@@ -3169,6 +3169,23 @@ function serializeFiloPublishRequestBody(parsed) {
   return null;
 }
 
+async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
+  const checkbox = page.locator(selector).first();
+  await checkbox.waitFor({ state: 'attached', timeout: 12000 });
+  if (!(await checkbox.isVisible().catch(() => false))) {
+    const advancedTab = page.getByText('اطلاعات تکمیلی', { exact: true }).first();
+    if (await advancedTab.isVisible().catch(() => false)) await advancedTab.click();
+  }
+  await checkbox.waitFor({ state: 'visible', timeout: 8000 });
+  if ((await checkbox.isChecked()) !== expectedChecked) {
+    if (expectedChecked) await checkbox.check({ timeout: 7000 });
+    else await checkbox.uncheck({ timeout: 7000 });
+  }
+  const verified = await checkbox.isChecked();
+  if (verified !== expectedChecked) throw new Error('filo_publish_checkbox_state_mismatch:' + selector);
+  return verified;
+}
+
 function buildNativePublishGuardFailures({
  sourceCode,republishFrom,videoCode,isMadeByMe,canRepublish,over18,madeForKids,canMakeMoney,dontPublish,metadataOk
 }) {
@@ -4195,6 +4212,15 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     report.thumbnailButtonUnavailable=true;
   }
 
+  // Explicitly correct the actual form controls, not only the intercepted request.
+  // Filo can prepopulate "made for kids" from source metadata. This general-audience
+  // pipeline must submit with both audience restrictions disabled.
+  const publicationCheckboxes = {
+    madeForKids: await setAndVerifyFiloCheckbox(page, '#madeForKids', false),
+    over18: await setAndVerifyFiloCheckbox(page, '#over18', false)
+  };
+  report.publicationCheckboxes = publicationCheckboxes;
+
   // Refresh native repost permission immediately before submission. The scheduler
   // and Filo's own upload-limit response determine the next eligible opportunity.
   if (typeof beforeSubmit === 'function') await beforeSubmit();
@@ -4290,6 +4316,7 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
       coverDimensions,
       coverAspectRatio: coverAspectRatio || null,
       coverAspectOk,
+      publicationCheckboxes,
       requestBodyFormat: parsedBody.format,
       requestContentType: parsedBody.contentType || null,
       requestBodyKeys: parsedBody.keys.slice(0, 40),
@@ -5641,6 +5668,7 @@ module.exports = {
   parseMultipartPublishBody,
   getPublishBodyParam,
   setPublishBodyParam,
+  setAndVerifyFiloCheckbox,
   serializeFiloPublishRequestBody,
   setJsonPublishBodyField,
   safeApiDiagnosticValue,

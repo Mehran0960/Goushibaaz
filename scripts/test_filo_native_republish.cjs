@@ -31,6 +31,7 @@ const {
   parseMultipartPublishBody,
   getPublishBodyParam,
   setPublishBodyParam,
+  setAndVerifyFiloCheckbox,
   serializeFiloPublishRequestBody,
   setJsonPublishBodyField,
   safeApiDiagnosticValue,
@@ -2121,6 +2122,10 @@ const multipartBody = [
   'Content-Disposition: form-data; name="over18"',
   '',
   'false',
+  '--' + multipartBoundary,
+  'Content-Disposition: form-data; name="madeForKids"',
+  '',
+  'false',
   '--' + multipartBoundary + '--',
   ''
 ].join('\r\n');
@@ -2131,9 +2136,22 @@ assert.equal(multipartPublishBody.format, 'multipart');
 assert.equal(getPublishBodyParam(multipartPublishBody.params, 'republish_from'), 'Source03');
 assert.equal(getPublishBodyParam(multipartPublishBody.params, 'video_code'), 'NewVid03');
 assert.deepEqual([...parseMultipartPublishBody(multipartBody, multipartBoundary).keys()],
-  ['republishFrom', 'videoCode', 'canRepublish', 'canMakeMoney', 'over18']);
+  ['republishFrom', 'videoCode', 'canRepublish', 'canMakeMoney', 'over18', 'madeForKids']);
 assert.equal(setPublishBodyParam(multipartPublishBody, 'over18', 'false'), true);
+assert.equal(getPublishBodyParam(multipartPublishBody.params, 'madeForKids'), 'false');
+assert.equal(setPublishBodyParam(multipartPublishBody, 'madeForKids', 'false'), true);
 assert.equal(setPublishBodyParam(multipartPublishBody, 'over18', 'true'), false);
+
+const multipartKidsChecked = parseFiloPublishRequestBody([
+  '--' + multipartBoundary,
+  'Content-Disposition: form-data; name="madeForKids"',
+  '',
+  'true',
+  '--' + multipartBoundary + '--',
+  ''
+].join('\\r\\n'), 'multipart/form-data; boundary=' + multipartBoundary);
+assert.equal(setPublishBodyParam(multipartKidsChecked, 'madeForKids', 'false'), false,
+  'a checked children-only flag in a multipart request must fail closed');
 
 assert.deepEqual(buildNativePublishGuardFailures({...safePublishContext,metadataOk:false}),
   ['metadata_policy_guard_failed'],
@@ -3007,7 +3025,37 @@ async function testPortraitCoverComposition() {
   }
 }
 
+async function testNativeAudienceCheckboxes() {
+  const browser = await chromium.launch({ headless: true });
+  try {
+    const page = await browser.newPage();
+    await page.setContent(`
+      <button type="button" id="advanced">اطلاعات تکمیلی</button>
+      <section id="advanced-panel" hidden>
+        <label><input id="madeForKids" type="checkbox" checked> مخصوص کودکان</label>
+        <label><input id="over18" type="checkbox" checked> محدودیت زیر ۱۸ سال</label>
+      </section>
+      <label><input id="allowComments" type="checkbox" checked> اجازه ثبت نظر</label>
+      <script>
+        document.getElementById('advanced').addEventListener('click', () => {
+          document.getElementById('advanced-panel').hidden = false;
+        });
+      </script>
+    `);
+    assert.equal(await page.locator('#madeForKids').isChecked(), true);
+    assert.equal(await setAndVerifyFiloCheckbox(page, '#madeForKids', false), false);
+    assert.equal(await setAndVerifyFiloCheckbox(page, '#over18', false), false);
+    assert.equal(await page.locator('#madeForKids').isChecked(), false);
+    assert.equal(await page.locator('#over18').isChecked(), false);
+    assert.equal(await page.locator('#allowComments').isChecked(), true,
+      'the comments permission must remain unchanged');
+  } finally {
+    await browser.close();
+  }
+}
+
 async function runAsyncTests() {
+  await testNativeAudienceCheckboxes();
   await testPublicationPacingWait();
   await testPortraitCoverComposition();
   console.log('FILO_NATIVE_REPUBLISH_TESTS_PASSED');
