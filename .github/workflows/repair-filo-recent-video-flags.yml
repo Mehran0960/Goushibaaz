@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: 22
           package-manager-cache: false
-      - name: Repair recent general-audience videos only
+      - name: Repair every account video individually, without republishing
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
@@ -35,8 +35,7 @@ jobs:
           const {chromium}=require('playwright');
           const {login}=require('./scripts/filo_native_republish.cjs');
           const fs=require('fs');
-          const childPattern=/(?:برنامه\s*کودک|کودکانه|آهنگ\s*کودکانه|کارتون|باب\s*اسفنجی|کوکوملون|ناستیا|ولاد\s*و\s*نیکی|نی\s*نی\s*کوچولو|سگهای\s*نگهبان|دختر\s*کفشدوزکی|تام\s*و\s*جری|اسباب\s*بازی|نقاشی\s*کودکانه)/iu;
-          const report={authenticated:false,totalListed:0,pagesFetched:[],listingComplete:false,processed:[],note:'All own-video archive pages are scanned from page 1 to the end. Clearly child-directed videos are skipped to avoid incorrect audience labeling. Only /api/v1/video/edit is used; no publish/repost requests.'};
+          const report={authenticated:false,totalListed:0,pagesFetched:[],listingComplete:false,processed:[],note:'All own-video archive pages are scanned from page 1 to the end. No title-based exclusions are applied. Each editable video is saved individually and reloaded for verification. Only /api/v1/video/edit is used; no publish/repost requests.'};
           (async()=>{
             const browser=await chromium.launch({headless:true});
             const context=await browser.newContext({locale:'fa-IR'});
@@ -73,7 +72,6 @@ jobs:
               for(const video of videos){
                 const row={pageNo:video.pageNo,code:video.code,title:video.title,kidGroupTitle:video.kidGroupTitle};
                 if(!video.canEdit){row.status='skipped_not_editable';report.processed.push(row);continue;}
-                if(childPattern.test(video.title+' '+video.kidGroupTitle)){row.status='skipped_child_directed_title';report.processed.push(row);continue;}
                 try{
                   const editUrl='https://ifilo.net/video/edit?c='+encodeURIComponent(video.code);
                   await page.goto(editUrl,{waitUntil:'domcontentloaded',timeout:20000});
@@ -106,7 +104,7 @@ jobs:
                 }catch(e){row.status='error';row.error=String(e.message||e).slice(0,250);}
                 report.processed.push(row);
               }
-              report.summary={corrected:report.processed.filter(x=>x.status==='corrected_and_verified').length,alreadyCorrect:report.processed.filter(x=>x.status==='already_correct').length,skippedChild:report.processed.filter(x=>x.status==='skipped_child_directed_title').length,errors:report.processed.filter(x=>x.status==='error'||x.status==='verification_failed').length};
+              report.summary={corrected:report.processed.filter(x=>x.status==='corrected_and_verified').length,alreadyCorrect:report.processed.filter(x=>x.status==='already_correct').length,errors:report.processed.filter(x=>x.status==='error'||x.status==='verification_failed').length};
               fs.mkdirSync('out',{recursive:true});fs.writeFileSync('out/filo-recent-flags-repair.json',JSON.stringify(report,null,2));
               console.log('FILO_RECENT_FLAGS '+JSON.stringify(report.summary));
             }catch(e){
