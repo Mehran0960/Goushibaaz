@@ -3171,7 +3171,7 @@ function serializeFiloPublishRequestBody(parsed) {
 
 async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
   const semanticTarget = selector === '#madeForKids'
-    ? /(?:مخصوص|مناسب|ویژه)?\\s*(?:کودک|کودکان)|ساخته\\s*شده\\s*برای\\s*کودکان/iu
+    ? /(?:کودک|کودکان|اطفال|طفل)/iu
     : selector === '#over18'
       ? /(?:زیر|بالای|محدودیت|رده.?سنی).{0,24}(?:۱۸|18)|(?:۱۸|18).{0,24}(?:سال|سن|بزرگسال)/iu
       : null;
