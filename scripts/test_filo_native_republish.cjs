@@ -3027,6 +3027,7 @@ async function testPortraitCoverComposition() {
 }
 
 async function testNativeAudienceCheckboxes() {
+  const { chromium } = require('playwright');
   const browser = await chromium.launch({ headless: true });
   try {
     const page = await browser.newPage();
