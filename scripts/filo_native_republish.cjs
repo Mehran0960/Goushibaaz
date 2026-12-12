@@ -3174,8 +3174,10 @@ function serializeFiloPublishRequestBody(parsed) {
 }
 
 async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
-  const semanticTarget = selector === '#madeForKids'
-    ? /(?:کودک|کودکان|اطفال|طفل)/iu
+  const semanticTarget = selector === '#hasComment'
+    ? /(?:اجازه.{0,16}ثبت نظر|ثبت نظر توسط کاربرا|ثبت نظر)/iu
+    : selector === '#madeForKids'
+      ? /(?:کودک|کودکان|اطفال|طفل)/iu
     : selector === '#over18'
       ? /(?:زیر|بالای|محدودیت|رده.?سنی).{0,24}(?:۱۸|18)|(?:۱۸|18).{0,24}(?:سال|سن|بزرگسال)/iu
       : null;
@@ -3264,9 +3266,11 @@ async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
   const routeUi = await page.evaluate((targetSelector) => {
     const path = location.pathname || '';
     const controls = [...document.querySelectorAll('input[type="checkbox"], [role="checkbox"]')];
-    const pattern = targetSelector === '#madeForKids'
-      ? /(?:کودک|کودکان|اطفال|طفل)/iu
-      : /(?:زیر|بالای|محدودیت|رده.?سنی).{0,24}(?:۱۸|18)|(?:۱۸|18).{0,24}(?:سال|سن|بزرگسال)/iu;
+    const pattern = targetSelector === '#hasComment'
+      ? /(?:اجازه.{0,16}ثبت نظر|ثبت نظر توسط کاربرا|ثبت نظر)/iu
+      : targetSelector === '#madeForKids'
+        ? /(?:کودک|کودکان|اطفال|طفل)/iu
+        : /(?:زیر|بالای|محدودیت|رده.?سنی).{0,24}(?:۱۸|18)|(?:۱۸|18).{0,24}(?:سال|سن|بزرگسال)/iu;
     const hasAudienceControl = controls.some(element => {
       const labelText = element.labels
         ? [...element.labels].map(label => label.innerText || label.textContent || '').join(' ')
@@ -4340,6 +4344,7 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
   // Filo can prepopulate "made for kids" from source metadata. This general-audience
   // pipeline must submit with both audience restrictions disabled.
   const publicationCheckboxes = {
+    hasComment: await setAndVerifyFiloCheckbox(page, '#hasComment', true),
     madeForKids: await setAndVerifyFiloCheckbox(page, '#madeForKids', false),
     over18: await setAndVerifyFiloCheckbox(page, '#over18', false)
   };
