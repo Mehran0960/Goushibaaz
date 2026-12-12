@@ -3254,6 +3254,35 @@ async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
     }
   }
 
+  // The native repost route currently exposes only the comments checkbox;
+  // audience flags are carried by the publish request, not by visible form controls.
+  // Skip only when the live DOM confirms there is no audience checkbox at all.
+  const routeUi = await page.evaluate((targetSelector) => {
+    const path = location.pathname || '';
+    const controls = [...document.querySelectorAll('input[type="checkbox"], [role="checkbox"]')];
+    const pattern = targetSelector === '#madeForKids'
+      ? /(?:کودک|کودکان|اطفال|طفل)/iu
+      : /(?:زیر|بالای|محدودیت|رده.?سنی).{0,24}(?:۱۸|18)|(?:۱۸|18).{0,24}(?:سال|سن|بزرگسال)/iu;
+    const hasAudienceControl = controls.some(element => {
+      const labelText = element.labels
+        ? [...element.labels].map(label => label.innerText || label.textContent || '').join(' ')
+        : '';
+      const nearbyText = [
+        labelText,
+        element.getAttribute('aria-label') || '',
+        element.id || '',
+        element.getAttribute('name') || '',
+        element.parentElement && element.parentElement.innerText || '',
+        element.parentElement && element.parentElement.parentElement && element.parentElement.parentElement.innerText || ''
+      ].join(' ').replace(/[_-]/g, ' ');
+      return pattern.test(nearbyText);
+    });
+    return { path, hasAudienceControl };
+  }, selector).catch(() => ({ path: '', hasAudienceControl: true }));
+  if (routeUi.path.startsWith('/republish/') && !routeUi.hasAudienceControl) {
+    return false;
+  }
+
   const diagnostics = await page.evaluate(() => {
     const controls = [...document.querySelectorAll('input, [role="checkbox"], label, button, [role="tab"]')]
       .slice(0, 80)
