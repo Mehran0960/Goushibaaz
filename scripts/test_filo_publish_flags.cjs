@@ -1,7 +1,11 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const { validateFiloPublishFlags } = require('./filo_publish_flags.cjs');
+const { validateFiloPublishFlags, readNestedPublishField, readPublishFlag } = require('./filo_publish_flags.cjs');
+
+assert.equal(readPublishFlag(readNestedPublishField({ data: { has_comment: 'true' } }, 'hasComment')), true);
+assert.equal(readPublishFlag(readNestedPublishField({ hasComment: 'false' }, 'hasComment')), false);
+assert.equal(readPublishFlag(readNestedPublishField({ hasComment: 1 }, 'hasComment')), true);
 
 const nativeSafe = validateFiloPublishFlags({
   republishFrom: 'Source001', isMadeByMe: 'false', madeForKids: 'false',
