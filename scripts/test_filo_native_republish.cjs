@@ -3074,6 +3074,24 @@ async function testNativeAudienceCheckboxes() {
     assert.equal(await renamedPage.locator('#audience-kids').isChecked(), false);
     assert.equal(await renamedPage.locator('#audience-age').isChecked(), false);
     await renamedPage.close();
+
+    // Regression: the production form may visually hide the native input
+    // while leaving its associated label as the only clickable control.
+    const hiddenInputPage = await browser.newPage();
+    await hiddenInputPage.setContent(`
+      <label><input id="hiddenKids" type="checkbox" style="display:none" checked> این ویدیو مخصوص کودکان ساخته شده است</label>
+      <label><input id="hiddenAge" type="checkbox" style="display:none" checked> این ویدیو برای افراد زیر ۱۸ سال مناسب است</label>
+      <label><input id="comments" type="checkbox" checked> اجازه ثبت نظر</label>
+    `);
+    assert.equal(await setAndVerifyFiloCheckbox(hiddenInputPage, '#madeForKids', false), false,
+      'a visually hidden native input must be toggled through its visible label');
+    assert.equal(await setAndVerifyFiloCheckbox(hiddenInputPage, '#over18', false), false,
+      'the age restriction must also be toggled through its visible label');
+    assert.equal(await hiddenInputPage.locator('#hiddenKids').isChecked(), false);
+    assert.equal(await hiddenInputPage.locator('#hiddenAge').isChecked(), false);
+    assert.equal(await hiddenInputPage.locator('#comments').isChecked(), true,
+      'unrelated settings must remain unchanged');
+    await hiddenInputPage.close();
   } finally {
     await browser.close();
   }
