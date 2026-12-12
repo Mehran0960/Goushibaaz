@@ -1,0 +1,110 @@
+name: Repair recent Filo video flags
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/repair-filo-recent-video-flags.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: filo-recent-video-flags-repair
+  cancel-in-progress: false
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Repair recent general-audience videos only
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright >/dev/null
+          npx playwright install chromium >/dev/null
+          node <<'NODE'
+          const {chromium}=require('playwright');
+          const {login}=require('./scripts/filo_native_republish.cjs');
+          const fs=require('fs');
+          const childPattern=/(?:برنامه\s*کودک|کودکانه|آهنگ\s*کودکانه|کارتون|باب\s*اسفنجی|کوکوملون|ناستیا|ولاد\s*و\s*نیکی|نی\s*نی\s*کوچولو|سگهای\s*نگهبان|دختر\s*کفشدوزکی|تام\s*و\s*جری|اسباب\s*بازی|نقاشی\s*کودکانه)/iu;
+          const report={authenticated:false,totalListed:0,processed:[],note:'Only the newest page (up to 24 videos) is checked. Child-directed titles are skipped. Only /api/v1/video/edit is used; no publish/repost requests.'};
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            const context=await browser.newContext({locale:'fa-IR'});
+            const page=await context.newPage();
+            page.setDefaultTimeout(15000);
+            try{
+              const auth=await login(page);
+              report.authenticated=!!auth.authenticated;
+              await page.goto('https://ifilo.net/my/videos',{waitUntil:'domcontentloaded',timeout:20000});
+              await page.waitForTimeout(2500);
+              const videos=await page.evaluate(async()=>{
+                const r=await fetch('/api/v1/my/videos',{method:'POST',credentials:'include',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({page:1,rowCount:24,filter:'new',videoType:'all'})});
+                if(!r.ok)throw new Error('own_videos_http_'+r.status);
+                const j=await r.json();
+                return (j.items||[]).map(v=>({code:v.video_code,title:v.title||'',canEdit:Number(v.can_edit)===1}));
+              });
+              report.totalListed=videos.length;
+              for(const video of videos){
+                const row={code:video.code,title:video.title};
+                if(!video.canEdit){row.status='skipped_not_editable';report.processed.push(row);continue;}
+                if(childPattern.test(video.title)){row.status='skipped_child_directed_title';report.processed.push(row);continue;}
+                try{
+                  const editUrl='https://ifilo.net/video/edit?c='+encodeURIComponent(video.code);
+                  await page.goto(editUrl,{waitUntil:'domcontentloaded',timeout:20000});
+                  await page.waitForFunction(()=>{const t=document.querySelector('input[name="title"]');return !!t&&t.value.trim().length>0&&!!document.querySelector('#hasComment')&&!!document.querySelector('#madeForKids')&&!!document.querySelector('#over18');},null,{timeout:20000});
+                  const read=()=>page.evaluate(()=>({title:document.querySelector('input[name="title"]')?.value||'',hasComment:!!document.querySelector('#hasComment')?.checked,madeForKids:!!document.querySelector('#madeForKids')?.checked,over18:!!document.querySelector('#over18')?.checked,videoCode:document.querySelector('input[name="videoCode"]')?.value||''}));
+                  row.before=await read();
+                  if(row.before.videoCode!==video.code||row.before.title!==video.title)throw new Error('video_identity_mismatch');
+                  if(row.before.hasComment===true&&row.before.madeForKids===false&&row.before.over18===false){row.status='already_correct';row.after=row.before;report.processed.push(row);continue;}
+                  await page.evaluate(()=>{
+                    const targets={hasComment:true,madeForKids:false,over18:false};
+                    for(const [id,target] of Object.entries(targets)){
+                      const el=document.getElementById(id);
+                      if(!el)throw new Error('missing_checkbox_'+id);
+                      if(Boolean(el.checked)!==target)el.click();
+                    }
+                  });
+                  await page.waitForTimeout(250);
+                  const toggled=await read();
+                  if(toggled.hasComment!==true||toggled.madeForKids!==false||toggled.over18!==false)throw new Error('checkbox_state_mismatch_before_save');
+                  const responsePromise=page.waitForResponse(res=>{try{const u=new URL(res.url());return u.hostname==='ifilo.net'&&u.pathname==='/api/v1/video/edit'&&res.request().method()==='PUT';}catch{return false;}},{timeout:15000}).catch(()=>null);
+                  await page.locator('button.saveEditVideo:visible').first().click();
+                  const response=await responsePromise;
+                  row.saveHttpStatus=response?response.status():null;
+                  await page.waitForTimeout(600);
+                  await page.goto(editUrl,{waitUntil:'domcontentloaded',timeout:20000});
+                  await page.waitForFunction(()=>{const t=document.querySelector('input[name="title"]');return !!t&&t.value.trim().length>0&&!!document.querySelector('#hasComment');},null,{timeout:20000});
+                  row.after=await read();
+                  row.verified=row.after.videoCode===video.code&&row.after.hasComment===true&&row.after.madeForKids===false&&row.after.over18===false;
+                  row.status=row.verified?'corrected_and_verified':'verification_failed';
+                }catch(e){row.status='error';row.error=String(e.message||e).slice(0,250);}
+                report.processed.push(row);
+              }
+              report.summary={corrected:report.processed.filter(x=>x.status==='corrected_and_verified').length,alreadyCorrect:report.processed.filter(x=>x.status==='already_correct').length,skippedChild:report.processed.filter(x=>x.status==='skipped_child_directed_title').length,errors:report.processed.filter(x=>x.status==='error'||x.status==='verification_failed').length};
+              fs.mkdirSync('out',{recursive:true});fs.writeFileSync('out/filo-recent-flags-repair.json',JSON.stringify(report,null,2));
+              console.log('FILO_RECENT_FLAGS '+JSON.stringify(report.summary));
+            }catch(e){
+              report.failure=String(e.message||e).slice(0,400);
+              fs.mkdirSync('out',{recursive:true});fs.writeFileSync('out/filo-recent-flags-repair.json',JSON.stringify(report,null,2));
+              throw e;
+            }finally{await context.clearCookies();await browser.close();}
+          })().catch(e=>{console.error('FILO_RECENT_FLAGS_FAILED '+String(e.message||e));process.exit(1)});
+          NODE
+      - name: Upload repair report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: filo-recent-flags-repair-${{ github.run_id }}
+          path: out/filo-recent-flags-repair.json
+          if-no-files-found: warn
+          retention-days: 7
