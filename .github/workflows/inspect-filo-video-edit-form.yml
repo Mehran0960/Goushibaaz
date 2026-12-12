@@ -46,9 +46,10 @@ jobs:
               report.login=await login(page);
               await page.goto('https://ifilo.net/my/videos',{waitUntil:'domcontentloaded',timeout:20000});
               await page.waitForTimeout(5000);
-              const edit=page.getByText('ویرایش',{exact:true}).first();
-              await edit.waitFor({state:'visible',timeout:15000});
-              await edit.click();
+              const editHref=await page.locator('a[href^="/video/edit?c="]').first().getAttribute('href',{timeout:15000});
+              if(!editHref) throw new Error('No edit link found on own-videos page.');
+              report.editHref=editHref;
+              await page.goto('https://ifilo.net'+editHref,{waitUntil:'domcontentloaded',timeout:20000});
               await page.waitForTimeout(2500);
               report.form=await page.evaluate(()=>({
                 url:location.href,path:location.pathname,title:document.title,
