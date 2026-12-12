@@ -16,7 +16,7 @@ const {
   evaluatePublicationCadence
 } = require('./filo_publication_cadence.cjs');
 const { inspectFiloUrlImportCandidate, isVerticalMediaForUrlImport } = require('./filo_url_import.cjs');
-const { validateFiloPublishFlags } = require('./filo_publish_flags.cjs');
+const { validateFiloPublishFlags, readNestedPublishField, readPublishFlag } = require('./filo_publish_flags.cjs');
 const { DEFAULT_LOOKBACK_HOURS, isPublishedWithinLookback, parsePublicationTimestamp } = require('./recent_publication.cjs');
 const {
   selectNextOriginalPuzzleCandidate,
@@ -1924,6 +1924,7 @@ async function main() {
     // This workflow republishes licensed third-party media, not self-produced videos.
     // It only selects general-audience content, so enforce and verify these states explicitly.
     const publicationCheckboxes = {
+      hasComment: await setAndVerifyFiloCheckbox(page, '#hasComment', true),
       isMadeByMe: await setAndVerifyFiloCheckbox(page, '#isMadeByMe', false),
       madeForKids: await setAndVerifyFiloCheckbox(page, '#madeForKids', false),
       over18: await setAndVerifyFiloCheckbox(page, '#over18', false),
@@ -1958,7 +1959,15 @@ async function main() {
       }
       let validation;
       try {
-        validation = validateFiloPublishFlags(JSON.parse(request.postData() || 'null'));
+        const payload = JSON.parse(request.postData() || 'null');
+        validation = validateFiloPublishFlags(payload);
+        const hasComment = readPublishFlag(readNestedPublishField(payload, 'hasComment'));
+        validation = {
+          ...validation,
+          ok: validation.ok && hasComment === true,
+          failures: hasComment === true ? validation.failures : [...(validation.failures || []), 'comments_permission_not_enabled'],
+          flags: { ...(validation.flags || {}), hasComment }
+        };
       } catch {
         validation = { ok: false, failures: ['publish_payload_not_valid_json'], flags: null };
       }
