@@ -334,7 +334,7 @@ function reliableFeedAgeBounds(item, now = Date.now()) {
     }
 
     const relativeMatch = unitPattern => raw.match(
-      new RegExp('(' + numberToken + ')\\s*(?:' + unitPattern + ')(?:\\s*(?:پیش|قبل(?:تر)?|گذشته|ago))?', 'iu')
+      new RegExp('(' + numberToken + ')\s*(?:' + unitPattern + ')(?:\s*(?:پیش|قبل(?:تر)?|گذشته|ago))?', 'iu')
     );
     const units = [
       { key: 'year', match: relativeMatch('سال|سال‌ها|year|years|yr|yrs'), multiplier: 365 * 24, precisionHours: 14 * 24 },
@@ -583,11 +583,11 @@ function editorialCandidatePrefilterReason(item) {
     item && item.category_title,
     item && item.category,
     item && item.feed_tag_label
-  ].filter(Boolean).join(' ').replace(/\\s+/g, ' ').trim();
+  ].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
   if (!text) return 'editorial_metadata_missing';
 
   if (classifyAudienceFit(item).label === 'crime_or_incident_news' ||
-      /(?:اعتراف\s+(?:به\s+)?قتل|قتل|جنایت|آدم[\\s‌-]*ربایی|سوءقصد|تیراندازی|کشته\\s*شد|جسد|اعدام|قتل\s*عام|تصادف\s*مرگبار|حادثه\s*مرگبار|murder|homicide|dead\\s*body|execution)/iu.test(text)) {
+      /(?:اعتراف\s+(?:به\s+)?قتل|قتل|جنایت|آدم[\s‌-]*ربایی|سوءقصد|تیراندازی|کشته\s*شد|جسد|اعدام|قتل\s*عام|تصادف\s*مرگبار|حادثه\s*مرگبار|murder|homicide|dead\s*body|execution)/iu.test(text)) {
     return 'crime_or_tragedy_reporting';
   }
   if (/(?:تبلیغ|اسپانسر|کد\s*تخفیف|فروش\s*ویژه|لینک\s*خرید|برای\s*خرید|ثبت.?نام\s*کنید|sponsored|affiliate|promo\s*code|buy\s*now|shop\s*now)/iu.test(text)) {
@@ -3171,7 +3171,7 @@ function serializeFiloPublishRequestBody(parsed) {
 
 async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
   const semanticTarget = selector === '#madeForKids'
-    ? /(?:مخصوص|مناسب|ویژه)?\\s*(?:کودک|کودکان)|ساخته\\s*شده\\s*برای\\s*کودکان/iu
+    ? /(?:مخصوص|مناسب|ویژه)?\s*(?:کودک|کودکان)|ساخته\s*شده\s*برای\s*کودکان/iu
     : selector === '#over18'
       ? /(?:زیر|بالای|محدودیت|رده.?سنی).{0,18}(?:۱۸|18)|(?:۱۸|18).{0,18}(?:سال|سن|بزرگسال)/iu
       : null;
