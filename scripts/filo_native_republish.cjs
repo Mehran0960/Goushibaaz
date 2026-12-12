@@ -3143,7 +3143,7 @@ function setPublishBodyParam(parsed, key, value) {
     return getPublishBodyParam(parsed.params, key) === expected;
   }
   if (parsed.format === 'json') {
-    if (!setJsonPublishBodyField(parsed.json, key, expected)) return false;
+    if (!setJsonPublishBodyField(parsed.json, existingKey || key, expected)) return false;
   } else if (parsed.format === 'urlencoded') {
     parsed.params.set(existingKey || key, expected);
     parsed.keys = [...parsed.params.keys()];
