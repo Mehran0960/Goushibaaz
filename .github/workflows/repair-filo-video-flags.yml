@@ -74,7 +74,7 @@ jobs:
               }else report.save={responseObserved:false};
               await page.waitForTimeout(1500);
               await page.goto(editUrl,{waitUntil:'domcontentloaded',timeout:20000});
-              await page.locator('#hasComment').waitFor({state:'attached',timeout:15000});
+              await page.waitForFunction(()=>{const t=document.querySelector('input[name="title"]');return !!t&&t.value.trim().length>0&&!!document.querySelector('#hasComment')&&!!document.querySelector('#madeForKids')&&!!document.querySelector('#over18');},null,{timeout:20000});
               report.after=await readFlags();
               report.verified=report.after.videoCode===videoCode&&report.after.hasComment===true&&report.after.madeForKids===false&&report.after.over18===false;
               fs.mkdirSync('out',{recursive:true});fs.writeFileSync('out/filo-video-flags-repair.json',JSON.stringify(report,null,2));
