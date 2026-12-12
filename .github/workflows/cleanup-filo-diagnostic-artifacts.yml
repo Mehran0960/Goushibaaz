@@ -21,12 +21,12 @@ jobs:
             const owner = context.repo.owner;
             const repo = context.repo.repo;
             const targetWorkflow = '.github/workflows/inspect-filo-video-edit-form.yml';
-            const protectedArtifactIds = new Set([16606478288]);
+            const protectedArtifactIds = new Set([16606478288,16606213702,16607116315,16606997090,16606842836]);
             for (let attempt = 0; attempt < 18; attempt++) {
               const runs = await github.rest.actions.listWorkflowRuns({owner, repo, workflow_id: targetWorkflow, per_page: 20});
               const active = runs.data.workflow_runs.some(r => ['queued','in_progress','pending','requested','waiting'].includes(r.status));
               const artifacts = await github.rest.actions.listArtifactsForRepo({owner, repo, per_page: 100});
-              const doomed = artifacts.data.artifacts.filter(a => protectedArtifactIds.has(a.id) || a.name.startsWith('filo-edit-form-'));
+              const doomed = artifacts.data.artifacts.filter(a => protectedArtifactIds.has(a.id) || ['filo-edit-form-','filo-video-edit-inspection-','filo-video-list-scan-','filo-all-videos-'].some(prefix => a.name.startsWith(prefix)));
               for (const artifact of doomed) {
                 await github.rest.actions.deleteArtifact({owner, repo, artifact_id: artifact.id});
                 core.info('Deleted diagnostic artifact ' + artifact.id);
