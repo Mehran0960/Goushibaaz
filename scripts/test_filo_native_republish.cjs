@@ -3092,6 +3092,21 @@ async function testNativeAudienceCheckboxes() {
     assert.equal(await hiddenInputPage.locator('#comments').isChecked(), true,
       'unrelated settings must remain unchanged');
     await hiddenInputPage.close();
+
+    // The live native repost route can omit audience controls entirely. In that
+    // case the request-body guard, not a nonexistent UI checkbox, is authoritative.
+    const repostPage = await browser.newPage();
+    await repostPage.setContent(`
+      <label><input id="hasComment" type="checkbox" checked> اجازه ثبت نظر</label>
+    `);
+    await repostPage.evaluate(() => history.replaceState({}, '', '/republish/test-code'));
+    assert.equal(await setAndVerifyFiloCheckbox(repostPage, '#madeForKids', false), false,
+      'the native repost route may omit the kids control');
+    assert.equal(await setAndVerifyFiloCheckbox(repostPage, '#over18', false), false,
+      'the native repost route may omit the age control');
+    assert.equal(await repostPage.locator('#hasComment').isChecked(), true,
+      'the comments checkbox must remain untouched when audience controls are absent');
+    await repostPage.close();
   } finally {
     await browser.close();
   }
