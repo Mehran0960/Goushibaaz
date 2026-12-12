@@ -2550,7 +2550,7 @@ function primaryEditorialTitleSegment(value) {
 
 function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCode = '') {
   const sourceTitleText = String(sourceTitle || '');
-  const keywordTagList = sourceTitleText.split(/[\\/|]/u).filter(part => part.trim()).length >= 4;
+  const keywordTagList = sourceTitleText.split(/[\\/|]/u).filter(part => part.trim()).length >= 6;
   let cleaned = '';
   try { cleaned = primaryEditorialTitleSegment(cleanRepostCaptionTitle(sourceTitle)); } catch { cleaned = ''; }
 
