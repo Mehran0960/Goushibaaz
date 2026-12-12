@@ -334,7 +334,7 @@ function reliableFeedAgeBounds(item, now = Date.now()) {
     }
 
     const relativeMatch = unitPattern => raw.match(
-      new RegExp('(' + numberToken + ')\s*(?:' + unitPattern + ')(?:\s*(?:پیش|قبل(?:تر)?|گذشته|ago))?', 'iu')
+      new RegExp('(' + numberToken + ')\\s*(?:' + unitPattern + ')(?:\\s*(?:پیش|قبل(?:تر)?|گذشته|ago))?', 'iu')
     );
     const units = [
       { key: 'year', match: relativeMatch('سال|سال‌ها|year|years|yr|yrs'), multiplier: 365 * 24, precisionHours: 14 * 24 },
