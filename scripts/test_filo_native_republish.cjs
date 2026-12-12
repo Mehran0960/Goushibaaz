@@ -2089,6 +2089,16 @@ const normalizedJsonPublishBody = JSON.parse(serializeFiloPublishRequestBody(jso
 assert.equal(normalizedJsonPublishBody.data.over18, 'false');
 assert.equal(normalizedJsonPublishBody.data.madeForKids, 'false');
 
+const snakeCaseJsonPublishBody = parseFiloPublishRequestBody(
+  JSON.stringify({ data: { over_18: 'true', made_for_kids: 'true' } }),
+  'application/json'
+);
+assert.equal(setPublishBodyParam(snakeCaseJsonPublishBody, 'over18', 'false'), true);
+assert.equal(setPublishBodyParam(snakeCaseJsonPublishBody, 'madeForKids', 'false'), true);
+const snakeCaseNormalized = JSON.parse(serializeFiloPublishRequestBody(snakeCaseJsonPublishBody));
+assert.equal(snakeCaseNormalized.data.over_18, 'false');
+assert.equal(snakeCaseNormalized.data.made_for_kids, 'false');
+
 const multipartBoundary = '----FiloBoundary123';
 const multipartBody = [
   '--' + multipartBoundary,
