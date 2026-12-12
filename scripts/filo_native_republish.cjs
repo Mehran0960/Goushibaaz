@@ -6,6 +6,7 @@ const crypto = require('node:crypto');
 const { chromium } = require('playwright');
 const { buildTrendWeights, categoryFor } = require('./quality_rank.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
+const { validateFiloPublishFlags } = require('./filo_publish_flags.cjs');
 const { buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction } = require('./editorial_content.cjs');
 const {
   DEFAULT_MIN_PUBLICATION_GAP_MS,
@@ -2206,6 +2207,8 @@ function detailGate(root, video) {
     return { eligible: false, reason: 'filo_daily_upload_limit_reached' };
   }
   if (!isFlag(video.can_republish)) return { eligible: false, reason: 'creator_republish_permission_missing' };
+  if (isFlag(video.over18) || isFlag(video.over_18)) return { eligible: false, reason: 'source_age_restricted' };
+  if (isFlag(video.made_for_kids) || isFlag(video.madeForKids)) return { eligible: false, reason: 'source_made_for_kids' };
   if (video.active !== undefined && !isFlag(video.active)) return { eligible: false, reason: 'source_not_active' };
   if (num(video.status_id) !== 1) return { eligible: false, reason: 'source_status_not_publishable' };
   if (isFlag(video.file_deleted)) return { eligible: false, reason: 'source_file_deleted' };
@@ -3130,6 +3133,29 @@ function setJsonPublishBodyField(json, key, value, depth = 0) {
   return true;
 }
 
+function setPublishBodyParam(parsed, key, value) {
+  if (!parsed || !(parsed.params instanceof Map) || !key) return false;
+  const expected = String(value);
+  const normalizedKey = normalizePublishFieldName(key);
+  const existingKey = [...parsed.params.keys()].find(name => normalizePublishFieldName(name) === normalizedKey);
+  if (parsed.format === 'multipart') {
+    // Do not rebuild multipart bodies; accept them only when the safe value is already present.
+    return getPublishBodyParam(parsed.params, key) === expected;
+  }
+  if (parsed.format === 'json') {
+    if (!setJsonPublishBodyField(parsed.json, key, expected)) return false;
+  } else if (parsed.format === 'urlencoded') {
+    parsed.params.set(existingKey || key, expected);
+    parsed.keys = [...parsed.params.keys()];
+    return true;
+  } else {
+    return false;
+  }
+  parsed.params.set(existingKey || key, expected);
+  parsed.keys = [...parsed.params.keys()];
+  return true;
+}
+
 function serializeFiloPublishRequestBody(parsed) {
   if (!parsed || !(parsed.params instanceof Map)) return null;
   if (parsed.format === 'urlencoded') {
@@ -3144,13 +3170,14 @@ function serializeFiloPublishRequestBody(parsed) {
 }
 
 function buildNativePublishGuardFailures({
- sourceCode,republishFrom,videoCode,isMadeByMe,canRepublish,canMakeMoney,dontPublish,metadataOk
+ sourceCode,republishFrom,videoCode,isMadeByMe,canRepublish,over18,madeForKids,canMakeMoney,dontPublish,metadataOk
 }) {
  const failures=[];
- if(republishFrom!==sourceCode)failures.push('source_code_mismatch');
+ const flagValidation = validateFiloPublishFlags({
+  republishFrom,isMadeByMe,canRepublish,over18,madeForKids
+ }, { sourceCode });
+ failures.push(...flagValidation.failures);
  if(!/^[A-Za-z0-9_-]{5,40}$/.test(String(videoCode||'')))failures.push('new_video_code_invalid');
- if(isMadeByMe!=='false')failures.push('source_is_not_other_user_content');
- if(canRepublish!=='true')failures.push('native_republish_permission_missing');
  if(canMakeMoney!=='true')failures.push('monetization_permission_missing');
  if(dontPublish!=='0')failures.push('source_marked_do_not_publish');
  if(!metadataOk)failures.push('metadata_policy_guard_failed');
@@ -4185,6 +4212,12 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     );
     const params = parsedBody.params;
     const readParam = (...aliases) => getPublishBodyParam(params, ...aliases);
+    // A native repost is never self-produced; audience labels are explicitly set for this general-content pipeline.
+    // detailGate() rejects sources already marked as age-restricted or made exclusively for children.
+    setPublishBodyParam(parsedBody, 'isMadeByMe', 'false');
+    setPublishBodyParam(parsedBody, 'madeForKids', 'false');
+    setPublishBodyParam(parsedBody, 'over18', 'false');
+    parsedBody.keys = [...params.keys()];
     const postedFrame = readParam('selectedFrame', 'selected_frame') || '';
     const preferredSourceFrame = thumbnailSelection.coverFrameDataUrl || postedFrame;
     const thumbnailHeadline = readParam('title', 'videoTitle', 'video_title') || '';
@@ -4222,6 +4255,8 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     const canRepublish = readParam('canRepublish', 'can_republish');
     const canMakeMoney = readParam('canMakeMoney', 'can_make_money');
     const dontPublish = readParam('dontPublish', 'dont_publish', 'do_not_publish');
+    const over18 = readParam('over18', 'over_18');
+    const madeForKids = readParam('madeForKids', 'made_for_kids');
     const outgoingTitle = readParam('title', 'videoTitle', 'video_title') || '';
     const outgoingDescription = readParam('description', 'videoDescription', 'video_description') || '';
     const outgoingTitleComparable = normalizeComparable(outgoingTitle);
@@ -4237,7 +4272,7 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
       outgoingDescription.length <= 1100 && !metadataRisk && !hasExternalLink;
     const frameOk = selectedFrame.startsWith('data:image/') && selectedFrame.length > 1000;
     const guardFailures = buildNativePublishGuardFailures({
-      sourceCode:code,republishFrom,videoCode,isMadeByMe,canRepublish,canMakeMoney,dontPublish,metadataOk
+      sourceCode:code,republishFrom,videoCode,isMadeByMe,canRepublish,over18,madeForKids,canMakeMoney,dontPublish,metadataOk
     });
     const requestOk = guardFailures.length === 0;
 
@@ -4271,8 +4306,13 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
       thumbnailScore: report.thumbnailSelection && report.thumbnailSelection.score || null,
       thumbnailFaceDetected: Boolean(report.thumbnailSelection && report.thumbnailSelection.faceDetected),
       isMadeByMe,
+      isRepost: republishFrom === code && isMadeByMe === 'false',
+      republishFrom,
       canRepublish,
       canMakeMoney,
+      over18,
+      madeForKids,
+      audienceFlagsValidated: over18 === 'false' && madeForKids === 'false',
       dontPublish,
       guardPassed: requestOk
     };
@@ -5600,6 +5640,7 @@ module.exports = {
   parseFiloPublishRequestBody,
   parseMultipartPublishBody,
   getPublishBodyParam,
+  setPublishBodyParam,
   serializeFiloPublishRequestBody,
   setJsonPublishBodyField,
   safeApiDiagnosticValue,
