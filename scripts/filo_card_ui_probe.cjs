@@ -84,7 +84,35 @@ async function inspectCardJavascriptBundles(page) {
         }
         if (hits.length >= 24) break;
       }
-      if (hits.length) matches.push({ url: new URL(url).pathname, hits });
+      const assetPath = new URL(url).pathname;
+      if (hits.length) matches.push({ url: assetPath, hits });
+
+      // Collect only narrowly allowlisted snippets from the edit bundle. This is
+      // source inspection only: no form submission or write request is performed.
+      if ((assetPath.includes('/EditVideo-') || assetPath.includes('/VideoSelector-')) && assetPath.endsWith('.js')) {
+        const schemaPatterns = assetPath.includes('/EditVideo-') ? [
+          'jost_save_cards', 'function Wt', 'function Rt', 'function Ht',
+          'selectedVideo', 'type:`v`', 'type:`f`', 'method:`PUT`',
+          '/api/v1/video/edit', 'cards.push', 'startTime:[', 'function Z(',
+          'cards:Array.isArray'
+        ] : [
+          'selectedVideo', 'video_code', 'videoCode', 'function U(', 'emit(',
+          'videoCode:', 'video_code:'
+        ];
+        const schemaHits = [];
+        for (const token of schemaPatterns) {
+          const start = source.indexOf(token);
+          if (start < 0) continue;
+          const left = Math.max(0, start - 650);
+          const right = Math.min(source.length, start + token.length + 1100);
+          schemaHits.push({
+            token,
+            snippet: source.slice(left, right).replace(/\s+/g, ' ').slice(0, 1500),
+          });
+          if (schemaHits.length >= 16) break;
+        }
+        if (schemaHits.length) matches.push({ url: assetPath, schemaHits });
+      }
     } catch (error) {
       // Keep this diagnostic best-effort; an unavailable asset must not block other inspection.
     }
@@ -327,6 +355,7 @@ async function main() {
       })),
     }));
     report.editPageEvidence = editPageEvidence;
+    report.cardJavascript = await inspectCardJavascriptBundles(page);
     const titleInput = editPageEvidence.inputs.find(input => input.tag === 'input' && input.name === 'title' && input.visible);
     if (!titleInput || !titleInput.value.trim()) {
       console.log('FILO_NATIVE_CARD_UI_EDIT_PAGE_DIAGNOSTIC ' + JSON.stringify({
@@ -334,6 +363,7 @@ async function main() {
         loginVerified: report.loginVerified,
         editResponseStatus: editResponse ? editResponse.status() : null,
         editPageEvidence,
+        cardJavascript: report.cardJavascript,
         blockedWriteRequests: report.blockedWriteRequests,
         allowedReadRequests: report.allowedReadRequests,
         apiDiagnostics,
@@ -341,7 +371,7 @@ async function main() {
         consoleErrors: consoleErrors.slice(0, 20),
         pageErrors: pageErrors.slice(0, 20),
       }));
-      throw new Error('filo_card_probe_edit_form_not_ready');
+      return; // Source inspection remains useful even when Filo does not hydrate this edit form.
     }
 
     const formIdentity = await page.evaluate(() => ({
@@ -493,7 +523,6 @@ async function main() {
     }
     page.off('response', onMyVideoListResponse);
 
-    report.cardJavascript = await inspectCardJavascriptBundles(page);
     report.bodyText = compactText(await page.locator('body').innerText());
     report.bodyText = report.bodyText.slice(-1200);
 
