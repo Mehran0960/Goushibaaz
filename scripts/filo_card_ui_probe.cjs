@@ -369,7 +369,7 @@ async function main() {
       ).evaluateAll(nodes => nodes.slice(0, 60).map(el => ({
         tag: el.tagName.toLowerCase(),
         type: String(el.type || ''),
-        text: String(el.innerText || el.value || '').replace(/\\s+/g, ' ').trim().slice(0, 140),
+        text: String(el.innerText || el.value || '').replace(/\s+/g, ' ').trim().slice(0, 140),
         placeholder: String(el.placeholder || '').slice(0, 100),
       }))).catch(() => []);
     }
