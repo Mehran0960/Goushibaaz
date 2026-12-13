@@ -5,17 +5,19 @@
 - The editor supports two card types: `f` (follow) and `v` (video).
 - Each card has `type`, `startTime` ([hours, minutes, seconds]), `data`, and `position`.
 - The editor caps a video at five cards and exposes a save operation through the video edit API.
-- A read-only probe confirmed the editor tab and selector UI, but did not save anything. In the probe, the video selector did not fully open; therefore the video-card flow is not yet write-verified.
+- Read-only probes confirmed the editor tab, card modal, and video selector. A controlled follow-card pilot was saved and re-read successfully on video Bgt6LRt; metadata remained unchanged and an encrypted rollback snapshot was retained. The video-card type v still requires a positively matched related video.
 
 ## Required execution order
 1. Confirm a unique video code and verify that the video is public and active.
 2. Open that exact video's edit form and verify its title and status.
 3. Read the current video metadata and existing cards.
-4. Add a follow card only if an equivalent one does not already exist.
-5. Add a video card only when a relevant, public video from the same account has been positively identified.
-6. Keep the card count at or below five; use non-overlapping, sensible timestamps before the final seconds of the video.
-7. Save once, then reload the edit form and verify the persisted card list and all pre-existing metadata.
-8. Record a per-video idempotency result so retries cannot create duplicates.
+4. Store the complete edit-form model in the encrypted rollback vault and verify the backup round-trip before any write.
+5. Add a follow card only if an equivalent one does not already exist.
+6. Add a video card only when a relevant, public video from the same account has been positively identified.
+7. Keep the card count at or below five; use non-overlapping, sensible timestamps before the final seconds of the video.
+8. Save once, then reload the edit form and verify the persisted card list and all pre-existing metadata.
+9. If verification fails, restore the original complete model from the verified backup and confirm restoration.
+10. Record a per-video idempotency result so retries cannot create duplicates.
 
 ## Non-negotiable safety rules
 - This is a post-publication enhancement, never a prerequisite for upload or publication.
@@ -23,7 +25,7 @@
 - Never edit a pending, unconfirmed, locked, or ambiguously identified video.
 - Preserve title, description, category, playlist, visibility/status, comments, audience flags, download/republication settings, thumbnail, and all unrelated metadata exactly.
 - Never submit a guessed or partial edit payload. The current edit API uses a full video model; read the complete model first and compare before/after.
-- Start in dry-run/read-only mode. Enable writes only after the save request and reload verification have been tested against a controlled, already-public test video.
+- Broad writes remain disabled. Any write must be a narrowly allowlisted pilot with a verified encrypted backup, one explicit card change, reload verification, and rollback on verification failure.
 - If the video-card selector cannot be opened or a relevant same-account video cannot be verified, omit the video card; do not choose randomly.
 
 ## Acceptance criteria
