@@ -21,7 +21,7 @@ function selectLatestPublishedVideoCode(state) {
 }
 
 function compactText(value) {
-  return String(value || '').replace(/\\s+/g, ' ').trim().slice(0, 900);
+  return String(value || '').replace(/\s+/g, ' ').trim().slice(0, 900);
 }
 
 async function visibleExactTab(page, label) {
@@ -30,7 +30,7 @@ async function visibleExactTab(page, label) {
     const style = getComputedStyle(el);
     return {
       index,
-      text: String(el.innerText || el.textContent || '').replace(/\\s+/g, ' ').trim(),
+      text: String(el.innerText || el.textContent || '').replace(/\s+/g, ' ').trim(),
       visible: Boolean(rect.width && rect.height) && style.visibility !== 'hidden' && style.display !== 'none',
     };
   }).filter(item => item.visible));
@@ -46,7 +46,7 @@ async function visibleExactTab(page, label) {
 async function readCardModal(page) {
   const modal = page.locator('.add-card-modal');
   return modal.evaluateAll(roots => roots.slice(0, 2).map(root => ({
-    text: String(root.innerText || '').replace(/\\s+/g, ' ').trim().slice(0, 1200),
+    text: String(root.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 1200),
     fields: Array.from(root.querySelectorAll('input,select,textarea')).map((el, index) => ({
       index,
       tag: el.tagName.toLowerCase(),
@@ -63,7 +63,7 @@ async function readCardModal(page) {
         : [],
     })),
     buttons: Array.from(root.querySelectorAll('button')).map(button => ({
-      text: String(button.innerText || '').replace(/\\s+/g, ' ').trim(),
+      text: String(button.innerText || '').replace(/\s+/g, ' ').trim(),
       id: String(button.id || ''),
       className: String(button.className || '').slice(0, 120),
     })),
@@ -114,7 +114,7 @@ async function main() {
       const request = route.request();
       const method = String(request.method() || 'GET').toUpperCase();
       const parsed = new URL(request.url());
-      const suspiciousGet = method === 'GET' && /\\/api\\//i.test(parsed.pathname) &&
+      const suspiciousGet = method === 'GET' && /\/api\//i.test(parsed.pathname) &&
         /add|create|save|update|edit|delete|remove|store|publish/i.test(parsed.pathname);
       if (!['GET', 'HEAD', 'OPTIONS'].includes(method) || suspiciousGet) {
         blockedWrites.push({ method, path: parsed.pathname });
@@ -136,13 +136,12 @@ async function main() {
       throw new Error('filo_card_probe_edit_http_' + editResponse.status());
     }
     await page.waitForFunction(() => {
-      const code = document.querySelector('#videoCode');
       const title = document.querySelector('input[name="title"]');
-      return Boolean(code && title && title.offsetParent !== null);
+      return Boolean(title && title.value.trim().length > 0 && title.offsetParent !== null);
     }, null, { timeout: 15000 });
 
     const formIdentity = await page.evaluate(() => ({
-      videoCode: String(document.querySelector('#videoCode')?.value || ''),
+      videoCode: new URL(location.href).searchParams.get('c') || '',
       title: String(document.querySelector('input[name="title"]')?.value || '').slice(0, 180),
       editPath: location.pathname,
     }));
@@ -166,7 +165,7 @@ async function main() {
     await page.waitForTimeout(300);
 
     const nestedAdd = page.locator('.add-card-modal button').filter({
-      hasText: /^\\s*اضافه کردن کارت\\s*$/,
+      hasText: /^\s*اضافه کردن کارت\s*$/,
     });
     if (await nestedAdd.count() === 1 && await nestedAdd.first().isVisible()) {
       await nestedAdd.first().click();
