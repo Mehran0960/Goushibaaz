@@ -114,7 +114,15 @@ async function main() {
       const request = route.request();
       const method = String(request.method() || 'GET').toUpperCase();
       const parsed = new URL(request.url());
-      if (!['GET', 'HEAD', 'OPTIONS'].includes(method)) {
+      // Filo uses POST for these read-only form/data fetches. The known save path
+      // is PUT /api/v1/video/edit, which remains blocked by this guard.
+      const readOnlyPostPaths = new Set([
+        '/api/v1/video/edit',
+        '/api/v1/playlist/get-my-list',
+      ]);
+      const readOnlyRequest = ['GET', 'HEAD', 'OPTIONS'].includes(method) ||
+        (method === 'POST' && readOnlyPostPaths.has(parsed.pathname));
+      if (!readOnlyRequest) {
         blockedWrites.push({ method, path: parsed.pathname });
         await route.abort('blockedbyclient').catch(() => {});
       } else {
