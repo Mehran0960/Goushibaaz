@@ -139,7 +139,7 @@ async function main() {
       path: location.pathname,
       pageTitle: String(document.title || '').slice(0, 140),
       videoCode: new URL(location.href).searchParams.get('c') || '',
-      bodyText: String(document.body && document.body.innerText || '').replace(/\\s+/g, ' ').trim().slice(0, 1200),
+      bodyText: String(document.body && document.body.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 1200),
       inputs: Array.from(document.querySelectorAll('input,textarea,select')).slice(0, 60).map(el => ({
         tag: el.tagName.toLowerCase(),
         type: String(el.type || ''),
