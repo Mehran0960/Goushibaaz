@@ -237,13 +237,24 @@ async function main() {
             event.statusFlag = payload.s ?? payload.success ?? payload.status ?? null;
             event.message = String(payload.r ?? payload.message ?? payload.error ?? '').slice(0, 200);
             const data = payload.data ?? payload;
-            if (Array.isArray(data)) {
-              event.itemCount = data.length;
-              event.firstItemKeys = data[0] && typeof data[0] === 'object'
-                ? Object.keys(data[0]).slice(0, 30) : [];
-            } else if (data && typeof data === 'object') {
-              event.dataKeys = Object.keys(data).slice(0, 30);
-            }
+            const items = Array.isArray(payload.items) ? payload.items
+              : Array.isArray(data) ? data
+              : data && Array.isArray(data.items) ? data.items
+              : [];
+            event.dataKeys = data && typeof data === 'object' && !Array.isArray(data)
+              ? Object.keys(data).slice(0, 30) : [];
+            event.itemCount = items.length;
+            event.itemsPreview = items.slice(0, 24).map(item => ({
+              videoCode: String(item.video_code || item.videoCode || '').slice(0, 60),
+              title: String(item.title || '').slice(0, 180),
+              statusId: item.status_id ?? null,
+              duration: item.duration ?? null,
+              playCount: item.play_count ?? null,
+              visitCount: item.visit_count ?? null,
+              createDate: String(item.create_date || item.create_time || '').slice(0, 60),
+            }));
+            event.hasMore = data && typeof data === 'object' && !Array.isArray(data)
+              ? data.has_more_load ?? null : null;
           }
         }
       } catch {
