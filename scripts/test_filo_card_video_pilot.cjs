@@ -1,0 +1,21 @@
+'use strict';
+const assert = require('node:assert/strict');
+const { assertPilotTarget, isRelatedOutdoorPair, buildVideoCard } = require('./filo_card_video_pilot.cjs');
+
+const candidate = {
+  id: 987, video_code: 'NDmGUlv', user_id: 123, title: 'آشپزی در طبیعت چالش و سرگرمی کلیپ',
+  duration: 85, status_id: 1, image_thumb_url: '/thumb.jpg', slide_player_path: '/video/path',
+};
+assertPilotTarget('Mehran0960/Goushibaaz', 'Bgt6LRt', 'NDmGUlv', 90, 0);
+assert.throws(() => assertPilotTarget('Mehran0960/ai_news_bot', 'Bgt6LRt', 'NDmGUlv', 90, 0));
+assert.throws(() => assertPilotTarget('Mehran0960/Goushibaaz', 'wrong', 'NDmGUlv', 90, 0));
+assert.throws(() => assertPilotTarget('Mehran0960/Goushibaaz', 'Bgt6LRt', 'wrong', 90, 0));
+assert.equal(isRelatedOutdoorPair('دوچرخه سواری هیجان انگیز در جنگل', candidate.title), true);
+assert.equal(isRelatedOutdoorPair('دوچرخه سواری هیجان انگیز در جنگل', 'کتاب نازنین داستایوسکی'), false);
+assert.deepStrictEqual(buildVideoCard(90, candidate, 0), {
+  type: 'v', startTime: [0, 1, 30], data: candidate, position: 0,
+});
+assert.throws(() => buildVideoCard(2, candidate, 0));
+assert.throws(() => buildVideoCard(90, candidate, 4));
+assert.throws(() => buildVideoCard(90, { video_code: 'missing' }, 0));
+console.log('filo_card_video_pilot_tests_passed');
