@@ -24,6 +24,54 @@ function compactText(value) {
   return String(value || '').replace(/\s+/g, ' ').trim().slice(0, 900);
 }
 
+
+function extractSchemaSnippets(source, tokens, maxHits = 18) {
+  const snippets = [];
+  for (const token of tokens) {
+    let offset = 0;
+    while ((offset = source.indexOf(token, offset)) >= 0 && snippets.length < maxHits) {
+      const left = Math.max(0, offset - 1100);
+      const right = Math.min(source.length, offset + token.length + 2400);
+      snippets.push({
+        token,
+        snippet: source.slice(left, right).replace(/\\s+/g, ' ').slice(0, 3600),
+      });
+      offset += token.length;
+    }
+    if (snippets.length >= maxHits) break;
+  }
+  return snippets;
+}
+
+function summarizeEditVideoModel(video) {
+  if (!video || typeof video !== 'object' || Array.isArray(video)) return null;
+  const cards = Array.isArray(video.cards) ? video.cards.slice(0, 5) : [];
+  return {
+    videoKeys: Object.keys(video).slice(0, 80),
+    videoCode: String(video.video_code || video.videoCode || '').slice(0, 60),
+    title: String(video.title || '').slice(0, 180),
+    duration: video.duration ?? null,
+    statusId: video.status_id ?? video.statusId ?? null,
+    cardCount: Array.isArray(video.cards) ? video.cards.length : null,
+    cards: cards.map(card => {
+      const value = card && card.data;
+      return {
+        keys: card && typeof card === 'object' ? Object.keys(card).slice(0, 20) : [],
+        type: String(card && card.type || ''),
+        startTime: Array.isArray(card && card.startTime) ? card.startTime.slice(0, 3) : null,
+        position: card ? (card.position ?? null) : null,
+        dataType: value === null ? 'null' : Array.isArray(value) ? 'array' : typeof value,
+        data: value && typeof value === 'object' ? {
+          keys: Object.keys(value).slice(0, 40),
+          videoCode: String(value.video_code || value.videoCode || '').slice(0, 60),
+          title: String(value.title || '').slice(0, 180),
+        } : String(value ?? '').slice(0, 100),
+      };
+    }),
+    jostSaveCards: video.jost_save_cards ?? null,
+  };
+}
+
 async function visibleExactTab(page, label) {
   const items = await page.locator('.tab-label').evaluateAll(nodes => nodes.map((el, index) => {
     const rect = el.getBoundingClientRect();
@@ -94,23 +142,12 @@ async function inspectCardJavascriptBundles(page) {
           'jost_save_cards', 'function Wt', 'function Rt', 'function Ht',
           'selectedVideo', 'type:`v`', 'type:`f`', 'method:`PUT`',
           '/api/v1/video/edit', 'cards.push', 'startTime:[', 'function Z(',
-          'cards:Array.isArray'
+          'cards:Array.isArray', 'setTimesuggestVido'
         ] : [
           'selectedVideo', 'video_code', 'videoCode', 'function U(', 'emit(',
-          'videoCode:', 'video_code:'
+          'videoCode:', 'video_code:', '/api/v1/my/videos'
         ];
-        const schemaHits = [];
-        for (const token of schemaPatterns) {
-          const start = source.indexOf(token);
-          if (start < 0) continue;
-          const left = Math.max(0, start - 650);
-          const right = Math.min(source.length, start + token.length + 1100);
-          schemaHits.push({
-            token,
-            snippet: source.slice(left, right).replace(/\s+/g, ' ').slice(0, 1500),
-          });
-          if (schemaHits.length >= 16) break;
-        }
+        const schemaHits = extractSchemaSnippets(source, schemaPatterns, 18);
         if (schemaHits.length) matches.push({ url: assetPath, schemaHits });
       }
     } catch (error) {
@@ -295,6 +332,10 @@ async function main() {
               : [];
             event.dataKeys = data && typeof data === 'object' && !Array.isArray(data)
               ? Object.keys(data).slice(0, 30) : [];
+            if (parsed.pathname === '/api/v1/video/edit') {
+              const video = data && typeof data === 'object' ? (data.video ?? payload.video) : payload.video;
+              event.videoModel = summarizeEditVideoModel(video);
+            }
             event.itemCount = items.length;
             event.itemsPreview = items.slice(0, 24).map(item => ({
               videoCode: String(item.video_code || item.videoCode || '').slice(0, 60),
@@ -541,4 +582,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { selectLatestPublishedVideoCode };
+module.exports = { selectLatestPublishedVideoCode, extractSchemaSnippets, summarizeEditVideoModel };
