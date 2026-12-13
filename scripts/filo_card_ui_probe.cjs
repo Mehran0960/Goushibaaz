@@ -60,7 +60,7 @@ async function inspectCardJavascriptBundles(page) {
   const patterns = [
     'openAddSuggestVideo', 'addCardFollowBtn', 'add-video-box',
     'chose-video', 'suggest-set-card', 'setTimesuggestVido',
-    'VideoSelector', 'get-my-list', 'myVideoCart'
+    'VideoSelector', 'get-my-list', 'myVideoCart', '/api/v1/bind/master'
   ];
   for (const url of sources) {
     try {
