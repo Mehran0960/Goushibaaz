@@ -6,6 +6,10 @@ on:
     paths:
       - "scripts/filo_card_ui_probe.cjs"
       - "scripts/test_filo_card_ui_probe.cjs"
+      - "scripts/filo_card_apply_pilot.cjs"
+      - "scripts/test_filo_card_apply_pilot.cjs"
+      - ".github/workflows/filo-card-transaction.yml"
+      - ".github/workflows/chatgpt-dispatch-bridge.yml"
       - ".github/workflows/filo-card-ui-probe.yml"
   workflow_dispatch:
 
@@ -39,8 +43,11 @@ jobs:
       - name: Run selector tests
         run: node scripts/test_filo_card_ui_probe.cjs
 
-      - name: Validate probe syntax
-        run: node --check scripts/filo_card_ui_probe.cjs
+      - name: Validate probe and pilot transaction syntax
+        run: |
+          node --check scripts/filo_card_ui_probe.cjs
+          node --check scripts/filo_card_apply_pilot.cjs
+          node scripts/test_filo_card_apply_pilot.cjs
 
       - name: Inspect one already-published Goushibaaz video only
         env:

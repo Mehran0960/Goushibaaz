@@ -14,7 +14,8 @@ jobs:
       github.event.issue.user.login == 'Mehran0960' &&
       (
         github.event.issue.title == 'chatgpt-dispatch:filo-card-ui-probe' ||
-        github.event.issue.title == 'chatgpt-dispatch:filo-card-vault-preflight'
+        github.event.issue.title == 'chatgpt-dispatch:filo-card-vault-preflight' ||
+        github.event.issue.title == 'chatgpt-dispatch:filo-card-apply-follow'
       )
     runs-on: ubuntu-latest
     timeout-minutes: 3
@@ -37,6 +38,14 @@ jobs:
             "chatgpt-dispatch:filo-card-vault-preflight:filo-card-vault-preflight")
               WORKFLOW="filo-card-transaction.yml"
               MESSAGE="Accepted and dispatched the encrypted vault preflight. It uses synthetic data only and does not access or modify any Filo video."
+              ;;
+            "chatgpt-dispatch:filo-card-apply-follow:filo-card-apply-follow:Bgt6LRt:30")
+              WORKFLOW="filo-card-transaction.yml"
+              gh workflow run "$WORKFLOW" --repo "$GH_REPO" --ref main -f mode=apply_follow -f video_code=Bgt6LRt -f start_seconds=30
+              MESSAGE="Accepted the one-video follow-card pilot. It uses an encrypted rollback backup, verifies the full edit model, and does not publish or delete videos."
+              gh issue comment "$ISSUE_NUMBER" --repo "$GH_REPO" --body "$MESSAGE"
+              gh issue close "$ISSUE_NUMBER" --repo "$GH_REPO"
+              exit 0
               ;;
             *)
               echo "Rejected: unsupported dispatch command"
