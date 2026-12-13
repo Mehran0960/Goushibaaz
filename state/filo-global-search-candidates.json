@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-13T04:16:40.897Z",
-  "trendsFetchedAt": "2026-12-13T04:16:02.649Z",
+  "updatedAt": "2026-12-13T04:38:32.270Z",
+  "trendsFetchedAt": "2026-12-13T04:37:45.982Z",
   "trends": [
     {
       "title": "شجاع خلیلزاده",
@@ -12,7 +12,7 @@
       ],
       "traffic": 20000,
       "publishedAt": "Sat, 12 Dec 2026 19:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 1
     },
     {
       "title": "قیمت خودرو امروز",
@@ -22,7 +22,16 @@
       ],
       "traffic": 5000,
       "publishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-      "ageHours": 1.3
+      "ageHours": 1.6
+    },
+    {
+      "title": "تلآویو",
+      "keywords": [
+        "تلآویو"
+      ],
+      "traffic": 2000,
+      "publishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
+      "ageHours": 1.5
     },
     {
       "title": "ساعت کاری بانک ها",
@@ -31,18 +40,9 @@
         "کاری",
         "بانک"
       ],
-      "traffic": 2000,
-      "publishedAt": "Sat, 12 Dec 2026 19:40:00 -0800",
-      "ageHours": 0.6
-    },
-    {
-      "title": "تلآویو",
-      "keywords": [
-        "تلآویو"
-      ],
       "traffic": 1000,
-      "publishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
-      "ageHours": 1.1
+      "publishedAt": "Sat, 12 Dec 2026 19:40:00 -0800",
+      "ageHours": 1
     },
     {
       "title": "وزیر نفت",
@@ -52,7 +52,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sat, 12 Dec 2026 19:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 1
     },
     {
       "title": "اصلاحطلبان ایران",
@@ -62,18 +62,17 @@
       ],
       "traffic": 200,
       "publishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-      "ageHours": 1.3
+      "ageHours": 1.6
     },
     {
-      "title": "سازمان تأمین اجتماعی ایران",
+      "title": "امیر سیدی درگذشت",
       "keywords": [
-        "سازمان",
-        "تأمین",
-        "اجتماعی",
-        "ایران"
+        "امیر",
+        "سیدی",
+        "درگذشت"
       ],
       "traffic": 200,
-      "publishedAt": "Sat, 12 Dec 2026 18:40:00 -0800",
+      "publishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
       "ageHours": 1.6
     },
     {
@@ -83,18 +82,16 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 12 Dec 2026 19:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 1
     },
     {
-      "title": "امیر سیدی درگذشت",
+      "title": "ufc",
       "keywords": [
-        "امیر",
-        "سیدی",
-        "درگذشت"
+        "ufc"
       ],
       "traffic": 100,
-      "publishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-      "ageHours": 1.3
+      "publishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
+      "ageHours": 1.5
     },
     {
       "title": "وزنهبرداری",
@@ -103,7 +100,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 12 Dec 2026 18:50:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.8
     }
   ],
   "queries": {
@@ -931,10 +928,10 @@
       "normalized": "قیمت خودرو",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 41,
-      "videosSeen": 743,
+      "pagesFetched": 46,
+      "videosSeen": 840,
       "createdAt": "2026-12-09T09:36:37.621Z",
-      "lastAttemptAt": "2026-12-13T03:17:45.370Z",
+      "lastAttemptAt": "2026-12-13T04:38:29.963Z",
       "lastError": null,
       "trendTitle": "قیمت خودرو امروز",
       "trendTraffic": 5000,
@@ -943,12 +940,12 @@
         "قیمت",
         "خودرو"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-13T03:17:45.370Z",
+      "completedAt": "2026-12-13T04:38:29.963Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-13T03:17:45.370Z"
+      "lastRefreshAt": "2026-12-13T04:38:29.963Z"
     },
     "کاهش شدید دمای هوا در ایران و ارتباط آن با سردچال قطبی و هوای سیبری": {
       "query": "کاهش شدید دمای هوا در ایران و ارتباط آن با سردچال قطبی و هوای سیبری",
@@ -1458,31 +1455,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-11T14:46:14.372Z"
     },
-    "barça eye london the only result that would keep them top overnight": {
-      "query": "Barça eye London: the only result that would keep them top overnight",
-      "normalized": "barça eye london the only result that would keep them top overnight",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-10T01:28:59.793Z",
-      "lastAttemptAt": "2026-12-10T04:06:05.991Z",
-      "lastError": null,
-      "trendTitle": "champions league standings",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 9 Dec 2026 14:00:00 -0800",
-      "trendKeywords": [
-        "champions",
-        "league",
-        "standings"
-      ],
-      "lastTrendSeenAt": "2026-12-10T04:25:23.355Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-10T04:06:05.991Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-10T04:06:05.991Z"
-    },
     "viking villarreal lead early games build up to big night of cl action": {
       "query": "Viking & Villarreal lead early games; Build up to big night of CL action",
       "normalized": "viking villarreal lead early games build up to big night of cl action",
@@ -1983,119 +1955,6 @@
       "completedAt": "2026-12-11T06:46:38.516Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-11T06:46:38.516Z"
-    },
-    "نتایج و گزارش بازی های فوتبال 9 دسامبر 2026": {
-      "query": "نتایج و گزارش بازی‌های فوتبال – 9 دسامبر 2026",
-      "normalized": "نتایج و گزارش بازی های فوتبال 9 دسامبر 2026",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-10T04:05:27.688Z",
-      "lastAttemptAt": "2026-12-10T04:06:06.000Z",
-      "lastError": null,
-      "trendTitle": "خلاصه بازی رئال مادرید امشب",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Wed, 9 Dec 2026 13:50:00 -0800",
-      "trendKeywords": [
-        "خلاصه",
-        "بازی",
-        "رئال",
-        "مادرید",
-        "امشب"
-      ],
-      "lastTrendSeenAt": "2026-12-10T04:25:23.355Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-10T04:06:06.000Z"
-    },
-    "خلاصه بازی رئال مادرید امشب": {
-      "query": "خلاصه بازی رئال مادرید امشب",
-      "normalized": "خلاصه بازی رئال مادرید امشب",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 8,
-      "createdAt": "2026-12-10T04:25:23.355Z",
-      "lastAttemptAt": "2026-12-10T04:26:00.115Z",
-      "lastError": null,
-      "trendTitle": "خلاصه بازی رئال مادرید امشب",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Wed, 9 Dec 2026 13:50:00 -0800",
-      "trendKeywords": [
-        "خلاصه",
-        "بازی",
-        "رئال",
-        "مادرید",
-        "امشب"
-      ],
-      "lastTrendSeenAt": "2026-12-10T04:25:23.355Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-10T04:26:00.115Z"
-    },
-    "دورتموند": {
-      "query": "دورتموند",
-      "normalized": "دورتموند",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 281,
-      "createdAt": "2026-12-10T04:25:23.355Z",
-      "lastAttemptAt": "2026-12-10T04:26:00.121Z",
-      "lastError": null,
-      "trendTitle": "دورتموند",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 9 Dec 2026 13:50:00 -0800",
-      "trendKeywords": [
-        "دورتموند"
-      ],
-      "lastTrendSeenAt": "2026-12-10T04:25:23.355Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-10T04:26:00.121Z"
-    },
-    "تغطیة مباشرة لمباراة بوروسیا دورتموند وإنتر میلان فی دوری أبطال أوروبا": {
-      "query": "تغطية مباشرة لمباراة بوروسيا دورتموند وإنتر ميلان في دوري أبطال أوروبا",
-      "normalized": "تغطیة مباشرة لمباراة بوروسیا دورتموند وإنتر میلان فی دوری أبطال أوروبا",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-10T04:25:23.355Z",
-      "lastAttemptAt": "2026-12-10T04:26:00.121Z",
-      "lastError": null,
-      "trendTitle": "دورتموند",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 9 Dec 2026 13:50:00 -0800",
-      "trendKeywords": [
-        "دورتموند"
-      ],
-      "lastTrendSeenAt": "2026-12-10T04:25:23.355Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-10T04:26:00.121Z"
-    },
-    "دورتموند یخطف الإنتر 2 1 بریمونتادا مثیرة فی دوری أبطال أوروبا فیدیو": {
-      "query": "دورتموند يخطف الإنتر 2-1 بريمونتادا مثيرة فى دورى أبطال أوروبا.. فيديو",
-      "normalized": "دورتموند یخطف الإنتر 2 1 بریمونتادا مثیرة فی دوری أبطال أوروبا فیدیو",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-10T04:25:23.355Z",
-      "lastAttemptAt": "2026-12-10T04:26:00.121Z",
-      "lastError": null,
-      "trendTitle": "دورتموند",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 9 Dec 2026 13:50:00 -0800",
-      "trendKeywords": [
-        "دورتموند"
-      ],
-      "lastTrendSeenAt": "2026-12-10T04:25:23.355Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-10T04:26:00.121Z"
     },
     "اتحاد یهودیت توراتی ائتلاف هفت کرسی که به کمک آیزنکوت برای کنار زدن نتانیاهو آمد": {
       "query": "اتحاد یهودیت توراتی؛ ائتلاف هفت‌کرسی که به کمک آیزنکوت برای کنار زدن نتانیاهو آمد",
@@ -16854,7 +16713,7 @@
       "trendKeywords": [
         "نماوا"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.407Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T04:16:39.418Z",
@@ -26264,12 +26123,12 @@
     "اصلاحطلبان ایران": {
       "query": "اصلاحطلبان ایران",
       "normalized": "اصلاحطلبان ایران",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 241,
+      "pagesFetched": 21,
+      "videosSeen": 322,
       "createdAt": "2026-12-13T03:16:45.802Z",
-      "lastAttemptAt": "2026-12-13T03:17:45.389Z",
+      "lastAttemptAt": "2026-12-13T04:38:29.967Z",
       "lastError": null,
       "trendTitle": "اصلاحطلبان ایران",
       "trendTraffic": 200,
@@ -26278,20 +26137,22 @@
         "اصلاحطلبان",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-13T03:17:45.389Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-13T04:38:29.967Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-13T04:38:29.967Z"
     },
     "87 درصد مردم ایران به ضدانقلاب خارج نشین هیچ اعتمادی ندارند": {
       "query": "87 درصد مردم ایران به ضدانقلاب خارج‌نشین هیچ اعتمادی ندارند",
       "normalized": "87 درصد مردم ایران به ضدانقلاب خارج نشین هیچ اعتمادی ندارند",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-13T03:16:45.802Z",
-      "lastAttemptAt": "2026-12-13T03:17:45.389Z",
+      "lastAttemptAt": "2026-12-13T04:38:29.967Z",
       "lastError": null,
       "trendTitle": "اصلاحطلبان ایران",
       "trendTraffic": 200,
@@ -26300,20 +26161,22 @@
         "اصلاحطلبان",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-13T03:17:45.389Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-13T04:38:29.967Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-13T04:38:29.967Z"
     },
     "نتایج شگفت انگیز نظرسنجی ملی درباره اعتماد دیدگاه های سیاسی و اولویت های کشور": {
       "query": "نتایج شگفت‌انگیز نظرسنجی ملی درباره اعتماد، دیدگاه‌های سیاسی و اولویت‌های کشور",
       "normalized": "نتایج شگفت انگیز نظرسنجی ملی درباره اعتماد دیدگاه های سیاسی و اولویت های کشور",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-13T03:16:45.802Z",
-      "lastAttemptAt": "2026-12-13T03:17:45.389Z",
+      "lastAttemptAt": "2026-12-13T04:38:29.967Z",
       "lastError": null,
       "trendTitle": "اصلاحطلبان ایران",
       "trendTraffic": 200,
@@ -26322,20 +26185,22 @@
         "اصلاحطلبان",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-13T03:17:45.389Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-13T04:38:29.967Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-13T04:38:29.967Z"
     },
     "قیمت خودرو امروز": {
       "query": "قیمت خودرو امروز",
       "normalized": "قیمت خودرو امروز",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 267,
+      "pagesFetched": 21,
+      "videosSeen": 359,
       "createdAt": "2026-12-13T03:16:45.802Z",
-      "lastAttemptAt": "2026-12-13T03:17:45.394Z",
+      "lastAttemptAt": "2026-12-13T04:38:29.973Z",
       "lastError": null,
       "trendTitle": "قیمت خودرو امروز",
       "trendTraffic": 5000,
@@ -26344,20 +26209,22 @@
         "قیمت",
         "خودرو"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-13T03:17:45.394Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-13T04:38:29.973Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-13T04:38:29.973Z"
     },
     "بازار خودرو کمی عقب نشست کاهش قیمت داخلی ها برخلاف افزایش نرخ کارخانه": {
       "query": "بازار خودرو کمی عقب نشست؛ کاهش قیمت داخلی‌ها برخلاف افزایش نرخ کارخانه",
       "normalized": "بازار خودرو کمی عقب نشست کاهش قیمت داخلی ها برخلاف افزایش نرخ کارخانه",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-13T03:16:45.802Z",
-      "lastAttemptAt": "2026-12-13T03:17:45.394Z",
+      "lastAttemptAt": "2026-12-13T04:38:29.973Z",
       "lastError": null,
       "trendTitle": "قیمت خودرو امروز",
       "trendTraffic": 5000,
@@ -26366,73 +26233,81 @@
         "قیمت",
         "خودرو"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-13T03:17:45.394Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-13T04:38:29.973Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-13T04:38:29.973Z"
     },
     "تلآویو": {
       "query": "تلآویو",
       "normalized": "تلآویو",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 295,
+      "pagesFetched": 21,
+      "videosSeen": 387,
       "createdAt": "2026-12-13T03:35:37.337Z",
-      "lastAttemptAt": "2026-12-13T03:36:13.261Z",
+      "lastAttemptAt": "2026-12-13T04:38:29.977Z",
       "lastError": null,
       "trendTitle": "تلآویو",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "تلآویو"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-13T03:36:13.261Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-13T04:38:29.977Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-13T04:38:29.977Z"
     },
     "از شکست در کنست تا سودای بازگشت نتانیاهو چه برنامه ای دارد": {
       "query": "از شکست در کنست تا سودای بازگشت؛ نتانیاهو چه برنامه‌ای دارد؟",
       "normalized": "از شکست در کنست تا سودای بازگشت نتانیاهو چه برنامه ای دارد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-13T03:35:37.337Z",
-      "lastAttemptAt": "2026-12-13T03:36:13.261Z",
+      "lastAttemptAt": "2026-12-13T04:38:29.977Z",
       "lastError": null,
       "trendTitle": "تلآویو",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "تلآویو"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-13T03:36:13.261Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-13T04:38:29.977Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-13T04:38:29.977Z"
     },
     "ایران و غزه دو پرونده گشوده ترامپ آیزنکوت را به کاخ سفید دعوت کرد": {
       "query": "ایران و غزه دو پرونده گشوده؛ ترامپ آیزنکوت را به کاخ سفید دعوت کرد",
       "normalized": "ایران و غزه دو پرونده گشوده ترامپ آیزنکوت را به کاخ سفید دعوت کرد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-13T03:35:37.337Z",
-      "lastAttemptAt": "2026-12-13T03:36:13.261Z",
+      "lastAttemptAt": "2026-12-13T04:38:29.977Z",
       "lastError": null,
       "trendTitle": "تلآویو",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "تلآویو"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-13T03:36:13.261Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-13T04:38:29.977Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-13T04:38:29.977Z"
     },
     "ساعت کاری بانک ها": {
       "query": "ساعت کاری بانک ها",
@@ -26445,14 +26320,14 @@
       "lastAttemptAt": "2026-12-13T03:57:54.471Z",
       "lastError": null,
       "trendTitle": "ساعت کاری بانک ها",
-      "trendTraffic": 2000,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sat, 12 Dec 2026 19:40:00 -0800",
       "trendKeywords": [
         "ساعت",
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T03:57:54.471Z"
@@ -26468,14 +26343,14 @@
       "lastAttemptAt": "2026-12-13T03:57:54.473Z",
       "lastError": null,
       "trendTitle": "ساعت کاری بانک ها",
-      "trendTraffic": 2000,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sat, 12 Dec 2026 19:40:00 -0800",
       "trendKeywords": [
         "ساعت",
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T03:57:54.473Z"
@@ -26491,14 +26366,14 @@
       "lastAttemptAt": "2026-12-13T03:57:54.473Z",
       "lastError": null,
       "trendTitle": "ساعت کاری بانک ها",
-      "trendTraffic": 2000,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sat, 12 Dec 2026 19:40:00 -0800",
       "trendKeywords": [
         "ساعت",
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T03:57:54.473Z"
@@ -26520,7 +26395,7 @@
         "وزیر",
         "نفت"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T03:57:54.479Z"
@@ -26542,7 +26417,7 @@
         "وزیر",
         "نفت"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T03:57:54.479Z"
@@ -26564,7 +26439,7 @@
         "وزیر",
         "نفت"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T03:57:54.479Z"
@@ -26580,14 +26455,14 @@
       "lastAttemptAt": "2026-12-13T03:57:54.479Z",
       "lastError": null,
       "trendTitle": "امیر سیدی درگذشت",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
       "trendKeywords": [
         "امیر",
         "سیدی",
         "درگذشت"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T03:57:54.479Z"
@@ -26611,7 +26486,7 @@
         "درگذشت"
       ],
       "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-13T03:57:54.479Z"
     },
@@ -26635,7 +26510,7 @@
         "ایران"
       ],
       "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-13T03:57:54.479Z"
     },
@@ -26683,7 +26558,7 @@
         "ایران"
       ],
       "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-13T03:57:54.479Z"
     },
@@ -26704,7 +26579,7 @@
         "شجاع",
         "خلیلزاده"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T04:16:39.425Z"
@@ -26726,7 +26601,7 @@
         "شجاع",
         "خلیلزاده"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T04:16:39.425Z"
@@ -26748,7 +26623,7 @@
         "شجاع",
         "خلیلزاده"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.406Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T04:16:39.425Z"
@@ -26773,7 +26648,7 @@
         "ایران"
       ],
       "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-13T04:16:39.425Z"
     },
@@ -26793,7 +26668,7 @@
       "trendKeywords": [
         "نماوا"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.407Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T04:16:39.425Z"
@@ -26814,7 +26689,7 @@
       "trendKeywords": [
         "نماوا"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.407Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T04:16:39.425Z"
@@ -26835,7 +26710,7 @@
       "trendKeywords": [
         "وزنهبرداری"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.407Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T04:16:39.425Z"
@@ -26856,7 +26731,7 @@
       "trendKeywords": [
         "وزنهبرداری"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.407Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T04:16:39.425Z"
@@ -26877,10 +26752,96 @@
       "trendKeywords": [
         "وزنهبرداری"
       ],
-      "lastTrendSeenAt": "2026-12-13T04:16:03.102Z",
+      "lastTrendSeenAt": "2026-12-13T04:37:46.407Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T04:16:39.425Z"
+    },
+    "امیر سیدی دستیار کارگردان پیشکسوت سینما درگذشت": {
+      "query": "امیر سیدی، دستیار کارگردان پیشکسوت سینما درگذشت",
+      "normalized": "امیر سیدی دستیار کارگردان پیشکسوت سینما درگذشت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-13T04:37:46.407Z",
+      "lastAttemptAt": "2026-12-13T04:38:29.977Z",
+      "lastError": null,
+      "trendTitle": "امیر سیدی درگذشت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+      "trendKeywords": [
+        "امیر",
+        "سیدی",
+        "درگذشت"
+      ],
+      "lastTrendSeenAt": "2026-12-13T04:37:46.407Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-13T04:38:29.977Z"
+    },
+    "ufc": {
+      "query": "ufc",
+      "normalized": "ufc",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 287,
+      "createdAt": "2026-12-13T04:37:46.407Z",
+      "lastAttemptAt": "2026-12-13T04:38:29.987Z",
+      "lastError": null,
+      "trendTitle": "ufc",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
+      "trendKeywords": [
+        "ufc"
+      ],
+      "lastTrendSeenAt": "2026-12-13T04:37:46.407Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-13T04:38:29.987Z"
+    },
+    "major fight reportedly added to ufc 337 to support rumored sean strickland main event": {
+      "query": "Major Fight Reportedly Added to UFC 337 to Support Rumored Sean Strickland Main Event",
+      "normalized": "major fight reportedly added to ufc 337 to support rumored sean strickland main event",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-13T04:37:46.407Z",
+      "lastAttemptAt": "2026-12-13T04:38:29.988Z",
+      "lastError": null,
+      "trendTitle": "ufc",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
+      "trendKeywords": [
+        "ufc"
+      ],
+      "lastTrendSeenAt": "2026-12-13T04:37:46.407Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-13T04:38:29.988Z"
+    },
+    "mike perry vs jorge masvidal booked for ufc 337": {
+      "query": "Mike Perry vs. Jorge Masvidal booked for UFC 337",
+      "normalized": "mike perry vs jorge masvidal booked for ufc 337",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-13T04:37:46.407Z",
+      "lastAttemptAt": "2026-12-13T04:38:29.988Z",
+      "lastError": null,
+      "trendTitle": "ufc",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
+      "trendKeywords": [
+        "ufc"
+      ],
+      "lastTrendSeenAt": "2026-12-13T04:37:46.407Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-13T04:38:29.988Z"
     }
   },
   "items": {
@@ -41382,7 +41343,7 @@
       "visit_count": 18,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:05.530Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -41394,6 +41355,10 @@
         },
         {
           "at": "2026-12-13T03:17:24.590Z",
+          "value": 18
+        },
+        {
+          "at": "2026-12-13T04:38:05.530Z",
           "value": 18
         }
       ],
@@ -41424,7 +41389,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.964Z"
     },
     "NXJZyKo": {
       "video_code": "NXJZyKo",
@@ -41625,7 +41590,7 @@
       "visit_count": 17,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:06.806Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -41637,6 +41602,10 @@
         },
         {
           "at": "2026-12-13T03:17:25.853Z",
+          "value": 17
+        },
+        {
+          "at": "2026-12-13T04:38:06.806Z",
           "value": 17
         }
       ],
@@ -41667,7 +41636,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.965Z"
     },
     "K2MTi6J": {
       "video_code": "K2MTi6J",
@@ -50514,10 +50483,10 @@
       "sender_name": "فیلم باز",
       "category_id": 1,
       "duration": 88,
-      "visit_count": 17,
+      "visit_count": 18,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:05.530Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -50530,6 +50499,10 @@
         {
           "at": "2026-12-13T03:17:24.590Z",
           "value": 17
+        },
+        {
+          "at": "2026-12-13T04:38:05.530Z",
+          "value": 18
         }
       ],
       "playMetricHistory": [],
@@ -50558,7 +50531,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.964Z"
     },
     "Ahd0RoG": {
       "video_code": "Ahd0RoG",
@@ -50569,7 +50542,7 @@
       "visit_count": 13,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:05.530Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -50581,6 +50554,10 @@
         },
         {
           "at": "2026-12-13T03:17:25.853Z",
+          "value": 13
+        },
+        {
+          "at": "2026-12-13T04:38:05.530Z",
           "value": 13
         }
       ],
@@ -50610,7 +50587,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.964Z"
     },
     "OoHRKAz": {
       "video_code": "OoHRKAz",
@@ -50621,7 +50598,7 @@
       "visit_count": 18,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:05.530Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -50633,6 +50610,10 @@
         },
         {
           "at": "2026-12-13T03:17:25.853Z",
+          "value": 18
+        },
+        {
+          "at": "2026-12-13T04:38:05.530Z",
           "value": 18
         }
       ],
@@ -50662,7 +50643,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.965Z"
     },
     "yIDHtM2": {
       "video_code": "yIDHtM2",
@@ -119619,7 +119600,7 @@
       "visit_count": 18,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:06.806Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -119631,6 +119612,10 @@
         },
         {
           "at": "2026-12-13T03:17:25.853Z",
+          "value": 18
+        },
+        {
+          "at": "2026-12-13T04:38:06.806Z",
           "value": 18
         }
       ],
@@ -119672,7 +119657,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.965Z"
     },
     "O26WtYr": {
       "video_code": "O26WtYr",
@@ -133016,7 +133001,7 @@
       "visit_count": 36,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:05.530Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -133028,6 +133013,10 @@
         },
         {
           "at": "2026-12-13T03:17:24.590Z",
+          "value": 36
+        },
+        {
+          "at": "2026-12-13T04:38:05.530Z",
           "value": 36
         }
       ],
@@ -133057,7 +133046,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.963Z"
     },
     "dldc7E9": {
       "video_code": "dldc7E9",
@@ -134960,7 +134949,7 @@
       "visit_count": 10,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:06.806Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -134976,6 +134965,10 @@
         },
         {
           "at": "2026-12-13T03:17:25.853Z",
+          "value": 10
+        },
+        {
+          "at": "2026-12-13T04:38:06.806Z",
           "value": 10
         }
       ],
@@ -135016,7 +135009,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.965Z"
     },
     "mt4Tgcd": {
       "video_code": "mt4Tgcd",
@@ -164089,7 +164082,7 @@
       "visit_count": 80,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:28.929Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:09.355Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -164101,6 +164094,10 @@
         },
         {
           "at": "2026-12-13T03:17:28.929Z",
+          "value": 80
+        },
+        {
+          "at": "2026-12-13T04:38:09.355Z",
           "value": 80
         }
       ],
@@ -164131,7 +164128,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.966Z"
     },
     "5CGlVVb": {
       "video_code": "5CGlVVb",
@@ -164902,7 +164899,7 @@
       "visit_count": 130,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:06.806Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -164914,6 +164911,10 @@
         },
         {
           "at": "2026-12-13T03:17:25.853Z",
+          "value": 130
+        },
+        {
+          "at": "2026-12-13T04:38:06.806Z",
           "value": 130
         }
       ],
@@ -164944,7 +164945,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.965Z"
     },
     "kxOWD3c": {
       "video_code": "kxOWD3c",
@@ -197293,7 +197294,7 @@
       "visit_count": 242,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:05.530Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -197305,6 +197306,10 @@
         },
         {
           "at": "2026-12-13T03:17:24.590Z",
+          "value": 242
+        },
+        {
+          "at": "2026-12-13T04:38:05.530Z",
           "value": 242
         }
       ],
@@ -197335,7 +197340,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.964Z"
     },
     "8tdXFDi": {
       "video_code": "8tdXFDi",
@@ -198711,7 +198716,7 @@
       "visit_count": 41,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T13:29:53.901Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:06.806Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -198719,6 +198724,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-12T13:29:53.901Z",
+          "value": 41
+        },
+        {
+          "at": "2026-12-13T04:38:06.806Z",
           "value": 41
         }
       ],
@@ -198737,9 +198746,20 @@
             "فارس"
           ],
           "page": 1
+        },
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T13:30:55.000Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.965Z"
     },
     "VZABdhH": {
       "video_code": "VZABdhH",
@@ -219086,82 +219106,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-13T03:17:45.381Z"
     },
-    "hGI4p7N": {
-      "video_code": "hGI4p7N",
-      "title": "تنها فرمانده ای که ایران روازنابودی نجات داد",
-      "sender_name": "Jamahid Edalat",
-      "category_id": 1,
-      "duration": 58,
-      "visit_count": 10,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:24.590Z",
-          "value": 10
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
-    },
-    "HEFxOiq": {
-      "video_code": "HEFxOiq",
-      "title": "کلیپ ... دانستنی های ایران ... معدن فیروزه",
-      "sender_name": "عاطفه",
-      "category_id": 2,
-      "duration": 11,
-      "visit_count": 43,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:24.590Z",
-          "value": 43
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
-    },
     "ccJeQbW": {
       "video_code": "ccJeQbW",
       "title": "آموزش رقص محلی درعروسی گیلانی مازندرانی ایران😃😄👏🎄🎁💐🎅🌲",
@@ -219171,7 +219115,7 @@
       "visit_count": 23,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:05.530Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -219179,6 +219123,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-13T03:17:24.590Z",
+          "value": 23
+        },
+        {
+          "at": "2026-12-13T04:38:05.530Z",
           "value": 23
         }
       ],
@@ -219198,7 +219146,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.964Z"
     },
     "bW5WnuX": {
       "video_code": "bW5WnuX",
@@ -219209,7 +219157,7 @@
       "visit_count": 32,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:05.530Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -219217,6 +219165,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-13T03:17:24.590Z",
+          "value": 32
+        },
+        {
+          "at": "2026-12-13T04:38:05.530Z",
           "value": 32
         }
       ],
@@ -219236,83 +219188,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
-    },
-    "qWOBje6": {
-      "video_code": "qWOBje6",
-      "title": "فرزند ایران | ولادت حضرت فاطمه زهرا (س) و روز مادر مبارک باد",
-      "sender_name": "امیر",
-      "category_id": 8,
-      "duration": 15,
-      "visit_count": 9,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:24.590Z",
-          "value": 9
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
-    },
-    "d8THiUo": {
-      "video_code": "d8THiUo",
-      "title": "پلی لیست ایرانی از بهترینهای موسیقی ایران در بزرگترین آرشیو موسیقی آنلاین ایران",
-      "sender_name": "hadi yan",
-      "category_id": 9,
-      "duration": 24,
-      "visit_count": 18,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:24.590Z",
-          "value": 18
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.964Z"
     },
     "6WWejqD": {
       "video_code": "6WWejqD",
@@ -219323,7 +219199,7 @@
       "visit_count": 30,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:06.806Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -219331,6 +219207,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-13T03:17:24.590Z",
+          "value": 30
+        },
+        {
+          "at": "2026-12-13T04:38:06.806Z",
           "value": 30
         }
       ],
@@ -219350,121 +219230,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
-    },
-    "9i20LgI": {
-      "video_code": "9i20LgI",
-      "title": "ممنتو/قسمت جدید/بهترین دلستر ایران کدومه؟",
-      "sender_name": "خدیجه",
-      "category_id": 29,
-      "duration": 1987,
-      "visit_count": 331,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:24.590Z",
-          "value": 331
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
-    },
-    "afs0m6H": {
-      "video_code": "afs0m6H",
-      "title": "طنز 😂 خنده 🤣 فان 😂 وقتی ایران باشی،😂😂😂😂",
-      "sender_name": "u_42966100",
-      "category_id": 6,
-      "duration": 13,
-      "visit_count": 47,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:24.590Z",
-          "value": 47
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
-    },
-    "RgHJv3P": {
-      "video_code": "RgHJv3P",
-      "title": "تلفات حمله ایران به نیروهای آمریکایی",
-      "sender_name": "محمد هادی ریحانی",
-      "category_id": 1,
-      "duration": 101,
-      "visit_count": 7,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:24.590Z",
-          "value": 7
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.965Z"
     },
     "hoVJ5rU": {
       "video_code": "hoVJ5rU",
@@ -219475,7 +219241,7 @@
       "visit_count": 11,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:06.806Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -219483,6 +219249,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-13T03:17:24.590Z",
+          "value": 11
+        },
+        {
+          "at": "2026-12-13T04:38:06.806Z",
           "value": 11
         }
       ],
@@ -219502,83 +219272,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
-    },
-    "H99lCLG": {
-      "video_code": "H99lCLG",
-      "title": "نماد بدبختی سینمای ایران😐😂: مو_به_مو",
-      "sender_name": "رنگارنگ فالو_فالو  ifilo.net",
-      "category_id": 3,
-      "duration": 29,
-      "visit_count": 206,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:24.590Z",
-          "value": 206
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.383Z"
-    },
-    "dPAM01F": {
-      "video_code": "dPAM01F",
-      "title": "فیلم/ خلاصه فینال فوتبال ساحلی قهرمانی آسیا؛ ایران ۳ - ژاپن ۱",
-      "sender_name": "امیر",
-      "category_id": 11,
-      "duration": 259,
-      "visit_count": 10,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:24.590Z",
-          "value": 10
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.965Z"
     },
     "h5SrmxD": {
       "video_code": "h5SrmxD",
@@ -219627,7 +219321,7 @@
       "visit_count": 12,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:24.590Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:05.530Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -219635,6 +219329,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-13T03:17:24.590Z",
+          "value": 12
+        },
+        {
+          "at": "2026-12-13T04:38:05.530Z",
           "value": 12
         }
       ],
@@ -219654,83 +219352,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
-    },
-    "cuUy0zL": {
-      "video_code": "cuUy0zL",
-      "title": "موشک رستاخیز ایران",
-      "sender_name": "محمدرضا اسدی",
-      "category_id": 0,
-      "duration": 62,
-      "visit_count": 9,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:25.853Z",
-          "value": 9
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
-    },
-    "BZzJs3q": {
-      "video_code": "BZzJs3q",
-      "title": "ثروتمند ترین مردتاریخ ایران",
-      "sender_name": "Jamahid Edalat",
-      "category_id": 1,
-      "duration": 60,
-      "visit_count": 7,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:25.853Z",
-          "value": 7
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.964Z"
     },
     "GN92lhy": {
       "video_code": "GN92lhy",
@@ -219741,7 +219363,7 @@
       "visit_count": 12,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:06.806Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -219749,6 +219371,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-13T03:17:25.853Z",
+          "value": 12
+        },
+        {
+          "at": "2026-12-13T04:38:06.806Z",
           "value": 12
         }
       ],
@@ -219768,7 +219394,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.965Z"
     },
     "tX0kV0m": {
       "video_code": "tX0kV0m",
@@ -219779,7 +219405,7 @@
       "visit_count": 12,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:06.806Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -219787,6 +219413,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-13T03:17:25.853Z",
+          "value": 12
+        },
+        {
+          "at": "2026-12-13T04:38:06.806Z",
           "value": 12
         }
       ],
@@ -219806,83 +219436,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
-    },
-    "StcAepS": {
-      "video_code": "StcAepS",
-      "title": "تنها زنی که آبروی ایران روتوجهان خرید",
-      "sender_name": "Jamahid Edalat",
-      "category_id": 1,
-      "duration": 51,
-      "visit_count": 11,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:25.853Z",
-          "value": 11
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
-    },
-    "z5fFK4W": {
-      "video_code": "z5fFK4W",
-      "title": "تصاویری از محور مقاومت ایران",
-      "sender_name": "محمد هادی ریحانی",
-      "category_id": 1,
-      "duration": 237,
-      "visit_count": 13,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:25.853Z",
-          "value": 13
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.965Z"
     },
     "XqBDi7X": {
       "video_code": "XqBDi7X",
@@ -219893,7 +219447,7 @@
       "visit_count": 13,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:06.806Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -219901,6 +219455,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-13T03:17:25.853Z",
+          "value": 13
+        },
+        {
+          "at": "2026-12-13T04:38:06.806Z",
           "value": 13
         }
       ],
@@ -219920,121 +219478,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
-    },
-    "bKzW3sX": {
-      "video_code": "bKzW3sX",
-      "title": "نفیسه کوهنورد از اختلاف شدید ایران و عراق پرده برداشت",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 1,
-      "duration": 159,
-      "visit_count": 11,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:25.853Z",
-          "value": 11
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
-    },
-    "Lq89uGc": {
-      "video_code": "Lq89uGc",
-      "title": "ویدئو هشدار آمیز رسانه ارتش ایران به مقاله نیویورک تایمز",
-      "sender_name": "محمد هادی ریحانی",
-      "category_id": 1,
-      "duration": 100,
-      "visit_count": 12,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:25.853Z",
-          "value": 12
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
-    },
-    "JtVJIo5": {
-      "video_code": "JtVJIo5",
-      "title": "بیایید به شکست در برابر ایران اعتراف کنید",
-      "sender_name": "محمد هادی ریحانی",
-      "category_id": 1,
-      "duration": 70,
-      "visit_count": 9,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:25.853Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:25.853Z",
-          "value": 9
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.965Z"
     },
     "rpLzCrg": {
       "video_code": "rpLzCrg",
@@ -220045,7 +219489,7 @@
       "visit_count": 23,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:27.376Z",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:08.207Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -220053,6 +219497,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-13T03:17:27.376Z",
+          "value": 23
+        },
+        {
+          "at": "2026-12-13T04:38:08.207Z",
           "value": 23
         }
       ],
@@ -220072,463 +219520,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
-    },
-    "DFJgeVN": {
-      "video_code": "DFJgeVN",
-      "title": "جاویدان ایران عزیز ما",
-      "sender_name": "محمدرضا اسدی",
-      "category_id": 9,
-      "duration": 40,
-      "visit_count": 13,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:27.376Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:27.376Z",
-          "value": 13
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
-    },
-    "FzFEJ5L": {
-      "video_code": "FzFEJ5L",
-      "title": "ایران ابرقدرت جدید جهان",
-      "sender_name": "محمدرضا اسدی",
-      "category_id": 1,
-      "duration": 74,
-      "visit_count": 50,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:27.376Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:27.376Z",
-          "value": 50
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.384Z"
-    },
-    "YbO2KXq": {
-      "video_code": "YbO2KXq",
-      "title": "فیلم/ اظهارات جنجالی مجری کانال ۱۳ اسرائیل خطاب به موساد: به شکست در برابر ایران اعتراف کنید!",
-      "sender_name": "امیر",
-      "category_id": 1,
-      "duration": 70,
-      "visit_count": 10,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:27.376Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:27.376Z",
-          "value": 10
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
-    "xortowG": {
-      "video_code": "xortowG",
-      "title": "غم خواری گزینشی اینترنشنال برای کودکان ایران",
-      "sender_name": "محمد هادی ریحانی",
-      "category_id": 21,
-      "duration": 67,
-      "visit_count": 311,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:27.376Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:27.376Z",
-          "value": 311
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
-    "x59pv1F": {
-      "video_code": "x59pv1F",
-      "title": "یه کلیپ که مردم ایران شادمیکنه",
-      "sender_name": "Jamahid Edalat",
-      "category_id": 6,
-      "duration": 20,
-      "visit_count": 101,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:27.376Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:27.376Z",
-          "value": 101
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
-    "lOlVGIC": {
-      "video_code": "lOlVGIC",
-      "title": "به احترام قدرت ایران ایستادن",
-      "sender_name": "محمد هادی ریحانی",
-      "category_id": 1,
-      "duration": 20,
-      "visit_count": 16,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:27.376Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:27.376Z",
-          "value": 16
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
-    "c0fhrZo": {
-      "video_code": "c0fhrZo",
-      "title": "چنتا فکت رندون درباره ایران",
-      "sender_name": "video time",
-      "category_id": 7,
-      "duration": 76,
-      "visit_count": 40,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:27.376Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:27.376Z",
-          "value": 40
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
-    "Qf5nvjj": {
-      "video_code": "Qf5nvjj",
-      "title": "رمز موفقیت در ایران 🤣🤣",
-      "sender_name": "ممد رضا و عموتئوری  و نازنین و هیوا",
-      "category_id": 7,
-      "duration": 15,
-      "visit_count": 19,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:27.376Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:27.376Z",
-          "value": 19
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
-    "rGev2x6": {
-      "video_code": "rGev2x6",
-      "title": "شکار امروز نیروی دریایی سپاه پاسداران ایران",
-      "sender_name": "محمد هادی ریحانی",
-      "category_id": 1,
-      "duration": 138,
-      "visit_count": 17,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:28.929Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:28.929Z",
-          "value": 17
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
-    "v2Yh8Ls": {
-      "video_code": "v2Yh8Ls",
-      "title": "فاستریس/قسمت جدید/ارزون ترین تا گرون ترین تفنگ های اسباب بازی های ایران را خریدیم",
-      "sender_name": "خدیجه",
-      "category_id": 29,
-      "duration": 1981,
-      "visit_count": 240,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:33.513Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:33.513Z",
-          "value": 240
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
-    "gKbCd6Z": {
-      "video_code": "gKbCd6Z",
-      "title": "خلاصه فوتبال ساحلی ایران 3 - ژاپن 1",
-      "sender_name": "شیرزاد TV",
-      "category_id": 11,
-      "duration": 259,
-      "visit_count": 21,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:28.929Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:28.929Z",
-          "value": 21
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
-    "d0ZHPEM": {
-      "video_code": "d0ZHPEM",
-      "title": "یه کلیپ دیگه ازمستربین ایران ببینید",
-      "sender_name": "Jamahid Edalat",
-      "category_id": 28,
-      "duration": 21,
-      "visit_count": 24,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:28.929Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:28.929Z",
-          "value": 24
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.966Z"
     },
     "NRCSLEH": {
       "video_code": "NRCSLEH",
@@ -220564,44 +219556,6 @@
             "ایران"
           ],
           "page": 6
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
-    "2hqPZG8": {
-      "video_code": "2hqPZG8",
-      "title": "ترس خاخام صهیونی از ایران",
-      "sender_name": "محمدرضا اسدی",
-      "category_id": 1,
-      "duration": 49,
-      "visit_count": 23,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:28.929Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:28.929Z",
-          "value": 23
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 4
         }
       ],
       "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
@@ -220644,82 +219598,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
     },
-    "Yeulnee": {
-      "video_code": "Yeulnee",
-      "title": "طنز خنده دار پایان چالش پول ایران",
-      "sender_name": "فقط برای خنده (only for laugh)",
-      "category_id": 6,
-      "duration": 12,
-      "visit_count": 17,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:28.929Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:28.929Z",
-          "value": 17
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
-    "Nb9bvfe": {
-      "video_code": "Nb9bvfe",
-      "title": "گل ماه فوتبال ایران، مورد استفاده رونالدو!",
-      "sender_name": "فیلو باز",
-      "category_id": 11,
-      "duration": 90,
-      "visit_count": 29,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:28.929Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:28.929Z",
-          "value": 29
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
     "reF8Giy": {
       "video_code": "reF8Giy",
       "title": "نکار تجزیه ایران توسط یوسف یوسیان",
@@ -220757,196 +219635,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
-    "e5qriWX": {
-      "video_code": "e5qriWX",
-      "title": "زنگ زد ایران گفت ادامه می دهیم",
-      "sender_name": "محمد هادی ریحانی",
-      "category_id": 1,
-      "duration": 84,
-      "visit_count": 12,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:31.239Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:31.239Z",
-          "value": 12
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 6
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
-    "GZJgdqj": {
-      "video_code": "GZJgdqj",
-      "title": "حیواناتی که فقط توی ایران وجود دارند",
-      "sender_name": "video time",
-      "category_id": 13,
-      "duration": 69,
-      "visit_count": 25,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:30.225Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:30.225Z",
-          "value": 25
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.385Z"
-    },
-    "3MbweTi": {
-      "video_code": "3MbweTi",
-      "title": "ویدئو زیبا از دختران عشایر کردستان ایران",
-      "sender_name": "محمد هادی ریحانی",
-      "category_id": 22,
-      "duration": 156,
-      "visit_count": 19,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:30.225Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:30.225Z",
-          "value": 19
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.386Z"
-    },
-    "ciX1p9U": {
-      "video_code": "ciX1p9U",
-      "title": "تصاویری از حملات پهپادی نیروهای ایران به بحرین",
-      "sender_name": "محمد هادی ریحانی",
-      "category_id": 1,
-      "duration": 104,
-      "visit_count": 24,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:30.225Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:30.225Z",
-          "value": 24
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.386Z"
-    },
-    "o2w1l99": {
-      "video_code": "o2w1l99",
-      "title": "طنز خنده دار قدرت تشخیص ایران و خارج",
-      "sender_name": "فقط برای خنده (only for laugh)",
-      "category_id": 6,
-      "duration": 30,
-      "visit_count": 44,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T03:17:30.225Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:30.225Z",
-          "value": 44
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اصلاحطلبان ایران",
-          "trendTitle": "اصلاحطلبان ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "اصلاحطلبان",
-            "ایران"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T03:17:45.386Z"
     },
     "kFdJ307": {
       "video_code": "kFdJ307",
@@ -224022,8 +222710,1375 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-13T04:16:39.419Z"
+    },
+    "6k8SCRR": {
+      "video_code": "6k8SCRR",
+      "title": "خرید و فروش حواله خودرو بالاترین قیمت",
+      "sender_name": "محمد",
+      "category_id": 25,
+      "duration": 27,
+      "visit_count": 23,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:08.106Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:05.392Z",
+          "value": 23
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت خودرو",
+          "trendTitle": "قیمت خودرو امروز",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "خودرو"
+          ],
+          "page": 1
+        },
+        {
+          "query": "قیمت خودرو امروز",
+          "trendTitle": "قیمت خودرو امروز",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "خودرو"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.967Z"
+    },
+    "xWBa4Pg": {
+      "video_code": "xWBa4Pg",
+      "title": "خلاصه بازی استقلال 1 - صنعت نفت 0 - لیگ برتر ایران - هفته 14 (شنبه 7 آذر)",
+      "sender_name": "سریالها",
+      "category_id": 11,
+      "duration": 185,
+      "visit_count": 50,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:05.530Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:05.530Z",
+          "value": 50
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.963Z"
+    },
+    "Mjc0LJA": {
+      "video_code": "Mjc0LJA",
+      "title": "خلاصه بازی سپاهان 5 - نساجی 1 - لیگ برتر ایران - هفته 14 (شنبه 7 آذر)",
+      "sender_name": "سریالها",
+      "category_id": 11,
+      "duration": 601,
+      "visit_count": 13,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:05.530Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:05.530Z",
+          "value": 13
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.964Z"
+    },
+    "InVjbpk": {
+      "video_code": "InVjbpk",
+      "title": "دریانوردی ایرانیان باستان؛نیرو دریایی قدرتمند ایران در هزاران سال پیش",
+      "sender_name": "امیر",
+      "category_id": 1,
+      "duration": 437,
+      "visit_count": 7,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:06.806Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:06.806Z",
+          "value": 7
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.965Z"
+    },
+    "xr3Vip1": {
+      "video_code": "xr3Vip1",
+      "title": "وطن پرستی که حتی تاریخ ایران رو بلد نیست! | زین الله امینی",
+      "sender_name": "زین الله امینی",
+      "category_id": 0,
+      "duration": 112,
+      "visit_count": 5,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:06.806Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:06.806Z",
+          "value": 5
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.965Z"
+    },
+    "Aep1Qpe": {
+      "video_code": "Aep1Qpe",
+      "title": "جشن قهرمانی ساحلی بازان ایران با جام طلایی آسیا + فیلم",
+      "sender_name": "امیر",
+      "category_id": 1,
+      "duration": 35,
+      "visit_count": 4,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:06.806Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:06.806Z",
+          "value": 4
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.965Z"
+    },
+    "AYxS63V": {
+      "video_code": "AYxS63V",
+      "title": "ریشه نام شهرهای ایران",
+      "sender_name": "محمد",
+      "duration": 83,
+      "visit_count": 5,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:08.207Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:08.207Z",
+          "value": 5
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.966Z"
+    },
+    "jbk8sCP": {
+      "video_code": "jbk8sCP",
+      "title": "پیاز زعفران در ایران",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 29,
+      "duration": 67,
+      "visit_count": 7,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:08.207Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:08.207Z",
+          "value": 7
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.966Z"
+    },
+    "oQqsA2N": {
+      "video_code": "oQqsA2N",
+      "title": "منشا اصلی خشکسالی ایران وافغانستا",
+      "sender_name": "مصطفی سبزواری",
+      "category_id": 1,
+      "duration": 338,
+      "visit_count": 11,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:08.207Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:08.207Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.966Z"
+    },
+    "ogwWO8E": {
+      "video_code": "ogwWO8E",
+      "title": "خبر جدیدی در کامل ایران",
+      "sender_name": "آریزیلا گیمز  🌍",
+      "category_id": 1,
+      "duration": 62,
+      "visit_count": 7,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:08.207Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:08.207Z",
+          "value": 7
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.966Z"
+    },
+    "MhuKdmf": {
+      "video_code": "MhuKdmf",
+      "title": "علاقه یمنی ها به ایران",
+      "sender_name": "محمدرضا اسدی",
+      "category_id": 1,
+      "duration": 62,
+      "visit_count": 11,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:08.207Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:08.207Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.966Z"
+    },
+    "cQSC4DR": {
+      "video_code": "cQSC4DR",
+      "title": "اینا فقط تو ایران ممکنه🤣🤣",
+      "sender_name": "امین",
+      "category_id": 6,
+      "duration": 81,
+      "visit_count": 3,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:09.355Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:09.355Z",
+          "value": 3
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.966Z"
+    },
+    "B1D0YXz": {
+      "video_code": "B1D0YXz",
+      "title": "یاوه گویی های تازه تحلیلگر اسرائیلی در مورد حملات کوبنده ایران",
+      "sender_name": "خادم الشهدا",
+      "category_id": 1,
+      "duration": 122,
+      "visit_count": 10,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:09.355Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:09.355Z",
+          "value": 10
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.966Z"
+    },
+    "gsbgL7J": {
+      "video_code": "gsbgL7J",
+      "title": "خلاصه بازی فوتبال ساحلی ایران 6-0 عربستان",
+      "sender_name": "d1400",
+      "category_id": 11,
+      "duration": 186,
+      "visit_count": 30,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:09.355Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:09.355Z",
+          "value": 30
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.966Z"
+    },
+    "w4TNV6a": {
+      "video_code": "w4TNV6a",
+      "title": "تنها کرم غول پیکر نیرو دریایی ایران که به جان ناو های دشمنان ایران خواهد افتاد!",
+      "sender_name": "امیر",
+      "category_id": 25,
+      "duration": 577,
+      "visit_count": 7,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:09.355Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:09.355Z",
+          "value": 7
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.966Z"
+    },
+    "mABOrX8": {
+      "video_code": "mABOrX8",
+      "title": "تصاویری زیبا از طبیعت رویایی ایران اسلامی",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 22,
+      "duration": 183,
+      "visit_count": 9,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:09.355Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:09.355Z",
+          "value": 9
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.966Z"
+    },
+    "u7eC3xW": {
+      "video_code": "u7eC3xW",
+      "title": "دروغ ترامپ از آمار کشته شدگان ایران",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 1,
+      "duration": 92,
+      "visit_count": 10,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:09.355Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:09.355Z",
+          "value": 10
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.966Z"
+    },
+    "Z6A7kgg": {
+      "video_code": "Z6A7kgg",
+      "title": "انیمیشن زیبا در مورد پدر موشکی ایران",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 21,
+      "duration": 113,
+      "visit_count": 9,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:10.465Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:10.465Z",
+          "value": 9
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.967Z"
+    },
+    "Y1xeSxI": {
+      "video_code": "Y1xeSxI",
+      "title": "وضعیت ایران در بارون امیر حسین 😂😂",
+      "sender_name": "ابوالفضل",
+      "category_id": 1,
+      "duration": 65,
+      "visit_count": 82,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:10.465Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:10.465Z",
+          "value": 82
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.967Z"
+    },
+    "nPtQeT9": {
+      "video_code": "nPtQeT9",
+      "title": "طنز 😂 خنده 🤣 مشکلات خانواد ایران 😂😂",
+      "sender_name": "u_42966100",
+      "category_id": 6,
+      "duration": 23,
+      "visit_count": 11,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:10.465Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:10.465Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.967Z"
+    },
+    "mbbWXMY": {
+      "video_code": "mbbWXMY",
+      "title": "ویدئو زیبا از معماری سنتی ایران اسلامی",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 0,
+      "duration": 96,
+      "visit_count": 6,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:10.465Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:10.465Z",
+          "value": 6
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.967Z"
+    },
+    "iDOTz1L": {
+      "video_code": "iDOTz1L",
+      "title": "کدام کشور به اندازه ایران مقاوم است",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 1,
+      "duration": 48,
+      "visit_count": 2,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:10.465Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:10.465Z",
+          "value": 2
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.967Z"
+    },
+    "1ifnpBw": {
+      "video_code": "1ifnpBw",
+      "title": "هزینه روزانه محاصره دریایی ایران چقدر است",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 1,
+      "duration": 58,
+      "visit_count": 6,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:10.465Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:10.465Z",
+          "value": 6
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.967Z"
+    },
+    "9aRunJZ": {
+      "video_code": "9aRunJZ",
+      "title": "آمریکا در باتلاق ایران گرفتار شده است",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 11,
+      "duration": 225,
+      "visit_count": 11,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:10.465Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:10.465Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.967Z"
+    },
+    "tgFgp4X": {
+      "video_code": "tgFgp4X",
+      "title": "طنین بیداری از خاک ایران تا افق قدس",
+      "sender_name": "شهید عباس دانشگر",
+      "category_id": 8,
+      "duration": 92,
+      "visit_count": 10,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:10.465Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:10.465Z",
+          "value": 10
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اصلاحطلبان ایران",
+          "trendTitle": "اصلاحطلبان ایران",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "اصلاحطلبان",
+            "ایران"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.967Z"
+    },
+    "B2TqilT": {
+      "video_code": "B2TqilT",
+      "title": "قیمت طلا تا پایان سال ۱۴۰۵ چقدره ؟ امروز",
+      "sender_name": "عبدالله قنبری نژاد بهبهان",
+      "duration": 79,
+      "visit_count": 22,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:08.106Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:08.106Z",
+          "value": 22
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت خودرو امروز",
+          "trendTitle": "قیمت خودرو امروز",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "خودرو"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.967Z"
+    },
+    "aZWMOUh": {
+      "video_code": "aZWMOUh",
+      "title": "روند قیمت دلار به کجا پیش می رود؟ امروز",
+      "sender_name": "عبدالله قنبری نژاد بهبهان",
+      "duration": 145,
+      "visit_count": 11,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:08.106Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:08.106Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت خودرو امروز",
+          "trendTitle": "قیمت خودرو امروز",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "خودرو"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.967Z"
+    },
+    "BdP2aam": {
+      "video_code": "BdP2aam",
+      "title": "پیشبینی قیمت دلار امروز 10 شهریور | قیمت دلار تا کجا بالا میره ؟ بخریم یا بفروشیم ؟",
+      "sender_name": "عبدالله قنبری نژاد بهبهان",
+      "duration": 317,
+      "visit_count": 15,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:08.106Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:08.106Z",
+          "value": 15
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت خودرو امروز",
+          "trendTitle": "قیمت خودرو امروز",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "خودرو"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.967Z"
+    },
+    "cRurAEm": {
+      "video_code": "cRurAEm",
+      "title": "پیشبینی قیمت دلار امروز 3 آبان | قیمت دلار تا کجا بالا میره ؟",
+      "sender_name": "عبدالله قنبری نژاد بهبهان",
+      "duration": 705,
+      "visit_count": 7,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:08.106Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:08.106Z",
+          "value": 7
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت خودرو امروز",
+          "trendTitle": "قیمت خودرو امروز",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "خودرو"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.967Z"
+    },
+    "jQdGh1G": {
+      "video_code": "jQdGh1G",
+      "title": "قیمت طلا و سکه امروز چهارشنبه ۱۳ آبان ۱۴۰۵",
+      "sender_name": "film serial۰۰۱۳",
+      "category_id": 1,
+      "duration": 10,
+      "visit_count": 21,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:08.106Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:08.106Z",
+          "value": 21
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت خودرو امروز",
+          "trendTitle": "قیمت خودرو امروز",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "خودرو"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.967Z"
+    },
+    "TJsePRk": {
+      "video_code": "TJsePRk",
+      "title": "UFC Stockholm- Interview with Gegard Mousasi in Farsi",
+      "sender_name": "ToFilm",
+      "category_id": 11,
+      "duration": 246,
+      "visit_count": 26,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:14.885Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:14.885Z",
+          "value": 26
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "ufc",
+          "trendTitle": "ufc",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
+          "trendKeywords": [
+            "ufc"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.977Z"
+    },
+    "CNKMCj6": {
+      "video_code": "CNKMCj6",
+      "title": "دستگاه تصفیه کننده آب آکوآ اسپرینگ مدل UF - SF4800 کد 01 به همراه فیلتر تصفیه آب",
+      "sender_name": "آفِرچین | شکار تخفیف های واقعی",
+      "duration": 12,
+      "visit_count": 9,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:19.463Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:19.463Z",
+          "value": 9
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "ufc",
+          "trendTitle": "ufc",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
+          "trendKeywords": [
+            "ufc"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.980Z"
+    },
+    "0uG7ejH": {
+      "video_code": "0uG7ejH",
+      "title": "آشپزی در طبیعت - زینگر برگر بهتر از KFC",
+      "sender_name": "televizoom",
+      "category_id": 29,
+      "duration": 495,
+      "visit_count": 45,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:22.236Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:22.236Z",
+          "value": 45
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "ufc",
+          "trendTitle": "ufc",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
+          "trendKeywords": [
+            "ufc"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.981Z"
+    },
+    "T3ZRBR2": {
+      "video_code": "T3ZRBR2",
+      "title": "گیم بازی gta.forza.fc",
+      "sender_name": "BEN GAME",
+      "category_id": 17,
+      "duration": 20,
+      "visit_count": 20,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:22.236Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:22.236Z",
+          "value": 20
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "ufc",
+          "trendTitle": "ufc",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
+          "trendKeywords": [
+            "ufc"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.981Z"
+    },
+    "FkWRL1o": {
+      "video_code": "FkWRL1o",
+      "title": "فیلم اموزشی دیود UF4007 SMD=US1M سایز 1206 بخش دوم",
+      "sender_name": "جوش وبرش مقدم",
+      "category_id": 2,
+      "duration": 216,
+      "visit_count": 36,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:26.187Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:26.187Z",
+          "value": 36
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "ufc",
+          "trendTitle": "ufc",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
+          "trendKeywords": [
+            "ufc"
+          ],
+          "page": 12
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.985Z"
+    },
+    "nXo0uUa": {
+      "video_code": "nXo0uUa",
+      "title": "فیلم اموزشی دیود UF4007 SMD=US1M سایز 1206 بخش اول",
+      "sender_name": "جوش وبرش مقدم",
+      "category_id": 2,
+      "duration": 110,
+      "visit_count": 24,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T04:38:27.124Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T04:38:27.124Z",
+          "value": 24
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "ufc",
+          "trendTitle": "ufc",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 12 Dec 2026 19:10:00 -0800",
+          "trendKeywords": [
+            "ufc"
+          ],
+          "page": 13
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T04:38:29.985Z"
     }
   },
-  "totalPagesFetched": 47758,
-  "totalVideosSeen": 640427
+  "totalPagesFetched": 47805,
+  "totalVideosSeen": 641076
 }
