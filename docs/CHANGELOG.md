@@ -1386,3 +1386,20 @@
 
 
 **تکمیل بررسی فیلد تصویر:** اجرای run 49161713590 نشان داد API علاوه بر مسیرهای player/wall، image_thumb_url را نیز حذف می‌کند؛ image_path همان فیلدی است که رابط کارت واقعاً برای تصویر استفاده می‌کند. Verification به video_code، title، duration و image_path محدود شد. rollback در این اجرا نیز موفق بود و کارت‌های قبلی حفظ شدند.
+
+
+## 2026-12-13 — موفقیت پایلوت کارت ویدئوی مرتبط Goushibaaz
+
+**Goal:** تأیید ذخیرهٔ کارت native نوع v با دادهٔ کامل ویدئوی مرتبط، بدون تغییر کارت قبلی یا metadata.
+
+**Change:** روی ویدئوی Bgt6LRt یک کارت نوع v برای ویدئوی عمومی NDmGUlv با موضوع مشترک طبیعت/فضای باز در زمان ۰۰:۰۱:۳۰ و موقعیت ۰ ذخیره شد. دادهٔ کارت از شیء کامل همان ویدئو در API فهرست شخصی فیلو ساخته شد. verification با فیلدهای پایدار واقعی پاسخ API انجام شد: video_code، title، duration و image_path.
+
+**Files/systems:** scripts/filo_card_video_pilot.cjs؛ scripts/test_filo_card_video_pilot.cjs؛ .github/workflows/filo-card-transaction.yml؛ .github/workflows/chatgpt-dispatch-bridge.yml؛ Cloudflare Worker filo-card-rollback-vault؛ docs/FILO-CARD-AUTOMATION-PLAN.md؛ docs/CHANGELOG.md.
+
+**Test/result:** run 49162097644 با نتیجه saved_and_verified موفق شد؛ cardCount=2، persistedDataKeys شامل duration/image_path/title/video_code/visit_count، metadataPreserved=true، encryptedBackupRetained=true، published=false و deleted=false. کارت follow قبلی در ثانیهٔ ۳۰ بدون تغییر حفظ شد. دو تلاش قبلی به‌دلیل تفاوت شکل دادهٔ ذخیره‌شده rollback شدند و هیچ کارت type-v ناقصی باقی نگذاشتند.
+
+**Evidence/IDs:** PR #187 و PR #189؛ issue #190؛ transaction ID goushibaaz-video-49162097644-1؛ target Bgt6LRt؛ related video NDmGUlv.
+
+**Risk/rollback:** snapshot کامل رمزگذاری‌شده هفت روز نگه‌داری می‌شود. در صورت شکست verification، مدل اولیه به‌طور کامل بازگردانی می‌شود. این تراکنش upload، publish، delete، queue یا cadence را تغییر نداد.
+
+**Status:** پایلوت type-v موفق است؛ rollout عمومی و خودکارسازی انتشارهای آینده هنوز مرحلهٔ جداگانه دارد.
