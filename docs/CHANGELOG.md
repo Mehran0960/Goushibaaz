@@ -1337,3 +1337,20 @@
 **Workflow:** workflow مجزای filo-card-transaction.yml فعلاً فقط preflight مصنوعی انجام می‌دهد: health، احراز هویت OIDC، ذخیره/خواندن رمزگذاری‌شده و پاک‌کردن یک رکورد آزمایشی مصنوعی. هیچ درخواست به فیلو یا تغییر ویدئو ندارد.
 
 **ایمنی:** مسیر publish/republish، صف، زمان‌بندی، state و تنظیمات ویدئو تغییر نکرده‌اند. ذخیرهٔ کارت واقعی هنوز غیرفعال است تا preflight با OIDC واقعی سبز شود و سپس قرارداد بازگردانی روی دادهٔ واقعی فقط در مرحلهٔ پشتیبان‌گیری و بدون PUT به فیلو اثبات شود.
+
+
+## 2026-12-13 — Verified Goushibaaz Filo follow-card pilot
+
+**Goal:** Validate one real native follow card on an already-published video while preserving the complete edit model and keeping publication independent.
+
+**Change:** Added one type=f card to video Bgt6LRt at 00:00:30. The full edit model was stored in the encrypted Cloudflare rollback vault before the Filo PUT. After saving, the edit model was re-read and both the card array and metadata were compared.
+
+**Files/systems:** scripts/filo_card_apply_pilot.cjs; scripts/test_filo_card_apply_pilot.cjs; .github/workflows/filo-card-transaction.yml; .github/workflows/chatgpt-dispatch-bridge.yml; Cloudflare Worker filo-card-rollback-vault.
+
+**Test/result:** Workflow run 49157118529 returned saved_and_verified; cardCount=1, encryptedBackupRetained=true, metadataPreserved=true, published=false, deleted=false. The saved card was type=f, startTime=[0,0,30], data="", position=1. Normal Filo publication workflows remained independent.
+
+**Evidence/IDs:** PR #179; issue #180; transaction ID goushibaaz-follow-49157118529-1; video code Bgt6LRt.
+
+**Risk/rollback:** The encrypted backup remains available for the seven-day retention window. Any verification failure triggers restoration of the original full edit model. No upload, publication, deletion, queue, or cadence behavior was changed.
+
+**Status:** One Goushibaaz follow-card pilot verified; broad rollout and type=v recommendations remain pending separate relevance checks.
