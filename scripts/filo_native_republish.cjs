@@ -3314,6 +3314,18 @@ async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
   throw new Error('filo_publish_checkbox_not_found:' + selector + ':diagnostics=' + JSON.stringify(diagnostics).slice(0, 1800));
 }
 
+function candidateRetryGateForPublishError(reason) {
+  const text = String(reason || '');
+  if (text.startsWith('filo_audience_flags_unverified_before_submission:')) {
+    return 'audience_flags_unverified_before_submission';
+  }
+  if (text.startsWith('filo_permission_gate_changed_before_submission:') ||
+      text === 'source_metadata_changed_before_submission') {
+    return 'permission_or_source_metadata_changed_before_submission';
+  }
+  return null;
+}
+
 function buildNativePublishGuardFailures({
  sourceCode,republishFrom,videoCode,isMadeByMe,canRepublish,hasComment,over18,madeForKids,canMakeMoney,dontPublish,metadataOk
 }) {
@@ -4344,11 +4356,21 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
   // Explicitly correct the actual form controls, not only the intercepted request.
   // Filo can prepopulate "made for kids" from source metadata. This general-audience
   // pipeline must submit with both audience restrictions disabled.
-  const publicationCheckboxes = {
-    hasComment: await setAndVerifyFiloCheckbox(page, '#hasComment', true),
-    madeForKids: await setAndVerifyFiloCheckbox(page, '#madeForKids', false),
-    over18: await setAndVerifyFiloCheckbox(page, '#over18', false)
-  };
+  let publicationCheckboxes;
+  try {
+    publicationCheckboxes = {
+      hasComment: await setAndVerifyFiloCheckbox(page, '#hasComment', true),
+      madeForKids: await setAndVerifyFiloCheckbox(page, '#madeForKids', false),
+      over18: await setAndVerifyFiloCheckbox(page, '#over18', false)
+    };
+  } catch (error) {
+    // A checkbox/UI failure invalidates this candidate only. Keep the cycle alive
+    // so the caller can try the next eligible video; never submit unknown flags.
+    throw new Error(
+      'filo_audience_flags_unverified_before_submission:' +
+      String(error && error.message || error).replace(/[\\r\\n]+/g, ' ').slice(0, 180)
+    );
+  }
   report.publicationCheckboxes = publicationCheckboxes;
 
   // Refresh native repost permission immediately before submission. The scheduler
@@ -5674,9 +5696,12 @@ async function main() {
       } catch (error) {
         const reason = String(error && error.message || error).slice(0, 220);
         check.publishError = reason;
-        if (reason.startsWith('filo_permission_gate_changed_before_submission:') ||
-            reason === 'source_metadata_changed_before_submission') {
-          check.gate = 'permission_or_source_metadata_changed_before_submission';
+        const retryGate = candidateRetryGateForPublishError(reason);
+        if (retryGate) {
+          check.gate = retryGate;
+          check.retryOnNextScheduledRun = true;
+          // Continue the candidate loop. A failed metadata control must not hold
+          // the Filo cycle or prevent another compliant video from using the slot.
           continue;
         }
         throw error;
@@ -5878,6 +5903,7 @@ module.exports = {
   normalizeComparable,
   detailGate,
   buildNativePublishGuardFailures,
+  candidateRetryGateForPublishError,
   detailFetchHttpDisposition,
   isAccountRepublishQuotaMessage,
   setAccountRepublishQuotaCooldown,
