@@ -21,12 +21,13 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
+          GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
           if [ "$ISSUE_BODY" != "filo-card-ui-probe" ]; then
             echo "Rejected: unsupported dispatch request body"
             exit 1
           fi
-          gh workflow run filo-card-ui-probe.yml --ref main
-          gh issue comment "$ISSUE_NUMBER" --body "Accepted and dispatched the read-only Filo card UI probe. No video or card is modified by this probe."
-          gh issue close "$ISSUE_NUMBER"
+          gh workflow run filo-card-ui-probe.yml --repo "$GH_REPO" --ref main
+          gh issue comment "$ISSUE_NUMBER" --repo "$GH_REPO" --body "Accepted and dispatched the read-only Filo card UI probe. No video or card is modified by this probe."
+          gh issue close "$ISSUE_NUMBER" --repo "$GH_REPO"
