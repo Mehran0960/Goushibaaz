@@ -1,0 +1,111 @@
+name: Filo Card Vault Preflight (No Video Writes)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  vault-preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Validate GitHub OIDC and encrypted backup round-trip
+        env:
+          VAULT_URL: https://filo-card-rollback-vault.m-hoseyni-6966.workers.dev
+        run: |
+          node <<'NODE'
+          const assert = require('node:assert/strict');
+
+          async function main() {
+            const base = process.env.VAULT_URL;
+            if (base !== 'https://filo-card-rollback-vault.m-hoseyni-6966.workers.dev') {
+              throw new Error('vault_origin_mismatch');
+            }
+
+            const health = await fetch(base + '/health');
+            const healthBody = await health.json();
+            assert.equal(health.status, 200);
+            assert.equal(healthBody.ok, true);
+
+            const tokenUrl = new URL(process.env.ACTIONS_ID_TOKEN_REQUEST_URL);
+            tokenUrl.searchParams.set('audience', 'filo-card-rollback-vault');
+            const tokenResponse = await fetch(tokenUrl, {
+              headers: { Authorization: 'bearer ' + process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN }
+            });
+            if (!tokenResponse.ok) throw new Error('github_oidc_token_request_' + tokenResponse.status);
+            const tokenBody = await tokenResponse.json();
+            const token = tokenBody.value;
+            if (!token) throw new Error('github_oidc_token_missing');
+
+            const runId = process.env.GITHUB_RUN_ID;
+            const attempt = process.env.GITHUB_RUN_ATTEMPT;
+            const repository = process.env.GITHUB_REPOSITORY;
+            const videoCode = 'VAULTTEST123';
+            const transactionId = 'preflight-' + runId + '-' + attempt;
+            const snapshot = {
+              id: 'vault-preflight-' + runId,
+              title: 'Synthetic vault preflight only',
+              description: 'No Filo video data. This synthetic record validates encryption and restore retrieval.',
+              status_id: 1,
+              duration: 30,
+              has_comment: 1,
+              allow_download: 1,
+              made_by_me: 1,
+              made_for_kids: 0,
+              over18: 0,
+              cards: [],
+              jost_save_cards: false,
+              subtitle_file_name: ''
+            };
+
+            const headers = {
+              Authorization: 'Bearer ' + token,
+              'Content-Type': 'application/json'
+            };
+
+            const create = await fetch(base + '/v1/backups', {
+              method: 'POST',
+              headers,
+              body: JSON.stringify({ repository, videoCode, transactionId, snapshot })
+            });
+            const createBody = await create.json();
+            if (create.status !== 201) {
+              throw new Error('vault_backup_create_failed_' + create.status + '_' + JSON.stringify(createBody));
+            }
+
+            const query = new URLSearchParams({ repository, videoCode });
+            const read = await fetch(base + '/v1/backups/' + transactionId + '?' + query, {
+              headers: { Authorization: 'Bearer ' + token }
+            });
+            const readBody = await read.json();
+            if (!read.ok) throw new Error('vault_backup_read_failed_' + read.status + '_' + JSON.stringify(readBody));
+            assert.deepEqual(readBody.snapshot, snapshot);
+
+            const remove = await fetch(base + '/v1/backups/' + transactionId + '?' + query, {
+              method: 'DELETE',
+              headers: { Authorization: 'Bearer ' + token }
+            });
+            const removeBody = await remove.json();
+            if (!remove.ok || removeBody.deleted !== true) {
+              throw new Error('vault_preflight_cleanup_failed_' + remove.status);
+            }
+
+            console.log(JSON.stringify({
+              health: 'passed',
+              oidcAuthentication: 'passed',
+              encryptedBackupRoundTrip: 'passed',
+              cleanup: 'passed',
+              repository,
+              videoChanges: false,
+              cardSaved: false
+            }));
+          }
+
+          main().catch(error => {
+            console.error(String(error && error.message || error));
+            process.exitCode = 1;
+          });
+          NODE

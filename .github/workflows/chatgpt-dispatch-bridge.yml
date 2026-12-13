@@ -12,22 +12,38 @@ jobs:
   dispatch:
     if: >-
       github.event.issue.user.login == 'Mehran0960' &&
-      github.event.issue.title == 'chatgpt-dispatch:filo-card-ui-probe'
+      (
+        github.event.issue.title == 'chatgpt-dispatch:filo-card-ui-probe' ||
+        github.event.issue.title == 'chatgpt-dispatch:filo-card-vault-preflight'
+      )
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - name: Validate the fixed allowlisted command and dispatch the read-only probe
+      - name: Validate the exact allowlisted command and dispatch one workflow
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          if [ "$ISSUE_BODY" != "filo-card-ui-probe" ]; then
-            echo "Rejected: unsupported dispatch request body"
-            exit 1
-          fi
-          gh workflow run filo-card-ui-probe.yml --repo "$GH_REPO" --ref main
-          gh issue comment "$ISSUE_NUMBER" --repo "$GH_REPO" --body "Accepted and dispatched the read-only Filo card UI probe. No video or card is modified by this probe."
+
+          case "$ISSUE_TITLE:$ISSUE_BODY" in
+            "chatgpt-dispatch:filo-card-ui-probe:filo-card-ui-probe")
+              WORKFLOW="filo-card-ui-probe.yml"
+              MESSAGE="Accepted and dispatched the read-only Filo card UI probe. No video or card is modified."
+              ;;
+            "chatgpt-dispatch:filo-card-vault-preflight:filo-card-vault-preflight")
+              WORKFLOW="filo-card-transaction.yml"
+              MESSAGE="Accepted and dispatched the encrypted vault preflight. It uses synthetic data only and does not access or modify any Filo video."
+              ;;
+            *)
+              echo "Rejected: unsupported dispatch command"
+              exit 1
+              ;;
+          esac
+
+          gh workflow run "$WORKFLOW" --repo "$GH_REPO" --ref main
+          gh issue comment "$ISSUE_NUMBER" --repo "$GH_REPO" --body "$MESSAGE"
           gh issue close "$ISSUE_NUMBER" --repo "$GH_REPO"
