@@ -27,6 +27,7 @@ const {
   normalizeComparable,
   detailGate,
   buildNativePublishGuardFailures,
+  candidateRetryGateForPublishError,
   parseFiloPublishRequestBody,
   parseMultipartPublishBody,
   getPublishBodyParam,
@@ -101,6 +102,25 @@ const {
   isCandidateLevelFiloRejection,
   buildFiloRejectionAuditRecord
 } = require('./filo_native_republish.cjs');
+
+assert.equal(
+  candidateRetryGateForPublishError(
+    'filo_audience_flags_unverified_before_submission:timeout'
+  ),
+  'audience_flags_unverified_before_submission',
+  'an unverified audience checkbox must skip only this candidate and allow the next eligible candidate'
+);
+assert.equal(
+  candidateRetryGateForPublishError(
+    'filo_permission_gate_changed_before_submission:source_ineligible'
+  ),
+  'permission_or_source_metadata_changed_before_submission'
+);
+assert.equal(
+  candidateRetryGateForPublishError('unrelated_browser_failure'),
+  null,
+  'unrelated errors must retain the existing cycle-level error handling'
+);
 
 const measuredCandidate = {
   item: { video_code: 'Measured01', can_republish: false },
