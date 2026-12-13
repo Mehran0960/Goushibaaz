@@ -1354,3 +1354,20 @@
 **ریسک/بازگشت:** فقط یک ویدئوی ثابت و منتشرشدهٔ گوشی‌باز مجاز است؛ کد ویدئو در script و bridge allowlist شده است. مسیر انتشار، queue، cadence و state تغییر نکرده‌اند. بازگشت با revert workflow/script و حذف backup pilot ممکن است.
 
 **وضعیت:** در انتظار موفقیت backup-only واقعی؛ تا آن زمان ذخیرهٔ کارت واقعی غیرفعال است.
+
+
+## ۲۰۲۶-۱۲-۱۳ — اصلاح backend نهایی مخزن پشتیبان کارت فیلو
+
+**هدف:** ثبت backend نهایی پس از مصرف‌شدن سقف روزانهٔ نوشتن KV.
+
+**تغییر/اقدام:** مخزن پشتیبان از KV به D1 اختصاصی با jurisdiction=EU منتقل شد. Worker همچنان با AES-GCM و کلید Worker Secret داده را رمز می‌کند؛ D1 فقط شناسه، ciphertext و زمان ایجاد/انقضا را نگه می‌دارد. جدول پشتیبان TTL هفت‌روزه دارد. KV اولیه دیگر binding فعال Worker نیست.
+
+**فایل‌ها/سامانه‌ها:** Cloudflare Worker filo-card-rollback-vault؛ D1 database filo-card-rollback-vault؛ workflow مستقل filo-card-transaction.yml.
+
+**آزمون و نتیجه:** preflight synthetic در هر دو مخزن پس از انتقال موفق شد: سلامت Worker، OIDC، ذخیره، بازیابی، مقایسهٔ دقیق و پاک‌سازی دادهٔ مصنوعی.
+
+**شواهد/شناسه:** Goushibaaz run #49150018361؛ OfferChin run #49150015870؛ D1 jurisdiction EU.
+
+**ریسک/بازگشت:** داده‌ها قبل از ذخیره رمزگذاری می‌شوند؛ هیچ پایگاه معاملاتی، publisher، صف، cadence یا state تغییر نکرده است.
+
+**وضعیت:** D1 backend فعال و preflight سبز؛ پشتیبان واقعی هنوز در انتظار اجرای backup-only است.
