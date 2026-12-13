@@ -184,8 +184,9 @@ async function main() {
   page.setDefaultTimeout(15000);
 
   const report = {
-    videoCode: selected.code,
-    submittedAt: selected.submittedAt,
+    videoCode: '',
+    videoTitle: '',
+    accountVideoCount: 0,
     loginVerified: false,
     editFormVerified: false,
     cardTab: null,
