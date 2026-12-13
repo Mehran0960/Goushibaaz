@@ -351,6 +351,7 @@ async function main() {
       })),
     }));
     report.editPageEvidence = editPageEvidence;
+    report.cardJavascript = await inspectCardJavascriptBundles(page);
     const titleInput = editPageEvidence.inputs.find(input => input.tag === 'input' && input.name === 'title' && input.visible);
     if (!titleInput || !titleInput.value.trim()) {
       console.log('FILO_NATIVE_CARD_UI_EDIT_PAGE_DIAGNOSTIC ' + JSON.stringify({
@@ -358,6 +359,7 @@ async function main() {
         loginVerified: report.loginVerified,
         editResponseStatus: editResponse ? editResponse.status() : null,
         editPageEvidence,
+        cardJavascript: report.cardJavascript,
         blockedWriteRequests: report.blockedWriteRequests,
         allowedReadRequests: report.allowedReadRequests,
         apiDiagnostics,
@@ -365,7 +367,7 @@ async function main() {
         consoleErrors: consoleErrors.slice(0, 20),
         pageErrors: pageErrors.slice(0, 20),
       }));
-      throw new Error('filo_card_probe_edit_form_not_ready');
+      return; // Source inspection remains useful even when Filo does not hydrate this edit form.
     }
 
     const formIdentity = await page.evaluate(() => ({
@@ -517,7 +519,6 @@ async function main() {
     }
     page.off('response', onMyVideoListResponse);
 
-    report.cardJavascript = await inspectCardJavascriptBundles(page);
     report.bodyText = compactText(await page.locator('body').innerText());
     report.bodyText = report.bodyText.slice(-1200);
 
