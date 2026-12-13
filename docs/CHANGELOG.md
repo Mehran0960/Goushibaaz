@@ -1354,3 +1354,12 @@
 **Risk/rollback:** The encrypted backup remains available for the seven-day retention window. Any verification failure triggers restoration of the original full edit model. No upload, publication, deletion, queue, or cadence behavior was changed.
 
 **Status:** One Goushibaaz follow-card pilot verified; broad rollout and type=v recommendations remain pending separate relevance checks.
+
+
+## 2026-12-13 — آماده‌سازی پایلوت محدود کارت ویدئوی مرتبط فیلو
+
+- قرارداد رابط نشان می‌دهد کارت نوع v باید شیء کامل ویدئوی انتخاب‌شده از فهرست شخصی را در data ذخیره کند؛ صرف video_code کافی نیست.
+- یک پایلوت محدود برای ویدئوی عمومی Bgt6LRt و ویدئوی عمومی NDmGUlv با موضوع مشترک فضای باز/طبیعت تعریف شد.
+- زمان نمایش ۰۰:۰۱:۳۰ و موقعیت ۰ است؛ کارت follow قبلی در ثانیهٔ ۳۰ باقی می‌ماند و دو کارت با هم تداخل ندارند.
+- قبل از هر PUT، مدل کامل در Vault پشتیبان‌گیری و round-trip می‌شود؛ پس از PUT کارت و metadata بازخوانی و تأیید می‌شوند؛ در صورت شکست، مدل اولیه بازگردانی می‌شود.
+- این تغییر هنوز فقط پایلوت محدود است و روی صف یا زمان‌بندی انتشار اثر ندارد.
