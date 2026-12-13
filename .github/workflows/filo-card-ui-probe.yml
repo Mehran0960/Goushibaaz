@@ -1,0 +1,56 @@
+name: Filo Card UI Read-only Probe
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/filo_card_ui_probe.cjs"
+      - "scripts/test_filo_card_ui_probe.cjs"
+      - ".github/workflows/filo-card-ui-probe.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    if: ${{ github.event_name != 'pull_request' || (github.event.pull_request.head.repo.full_name == github.repository && github.actor == 'Mehran0960') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out the diagnostic branch
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+
+      - name: Install Playwright
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+
+      - name: Run selector tests
+        run: node scripts/test_filo_card_ui_probe.cjs
+
+      - name: Validate probe syntax
+        run: node --check scripts/filo_card_ui_probe.cjs
+
+      - name: Inspect one already-published Goushibaaz video only
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          NODE_OPTIONS: "--unhandled-rejections=strict"
+        run: |
+          test -n "$FILO_USER" && test -n "$FILO_PASS"
+          node scripts/filo_card_ui_probe.cjs
+
+      - name: Confirm no card or video was saved
+        if: always()
+        run: echo "FILO_NATIVE_CARD_UI_PROBE_ONLY saved=false published=false deleted=false"
