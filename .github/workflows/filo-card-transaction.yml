@@ -14,8 +14,6 @@ jobs:
     steps:
       - name: Validate GitHub OIDC and encrypted backup round-trip
         env:
-          ACTIONS_ID_TOKEN_REQUEST_URL: ${{ env.ACTIONS_ID_TOKEN_REQUEST_URL }}
-          ACTIONS_ID_TOKEN_REQUEST_TOKEN: ${{ env.ACTIONS_ID_TOKEN_REQUEST_TOKEN }}
           VAULT_URL: https://filo-card-rollback-vault.m-hoseyni-6966.workers.dev
         run: |
           node <<'NODE'
