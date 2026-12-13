@@ -1,7 +1,20 @@
-name: Filo Card Vault Preflight (No Video Writes)
+name: Filo Card Vault and Real-Video Backup Preflight
 
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "Synthetic vault test or read-only real-video backup"
+        type: choice
+        options:
+          - preflight
+          - backup-only
+        default: preflight
+        required: true
+      video_code:
+        description: "Fixed allowlisted video code (bridge supplies this)"
+        type: string
+        required: false
 
 permissions:
   contents: read
@@ -10,9 +23,10 @@ permissions:
 jobs:
   vault-preflight:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
-      - name: Validate GitHub OIDC and encrypted backup round-trip
+      - name: Validate GitHub OIDC and encrypted backup round-trip with synthetic data
+        if: ${{ inputs.mode == 'preflight' }}
         env:
           VAULT_URL: https://filo-card-rollback-vault.m-hoseyni-6966.workers.dev
         run: |
@@ -24,7 +38,6 @@ jobs:
             if (base !== 'https://filo-card-rollback-vault.m-hoseyni-6966.workers.dev') {
               throw new Error('vault_origin_mismatch');
             }
-
             const health = await fetch(base + '/health');
             const healthBody = await health.json();
             assert.equal(health.status, 200);
@@ -48,24 +61,22 @@ jobs:
             const snapshot = {
               id: 'vault-preflight-' + runId,
               title: 'Synthetic vault preflight only',
-              description: 'No Filo video data. This synthetic record validates encryption and restore retrieval.',
+              description: 'Synthetic test record; no Filo video data.',
               status_id: 1,
               duration: 30,
-              has_comment: 1,
-              allow_download: 1,
-              made_by_me: 1,
-              made_for_kids: 0,
-              over18: 0,
+              has_comment: true,
+              allow_download: true,
+              made_by_me: true,
+              made_for_kids: false,
+              over18: false,
               cards: [],
               jost_save_cards: false,
               subtitle_file_name: ''
             };
-
             const headers = {
               Authorization: 'Bearer ' + token,
               'Content-Type': 'application/json'
             };
-
             const create = await fetch(base + '/v1/backups', {
               method: 'POST',
               headers,
@@ -75,7 +86,6 @@ jobs:
             if (create.status !== 201) {
               throw new Error('vault_backup_create_failed_' + create.status + '_' + JSON.stringify(createBody));
             }
-
             const query = new URLSearchParams({ repository, videoCode });
             const read = await fetch(base + '/v1/backups/' + transactionId + '?' + query, {
               headers: { Authorization: 'Bearer ' + token }
@@ -83,15 +93,12 @@ jobs:
             const readBody = await read.json();
             if (!read.ok) throw new Error('vault_backup_read_failed_' + read.status + '_' + JSON.stringify(readBody));
             assert.deepEqual(readBody.snapshot, snapshot);
-
             const remove = await fetch(base + '/v1/backups/' + transactionId + '?' + query, {
               method: 'DELETE',
               headers: { Authorization: 'Bearer ' + token }
             });
             const removeBody = await remove.json();
-            if (!remove.ok || removeBody.deleted !== true) {
-              throw new Error('vault_preflight_cleanup_failed_' + remove.status);
-            }
+            if (!remove.ok || removeBody.deleted !== true) throw new Error('vault_preflight_cleanup_failed_' + remove.status);
 
             console.log(JSON.stringify({
               health: 'passed',
@@ -103,9 +110,46 @@ jobs:
               cardSaved: false
             }));
           }
-
           main().catch(error => {
             console.error(String(error && error.message || error));
             process.exitCode = 1;
           });
           NODE
+
+      - name: Check out the approved repository code
+        if: ${{ inputs.mode == 'backup-only' }}
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Node
+        if: ${{ inputs.mode == 'backup-only' }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          package-manager-cache: false
+
+      - name: Install Playwright
+        if: ${{ inputs.mode == 'backup-only' }}
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+
+      - name: Test full-model normalization and validate script syntax
+        if: ${{ inputs.mode == 'backup-only' }}
+        run: |
+          node --check scripts/filo_card_transaction.cjs
+          node scripts/test_filo_card_transaction.cjs
+
+      - name: Back up one allowlisted published video without sending a Filo PUT
+        if: ${{ inputs.mode == 'backup-only' }}
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          VIDEO_CODE: ${{ inputs.video_code }}
+          NODE_OPTIONS: "--unhandled-rejections=strict"
+        run: |
+          test -n "$FILO_USER" && test -n "$FILO_PASS"
+          test "$VIDEO_CODE" = "4VnDscA"
+          node scripts/filo_card_transaction.cjs
