@@ -1,6 +1,6 @@
 'use strict';
 const assert = require('node:assert/strict');
-const { buildFormModel, buildFollowCard, assertPilotTarget } = require('./filo_card_apply_pilot.cjs');
+const { buildFormModel, buildFollowCard, assertPilotTarget, normalizeMetadata } = require('./filo_card_apply_pilot.cjs');
 
 const source = {
   id: 123, video_code: 'Bgt6LRt', title: 'Pilot', description: 'keep me',
@@ -18,6 +18,7 @@ assert.equal(model.made_for_kids, false);
 assert.equal(model.over18, false);
 assert.equal(model.cards.length, 1);
 assert.equal(model.jost_save_cards, false);
+assert.deepStrictEqual(normalizeMetadata(model), normalizeMetadata({ ...model, playlist_id: String(model.playlist_id), has_comment: 1 }));
 assert.deepStrictEqual(buildFollowCard(30), { type: 'f', startTime: [0, 0, 30], data: '', position: 1 });
 assert.throws(() => buildFollowCard(2));
 assert.throws(() => assertPilotTarget('Mehran0960/ai_news_bot', 'Bgt6LRt', 30));
