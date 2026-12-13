@@ -553,13 +553,23 @@ async function main() {
         const style = getComputedStyle(el);
         return Boolean(rect.width && rect.height) && style.visibility !== 'hidden' && style.display !== 'none';
       }));
+      // Filo's chooser can render its fixed-position modal body even when the
+      // outer .video-modal wrapper reports zero geometry. Detect the actual
+      // visible controls and video rows as independent UI evidence.
+      const visibleSearchInputs = await page.locator('.search-active-video-input:visible').count();
+      const visibleVideoRows = await page.locator('.modal-body:visible .item:visible').count();
       const successfulVideoList = listResponses.some(item => item.status >= 200 && item.status < 300 && item.itemCount > 0);
-      report.videoCardPicker.selectorOpened = selectorModalVisible || (selectorPromptVisible && successfulVideoList);
+      const renderedVideoList = visibleSearchInputs === 1 && visibleVideoRows > 0;
+      report.videoCardPicker.selectorOpened = selectorModalVisible ||
+        (selectorPromptVisible && (successfulVideoList || renderedVideoList)) || renderedVideoList;
       report.videoCardPicker.selectorDetectionEvidence = {
         selectorModalCount: await page.locator('.video-modal').count(),
         selectorModalVisible,
         selectorPromptVisible,
+        visibleSearchInputs,
+        visibleVideoRows,
         successfulVideoList,
+        renderedVideoList,
       };
       report.videoCardPicker.selectorText = selectorBodyText.slice(-1800);
       report.videoCardPicker.selectorControls = await page.locator(
