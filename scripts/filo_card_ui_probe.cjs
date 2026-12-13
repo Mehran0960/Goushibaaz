@@ -47,7 +47,7 @@ function summarizeEditVideoModel(video) {
   if (!video || typeof video !== 'object' || Array.isArray(video)) return null;
   const cards = Array.isArray(video.cards) ? video.cards.slice(0, 5) : [];
   return {
-    videoKeys: Object.keys(video).slice(0, 80),
+    videoKeys: ['video_code','videoCode','title','duration','status_id','cards','jost_save_cards'].filter(key => Object.prototype.hasOwnProperty.call(video, key)),
     videoCode: String(video.video_code || video.videoCode || '').slice(0, 60),
     title: String(video.title || '').slice(0, 180),
     duration: video.duration ?? null,
@@ -62,7 +62,7 @@ function summarizeEditVideoModel(video) {
         position: card ? (card.position ?? null) : null,
         dataType: value === null ? 'null' : Array.isArray(value) ? 'array' : typeof value,
         data: value && typeof value === 'object' ? {
-          keys: Object.keys(value).slice(0, 40),
+          keys: ['video_code','videoCode','title','duration','status_id','image_path'].filter(key => Object.prototype.hasOwnProperty.call(value, key)),
           videoCode: String(value.video_code || value.videoCode || '').slice(0, 60),
           title: String(value.title || '').slice(0, 180),
         } : String(value ?? '').slice(0, 100),
