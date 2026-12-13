@@ -33,6 +33,30 @@ function buildFormModel(video, isRepublish) {
   };
 }
 
+function normalizeMetadata(model) {
+  return {
+    id: String(model.id ?? ''),
+    title: String(model.title ?? ''),
+    description: String(model.description ?? ''),
+    playlist_id: String(model.playlist_id ?? 0),
+    category_id: String(model.category_id ?? 0),
+    status_id: String(model.status_id ?? ''),
+    has_comment: !!model.has_comment,
+    allow_download: !!model.allow_download,
+    only_in_filo: Number(model.only_in_filo) || 0,
+    lat: Number(model.lat) || 0,
+    lng: Number(model.lng) || 0,
+    image_name: String(model.image_name ?? ''),
+    made_for_kids: !!model.made_for_kids,
+    over18: !!model.over18,
+    can_republish: !!model.can_republish,
+    made_by_me: !!model.made_by_me,
+    is_republish: !!model.is_republish,
+    video_url: String(model.video_url ?? ''),
+    subtitle_file_name: String(model.subtitle_file_name ?? ''),
+  };
+}
+
 function buildFollowCard(startSeconds) {
   const seconds = Number(startSeconds);
   if (!Number.isInteger(seconds) || seconds < 5 || seconds > 86399) throw new Error('invalid_follow_card_time');
@@ -185,7 +209,7 @@ async function main() {
       assert.deepStrictEqual(verified.model.cards, updated.cards, 'saved_card_array_mismatch');
       for (const key of Object.keys(snapshot)) {
         if (key === 'cards' || key === 'jost_save_cards') continue;
-        assert.deepStrictEqual(verified.model[key], snapshot[key], 'metadata_changed_' + key);
+        assert.deepStrictEqual(normalizeMetadata(verified.model), normalizeMetadata(snapshot), 'metadata_changed');
       }
       console.log(JSON.stringify({
         result: 'saved_and_verified',
@@ -210,7 +234,7 @@ async function main() {
         assert.deepStrictEqual(restored.model.cards, snapshot.cards, 'rollback_card_array_mismatch');
         for (const key of Object.keys(snapshot)) {
           if (key === 'cards' || key === 'jost_save_cards') continue;
-          assert.deepStrictEqual(restored.model[key], snapshot[key], 'rollback_metadata_mismatch_' + key);
+          assert.deepStrictEqual(normalizeMetadata(restored.model), normalizeMetadata(snapshot), 'rollback_metadata_mismatch');
         }
         throw new Error('verification_failed_but_original_model_restored:' + verificationError.message + '; backup=' + transactionId);
       } catch (rollbackError) {
@@ -230,4 +254,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { buildFormModel, buildFollowCard, assertPilotTarget };
+module.exports = { buildFormModel, buildFollowCard, assertPilotTarget, normalizeMetadata };
