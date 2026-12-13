@@ -1,0 +1,195 @@
+'use strict';
+
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+
+const BASE = 'https://ifilo.net';
+const STATE_PATH = path.join(__dirname, '..', 'state', 'filo-native-republished.json');
+const CODE_PATTERN = /^[A-Za-z0-9_-]{5,40}$/;
+
+function selectLatestPublishedVideoCode(state) {
+  const posts = Array.isArray(state && state.posts) ? state.posts : [];
+  const eligible = posts
+    .filter(post => post && post.status === 'public_verified' && CODE_PATTERN.test(String(post.newVideoCode || '')))
+    .sort((a, b) => Date.parse(b.submittedAt || '') - Date.parse(a.submittedAt || ''));
+  if (!eligible.length) throw new Error('filo_card_probe_no_public_verified_video');
+  return {
+    code: String(eligible[0].newVideoCode),
+    submittedAt: String(eligible[0].submittedAt || ''),
+  };
+}
+
+function compactText(value) {
+  return String(value || '').replace(/\\s+/g, ' ').trim().slice(0, 900);
+}
+
+async function visibleExactTab(page, label) {
+  const items = await page.locator('.tab-label').evaluateAll(nodes => nodes.map((el, index) => {
+    const rect = el.getBoundingClientRect();
+    const style = getComputedStyle(el);
+    return {
+      index,
+      text: String(el.innerText || el.textContent || '').replace(/\\s+/g, ' ').trim(),
+      visible: Boolean(rect.width && rect.height) && style.visibility !== 'hidden' && style.display !== 'none',
+    };
+  }).filter(item => item.visible));
+  const matches = items.filter(item => item.text === label);
+  if (matches.length !== 1) {
+    return { opened: false, reason: 'tab_not_unique', count: matches.length, visibleTabs: items.slice(0, 30) };
+  }
+  await page.locator('.tab-label').nth(matches[0].index).click();
+  await page.waitForTimeout(350);
+  return { opened: true, tab: matches[0] };
+}
+
+async function readCardModal(page) {
+  const modal = page.locator('.add-card-modal');
+  return modal.evaluateAll(roots => roots.slice(0, 2).map(root => ({
+    text: String(root.innerText || '').replace(/\\s+/g, ' ').trim().slice(0, 1200),
+    fields: Array.from(root.querySelectorAll('input,select,textarea')).map((el, index) => ({
+      index,
+      tag: el.tagName.toLowerCase(),
+      type: String(el.type || ''),
+      id: String(el.id || ''),
+      name: String(el.name || ''),
+      value: String(el.value || ''),
+      options: el.tagName.toLowerCase() === 'select'
+        ? Array.from(el.options || []).map(option => ({
+            value: option.value,
+            text: String(option.textContent || '').trim(),
+            selected: Boolean(option.selected),
+          }))
+        : [],
+    })),
+    buttons: Array.from(root.querySelectorAll('button')).map(button => ({
+      text: String(button.innerText || '').replace(/\\s+/g, ' ').trim(),
+      id: String(button.id || ''),
+      className: String(button.className || '').slice(0, 120),
+    })),
+  })));
+}
+
+async function main() {
+  const username = String(process.env.FILO_USER || '').trim();
+  const password = String(process.env.FILO_PASS || '').trim();
+  if (!username || !password) throw new Error('filo_credentials_missing');
+
+  const state = JSON.parse(fs.readFileSync(STATE_PATH, 'utf8'));
+  const selected = selectLatestPublishedVideoCode(state);
+
+  const { chromium } = require('playwright');
+  const { login } = require('./filo_native_republish.cjs');
+  const browser = await chromium.launch({ headless: true });
+  const context = await browser.newContext({
+    locale: 'fa-IR',
+    viewport: { width: 1365, height: 1000 },
+  });
+  const page = await context.newPage();
+  page.setDefaultTimeout(15000);
+
+  const report = {
+    videoCode: selected.code,
+    submittedAt: selected.submittedAt,
+    loginVerified: false,
+    editFormVerified: false,
+    cardTab: null,
+    cardButtonClicked: false,
+    nestedAddClicked: false,
+    modal: [],
+    blockedWriteRequests: [],
+    allowedReadRequests: [],
+    saved: false,
+    published: false,
+    deleted: false,
+  };
+
+  try {
+    const loginResult = await login(page);
+    report.loginVerified = Boolean(loginResult && loginResult.authenticated);
+
+    const blockedWrites = report.blockedWriteRequests;
+    const allowedReads = report.allowedReadRequests;
+    await page.route('**/*', async route => {
+      const request = route.request();
+      const method = String(request.method() || 'GET').toUpperCase();
+      const parsed = new URL(request.url());
+      const suspiciousGet = method === 'GET' && /\\/api\\//i.test(parsed.pathname) &&
+        /add|create|save|update|edit|delete|remove|store|publish/i.test(parsed.pathname);
+      if (!['GET', 'HEAD', 'OPTIONS'].includes(method) || suspiciousGet) {
+        blockedWrites.push({ method, path: parsed.pathname });
+        await route.abort('blockedbyclient').catch(() => {});
+      } else {
+        if (parsed.hostname === 'ifilo.net' || parsed.hostname.endsWith('.ifilo.net')) {
+          allowedReads.push({ method, path: parsed.pathname });
+        }
+        await route.continue();
+      }
+    });
+
+    const editUrl = BASE + '/video/edit?c=' + encodeURIComponent(selected.code);
+    const editResponse = await page.goto(editUrl, {
+      waitUntil: 'domcontentloaded',
+      timeout: 30000,
+    });
+    if (editResponse && editResponse.status() >= 400) {
+      throw new Error('filo_card_probe_edit_http_' + editResponse.status());
+    }
+    await page.waitForFunction(() => {
+      const code = document.querySelector('#videoCode');
+      const title = document.querySelector('input[name="title"]');
+      return Boolean(code && title && title.offsetParent !== null);
+    }, null, { timeout: 15000 });
+
+    const formIdentity = await page.evaluate(() => ({
+      videoCode: String(document.querySelector('#videoCode')?.value || ''),
+      title: String(document.querySelector('input[name="title"]')?.value || '').slice(0, 180),
+      editPath: location.pathname,
+    }));
+    if (formIdentity.videoCode !== selected.code || formIdentity.editPath !== '/video/edit') {
+      throw new Error('filo_card_probe_video_identity_mismatch');
+    }
+    report.editFormVerified = true;
+
+    const details = await visibleExactTab(page, 'اطلاعات تکمیلی');
+    if (!details.opened) throw new Error('filo_card_probe_details_tab_not_found');
+    const card = await visibleExactTab(page, 'اضافه کردن کارت');
+    report.cardTab = card;
+    if (!card.opened) throw new Error('filo_card_probe_card_tab_not_found');
+
+    const addCardButton = page.locator('#addCardFollowBtn');
+    if (await addCardButton.count() !== 1 || !(await addCardButton.isVisible())) {
+      throw new Error('filo_card_probe_add_button_not_unique');
+    }
+    await addCardButton.click();
+    report.cardButtonClicked = true;
+    await page.waitForTimeout(300);
+
+    const nestedAdd = page.locator('.add-card-modal button').filter({
+      hasText: /^\\s*اضافه کردن کارت\\s*$/,
+    });
+    if (await nestedAdd.count() === 1 && await nestedAdd.first().isVisible()) {
+      await nestedAdd.first().click();
+      report.nestedAddClicked = true;
+      await page.waitForTimeout(350);
+    }
+    report.modal = await readCardModal(page);
+    report.bodyText = compactText(await page.locator('body').innerText());
+    report.bodyText = report.bodyText.slice(-1200);
+
+    console.log('FILO_NATIVE_CARD_UI_PROBE ' + JSON.stringify(report));
+    console.log('FILO_NATIVE_CARD_UI_PROBE_ONLY saved=false published=false deleted=false');
+  } finally {
+    await context.clearCookies().catch(() => {});
+    await browser.close().catch(() => {});
+  }
+}
+
+if (require.main === module) {
+  main().catch(error => {
+    console.error('FILO_NATIVE_CARD_UI_PROBE_FAILED', String(error && error.message || error).slice(0, 300));
+    process.exitCode = 1;
+  });
+}
+
+module.exports = { selectLatestPublishedVideoCode };
