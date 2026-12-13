@@ -89,7 +89,7 @@ async function inspectCardJavascriptBundles(page) {
 
       // Collect only narrowly allowlisted snippets from the edit bundle. This is
       // source inspection only: no form submission or write request is performed.
-      if (/\\/EditVideo-[^/]+\\.js$/i.test(assetPath)) {
+      if (assetPath.includes('/EditVideo-') && assetPath.endsWith('.js')) {
         const schemaPatterns = [
           'jost_save_cards', 'function Wt', 'function Rt', 'function Ht',
           'selectedVideo', 'type:`v`', 'type:`f`', 'method:`PUT`',
@@ -103,7 +103,7 @@ async function inspectCardJavascriptBundles(page) {
           const right = Math.min(source.length, start + token.length + 1100);
           schemaHits.push({
             token,
-            snippet: source.slice(left, right).replace(/\\s+/g, ' ').slice(0, 1500),
+            snippet: source.slice(left, right).replace(/\s+/g, ' ').slice(0, 1500),
           });
           if (schemaHits.length >= 16) break;
         }
