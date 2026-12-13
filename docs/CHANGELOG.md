@@ -1369,7 +1369,7 @@
 
 **Goal:** پذیرش شکل پایدار داده‌ای که API فیلو پس از ذخیرهٔ کارت نوع v برمی‌گرداند، بدون نادیده‌گرفتن خطاهای واقعی.
 
-**Change:** اجرای نخست type-v در run 49159952890 نشان داد API برخی فیلدهای گذرا از شیء کامل selector را حذف می‌کند. مقایسهٔ deep equality شکست خورد؛ مسیر rollback فعال شد و مدل اولیه با کارت follow موجود بازگردانی و تأیید شد. verification جدید type، زمان، موقعیت، کد و عنوان ویدئوی مرتبط، مدت، مسیر player، wall و thumbnail را کنترل می‌کند و کارت‌های قبلی و metadata را جداگانه حفظ‌شده می‌سنجد.
+**Change:** اجرای نخست type-v در run 49159952890 نشان داد API برخی فیلدهای گذرا از شیء کامل selector را حذف می‌کند. مقایسهٔ deep equality شکست خورد؛ مسیر rollback فعال شد و مدل اولیه با کارت follow موجود بازگردانی و تأیید شد. verification جدید type، زمان، موقعیت، کد و عنوان ویدئوی مرتبط، مدت، image_path و image_thumb_url را کنترل می‌کند؛ این‌ها فیلدهای پایدار مورد استفادهٔ رابط کارت هستند. مسیرهای player و wall توسط API ویرایش حذف می‌شوند و دیگر معیار verification نیستند. کارت‌های قبلی و metadata جداگانه حفظ‌شده سنجیده می‌شوند.
 
 **Files/systems:** scripts/filo_card_video_pilot.cjs؛ scripts/test_filo_card_video_pilot.cjs؛ docs/FILO-CARD-AUTOMATION-PLAN.md؛ docs/CHANGELOG.md.
 
@@ -1380,3 +1380,6 @@
 **Risk/rollback:** هیچ fallback بدون backup وجود ندارد. مدل کامل اولیه از Vault بازیابی و بازخوانی شد. انتشار/حذف/صف/cadence تغییر نکرد.
 
 **Status:** اصلاح verification آمادهٔ CI؛ کارت ویدئویی تا اجرای موفق بعدی ثبت‌شده محسوب نمی‌شود.
+
+
+**تکمیل بررسی شکل داده:** اجرای دوم run 49160748559 نیز نشان داد API مسیرهای player/wall را از دادهٔ ذخیره‌شده حذف می‌کند. مسیر rollback دوباره مدل اصلی را بازگرداند. verification اکنون فقط فیلدهای پایدار مورد استفادهٔ رابط (video_code، title، duration، image_path و image_thumb_url) را بررسی می‌کند.
