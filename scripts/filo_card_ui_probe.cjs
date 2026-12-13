@@ -60,7 +60,15 @@ async function inspectCardJavascriptBundles(page) {
   const patterns = [
     'openAddSuggestVideo', 'addCardFollowBtn', 'add-video-box',
     'chose-video', 'suggest-set-card', 'setTimesuggestVido',
-    'VideoSelector', 'get-my-list', 'myVideoCart'
+    'VideoSelector', 'get-my-list', 'myVideoCart',
+    'cards.push', 'cards:[', 'cards:[]', 'startTime:', 'type:`f`',
+    'position:', 'function Rt', 'function Wt', 'function Vt',
+    'function Lt', 'function Ut', 'selectedVideo'
+  ];
+  const schemaPatterns = [
+    'cards.push', 'cards:[', 'cards:[]', 'startTime:', 'type:`f`',
+    'position:', 'function Rt', 'function Wt', 'function Vt',
+    'function Lt', 'function Ut', 'selectedVideo'
   ];
   for (const url of sources) {
     try {
@@ -80,11 +88,31 @@ async function inspectCardJavascriptBundles(page) {
           });
           start += token.length;
           found += 1;
-          if (hits.length >= 24) break;
+          if (hits.length >= 72) break;
         }
-        if (hits.length >= 24) break;
+        if (hits.length >= 72) break;
       }
       if (hits.length) matches.push({ url: new URL(url).pathname, hits });
+      if (/EditVideo-/i.test(new URL(url).pathname)) {
+        const schemaHits = [];
+        for (const token of schemaPatterns) {
+          let start = 0;
+          let found = 0;
+          while ((start = source.indexOf(token, start)) >= 0 && found < 3) {
+            const left = Math.max(0, start - 1000);
+            const right = Math.min(source.length, start + token.length + 1800);
+            schemaHits.push({
+              token,
+              snippet: source.slice(left, right).replace(/\\s+/g, ' ').slice(0, 2600),
+            });
+            start += token.length;
+            found += 1;
+            if (schemaHits.length >= 36) break;
+          }
+          if (schemaHits.length >= 36) break;
+        }
+        matches.push({ url: new URL(url).pathname, schemaHits });
+      }
     } catch (error) {
       // Keep this diagnostic best-effort; an unavailable asset must not block other inspection.
     }
