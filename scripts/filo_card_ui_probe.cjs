@@ -43,6 +43,82 @@ async function visibleExactTab(page, label) {
   return { opened: true, tab: matches[0] };
 }
 
+async function inspectCardJavascriptBundles(page) {
+  const sources = await page.evaluate(() => Array.from(
+    new Set(performance.getEntriesByType('resource')
+      .map(entry => String(entry.name || ''))
+      .filter(url => {
+        try {
+          const parsed = new URL(url);
+          return parsed.hostname === 'ifilo.net' &&
+            /\\.js(?:$|\\?)/i.test(parsed.pathname);
+        } catch { return false; }
+      })
+  )).slice(0, 60));
+
+  const matches = [];
+  const patterns = [
+    'openAddSuggestVideo', 'addCardFollowBtn', 'add-video-box',
+    'chose-video', 'suggest-set-card', 'setTimesuggestVido',
+    'VideoSelector', 'get-my-list', 'myVideoCart'
+  ];
+  for (const url of sources) {
+    try {
+      const response = await page.request.get(url, { timeout: 10000 });
+      if (!response.ok()) continue;
+      const source = await response.text();
+      const hits = [];
+      for (const token of patterns) {
+        let start = 0;
+        let found = 0;
+        while ((start = source.indexOf(token, start)) >= 0 && found < 4) {
+          const left = Math.max(0, start - 260);
+          const right = Math.min(source.length, start + token.length + 520);
+          hits.push({
+            token,
+            snippet: source.slice(left, right).replace(/\\s+/g, ' ').slice(0, 900),
+          });
+          start += token.length;
+          found += 1;
+          if (hits.length >= 24) break;
+        }
+        if (hits.length >= 24) break;
+      }
+      if (hits.length) matches.push({ url: new URL(url).pathname, hits });
+    } catch (error) {
+      // Keep this diagnostic best-effort; an unavailable asset must not block other inspection.
+    }
+  }
+
+  const vueHandlers = await page.locator('#openAddSuggestVideo, #addCardFollowBtn').evaluateAll(nodes =>
+    nodes.map(el => {
+      const vnode = el.__vnode || el._vnode || null;
+      const parent = el.__vueParentComponent || null;
+      const onClick = vnode && vnode.props && (vnode.props.onClick || vnode.props.onclick);
+      return {
+        id: String(el.id || ''),
+        className: String(el.className || '').slice(0, 120),
+        vnodePropNames: vnode && vnode.props ? Object.keys(vnode.props).slice(0, 30) : [],
+        clickHandler: onClick
+          ? String(Array.isArray(onClick) ? onClick[0] : onClick).slice(0, 1800)
+          : '',
+        parentComponent: parent ? {
+          typeName: String(parent.type && (parent.type.name || parent.type.__name) || '').slice(0, 120),
+          setupStateKeys: parent.setupState ? Object.keys(parent.setupState).slice(0, 50) : [],
+          exposedKeys: parent.exposed ? Object.keys(parent.exposed).slice(0, 30) : [],
+        } : null,
+      };
+    })
+  ).catch(() => []);
+
+  return {
+    scriptUrlsSeen: sources.length,
+    matchedAssets: matches.slice(0, 12),
+    vueHandlers,
+    readOnly: true,
+  };
+}
+
 async function readCardModal(page) {
   const modal = page.locator('.add-card-modal');
   return modal.evaluateAll(roots => roots.slice(0, 2).map(root => ({
@@ -204,6 +280,7 @@ async function main() {
       await page.waitForTimeout(350);
     }
     report.modal = await readCardModal(page);
+    report.cardJavascript = await inspectCardJavascriptBundles(page);
     report.bodyText = compactText(await page.locator('body').innerText());
     report.bodyText = report.bodyText.slice(-1200);
 
