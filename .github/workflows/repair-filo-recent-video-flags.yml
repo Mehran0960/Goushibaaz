@@ -2,7 +2,7 @@ name: Repair historical Filo audience flags across the editable archive
 
 on:
   workflow_dispatch:
-  # A commit to this workflow file triggers a full historical archive repair.
+  # User-approved run: a main-branch update to this workflow triggers a full historical archive repair.
   push:
     paths:
       - ".github/workflows/repair-filo-recent-video-flags.yml"
