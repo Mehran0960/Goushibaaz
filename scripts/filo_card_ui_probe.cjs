@@ -60,7 +60,7 @@ async function inspectCardJavascriptBundles(page) {
   const patterns = [
     'openAddSuggestVideo', 'addCardFollowBtn', 'add-video-box',
     'chose-video', 'suggest-set-card', 'setTimesuggestVido',
-    'VideoSelector', 'get-my-list', 'myVideoCart'
+    'VideoSelector', 'get-my-list', 'myVideoCart', '/api/v1/bind/master', 'function Wt', 'function Rt', 'function Lt', 'function It', 'cards.push', 'startTime:['
   ];
   for (const url of sources) {
     try {
@@ -146,13 +146,32 @@ async function readCardModal(page) {
   })));
 }
 
+async function selectAccountPublishedVideo(page) {
+  const response = await page.request.post(BASE + '/api/v1/my/videos', {
+    data: { status: 1, page: 1, rowCount: 24, title: '' },
+    headers: { Accept: 'application/json' },
+    timeout: 20000,
+  });
+  if (!response.ok()) throw new Error('filo_card_probe_account_video_list_http_' + response.status());
+  const payload = await response.json();
+  const data = payload && (payload.data ?? payload.d ?? payload);
+  const rows = Array.isArray(data) ? data
+    : data && Array.isArray(data.items) ? data.items
+    : Array.isArray(payload.items) ? payload.items
+    : [];
+  const selected = rows.find(item => item && CODE_PATTERN.test(String(item.video_code || item.videoCode || '')) && String(item.title || '').trim());
+  if (!selected) throw new Error('filo_card_probe_no_public_account_video');
+  return {
+    code: String(selected.video_code || selected.videoCode),
+    title: String(selected.title || '').slice(0, 180),
+    accountVideoCount: rows.length,
+  };
+}
+
 async function main() {
   const username = String(process.env.FILO_USER || '').trim();
   const password = String(process.env.FILO_PASS || '').trim();
   if (!username || !password) throw new Error('filo_credentials_missing');
-
-  const state = JSON.parse(fs.readFileSync(STATE_PATH, 'utf8'));
-  const selected = selectLatestPublishedVideoCode(state);
 
   const { chromium } = require('playwright');
   const { login } = require('./filo_native_republish.cjs');
@@ -165,8 +184,9 @@ async function main() {
   page.setDefaultTimeout(15000);
 
   const report = {
-    videoCode: selected.code,
-    submittedAt: selected.submittedAt,
+    videoCode: '',
+    videoTitle: '',
+    accountVideoCount: 0,
     loginVerified: false,
     editFormVerified: false,
     cardTab: null,
@@ -183,6 +203,10 @@ async function main() {
   try {
     const loginResult = await login(page);
     report.loginVerified = Boolean(loginResult && loginResult.authenticated);
+    const selected = await selectAccountPublishedVideo(page);
+    report.videoCode = selected.code;
+    report.videoTitle = selected.title;
+    report.accountVideoCount = selected.accountVideoCount;
 
     const blockedWrites = report.blockedWriteRequests;
     const allowedReads = report.allowedReadRequests;
@@ -442,8 +466,22 @@ async function main() {
         await page.waitForTimeout(900);
       }
 
-      report.videoCardPicker.selectorOpened = await page.locator('.video-modal:visible').count() > 0;
-      report.videoCardPicker.selectorText = compactText(await page.locator('body').innerText()).slice(-1800);
+      const selectorBodyText = compactText(await page.locator('body').innerText());
+      const selectorPromptVisible = await page.getByText('ویدیوی موردنظرت رو انتخاب کن.', { exact: true }).isVisible().catch(() => false);
+      const selectorModalVisible = await page.locator('.video-modal').evaluateAll(nodes => nodes.some(el => {
+        const rect = el.getBoundingClientRect();
+        const style = getComputedStyle(el);
+        return Boolean(rect.width && rect.height) && style.visibility !== 'hidden' && style.display !== 'none';
+      }));
+      const successfulVideoList = listResponses.some(item => item.status >= 200 && item.status < 300 && item.itemCount > 0);
+      report.videoCardPicker.selectorOpened = selectorModalVisible || (selectorPromptVisible && successfulVideoList);
+      report.videoCardPicker.selectorDetectionEvidence = {
+        selectorModalCount: await page.locator('.video-modal').count(),
+        selectorModalVisible,
+        selectorPromptVisible,
+        successfulVideoList,
+      };
+      report.videoCardPicker.selectorText = selectorBodyText.slice(-1800);
       report.videoCardPicker.selectorControls = await page.locator(
         '.video-modal button:visible, .video-modal input:visible, .video-modal [role="button"]:visible'
       ).evaluateAll(nodes => nodes.slice(0, 60).map(el => ({
