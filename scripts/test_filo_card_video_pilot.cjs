@@ -4,7 +4,7 @@ const { assertPilotTarget, isRelatedOutdoorPair, buildVideoCard, assertVideoCard
 
 const candidate = {
   id: 987, video_code: 'NDmGUlv', user_id: 123, title: 'آشپزی در طبیعت چالش و سرگرمی کلیپ',
-  duration: 85, status_id: 1, image_thumb_url: '/thumb.jpg', slide_player_path: '/video/path',
+  duration: 85, status_id: 1, image_thumb_url: '/thumb.jpg', slide_player_path: candidate.slide_player_path, wall_path: candidate.wall_path,
 };
 assertPilotTarget('Mehran0960/Goushibaaz', 'Bgt6LRt', 'NDmGUlv', 90, 0);
 assert.throws(() => assertPilotTarget('Mehran0960/ai_news_bot', 'Bgt6LRt', 'NDmGUlv', 90, 0));
