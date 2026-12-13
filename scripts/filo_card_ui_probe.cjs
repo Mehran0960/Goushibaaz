@@ -195,6 +195,7 @@ async function main() {
       const readOnlyPostPaths = new Set([
         '/api/v1/video/edit',
         '/api/v1/playlist/get-my-list',
+        '/api/v1/my/videos',
       ]);
       const readOnlyRequest = ['GET', 'HEAD', 'OPTIONS'].includes(method) ||
         (method === 'POST' && readOnlyPostPaths.has(parsed.pathname));
@@ -280,6 +281,100 @@ async function main() {
       await page.waitForTimeout(350);
     }
     report.modal = await readCardModal(page);
+
+    const cardTypeSelects = page.locator('.add-card-modal select');
+    let videoTypeSelect = null;
+    for (let index = 0; index < await cardTypeSelects.count(); index++) {
+      const candidate = cardTypeSelects.nth(index);
+      const optionTexts = await candidate.locator('option').allTextContents();
+      if (optionTexts.some(text => text.trim() === 'ویدیو') &&
+          optionTexts.some(text => text.trim() === 'دنبال کردن')) {
+        videoTypeSelect = candidate;
+        break;
+      }
+    }
+
+    report.videoCardPicker = {
+      typeChanged: false,
+      panelVisibleBeforeToggle: false,
+      panelVisibleAfterToggle: false,
+      chooserClicked: false,
+      selectorOpened: false,
+      selectorText: '',
+      selectorControls: [],
+      listApiResponses: [],
+      blockedWritesBeforeList: [],
+    };
+
+    const listResponses = report.videoCardPicker.listApiResponses;
+    const onMyVideoListResponse = async response => {
+      const request = response.request();
+      const parsed = new URL(response.url());
+      if (parsed.pathname !== '/api/v1/my/videos' || request.method() !== 'POST') return;
+      const item = { status: response.status(), path: parsed.pathname };
+      try {
+        const payload = await response.json();
+        if (payload && typeof payload === 'object') {
+          item.topLevelKeys = Object.keys(payload).slice(0, 30);
+          const data = payload.data ?? payload;
+          if (Array.isArray(data)) {
+            item.itemCount = data.length;
+            item.firstItemKeys = data[0] && typeof data[0] === 'object'
+              ? Object.keys(data[0]).slice(0, 30) : [];
+          } else if (data && typeof data === 'object') {
+            item.dataKeys = Object.keys(data).slice(0, 30);
+            const arrayValue = Object.values(data).find(value => Array.isArray(value));
+            if (arrayValue) {
+              item.itemCount = arrayValue.length;
+              item.firstItemKeys = arrayValue[0] && typeof arrayValue[0] === 'object'
+                ? Object.keys(arrayValue[0]).slice(0, 30) : [];
+            }
+          }
+        }
+      } catch {
+        item.jsonReadable = false;
+      }
+      listResponses.push(item);
+    };
+    page.on('response', onMyVideoListResponse);
+
+    if (videoTypeSelect) {
+      await videoTypeSelect.selectOption({ label: 'ویدیو' });
+      report.videoCardPicker.typeChanged = true;
+      await page.waitForTimeout(300);
+
+      const videoPanel = page.locator('.add-video-box').first();
+      report.videoCardPicker.panelVisibleBeforeToggle = await videoPanel.isVisible().catch(() => false);
+
+      if (!report.videoCardPicker.panelVisibleBeforeToggle) {
+        const toggle = page.locator('#openAddSuggestVideo');
+        if (await toggle.count() === 1 && await toggle.isVisible()) {
+          await toggle.click();
+          await page.waitForTimeout(300);
+        }
+      }
+      report.videoCardPicker.panelVisibleAfterToggle = await videoPanel.isVisible().catch(() => false);
+
+      const chooser = page.locator('.add-video-box:visible .chose-video:visible').first();
+      if (await chooser.count() === 1) {
+        await chooser.click();
+        report.videoCardPicker.chooserClicked = true;
+        await page.waitForTimeout(900);
+      }
+
+      report.videoCardPicker.selectorOpened = await page.locator('.video-modal:visible').count() > 0;
+      report.videoCardPicker.selectorText = compactText(await page.locator('body').innerText()).slice(-1800);
+      report.videoCardPicker.selectorControls = await page.locator(
+        '.video-modal button:visible, .video-modal input:visible, .video-modal [role="button"]:visible'
+      ).evaluateAll(nodes => nodes.slice(0, 60).map(el => ({
+        tag: el.tagName.toLowerCase(),
+        type: String(el.type || ''),
+        text: String(el.innerText || el.value || '').replace(/\\s+/g, ' ').trim().slice(0, 140),
+        placeholder: String(el.placeholder || '').slice(0, 100),
+      }))).catch(() => []);
+    }
+    page.off('response', onMyVideoListResponse);
+
     report.cardJavascript = await inspectCardJavascriptBundles(page);
     report.bodyText = compactText(await page.locator('body').innerText());
     report.bodyText = report.bodyText.slice(-1200);
