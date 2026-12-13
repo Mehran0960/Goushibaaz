@@ -133,10 +133,35 @@ async function main() {
     if (editResponse && editResponse.status() >= 400) {
       throw new Error('filo_card_probe_edit_http_' + editResponse.status());
     }
-    await page.waitForFunction(() => {
-      const title = document.querySelector('input[name="title"]');
-      return Boolean(title && title.value.trim().length > 0 && title.offsetParent !== null);
-    }, null, { timeout: 15000 });
+    await page.waitForTimeout(1200);
+    const editPageEvidence = await page.evaluate(() => ({
+      url: location.href.split('?')[0],
+      path: location.pathname,
+      pageTitle: String(document.title || '').slice(0, 140),
+      videoCode: new URL(location.href).searchParams.get('c') || '',
+      bodyText: String(document.body && document.body.innerText || '').replace(/\\s+/g, ' ').trim().slice(0, 1200),
+      inputs: Array.from(document.querySelectorAll('input,textarea,select')).slice(0, 60).map(el => ({
+        tag: el.tagName.toLowerCase(),
+        type: String(el.type || ''),
+        id: String(el.id || ''),
+        name: String(el.name || ''),
+        value: String(el.value || '').slice(0, 120),
+        placeholder: String(el.placeholder || '').slice(0, 100),
+        visible: Boolean(el.offsetParent),
+      })),
+    }));
+    report.editPageEvidence = editPageEvidence;
+    const titleInput = editPageEvidence.inputs.find(input => input.tag === 'input' && input.name === 'title' && input.visible);
+    if (!titleInput || !titleInput.value.trim()) {
+      console.log('FILO_NATIVE_CARD_UI_EDIT_PAGE_DIAGNOSTIC ' + JSON.stringify({
+        videoCode: selected.code,
+        loginVerified: report.loginVerified,
+        editResponseStatus: editResponse ? editResponse.status() : null,
+        editPageEvidence,
+        blockedWriteRequests: report.blockedWriteRequests,
+      }));
+      throw new Error('filo_card_probe_edit_form_not_ready');
+    }
 
     const formIdentity = await page.evaluate(() => ({
       videoCode: new URL(location.href).searchParams.get('c') || '',
