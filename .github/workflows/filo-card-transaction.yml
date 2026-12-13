@@ -1,7 +1,24 @@
-name: Filo Card Vault Preflight (No Video Writes)
+name: Filo Card Transaction with Encrypted Rollback
 
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: Transaction mode
+        required: true
+        type: choice
+        options: [preflight, apply_follow]
+        default: preflight
+      video_code:
+        description: Allowlisted pilot video code
+        required: false
+        type: string
+        default: ''
+      start_seconds:
+        description: Allowlisted pilot card start time
+        required: false
+        type: number
+        default: 30
 
 permissions:
   contents: read
@@ -9,6 +26,7 @@ permissions:
 
 jobs:
   vault-preflight:
+    if: ${{ inputs.mode == 'preflight' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -109,3 +127,52 @@ jobs:
             process.exitCode = 1;
           });
           NODE
+
+  apply-follow-pilot:
+    if: ${{ inputs.mode == 'apply_follow' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out the allowlisted transaction code
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+
+      - name: Validate the fixed pilot parameters
+        env:
+          VIDEO_CODE: ${{ inputs.video_code }}
+          START_SECONDS: ${{ inputs.start_seconds }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          test "$GITHUB_REPOSITORY" = "Mehran0960/Goushibaaz"
+          test "$VIDEO_CODE" = "Bgt6LRt"
+          test "$START_SECONDS" = "30"
+          node scripts/test_filo_card_apply_pilot.cjs
+
+      - name: Back up, apply one follow card, verify or restore
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          VIDEO_CODE: ${{ inputs.video_code }}
+          START_SECONDS: ${{ inputs.start_seconds }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REF: ${{ github.ref }}
+          ACTIONS_ID_TOKEN_REQUEST_URL: ${{ env.ACTIONS_ID_TOKEN_REQUEST_URL }}
+          ACTIONS_ID_TOKEN_REQUEST_TOKEN: ${{ env.ACTIONS_ID_TOKEN_REQUEST_TOKEN }}
+        run: |
+          test -n "$FILO_USER" && test -n "$FILO_PASS"
+          test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
+          node scripts/filo_card_apply_pilot.cjs
