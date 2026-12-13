@@ -396,6 +396,15 @@ async function main() {
       })),
     }));
     report.editPageEvidence = editPageEvidence;
+    report.editApiDiagnostics = apiDiagnostics
+      .filter(event => event.path === '/api/v1/video/edit')
+      .slice(0, 3)
+      .map(event => ({
+        method: event.method,
+        status: event.status,
+        responseKeys: event.responseKeys || [],
+        videoModel: event.videoModel || null,
+      }));
     report.cardJavascript = await inspectCardJavascriptBundles(page);
     const titleInput = editPageEvidence.inputs.find(input => input.tag === 'input' && input.name === 'title' && input.visible);
     if (!titleInput || !titleInput.value.trim()) {
