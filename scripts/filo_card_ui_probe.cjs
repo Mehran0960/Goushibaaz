@@ -146,13 +146,32 @@ async function readCardModal(page) {
   })));
 }
 
+async function selectAccountPublishedVideo(page) {
+  const response = await page.request.post(BASE + '/api/v1/my/videos', {
+    data: { status: 1, page: 1, rowCount: 24, title: '' },
+    headers: { Accept: 'application/json' },
+    timeout: 20000,
+  });
+  if (!response.ok()) throw new Error('filo_card_probe_account_video_list_http_' + response.status());
+  const payload = await response.json();
+  const data = payload && (payload.data ?? payload.d ?? payload);
+  const rows = Array.isArray(data) ? data
+    : data && Array.isArray(data.items) ? data.items
+    : Array.isArray(payload.items) ? payload.items
+    : [];
+  const selected = rows.find(item => item && CODE_PATTERN.test(String(item.video_code || item.videoCode || '')) && String(item.title || '').trim());
+  if (!selected) throw new Error('filo_card_probe_no_public_account_video');
+  return {
+    code: String(selected.video_code || selected.videoCode),
+    title: String(selected.title || '').slice(0, 180),
+    accountVideoCount: rows.length,
+  };
+}
+
 async function main() {
   const username = String(process.env.FILO_USER || '').trim();
   const password = String(process.env.FILO_PASS || '').trim();
   if (!username || !password) throw new Error('filo_credentials_missing');
-
-  const state = JSON.parse(fs.readFileSync(STATE_PATH, 'utf8'));
-  const selected = selectLatestPublishedVideoCode(state);
 
   const { chromium } = require('playwright');
   const { login } = require('./filo_native_republish.cjs');
@@ -183,6 +202,10 @@ async function main() {
   try {
     const loginResult = await login(page);
     report.loginVerified = Boolean(loginResult && loginResult.authenticated);
+    const selected = await selectAccountPublishedVideo(page);
+    report.videoCode = selected.code;
+    report.videoTitle = selected.title;
+    report.accountVideoCount = selected.accountVideoCount;
 
     const blockedWrites = report.blockedWriteRequests;
     const allowedReads = report.allowedReadRequests;
