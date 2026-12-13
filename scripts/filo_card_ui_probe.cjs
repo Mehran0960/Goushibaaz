@@ -114,9 +114,7 @@ async function main() {
       const request = route.request();
       const method = String(request.method() || 'GET').toUpperCase();
       const parsed = new URL(request.url());
-      const suspiciousGet = method === 'GET' && /\/api\//i.test(parsed.pathname) &&
-        /add|create|save|update|edit|delete|remove|store|publish/i.test(parsed.pathname);
-      if (!['GET', 'HEAD', 'OPTIONS'].includes(method) || suspiciousGet) {
+      if (!['GET', 'HEAD', 'OPTIONS'].includes(method)) {
         blockedWrites.push({ method, path: parsed.pathname });
         await route.abort('blockedbyclient').catch(() => {});
       } else {
