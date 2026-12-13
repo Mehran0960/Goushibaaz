@@ -84,7 +84,31 @@ async function inspectCardJavascriptBundles(page) {
         }
         if (hits.length >= 24) break;
       }
-      if (hits.length) matches.push({ url: new URL(url).pathname, hits });
+      const assetPath = new URL(url).pathname;
+      if (hits.length) matches.push({ url: assetPath, hits });
+
+      // Collect only narrowly allowlisted snippets from the edit bundle. This is
+      // source inspection only: no form submission or write request is performed.
+      if (/\\/EditVideo-[^/]+\\.js$/i.test(assetPath)) {
+        const schemaPatterns = [
+          'jost_save_cards', 'function Wt', 'function Rt', 'function Ht',
+          'selectedVideo', 'type:`v`', 'type:`f`', 'method:`PUT`',
+          '/api/v1/video/edit', 'cards.push', 'startTime:[', 'function Z('
+        ];
+        const schemaHits = [];
+        for (const token of schemaPatterns) {
+          const start = source.indexOf(token);
+          if (start < 0) continue;
+          const left = Math.max(0, start - 650);
+          const right = Math.min(source.length, start + token.length + 1100);
+          schemaHits.push({
+            token,
+            snippet: source.slice(left, right).replace(/\\s+/g, ' ').slice(0, 1500),
+          });
+          if (schemaHits.length >= 16) break;
+        }
+        if (schemaHits.length) matches.push({ url: assetPath, schemaHits });
+      }
     } catch (error) {
       // Keep this diagnostic best-effort; an unavailable asset must not block other inspection.
     }
