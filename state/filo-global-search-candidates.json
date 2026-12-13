@@ -1,9 +1,19 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-13T13:36:15.048Z",
-  "trendsFetchedAt": "2026-12-13T13:35:24.188Z",
+  "updatedAt": "2026-12-13T13:56:06.531Z",
+  "trendsFetchedAt": "2026-12-13T13:55:27.586Z",
   "trends": [
+    {
+      "title": "اذان مغرب",
+      "keywords": [
+        "اذان",
+        "مغرب"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Sun, 13 Dec 2026 05:30:00 -0800",
+      "ageHours": 0.4
+    },
     {
       "title": "آرسنال مقابل بورنموث",
       "keywords": [
@@ -11,29 +21,9 @@
         "مقابل",
         "بورنموث"
       ],
-      "traffic": 500,
+      "traffic": 1000,
       "publishedAt": "Sun, 13 Dec 2026 05:10:00 -0800",
-      "ageHours": 0.4
-    },
-    {
-      "title": "یاسین سلمانی",
-      "keywords": [
-        "یاسین",
-        "سلمانی"
-      ],
-      "traffic": 500,
-      "publishedAt": "Sun, 13 Dec 2026 04:20:00 -0800",
-      "ageHours": 1.3
-    },
-    {
-      "title": "جنبش ماگا",
-      "keywords": [
-        "جنبش",
-        "ماگا"
-      ],
-      "traffic": 500,
-      "publishedAt": "Sun, 13 Dec 2026 04:00:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 0.8
     },
     {
       "title": "arsenal vs bournemouth",
@@ -42,9 +32,27 @@
         "vs",
         "bournemouth"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Sun, 13 Dec 2026 05:10:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.8
+    },
+    {
+      "title": "هواپیما",
+      "keywords": [
+        "هواپیما"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "رسایی",
+      "keywords": [
+        "رسایی"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 13 Dec 2026 05:00:00 -0800",
+      "ageHours": 0.9
     },
     {
       "title": "atlético vs valencia",
@@ -55,16 +63,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 13 Dec 2026 05:00:00 -0800",
-      "ageHours": 0.6
-    },
-    {
-      "title": "رسایی",
-      "keywords": [
-        "رسایی"
-      ],
-      "traffic": 200,
-      "publishedAt": "Sun, 13 Dec 2026 05:00:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "سریال پایتخت",
@@ -74,7 +73,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 13 Dec 2026 04:50:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.1
     },
     {
       "title": "افزایش حقوق کارمندان 1406",
@@ -86,7 +85,19 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 13 Dec 2026 04:30:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
+    },
+    {
+      "title": "شورای عالی انقلاب فرهنگی",
+      "keywords": [
+        "شورای",
+        "عالی",
+        "انقلاب",
+        "فرهنگی"
+      ],
+      "traffic": 100,
+      "publishedAt": "Sun, 13 Dec 2026 05:30:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "the witcher 4",
@@ -95,18 +106,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 13 Dec 2026 05:00:00 -0800",
-      "ageHours": 0.6
-    },
-    {
-      "title": "lazio vs roma",
-      "keywords": [
-        "lazio",
-        "vs",
-        "roma"
-      ],
-      "traffic": 100,
-      "publishedAt": "Sun, 13 Dec 2026 04:30:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 0.9
     }
   ],
   "queries": {
@@ -920,7 +920,7 @@
         "سریال",
         "پایتخت"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T13:16:19.453Z",
@@ -1097,30 +1097,6 @@
       "completedAt": "2026-12-13T02:36:41.478Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-13T02:36:41.478Z"
-    },
-    "تصادف اتوبوس رئال مادرید در لندن امباپه حالت خوبه ویدیو": {
-      "query": "تصادف اتوبوس رئال مادرید در لندن؛ امباپه حالت خوبه؟! +ویدیو",
-      "normalized": "تصادف اتوبوس رئال مادرید در لندن امباپه حالت خوبه ویدیو",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-09T20:26:30.721Z",
-      "lastAttemptAt": "2026-12-10T13:06:08.662Z",
-      "lastError": null,
-      "trendTitle": "دین هویسن",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 10 Dec 2026 03:50:00 -0800",
-      "trendKeywords": [
-        "دین",
-        "هویسن"
-      ],
-      "lastTrendSeenAt": "2026-12-10T13:45:34.604Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-10T13:06:08.662Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-10T13:06:08.662Z"
     },
     "دکلان رایس": {
       "query": "دکلان رایس",
@@ -1361,78 +1337,6 @@
       "completedAt": "2026-12-10T16:46:37.877Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-10T16:46:37.877Z"
-    },
-    "مورگان راجرز": {
-      "query": "مورگان راجرز",
-      "normalized": "مورگان راجرز",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 352,
-      "createdAt": "2026-12-10T10:06:01.928Z",
-      "lastAttemptAt": "2026-12-10T12:46:50.746Z",
-      "lastError": null,
-      "trendTitle": "مورگان راجرز",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 10 Dec 2026 01:50:00 -0800",
-      "trendKeywords": [
-        "مورگان",
-        "راجرز"
-      ],
-      "lastTrendSeenAt": "2026-12-10T13:45:34.604Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-10T12:46:50.746Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-10T12:46:50.746Z"
-    },
-    "راجرز انتقادات از پالمر خنده دار است فوتبال فقط گل و پاس گل نیست": {
-      "query": "راجرز: انتقادات از پالمر خنده‌دار است؛ فوتبال فقط گل و پاس‌گل نیست",
-      "normalized": "راجرز انتقادات از پالمر خنده دار است فوتبال فقط گل و پاس گل نیست",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-10T10:06:01.928Z",
-      "lastAttemptAt": "2026-12-10T12:46:50.746Z",
-      "lastError": null,
-      "trendTitle": "مورگان راجرز",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 10 Dec 2026 01:50:00 -0800",
-      "trendKeywords": [
-        "مورگان",
-        "راجرز"
-      ],
-      "lastTrendSeenAt": "2026-12-10T13:45:34.604Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-10T12:46:50.746Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-10T12:46:50.746Z"
-    },
-    "شب نشینی جنجالی دو ستاره لیگ برتری با ۱۲ زن پایان مهمانی با دخالت پلیس": {
-      "query": "شب‌نشینی جنجالی دو ستاره لیگ برتری با ۱۲ زن؛ پایان مهمانی با دخالت پلیس",
-      "normalized": "شب نشینی جنجالی دو ستاره لیگ برتری با ۱۲ زن پایان مهمانی با دخالت پلیس",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-10T10:06:01.928Z",
-      "lastAttemptAt": "2026-12-10T12:46:50.746Z",
-      "lastError": null,
-      "trendTitle": "مورگان راجرز",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 10 Dec 2026 01:50:00 -0800",
-      "trendKeywords": [
-        "مورگان",
-        "راجرز"
-      ],
-      "lastTrendSeenAt": "2026-12-10T13:45:34.604Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-10T12:46:50.746Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-10T12:46:50.746Z"
     },
     "خبرگزاری مهر": {
       "query": "خبرگزاری مهر",
@@ -1789,30 +1693,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-13T10:36:36.762Z"
     },
-    "سوخو ۳۰": {
-      "query": "سوخو ۳۰",
-      "normalized": "سوخو ۳۰",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 365,
-      "createdAt": "2026-12-10T12:25:45.558Z",
-      "lastAttemptAt": "2026-12-10T13:27:52.646Z",
-      "lastError": null,
-      "trendTitle": "سوخو ۳۰",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Thu, 10 Dec 2026 02:30:00 -0800",
-      "trendKeywords": [
-        "سوخو",
-        "۳۰"
-      ],
-      "lastTrendSeenAt": "2026-12-10T13:45:34.604Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-10T13:27:52.646Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-10T13:27:52.646Z"
-    },
     "تصاویر ادعایی از پرواز جنگنده سوخو روسی در آسمان مشهد": {
       "query": "تصاویر ادعایی از پرواز جنگنده سوخو روسی در آسمان مشهد",
       "normalized": "تصاویر ادعایی از پرواز جنگنده سوخو روسی در آسمان مشهد",
@@ -2145,28 +2025,6 @@
       "completedAt": "2026-12-10T14:46:41.492Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-10T14:46:41.492Z"
-    },
-    "رابرت پتینسون از هیجانش برای بازی در نقش جیمز باند با کارگردانی دنی ویلنوو گفت": {
-      "query": "رابرت پتینسون از هیجانش برای بازی در نقش جیمز باند با کارگردانی دنی ویلنوو گفت",
-      "normalized": "رابرت پتینسون از هیجانش برای بازی در نقش جیمز باند با کارگردانی دنی ویلنوو گفت",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-10T13:45:34.604Z",
-      "lastAttemptAt": "2026-12-10T13:45:55.364Z",
-      "lastError": null,
-      "trendTitle": "رابرت پتینسون",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 10 Dec 2026 03:00:00 -0800",
-      "trendKeywords": [
-        "رابرت",
-        "پتینسون"
-      ],
-      "lastTrendSeenAt": "2026-12-10T13:45:34.604Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-10T13:45:55.364Z"
     },
     "استیضاح": {
       "query": "استیضاح",
@@ -9402,7 +9260,7 @@
         "سریال",
         "پایتخت"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T13:16:19.456Z",
@@ -11534,7 +11392,7 @@
       "trendKeywords": [
         "witcher"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T13:36:13.692Z",
@@ -11557,7 +11415,7 @@
       "trendKeywords": [
         "witcher"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T13:36:13.693Z",
@@ -18207,24 +18065,26 @@
     "اذان مغرب": {
       "query": "اذان مغرب",
       "normalized": "اذان مغرب",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 242,
+      "pagesFetched": 21,
+      "videosSeen": 324,
       "createdAt": "2026-12-12T14:09:53.639Z",
-      "lastAttemptAt": "2026-12-12T14:10:42.802Z",
+      "lastAttemptAt": "2026-12-13T13:56:04.824Z",
       "lastError": null,
       "trendTitle": "اذان مغرب",
       "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
+      "trendPublishedAt": "Sun, 13 Dec 2026 05:30:00 -0800",
       "trendKeywords": [
         "اذان",
         "مغرب"
       ],
-      "lastTrendSeenAt": "2026-12-12T14:45:39.695Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-12T14:10:42.802Z"
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-13T13:56:04.824Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-13T13:56:04.824Z"
     },
     "مواقیت الصلاة فی محافظات الجمهوریة لیوم السبت 12 دیسمبر 2026": {
       "query": "مواقيت الصلاة في محافظات الجمهورية ليوم السبت 12 ديسمبر 2026",
@@ -19754,7 +19614,7 @@
         "کارمندان",
         "1406"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T12:56:21.351Z",
@@ -27524,7 +27384,7 @@
         "سریال",
         "پایتخت"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T13:16:19.456Z",
@@ -27639,7 +27499,7 @@
         "ماگا"
       ],
       "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T13:36:13.695Z",
       "refreshOnly": false,
@@ -27663,7 +27523,7 @@
         "ماگا"
       ],
       "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T13:36:13.695Z",
       "refreshOnly": false,
@@ -27687,7 +27547,7 @@
         "ماگا"
       ],
       "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T13:36:13.695Z",
       "refreshOnly": false,
@@ -27711,7 +27571,7 @@
         "سلمانی"
       ],
       "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T13:36:13.695Z",
       "refreshOnly": false,
@@ -27735,7 +27595,7 @@
         "سلمانی"
       ],
       "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T13:36:13.695Z",
       "refreshOnly": false,
@@ -27760,7 +27620,7 @@
         "کارمندان",
         "1406"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T12:56:21.358Z"
@@ -27784,7 +27644,7 @@
         "کارمندان",
         "1406"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T12:56:21.359Z"
@@ -27830,7 +27690,7 @@
         "roma"
       ],
       "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-13T12:56:21.359Z"
     },
@@ -27876,7 +27736,7 @@
         "roma"
       ],
       "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-13T12:56:21.359Z"
     },
@@ -27921,7 +27781,7 @@
         "سلمانی"
       ],
       "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:16:19.462Z"
     },
@@ -27944,7 +27804,7 @@
         "roma"
       ],
       "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:16:19.462Z"
     },
@@ -27959,14 +27819,14 @@
       "lastAttemptAt": "2026-12-13T13:36:13.697Z",
       "lastError": null,
       "trendTitle": "آرسنال مقابل بورنموث",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sun, 13 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "آرسنال",
         "مقابل",
         "بورنموث"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:36:13.697Z"
@@ -27982,14 +27842,14 @@
       "lastAttemptAt": "2026-12-13T13:36:13.697Z",
       "lastError": null,
       "trendTitle": "آرسنال مقابل بورنموث",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sun, 13 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "آرسنال",
         "مقابل",
         "بورنموث"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:36:13.697Z"
@@ -28005,14 +27865,14 @@
       "lastAttemptAt": "2026-12-13T13:36:13.697Z",
       "lastError": null,
       "trendTitle": "آرسنال مقابل بورنموث",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sun, 13 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "آرسنال",
         "مقابل",
         "بورنموث"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:36:13.697Z"
@@ -28028,14 +27888,14 @@
       "lastAttemptAt": "2026-12-13T13:36:13.697Z",
       "lastError": null,
       "trendTitle": "arsenal vs bournemouth",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 13 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "arsenal",
         "vs",
         "bournemouth"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:36:13.697Z"
@@ -28051,14 +27911,14 @@
       "lastAttemptAt": "2026-12-13T13:36:13.697Z",
       "lastError": null,
       "trendTitle": "arsenal vs bournemouth",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 13 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "arsenal",
         "vs",
         "bournemouth"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:36:13.697Z"
@@ -28074,14 +27934,14 @@
       "lastAttemptAt": "2026-12-13T13:36:13.697Z",
       "lastError": null,
       "trendTitle": "arsenal vs bournemouth",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 13 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "arsenal",
         "vs",
         "bournemouth"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:36:13.697Z"
@@ -28104,7 +27964,7 @@
         "vs",
         "valencia"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:36:13.697Z"
@@ -28127,7 +27987,7 @@
         "vs",
         "valencia"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:36:13.697Z"
@@ -28150,7 +28010,7 @@
         "vs",
         "valencia"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:36:13.697Z"
@@ -28171,7 +28031,7 @@
       "trendKeywords": [
         "رسایی"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:36:13.703Z"
@@ -28192,7 +28052,7 @@
       "trendKeywords": [
         "رسایی"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:36:13.703Z"
@@ -28213,7 +28073,7 @@
       "trendKeywords": [
         "رسایی"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:36:13.703Z"
@@ -28234,10 +28094,189 @@
       "trendKeywords": [
         "witcher"
       ],
-      "lastTrendSeenAt": "2026-12-13T13:35:24.519Z",
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T13:36:13.703Z"
+    },
+    "رمضان 2027 فی مصر ما المتاح عن مواعید المغرب والإمساک وبدایة الشهر": {
+      "query": "رمضان 2027 في مصر.. ما المتاح عن مواعيد المغرب والإمساك وبداية الشهر؟",
+      "normalized": "رمضان 2027 فی مصر ما المتاح عن مواعید المغرب والإمساک وبدایة الشهر",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-13T13:55:27.958Z",
+      "lastAttemptAt": "2026-12-13T13:56:04.824Z",
+      "lastError": null,
+      "trendTitle": "اذان مغرب",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 13 Dec 2026 05:30:00 -0800",
+      "trendKeywords": [
+        "اذان",
+        "مغرب"
+      ],
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-13T13:56:04.824Z"
+    },
+    "رمضان علی الأبواب اعرف موعد شهر رمضان 2027 وأول أیام عید الفطر فیدیو": {
+      "query": "رمضان على الأبواب.. اعرف موعد شهر رمضان 2027.. وأول أيام عيد الفطر.. فيديو",
+      "normalized": "رمضان علی الأبواب اعرف موعد شهر رمضان 2027 وأول أیام عید الفطر فیدیو",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-13T13:55:27.958Z",
+      "lastAttemptAt": "2026-12-13T13:56:04.824Z",
+      "lastError": null,
+      "trendTitle": "اذان مغرب",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 13 Dec 2026 05:30:00 -0800",
+      "trendKeywords": [
+        "اذان",
+        "مغرب"
+      ],
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-13T13:56:04.824Z"
+    },
+    "هواپیما": {
+      "query": "هواپیما",
+      "normalized": "هواپیما",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 277,
+      "createdAt": "2026-12-13T13:55:27.958Z",
+      "lastAttemptAt": "2026-12-13T13:56:04.832Z",
+      "lastError": null,
+      "trendTitle": "هواپیما",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "هواپیما"
+      ],
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-13T13:56:04.832Z"
+    },
+    "لاهوتی بی ثباتی مدیریتی و بلاتکلیفی شرکت های بازنشستگی باید ساماندهی شود": {
+      "query": "لاهوتی: بی‌ثباتی مدیریتی و بلاتکلیفی شرکت‌های بازنشستگی باید ساماندهی شود",
+      "normalized": "لاهوتی بی ثباتی مدیریتی و بلاتکلیفی شرکت های بازنشستگی باید ساماندهی شود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-13T13:55:27.958Z",
+      "lastAttemptAt": "2026-12-13T13:56:04.832Z",
+      "lastError": null,
+      "trendTitle": "هواپیما",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "هواپیما"
+      ],
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-13T13:56:04.832Z"
+    },
+    "ناکارآمدی در وزارتخانه بیداد می کند حال کارگران خوب نیست": {
+      "query": "ناکارآمدی در وزارتخانه بیداد می‌کند / حال کارگران خوب نیست",
+      "normalized": "ناکارآمدی در وزارتخانه بیداد می کند حال کارگران خوب نیست",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-13T13:55:27.958Z",
+      "lastAttemptAt": "2026-12-13T13:56:04.832Z",
+      "lastError": null,
+      "trendTitle": "هواپیما",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "هواپیما"
+      ],
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-13T13:56:04.832Z"
+    },
+    "شورای عالی انقلاب فرهنگی": {
+      "query": "شورای عالی انقلاب فرهنگی",
+      "normalized": "شورای عالی انقلاب فرهنگی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 4,
+      "videosSeen": 21,
+      "createdAt": "2026-12-13T13:55:27.958Z",
+      "lastAttemptAt": "2026-12-13T13:56:04.832Z",
+      "lastError": null,
+      "trendTitle": "شورای عالی انقلاب فرهنگی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 13 Dec 2026 05:30:00 -0800",
+      "trendKeywords": [
+        "شورای",
+        "عالی",
+        "انقلاب",
+        "فرهنگی"
+      ],
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-13T13:56:04.832Z"
+    },
+    "همایش حکمرانی فرهنگ و هویت اسلامی ایرانی در مکتب رهبر شهید به میزبانی شهرکرد برگزار شد": {
+      "query": "همایش حکمرانی فرهنگ و هویت اسلامی ایرانی در مکتب رهبر شهید به میزبانی شهرکرد برگزار شد",
+      "normalized": "همایش حکمرانی فرهنگ و هویت اسلامی ایرانی در مکتب رهبر شهید به میزبانی شهرکرد برگزار شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-13T13:55:27.958Z",
+      "lastAttemptAt": "2026-12-13T13:56:04.832Z",
+      "lastError": null,
+      "trendTitle": "شورای عالی انقلاب فرهنگی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 13 Dec 2026 05:30:00 -0800",
+      "trendKeywords": [
+        "شورای",
+        "عالی",
+        "انقلاب",
+        "فرهنگی"
+      ],
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-13T13:56:04.832Z"
+    },
+    "لاریجانی حضور دین در عرصه عمومی زمینه ساز شکوفایی تمدن اسلامی است": {
+      "query": "لاریجانی: حضور دین در عرصه عمومی زمینه‌ساز شکوفایی تمدن اسلامی است",
+      "normalized": "لاریجانی حضور دین در عرصه عمومی زمینه ساز شکوفایی تمدن اسلامی است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-13T13:55:27.958Z",
+      "lastAttemptAt": "2026-12-13T13:56:04.832Z",
+      "lastError": null,
+      "trendTitle": "شورای عالی انقلاب فرهنگی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 13 Dec 2026 05:30:00 -0800",
+      "trendKeywords": [
+        "شورای",
+        "عالی",
+        "انقلاب",
+        "فرهنگی"
+      ],
+      "lastTrendSeenAt": "2026-12-13T13:55:27.958Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-13T13:56:04.832Z"
     }
   },
   "items": {
@@ -100158,10 +100197,10 @@
       "sender_name": "🎀🍷 Negin 🍷🎀",
       "category_id": 3,
       "duration": 2302,
-      "visit_count": 161,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
+      "visit_count": 165,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -100182,6 +100221,10 @@
         {
           "at": "2026-12-12T14:10:15.290Z",
           "value": 161
+        },
+        {
+          "at": "2026-12-13T13:55:47.051Z",
+          "value": 165
         }
       ],
       "playMetricHistory": [],
@@ -100211,7 +100254,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.792Z"
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.822Z"
     },
     "yLqLtJQ": {
       "video_code": "yLqLtJQ",
@@ -116264,43 +116307,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T05:26:33.004Z"
     },
-    "tuienuZ": {
-      "video_code": "tuienuZ",
-      "title": "فیلم/ سردار بلالی: نیروهای مسلح مثل مردم در میدان هستند",
-      "sender_name": "امیر",
-      "duration": 147,
-      "visit_count": 26,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-09T21:07:50.490Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T21:07:50.490Z",
-          "value": 26
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سردار اوصانلو",
-          "trendTitle": "سردار اوصانلو",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 11:50:00 -0800",
-          "trendKeywords": [
-            "سردار",
-            "اوصانلو"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T21:08:38.509Z"
-    },
     "yGYxUqL": {
       "video_code": "yGYxUqL",
       "title": "رفتار سردار پاکپور با ننه عذرا /مادر گرامی سردلر",
@@ -116950,44 +116956,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-09T21:27:13.285Z"
     },
-    "TLSNR8c": {
-      "video_code": "TLSNR8c",
-      "title": "سوپرگل وحشتناک جود بلینگام به بارسلونا",
-      "sender_name": "ویدیو کده",
-      "category_id": 21,
-      "duration": 71,
-      "visit_count": 26,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-09T23:27:58.115Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T23:27:58.115Z",
-          "value": 26
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "جود بلینگام",
-          "trendTitle": "جود بلینگام",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Wed, 9 Dec 2026 12:40:00 -0800",
-          "trendKeywords": [
-            "جود",
-            "بلینگام"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T23:28:13.337Z"
-    },
     "0Fs8cwS": {
       "video_code": "0Fs8cwS",
       "title": "ریزش سقف یک سوپرمارکت در کره جنوبی با ۳۶ مصدوم + فیلم",
@@ -117555,43 +117523,6 @@
             "فوتبالی"
           ],
           "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-10T00:08:45.528Z"
-    },
-    "zCQyJvG": {
-      "video_code": "zCQyJvG",
-      "title": "انیمه فوتبالی قفل آبی قسمت 4 دوبله فارسی",
-      "sender_name": "اینجا همه چی درهمه",
-      "category_id": 21,
-      "duration": 1432,
-      "visit_count": 26,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-10T00:08:28.768Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T00:08:28.768Z",
-          "value": 26
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فوتبالی",
-          "trendTitle": "فوتبالی",
-          "trendTraffic": 10000,
-          "trendPublishedAt": "Wed, 9 Dec 2026 12:10:00 -0800",
-          "trendKeywords": [
-            "فوتبالی"
-          ],
-          "page": 4
         }
       ],
       "lastTrendMatchedAt": "2026-12-10T00:08:45.528Z"
@@ -118694,43 +118625,6 @@
         {
           "at": "2026-12-10T01:29:42.591Z",
           "value": 78
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بازی های امروز",
-          "trendTitle": "بازی های امروز",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 9 Dec 2026 13:50:00 -0800",
-          "trendKeywords": [
-            "بازی"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-10T01:29:53.843Z"
-    },
-    "PZCEjch": {
-      "video_code": "PZCEjch",
-      "title": "امروز تولدمه؛ آبانی های گل تولدتون مبارک ، کلیپ دکلمه تولدمه ، تبریک تولد متولدین آبان ،",
-      "sender_name": "فیلم کده",
-      "category_id": 28,
-      "duration": 20,
-      "visit_count": 26,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-10T01:29:42.591Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T01:29:42.591Z",
-          "value": 26
         }
       ],
       "playMetricHistory": [],
@@ -121985,10 +121879,10 @@
       "sender_name": "آفِرچین | شکار تخفیف های واقعی",
       "category_id": 1,
       "duration": 12,
-      "visit_count": 18,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-10T01:29:45.830Z",
+      "visit_count": 20,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:49.240Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -121997,6 +121891,10 @@
         {
           "at": "2026-12-10T01:29:45.830Z",
           "value": 18
+        },
+        {
+          "at": "2026-12-13T13:55:49.240Z",
+          "value": 20
         }
       ],
       "playMetricHistory": [],
@@ -122012,9 +121910,19 @@
             "بازی"
           ],
           "page": 9
+        },
+        {
+          "query": "هواپیما",
+          "trendTitle": "هواپیما",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "هواپیما"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-10T01:29:53.849Z"
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.824Z"
     },
     "qtZgYd7": {
       "video_code": "qtZgYd7",
@@ -130455,43 +130363,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-10T04:46:16.965Z"
     },
-    "aH59ON3": {
-      "video_code": "aH59ON3",
-      "title": "برخورد هواپیما به خطوط برق! + ویدئو | تصاویر هولناک از لحظه برخورد",
-      "sender_name": "فیلو باز",
-      "category_id": 25,
-      "duration": 28,
-      "visit_count": 20,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-10T04:46:10.719Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T04:46:10.719Z",
-          "value": 20
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "پپه",
-          "trendTitle": "پپه",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 9 Dec 2026 13:50:00 -0800",
-          "trendKeywords": [
-            "پپه"
-          ],
-          "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-10T04:46:16.965Z"
-    },
     "Zt7zPRs": {
       "video_code": "Zt7zPRs",
       "title": "ویدیو آموزشی فوتبال برای یاد یاد گیری",
@@ -133091,43 +132962,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-10T06:06:07.462Z"
     },
-    "Bq3Lh6h": {
-      "video_code": "Bq3Lh6h",
-      "title": "سریال سی سکه 30 Coins فصل 1 قسمت ۴ زیرنویس فارسی",
-      "sender_name": "امیر",
-      "category_id": 3,
-      "duration": 3440,
-      "visit_count": 26,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-10T06:05:56.813Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T06:05:56.813Z",
-          "value": 26
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سکه",
-          "trendTitle": "سکه",
-          "trendTraffic": 10000,
-          "trendPublishedAt": "Wed, 9 Dec 2026 21:40:00 -0800",
-          "trendKeywords": [
-            "سکه"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-10T06:06:07.462Z"
-    },
     "SdeTR4W": {
       "video_code": "SdeTR4W",
       "title": "لطفا لایک کنید حمایت کنید سکه هام بره بالا",
@@ -133349,43 +133183,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-10T06:06:07.463Z"
-    },
-    "8b0DZjJ": {
-      "video_code": "8b0DZjJ",
-      "title": "چالش غذا چالش غذایی چالش خوراکی لبوبو شکلاتی سکه شکلاتی چالش خوراکی چالش موکبانگ چالش دونا",
-      "sender_name": "فیلو باز",
-      "category_id": 29,
-      "duration": 495,
-      "visit_count": 26,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-10T06:06:00.264Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T06:06:00.264Z",
-          "value": 26
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سکه",
-          "trendTitle": "سکه",
-          "trendTraffic": 10000,
-          "trendPublishedAt": "Wed, 9 Dec 2026 21:40:00 -0800",
-          "trendKeywords": [
-            "سکه"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-10T06:06:07.465Z"
     },
     "HTKKDo6": {
       "video_code": "HTKKDo6",
@@ -189521,10 +189318,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2271,
-      "visit_count": 137,
+      "visit_count": 144,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -189533,6 +189330,10 @@
         {
           "at": "2026-12-12T14:10:15.290Z",
           "value": 137
+        },
+        {
+          "at": "2026-12-13T13:55:47.051Z",
+          "value": 144
         }
       ],
       "playMetricHistory": [],
@@ -189551,7 +189352,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.792Z"
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.821Z"
     },
     "yIctfEq": {
       "video_code": "yIctfEq",
@@ -189559,10 +189360,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2340,
-      "visit_count": 146,
+      "visit_count": 155,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -189571,6 +189372,10 @@
         {
           "at": "2026-12-12T14:10:15.290Z",
           "value": 146
+        },
+        {
+          "at": "2026-12-13T13:55:47.051Z",
+          "value": 155
         }
       ],
       "playMetricHistory": [],
@@ -189589,7 +189394,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.792Z"
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.821Z"
     },
     "zRGylyB": {
       "video_code": "zRGylyB",
@@ -189597,10 +189402,10 @@
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "category_id": 3,
       "duration": 2271,
-      "visit_count": 105,
+      "visit_count": 110,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -189609,6 +189414,10 @@
         {
           "at": "2026-12-12T14:10:15.290Z",
           "value": 105
+        },
+        {
+          "at": "2026-12-13T13:55:47.051Z",
+          "value": 110
         }
       ],
       "playMetricHistory": [],
@@ -189627,7 +189436,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.792Z"
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.821Z"
     },
     "luMSCHI": {
       "video_code": "luMSCHI",
@@ -189635,10 +189444,10 @@
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "category_id": 3,
       "duration": 2340,
-      "visit_count": 149,
+      "visit_count": 156,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -189647,6 +189456,10 @@
         {
           "at": "2026-12-12T14:10:15.290Z",
           "value": 149
+        },
+        {
+          "at": "2026-12-13T13:55:47.051Z",
+          "value": 156
         }
       ],
       "playMetricHistory": [],
@@ -189665,7 +189478,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.792Z"
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.821Z"
     },
     "EzMPy2W": {
       "video_code": "EzMPy2W",
@@ -189673,10 +189486,10 @@
       "sender_name": "mk",
       "category_id": 3,
       "duration": 2302,
-      "visit_count": 22,
+      "visit_count": 24,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -189685,268 +189498,9 @@
         {
           "at": "2026-12-12T14:10:15.290Z",
           "value": 22
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
+        },
         {
-          "query": "اذان مغرب",
-          "trendTitle": "اذان مغرب",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "اذان",
-            "مغرب"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.792Z"
-    },
-    "sPiVbKs": {
-      "video_code": "sPiVbKs",
-      "title": "سریال پاکستانی دعا و اذان قسمت ۲ با زیرنویس فارسی درام",
-      "sender_name": "🎀🍷 Negin 🍷🎀",
-      "category_id": 3,
-      "duration": 2334,
-      "visit_count": 164,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T14:10:15.290Z",
-          "value": 164
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اذان مغرب",
-          "trendTitle": "اذان مغرب",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "اذان",
-            "مغرب"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.792Z"
-    },
-    "YxH7Uj6": {
-      "video_code": "YxH7Uj6",
-      "title": "سریال پاکستانی دعا و اذان قسمت ۴ با زیرنویس فارسی",
-      "sender_name": "🍿فری تایم | freetime 🎬🎧",
-      "duration": 2268,
-      "visit_count": 128,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T14:10:15.290Z",
-          "value": 128
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اذان مغرب",
-          "trendTitle": "اذان مغرب",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "اذان",
-            "مغرب"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.792Z"
-    },
-    "YTZoubp": {
-      "video_code": "YTZoubp",
-      "title": "سریال پاکستانی دعا و اذان قسمت ۱ با زیرنویس فارسی درام",
-      "sender_name": "🏆فیلو_فیلو۲۹🏆",
-      "category_id": 3,
-      "duration": 2302,
-      "visit_count": 68,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T14:10:15.290Z",
-          "value": 68
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اذان مغرب",
-          "trendTitle": "اذان مغرب",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "اذان",
-            "مغرب"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.792Z"
-    },
-    "roqLVTb": {
-      "video_code": "roqLVTb",
-      "title": "سریال پاکستانی دعا و اذان قسمت ۳ با زیرنویس فارسی",
-      "sender_name": "🍿فری تایم | freetime 🎬🎧",
-      "duration": 2300,
-      "visit_count": 104,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T14:10:15.290Z",
-          "value": 104
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اذان مغرب",
-          "trendTitle": "اذان مغرب",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "اذان",
-            "مغرب"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.792Z"
-    },
-    "aByc4zK": {
-      "video_code": "aByc4zK",
-      "title": "قسمت ۴ سریال پاکستانی دعا و اذان با زیرنویس فارسی",
-      "sender_name": "خدیجه",
-      "category_id": 3,
-      "duration": 2268,
-      "visit_count": 152,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T14:10:15.290Z",
-          "value": 152
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اذان مغرب",
-          "trendTitle": "اذان مغرب",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "اذان",
-            "مغرب"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.792Z"
-    },
-    "Hu5Fe2h": {
-      "video_code": "Hu5Fe2h",
-      "title": "سریال پاکستانی دعا و اذان قسمت ۱ با زیرنویس فارسی",
-      "sender_name": "🍿فری تایم | freetime 🎬🎧",
-      "duration": 2302,
-      "visit_count": 139,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T14:10:15.290Z",
-          "value": 139
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اذان مغرب",
-          "trendTitle": "اذان مغرب",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "اذان",
-            "مغرب"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.792Z"
-    },
-    "twT0ps0": {
-      "video_code": "twT0ps0",
-      "title": "سریال پاکستانی دعا و اذان قسمت ۲ با زیرنویس فارسی درام",
-      "sender_name": "🏆فیلو_فیلو۲۹🏆",
-      "category_id": 3,
-      "duration": 2334,
-      "visit_count": 24,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T14:10:15.290Z",
+          "at": "2026-12-13T13:55:47.051Z",
           "value": 24
         }
       ],
@@ -189966,7 +189520,257 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.793Z"
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.821Z"
+    },
+    "sPiVbKs": {
+      "video_code": "sPiVbKs",
+      "title": "سریال پاکستانی دعا و اذان قسمت ۲ با زیرنویس فارسی درام",
+      "sender_name": "🎀🍷 Negin 🍷🎀",
+      "category_id": 3,
+      "duration": 2334,
+      "visit_count": 166,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T14:10:15.290Z",
+          "value": 164
+        },
+        {
+          "at": "2026-12-13T13:55:47.051Z",
+          "value": 166
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اذان مغرب",
+          "trendTitle": "اذان مغرب",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "اذان",
+            "مغرب"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.821Z"
+    },
+    "YxH7Uj6": {
+      "video_code": "YxH7Uj6",
+      "title": "سریال پاکستانی دعا و اذان قسمت ۴ با زیرنویس فارسی",
+      "sender_name": "🍿فری تایم | freetime 🎬🎧",
+      "duration": 2268,
+      "visit_count": 130,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T14:10:15.290Z",
+          "value": 128
+        },
+        {
+          "at": "2026-12-13T13:55:47.051Z",
+          "value": 130
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اذان مغرب",
+          "trendTitle": "اذان مغرب",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "اذان",
+            "مغرب"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.822Z"
+    },
+    "YTZoubp": {
+      "video_code": "YTZoubp",
+      "title": "سریال پاکستانی دعا و اذان قسمت ۱ با زیرنویس فارسی درام",
+      "sender_name": "🏆فیلو_فیلو۲۹🏆",
+      "category_id": 3,
+      "duration": 2302,
+      "visit_count": 72,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T14:10:15.290Z",
+          "value": 68
+        },
+        {
+          "at": "2026-12-13T13:55:47.051Z",
+          "value": 72
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اذان مغرب",
+          "trendTitle": "اذان مغرب",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "اذان",
+            "مغرب"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.822Z"
+    },
+    "aByc4zK": {
+      "video_code": "aByc4zK",
+      "title": "قسمت ۴ سریال پاکستانی دعا و اذان با زیرنویس فارسی",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 2268,
+      "visit_count": 153,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T14:10:15.290Z",
+          "value": 152
+        },
+        {
+          "at": "2026-12-13T13:55:47.051Z",
+          "value": 153
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اذان مغرب",
+          "trendTitle": "اذان مغرب",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "اذان",
+            "مغرب"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.822Z"
+    },
+    "Hu5Fe2h": {
+      "video_code": "Hu5Fe2h",
+      "title": "سریال پاکستانی دعا و اذان قسمت ۱ با زیرنویس فارسی",
+      "sender_name": "🍿فری تایم | freetime 🎬🎧",
+      "duration": 2302,
+      "visit_count": 141,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T14:10:15.290Z",
+          "value": 139
+        },
+        {
+          "at": "2026-12-13T13:55:47.051Z",
+          "value": 141
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اذان مغرب",
+          "trendTitle": "اذان مغرب",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "اذان",
+            "مغرب"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.822Z"
+    },
+    "twT0ps0": {
+      "video_code": "twT0ps0",
+      "title": "سریال پاکستانی دعا و اذان قسمت ۲ با زیرنویس فارسی درام",
+      "sender_name": "🏆فیلو_فیلو۲۹🏆",
+      "category_id": 3,
+      "duration": 2334,
+      "visit_count": 25,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-12T14:10:15.290Z",
+          "value": 24
+        },
+        {
+          "at": "2026-12-13T13:55:47.051Z",
+          "value": 25
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اذان مغرب",
+          "trendTitle": "اذان مغرب",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "اذان",
+            "مغرب"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.822Z"
     },
     "oN86yJe": {
       "video_code": "oN86yJe",
@@ -189974,10 +189778,10 @@
       "sender_name": "🎀🍷 Negin 🍷🎀",
       "category_id": 3,
       "duration": 2300,
-      "visit_count": 32,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
+      "visit_count": 36,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -189986,6 +189790,10 @@
         {
           "at": "2026-12-12T14:10:15.290Z",
           "value": 32
+        },
+        {
+          "at": "2026-12-13T13:55:47.051Z",
+          "value": 36
         }
       ],
       "playMetricHistory": [],
@@ -190004,7 +189812,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.793Z"
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.822Z"
     },
     "Lo4jtBF": {
       "video_code": "Lo4jtBF",
@@ -190012,10 +189820,10 @@
       "sender_name": "🎀🍷 Negin 🍷🎀",
       "category_id": 3,
       "duration": 2268,
-      "visit_count": 43,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
+      "visit_count": 47,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -190024,6 +189832,10 @@
         {
           "at": "2026-12-12T14:10:15.290Z",
           "value": 43
+        },
+        {
+          "at": "2026-12-13T13:55:47.051Z",
+          "value": 47
         }
       ],
       "playMetricHistory": [],
@@ -190042,7 +189854,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.793Z"
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.822Z"
     },
     "wI77j7m": {
       "video_code": "wI77j7m",
@@ -190050,10 +189862,10 @@
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "category_id": 3,
       "duration": 2334,
-      "visit_count": 125,
+      "visit_count": 129,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:47.051Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -190062,6 +189874,10 @@
         {
           "at": "2026-12-12T14:10:15.290Z",
           "value": 125
+        },
+        {
+          "at": "2026-12-13T13:55:47.051Z",
+          "value": 129
         }
       ],
       "playMetricHistory": [],
@@ -190080,45 +189896,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.793Z"
-    },
-    "Wbs9NLj": {
-      "video_code": "Wbs9NLj",
-      "title": "سریال پاکستانی دعا و اذان قسمت ۲ با زیرنویس فارسی",
-      "sender_name": "mk",
-      "category_id": 3,
-      "duration": 2334,
-      "visit_count": 23,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:15.290Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T14:10:15.290Z",
-          "value": 23
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اذان مغرب",
-          "trendTitle": "اذان مغرب",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "اذان",
-            "مغرب"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.793Z"
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.822Z"
     },
     "CHvma3A": {
       "video_code": "CHvma3A",
@@ -190126,10 +189904,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2300,
-      "visit_count": 160,
+      "visit_count": 165,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:16.660Z",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:48.446Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -190138,6 +189916,10 @@
         {
           "at": "2026-12-12T14:10:16.660Z",
           "value": 160
+        },
+        {
+          "at": "2026-12-13T13:55:48.446Z",
+          "value": 165
         }
       ],
       "playMetricHistory": [],
@@ -190156,7 +189938,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.793Z"
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.822Z"
     },
     "Eq1uDC0": {
       "video_code": "Eq1uDC0",
@@ -190164,10 +189946,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2302,
-      "visit_count": 278,
+      "visit_count": 283,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:16.660Z",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:48.446Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -190176,6 +189958,10 @@
         {
           "at": "2026-12-12T14:10:16.660Z",
           "value": 278
+        },
+        {
+          "at": "2026-12-13T13:55:48.446Z",
+          "value": 283
         }
       ],
       "playMetricHistory": [],
@@ -190194,7 +189980,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.793Z"
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.822Z"
     },
     "HNJT3lD": {
       "video_code": "HNJT3lD",
@@ -190202,10 +189988,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2334,
-      "visit_count": 131,
+      "visit_count": 136,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:16.660Z",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:48.446Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -190214,6 +190000,10 @@
         {
           "at": "2026-12-12T14:10:16.660Z",
           "value": 131
+        },
+        {
+          "at": "2026-12-13T13:55:48.446Z",
+          "value": 136
         }
       ],
       "playMetricHistory": [],
@@ -190232,7 +190022,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.793Z"
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.822Z"
     },
     "enKnbOz": {
       "video_code": "enKnbOz",
@@ -190240,10 +190030,10 @@
       "sender_name": "حضرت امیرالمؤمنین علیه‌السلام",
       "category_id": 8,
       "duration": 908,
-      "visit_count": 28,
+      "visit_count": 29,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:18.355Z",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:51.312Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -190252,6 +190042,10 @@
         {
           "at": "2026-12-12T14:10:18.355Z",
           "value": 28
+        },
+        {
+          "at": "2026-12-13T13:55:51.312Z",
+          "value": 29
         }
       ],
       "playMetricHistory": [],
@@ -190270,45 +190064,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.795Z"
-    },
-    "eimVnhA": {
-      "video_code": "eimVnhA",
-      "title": "اذان با ترجمه فارسی اختصاصی ویگو کیش - التماس دعا - نماز - عبادت - یادگیری",
-      "sender_name": "موزیک دل 💖",
-      "category_id": 8,
-      "duration": 161,
-      "visit_count": 36,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:10:19.871Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T14:10:19.871Z",
-          "value": 36
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اذان مغرب",
-          "trendTitle": "اذان مغرب",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "اذان",
-            "مغرب"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T14:10:42.795Z"
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.823Z"
     },
     "B3jOgKu": {
       "video_code": "B3jOgKu",
@@ -225692,8 +225448,378 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-13T13:36:13.697Z"
+    },
+    "18cI4fl": {
+      "video_code": "18cI4fl",
+      "title": "تصاویری از سانحه هوایی در هواپیما مسافربری",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 25,
+      "duration": 166,
+      "visit_count": 20,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:49.240Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T13:55:49.240Z",
+          "value": 20
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "هواپیما",
+          "trendTitle": "هواپیما",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "هواپیما"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.824Z"
+    },
+    "ifOlrXo": {
+      "video_code": "ifOlrXo",
+      "title": "کاری هواپیما جنگنده اف 35",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 1,
+      "duration": 79,
+      "visit_count": 46,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:49.240Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T13:55:49.240Z",
+          "value": 46
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "هواپیما",
+          "trendTitle": "هواپیما",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "هواپیما"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.824Z"
+    },
+    "pDGJylx": {
+      "video_code": "pDGJylx",
+      "title": "حالت هواپیما چیست و چه کارایی دارد",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 2,
+      "duration": 85,
+      "visit_count": 17,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:49.240Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T13:55:49.240Z",
+          "value": 17
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "هواپیما",
+          "trendTitle": "هواپیما",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "هواپیما"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.824Z"
+    },
+    "7lacCFj": {
+      "video_code": "7lacCFj",
+      "title": "تصاویری از هواپیما جنگنده اف 16 و اف 35",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 1,
+      "duration": 48,
+      "visit_count": 14,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:49.240Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T13:55:49.240Z",
+          "value": 14
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "هواپیما",
+          "trendTitle": "هواپیما",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "هواپیما"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.824Z"
+    },
+    "YwcE2XR": {
+      "video_code": "YwcE2XR",
+      "title": "انیمیشن من هواپیما جنگنده تایفان عربستان",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 21,
+      "duration": 63,
+      "visit_count": 944,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:50.489Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T13:55:50.489Z",
+          "value": 944
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "هواپیما",
+          "trendTitle": "هواپیما",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "هواپیما"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.825Z"
+    },
+    "AJwEapM": {
+      "video_code": "AJwEapM",
+      "title": "ویدیوبلندشدن هواپیما",
+      "sender_name": "کیوان",
+      "category_id": 25,
+      "duration": 505,
+      "visit_count": 30,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:50.489Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T13:55:50.489Z",
+          "value": 30
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "هواپیما",
+          "trendTitle": "هواپیما",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "هواپیما"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.825Z"
+    },
+    "m9uGhgk": {
+      "video_code": "m9uGhgk",
+      "title": "شبیه سازی سقوط هواپیما در بازی flight simulator (بر اساس واقعیت)",
+      "sender_name": "ویدیو کده",
+      "category_id": 2,
+      "duration": 625,
+      "visit_count": 37,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:51.812Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T13:55:51.812Z",
+          "value": 37
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "هواپیما",
+          "trendTitle": "هواپیما",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "هواپیما"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.825Z"
+    },
+    "bcGaXy1": {
+      "video_code": "bcGaXy1",
+      "title": "کلیپ پرواز رویایی هواپیما در باران",
+      "sender_name": "clip",
+      "category_id": 25,
+      "duration": 26,
+      "visit_count": 79,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:51.812Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T13:55:51.812Z",
+          "value": 79
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "هواپیما",
+          "trendTitle": "هواپیما",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "هواپیما"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.825Z"
+    },
+    "WOePkp7": {
+      "video_code": "WOePkp7",
+      "title": "ویدیوبرخاستن هواپیما ازناو",
+      "sender_name": "کیوان",
+      "category_id": 25,
+      "duration": 249,
+      "visit_count": 29,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:53.202Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T13:55:53.202Z",
+          "value": 29
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "هواپیما",
+          "trendTitle": "هواپیما",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "هواپیما"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.825Z"
+    },
+    "IyYW0Ro": {
+      "video_code": "IyYW0Ro",
+      "title": "چالش هواپیما با ولاد و نیکی",
+      "sender_name": "موزیک دل 💖",
+      "category_id": 21,
+      "duration": 317,
+      "visit_count": 87,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-13T13:55:53.202Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-13T13:55:53.202Z",
+          "value": 87
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "هواپیما",
+          "trendTitle": "هواپیما",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 13 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "هواپیما"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-13T13:56:04.825Z"
     }
   },
-  "totalPagesFetched": 48779,
-  "totalVideosSeen": 650883
+  "totalPagesFetched": 48816,
+  "totalVideosSeen": 651263
 }
