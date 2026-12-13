@@ -1,8 +1,6 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const { chromium } = require('playwright');
-const { login } = require('./filo_native_republish.cjs');
 
 const BASE = 'https://ifilo.net';
 const VAULT_BASE = 'https://filo-card-rollback-vault.m-hoseyni-6966.workers.dev';
@@ -141,6 +139,8 @@ async function main() {
   const password = String(process.env.FILO_PASS || '').trim();
   if (!username || !password) throw new Error('filo_credentials_missing');
 
+  const { chromium } = require('playwright');
+  const { login } = require('./filo_native_republish.cjs');
   const browser = await chromium.launch({ headless: true });
   const context = await browser.newContext({ locale: 'fa-IR', viewport: { width: 1365, height: 1000 } });
   const page = await context.newPage();
