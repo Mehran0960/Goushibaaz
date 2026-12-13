@@ -442,8 +442,22 @@ async function main() {
         await page.waitForTimeout(900);
       }
 
-      report.videoCardPicker.selectorOpened = await page.locator('.video-modal:visible').count() > 0;
-      report.videoCardPicker.selectorText = compactText(await page.locator('body').innerText()).slice(-1800);
+      const selectorBodyText = compactText(await page.locator('body').innerText());
+      const selectorPromptVisible = await page.getByText('ویدیوی موردنظرت رو انتخاب کن.', { exact: true }).isVisible().catch(() => false);
+      const selectorModalVisible = await page.locator('.video-modal').evaluateAll(nodes => nodes.some(el => {
+        const rect = el.getBoundingClientRect();
+        const style = getComputedStyle(el);
+        return Boolean(rect.width && rect.height) && style.visibility !== 'hidden' && style.display !== 'none';
+      }));
+      const successfulVideoList = listResponses.some(item => item.status >= 200 && item.status < 300 && item.itemCount > 0);
+      report.videoCardPicker.selectorOpened = selectorModalVisible || (selectorPromptVisible && successfulVideoList);
+      report.videoCardPicker.selectorDetectionEvidence = {
+        selectorModalCount: await page.locator('.video-modal').count(),
+        selectorModalVisible,
+        selectorPromptVisible,
+        successfulVideoList,
+      };
+      report.videoCardPicker.selectorText = selectorBodyText.slice(-1800);
       report.videoCardPicker.selectorControls = await page.locator(
         '.video-modal button:visible, .video-modal input:visible, .video-modal [role="button"]:visible'
       ).evaluateAll(nodes => nodes.slice(0, 60).map(el => ({
