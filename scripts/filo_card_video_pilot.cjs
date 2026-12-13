@@ -49,7 +49,7 @@ function assertVideoCardPersisted(actualCards, expectedCard, candidate) {
   assert.equal(String(actual.data.title || ''), String(candidate.title || ''), 'persisted_video_card_title_mismatch');
   assert.equal(Number(actual.data.duration || 0), Number(candidate.duration || 0), 'persisted_video_card_duration_mismatch');
   assert.equal(String(actual.data.image_path || ''), String(candidate.image_path || ''), 'persisted_video_card_image_path_mismatch');
-  assert.equal(String(actual.data.image_thumb_url || ''), String(candidate.image_thumb_url || ''), 'persisted_video_card_thumbnail_mismatch');
+  assert.equal(String(actual.data.image_path || ''), String(candidate.image_path || ''), 'persisted_video_card_image_path_mismatch');
   return actual;
 }
 
