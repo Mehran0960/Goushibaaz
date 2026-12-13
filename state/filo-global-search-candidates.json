@@ -1,18 +1,9 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-13T12:16:58.447Z",
-  "trendsFetchedAt": "2026-12-13T12:16:14.178Z",
+  "updatedAt": "2026-12-13T12:35:59.709Z",
+  "trendsFetchedAt": "2026-12-13T12:35:40.008Z",
   "trends": [
-    {
-      "title": "ثابتی",
-      "keywords": [
-        "ثابتی"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Sun, 13 Dec 2026 02:30:00 -0800",
-      "ageHours": 1.8
-    },
     {
       "title": "عیدی کارمندان ۱۴۰۶",
       "keywords": [
@@ -20,9 +11,18 @@
         "کارمندان",
         "۱۴۰۶"
       ],
-      "traffic": 500,
+      "traffic": 1000,
       "publishedAt": "Sun, 13 Dec 2026 03:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
+    },
+    {
+      "title": "ثابتی",
+      "keywords": [
+        "ثابتی"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Sun, 13 Dec 2026 02:30:00 -0800",
+      "ageHours": 2.1
     },
     {
       "title": "لاتزیو مقابل آ س رم",
@@ -33,7 +33,26 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 13 Dec 2026 03:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
+    },
+    {
+      "title": "اسبدوانی",
+      "keywords": [
+        "اسبدوانی"
+      ],
+      "traffic": 500,
+      "publishedAt": "Sun, 13 Dec 2026 02:10:00 -0800",
+      "ageHours": 2.4
+    },
+    {
+      "title": "جنبش ماگا",
+      "keywords": [
+        "جنبش",
+        "ماگا"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 13 Dec 2026 04:00:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "بانک آینده",
@@ -43,26 +62,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 13 Dec 2026 02:50:00 -0800",
-      "ageHours": 1.4
-    },
-    {
-      "title": "اسبدوانی",
-      "keywords": [
-        "اسبدوانی"
-      ],
-      "traffic": 200,
-      "publishedAt": "Sun, 13 Dec 2026 02:10:00 -0800",
-      "ageHours": 2.1
-    },
-    {
-      "title": "جنبش ماگا",
-      "keywords": [
-        "جنبش",
-        "ماگا"
-      ],
-      "traffic": 100,
-      "publishedAt": "Sun, 13 Dec 2026 04:00:00 -0800",
-      "ageHours": 0.3
+      "ageHours": 1.8
     },
     {
       "title": "بازیکن",
@@ -71,7 +71,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 13 Dec 2026 03:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "ساناز سماواتی",
@@ -81,7 +81,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 13 Dec 2026 03:20:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.3
     },
     {
       "title": "سیروس مقدم",
@@ -91,7 +91,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 13 Dec 2026 03:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     }
   ],
   "queries": {
@@ -1673,7 +1673,7 @@
       "trendKeywords": [
         "بازیکن"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T12:16:56.094Z",
@@ -9403,12 +9403,12 @@
       "lastAttemptAt": "2026-12-13T12:16:56.095Z",
       "lastError": null,
       "trendTitle": "اسبدوانی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 13 Dec 2026 02:10:00 -0800",
       "trendKeywords": [
         "اسبدوانی"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T12:16:56.095Z",
@@ -25313,7 +25313,7 @@
         "مقابل",
         "رم"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T11:55:55.427Z",
@@ -25825,23 +25825,23 @@
       "normalized": "ثابتی علت ریخت وپاش های بزرگ در وزارت کار چیست",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-13T08:15:51.851Z",
-      "lastAttemptAt": "2026-12-13T11:16:01.269Z",
+      "lastAttemptAt": "2026-12-13T12:35:59.255Z",
       "lastError": null,
       "trendTitle": "ثابتی",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sun, 13 Dec 2026 02:30:00 -0800",
       "trendKeywords": [
         "ثابتی"
       ],
-      "lastTrendSeenAt": "2026-12-13T11:55:31.507Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-13T11:16:01.269Z",
+      "completedAt": "2026-12-13T12:35:59.255Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-13T11:16:01.269Z"
+      "lastRefreshAt": "2026-12-13T12:35:59.255Z"
     },
     "قالیباف خطاب به ثابتی اینجا خیابان نیست که هرچه می خواهید بگویید": {
       "query": "قالیباف خطاب به ثابتی: اینجا خیابان نیست که هرچه می‌خواهید بگویید",
@@ -27027,7 +27027,7 @@
       "trendKeywords": [
         "ثابتی"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T12:16:56.100Z",
@@ -27071,7 +27071,7 @@
       "trendKeywords": [
         "ثابتی"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T12:16:56.100Z",
@@ -27110,12 +27110,12 @@
       "lastAttemptAt": "2026-12-13T12:16:56.100Z",
       "lastError": null,
       "trendTitle": "اسبدوانی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 13 Dec 2026 02:10:00 -0800",
       "trendKeywords": [
         "اسبدوانی"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T12:16:56.100Z",
@@ -27133,12 +27133,12 @@
       "lastAttemptAt": "2026-12-13T12:16:56.100Z",
       "lastError": null,
       "trendTitle": "اسبدوانی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 13 Dec 2026 02:10:00 -0800",
       "trendKeywords": [
         "اسبدوانی"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T12:16:56.100Z",
@@ -27205,7 +27205,7 @@
         "بانک",
         "آینده"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T12:16:56.106Z",
@@ -27229,7 +27229,7 @@
         "بانک",
         "آینده"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-13T12:16:56.106Z",
@@ -27340,7 +27340,7 @@
         "مقابل",
         "رم"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T11:36:45.820Z"
@@ -27363,7 +27363,7 @@
         "مقابل",
         "رم"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T11:36:45.823Z"
@@ -27408,7 +27408,7 @@
         "بانک",
         "آینده"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T11:36:45.823Z"
@@ -27430,7 +27430,7 @@
         "ساناز",
         "سماواتی"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T11:36:45.835Z"
@@ -27452,7 +27452,7 @@
         "ساناز",
         "سماواتی"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T11:36:45.835Z"
@@ -27474,7 +27474,7 @@
         "ساناز",
         "سماواتی"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T11:36:45.835Z"
@@ -27496,7 +27496,7 @@
         "سیروس",
         "مقدم"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T11:36:45.846Z"
@@ -27519,7 +27519,7 @@
         "مقدم"
       ],
       "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-13T11:36:45.846Z"
     },
@@ -27541,7 +27541,7 @@
         "مقدم"
       ],
       "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-13T11:36:45.846Z"
     },
@@ -27562,8 +27562,8 @@
         "سیروس",
         "مقدم"
       ],
-      "lastTrendSeenAt": "2026-12-13T11:55:31.507Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T11:55:55.427Z"
     },
@@ -27584,8 +27584,8 @@
         "سیروس",
         "مقدم"
       ],
-      "lastTrendSeenAt": "2026-12-13T11:55:31.507Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T11:55:55.427Z"
     },
@@ -27606,7 +27606,7 @@
         "ثابتی"
       ],
       "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-13T12:16:56.106Z"
     },
@@ -27621,14 +27621,14 @@
       "lastAttemptAt": "2026-12-13T12:16:56.107Z",
       "lastError": null,
       "trendTitle": "عیدی کارمندان ۱۴۰۶",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sun, 13 Dec 2026 03:40:00 -0800",
       "trendKeywords": [
         "عیدی",
         "کارمندان",
         "۱۴۰۶"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T12:16:56.107Z"
@@ -27644,14 +27644,14 @@
       "lastAttemptAt": "2026-12-13T12:16:56.107Z",
       "lastError": null,
       "trendTitle": "عیدی کارمندان ۱۴۰۶",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sun, 13 Dec 2026 03:40:00 -0800",
       "trendKeywords": [
         "عیدی",
         "کارمندان",
         "۱۴۰۶"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T12:16:56.107Z"
@@ -27667,14 +27667,14 @@
       "lastAttemptAt": "2026-12-13T12:16:56.107Z",
       "lastError": null,
       "trendTitle": "عیدی کارمندان ۱۴۰۶",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sun, 13 Dec 2026 03:40:00 -0800",
       "trendKeywords": [
         "عیدی",
         "کارمندان",
         "۱۴۰۶"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T12:16:56.107Z"
@@ -27690,13 +27690,13 @@
       "lastAttemptAt": "2026-12-13T12:16:56.114Z",
       "lastError": null,
       "trendTitle": "جنبش ماگا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 13 Dec 2026 04:00:00 -0800",
       "trendKeywords": [
         "جنبش",
         "ماگا"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T12:16:56.114Z"
@@ -27712,13 +27712,13 @@
       "lastAttemptAt": "2026-12-13T12:16:56.114Z",
       "lastError": null,
       "trendTitle": "جنبش ماگا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 13 Dec 2026 04:00:00 -0800",
       "trendKeywords": [
         "جنبش",
         "ماگا"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T12:16:56.114Z"
@@ -27734,13 +27734,13 @@
       "lastAttemptAt": "2026-12-13T12:16:56.114Z",
       "lastError": null,
       "trendTitle": "جنبش ماگا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 13 Dec 2026 04:00:00 -0800",
       "trendKeywords": [
         "جنبش",
         "ماگا"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T12:16:56.114Z"
@@ -27761,7 +27761,7 @@
       "trendKeywords": [
         "بازیکن"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T12:16:56.114Z"
@@ -27782,7 +27782,7 @@
       "trendKeywords": [
         "بازیکن"
       ],
-      "lastTrendSeenAt": "2026-12-13T12:16:14.578Z",
+      "lastTrendSeenAt": "2026-12-13T12:35:40.274Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-13T12:16:56.114Z"
@@ -225100,6 +225100,6 @@
       "lastTrendMatchedAt": "2026-12-13T12:16:56.108Z"
     }
   },
-  "totalPagesFetched": 48649,
+  "totalPagesFetched": 48650,
   "totalVideosSeen": 649539
 }
