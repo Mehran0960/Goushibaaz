@@ -576,4 +576,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { selectLatestPublishedVideoCode };
+module.exports = { selectLatestPublishedVideoCode, extractSchemaSnippets, summarizeEditVideoModel };
