@@ -389,18 +389,26 @@ async function main() {
         if (payload && typeof payload === 'object') {
           item.topLevelKeys = Object.keys(payload).slice(0, 30);
           const data = payload.data ?? payload;
-          if (Array.isArray(data)) {
-            item.itemCount = data.length;
-            item.firstItemKeys = data[0] && typeof data[0] === 'object'
-              ? Object.keys(data[0]).slice(0, 30) : [];
-          } else if (data && typeof data === 'object') {
-            item.dataKeys = Object.keys(data).slice(0, 30);
-            const arrayValue = Object.values(data).find(value => Array.isArray(value));
-            if (arrayValue) {
-              item.itemCount = arrayValue.length;
-              item.firstItemKeys = arrayValue[0] && typeof arrayValue[0] === 'object'
-                ? Object.keys(arrayValue[0]).slice(0, 30) : [];
-            }
+          const items = Array.isArray(data) ? data
+            : data && Array.isArray(data.items) ? data.items
+            : Array.isArray(payload.items) ? payload.items
+            : [];
+          item.dataKeys = data && typeof data === 'object' && !Array.isArray(data)
+            ? Object.keys(data).slice(0, 30) : [];
+          item.itemCount = items.length;
+          item.hasMore = data && typeof data === 'object' && !Array.isArray(data)
+            ? data.has_more_load ?? null : payload.has_more_load ?? null;
+          item.itemsPreview = items.slice(0, 24).map(video => ({
+            videoCode: String(video.video_code || video.videoCode || '').slice(0, 60),
+            title: String(video.title || '').slice(0, 180),
+            statusId: video.status_id ?? null,
+            duration: video.duration ?? null,
+            playCount: video.play_count ?? null,
+            visitCount: video.visit_count ?? null,
+            createDate: String(video.create_date || video.create_time || '').slice(0, 60),
+          }));
+          if (items.length && items[0] && typeof items[0] === 'object') {
+            item.firstItemKeys = Object.keys(items[0]).slice(0, 30);
           }
         }
       } catch {
