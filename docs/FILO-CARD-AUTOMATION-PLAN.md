@@ -41,3 +41,8 @@
 A candidate for the existing Goushibaaz bike-in-forest video is the same-account public video «آشپزی در طبیعت چالش و سرگرمی کلیپ». Both titles point to an outdoor/nature theme. The pilot is narrowly fixed to target Bgt6LRt, related video NDmGUlv, start time 00:01:30, and position 0. The selector's own API returns the complete video object; that full object, not a guessed partial object, is used as card data.
 
 The pilot remains conditional on rechecking that both videos are public, the candidate belongs to the same account, the target is unlocked and long enough, the relationship check passes, and the full-model backup round-trip succeeds. Any failure stops before PUT. If the post-save reload or metadata comparison fails, the original full model is restored. No other video code or candidate can be supplied to this pilot.
+
+
+### Type-v pilot: server-normalized data and rollback
+
+The first controlled attempt (run 49159952890) confirmed the candidate object and reached the Filo save request, but the edit API returned a normalized video-card data object with volatile fields removed. A strict deep comparison against the full selector object correctly failed. The transaction then restored the original full edit model from its encrypted backup and verified the original cards; no type-v card remained. The next revision compares only the stable rendering fields (video code, title, duration, player path, wall path, thumbnail), plus exact type/time/position and unchanged pre-existing cards/metadata. The pilot must pass this stable-field verification before it can be considered successful.

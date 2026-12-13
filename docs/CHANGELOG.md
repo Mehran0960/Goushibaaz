@@ -1363,3 +1363,20 @@
 - زمان نمایش ۰۰:۰۱:۳۰ و موقعیت ۰ است؛ کارت follow قبلی در ثانیهٔ ۳۰ باقی می‌ماند و دو کارت با هم تداخل ندارند.
 - قبل از هر PUT، مدل کامل در Vault پشتیبان‌گیری و round-trip می‌شود؛ پس از PUT کارت و metadata بازخوانی و تأیید می‌شوند؛ در صورت شکست، مدل اولیه بازگردانی می‌شود.
 - این تغییر هنوز فقط پایلوت محدود است و روی صف یا زمان‌بندی انتشار اثر ندارد.
+
+
+## 2026-12-13 — اصلاح verification برای دادهٔ نرمال‌شدهٔ کارت ویدئویی
+
+**Goal:** پذیرش شکل پایدار داده‌ای که API فیلو پس از ذخیرهٔ کارت نوع v برمی‌گرداند، بدون نادیده‌گرفتن خطاهای واقعی.
+
+**Change:** اجرای نخست type-v در run 49159952890 نشان داد API برخی فیلدهای گذرا از شیء کامل selector را حذف می‌کند. مقایسهٔ deep equality شکست خورد؛ مسیر rollback فعال شد و مدل اولیه با کارت follow موجود بازگردانی و تأیید شد. verification جدید type، زمان، موقعیت، کد و عنوان ویدئوی مرتبط، مدت، مسیر player، wall و thumbnail را کنترل می‌کند و کارت‌های قبلی و metadata را جداگانه حفظ‌شده می‌سنجد.
+
+**Files/systems:** scripts/filo_card_video_pilot.cjs؛ scripts/test_filo_card_video_pilot.cjs؛ docs/FILO-CARD-AUTOMATION-PLAN.md؛ docs/CHANGELOG.md.
+
+**Test/result:** run 49159952890 در مرحلهٔ verification شکست خورد، اما rollback موفق بود؛ هیچ کارت type-v باقی نماند و کارت follow قبلی حفظ شد. آزمون‌های جدید stable-field verification در CI اجرا می‌شوند؛ اجرای مجدد پایلوت فقط پس از موفقیت checkها انجام خواهد شد.
+
+**Evidence/IDs:** run 49159952890؛ backup ID goushibaaz-video-49159952890-1؛ target Bgt6LRt؛ related candidate NDmGUlv.
+
+**Risk/rollback:** هیچ fallback بدون backup وجود ندارد. مدل کامل اولیه از Vault بازیابی و بازخوانی شد. انتشار/حذف/صف/cadence تغییر نکرد.
+
+**Status:** اصلاح verification آمادهٔ CI؛ کارت ویدئویی تا اجرای موفق بعدی ثبت‌شده محسوب نمی‌شود.

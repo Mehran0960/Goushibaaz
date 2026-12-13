@@ -37,6 +37,23 @@ function buildVideoCard(startSeconds, videoObject, position) {
   return { type: 'v', startTime: [Math.floor(seconds / 3600), Math.floor((seconds % 3600) / 60), seconds % 60], data: structuredClone(videoObject), position: pos };
 }
 
+function assertVideoCardPersisted(actualCards, expectedCard, candidate) {
+  const matches = actualCards.filter(card =>
+    card && card.type === 'v' && card.data &&
+    String(card.data.video_code || '') === String(candidate.video_code)
+  );
+  assert.equal(matches.length, 1, 'persisted_video_card_missing_or_duplicate');
+  const actual = matches[0];
+  assert.deepStrictEqual(actual.startTime, expectedCard.startTime, 'persisted_video_card_time_mismatch');
+  assert.equal(Number(actual.position), Number(expectedCard.position), 'persisted_video_card_position_mismatch');
+  assert.equal(String(actual.data.title || ''), String(candidate.title || ''), 'persisted_video_card_title_mismatch');
+  assert.equal(Number(actual.data.duration || 0), Number(candidate.duration || 0), 'persisted_video_card_duration_mismatch');
+  assert.equal(String(actual.data.slide_player_path || ''), String(candidate.slide_player_path || ''), 'persisted_video_card_player_path_mismatch');
+  assert.equal(String(actual.data.wall_path || ''), String(candidate.wall_path || ''), 'persisted_video_card_wall_path_mismatch');
+  assert.equal(String(actual.data.image_thumb_url || ''), String(candidate.image_thumb_url || ''), 'persisted_video_card_thumbnail_mismatch');
+  return actual;
+}
+
 async function parseJsonResponse(response, label) {
   const bodyText = await response.text();
   let body;
@@ -192,7 +209,9 @@ async function main() {
     try {
       await putEditModel(page.request, updated);
       const verified = await readEditModel(page.request, videoCode);
-      assert.deepStrictEqual(verified.model.cards, updated.cards, 'saved_video_card_array_mismatch');
+      assert.equal(verified.model.cards.length, updated.cards.length, 'saved_video_card_count_mismatch');
+      assert.deepStrictEqual(verified.model.cards.slice(0, snapshot.cards.length), snapshot.cards, 'preexisting_cards_changed');
+      const persistedCard = assertVideoCardPersisted(verified.model.cards, card, candidate);
       assert.deepStrictEqual(normalizeMetadata(verified.model), normalizeMetadata(snapshot), 'metadata_changed');
       console.log(JSON.stringify({
         result: 'saved_and_verified',
@@ -205,6 +224,7 @@ async function main() {
         transactionId,
         card: { type: 'v', startTime: [0, 1, 30], position, dataVideoCode: relatedCode },
         cardCount: verified.model.cards.length,
+        persistedDataKeys: Object.keys(persistedCard.data).sort(),
         encryptedBackupRetained: true,
         metadataPreserved: true,
         published: false,
@@ -235,4 +255,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { assertPilotTarget, isRelatedOutdoorPair, buildVideoCard };
+module.exports = { assertPilotTarget, isRelatedOutdoorPair, buildVideoCard, assertVideoCardPersisted };
