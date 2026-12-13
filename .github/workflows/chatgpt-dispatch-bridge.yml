@@ -14,7 +14,8 @@ jobs:
       github.event.issue.user.login == 'Mehran0960' &&
       (
         github.event.issue.title == 'chatgpt-dispatch:filo-card-ui-probe' ||
-        github.event.issue.title == 'chatgpt-dispatch:filo-card-vault-preflight'
+        github.event.issue.title == 'chatgpt-dispatch:filo-card-vault-preflight' ||
+        github.event.issue.title == 'chatgpt-dispatch:filo-card-real-backup'
       )
     runs-on: ubuntu-latest
     timeout-minutes: 3
@@ -31,12 +32,25 @@ jobs:
 
           case "$ISSUE_TITLE:$ISSUE_BODY" in
             "chatgpt-dispatch:filo-card-ui-probe:filo-card-ui-probe")
-              WORKFLOW="filo-card-ui-probe.yml"
+              gh workflow run filo-card-ui-probe.yml --repo "$GH_REPO" --ref main
               MESSAGE="Accepted and dispatched the read-only Filo card UI probe. No video or card is modified."
               ;;
             "chatgpt-dispatch:filo-card-vault-preflight:filo-card-vault-preflight")
-              WORKFLOW="filo-card-transaction.yml"
-              MESSAGE="Accepted and dispatched the encrypted vault preflight. It uses synthetic data only and does not access or modify any Filo video."
+              gh workflow run filo-card-transaction.yml --repo "$GH_REPO" --ref main -f mode=preflight
+              MESSAGE="Accepted and dispatched the synthetic encrypted vault preflight. It does not access or modify any Filo video."
+              ;;
+            "chatgpt-dispatch:filo-card-real-backup:filo-card-real-backup")
+              case "$GH_REPO" in
+                "Mehran0960/Goushibaaz")
+                  VIDEO_CODE="4VnDscA"
+                  ;;
+                *)
+                  echo "Rejected: no real-video backup target is allowlisted for this repository"
+                  exit 1
+                  ;;
+              esac
+              gh workflow run filo-card-transaction.yml --repo "$GH_REPO" --ref main -f mode=backup-only -f video_code="$VIDEO_CODE"
+              MESSAGE="Accepted and dispatched a read-only encrypted backup of the fixed allowlisted video. No Filo PUT or card save is performed."
               ;;
             *)
               echo "Rejected: unsupported dispatch command"
@@ -44,6 +58,5 @@ jobs:
               ;;
           esac
 
-          gh workflow run "$WORKFLOW" --repo "$GH_REPO" --ref main
           gh issue comment "$ISSUE_NUMBER" --repo "$GH_REPO" --body "$MESSAGE"
           gh issue close "$ISSUE_NUMBER" --repo "$GH_REPO"
