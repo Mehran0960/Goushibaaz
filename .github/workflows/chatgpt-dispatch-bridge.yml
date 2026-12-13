@@ -1,0 +1,32 @@
+name: ChatGPT Workflow Dispatch Bridge
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  actions: write
+  issues: write
+
+jobs:
+  dispatch:
+    if: >-
+      github.event.issue.user.login == 'Mehran0960' &&
+      github.event.issue.title == 'chatgpt-dispatch:filo-card-ui-probe'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Validate the fixed allowlisted command and dispatch the read-only probe
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          set -euo pipefail
+          if [ "$ISSUE_BODY" != "filo-card-ui-probe" ]; then
+            echo "Rejected: unsupported dispatch request body"
+            exit 1
+          fi
+          gh workflow run filo-card-ui-probe.yml --ref main
+          gh issue comment "$ISSUE_NUMBER" --body "Accepted and dispatched the read-only Filo card UI probe. No video or card is modified by this probe."
+          gh issue close "$ISSUE_NUMBER"
