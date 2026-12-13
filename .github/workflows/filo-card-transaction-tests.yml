@@ -1,0 +1,29 @@
+name: Validate Filo Card Transaction Model
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/filo_card_transaction.cjs"
+      - "scripts/test_filo_card_transaction.cjs"
+      - ".github/workflows/filo-card-transaction.yml"
+      - ".github/workflows/chatgpt-dispatch-bridge.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  model-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Validate syntax and test the redacted model normalizer
+        run: |
+          node --check scripts/filo_card_transaction.cjs
+          node scripts/test_filo_card_transaction.cjs
