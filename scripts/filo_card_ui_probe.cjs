@@ -51,7 +51,7 @@ async function inspectCardJavascriptBundles(page) {
         try {
           const parsed = new URL(url);
           return parsed.hostname === 'ifilo.net' &&
-            /\\.js(?:$|\\?)/i.test(parsed.pathname);
+            /\.js(?:$|\?)/i.test(parsed.pathname);
         } catch { return false; }
       })
   )).slice(0, 60));
@@ -76,7 +76,7 @@ async function inspectCardJavascriptBundles(page) {
           const right = Math.min(source.length, start + token.length + 520);
           hits.push({
             token,
-            snippet: source.slice(left, right).replace(/\\s+/g, ' ').slice(0, 900),
+            snippet: source.slice(left, right).replace(/\s+/g, ' ').slice(0, 900),
           });
           start += token.length;
           found += 1;
