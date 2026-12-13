@@ -72,6 +72,33 @@ async function getOidcToken() {
   return data.value;
 }
 
+async function findAccountVideo(page, expectedCode) {
+  for (let pageNumber = 1; pageNumber <= 6; pageNumber += 1) {
+    const response = await page.request.post(BASE + '/api/v1/my/videos', {
+      data: { status: 1, page: pageNumber, rowCount: 24, title: '' },
+      headers: { Accept: 'application/json' },
+      timeout: 20000,
+    });
+    if (!response.ok()) throw new Error('account_video_list_http_' + response.status());
+    const payload = await response.json();
+    const data = payload && (payload.data ?? payload.d ?? payload);
+    const rows = Array.isArray(data) ? data
+      : data && Array.isArray(data.items) ? data.items
+      : Array.isArray(payload.items) ? payload.items
+      : [];
+    const selected = rows.find(item =>
+      item && String(item.video_code || item.videoCode || '') === expectedCode
+    );
+    if (selected) {
+      const status = Number(selected.status_id ?? selected.statusId ?? 0);
+      if (status !== 1) throw new Error('account_video_not_public_status_1');
+      return selected;
+    }
+    if (rows.length < 24) break;
+  }
+  throw new Error('target_video_not_found_in_authenticated_account_list');
+}
+
 async function backupAndVerify(snapshot, videoCode) {
   const token = await getOidcToken();
   const transactionId = 'pilot-' + videoCode;
@@ -122,6 +149,7 @@ async function main() {
   try {
     const loginResult = await login(page);
     if (!loginResult || !loginResult.authenticated) throw new Error('filo_login_not_verified');
+    const accountVideo = await findAccountVideo(page, videoCode);
 
     const responsePromise = page.waitForResponse(response =>
       new URL(response.url()).hostname === 'ifilo.net' &&
@@ -140,13 +168,14 @@ async function main() {
     await page.waitForFunction(() => {
       const field = document.querySelector('input[name="title"]');
       return Boolean(field && field.offsetParent !== null && String(field.value || '').trim());
-    }, { timeout: 10000 });
+    }, undefined, { timeout: 10000 });
 
     const formTitle = await page.locator('input[name="title"]').inputValue();
     const snapshot = normalizeEditResponse(payload, videoCode);
     if (formTitle !== snapshot.title) throw new Error('filo_form_title_model_mismatch');
 
-    const duration = Number(payload.video.duration || payload.video.video_duration || 0);
+    if (String(accountVideo.title || '') !== snapshot.title) throw new Error('account_list_title_model_mismatch');
+    const duration = Number(accountVideo.duration || payload.video.duration || payload.video.video_duration || 0);
     if (!Number.isFinite(duration) || duration < 10) throw new Error('filo_video_duration_invalid');
 
     const result = await backupAndVerify(snapshot, videoCode);
