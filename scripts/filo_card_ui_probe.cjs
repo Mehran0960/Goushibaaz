@@ -210,6 +210,62 @@ async function main() {
       }
     });
 
+    const apiDiagnostics = [];
+    const failedRequests = [];
+    const consoleErrors = [];
+    const pageErrors = [];
+
+    page.on('response', async response => {
+      const parsed = new URL(response.url());
+      if (parsed.hostname !== 'ifilo.net' || !parsed.pathname.startsWith('/api/')) return;
+      const request = response.request();
+      const event = {
+        method: request.method(),
+        path: parsed.pathname,
+        status: response.status(),
+      };
+      try {
+        event.contentType = String((await response.allHeaders())['content-type'] || '').slice(0, 100);
+        if (request.method() === 'POST' && [
+          '/api/v1/video/edit',
+          '/api/v1/playlist/get-my-list',
+          '/api/v1/bind/master',
+        ].includes(parsed.pathname)) {
+          const payload = await response.json();
+          if (payload && typeof payload === 'object') {
+            event.responseKeys = Object.keys(payload).slice(0, 30);
+            event.statusFlag = payload.s ?? payload.success ?? payload.status ?? null;
+            event.message = String(payload.r ?? payload.message ?? payload.error ?? '').slice(0, 200);
+            const data = payload.data ?? payload;
+            if (Array.isArray(data)) {
+              event.itemCount = data.length;
+              event.firstItemKeys = data[0] && typeof data[0] === 'object'
+                ? Object.keys(data[0]).slice(0, 30) : [];
+            } else if (data && typeof data === 'object') {
+              event.dataKeys = Object.keys(data).slice(0, 30);
+            }
+          }
+        }
+      } catch {
+        event.responseBodyReadable = false;
+      }
+      apiDiagnostics.push(event);
+    });
+    page.on('requestfailed', request => {
+      const parsed = new URL(request.url());
+      if (parsed.hostname === 'ifilo.net') {
+        failedRequests.push({
+          method: request.method(),
+          path: parsed.pathname,
+          error: String(request.failure()?.errorText || '').slice(0, 140),
+        });
+      }
+    });
+    page.on('console', message => {
+      if (message.type() === 'error') consoleErrors.push(String(message.text() || '').slice(0, 240));
+    });
+    page.on('pageerror', error => pageErrors.push(String(error && error.message || error).slice(0, 240)));
+
     const editUrl = BASE + '/video/edit?c=' + encodeURIComponent(selected.code);
     const editResponse = await page.goto(editUrl, {
       waitUntil: 'domcontentloaded',
@@ -244,6 +300,11 @@ async function main() {
         editResponseStatus: editResponse ? editResponse.status() : null,
         editPageEvidence,
         blockedWriteRequests: report.blockedWriteRequests,
+        allowedReadRequests: report.allowedReadRequests,
+        apiDiagnostics,
+        failedRequests: failedRequests.slice(0, 30),
+        consoleErrors: consoleErrors.slice(0, 20),
+        pageErrors: pageErrors.slice(0, 20),
       }));
       throw new Error('filo_card_probe_edit_form_not_ready');
     }
