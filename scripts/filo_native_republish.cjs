@@ -4368,7 +4368,7 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     // so the caller can try the next eligible video; never submit unknown flags.
     throw new Error(
       'filo_audience_flags_unverified_before_submission:' +
-      String(error && error.message || error).replace(/[\\r\\n]+/g, ' ').slice(0, 180)
+      String(error && error.message || error).replace(/[\r\n]+/g, ' ').slice(0, 180)
     );
   }
   report.publicationCheckboxes = publicationCheckboxes;
