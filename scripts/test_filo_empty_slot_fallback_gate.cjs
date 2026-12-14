@@ -106,6 +106,37 @@ const readOnlyDiscovery = evaluateEmptySlotFallback({
 assert.equal(readOnlyDiscovery.eligible, true,
   'a fresh read-only licensed-source discovery with zero eligible candidates can confirm an empty slot');
 
+const recentPersistedExternalEmpty = evaluateEmptySlotFallback({
+  nativeReport,
+  externalState: {
+    lastOutcome: {
+      checkedAt: new Date(nativeAt - 10 * 60 * 1000).toISOString(),
+      status: 'no_eligible_candidate_including_original_backup'
+    }
+  },
+  externalDue: false,
+  externalDiscoveryDue: false,
+  externalDueReason: 'external_scan_interval_not_elapsed',
+  now
+});
+assert.equal(recentPersistedExternalEmpty.eligible, true,
+  'a recent persisted empty external scan can support the exceptional pass while the 15-minute scan interval has not elapsed');
+
+assert.equal(evaluateEmptySlotFallback({
+  nativeReport,
+  externalState: {
+    lastOutcome: {
+      checkedAt: new Date(nativeAt - 20 * 60 * 1000).toISOString(),
+      status: 'no_eligible_candidate_including_original_backup'
+    }
+  },
+  externalDue: false,
+  externalDiscoveryDue: false,
+  externalDueReason: 'external_scan_interval_not_elapsed',
+  now
+}).eligible, false,
+  'persisted external empty results older than 15 minutes must not be reused');
+
 assert.equal(evaluateEmptySlotFallback({
   nativeReport,
   externalState: {
