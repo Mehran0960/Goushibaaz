@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-14T07:56:31.666Z",
-  "trendsFetchedAt": "2026-12-14T07:55:55.288Z",
+  "updatedAt": "2026-12-14T08:15:49.457Z",
+  "trendsFetchedAt": "2026-12-14T08:15:27.466Z",
   "trends": [
     {
       "title": "ساعات کاری",
@@ -12,7 +12,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sun, 13 Dec 2026 23:00:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.3
     },
     {
       "title": "ابلاغیه",
@@ -21,7 +21,16 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sun, 13 Dec 2026 22:10:00 -0800",
-      "ageHours": 1.8
+      "ageHours": 2.1
+    },
+    {
+      "title": "تیم",
+      "keywords": [
+        "تیم"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Sun, 13 Dec 2026 22:00:00 -0800",
+      "ageHours": 2.3
     },
     {
       "title": "نخستوزیر اسرائیل",
@@ -31,7 +40,18 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 13 Dec 2026 22:50:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
+    },
+    {
+      "title": "قیمت لوکانو l5",
+      "keywords": [
+        "قیمت",
+        "لوکانو",
+        "l5"
+      ],
+      "traffic": 500,
+      "publishedAt": "Sun, 13 Dec 2026 22:20:00 -0800",
+      "ageHours": 1.9
     },
     {
       "title": "ساعت کاری بانک ها آذر ۱۴۰۵",
@@ -44,27 +64,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 13 Dec 2026 23:00:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "قیمت لوکانو l5",
-      "keywords": [
-        "قیمت",
-        "لوکانو",
-        "l5"
-      ],
-      "traffic": 200,
-      "publishedAt": "Sun, 13 Dec 2026 22:20:00 -0800",
-      "ageHours": 1.6
-    },
-    {
-      "title": "تیم",
-      "keywords": [
-        "تیم"
-      ],
-      "traffic": 200,
-      "publishedAt": "Sun, 13 Dec 2026 22:00:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 1.3
     },
     {
       "title": "نفت سفید",
@@ -74,7 +74,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 13 Dec 2026 22:00:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.3
     },
     {
       "title": "جام جهانی فوتبال زیر ۱۷ سال",
@@ -88,7 +88,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 13 Dec 2026 23:00:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.3
     },
     {
       "title": "آنر",
@@ -97,7 +97,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 13 Dec 2026 22:50:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     },
     {
       "title": "مجلس خبرگان رهبری",
@@ -108,7 +108,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 13 Dec 2026 22:00:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.3
     }
   ],
   "queries": {
@@ -711,32 +711,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-13T13:16:19.453Z"
     },
-    "نماینده مجلس تصمیمات جدیدی برای بهبود حقوق و معیشت کارکنان دولت و نیروهای مسلح در راه است": {
-      "query": "نماینده مجلس: تصمیمات جدیدی برای بهبود حقوق و معیشت کارکنان دولت و نیروهای مسلح در راه است",
-      "normalized": "نماینده مجلس تصمیمات جدیدی برای بهبود حقوق و معیشت کارکنان دولت و نیروهای مسلح در راه است",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 6,
-      "videosSeen": 0,
-      "createdAt": "2026-12-09T17:36:08.811Z",
-      "lastAttemptAt": "2026-12-11T08:06:01.606Z",
-      "lastError": null,
-      "trendTitle": "حقوق کارمندان در سال ۱۴۰۶",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 10 Dec 2026 20:00:00 -0800",
-      "trendKeywords": [
-        "حقوق",
-        "کارمندان",
-        "سال",
-        "۱۴۰۶"
-      ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.966Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T08:06:01.606Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T08:06:01.606Z"
-    },
     "مدیرکل": {
       "query": "مدیرکل",
       "normalized": "مدیرکل",
@@ -1317,106 +1291,6 @@
       "completedAt": "2026-12-12T18:06:40.514Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-12T18:06:40.514Z"
-    },
-    "رشیده طلیب ترامپ همین حالا به جنگ محاصره و تحریم ها علیه ایران پایان دهد": {
-      "query": "رشیده طلیب: ترامپ همین حالا به جنگ، محاصره و تحریم‌ها علیه ایران پایان دهد",
-      "normalized": "رشیده طلیب ترامپ همین حالا به جنگ محاصره و تحریم ها علیه ایران پایان دهد",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 0,
-      "createdAt": "2026-12-11T04:25:23.776Z",
-      "lastAttemptAt": "2026-12-11T08:06:01.606Z",
-      "lastError": null,
-      "trendTitle": "رشیده طلیب",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Thu, 10 Dec 2026 20:50:00 -0800",
-      "trendKeywords": [
-        "رشیده",
-        "طلیب"
-      ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T08:06:01.606Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T08:06:01.606Z"
-    },
-    "رشیده طلیب": {
-      "query": "رشیده طلیب",
-      "normalized": "رشیده طلیب",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 7,
-      "videosSeen": 24,
-      "createdAt": "2026-12-11T05:25:45.020Z",
-      "lastAttemptAt": "2026-12-11T08:06:01.606Z",
-      "lastError": null,
-      "trendTitle": "رشیده طلیب",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Thu, 10 Dec 2026 20:50:00 -0800",
-      "trendKeywords": [
-        "رشیده",
-        "طلیب"
-      ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.965Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T08:06:01.606Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T08:06:01.606Z"
-    },
-    "حقوق کارمندان در سال ۱۴۰۶": {
-      "query": "حقوق کارمندان در سال ۱۴۰۶",
-      "normalized": "حقوق کارمندان در سال ۱۴۰۶",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 7,
-      "videosSeen": 12,
-      "createdAt": "2026-12-11T05:25:45.021Z",
-      "lastAttemptAt": "2026-12-11T08:06:01.606Z",
-      "lastError": null,
-      "trendTitle": "حقوق کارمندان در سال ۱۴۰۶",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 10 Dec 2026 20:00:00 -0800",
-      "trendKeywords": [
-        "حقوق",
-        "کارمندان",
-        "سال",
-        "۱۴۰۶"
-      ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.966Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T08:06:01.606Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T08:06:01.606Z"
-    },
-    "حقوق کارمندان سال ۱۴۰۶": {
-      "query": "حقوق کارمندان سال ۱۴۰۶",
-      "normalized": "حقوق کارمندان سال ۱۴۰۶",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 7,
-      "videosSeen": 30,
-      "createdAt": "2026-12-11T05:25:45.021Z",
-      "lastAttemptAt": "2026-12-11T08:06:01.607Z",
-      "lastError": null,
-      "trendTitle": "حقوق کارمندان در سال ۱۴۰۶",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 10 Dec 2026 20:00:00 -0800",
-      "trendKeywords": [
-        "حقوق",
-        "کارمندان",
-        "سال",
-        "۱۴۰۶"
-      ],
-      "lastTrendSeenAt": "2026-12-11T08:05:28.966Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T08:06:01.607Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T08:06:01.607Z"
     },
     "سرتیپ دوم پاسدار غلامعلی سهرابی به شهادت رسید": {
       "query": "سرتیپ دوم پاسدار غلامعلی سهرابی به شهادت رسید",
@@ -3113,12 +2987,12 @@
       "lastAttemptAt": "2026-12-14T07:36:32.683Z",
       "lastError": null,
       "trendTitle": "تیم",
-      "trendTraffic": 200,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sun, 13 Dec 2026 22:00:00 -0800",
       "trendKeywords": [
         "تیم"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.683Z",
@@ -18989,7 +18863,7 @@
       "trendKeywords": [
         "ابلاغیه"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:56:29.509Z",
@@ -23414,7 +23288,7 @@
         "کاری"
       ],
       "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.683Z",
       "refreshOnly": false,
@@ -23425,26 +23299,24 @@
       "normalized": "پزشکیان قانون اجازه ۵ روز کار در هفته را ابلاغ کرد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
+      "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-13T15:37:15.714Z",
-      "lastAttemptAt": "2026-12-14T03:59:38.368Z",
+      "lastAttemptAt": "2026-12-14T08:15:49.078Z",
       "lastError": null,
-      "trendTitle": "تغییر ساعت کاری ادارات",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sun, 13 Dec 2026 18:30:00 -0800",
+      "trendTitle": "ساعات کاری",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Sun, 13 Dec 2026 23:00:00 -0800",
       "trendKeywords": [
-        "تغییر",
-        "ساعت",
-        "کاری",
-        "ادارات"
+        "ساعات",
+        "کاری"
       ],
-      "lastTrendSeenAt": "2026-12-14T04:39:16.972Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-14T03:59:38.368Z",
+      "completedAt": "2026-12-14T08:15:49.078Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-14T03:59:38.368Z"
+      "lastRefreshAt": "2026-12-14T08:15:49.078Z"
     },
     "حسن جوهرچی": {
       "query": "حسن جوهرچی",
@@ -27306,24 +27178,23 @@
       "normalized": "مارکا نزدیکان وینیسیوس او را به جدایی از رئال مادرید ترغیب می کنند",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
+      "pagesFetched": 6,
       "videosSeen": 0,
       "createdAt": "2026-12-13T22:15:28.577Z",
-      "lastAttemptAt": "2026-12-14T03:19:09.882Z",
+      "lastAttemptAt": "2026-12-14T08:15:49.078Z",
       "lastError": null,
-      "trendTitle": "وینیسیوس جونیور",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sun, 13 Dec 2026 13:40:00 -0800",
+      "trendTitle": "تیم",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 13 Dec 2026 22:00:00 -0800",
       "trendKeywords": [
-        "وینیسیوس",
-        "جونیور"
+        "تیم"
       ],
-      "lastTrendSeenAt": "2026-12-14T03:35:38.999Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-14T03:19:09.882Z",
+      "completedAt": "2026-12-14T08:15:49.078Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-14T03:19:09.882Z"
+      "lastRefreshAt": "2026-12-14T08:15:49.078Z"
     },
     "andy burnham pleads for normality over man city meetings and says he met other teams too": {
       "query": "Andy Burnham pleads for 'normality' over Man City meetings - and says he met other teams too",
@@ -28506,7 +28377,7 @@
         "۱۷",
         "سال"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.683Z",
@@ -28688,7 +28559,7 @@
         "تیم"
       ],
       "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.683Z",
       "refreshOnly": false,
@@ -30331,7 +30202,7 @@
         "نفت",
         "سفید"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.687Z",
@@ -30355,7 +30226,7 @@
         "نفت",
         "سفید"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.687Z",
@@ -30379,7 +30250,7 @@
         "نفت",
         "سفید"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.687Z",
@@ -30402,7 +30273,7 @@
       "trendKeywords": [
         "ابلاغیه"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:56:29.511Z",
@@ -30425,7 +30296,7 @@
       "trendKeywords": [
         "ابلاغیه"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:56:29.511Z",
@@ -30530,14 +30401,14 @@
       "lastAttemptAt": "2026-12-14T07:56:29.511Z",
       "lastError": null,
       "trendTitle": "قیمت لوکانو l5",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 13 Dec 2026 22:20:00 -0800",
       "trendKeywords": [
         "قیمت",
         "لوکانو",
         "l5"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:56:29.511Z",
@@ -30555,14 +30426,14 @@
       "lastAttemptAt": "2026-12-14T07:56:29.511Z",
       "lastError": null,
       "trendTitle": "قیمت لوکانو l5",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 13 Dec 2026 22:20:00 -0800",
       "trendKeywords": [
         "قیمت",
         "لوکانو",
         "l5"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:56:29.511Z",
@@ -30580,14 +30451,14 @@
       "lastAttemptAt": "2026-12-14T07:56:29.511Z",
       "lastError": null,
       "trendTitle": "قیمت لوکانو l5",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 13 Dec 2026 22:20:00 -0800",
       "trendKeywords": [
         "قیمت",
         "لوکانو",
         "l5"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:56:29.511Z",
@@ -30612,7 +30483,7 @@
         "خبرگان",
         "رهبری"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:56:29.514Z",
@@ -30637,7 +30508,7 @@
         "خبرگان",
         "رهبری"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:56:29.514Z",
@@ -30662,7 +30533,7 @@
         "خبرگان",
         "رهبری"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:56:29.514Z",
@@ -30774,7 +30645,7 @@
         "ساعات",
         "کاری"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.697Z"
@@ -30818,7 +30689,7 @@
         "نخستوزیر",
         "اسرائیل"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.703Z"
@@ -30840,7 +30711,7 @@
         "نخستوزیر",
         "اسرائیل"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.703Z"
@@ -30862,7 +30733,7 @@
         "نخستوزیر",
         "اسرائیل"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.703Z"
@@ -30884,7 +30755,7 @@
         "تیم"
       ],
       "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.703Z"
     },
@@ -30909,7 +30780,7 @@
         "۱۷",
         "سال"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.703Z"
@@ -30935,7 +30806,7 @@
         "۱۷",
         "سال"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.704Z"
@@ -30956,7 +30827,7 @@
       "trendKeywords": [
         "آنر"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.710Z"
@@ -30977,7 +30848,7 @@
       "trendKeywords": [
         "آنر"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.710Z"
@@ -30998,7 +30869,7 @@
       "trendKeywords": [
         "آنر"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.710Z"
@@ -31043,7 +30914,7 @@
         "ساعات",
         "کاری"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:56:29.514Z"
@@ -31068,7 +30939,7 @@
         "آذر",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:56:29.514Z"
@@ -31093,10 +30964,31 @@
         "آذر",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:56:29.514Z"
+    },
+    "مورینیو هواداران باید از وینیسیوس حمایت کنند سادگی سیلوا قابل تحسین است": {
+      "query": "مورینیو: هواداران باید از وینیسیوس حمایت کنند؛ سادگی سیلوا قابل تحسین است",
+      "normalized": "مورینیو هواداران باید از وینیسیوس حمایت کنند سادگی سیلوا قابل تحسین است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-14T08:15:28.032Z",
+      "lastAttemptAt": "2026-12-14T08:15:49.078Z",
+      "lastError": null,
+      "trendTitle": "تیم",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 13 Dec 2026 22:00:00 -0800",
+      "trendKeywords": [
+        "تیم"
+      ],
+      "lastTrendSeenAt": "2026-12-14T08:15:28.032Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-14T08:15:49.078Z"
     }
   },
   "items": {
@@ -230173,6 +230065,6 @@
       "lastTrendMatchedAt": "2026-12-14T07:36:32.710Z"
     }
   },
-  "totalPagesFetched": 50862,
+  "totalPagesFetched": 50866,
   "totalVideosSeen": 671827
 }
