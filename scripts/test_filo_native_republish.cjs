@@ -3236,10 +3236,10 @@ async function testNativeAudienceCheckboxes() {
     assert.equal(await page.locator('#over18').isChecked(), false);
     assert.equal(await page.locator('#allowComments').isChecked(), true,
       'the comments permission must remain unchanged');
-    assert.equal(await setAndVerifyFiloCheckbox(page, '#canRepublish', false), false,
-      'external new uploads must leave the Filo can-republish checkbox unchecked');
-    assert.equal(await page.locator('#canRepublish').isChecked(), false,
-      'the republish permission toggle must be verified as unchecked in the form');
+    assert.equal(await setAndVerifyFiloCheckbox(page, '#canRepublish', true), true,
+      'external new uploads must keep the Filo can-republish permission enabled');
+    assert.equal(await page.locator('#canRepublish').isChecked(), true,
+      'permission for other users to republish must remain enabled in the form');
     assert.deepEqual(await inspectNativeAudienceControlAvailability(page),
       { madeForKids: true, over18: true },
       'the presence of standard Filo audience controls must be detected even after they are unchecked');
