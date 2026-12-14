@@ -79,7 +79,8 @@ function compactVideo(item) {
     'category_id', 'category_name', 'category_title', 'category',
     'duration', 'duration_seconds', 'duration_minutes',
     'visit_count', 'view_count', 'views', 'visits', 'play_count', 'plays', 'playCount',
-    'share_count', 'shares', 'favorite_count', 'favorites', 'create_date', 'styled_create_date', 'created_at',
+    'share_count', 'shares', 'comment_count', 'comments', 'commentCount', 'comments_count',
+    'reply_count', 'replyCount', 'favorite_count', 'favorites', 'create_date', 'styled_create_date', 'created_at',
     'lastMetricsFetchedAt',
     'active', 'file_deleted', 'only_in_filo', 'has_audio',
     'can_republish', 'can_make_money', 'is_publish_able', 'status_id'
@@ -179,38 +180,50 @@ function candidateGrowthEvidence(item, now = Date.now()) {
   const playEvidence = metricHistoryEvidence(candidate.playMetricHistory);
   const viewEvidence = metricHistoryEvidence(candidate.viewMetricHistory);
   const shareEvidence = metricHistoryEvidence(candidate.shareMetricHistory);
+  const commentEvidence = metricHistoryEvidence(candidate.commentMetricHistory);
   const likeEvidence = metricHistoryEvidence(candidate.favoriteMetricHistory);
 
-  // A measured higher-priority counter is authoritative even when flat or
-  // negative. Do not let a lower-priority metric or popularity proxy hide it.
-  if (playEvidence) {
-    return { tier: playEvidence.velocityPerHour > 0 ? 6 : -1, metric: 'plays', ...playEvidence };
+  // Only positive measured growth wins a velocity tier. If plays are flat or
+  // unavailable, measured views are the fallback; then aggregate social growth.
+  if (playEvidence && playEvidence.velocityPerHour > 0) {
+    return { tier: 6, metric: 'plays', ...playEvidence };
   }
-  if (viewEvidence) {
-    return { tier: viewEvidence.velocityPerHour > 0 ? 5 : -1, metric: 'views', ...viewEvidence };
+  if (viewEvidence && viewEvidence.velocityPerHour > 0) {
+    return { tier: 5, metric: 'views', ...viewEvidence };
   }
-  if (shareEvidence) {
-    return { tier: shareEvidence.velocityPerHour > 0 ? 4 : -1, metric: 'shares', ...shareEvidence };
-  }
-  if (likeEvidence) {
-    return { tier: likeEvidence.velocityPerHour > 0 ? 3 : -1, metric: 'likes', ...likeEvidence };
+
+  const engagementEvidence = [shareEvidence, commentEvidence, likeEvidence]
+    .filter(row => row && row.velocityPerHour > 0);
+  if (engagementEvidence.length) {
+    return {
+      tier: 4,
+      metric: 'social_engagement_velocity',
+      velocityPerHour: engagementEvidence.reduce((sum, row) => sum + row.velocityPerHour, 0),
+      accelerationPerHour2: engagementEvidence.some(row => row.accelerationPerHour2 !== null)
+        ? engagementEvidence.reduce((sum, row) => sum + (row.accelerationPerHour2 || 0), 0) : null,
+      sampleCount: Math.max(...engagementEvidence.map(row => row.sampleCount)),
+      latestAt: engagementEvidence.map(row => row.latestAt).filter(Boolean).sort().at(-1) || null
+    };
   }
 
   const views = counterValue(candidate, ['visit_count', 'view_count', 'views', 'visits']);
+  const plays = counterValue(candidate, ['play_count', 'plays', 'playCount']);
   const shares = counterValue(candidate, ['share_count', 'shares', 'forward_count', 'forwards']);
+  const comments = counterValue(candidate, ['comment_count', 'comments', 'commentCount', 'comments_count', 'reply_count', 'replyCount']);
   const likes = counterValue(candidate, ['favorite_count', 'favorites', 'like_count', 'likes']);
-  const engagementRatePercent = views > 0
-    ? ((3 * (shares || 0) + (likes || 0)) / views) * 100
-    : null;
-  if (engagementRatePercent !== null && engagementRatePercent >= 1) {
+  const engagementCount = (shares || 0) + (comments || 0) + (likes || 0);
+  if (engagementCount > 0) {
     return {
-      tier: 2,
+      tier: 3,
       metric: 'social_engagement',
-      velocityPerHour: engagementRatePercent,
+      velocityPerHour: engagementCount,
       accelerationPerHour2: null,
       sampleCount: 0,
       latestAt: null
     };
+  }
+  if (plays !== null && plays > 0) {
+    return { tier: 2, metric: 'cumulative_plays', velocityPerHour: plays, accelerationPerHour2: null, sampleCount: 0, latestAt: null };
   }
 
   const age = candidateAgeHours(candidate, now);
@@ -241,8 +254,9 @@ function candidateRetentionScore(item) {
   const views = Math.max(safeNumber(item.visit_count), safeNumber(item.views), safeNumber(item.view_count), safeNumber(item.visits));
   const plays = Math.max(safeNumber(item.play_count), safeNumber(item.plays), safeNumber(item.playCount));
   const shares = Math.max(safeNumber(item.share_count), safeNumber(item.shares));
+  const comments = Math.max(safeNumber(item.comment_count), safeNumber(item.comments), safeNumber(item.commentCount));
   const favorites = Math.max(safeNumber(item.favorite_count), safeNumber(item.favorites));
-  const engagement = views + 2 * plays + 3 * shares + 2 * favorites;
+  const engagement = views + 2 * plays + 3 * shares + 2 * comments + 2 * favorites;
   const matches = Array.isArray(item.globalTrendSearchMatches) ? item.globalTrendSearchMatches.length : 0;
   const persianBonus = /[\u0600-\u06FF]/.test(String(item.title || '')) ? 4 : 0;
   const textBonus = String(item.title || '').length >= 15 ? 2 : 0;
@@ -278,6 +292,9 @@ function mergeCandidate(itemsByCode, incoming) {
   const shareMetricHistory = appendMetricObservation(
     previous, compact, 'shareMetricHistory', ['share_count', 'shares', 'forward_count', 'forwards'], observedAt
   );
+  const commentMetricHistory = appendMetricObservation(
+    previous, compact, 'commentMetricHistory', ['comment_count', 'comments', 'commentCount', 'comments_count', 'reply_count', 'replyCount'], observedAt
+  );
   const favoriteMetricHistory = appendMetricObservation(
     previous, compact, 'favoriteMetricHistory', ['favorite_count', 'favorites', 'like_count', 'likes'], observedAt
   );
@@ -287,6 +304,7 @@ function mergeCandidate(itemsByCode, incoming) {
     viewMetricHistory,
     playMetricHistory,
     shareMetricHistory,
+    commentMetricHistory,
     favoriteMetricHistory,
     globalTrendSearchMatches: matches.slice(-12),
     lastMetricsFetchedAt: compact.lastMetricsFetchedAt || isoNow(),
