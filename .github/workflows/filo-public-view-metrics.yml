@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - "scripts/filo_public_metrics.cjs"
+      - "scripts/filo_performance_profile.cjs"
+      - "scripts/test_filo_performance_profile.cjs"
       - ".github/workflows/filo-public-view-metrics.yml"
   schedule:
     - cron: "23 6,18 * * *"
@@ -31,12 +33,17 @@ jobs:
         with:
           node-version: 22
           package-manager-cache: false
-      - name: Validate read-only metrics parser
+      - name: Validate read-only metrics parser and performance profile
         run: |
           node --check scripts/filo_public_metrics.cjs
           node scripts/test_filo_public_metrics.cjs
+          node --check scripts/filo_performance_profile.cjs
+          node scripts/test_filo_performance_profile.cjs
       - name: Sample public Filo counters without playing videos
         run: node scripts/filo_public_metrics.cjs
+      - name: Build the rolling topic-performance profile
+        if: always() && hashFiles('state/filo-view-metrics.json') != ''
+        run: node scripts/filo_performance_profile.cjs
       - name: Upload the latest audience-growth measurement report
         if: always() && hashFiles('reports/latest-filo-view-metrics.md') != ''
         uses: actions/upload-artifact@v7
@@ -45,8 +52,12 @@ jobs:
           path: |
             reports/latest-filo-view-metrics.md
             out/filo-public-view-metrics.json
+            state/filo-performance-profile.json
           if-no-files-found: warn
           retention-days: 30
       - name: Persist the metrics ledger independently
         if: always() && hashFiles('state/filo-view-metrics.json') != ''
         run: bash scripts/persist_state_file.sh state/filo-view-metrics.json "Record public Filo view metrics [skip ci]"
+      - name: Persist the performance profile independently
+        if: always() && hashFiles('state/filo-performance-profile.json') != ''
+        run: bash scripts/persist_state_file.sh state/filo-performance-profile.json "Update learned Filo topic performance [skip ci]"
