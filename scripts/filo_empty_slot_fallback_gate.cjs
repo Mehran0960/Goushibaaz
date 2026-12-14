@@ -22,6 +22,7 @@ function evaluateEmptySlotFallback({
   externalDiscoveryDue,
   externalDiscoveryEligibleCandidateCount,
   externalDueReason = '',
+  nativeState,
   now = Date.now(),
   maxEvidenceGapMs = MAX_EVIDENCE_GAP_MS
 } = {}) {
@@ -35,6 +36,25 @@ function evaluateEmptySlotFallback({
   const nativeAt = Date.parse(nativeReport && nativeReport.createdAt || '');
   if (!Number.isFinite(nativeAt) || nativeAt > nowMs + 60_000 || nowMs - nativeAt > maxGap) {
     return { eligible: false, reason: 'native_empty_slot_evidence_missing_or_stale' };
+  }
+
+  const quotaRetryAt = Date.parse(
+    nativeState && nativeState.accountRepublishQuotaCooldown &&
+    nativeState.accountRepublishQuotaCooldown.retryAfterAt || ''
+  );
+  if (Number.isFinite(quotaRetryAt) && quotaRetryAt > nowMs) {
+    return {
+      eligible: false,
+      reason: 'filo_account_republish_quota_cooldown',
+      retryAfterAt: new Date(quotaRetryAt).toISOString()
+    };
+  }
+  if (nativeReport && nativeReport.discovery && nativeReport.discovery.globalGateBlock) {
+    return {
+      eligible: false,
+      reason: 'native_filo_global_publish_gate_active',
+      gate: String(nativeReport.discovery.globalGateBlock).slice(0, 180)
+    };
   }
 
   let externalStatus = '';
@@ -122,6 +142,7 @@ function main() {
     externalDiscoveryDue: process.env.EXTERNAL_DISCOVERY_DUE,
     externalDiscoveryEligibleCandidateCount: process.env.EXTERNAL_DISCOVERY_ELIGIBLE_CANDIDATE_COUNT,
     externalDueReason: process.env.EXTERNAL_DUE_REASON,
+    nativeState: readJson(path.join('state', 'filo-native-republished.json')),
     now: Date.now()
   });
 
