@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - "scripts/filo_native_republish.cjs"
+      - "scripts/filo_empty_slot_fallback_gate.cjs"
+      - "scripts/test_filo_empty_slot_fallback_gate.cjs"
       - "scripts/original_puzzle_queue.cjs"
       - "scripts/test_original_puzzle_queue.cjs"
       - "scripts/original_puzzle_video.cjs"
@@ -299,13 +301,23 @@ jobs:
         if: always() && steps.external_due.outputs.due == 'true'
         run: bash scripts/persist_state_file.sh state/filo-published.json "Record Filo licensed external publication state [skip ci]"
 
+      - name: Gate one-time native fallback after all normal sources are empty
+        id: empty_slot_fallback_gate
+        if: >-
+          steps.cadence.outputs.due == 'true' &&
+          (steps.external_due.outputs.due == 'true' ||
+           steps.external_due.outputs.discovery_due == 'true')
+        env:
+          EXTERNAL_STEP_OUTCOME: ${{ steps.external_publish.outcome }}
+          EXTERNAL_PUBLICATION_DUE: ${{ steps.external_due.outputs.due }}
+          EXTERNAL_DISCOVERY_STEP_OUTCOME: ${{ steps.external_discovery.outcome }}
+          EXTERNAL_DISCOVERY_DUE: ${{ steps.external_due.outputs.discovery_due }}
+          EXTERNAL_DISCOVERY_ELIGIBLE_CANDIDATE_COUNT: ${{ steps.external_discovery.outputs.eligible_candidate_count }}
+        run: node scripts/filo_empty_slot_fallback_gate.cjs
+
       - name: One-time last-resort rescan of Filo-native candidates
         id: native_last_resort
-        if: >-
-          (steps.external_publish.outputs.publication_status == 'no_eligible_candidate_including_original_backup' ||
-           steps.external_publish.outputs.publication_status == 'no_prepared_candidate_including_original_backup') ||
-          (steps.external_due.outputs.reason == 'external_scan_interval_not_elapsed' &&
-           steps.external_discovery.outputs.eligible_candidate_count == '0')
+        if: steps.empty_slot_fallback_gate.outputs.fallback_due == 'true'
         continue-on-error: true
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
