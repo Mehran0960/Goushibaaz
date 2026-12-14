@@ -1960,25 +1960,61 @@ function loadPlatformTrendSnapshot() {
   }
 }
 
+function accountTopicWeightsFromProfile(profile, now = Date.now()) {
+  const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
+  if (!profile || typeof profile !== 'object' || Array.isArray(profile)) return {};
+  const generatedAt = Date.parse(profile.generatedAt || '');
+  if (!Number.isFinite(generatedAt) ||
+      nowMs - generatedAt > 36 * 60 * 60 * 1000 ||
+      generatedAt > nowMs + 5 * 60 * 1000) return {};
+  const weights = {};
+  for (const [topic, metrics] of Object.entries(profile.topics || {})) {
+    if (!metrics || metrics.eligibleForRanking !== true || Number(metrics.sampleCount) < 3) continue;
+    const score = Number(metrics.score);
+    if (!Number.isFinite(score) || score <= 0) continue;
+    weights[topic] = Math.max(0, Math.min(10, score));
+  }
+  return weights;
+}
+
 function buildFreshPlatformTrendWeights(snapshot, now = Date.now()) {
   const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
-  if (!snapshot || typeof snapshot !== 'object' || Array.isArray(snapshot)) return {};
-  const updatedAt = Date.parse(snapshot.updated_at || snapshot.updatedAt || '');
-  if (!Number.isFinite(updatedAt) ||
-      nowMs - updatedAt > PLATFORM_TRENDS_MAX_AGE_MS ||
-      updatedAt > nowMs + 5 * 60 * 1000) return {};
-  const hasSupportedSource = ['telegram', 'aparat', 'youtube_cc'].some(group =>
-    snapshot[group] && typeof snapshot[group] === 'object' && !Array.isArray(snapshot[group])
-  );
-  if (!hasSupportedSource) return {};
-  try {
-    // Reuse the project's shared, tested trend aggregation. It scores
-    // corroborated observations from Telegram, Aparat and YouTube CC;
-    // stale per-item records are filtered by buildTrendWeights itself.
-    return buildTrendWeights(snapshot, nowMs);
-  } catch {
-    return {};
+  let weights = {};
+  if (snapshot && typeof snapshot === 'object' && !Array.isArray(snapshot)) {
+    const updatedAt = Date.parse(snapshot.updated_at || snapshot.updatedAt || '');
+    const fresh = Number.isFinite(updatedAt) &&
+      nowMs - updatedAt <= PLATFORM_TRENDS_MAX_AGE_MS &&
+      updatedAt <= nowMs + 5 * 60 * 1000;
+    const hasSupportedSource = ['telegram', 'aparat', 'youtube_cc'].some(group =>
+      snapshot[group] && typeof snapshot[group] === 'object' && !Array.isArray(snapshot[group])
+    );
+    if (fresh && hasSupportedSource) {
+      try {
+        // Reuse the project's shared, tested trend aggregation. It scores
+        // corroborated observations from Telegram, Aparat and YouTube CC.
+        weights = buildTrendWeights(snapshot, nowMs);
+      } catch {
+        weights = {};
+      }
+    }
   }
+
+  // Account-derived profile is aggregate-only. It is ignored unless fresh and
+  // backed by at least three measured videos per topic; it never outranks
+  // measured candidate-level play/view velocity.
+  try {
+    const profilePath = path.join(ROOT, 'state', 'filo-account-performance-profile.json');
+    if (fs.existsSync(profilePath)) {
+      const profile = JSON.parse(fs.readFileSync(profilePath, 'utf8'));
+      const accountWeights = accountTopicWeightsFromProfile(profile, nowMs);
+      for (const [topic, score] of Object.entries(accountWeights)) {
+        weights[topic] = Math.max(num(weights[topic], 0), score);
+      }
+    }
+  } catch {
+    // Missing or malformed account profile must never block publishing.
+  }
+  return weights;
 }
 
 function candidateExternalTopicKey(item) {
@@ -6185,6 +6221,7 @@ module.exports = {
   durationPreferenceScore,
   summarizeTopicDemand,
   buildFreshPlatformTrendWeights,
+  accountTopicWeightsFromProfile,
   candidateExternalTopicKey,
   getCachedDetailAccessRejection,
   jalaliDateToGregorianTimestamp,
