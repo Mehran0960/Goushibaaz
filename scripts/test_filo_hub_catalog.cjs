@@ -84,8 +84,8 @@ const priorCatalog = {
 let fetched = 0;
 const enriched = await enrichCatalog(catalog, priorCatalog, async url => {
   fetched += 1;
-  if (url === 'https://ifilo.net/v/Food_123') {
-    return new Response('thumbnail temporarily unavailable', { status: 503 });
+  if (url === 'https://ifilo.net/v/Food_123' || url === 'https://ifilo.net/v/Old_123') {
+    return new Response('public metadata temporarily unavailable', { status: 503 });
   }
   assert.equal(url, 'https://ifilo.net/v/New_123');
   return new Response(
@@ -94,7 +94,7 @@ const enriched = await enrichCatalog(catalog, priorCatalog, async url => {
     { status: 200, headers: { 'content-type': 'text/html' } }
   );
 });
-assert.equal(fetched, 2);
+assert.equal(fetched, 3);
 assert.equal(enriched.schemaVersion, 3);
 assert.equal(enriched.videos[0].thumbnailUrl, 'https://star.ifilo.net/filo/video/new/thumb.webp');
 assert.equal(enriched.videos[0].description, 'توضیح تازه');
