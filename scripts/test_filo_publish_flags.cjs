@@ -75,4 +75,4 @@ assert.equal(validateFiloPublishFlags({ data: {
 
 console.log('Filo publish flag tests passed.');
 
-console.log('Filo publish flag tests passed.');
+
