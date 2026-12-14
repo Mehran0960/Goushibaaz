@@ -23,7 +23,7 @@ const MIN_HISTORY_SAMPLES = 3;
 const MIN_HISTORY_SPAN_MS = 10 * 60 * 1000;
 const MAX_ACCELERATION_BURST_GAP_MS = 2 * 60 * 1000;
 const MIN_ACCELERATION_INTERVAL_MS = 4 * 60 * 1000;
-const MAX_RESERVE_CANDIDATES = 500;
+const MAX_RESERVE_CANDIDATES = 1000;
 const PERSIAN_LETTER = /[\u0600-\u06FF]/u;
 
 function firstDefined(object, keys) {
@@ -200,6 +200,7 @@ function observedHistoryRate(history, nowMs) {
     const at = parseTimestamp(firstDefined(sample, ['at', 'timestamp', 'observed_at', 'observedAt']), nowMs);
     const views = numberOrNull(firstDefined(sample, [
       'value', 'count', 'views', 'view_count', 'share_count', 'shares',
+      'comment_count', 'comments', 'reply_count', 'replyCount',
       'favorite_count', 'favorites', 'like_count', 'likes'
     ]));
     if (at === null || views === null || at > nowMs) continue;
@@ -338,6 +339,9 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   const shares = numberOrNull(firstDefined(item, [
     'shares', 'share_count', 'shareCount', 'shares_count', 'forward_count', 'forwards'
   ]));
+  const comments = numberOrNull(firstDefined(item, [
+    'comments', 'comment_count', 'commentCount', 'comments_count', 'reply_count', 'replyCount'
+  ]));
   const likes = numberOrNull(firstDefined(item, [
     'likes', 'like_count', 'likeCount', 'favorite_count', 'favoriteCount', 'favorites'
   ]));
@@ -373,6 +377,14 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     : numberOrNull(firstDefined(item, [
       'shares_velocity_per_hour', 'share_velocity_per_hour', 'sharesPerHour', 'shareVelocityPerHour'
     ]));
+  const observedCommentVelocity = numberOrNull(firstDefined(item, [
+    'observed_comments_per_hour', 'observedCommentsPerHour'
+  ]));
+  const explicitCommentVelocity = observedCommentVelocity !== null
+    ? observedCommentVelocity
+    : numberOrNull(firstDefined(item, [
+      'comments_velocity_per_hour', 'comment_velocity_per_hour', 'commentsPerHour', 'commentVelocityPerHour'
+    ]));
   const observedLikeVelocity = numberOrNull(firstDefined(item, [
     'observed_likes_per_hour', 'observedLikesPerHour',
     'observed_favorites_per_hour', 'observedFavoritesPerHour'
@@ -389,6 +401,8 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   const viewVelocityKind = firstDefined(item, ['views_velocity_kind', 'view_velocity_kind', 'viewsVelocityKind']) || genericVelocityKind;
   const shareVelocityKind = observedShareVelocity !== null ? 'observed'
     : firstDefined(item, ['shares_velocity_kind', 'share_velocity_kind', 'sharesVelocityKind']) || genericVelocityKind;
+  const commentVelocityKind = observedCommentVelocity !== null ? 'observed'
+    : firstDefined(item, ['comments_velocity_kind', 'comment_velocity_kind', 'commentsVelocityKind']) || genericVelocityKind;
   const likeVelocityKind = observedLikeVelocity !== null ? 'observed'
     : firstDefined(item, ['likes_velocity_kind', 'like_velocity_kind', 'favorites_velocity_kind', 'favorite_velocity_kind']) || genericVelocityKind;
 
@@ -400,6 +414,9 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   ]), nowMs);
   const shareHistoryRate = observedHistoryRate(firstDefined(item, [
     'shareMetricHistory', 'share_metric_history', 'shares_history', 'share_history', 'shareHistory'
+  ]), nowMs);
+  const commentHistoryRate = observedHistoryRate(firstDefined(item, [
+    'commentMetricHistory', 'comment_metric_history', 'comments_history', 'comment_history', 'reply_history'
   ]), nowMs);
   const likeHistoryRate = observedHistoryRate(firstDefined(item, [
     'favoriteMetricHistory', 'favorite_metric_history', 'likeMetricHistory',
@@ -415,6 +432,9 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   const shareHistoryAcceleration = observedHistoryAcceleration(firstDefined(item, [
     'shareMetricHistory', 'share_metric_history', 'shares_history', 'share_history', 'shareHistory'
   ]), nowMs);
+  const commentHistoryAcceleration = observedHistoryAcceleration(firstDefined(item, [
+    'commentMetricHistory', 'comment_metric_history', 'comments_history', 'comment_history', 'reply_history'
+  ]), nowMs);
   const likeHistoryAcceleration = observedHistoryAcceleration(firstDefined(item, [
     'favoriteMetricHistory', 'favorite_metric_history', 'likeMetricHistory',
     'like_metric_history', 'likesMetricHistory', 'likes_metric_history',
@@ -423,6 +443,7 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   const playVelocity = explicitPlayVelocity !== null ? explicitPlayVelocity : playHistoryRate;
   const viewVelocity = explicitViewVelocity !== null ? explicitViewVelocity : viewHistoryRate;
   const shareVelocity = explicitShareVelocity !== null ? explicitShareVelocity : shareHistoryRate;
+  const commentVelocity = explicitCommentVelocity !== null ? explicitCommentVelocity : commentHistoryRate;
   const likeVelocity = explicitLikeVelocity !== null ? explicitLikeVelocity : likeHistoryRate;
   const effectivePlayVelocityKind = observedPlayVelocity !== null ? 'observed'
     : explicitPlayVelocity !== null ? playVelocityKind
@@ -437,6 +458,11 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     : explicitShareVelocity !== null
       ? shareVelocityKind
       : shareHistoryRate !== null ? 'observed_history' : shareVelocityKind;
+  const effectiveCommentVelocityKind = observedCommentVelocity !== null
+    ? 'observed'
+    : explicitCommentVelocity !== null
+      ? commentVelocityKind
+      : commentHistoryRate !== null ? 'observed_history' : commentVelocityKind;
   const effectiveLikeVelocityKind = observedLikeVelocity !== null
     ? 'observed'
     : explicitLikeVelocity !== null
@@ -454,6 +480,10 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     'shares_acceleration_per_hour2', 'share_acceleration_per_hour2',
     'observed_shares_acceleration_per_hour2'
   ]));
+  const explicitCommentAcceleration = numberOrNull(firstDefined(item, [
+    'comments_acceleration_per_hour2', 'comment_acceleration_per_hour2',
+    'observed_comments_acceleration_per_hour2'
+  ]));
   const explicitLikeAcceleration = numberOrNull(firstDefined(item, [
     'likes_acceleration_per_hour2', 'like_acceleration_per_hour2',
     'favorites_acceleration_per_hour2', 'observed_likes_acceleration_per_hour2'
@@ -461,6 +491,7 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   const playAcceleration = playHistoryAcceleration !== null ? playHistoryAcceleration : explicitPlayAcceleration;
   const viewAcceleration = viewHistoryAcceleration !== null ? viewHistoryAcceleration : explicitViewAcceleration;
   const shareAcceleration = shareHistoryAcceleration !== null ? shareHistoryAcceleration : explicitShareAcceleration;
+  const commentAcceleration = commentHistoryAcceleration !== null ? commentHistoryAcceleration : explicitCommentAcceleration;
   const likeAcceleration = likeHistoryAcceleration !== null ? likeHistoryAcceleration : explicitLikeAcceleration;
   const playAccelerationKind = playHistoryAcceleration !== null ? 'observed_history'
     : explicitPlayAcceleration !== null ? 'observed' : null;
@@ -468,6 +499,8 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     : explicitViewAcceleration !== null ? 'observed' : null;
   const shareAccelerationKind = shareHistoryAcceleration !== null ? 'observed_history'
     : explicitShareAcceleration !== null ? 'observed' : null;
+  const commentAccelerationKind = commentHistoryAcceleration !== null ? 'observed_history'
+    : explicitCommentAcceleration !== null ? 'observed' : null;
   const likeAccelerationKind = likeHistoryAcceleration !== null ? 'observed_history'
     : explicitLikeAcceleration !== null ? 'observed' : null;
   const trendScore = scaleTrendScore(item);
@@ -481,77 +514,81 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
   const playMetricAvailable = hasTrustedMetric(playVelocity, effectivePlayVelocityKind);
   const viewMetricAvailable = hasTrustedMetric(viewVelocity, effectiveViewVelocityKind);
   const shareMetricAvailable = hasTrustedMetric(shareVelocity, effectiveShareVelocityKind);
+  const commentMetricAvailable = hasTrustedMetric(commentVelocity, effectiveCommentVelocityKind);
   const likeMetricAvailable = hasTrustedMetric(likeVelocity, effectiveLikeVelocityKind);
   const playGrowthVerified = verifiedMetric(playVelocity, effectivePlayVelocityKind);
   const viewGrowthVerified = verifiedMetric(viewVelocity, effectiveViewVelocityKind);
   const shareGrowthVerified = verifiedMetric(shareVelocity, effectiveShareVelocityKind);
+  const commentGrowthVerified = verifiedMetric(commentVelocity, effectiveCommentVelocityKind);
   const likeGrowthVerified = verifiedMetric(likeVelocity, effectiveLikeVelocityKind);
-  const momentumMetric = playMetricAvailable ? 'plays'
-    : viewMetricAvailable ? 'views'
-      : shareMetricAvailable ? 'shares'
-        : likeMetricAvailable ? 'likes' : null;
+  const engagementVelocity = (shareGrowthVerified ? shareVelocity : 0) +
+    (commentGrowthVerified ? commentVelocity : 0) +
+    (likeGrowthVerified ? likeVelocity : 0);
+  const engagementAccelerationValues = [
+    shareGrowthVerified ? shareAcceleration : null,
+    commentGrowthVerified ? commentAcceleration : null,
+    likeGrowthVerified ? likeAcceleration : null
+  ].filter(value => value !== null && Number.isFinite(value));
+  const engagementAcceleration = engagementAccelerationValues.length
+    ? engagementAccelerationValues.reduce((sum, value) => sum + value, 0) : null;
+  const engagementGrowthVerified = engagementVelocity > 0;
+  const momentumMetric = playGrowthVerified ? 'plays'
+    : viewGrowthVerified ? 'views'
+      : engagementGrowthVerified ? 'engagement'
+        : playMetricAvailable ? 'plays'
+          : viewMetricAvailable ? 'views'
+            : shareMetricAvailable || commentMetricAvailable || likeMetricAvailable ? 'engagement' : null;
   const momentumAccelerationPerHour2 = momentumMetric === 'plays' ? playAcceleration
     : momentumMetric === 'views' ? viewAcceleration
-      : momentumMetric === 'shares' ? shareAcceleration
-        : momentumMetric === 'likes' ? likeAcceleration : null;
+      : momentumMetric === 'engagement' ? engagementAcceleration : null;
   const momentumTrend = accelerationTrend(momentumAccelerationPerHour2);
-  const hasPositiveMeasuredVelocity = playGrowthVerified || viewGrowthVerified ||
-    shareGrowthVerified || likeGrowthVerified;
+  const hasPositiveMeasuredVelocity = playGrowthVerified || viewGrowthVerified || engagementGrowthVerified;
   const hasFreshAge = ageHours !== null && ageHours >= 0 && ageHours <= MAX_PUBLICATION_AGE_HOURS;
   const hasRankingAge = ageHours !== null && ageHours >= 0 && ageHours <= MAX_TREND_FALLBACK_AGE_HOURS;
+  const socialEngagementCount = (shares || 0) + (comments || 0) + (likes || 0);
   const socialEngagementRatePercent = views !== null && views > 0
-    ? Number((((shares || 0) * 3 + (likes || 0)) / views * 100).toFixed(3))
+    ? Number((socialEngagementCount / views * 100).toFixed(3))
     : null;
   const hasHighSocialEngagement = socialEngagementRatePercent !== null &&
     socialEngagementRatePercent >= 1;
-  // Owner policy (2026-12-07): when positive measured velocity is unavailable, retain and rank fresh candidates by cumulative plays, views, shares, then likes. This is discovery priority only; publication rights are checked independently.
-  let rankTier = 12;
+  // Owner priority: measured plays, measured views, measured engagement; then cumulative engagement before lifetime plays/views.
+  let rankTier = 9;
   let candidateTier = 'watchlist';
   if (!hasRankingAge && hasPositiveMeasuredVelocity) {
     candidateTier = 'measured_velocity_age_unverified';
   }
 
-  // Positive measured velocity comes first. If no positive measured rate is
-  // available, use current seven-day cumulative counters in the same hierarchy.
-  // A flat/stalled higher-priority counter must not suppress a useful fallback.
+  // Growth is ranked only from trusted measurements. When play/view velocity is
+  // absent, shares, comments and likes form one combined engagement fallback.
   if (hasRankingAge && playGrowthVerified) {
     rankTier = 1;
     candidateTier = 'play_velocity';
   } else if (hasRankingAge && viewGrowthVerified) {
     rankTier = 2;
     candidateTier = 'view_velocity';
-  } else if (hasRankingAge && shareGrowthVerified) {
+  } else if (hasRankingAge && engagementGrowthVerified) {
     rankTier = 3;
-    candidateTier = 'share_velocity';
-  } else if (hasRankingAge && likeGrowthVerified) {
+    candidateTier = 'engagement_velocity';
+  } else if (hasFreshAge && socialEngagementCount > 0) {
     rankTier = 4;
-    candidateTier = 'like_velocity';
+    candidateTier = 'cumulative_social_engagement';
   } else if (hasFreshAge && plays !== null && plays > 0) {
     rankTier = 5;
     candidateTier = 'cumulative_play_fallback';
   } else if (hasFreshAge && views !== null && views > 0) {
     rankTier = 6;
     candidateTier = 'cumulative_view_fallback';
-  } else if (hasFreshAge && shares !== null && shares > 0) {
-    rankTier = 7;
-    candidateTier = 'cumulative_share_fallback';
-  } else if (hasFreshAge && likes !== null && likes > 0) {
-    rankTier = 8;
-    candidateTier = 'cumulative_like_fallback';
-  } else if (hasRankingAge && hasHighSocialEngagement && !staleSignal) {
-    rankTier = 9;
-    candidateTier = 'social_engagement';
   } else if (hasRankingAge && views !== null && views >= MIN_TREND_FALLBACK_VIEWS &&
       trendScore >= MIN_TREND_FALLBACK_SCORE && !staleSignal) {
-    rankTier = 10;
+    rankTier = 7;
     candidateTier = 'trend_plus_popularity';
   } else if (isShortsDiscoveryLead && hasFreshAge && views !== null &&
       views >= MIN_POPULAR_SHORTS_WATCHLIST_VIEWS && !staleSignal) {
-    rankTier = 11;
+    rankTier = 8;
     candidateTier = 'popular_shorts_watchlist';
   }
 
-  const signalEligible = rankTier <= 11 || (!hasRankingAge && hasPositiveMeasuredVelocity);
+  const signalEligible = rankTier <= 8 || (!hasRankingAge && hasPositiveMeasuredVelocity);
   if (!signalEligible) return null;
 
   const rawRightsStatus = rightsState(item);
@@ -587,20 +624,26 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     views,
     plays,
     shares,
+    comments,
     likes,
     playsPerHour: playVelocity,
     viewsPerHour: viewVelocity,
     sharesPerHour: shareVelocity,
+    commentsPerHour: commentVelocity,
     likesPerHour: likeVelocity,
+    engagementPerHour: engagementVelocity || null,
+    socialEngagementCount,
     viewsPerHourProxy,
     socialEngagementRatePercent,
     playsAccelerationPerHour2: playAcceleration,
     viewsAccelerationPerHour2: viewAcceleration,
     sharesAccelerationPerHour2: shareAcceleration,
+    commentsAccelerationPerHour2: commentAcceleration,
     likesAccelerationPerHour2: likeAcceleration,
     playAccelerationKind,
     viewAccelerationKind,
     shareAccelerationKind,
+    commentAccelerationKind,
     likeAccelerationKind,
     momentumMetric,
     momentumAccelerationPerHour2,
@@ -608,6 +651,7 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
     playMetricKind: effectivePlayVelocityKind || null,
     viewMetricKind: effectiveViewVelocityKind || null,
     shareMetricKind: effectiveShareVelocityKind || null,
+    commentMetricKind: effectiveCommentVelocityKind || null,
     likeMetricKind: effectiveLikeVelocityKind || null,
     trendScore,
     staleSignal,
@@ -631,17 +675,20 @@ function normalizeCandidate(item, fallbackPlatform, snapshotAt, nowMs) {
 
 function candidateSort(a, b) {
   if (a.rankTier !== b.rankTier) return a.rankTier - b.rankTier;
-  const cumulativeMetricByTier = { 5: 'plays', 6: 'views', 7: 'shares', 8: 'likes' };
-  const cumulativeMetric = cumulativeMetricByTier[a.rankTier];
-  if (cumulativeMetric) {
-    const countA = a[cumulativeMetric] ?? -1;
-    const countB = b[cumulativeMetric] ?? -1;
+  if (a.rankTier === 4) {
+    const countA = a.socialEngagementCount ?? 0;
+    const countB = b.socialEngagementCount ?? 0;
+    if (countA !== countB) return countB - countA;
+  } else if (a.rankTier === 5 || a.rankTier === 6) {
+    const key = a.rankTier === 5 ? 'plays' : 'views';
+    const countA = a[key] ?? -1;
+    const countB = b[key] ?? -1;
     if (countA !== countB) return countB - countA;
     const ageA = a.contentAgeHoursAtObservation ?? Number.POSITIVE_INFINITY;
     const ageB = b.contentAgeHoursAtObservation ?? Number.POSITIVE_INFINITY;
     if (ageA !== ageB) return ageA - ageB;
   } else {
-    for (const key of ['playsPerHour', 'viewsPerHour', 'sharesPerHour', 'likesPerHour']) {
+    for (const key of ['playsPerHour', 'viewsPerHour', 'engagementPerHour']) {
       const rateA = a[key] ?? -1, rateB = b[key] ?? -1;
       if (rateA !== rateB) return rateB - rateA;
     }
@@ -664,11 +711,17 @@ function mergeCandidateRecords(prior, candidate) {
     views: Math.max(prior.views || 0, candidate.views || 0) || null,
     plays: Math.max(prior.plays || 0, candidate.plays || 0) || null,
     shares: Math.max(prior.shares || 0, candidate.shares || 0) || null,
+    comments: Math.max(prior.comments || 0, candidate.comments || 0) || null,
     likes: Math.max(prior.likes || 0, candidate.likes || 0) || null,
     playsPerHour: Math.max(prior.playsPerHour || 0, candidate.playsPerHour || 0) || null,
     viewsPerHour: Math.max(prior.viewsPerHour || 0, candidate.viewsPerHour || 0) || null,
     sharesPerHour: Math.max(prior.sharesPerHour || 0, candidate.sharesPerHour || 0) || null,
+    commentsPerHour: Math.max(prior.commentsPerHour || 0, candidate.commentsPerHour || 0) || null,
     likesPerHour: Math.max(prior.likesPerHour || 0, candidate.likesPerHour || 0) || null,
+    engagementPerHour: Math.max(prior.engagementPerHour || 0, candidate.engagementPerHour || 0) || null,
+    socialEngagementCount: Math.max(prior.shares || 0, candidate.shares || 0) +
+      Math.max(prior.comments || 0, candidate.comments || 0) +
+      Math.max(prior.likes || 0, candidate.likes || 0),
     socialEngagementRatePercent: Math.max(
       prior.socialEngagementRatePercent || 0, candidate.socialEngagementRatePercent || 0
     ) || null,
@@ -783,7 +836,7 @@ function buildCandidateReserve({
       byTitle.set(titleKey, mergeCandidateRecords(prior, candidate));
     }
   }
-  const candidates = [...byTitle.values()].sort(candidateSort).slice(0, Math.max(1, Math.min(500, Number(maxCandidates) || MAX_RESERVE_CANDIDATES)));
+  const candidates = [...byTitle.values()].sort(candidateSort).slice(0, Math.max(1, Math.min(MAX_RESERVE_CANDIDATES, Number(maxCandidates) || MAX_RESERVE_CANDIDATES)));
   const byPlatform = {};
   const byTier = {};
   let rightsPending = 0;
