@@ -19,6 +19,10 @@ const normalized = normalizeVideo({
 assert.equal(normalized.videoCode, 'abc123');
 assert.equal(normalized.visitCount, 100);
 assert.equal(normalizeVideo({ title: 'missing code' }), null);
+assert.equal(isPublishedStatus({ statusId: 2, statusTitle: 'منتشر شده' }), true);
+assert.equal(isPublishedStatus({ statusId: 2, statusTitle: 'در انتظار بررسی' }), false);
+assert.equal(isPublishedStatus({ statusId: 1 }), true);
+assert.equal(isPublishedStatus({ statusId: 2 }), false);
 
 const previousAt = '2026-12-13T12:00:00.000Z';
 const currentAt = '2026-12-14T12:00:00.000Z';
