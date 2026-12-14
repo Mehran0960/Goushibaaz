@@ -33,8 +33,12 @@ function selectNextPost(posts, channelState) {
 }
 
 function buildMessage(post) {
-  return post.title + '\n\nتماشای ویدئو در فیلو: ' + post.url +
-    '\nویدئوهای بیشتر: https://ifilo.net/funtime24';
+  return [
+    post.title,
+    '',
+    'تماشای ویدئو در فیلو: ' + post.url,
+    'برای دیدن ویدئوهای تازه، کانال گوشی‌باز را در فیلو دنبال کنید: https://ifilo.net/funtime24'
+  ].join('\n');
 }
 
 function buildStepSummary(results, eligibleCount, generatedAt = new Date().toISOString()) {
@@ -55,7 +59,7 @@ function buildStepSummary(results, eligibleCount, generatedAt = new Date().toISO
         : status;
     lines.push("- **" + String(result.platform || "channel") + ":** " + detail);
   }
-  return lines.join("\\n") + "\\n";
+  return lines.join("\n") + "\n";
 }
 
 function appendStepSummary(file, results, eligibleCount, generatedAt) {
