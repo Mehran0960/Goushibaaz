@@ -9,7 +9,10 @@ from datetime import datetime, timezone
 
 
 PLATFORM_SHORTFORM = {"instagram", "tiktok", "youtube", "aparat", "snapchat", "likee", "kwai", "bilibili"}
-PLATFORMS = PLATFORM_SHORTFORM | {"telegram", "x", "facebook", "reddit", "vimeo", "dailymotion", "twitch", "rumble"}
+PLATFORMS = PLATFORM_SHORTFORM | {
+    "telegram", "x", "facebook", "reddit", "vimeo", "dailymotion", "twitch", "rumble",
+    "rutube", "vk", "threads",
+}
 
 LANES = {
     "comedy": re.compile(r"خنده|خنده.?دار|طنز|سوتی|بامزه|قهقهه|شوخی|fail|funny|comedy|prank", re.I),
