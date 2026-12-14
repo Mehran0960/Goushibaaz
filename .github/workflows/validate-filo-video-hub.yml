@@ -1,6 +1,14 @@
 name: Validate Filo video hub
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "cloudflare/goushibaaz-video-hub/**"
+      - "scripts/build_filo_hub_catalog.cjs"
+      - "scripts/test_filo_hub_catalog.cjs"
+      - "scripts/test_filo_video_hub_worker.mjs"
+      - ".github/workflows/validate-filo-video-hub.yml"
   pull_request:
     paths:
       - "cloudflare/goushibaaz-video-hub/**"
