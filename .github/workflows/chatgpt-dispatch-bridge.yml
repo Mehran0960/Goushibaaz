@@ -18,7 +18,8 @@ jobs:
         github.event.issue.title == 'chatgpt-dispatch:filo-card-vault-preflight' ||
         github.event.issue.title == 'chatgpt-dispatch:filo-card-apply-follow' ||
         github.event.issue.title == 'chatgpt-dispatch:filo-card-apply-video' ||
-        github.event.issue.title == 'chatgpt-dispatch:filo-card-apply-auto'
+        github.event.issue.title == 'chatgpt-dispatch:filo-card-apply-auto' ||
+        github.event.issue.title == 'chatgpt-dispatch:filo-account-metrics-sync'
       )
     runs-on: ubuntu-latest
     timeout-minutes: 3
@@ -34,6 +35,10 @@ jobs:
           set -euo pipefail
 
           case "$ISSUE_TITLE:$ISSUE_BODY" in
+            "chatgpt-dispatch:filo-account-metrics-sync:filo-account-metrics-sync")
+              WORKFLOW="filo-account-metrics-sync.yml"
+              MESSAGE="Accepted and dispatched a read-only Filo account analytics sync. Raw metrics are encrypted in Cloudflare D1; only aggregate topic scores are persisted. No videos or settings are changed."
+              ;;
             "chatgpt-dispatch:filo-card-ui-probe:filo-card-ui-probe")
               WORKFLOW="filo-card-ui-probe.yml"
               MESSAGE="Accepted and dispatched the read-only Filo card UI probe. No video or card is modified."
