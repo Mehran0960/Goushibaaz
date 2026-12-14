@@ -527,7 +527,12 @@
       "chatId": "c0EHrgB0fb431bf54ac2552d95d29b86",
       "uploadedAt": "2026-12-12T01:34:47.198Z",
       "messageId": "2002526594080781160",
-      "publishedAt": "2026-12-12T01:34:48.329Z"
+      "publishedAt": "2026-12-12T01:34:48.329Z",
+      "deleteAttempts": 1,
+      "lastDeleteAttemptAt": "2026-12-14T06:53:11.586Z",
+      "retentionStatus": "deleted",
+      "deletedAt": "2026-12-14T06:53:11.586Z",
+      "retentionFailure": null
     }
   ],
   "lastOutcome": {
@@ -538,7 +543,7 @@
     "sha256": "9b03e7707d25148362387dcdc8485211711458505e2164c702ae4599ae188d5c"
   },
   "lastRetentionRun": {
-    "checkedAt": "2026-12-11T03:59:43.341Z",
+    "checkedAt": "2026-12-14T06:53:11.586Z",
     "deleted": 1,
     "outsideApiWindow": 0,
     "failed": 0
