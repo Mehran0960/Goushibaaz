@@ -3054,7 +3054,7 @@ const diversityRank = rankCandidatesByMomentum(
   diversityItems, diversityState, diversityNow, {}, diversityRates
 );
 assert.equal(diversityRank[0].item.video_code, 'SportsFresh1',
-  'when measured growth is within 20%, a fresh topic should outrank a category that dominated the last eight submissions');
+  'when measured growth is within 35%, a fresh topic should outrank a category that dominated the last eight submissions');
 assert.equal(diversityRank.find(entry => entry.item.video_code === 'MusicRepeat01').recentCategoryPenalty, 5);
 const strongGrowthStillWins = rankCandidatesByMomentum(
   diversityItems,
