@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - "scripts/filo_native_republish.cjs"
+      - "scripts/filo_card_auto_apply.cjs"
+      - "scripts/test_filo_card_auto_apply.cjs"
       - "scripts/original_puzzle_queue.cjs"
       - "scripts/test_original_puzzle_queue.cjs"
       - "scripts/original_puzzle_video.cjs"
@@ -83,6 +85,8 @@ jobs:
       - name: Check syntax and run regression tests
         run: |
           node --check scripts/filo_native_republish.cjs
+          node --check scripts/filo_card_auto_apply.cjs
+          node scripts/test_filo_card_auto_apply.cjs
           node --check scripts/original_puzzle_queue.cjs
           node scripts/test_original_puzzle_queue.cjs
           node scripts/test_filo_native_republish.cjs
@@ -106,6 +110,7 @@ jobs:
     if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' }}
     permissions:
       contents: write
+      actions: write
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -291,12 +296,38 @@ jobs:
         run: bash scripts/persist_state_file.sh state/filo-external-ingest-schedule.json "Record Filo external ingestion scan cadence [skip ci]"
 
       - name: Persist licensed external publication ledger
+        id: persist_external_ledger
         if: always() && steps.external_due.outputs.due == 'true'
         run: bash scripts/persist_state_file.sh state/filo-published.json "Record Filo licensed external publication state [skip ci]"
 
       - name: Persist idempotency ledger after a submission
+        id: persist_native_ledger
         if: always() && steps.cadence.outputs.due == 'true'
         run: bash scripts/persist_state_file.sh state/filo-native-republished.json "Record Filo native republish state [skip ci]"
+      - name: Dispatch non-blocking Filo post-publication card automation
+        if: always() && ((steps.cadence.outputs.due == 'true' && steps.persist_native_ledger.outcome == 'success') || (steps.external_due.outputs.due == 'true' && steps.persist_external_ledger.outcome == 'success'))
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if node scripts/filo_card_auto_apply.cjs --check-due; then
+            http_code="$(curl --silent --show-error --output /tmp/filo-card-dispatch.json --write-out '%{http_code}' \
+              --request POST \
+              --header "Authorization: Bearer $GH_TOKEN" \
+              --header "Accept: application/vnd.github+json" \
+              --header "X-GitHub-Api-Version: 2022-11-28" \
+              "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/workflows/filo-card-transaction.yml/dispatches" \
+              --data '{"ref":"main","inputs":{"mode":"auto_apply"}}')"
+            if [[ "$http_code" == "204" ]]; then
+              echo "FILO_POST_PUBLICATION_CARD_WORKFLOW_DISPATCHED"
+            else
+              echo "FILO_POST_PUBLICATION_CARD_DISPATCH_WARNING http=$http_code"
+              cat /tmp/filo-card-dispatch.json
+            fi
+          else
+            echo "FILO_POST_PUBLICATION_CARD_AUTOMATION_NO_DUE_TARGET"
+          fi
+
       - name: Save execution report
         if: always() && steps.cadence.outputs.due == 'true'
         uses: actions/upload-artifact@v4
