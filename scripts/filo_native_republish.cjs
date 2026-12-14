@@ -4629,6 +4629,19 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
   };
 
   if (publishPayload.newVideoCode) {
+    // Audience flags are part of the publish contract, but Filo can expose
+    // newly submitted videos with stale edit-form values until its metadata settles.
+    // Repair and verify them immediately after API acceptance; never wait for
+    // public visibility/moderation to trigger this correction.
+    result.publicationFlagsRepair = await verifyAndRepairPublishedVideoFlags(
+      page,
+      publishPayload.newVideoCode,
+      repostMetadata.title
+    ).catch(error => ({
+      verified: false,
+      error: String(error && error.message || error).slice(0, 300)
+    }));
+
     const publicUrl = await verifyPublicVideo(
       page,
       publishPayload.newVideoCode,
@@ -4637,14 +4650,6 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     if (publicUrl) {
       result.status = 'public_verified';
       result.publicUrl = publicUrl;
-      result.publicationFlagsRepair = await verifyAndRepairPublishedVideoFlags(
-        page,
-        publishPayload.newVideoCode,
-        repostMetadata.title
-      ).catch(error => ({
-        verified: false,
-        error: String(error && error.message || error).slice(0, 300)
-      }));
     }
   }
 
@@ -5980,5 +5985,6 @@ module.exports = {
   topicDuplicateMatch,
   candidateDuplicateMatch,
   isCandidateLevelFiloRejection,
-  buildFiloRejectionAuditRecord
+  buildFiloRejectionAuditRecord,
+  verifyAndRepairPublishedVideoFlags
 };
