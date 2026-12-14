@@ -22,6 +22,7 @@ assert.equal(normalized.visitCount, 100);
 assert.equal(normalizeVideo({ title: 'missing code' }), null);
 assert.equal(isPublishedStatus({ statusId: 2, statusTitle: 'منتشر شده' }), true);
 assert.equal(isPublishedStatus({ statusId: 2, statusTitle: 'در انتظار بررسی' }), false);
+assert.equal(isPublishedStatus({ statusId: 2, statusTitle: 'تأیید نشده' }), false);
 assert.equal(isPublishedStatus({ statusId: 1 }), true);
 assert.equal(isPublishedStatus({ statusId: 2 }), false);
 
