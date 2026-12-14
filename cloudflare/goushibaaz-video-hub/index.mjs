@@ -194,6 +194,7 @@ function renderCategory(catalog, group, canonical, googleSiteVerification) {
     description: "فهرست ویدئوهای " + group.label + " در کانال گوشی‌باز؛ پخش از پلیر رسمی فیلو.",
     canonical,
     googleSiteVerification,
+    robots: group.videos.length >= 2 ? "index,follow" : "noindex,follow",
     body
   });
 }
