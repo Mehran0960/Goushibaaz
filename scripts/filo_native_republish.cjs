@@ -4392,10 +4392,12 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     const readParam = (...aliases) => getPublishBodyParam(params, ...aliases);
     // A native repost is never self-produced; audience labels are explicitly set for this general-content pipeline.
     // detailGate() rejects sources already marked as age-restricted or made exclusively for children.
-    setPublishBodyParam(parsedBody, 'isMadeByMe', 'false');
-    setPublishBodyParam(parsedBody, 'hasComment', 'true');
-    setPublishBodyParam(parsedBody, 'madeForKids', 'false');
-    setPublishBodyParam(parsedBody, 'over18', 'false');
+    const preSubmitFlagWrites = {
+      isMadeByMe: setPublishBodyParam(parsedBody, 'isMadeByMe', 'false'),
+      hasComment: setPublishBodyParam(parsedBody, 'hasComment', 'true'),
+      madeForKids: setPublishBodyParam(parsedBody, 'madeForKids', 'false'),
+      over18: setPublishBodyParam(parsedBody, 'over18', 'false')
+    };
     parsedBody.keys = [...params.keys()];
     const postedFrame = readParam('selectedFrame', 'selected_frame') || '';
     const preferredSourceFrame = thumbnailSelection.coverFrameDataUrl || postedFrame;
@@ -4454,6 +4456,9 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     const guardFailures = buildNativePublishGuardFailures({
       sourceCode:code,republishFrom,videoCode,isMadeByMe,canRepublish,hasComment,over18,madeForKids,canMakeMoney,dontPublish,metadataOk
     });
+    for (const [field, applied] of Object.entries(preSubmitFlagWrites)) {
+      if (applied !== true) guardFailures.push('pre_submit_flag_not_applied:' + field);
+    }
     const requestOk = guardFailures.length === 0;
 
     publishPayload = {
@@ -4471,6 +4476,7 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
       coverAspectRatio: coverAspectRatio || null,
       coverAspectOk,
       publicationCheckboxes,
+      preSubmitFlagWrites,
       requestBodyFormat: parsedBody.format,
       requestContentType: parsedBody.contentType || null,
       requestBodyKeys: parsedBody.keys.slice(0, 40),
@@ -4629,19 +4635,8 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
   };
 
   if (publishPayload.newVideoCode) {
-    // Audience flags are part of the publish contract, but Filo can expose
-    // newly submitted videos with stale edit-form values until its metadata settles.
-    // Repair and verify them immediately after API acceptance; never wait for
-    // public visibility/moderation to trigger this correction.
-    result.publicationFlagsRepair = await verifyAndRepairPublishedVideoFlags(
-      page,
-      publishPayload.newVideoCode,
-      repostMetadata.title
-    ).catch(error => ({
-      verified: false,
-      error: String(error && error.message || error).slice(0, 300)
-    }));
-
+    // Audience settings are enforced before the publish request reaches Filo.
+    // This later check is only for public visibility; it never edits audience flags.
     const publicUrl = await verifyPublicVideo(
       page,
       publishPayload.newVideoCode,
@@ -4654,89 +4649,6 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
   }
 
   return result;
-}
-
-async function verifyAndRepairPublishedVideoFlags(page, code, expectedTitle) {
-  if (!code || !expectedTitle) throw new Error('published_video_identity_missing');
-  const editUrl = BASE + '/video/edit?c=' + encodeURIComponent(code);
-  const waitForEditForm = async () => {
-    await page.waitForFunction(() => {
-      const title = document.querySelector('input[name="title"]');
-      return Boolean(
-        title &&
-        title.value.trim().length > 0 &&
-        document.querySelector('#hasComment') &&
-        document.querySelector('#madeForKids') &&
-        document.querySelector('#over18')
-      );
-    }, null, { timeout: 30000 });
-  };
-  const readFlags = () => page.evaluate(() => ({
-    videoCode: new URL(location.href).searchParams.get('c') || '',
-    title: document.querySelector('input[name="title"]')?.value || '',
-    hasComment: Boolean(document.querySelector('#hasComment')?.checked),
-    madeForKids: Boolean(document.querySelector('#madeForKids')?.checked),
-    over18: Boolean(document.querySelector('#over18')?.checked)
-  }));
-
-  await page.goto(editUrl, { waitUntil: 'domcontentloaded', timeout: 20000 });
-  await waitForEditForm();
-  const before = await readFlags();
-  if (before.videoCode !== code) throw new Error('published_video_edit_code_mismatch');
-  const normalizedExpectedTitle = normalizeComparable(expectedTitle);
-  if (!normalizeComparable(before.title).includes(normalizedExpectedTitle)) {
-    throw new Error('published_video_edit_title_mismatch');
-  }
-
-  const changed = before.hasComment !== true ||
-    before.madeForKids !== false ||
-    before.over18 !== false;
-  let saveHttpStatus = null;
-  if (changed) {
-    await setAndVerifyFiloCheckbox(page, '#hasComment', true);
-    await setAndVerifyFiloCheckbox(page, '#madeForKids', false);
-    await setAndVerifyFiloCheckbox(page, '#over18', false);
-
-    const responsePromise = page.waitForResponse(response => {
-      try {
-        const url = new URL(response.url());
-        return url.hostname === 'ifilo.net' &&
-          url.pathname === '/api/v1/video/edit' &&
-          response.request().method() === 'PUT';
-      } catch { return false; }
-    }, { timeout: 15000 }).catch(() => null);
-
-    const saveButton = page.locator('button.saveEditVideo:visible').first();
-    if (!(await saveButton.isVisible().catch(() => false)) ||
-        !(await saveButton.isEnabled().catch(() => false))) {
-      throw new Error('published_video_edit_save_not_ready');
-    }
-    await saveButton.click();
-    const saveResponse = await responsePromise;
-    saveHttpStatus = saveResponse ? saveResponse.status() : null;
-    if (!saveResponse || saveHttpStatus < 200 || saveHttpStatus >= 400) {
-      throw new Error('published_video_edit_save_unconfirmed');
-    }
-
-    await page.goto(editUrl, { waitUntil: 'domcontentloaded', timeout: 20000 });
-    await waitForEditForm();
-  }
-
-  const after = await readFlags();
-  const verified = after.videoCode === code &&
-    normalizeComparable(after.title).includes(normalizedExpectedTitle) &&
-    after.hasComment === true &&
-    after.madeForKids === false &&
-    after.over18 === false;
-
-  return {
-    videoCode: code,
-    before,
-    after,
-    changed,
-    saveHttpStatus,
-    verified
-  };
 }
 
 async function verifyPublicVideo(page, code, expectedTitle) {
@@ -4761,41 +4673,23 @@ async function verifyPublicVideo(page, code, expectedTitle) {
 async function reconcilePreviouslySubmitted(page, state) {
   const candidates = (state.posts || []).filter(post =>
     post &&
+    ['submitted_pending_approval', 'submitted_unconfirmed'].includes(post.status) &&
     post.newVideoCode &&
-    post.repostTitle &&
-    (
-      post.publicationFlagsRepair?.verified !== true ||
-      ['submitted_pending_approval', 'submitted_unconfirmed'].includes(post.status)
-    )
+    post.repostTitle
   ).sort((a,b)=>Date.parse(b.submittedAt||'')-Date.parse(a.submittedAt||'')).slice(0,1);
   let verified = 0;
-  let repaired = 0;
-  let changed = false;
   for (const post of candidates) {
-    // Retry an unconfirmed flag correction on the next scheduled cycle even
-    // while Filo moderation keeps the video non-public.
-    if (post.publicationFlagsRepair?.verified !== true) {
-      post.publicationFlagsRepair = await verifyAndRepairPublishedVideoFlags(
-        page, post.newVideoCode, post.repostTitle
-      ).catch(error => ({
-        verified: false,
-        error: String(error && error.message || error).slice(0, 300)
-      }));
-      post.publicationFlagsRepairAttemptedAt = new Date().toISOString();
-      if (post.publicationFlagsRepair.verified === true) repaired += 1;
-      changed = true;
-    }
-
+    // Reconciliation checks publication visibility only. Audience flags are
+    // already a hard pre-submit requirement and are never repaired afterwards.
     const publicUrl = await verifyPublicVideo(page, post.newVideoCode, post.repostTitle).catch(() => null);
     if (!publicUrl) continue;
     post.status = 'public_verified';
     post.publicUrl = publicUrl;
     post.verifiedAt = new Date().toISOString();
     verified += 1;
-    changed = true;
   }
-  if (changed) state.updatedAt = new Date().toISOString();
-  return { checked: candidates.length, newlyPublic: verified, audienceFlagsRepaired: repaired, changed };
+  if (verified) state.updatedAt = new Date().toISOString();
+  return { checked: candidates.length, newlyPublic: verified, changed: verified > 0 };
 }
 
 
@@ -5841,7 +5735,6 @@ async function main() {
         externalTopicTrendScore: selected.externalTopicTrendScore,
         newVideoCode: result.newVideoCode || null,
         publicUrl: result.publicUrl || null,
-        publicationFlagsRepair: result.publicationFlagsRepair || null,
         status: result.status,
         score: selected.editorialScore,
         submittedAt: new Date().toISOString()
@@ -6006,6 +5899,5 @@ module.exports = {
   topicDuplicateMatch,
   candidateDuplicateMatch,
   isCandidateLevelFiloRejection,
-  buildFiloRejectionAuditRecord,
-  verifyAndRepairPublishedVideoFlags
+  buildFiloRejectionAuditRecord
 };
