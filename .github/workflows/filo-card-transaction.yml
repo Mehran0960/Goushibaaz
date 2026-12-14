@@ -240,7 +240,7 @@ jobs:
 
 
   auto-apply:
-    if: \${{ inputs.mode == 'auto_apply' }}
+    if: ${{ inputs.mode == 'auto_apply' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     concurrency:
@@ -272,10 +272,10 @@ jobs:
 
       - name: Apply one safe post-publication card transaction
         env:
-          FILO_USER: \${{ secrets.FILO_USER }}
-          FILO_PASS: \${{ secrets.FILO_PASS }}
-          GITHUB_REPOSITORY: \${{ github.repository }}
-          GITHUB_REF: \${{ github.ref }}
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REF: ${{ github.ref }}
         run: |
           test -n "$FILO_USER" && test -n "$FILO_PASS"
           test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
