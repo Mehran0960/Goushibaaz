@@ -27,7 +27,6 @@ const previousVideos = [
   { videoCode: 'm2', title: 'آهنگ دوم', statusId: 1, visitCount: 200, playCount: 150, favoriteCount: 8 },
   { videoCode: 'm3', title: 'آهنگ سوم', statusId: 1, visitCount: 300, playCount: 220, favoriteCount: 12 },
   { videoCode: 'bad1', title: 'آهنگ کاهشی', statusId: 1, visitCount: 200, playCount: 100, favoriteCount: 10 },
-  { videoCode: 'stale1', title: 'آهنگ قدیمی', statusId: 1, visitCount: 10, playCount: 5, favoriteCount: 1 },
 ];
 const currentVideos = [
   { videoCode: 'm1', title: 'آهنگ اول', statusId: 1, visitCount: 220, playCount: 160, favoriteCount: 11 },
