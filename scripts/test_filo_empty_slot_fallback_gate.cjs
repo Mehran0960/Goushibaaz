@@ -7,7 +7,7 @@ const nativeAt = Date.parse('2026-12-14T10:00:00.000Z');
 const now = nativeAt + 5 * 60 * 1000;
 const nativeReport = {
   createdAt: new Date(nativeAt).toISOString(),
-  status: 'no_candidate_published_this_cycle'
+  status: 'no_candidate_passed_measured_velocity_gate'
 };
 const externalState = {
   lastOutcome: {
@@ -22,6 +22,12 @@ const eligible = evaluateEmptySlotFallback({
 });
 assert.equal(eligible.eligible, true);
 assert.equal(eligible.reason, 'native_and_licensed_external_candidate_sources_confirmed_empty');
+
+assert.equal(evaluateEmptySlotFallback({
+  nativeReport: { ...nativeReport, status: 'no_candidate_published_this_cycle' },
+  externalState, externalStepOutcome: 'failure', externalDue: true, now
+}).eligible, false,
+  'a Filo-rejected or otherwise attempted native candidate is not an empty source slot');
 
 assert.equal(evaluateEmptySlotFallback({
   nativeReport, externalState, externalStepOutcome: 'skipped',
@@ -62,10 +68,28 @@ const readOnlyDiscovery = evaluateEmptySlotFallback({
   externalDiscoveryDue: true,
   externalDiscoveryStepOutcome: 'success',
   externalDiscoveryEligibleCandidateCount: '0',
+  externalDueReason: 'external_scan_interval_not_elapsed',
   now
 });
 assert.equal(readOnlyDiscovery.eligible, true,
   'a fresh read-only licensed-source discovery with zero eligible candidates can confirm an empty slot');
+
+assert.equal(evaluateEmptySlotFallback({
+  nativeReport,
+  externalState: {
+    externalDiscovery: {
+      checkedAt: new Date(nativeAt + 2 * 60 * 1000).toISOString(),
+      publicationAttempted: false
+    }
+  },
+  externalDue: false,
+  externalDiscoveryDue: true,
+  externalDiscoveryStepOutcome: 'success',
+  externalDiscoveryEligibleCandidateCount: '0',
+  externalDueReason: 'daily_limit_reached',
+  now
+}).eligible, false,
+  'read-only discovery must not trigger the exception while daily cap or cadence is blocked');
 
 assert.equal(evaluateEmptySlotFallback({
   nativeReport,
