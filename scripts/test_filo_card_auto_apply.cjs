@@ -21,7 +21,6 @@ assert.equal(card.type,'v');
 assert.deepEqual(card.startTime,[0,0,20]);
 assert.equal(hasFollowCard([{type:'f'}]),true);
 assert.equal(hasVideoCard([card]),true);
-console.log('FILO_CARD_AUTO_APPLY_TESTS_PASSED');
 
 
 const records = Array.from({length: 250}, (_, index) => ({ code: String(index), at: 250 - index }));
@@ -35,3 +34,5 @@ const olderSeen = new Set([...windowA.slice(24), ...windowB.slice(24)].map(x => 
 assert.ok(olderSeen.has("24"));
 assert.ok(olderSeen.has("119"));
 assert.ok(olderSeen.has("120") || olderSeen.has("121"));
+
+console.log('FILO_CARD_AUTO_APPLY_TESTS_PASSED');
