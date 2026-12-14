@@ -4,12 +4,14 @@ import worker, { sanitizeCatalog, safeThumbnailUrl } from "../cloudflare/goushib
 const validThumbnail = "https://star.ifilo.net/filo/video/a/b/thumb.webp";
 const verificationToken = "gsc-test-token-1234567890";
 const sanitized = sanitizeCatalog({
-  schemaVersion: 2,
+  schemaVersion: 3,
   videos: [
     {
       videoCode: "Vid_123",
       title: "عنوان معتبر",
       description: "توضیح واقعی ویدئو",
+      categorySlug: "music",
+      categoryLabel: "موسیقی",
       thumbnailUrl: validThumbnail,
       submittedAt: "2026-12-05T12:00:00Z",
       videoUrl: "https://evil.example",
@@ -25,6 +27,8 @@ assert.equal(sanitized.videos[0].videoUrl, "https://ifilo.net/v/Vid_123");
 assert.equal(sanitized.videos[0].embedUrl, "https://ifilo.net/embed/Vid_123");
 assert.equal(sanitized.videos[0].thumbnailUrl, validThumbnail);
 assert.equal(sanitized.videos[0].description, "توضیح واقعی ویدئو");
+assert.equal(sanitized.videos[0].categorySlug, "music");
+assert.equal(sanitized.videos[0].categoryLabel, "موسیقی");
 assert.equal(safeThumbnailUrl("https://evil.example/filo/video/thumb.webp"), null);
 assert.equal(safeThumbnailUrl("http://star.ifilo.net/filo/video/thumb.webp"), null);
 
@@ -35,13 +39,35 @@ globalThis.fetch = async (input, init) => {
   if (fetchCalls.length <= 2) return new Response("GitHub source temporarily unavailable", { status: 503 });
   return new Response(JSON.stringify({
     schemaVersion: 2,
-    videos: [{
-      videoCode: "Abc_123",
-      title: "عنوان تستی",
-      description: "شرح تستی و اختصاصی",
-      thumbnailUrl: validThumbnail,
-      submittedAt: "2026-12-05T12:00:00Z"
-    }]
+    videos: [
+      {
+        videoCode: "Abc_123",
+        title: "عنوان تستی",
+        description: "شرح تستی و اختصاصی",
+        categorySlug: "music",
+        categoryLabel: "موسیقی",
+        thumbnailUrl: validThumbnail,
+        submittedAt: "2026-12-05T12:00:00Z"
+      },
+      {
+        videoCode: "Def_456",
+        title: "آهنگ دوم",
+        description: "توضیح دوم",
+        categorySlug: "music",
+        categoryLabel: "موسیقی",
+        thumbnailUrl: null,
+        submittedAt: "2026-12-04T12:00:00Z"
+      },
+      {
+        videoCode: "Ghi_789",
+        title: "ویدئوی طنز",
+        description: "توضیح طنز",
+        categorySlug: "comedy",
+        categoryLabel: "طنز و سرگرمی",
+        thumbnailUrl: null,
+        submittedAt: "2026-12-03T12:00:00Z"
+      }
+    ]
   }), { status: 200, headers: { "content-type": "application/json" } });
 };
 
@@ -66,6 +92,9 @@ try {
   assert.match(html, /data-play="Abc_123"/);
   assert.match(html, /https:\/\/ifilo\.net\/v\/Abc_123/);
   assert.match(html, /card-thumb/);
+  assert.match(html, /category\/music/);
+  assert.match(html, /موسیقی \(2\)/);
+  assert.match(html, /شرح تستی و اختصاصی/);
   assert.match(html, /https:\/\/star\.ifilo\.net\/filo\/video\/a\/b\/thumb\.webp/);
   assert.doesNotMatch(html, /<iframe[^>]+src=/i);
   assert.match(html, /robots" content="index,follow"/);
@@ -75,6 +104,9 @@ try {
   assert.equal(detail.status, 200);
   const detailHtml = await detail.text();
   assert.match(detailHtml, /<h1>عنوان تستی<\/h1>/);
+  assert.match(detailHtml, /ویدئوهای مرتبط در موسیقی/);
+  assert.match(detailHtml, /آهنگ دوم/);
+  assert.match(detailHtml, /category\/music/);
   assert.match(detailHtml, /<iframe src="https:\/\/ifilo\.net\/embed\/Abc_123"/);
   assert.match(detailHtml, /property="og:image"/);
   assert.match(detailHtml, /twitter:card" content="summary_large_image"/);
@@ -101,8 +133,24 @@ try {
 
   const catalogResponse = await worker.fetch(new Request("https://hub.example/api/catalog"));
   const catalogJson = await catalogResponse.json();
-  assert.equal(catalogJson.videos.length, 1);
+  assert.equal(catalogJson.videos.length, 3);
   assert.equal(catalogJson.videos[0].thumbnailUrl, validThumbnail);
+  assert.equal(catalogJson.videos[0].categorySlug, "music");
+
+  const categoryPage = await worker.fetch(new Request("https://hub.example/category/music"));
+  assert.equal(categoryPage.status, 200);
+  const categoryHtml = await categoryPage.text();
+  assert.match(categoryHtml, /موسیقی/);
+  assert.match(categoryHtml, /عنوان تستی/);
+  assert.match(categoryHtml, /آهنگ دوم/);
+  assert.match(categoryHtml, /robots" content="index,follow"/);
+
+  const singleItemCategory = await worker.fetch(new Request("https://hub.example/category/comedy"));
+  assert.equal(singleItemCategory.status, 200);
+  assert.match(await singleItemCategory.text(), /robots" content="noindex,follow"/);
+
+  const missingCategory = await worker.fetch(new Request("https://hub.example/category/not-a-category"));
+  assert.equal(missingCategory.status, 404);
 
   const robots = await worker.fetch(new Request("https://hub.example/robots.txt"));
   assert.match(await robots.text(), /Sitemap:/);
@@ -111,6 +159,8 @@ try {
   const sitemapXml = await sitemap.text();
   assert.match(sitemapXml, /xmlns:video="http:\/\/www\.google\.com\/schemas\/sitemap-video\/1\.1"/);
   assert.match(sitemapXml, /\/video\/Abc_123/);
+  assert.match(sitemapXml, /\/category\/music/);
+  assert.doesNotMatch(sitemapXml, /\/category\/comedy/);
   assert.match(sitemapXml, /<video:thumbnail_loc>https:\/\/star\.ifilo\.net\/filo\/video\/a\/b\/thumb\.webp<\/video:thumbnail_loc>/);
   assert.match(sitemapXml, /<video:player_loc>https:\/\/ifilo\.net\/embed\/Abc_123<\/video:player_loc>/);
   assert.match(sitemapXml, /<video:publication_date>2026-12-05T12:00:00\.000Z<\/video:publication_date>/);
