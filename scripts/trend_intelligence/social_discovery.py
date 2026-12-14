@@ -109,6 +109,11 @@ QUERIES = [
     'site:vkvideo.ru/video- (shorts OR клип OR видео) (funny OR skill OR animals OR sports)',
     'site:threads.com/@*/post/ (video OR clip OR reel) (funny OR animals OR unexpected OR skill)',
     'site:threads.net/@*/post/ (video OR clip OR reel) (funny OR animals OR unexpected OR skill)',
+    'site:sharechat.com/video/ (funny OR animals OR skill OR cooking OR satisfying OR viral)',
+    'site:mojapp.in/ (funny OR animals OR sports OR food OR satisfying OR viral) video',
+    'site:pexels.com/video/ (animal OR food OR nature OR funny OR satisfying OR vertical)',
+    'site:pixabay.com/videos/ (animal OR food OR nature OR funny OR satisfying OR vertical)',
+    'site:commons.wikimedia.org/wiki/File: (webm OR ogv OR mp4) (nature OR animal OR science OR sports)',
     'viral short videos trending in the last 24 hours funny unexpected animal skill science satisfying',
     'ویدئوهای وایرال و پربازدید ۲۴ ساعت اخیر طنز حیوانات مهارت اتفاق غیرمنتظره علم ترفند',
 ]
@@ -120,6 +125,7 @@ DISCOVERABLE_PLATFORMS = {
     "instagram", "tiktok", "youtube", "x", "aparat", "telegram",
     "facebook", "reddit", "vimeo", "dailymotion", "twitch", "rumble",
     "snapchat", "likee", "kwai", "bilibili", "rutube", "vk", "threads",
+    "sharechat", "moj", "pexels", "pixabay", "wikimedia_commons",
 }
 
 
@@ -317,6 +323,11 @@ def platform(url):
     if "rutube.ru" in h: return "rutube"
     if h in {"vk.com", "vk.ru", "vkvideo.ru"}: return "vk"
     if "threads.com" in h or "threads.net" in h: return "threads"
+    if "sharechat.com" in h: return "sharechat"
+    if "mojapp.in" in h: return "moj"
+    if "pexels.com" in h: return "pexels"
+    if "pixabay.com" in h: return "pixabay"
+    if h == "commons.wikimedia.org": return "wikimedia_commons"
     return "web"
 
 
@@ -373,6 +384,16 @@ def is_video_post(url):
         return bool(re.match(r"^/(?:video|clip)-?-?\d+_\d+/?$", path, re.I))
     if p == "threads":
         return bool(re.match(r"^/(?:@[^/]+/post/[A-Za-z0-9_-]+|t/[A-Za-z0-9_-]+)/?$", path, re.I))
+    if p == "sharechat":
+        return bool(re.match(r"^/video/[A-Za-z0-9._-]{4,}/?$", path, re.I))
+    if p == "moj":
+        return bool(re.search(r"/(?:video|@[^/]+/video)/[A-Za-z0-9_-]{4,}/?$", path, re.I))
+    if p == "pexels":
+        return bool(re.match(r"^/video/[^/]+/?$", path, re.I))
+    if p == "pixabay":
+        return bool(re.match(r"^/videos/[^/]+-\d+/?$", path, re.I))
+    if p == "wikimedia_commons":
+        return bool(re.match(r"^/wiki/File:[^/]+\.(?:webm|ogv|mp4|mov|avi)/?$", path, re.I))
     return False
 
 
