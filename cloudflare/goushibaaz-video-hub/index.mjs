@@ -166,7 +166,7 @@ function videoCard(video) {
     '<a href="' + path + '">صفحهٔ این ویدئو</a></div></article>';
 }
 
-function categoryGroups(catalog) {
+function categoryGroups(catalog, minimumCount = 2) {
   const groups = new Map();
   for (const video of Array.isArray(catalog && catalog.videos) ? catalog.videos : []) {
     const slug = /^[a-z0-9-]{2,30}$/.test(String(video.categorySlug || "")) ? video.categorySlug : "other";
@@ -176,7 +176,7 @@ function categoryGroups(catalog) {
     groups.set(slug, group);
   }
   return Array.from(groups.values())
-    .filter(group => group.videos.length >= 2)
+    .filter(group => group.videos.length >= Math.max(1, Number(minimumCount) || 2))
     .sort((a, b) => b.videos.length - a.videos.length || a.label.localeCompare(b.label, "fa"));
 }
 
@@ -307,6 +307,7 @@ function renderHome(catalog, canonical, catalogError, googleSiteVerification) {
     description: "فهرست موضوعی و پخش انتخابی ویدئوهای عمومی گوشی‌باز؛ با پلیر رسمی فیلو.",
     canonical,
     googleSiteVerification,
+    robots: group.videos.length >= 2 ? "index,follow" : "noindex,follow",
     body
   });
 }
@@ -444,7 +445,7 @@ export default {
     }
     const categoryMatch = url.pathname.match(/^\/category\/([a-z0-9-]{2,30})\/?$/);
     if (categoryMatch) {
-      const group = categoryGroups(catalog).find(item => item.slug === categoryMatch[1]);
+      const group = categoryGroups(catalog, 1).find(item => item.slug === categoryMatch[1]);
       if (!group) {
         return response("Not Found", 404, "text/plain; charset=utf-8", request.method === "HEAD");
       }
