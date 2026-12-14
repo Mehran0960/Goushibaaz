@@ -1,6 +1,8 @@
 name: Filo Card Transaction with Encrypted Rollback
 
 on:
+  schedule:
+    - cron: "7,37 * * * *"
   pull_request:
     paths:
       - "scripts/filo_card_auto_apply.cjs"
@@ -284,7 +286,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    if: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'apply_auto' }}
+    if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'apply_auto') }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
