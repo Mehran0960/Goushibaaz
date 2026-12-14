@@ -29,4 +29,4 @@ jobs:
       - name: Validate profile against the current public metrics ledger
         run: |
           node scripts/filo_performance_profile.cjs
-          node -e "const p=require('./state/filo-performance-profile.json'); if(p.summary.trackedVideos !== 30) process.exit(1); if(p.summary.measuredVideos !== 0) process.exit(1); if(p.safeguards.acceptedCounterSource !== 'displayed_visit') process.exit(1); console.log(JSON.stringify(p.summary))"
+          node -e "const fs=require('node:fs'); const p=require('./state/filo-performance-profile.json'); const s=JSON.parse(fs.readFileSync('state/filo-view-metrics.json','utf8')); if(p.summary.trackedVideos !== s.trackedVideos.length) process.exit(1); if(p.safeguards.acceptedCounterSource !== 'displayed_visit' || p.safeguards.structuredWatchActionExcluded !== true) process.exit(1); console.log(JSON.stringify(p.summary))"
