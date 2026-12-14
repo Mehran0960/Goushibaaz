@@ -112,9 +112,12 @@ function toStartTime(seconds) {
 
 function chooseCardTimes(duration) {
   const d = Math.floor(Number(duration) || 0);
-  if (d < 10) return null;
-  const follow = Math.max(5, Math.min(30, Math.floor(d * 0.25)));
-  const video = Math.min(90, d - 3, Math.max(follow + 2, Math.floor(d * 0.75)));
+  // Filo rejects suggested cards placed too close to the end of short videos.
+  // Keep a conservative 10-second tail; skip videos too short for that margin.
+  if (d < 15) return null;
+  const latest = d - 10;
+  const follow = Math.max(5, Math.min(30, Math.floor(d * 0.25), latest));
+  const video = Math.min(90, latest, Math.max(follow + 2, Math.floor(d * 0.65)));
   return { follow, video: video > follow ? video : null };
 }
 
