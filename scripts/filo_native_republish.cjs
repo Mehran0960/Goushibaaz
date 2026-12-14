@@ -23,6 +23,8 @@ const PLATFORM_TRENDS_PATH = path.join('state', 'platform-trends.json');
 const PLATFORM_TRENDS_MAX_AGE_MS = 48 * 60 * 60 * 1000;
 const GLOBAL_SEARCH_STATE_PATH = path.join('state', 'filo-global-search-candidates.json');
 const GLOBAL_SEARCH_CANDIDATE_MAX_AGE_MS = 25 * 60 * 1000;
+// Feed tags seen on recent Filo music publications; keep artist-only titles in the music lane.
+const MUSIC_FEED_TAG_IDS = new Set(['6', '44', '46', '52', '909']);
 const FALLBACK_CATEGORY_IDS = [6, 11, 13, 29, 2, 22, 17, 25, 15, 3];
 const FALLBACK_VIDEO_TAG_FEEDS = [
   { key: 'all', label: 'همه' },
@@ -1604,7 +1606,7 @@ function buildLastResortNativeFallbackQueue(
       // Emergency mode relaxes measured momentum only, not the seven-day window.
       return isWithinFiloLookback(item, nowMs, CATEGORY_LOOKBACK_HOURS);
     })
-    // Keep the existing native ranking order: measured momentum first, then
+    // Keep the shared diversity-first ranking order, then measured momentum,
     // relevance, feed hints and freshness. No random or arbitrary content fill.
     .slice(0, maxItems)
     .map(entry => ({
@@ -2018,13 +2020,17 @@ function buildFreshPlatformTrendWeights(snapshot, now = Date.now()) {
 }
 
 function candidateExternalTopicKey(item) {
+  const feedTag = String(item && (item.feed_tag ?? item.feedTag) || '').trim();
+  if (MUSIC_FEED_TAG_IDS.has(feedTag)) return 'music_audio';
+
   const sourceText = [
     item && item.title,
     item && item.description,
     item && item.category_name,
     item && item.category_title,
     item && item.feed_tag_label,
-    item && item.feed_tag
+    item && item.feed_tag,
+    item && item.feedTag
   ].filter(Boolean).join(' ');
   const detectedTopic = categoryFor(sourceText);
   if (detectedTopic !== 'general_entertainment') return detectedTopic;
@@ -2064,8 +2070,8 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
   const trendWeights = platformTopicWeights && typeof platformTopicWeights === 'object'
     ? platformTopicWeights : {};
   // Keep the last twelve successful submissions in a rolling 24-hour window.
-  // Group by semantic topic (not raw Filo tag IDs), so music tags 6/46 and
-  // category IDs still count as the same lane when their titles/labels say music.
+  // Count by semantic topic and original feedTag ID so artist-only music titles
+  // still count as music even when their text omits آهنگ/موزیک/موسیقی.
   const recentTopicCounts = new Map();
   const recentPosts = (state && Array.isArray(state.posts) ? state.posts : [])
     .filter(post => post && ['public_verified', 'submitted_pending_approval', 'submitted_unconfirmed'].includes(post.status))
@@ -2080,7 +2086,8 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       title: post.repostTitle || post.sourceTitle || '',
       description: post.repostDescription || '',
       feed_tag_label: post.feedTagLabel || '',
-      category_name: post.feedTagLabel || ''
+      category_name: post.feedTagLabel || '',
+      feed_tag: post.feedTag || post.feed_tag || ''
     });
     recentTopicCounts.set(key, (recentTopicCounts.get(key) || 0) + 1);
   }
@@ -2229,6 +2236,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
           : age <= 24 ? 75
             : age <= 48 ? 50
               : age <= 72 ? 25 : 0,
+      recentTopicCount: recentTopicCounts.get(candidateExternalTopicKey(item)) || 0,
       recentCategoryPenalty: Math.min(6, recentTopicCounts.get(candidateExternalTopicKey(item)) || 0)
     };
     entry.accelerationEvidence = candidateAccelerationEvidence(entry);
@@ -2299,9 +2307,14 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       rankingScore: Math.round(rankingScore * 100) / 100
     };
   }).sort((a, b) => {
-    // Measured play velocity is the first ranking key; view velocity is
-    // the fallback tier when play velocity is unavailable/stalled. Within a tier,
-    // the faster counter wins before editorial/topic scores; acceleration breaks ties.
+    // Try the least-repeated topics from the latest twelve successful submissions first.
+    // This is a soft order, not a music blacklist: remaining eligible music can still publish.
+    const recentCountA = Number(a.recentTopicCount) || 0;
+    const recentCountB = Number(b.recentTopicCount) || 0;
+    if (recentCountA !== recentCountB) return recentCountA - recentCountB;
+
+    // Among equally repeated topics, verified play velocity leads, then view fallback;
+    // measured acceleration and editorial evidence break ties.
     if (a.rankingTier !== b.rankingTier) return b.rankingTier - a.rankingTier;
     if (a.rankingTier > 0) {
       const velocityA = num(a.accelerationEvidence && a.accelerationEvidence.velocityPerMinute, -1);
