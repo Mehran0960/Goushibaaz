@@ -44,6 +44,7 @@ function normalizeVideo(video) {
     videoCode: code,
     title: String(video.title || '').slice(0, 180),
     statusId: Number(video.status_id ?? video.statusId ?? 0),
+    statusTitle: String(video.status_title || video.statusTitle || ''),
     visitCount: safeNumber(video.visit_count),
     playCount: safeNumber(video.play_count),
     favoriteCount: safeNumber(video.favorite_count),
@@ -51,6 +52,13 @@ function normalizeVideo(video) {
     durationSeconds: safeNumber(video.duration),
     republishCount: safeNumber(video.republish_count),
   };
+}
+
+function isPublishedStatus(video, statusMap = {}) {
+  const label = String(video && (video.statusTitle || statusMap[video.statusId]) || '').normalize('NFKC').toLocaleLowerCase('fa-IR');
+  if (/(منتشر\s*نشده|در\s*انتظار|در\s*حال\s*بررسی|رد\s*شده|حذف\s*شده|مسدود|pending|review|rejected|deleted|blocked)/i.test(label)) return false;
+  if (/(منتشر|تایید|تأیید|approved|published|public)/i.test(label)) return true;
+  return Number(video && video.statusId) === 1;
 }
 
 function selectComparableSnapshot(video, snapshots, capturedAt) {
@@ -223,7 +231,19 @@ async function fetchCreatorAnalytics(page) {
   return reports;
 }
 
-async function fetchAllPublishedVideos(page) {
+async function fetchStatusMap(page) {
+  const response = await page.request.post(BASE + '/api/v1/videos/video-status-list', {
+    data: {},
+    headers: { Accept: 'application/json' },
+    timeout: 20000,
+  });
+  if (!response.ok()) throw new Error('filo_video_status_list_http_' + response.status());
+  const payload = await response.json();
+  const rows = payload && Array.isArray(payload.data) ? payload.data : [];
+  return Object.fromEntries(rows.map(row => [Number(row.i), String(row.t || '')]));
+}
+
+async function fetchAllPublishedVideos(page, statusMap = {}) {
   const videos = [];
   let pageNumber = 1;
   let hasMore = true;
@@ -241,7 +261,7 @@ async function fetchAllPublishedVideos(page) {
     if (!response.ok()) throw new Error('filo_my_videos_http_' + response.status());
     const payload = await response.json();
     const rows = extractVideoItems(payload);
-    videos.push(...rows.map(normalizeVideo).filter(Boolean).filter(item => item.statusId === 1));
+    videos.push(...rows.map(normalizeVideo).filter(Boolean).filter(item => isPublishedStatus(item, statusMap)));
     hasMore = Number(payload && payload.has_more_load || 0) === 1 && rows.length > 0;
     pageNumber += 1;
   }
@@ -282,9 +302,10 @@ async function main() {
     const loginResult = await login(page);
     if (!loginResult || loginResult.authenticated !== true) throw new Error('filo_login_not_verified');
 
+    const statusMap = await fetchStatusMap(page);
     const [reports, videos] = await Promise.all([
       fetchCreatorAnalytics(page),
-      fetchAllPublishedVideos(page),
+      fetchAllPublishedVideos(page, statusMap),
     ]);
     if (!videos.length) throw new Error('filo_public_video_metrics_empty');
 
@@ -384,4 +405,5 @@ module.exports = {
   selectComparableSnapshot,
   buildAccountPerformanceProfile,
   extractVideoItems,
+  isPublishedStatus,
 };
