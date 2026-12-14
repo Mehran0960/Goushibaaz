@@ -60,6 +60,20 @@ assert.equal(evaluateEmptySlotFallback({
   externalDue: true,
   now
 }).eligible, false,
+  'an active Filo account repost quota cooldown must block the exceptional rescan');
+
+assert.equal(evaluateEmptySlotFallback({
+  nativeReport,
+  nativeState: {
+    accountRepublishQuotaCooldown: {
+      retryAfterAt: new Date(now + 60 * 60 * 1000).toISOString()
+    }
+  },
+  externalState,
+  externalStepOutcome: 'failure',
+  externalDue: true,
+  now
+}).eligible, false,
   'an active Filo account republish quota cooldown must block the exceptional rescan');
 
 assert.equal(evaluateEmptySlotFallback({
