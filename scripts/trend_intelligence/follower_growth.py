@@ -270,6 +270,16 @@ def expected_platform_for_query(query):
         return "vk"
     if "threads.com" in q or "threads.net" in q:
         return "threads"
+    if "sharechat.com" in q:
+        return "sharechat"
+    if "mojapp.in" in q:
+        return "moj"
+    if "pexels.com" in q:
+        return "pexels"
+    if "pixabay.com" in q:
+        return "pixabay"
+    if "commons.wikimedia.org" in q:
+        return "wikimedia_commons"
     return ""
 
 
