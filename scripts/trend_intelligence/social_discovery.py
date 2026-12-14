@@ -150,6 +150,10 @@ def rotating_query_index(now, query_count, step=BING_FALLBACK_SEARCHES_PER_RUN,
     """Advance through the entire query pool without repeatedly favoring one subset."""
     count = max(1, int(query_count))
     stride = max(1, int(step))
+    # A stride sharing a factor with the pool size silently skips queries
+    # (e.g. step=3 with 27 queries visits only 9 start positions).
+    while count > 1 and math.gcd(stride, count) != 1:
+        stride += 1
     slot = int(now.timestamp() // max(1, int(window_seconds)))
     return (slot * stride) % count
 
