@@ -583,7 +583,7 @@ assert.equal(persistedReserveCandidates[1].item.can_republish, false,
   'persisted reserve metadata is not treated as authorization');
 assert.deepEqual(persistedReserveCandidates[1].absoluteEngagement, { metric: 'views', value: 1800 });
 assert.deepEqual(persistedReserveCandidates[2].absoluteEngagement, { metric: 'views', value: 1800 });
-assert.deepEqual(persistedReserveCandidates[3].absoluteEngagement, { metric: 'views', value: 1800 },
+assert.deepEqual(persistedReserveCandidates[3].absoluteEngagement, { metric: 'views', value: 1600 },
   'a reserve candidate observed seven hours ago remains inside the new 24-hour retention window');
 assert.equal(persistedReserveCandidates.some(entry => entry.item.video_code === 'ReserveExpired01'), false,
   'a candidate whose last observation is older than 24 hours is expired from the reserve');
