@@ -57,13 +57,16 @@ function validateFiloPublishFlags(payload, options = {}) {
     if (!String(options.sourceCode).trim() || republishFrom !== String(options.sourceCode)) {
       failures.push('source_code_mismatch');
     }
-    if (isRepost !== null && isRepost !== true) failures.push('native_repost_marker_missing');
+    if (isRepostRaw !== undefined && isRepost !== true) failures.push('native_repost_marker_missing');
   } else {
-    // A new upload from an external source is not a native Filo repost.
-    // Do not enable the "can be republished" checkbox and never attach a Filo source ID.
-    if (canRepublish !== false) failures.push('external_republish_toggle_not_disabled');
+    // External media is submitted through the normal upload path, not Filo's
+    // native-repost path. Keep permission for other users to republish this video
+    // enabled; the separate native-repost marker must remain absent/false.
+    if (canRepublish !== true) failures.push('external_republish_permission_not_enabled');
     if (republishFrom) failures.push('unexpected_republish_source');
-    if (isRepost === true) failures.push('unexpected_native_repost_marker');
+    if (isRepostRaw !== undefined && isRepost !== false) {
+      failures.push('unexpected_native_repost_marker');
+    }
   }
 
   return {
