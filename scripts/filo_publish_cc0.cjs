@@ -17,7 +17,6 @@ const {
 } = require('./filo_publication_cadence.cjs');
 const { inspectFiloUrlImportCandidate, isVerticalMediaForUrlImport } = require('./filo_url_import.cjs');
 const { validateFiloPublishFlags, readNestedPublishField, readPublishFlag } = require('./filo_publish_flags.cjs');
-const { verifyAndRepairPublishedVideoFlags } = require('./filo_native_republish.cjs');
 const { DEFAULT_LOOKBACK_HOURS, isPublishedWithinLookback, parsePublicationTimestamp } = require('./recent_publication.cjs');
 const {
   selectNextOriginalPuzzleCandidate,
@@ -1931,6 +1930,12 @@ async function main() {
       over18: await setAndVerifyFiloCheckbox(page, '#over18', false),
       canRepublish: await setAndVerifyFiloCheckbox(page, '#canRepublish', true)
     };
+    // These are mandatory pre-submit states, not settings to repair after upload.
+    if (publicationCheckboxes.hasComment !== true ||
+        publicationCheckboxes.madeForKids !== false ||
+        publicationCheckboxes.over18 !== false) {
+      throw new Error('filo_audience_flags_not_verified_before_publish');
+    }
 
     const preSubmitEntry = {
       sourcePage: COMMONS_PAGE,
@@ -2081,17 +2086,6 @@ async function main() {
       bodyText = (await page.locator('body').innerText().catch(() => '')).slice(0, 6000);
     }
 
-    let publicationFlagsRepair = null;
-    let publishedVideoCode = '';
-    if (publishApiAccepted && postUrl) {
-      const match = postUrl.match(/\/(?:v|video)\/([A-Za-z0-9_-]+)(?:$|[/?#])/i);
-      publishedVideoCode = match ? match[1] : '';
-      publicationFlagsRepair = publishedVideoCode
-        ? await verifyAndRepairPublishedVideoFlags(page, publishedVideoCode, PERSIAN_TITLE)
-            .catch(error => ({ verified: false, error: String(error && error.message || error).slice(0, 300) }))
-        : { verified: false, error: 'published_video_code_not_extracted' };
-    }
-
     if (postUrl) {
       const pendingStatusText = /در صف انتشار|در حال پردازش|در انتظار تایید|در انتظار تأیید|ارسال شده برای اصلاح|ارسال شده برای سانسور/i.test(targetCardText);
       const activeStatusText = /(?:^|\s)فعال(?:\s|$)/.test(targetCardText) && !pendingStatusText;
@@ -2110,8 +2104,6 @@ async function main() {
         licenseUrl: rights.licenseUrl,
         title: PERSIAN_TITLE,
         postUrl,
-        newVideoCode: publishedVideoCode || undefined,
-        publicationFlagsRepair: publicationFlagsRepair || undefined,
         uploadMethod,
         status: finalStatus,
         publishHttpStatus,
@@ -2133,8 +2125,6 @@ async function main() {
         finalVideoBytes: uploadMethod === 'direct_file' ? endCard.outputBytes : rights.sourceBytes,
         coverBytes: cover.coverBytes, endCardSeconds: endCard.endCardSeconds, durationSeconds: sourceDurationSeconds,
         coverUpload, publishHttpStatus, publishApiAccepted,
-        newVideoCode: publishedVideoCode || undefined,
-        publicationFlagsRepair: publicationFlagsRepair || undefined,
         note: confirmedPublic ? 'Filo showed the new video as active.'
           : 'Filo accepted the submission, but its public/active status was not confirmed; review may still be pending.',
         requests: observedRequests.slice(-20), responses: observedResponses.slice(-20)
