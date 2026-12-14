@@ -25,7 +25,7 @@
 - Never edit a pending, unconfirmed, locked, or ambiguously identified video.
 - Preserve title, description, category, playlist, visibility/status, comments, audience flags, download/republication settings, thumbnail, and all unrelated metadata exactly.
 - Never submit a guessed or partial edit payload. The current edit API uses a full video model; read the complete model first and compare before/after.
-- Broad writes remain disabled. Any write must be a narrowly allowlisted pilot with a verified encrypted backup, one explicit card change, reload verification, and rollback on verification failure.
+- Unbounded writes remain disabled. The bounded scheduled rollout may modify at most one eligible target video per transaction run, and may add only missing cards within the five-card maximum. Every write requires a verified encrypted backup, exact target identity, reload verification, and rollback on verification failure.
 - If the video-card selector cannot be opened or a relevant same-account video cannot be verified, omit the video card; do not choose randomly.
 
 ## Acceptance criteria
