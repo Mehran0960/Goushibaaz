@@ -181,10 +181,10 @@ class RotatingDiscoveryBatchTests(unittest.TestCase):
     def test_full_web_query_pool_rotates_without_skipping_entries(self):
         now = datetime(2026, 10, 30, 12, 0, tzinfo=timezone.utc)
         indexes = {
-            rotating_query_index(now + timedelta(hours=slot), query_count=22)
-            for slot in range(22)
+            rotating_query_index(now + timedelta(hours=slot), query_count=len(QUERIES))
+            for slot in range(len(QUERIES))
         }
-        self.assertEqual(indexes, set(range(22)))
+        self.assertEqual(indexes, set(range(len(QUERIES))))
 
     def test_hourly_free_scan_rotates_through_full_multi_platform_pool(self):
         now = datetime(2026, 10, 30, 12, 0, tzinfo=timezone.utc)
@@ -208,6 +208,9 @@ class AdditionalPlatformDiscoveryTests(unittest.TestCase):
             ("https://likee.video/@creator/video/98765", "likee"),
             ("https://www.kwai.com/short-video/xyz_987", "kwai"),
             ("https://www.bilibili.com/video/BV1xx411c7mD", "bilibili"),
+            ("https://rutube.ru/video/a930fc3d073038eaf4fdc962e0e6b5cb/", "rutube"),
+            ("https://vk.com/video-123_456", "vk"),
+            ("https://www.threads.com/@creator/post/Abc_123", "threads"),
         ]
         for url, expected in cases:
             with self.subTest(url=url):
@@ -215,13 +218,25 @@ class AdditionalPlatformDiscoveryTests(unittest.TestCase):
                 self.assertTrue(is_video_post(url))
 
     def test_profile_pages_are_not_video_candidates(self):
-        urls = ["https://www.snapchat.com/creator", "https://likee.video/@creator", "https://www.kwai.com/@creator", "https://www.bilibili.com/"]
+        urls = [
+            "https://www.snapchat.com/creator", "https://likee.video/@creator",
+            "https://www.kwai.com/@creator", "https://www.bilibili.com/",
+            "https://rutube.ru/", "https://vk.com/video", "https://www.threads.com/@creator"
+        ]
         for url in urls:
             with self.subTest(url=url):
                 self.assertFalse(is_video_post(url))
 
     def test_search_domains_are_matched_to_expected_platform(self):
-        checks = [("site:snapchat.com/spotlight funny", "snapchat"), ("site:likee.video funny", "likee"), ("site:kwai.com/short-video sports", "kwai"), ("site:bilibili.com/video 搞笑", "bilibili")]
+        checks = [
+            ("site:snapchat.com/spotlight funny", "snapchat"),
+            ("site:likee.video funny", "likee"),
+            ("site:kwai.com/short-video sports", "kwai"),
+            ("site:bilibili.com/video 搞笑", "bilibili"),
+            ("site:rutube.ru/video/ смешное", "rutube"),
+            ("site:vk.com/video- клип", "vk"),
+            ("site:threads.com/@*/post/ video", "threads")
+        ]
         for query, expected in checks:
             with self.subTest(query=query):
                 self.assertEqual(expected_platform_for_query(query), expected)
