@@ -3,6 +3,8 @@ name: ChatGPT Workflow Dispatch Bridge
 on:
   issues:
     types: [opened]
+  schedule:
+    - cron: "7,37 * * * *"
 
 permissions:
   actions: write
@@ -11,6 +13,7 @@ permissions:
 jobs:
   dispatch:
     if: >-
+      github.event_name == 'issues' &&
       github.event.issue.user.login == 'Mehran0960' &&
       (
         github.event.issue.title == 'chatgpt-dispatch:filo-card-ui-probe' ||
@@ -65,3 +68,18 @@ jobs:
           gh workflow run "$WORKFLOW" --repo "$GH_REPO" --ref main
           gh issue comment "$ISSUE_NUMBER" --repo "$GH_REPO" --body "$MESSAGE"
           gh issue close "$ISSUE_NUMBER" --repo "$GH_REPO"
+
+
+  scheduled-card-automation:
+    if: ${{ github.event_name == 'schedule' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Dispatch the isolated card transaction workflow
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          gh workflow run filo-card-transaction.yml --repo "$GH_REPO" --ref main -f mode=apply_auto
+          echo "FILO_CARD_AUTO_WORKFLOW_DISPATCHED repository=$GH_REPO"

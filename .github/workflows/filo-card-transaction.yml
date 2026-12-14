@@ -1,13 +1,20 @@
 name: Filo Card Transaction with Encrypted Rollback
 
 on:
+  pull_request:
+    paths:
+      - "scripts/filo_card_auto_apply.cjs"
+      - "scripts/test_filo_card_auto_apply.cjs"
+      - "scripts/filo_card_apply_pilot.cjs"
+      - "scripts/filo_card_video_pilot.cjs"
+      - ".github/workflows/filo-card-transaction.yml"
   workflow_dispatch:
     inputs:
       mode:
         description: Transaction mode
         required: true
         type: choice
-        options: [preflight, apply_follow, apply_video]
+        options: [preflight, apply_follow, apply_video, apply_auto]
         default: preflight
       video_code:
         description: Allowlisted pilot video code
@@ -30,12 +37,18 @@ on:
         type: number
         default: 0
 
+concurrency:
+  group: filo-card-${{ github.repository }}
+  cancel-in-progress: false
+
 permissions:
   contents: read
-  id-token: write
 
 jobs:
   vault-preflight:
+    permissions:
+      contents: read
+      id-token: write
     if: ${{ inputs.mode == 'preflight' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -139,6 +152,9 @@ jobs:
           NODE
 
   apply-follow-pilot:
+    permissions:
+      contents: read
+      id-token: write
     if: ${{ inputs.mode == 'apply_follow' }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
@@ -186,6 +202,9 @@ jobs:
           node scripts/filo_card_apply_pilot.cjs
 
   apply-video-pilot:
+    permissions:
+      contents: read
+      id-token: write
     if: ${{ inputs.mode == 'apply_video' }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
@@ -237,3 +256,60 @@ jobs:
           test -n "$FILO_USER" && test -n "$FILO_PASS"
           test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
           node scripts/filo_card_video_pilot.cjs
+
+
+  validate-card-auto-apply:
+    if: ${{ github.event_name == 'pull_request' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Install Playwright and Chromium
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Validate isolated card automation
+        run: |
+          node --check scripts/filo_card_auto_apply.cjs
+          node scripts/test_filo_card_auto_apply.cjs
+          node --check scripts/filo_card_apply_pilot.cjs
+          node --check scripts/filo_card_video_pilot.cjs
+
+  apply-auto:
+    permissions:
+      contents: read
+      id-token: write
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'apply_auto' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the allowlisted transaction code
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Validate automation before contacting Filo
+        run: |
+          node --check scripts/filo_card_auto_apply.cjs
+          node scripts/test_filo_card_auto_apply.cjs
+      - name: Apply at most one safe card transaction
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REF: ${{ github.ref }}
+        run: node scripts/filo_card_auto_apply.cjs
