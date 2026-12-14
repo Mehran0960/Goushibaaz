@@ -84,8 +84,8 @@ const priorCatalog = {
 let fetched = 0;
 const enriched = await enrichCatalog(catalog, priorCatalog, async url => {
   fetched += 1;
-  if (url === 'https://ifilo.net/v/Old_123') {
-    return new Response('temporarily unavailable', { status: 403 });
+  if (url === 'https://ifilo.net/v/Food_123') {
+    return new Response('thumbnail temporarily unavailable', { status: 503 });
   }
   assert.equal(url, 'https://ifilo.net/v/New_123');
   return new Response(
