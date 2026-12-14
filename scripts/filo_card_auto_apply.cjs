@@ -362,16 +362,27 @@ async function runAutoApply() {
           assertPersistedAutoCards(verified.model.cards, additions);
           const { normalizeMetadata } = require('./filo_card_apply_pilot.cjs');
           assert.deepStrictEqual(normalizeMetadata(verified.model), normalizeMetadata(snapshot), 'metadata_changed');
-          cardState.processed[target.videoCode] = {
-            status: 'saved_and_verified',
-            processedAt: new Date().toISOString(),
-            source: target.source,
-            addedTypes: additions.map(card => card.type),
-            relatedVideoCode: (additions.find(card => card.type === 'v') || {}).data
-              ? additions.find(card => card.type === 'v').data.video_code : null,
-            transactionId
-          };
-          delete cardState.deferred[target.videoCode];
+          const completeCards = verified.model.cards;
+          const awaitingRelated = Number(video.duration || 0) >= 24 &&
+            !completeCards.some(card => card && card.type === 'v') && completeCards.length < 5;
+          if (awaitingRelated) {
+            delete cardState.processed[target.videoCode];
+            cardState.deferred[target.videoCode] = {
+              checkedAt: new Date().toISOString(),
+              reason: 'follow_saved_waiting_for_relevant_related_video'
+            };
+          } else {
+            cardState.processed[target.videoCode] = {
+              status: 'saved_and_verified',
+              processedAt: new Date().toISOString(),
+              source: target.source,
+              addedTypes: additions.map(card => card.type),
+              relatedVideoCode: (additions.find(card => card.type === 'v') || {}).data
+                ? additions.find(card => card.type === 'v').data.video_code : null,
+              transactionId
+            };
+            delete cardState.deferred[target.videoCode];
+          }
           writeCardState(cardState);
           console.log(JSON.stringify({
             result: 'saved_and_verified',
@@ -380,6 +391,7 @@ async function runAutoApply() {
             addedTypes: additions.map(card => card.type),
             relatedVideoCode: (additions.find(card => card.type === 'v') || {}).data
               ? additions.find(card => card.type === 'v').data.video_code : null,
+            awaitingRelatedVideo: awaitingRelated,
             cardCount: verified.model.cards.length,
             backupRetained: true,
             metadataPreserved: true
