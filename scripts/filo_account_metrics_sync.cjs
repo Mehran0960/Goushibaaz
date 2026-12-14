@@ -1,0 +1,387 @@
+'use strict';
+
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+const { chromium } = require('playwright');
+const { login, candidateExternalTopicKey } = require('./filo_native_republish.cjs');
+
+const BASE = 'https://ifilo.net';
+const VAULT_BASE = 'https://filo-card-rollback-vault.m-hoseyni-6966.workers.dev';
+const REPOSITORY = 'Mehran0960/Goushibaaz';
+const METRICS_VIDEO_CODE = 'metrics';
+const INDEX_PATH = path.join(__dirname, '..', 'state', 'filo-account-metrics-index.json');
+const PROFILE_PATH = path.join(__dirname, '..', 'state', 'filo-account-performance-profile.json');
+const VIDEO_PAGE_SIZE = 24;
+const MAX_VIDEO_PAGES = 100;
+const MAX_HISTORY_SNAPSHOTS = 12;
+const MIN_SAMPLE_HOURS = 6;
+const MAX_SAMPLE_HOURS = 72;
+
+function safeNumber(value) {
+  const number = Number(value);
+  return Number.isFinite(number) && number >= 0 ? number : null;
+}
+
+function median(values) {
+  const sorted = values.filter(Number.isFinite).sort((a, b) => a - b);
+  if (!sorted.length) return null;
+  const middle = Math.floor(sorted.length / 2);
+  return sorted.length % 2 ? sorted[middle] : (sorted[middle - 1] + sorted[middle]) / 2;
+}
+
+function extractVideoItems(payload) {
+  if (payload && Array.isArray(payload.items)) return payload.items;
+  if (payload && payload.data && Array.isArray(payload.data.items)) return payload.data.items;
+  return [];
+}
+
+function normalizeVideo(video) {
+  if (!video || typeof video !== 'object') return null;
+  const code = String(video.video_code || video.videoCode || '').trim();
+  if (!code) return null;
+  return {
+    videoCode: code,
+    title: String(video.title || '').slice(0, 180),
+    statusId: Number(video.status_id ?? video.statusId ?? 0),
+    visitCount: safeNumber(video.visit_count),
+    playCount: safeNumber(video.play_count),
+    favoriteCount: safeNumber(video.favorite_count),
+    createdAt: String(video.create_date || video.create_time || ''),
+    durationSeconds: safeNumber(video.duration),
+    republishCount: safeNumber(video.republish_count),
+  };
+}
+
+function selectComparableSnapshot(video, snapshots, capturedAt) {
+  const currentAt = Date.parse(capturedAt || '');
+  if (!Number.isFinite(currentAt)) return null;
+  let best = null;
+  let bestDistance = Number.POSITIVE_INFINITY;
+  for (const snapshot of snapshots) {
+    const previousAt = Date.parse(snapshot && snapshot.capturedAt || '');
+    const elapsedHours = (currentAt - previousAt) / 3600000;
+    if (!(elapsedHours >= MIN_SAMPLE_HOURS && elapsedHours <= MAX_SAMPLE_HOURS)) continue;
+    const previous = Array.isArray(snapshot.videos)
+      ? snapshot.videos.find(item => item && item.videoCode === video.videoCode)
+      : null;
+    if (!previous) continue;
+    const distance = Math.abs(elapsedHours - 24);
+    if (distance < bestDistance) {
+      bestDistance = distance;
+      best = { snapshot, previous, elapsedHours };
+    }
+  }
+  return best;
+}
+
+function buildAccountPerformanceProfile(snapshots, now = new Date()) {
+  const ordered = (Array.isArray(snapshots) ? snapshots : [])
+    .filter(snapshot => snapshot && Array.isArray(snapshot.videos) && Number.isFinite(Date.parse(snapshot.capturedAt || '')))
+    .sort((a, b) => Date.parse(b.capturedAt) - Date.parse(a.capturedAt));
+  const latest = ordered[0];
+  const groups = new Map();
+  let measuredVideos = 0;
+
+  if (latest) {
+    for (const video of latest.videos) {
+      if (!video || video.statusId !== 1) continue;
+      const match = selectComparableSnapshot(video, ordered.slice(1), latest.capturedAt);
+      if (!match) continue;
+
+      const deltaVisits = video.visitCount !== null && match.previous.visitCount !== null
+        ? video.visitCount - match.previous.visitCount : null;
+      const deltaPlays = video.playCount !== null && match.previous.playCount !== null
+        ? video.playCount - match.previous.playCount : null;
+      const deltaFavorites = video.favoriteCount !== null && match.previous.favoriteCount !== null
+        ? video.favoriteCount - match.previous.favoriteCount : null;
+
+      if ([deltaVisits, deltaPlays, deltaFavorites].some(value => value !== null && value < 0)) continue;
+      if (deltaVisits === null && deltaPlays === null) continue;
+
+      const topic = candidateExternalTopicKey({ title: video.title });
+      const sample = {
+        viewsPerHour: deltaVisits === null ? null : deltaVisits / match.elapsedHours,
+        playsPerHour: deltaPlays === null ? null : deltaPlays / match.elapsedHours,
+        favoritesPerThousandViews: deltaFavorites === null || !deltaVisits
+          ? null : deltaFavorites / Math.max(1, deltaVisits) * 1000,
+      };
+      (groups.get(topic) || groups.set(topic, []).get(topic)).push(sample);
+      measuredVideos += 1;
+    }
+  }
+
+  const topicMetrics = {};
+  const raw = {};
+  for (const [topic, samples] of groups.entries()) {
+    const views = samples.map(item => item.viewsPerHour).filter(Number.isFinite);
+    const plays = samples.map(item => item.playsPerHour).filter(Number.isFinite);
+    const favorites = samples.map(item => item.favoritesPerThousandViews).filter(Number.isFinite);
+    raw[topic] = {
+      sampleCount: samples.length,
+      medianViewsPerHour: median(views),
+      medianPlaysPerHour: median(plays),
+      medianFavoritesPerThousandViews: median(favorites),
+    };
+  }
+
+  const maxViews = Math.max(0, ...Object.values(raw).map(item => item.medianViewsPerHour || 0));
+  const maxPlays = Math.max(0, ...Object.values(raw).map(item => item.medianPlaysPerHour || 0));
+  const maxFavorites = Math.max(0, ...Object.values(raw).map(item => item.medianFavoritesPerThousandViews || 0));
+
+  for (const [topic, metrics] of Object.entries(raw)) {
+    const viewScore = maxViews > 0 ? (metrics.medianViewsPerHour || 0) / maxViews : 0;
+    const playScore = maxPlays > 0 ? (metrics.medianPlaysPerHour || 0) / maxPlays : 0;
+    const favoriteScore = maxFavorites > 0
+      ? (metrics.medianFavoritesPerThousandViews || 0) / maxFavorites : 0;
+    const score = Math.round(10 * (0.55 * viewScore + 0.30 * playScore + 0.15 * favoriteScore) * 100) / 100;
+    topicMetrics[topic] = {
+      sampleCount: metrics.sampleCount,
+      score,
+      confidence: metrics.sampleCount >= 8 ? 'high' : metrics.sampleCount >= 3 ? 'medium' : 'low',
+      eligibleForRanking: metrics.sampleCount >= 3,
+    };
+  }
+
+  const commentReportAvailable = ordered.some(snapshot =>
+    snapshot.reports && snapshot.reports.commentReport &&
+    Array.isArray(snapshot.reports.commentReport.l)
+  );
+
+  return {
+    schemaVersion: 1,
+    generatedAt: now.toISOString(),
+    source: 'authenticated Filo creator analytics; encrypted raw snapshots; aggregate topic scores only',
+    summary: {
+      snapshotsUsed: ordered.length,
+      measuredVideos,
+      topicCount: Object.keys(topicMetrics).length,
+      rankingEligibleTopics: Object.values(topicMetrics).filter(item => item.eligibleForRanking).length,
+      commentReportAvailable,
+    },
+    topics: topicMetrics,
+    safeguards: {
+      minimumVideosPerTopicForRanking: 3,
+      onlyPublishedVideos: true,
+      sameVideoCodeComparisonsOnly: true,
+      comparisonWindowHours: [MIN_SAMPLE_HOURS, MAX_SAMPLE_HOURS],
+      negativeCounterDeltasExcluded: true,
+      perVideoCommentCountsUnavailable: true,
+      noVideoTitlesOrIdsInProfile: true,
+      rawAccountMetricsEncryptedInCloudflareD1: true,
+    },
+  };
+}
+
+async function getOidcToken() {
+  const requestUrl = process.env.ACTIONS_ID_TOKEN_REQUEST_URL;
+  const requestToken = process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN;
+  if (!requestUrl || !requestToken) throw new Error('github_oidc_environment_missing');
+  const url = new URL(requestUrl);
+  url.searchParams.set('audience', 'filo-card-rollback-vault');
+  const response = await fetch(url, {
+    headers: { Authorization: 'bearer ' + requestToken },
+  });
+  if (!response.ok) throw new Error('github_oidc_token_request_' + response.status);
+  const data = await response.json();
+  if (!data.value) throw new Error('github_oidc_token_missing');
+  return data.value;
+}
+
+async function vaultRequest(method, url, token, body) {
+  const response = await fetch(url, {
+    method,
+    headers: {
+      Authorization: 'Bearer ' + token,
+      ...(body ? { 'Content-Type': 'application/json' } : {}),
+    },
+    ...(body ? { body: JSON.stringify(body) } : {}),
+  });
+  const payload = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error('metrics_vault_' + method.toLowerCase() + '_' + response.status + '_' + String(payload.error || 'failed'));
+  return payload;
+}
+
+async function fetchCreatorAnalytics(page) {
+  const endpoints = {
+    account: '/api/v1/user/analytics',
+    playReport: '/api/v1/user/analytics/play-report?d=7',
+    commentReport: '/api/v1/user/analytics/comment-report?d=7',
+    favoriteReport: '/api/v1/user/analytics/favorite-report?d=7',
+    uploadReport: '/api/v1/user/analytics/upload-report?d=7',
+  };
+  const reports = {};
+  for (const [key, endpoint] of Object.entries(endpoints)) {
+    const response = await page.request.post(BASE + endpoint, {
+      data: {},
+      headers: { Accept: 'application/json' },
+      timeout: 20000,
+    });
+    if (!response.ok()) throw new Error('filo_analytics_' + key + '_http_' + response.status());
+    reports[key] = await response.json();
+  }
+  return reports;
+}
+
+async function fetchAllPublishedVideos(page) {
+  const videos = [];
+  let pageNumber = 1;
+  let hasMore = true;
+  while (hasMore && pageNumber <= MAX_VIDEO_PAGES) {
+    const response = await page.request.post(BASE + '/api/v1/my/videos', {
+      data: {
+        page: pageNumber,
+        rowCount: VIDEO_PAGE_SIZE,
+        filter: '',
+        videoType: 'all',
+      },
+      headers: { Accept: 'application/json' },
+      timeout: 20000,
+    });
+    if (!response.ok()) throw new Error('filo_my_videos_http_' + response.status());
+    const payload = await response.json();
+    const rows = extractVideoItems(payload);
+    videos.push(...rows.map(normalizeVideo).filter(Boolean).filter(item => item.statusId === 1));
+    hasMore = Number(payload && payload.has_more_load || 0) === 1 && rows.length > 0;
+    pageNumber += 1;
+  }
+  if (pageNumber > MAX_VIDEO_PAGES && hasMore) throw new Error('filo_video_pagination_safety_limit');
+  return videos;
+}
+
+async function readPreviousSnapshots(index, token) {
+  const ids = Array.isArray(index && index.transactionIds) ? index.transactionIds.slice(0, MAX_HISTORY_SNAPSHOTS) : [];
+  const snapshots = [];
+  for (const transactionId of ids) {
+    const query = new URLSearchParams({ repository: REPOSITORY, videoCode: METRICS_VIDEO_CODE });
+    try {
+      const result = await vaultRequest('GET',
+        VAULT_BASE + '/v1/backups/' + encodeURIComponent(transactionId) + '?' + query,
+        token);
+      if (result.snapshot && result.snapshot.capturedAt) snapshots.push(result.snapshot);
+    } catch (error) {
+      if (!String(error.message).includes('_404_')) throw error;
+    }
+  }
+  return snapshots;
+}
+
+async function main() {
+  if (process.env.GITHUB_REPOSITORY !== REPOSITORY) throw new Error('repository_not_allowlisted');
+  if (process.env.GITHUB_REF !== 'refs/heads/main') throw new Error('ref_not_allowlisted');
+  const username = String(process.env.FILO_USER || '').trim();
+  const password = String(process.env.FILO_PASS || '').trim();
+  if (!username || !password) throw new Error('filo_credentials_missing');
+
+  const browser = await chromium.launch({ headless: true });
+  const context = await browser.newContext({ locale: 'fa-IR', viewport: { width: 1365, height: 1000 } });
+  const page = await context.newPage();
+  page.setDefaultTimeout(20000);
+
+  try {
+    const loginResult = await login(page);
+    if (!loginResult || loginResult.authenticated !== true) throw new Error('filo_login_not_verified');
+
+    const [reports, videos] = await Promise.all([
+      fetchCreatorAnalytics(page),
+      fetchAllPublishedVideos(page),
+    ]);
+    if (!videos.length) throw new Error('filo_public_video_metrics_empty');
+
+    const token = await getOidcToken();
+    const index = fs.existsSync(INDEX_PATH)
+      ? JSON.parse(fs.readFileSync(INDEX_PATH, 'utf8'))
+      : { schemaVersion: 1, transactionIds: [] };
+    const previousSnapshots = await readPreviousSnapshots(index, token);
+    const capturedAt = new Date().toISOString();
+    const transactionId = 'metrics-' + capturedAt.replace(/[^0-9]/g, '').slice(0, 14);
+    const snapshot = {
+      id: transactionId,
+      title: 'Encrypted Filo creator analytics snapshot',
+      description: 'Read-only account metrics; no video or account settings were changed.',
+      status_id: 1,
+      duration: 0,
+      has_comment: 1,
+      allow_download: 0,
+      made_by_me: 1,
+      made_for_kids: 0,
+      over18: 0,
+      cards: [],
+      jost_save_cards: false,
+      subtitle_file_name: '',
+      capturedAt,
+      videos,
+      reports,
+    };
+
+    const created = await vaultRequest('POST', VAULT_BASE + '/v1/backups', token, {
+      repository: REPOSITORY,
+      videoCode: METRICS_VIDEO_CODE,
+      transactionId,
+      snapshot,
+    });
+    const query = new URLSearchParams({ repository: REPOSITORY, videoCode: METRICS_VIDEO_CODE });
+    const restored = await vaultRequest('GET',
+      VAULT_BASE + '/v1/backups/' + encodeURIComponent(transactionId) + '?' + query,
+      token);
+    assert.deepStrictEqual(restored.snapshot, snapshot, 'encrypted_metrics_round_trip_mismatch');
+
+    const allSnapshots = [snapshot, ...previousSnapshots];
+    const profile = buildAccountPerformanceProfile(allSnapshots);
+    const nextIndex = {
+      schemaVersion: 1,
+      updatedAt: capturedAt,
+      transactionIds: [transactionId, ...(Array.isArray(index.transactionIds) ? index.transactionIds : [])]
+        .filter((value, position, array) => array.indexOf(value) === position)
+        .slice(0, MAX_HISTORY_SNAPSHOTS),
+    };
+
+    fs.mkdirSync(path.dirname(INDEX_PATH), { recursive: true });
+    fs.writeFileSync(INDEX_PATH, JSON.stringify(nextIndex, null, 2) + '\n', 'utf8');
+    fs.writeFileSync(PROFILE_PATH, JSON.stringify(profile, null, 2) + '\n', 'utf8');
+
+    const summary = {
+      authenticated: true,
+      publishedVideosObserved: videos.length,
+      encryptedSnapshotStored: created.encrypted === true,
+      encryptedRoundTripVerified: true,
+      snapshotsUsed: profile.summary.snapshotsUsed,
+      measuredVideos: profile.summary.measuredVideos,
+      topicCount: profile.summary.topicCount,
+      rankingEligibleTopics: profile.summary.rankingEligibleTopics,
+      commentReportAvailable: profile.summary.commentReportAvailable,
+      rawStatsPrinted: false,
+      videoMetadataChanged: false,
+      published: false,
+    };
+    console.log('FILO_ACCOUNT_METRICS_SYNC ' + JSON.stringify(summary));
+    if (process.env.GITHUB_STEP_SUMMARY) {
+      fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,
+        '\n## Filo account analytics sync\n\n' +
+        '- Authenticated read-only extraction: **passed**\n' +
+        '- Published videos sampled: **' + videos.length + '**\n' +
+        '- Videos with comparable historical metrics: **' + profile.summary.measuredVideos + '**\n' +
+        '- Topics eligible for ranking (minimum three measured videos): **' + profile.summary.rankingEligibleTopics + '**\n' +
+        '- Account-level comment report: **' + (profile.summary.commentReportAvailable ? 'available' : 'unavailable') + '**\n' +
+        '- Raw account metrics stored encrypted in Cloudflare D1; only aggregate topic scores are written to the repository.\n' +
+        '- No videos, settings, cards, comments, likes or publication queues were modified.\n');
+    }
+  } finally {
+    await context.close().catch(() => {});
+    await browser.close().catch(() => {});
+  }
+}
+
+if (require.main === module) {
+  main().catch(error => {
+    console.error('FILO_ACCOUNT_METRICS_SYNC_FAILED ' + String(error && error.message || error).slice(0, 300));
+    process.exitCode = 1;
+  });
+}
+
+module.exports = {
+  normalizeVideo,
+  selectComparableSnapshot,
+  buildAccountPerformanceProfile,
+  extractVideoItems,
+};
