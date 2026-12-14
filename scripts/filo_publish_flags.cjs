@@ -41,24 +41,39 @@ function validateFiloPublishFlags(payload, options = {}) {
   const madeForKids = readPublishFlag(readNestedPublishField(payload, 'madeForKids'));
   const isMadeByMe = readPublishFlag(readNestedPublishField(payload, 'isMadeByMe'));
   const canRepublish = readPublishFlag(readNestedPublishField(payload, 'canRepublish'));
+  const isRepostRaw = readNestedPublishField(payload, 'isRepost');
+  const isRepost = isRepostRaw === undefined ? null : readPublishFlag(isRepostRaw);
   const republishRaw = readNestedPublishField(payload, 'republishFrom');
   const republishFrom = republishRaw === undefined || republishRaw === null ? '' : String(republishRaw).trim();
+  const nativeRepostMode = options.sourceCode !== undefined && options.sourceCode !== null;
   const failures = [];
+
   if (over18 !== false) failures.push('age_restriction_not_disabled');
   if (madeForKids !== false) failures.push('kids_only_flag_unexpected');
   if (isMadeByMe !== false) failures.push('source_is_not_other_user_content');
-  if (canRepublish !== true) failures.push('native_republish_permission_missing');
-  if (options.sourceCode !== undefined && options.sourceCode !== null) {
+
+  if (nativeRepostMode) {
+    if (canRepublish !== true) failures.push('native_republish_permission_missing');
     if (!String(options.sourceCode).trim() || republishFrom !== String(options.sourceCode)) {
       failures.push('source_code_mismatch');
     }
-  } else if (republishFrom) {
-    failures.push('unexpected_republish_source');
+    if (isRepost !== null && isRepost !== true) failures.push('native_repost_marker_missing');
+  } else {
+    // A new upload from an external source is not a native Filo repost.
+    // Do not enable the "can be republished" checkbox and never attach a Filo source ID.
+    if (canRepublish !== false) failures.push('external_republish_toggle_not_disabled');
+    if (republishFrom) failures.push('unexpected_republish_source');
+    if (isRepost === true) failures.push('unexpected_native_repost_marker');
   }
+
   return {
     ok: failures.length === 0,
     failures,
-    flags: { over18, madeForKids, isMadeByMe, canRepublish, republishFrom }
+    flags: {
+      over18, madeForKids, isMadeByMe, canRepublish,
+      isRepost: isRepost === null ? Boolean(republishFrom) : isRepost,
+      republishFrom
+    }
   };
 }
 
