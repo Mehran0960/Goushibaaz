@@ -80,6 +80,8 @@ const MAX_CANDIDATE_RESERVE_ITEMS = 200;
 const CANDIDATE_RESERVE_TTL_MS = 24 * 60 * 60 * 1000;
 // Suppress overlapping starts while keeping the five-minute discovery cadence.
 const MIN_CYCLE_INTERVAL_MS = 4 * 60 * 1000;
+const NATIVE_LAST_RESORT_FALLBACK = /^(1|true|yes)$/i.test(process.env.FILO_NATIVE_LAST_RESORT_FALLBACK || '');
+const MAX_LAST_RESORT_NATIVE_DETAIL_CHECKS = 12;
 // 64 first pages + 57 categories x 2 rotating depth pages = 178/180; keep two requests in reserve.
 const DEPTH_CATEGORIES_PER_CYCLE = 57;
 const DEPTH_PAGES_PER_CATEGORY_PER_CYCLE = 2;
@@ -1579,6 +1581,47 @@ function buildCandidateDetailCheckQueue(ranked = [], accelerationQualified = [])
     queue.push(entry);
   }
   return { permissionHintFallback, candidatesForDetailCheck: queue };
+}
+
+function buildLastResortNativeFallbackQueue(
+  ranked = [], now = Date.now(), ledger = {}, limit = MAX_LAST_RESORT_NATIVE_DETAIL_CHECKS
+) {
+  const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
+  const maxItems = Math.max(0, Math.min(
+    MAX_LAST_RESORT_NATIVE_DETAIL_CHECKS,
+    Math.trunc(num(limit, MAX_LAST_RESORT_NATIVE_DETAIL_CHECKS))
+  ));
+  if (!maxItems || !Array.isArray(ranked)) return [];
+
+  return ranked
+    .filter(entry => {
+      const item = entry && entry.item;
+      const code = String(item && item.video_code || '').trim();
+      const age = Number(entry && entry.ageHours);
+      if (!/^[A-Za-z0-9_-]{5,40}$/.test(code)) return false;
+      if (isSourceAlreadyAttempted(ledger, code)) return false;
+      if (!Number.isFinite(age) || age < 0 || age > CATEGORY_LOOKBACK_HOURS) return false;
+      // Emergency mode relaxes measured momentum only, not the seven-day window.
+      return isWithinFiloLookback(item, nowMs, CATEGORY_LOOKBACK_HOURS);
+    })
+    // Keep the existing native ranking order: measured momentum first, then
+    // relevance, feed hints and freshness. No random or arbitrary content fill.
+    .slice(0, maxItems)
+    .map(entry => ({
+      ...entry,
+      detailProbeOnly: false,
+      lastResortNativeFallback: true,
+      selectionMode: 'one_time_last_resort_native_catalog'
+    }));
+}
+
+function emergencyAudienceRepairFields({
+  enabled = false, checkboxStates = {}, preSubmitWrites = {}
+} = {}) {
+  if (enabled !== true) return [];
+  return ['madeForKids', 'over18'].filter(field =>
+    checkboxStates[field] !== true && preSubmitWrites[field] !== true
+  );
 }
 
 function buildPermissionHintMetricProbeQueue(
@@ -4398,6 +4441,12 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
       madeForKids: setPublishBodyParam(parsedBody, 'madeForKids', 'false'),
       over18: setPublishBodyParam(parsedBody, 'over18', 'false')
     };
+    const deferredAudienceRepairFields = emergencyAudienceRepairFields({
+      enabled: NATIVE_LAST_RESORT_FALLBACK,
+      checkboxStates: publicationCheckboxes,
+      preSubmitWrites: preSubmitFlagWrites
+    });
+    const postSubmitAudienceRepairRequired = deferredAudienceRepairFields.length > 0;
     parsedBody.keys = [...params.keys()];
     const postedFrame = readParam('selectedFrame', 'selected_frame') || '';
     const preferredSourceFrame = thumbnailSelection.coverFrameDataUrl || postedFrame;
@@ -4456,10 +4505,20 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     const guardFailures = buildNativePublishGuardFailures({
       sourceCode:code,republishFrom,videoCode,isMadeByMe,canRepublish,hasComment,over18,madeForKids,canMakeMoney,dontPublish,metadataOk
     });
+    const deferredAudienceFields = new Set(deferredAudienceRepairFields);
+    const actionableGuardFailures = guardFailures.filter(reason => {
+      if (postSubmitAudienceRepairRequired &&
+          (reason === 'age_restriction_not_disabled' || reason === 'kids_only_flag_unexpected')) {
+        return false;
+      }
+      return true;
+    });
     for (const [field, applied] of Object.entries(preSubmitFlagWrites)) {
-      if (applied !== true) guardFailures.push('pre_submit_flag_not_applied:' + field);
+      if (applied !== true && !deferredAudienceFields.has(field)) {
+        actionableGuardFailures.push('pre_submit_flag_not_applied:' + field);
+      }
     }
-    const requestOk = guardFailures.length === 0;
+    const requestOk = actionableGuardFailures.length === 0;
 
     publishPayload = {
       sourceCode: republishFrom,
@@ -4477,6 +4536,8 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
       coverAspectOk,
       publicationCheckboxes,
       preSubmitFlagWrites,
+      deferredAudienceRepairFields,
+      postSubmitAudienceRepairRequired,
       requestBodyFormat: parsedBody.format,
       requestContentType: parsedBody.contentType || null,
       requestBodyKeys: parsedBody.keys.slice(0, 40),
@@ -4487,7 +4548,7 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
         reason: coverComposition.reason || null,
         encodedLength: coverComposition.encodedLength || null
       },
-      guardFailures,
+      guardFailures: actionableGuardFailures,
       thumbnailStrategy: report.thumbnailSelection && report.thumbnailSelection.strategy || 'legacy_fallback',
       thumbnailTimeSeconds: report.thumbnailSelection && report.thumbnailSelection.selectedTimeSeconds || null,
       thumbnailScore: report.thumbnailSelection && report.thumbnailSelection.score || null,
@@ -4635,8 +4696,17 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
   };
 
   if (publishPayload.newVideoCode) {
-    // Audience settings are enforced before the publish request reaches Filo.
-    // This later check is only for public visibility; it never edits audience flags.
+    if (publishPayload.postSubmitAudienceRepairRequired === true &&
+        NATIVE_LAST_RESORT_FALLBACK === true) {
+      result.emergencyAudienceRepair = await verifyAndRepairEmergencyAudienceFlags(
+        page, publishPayload.newVideoCode, repostMetadata.title
+      ).catch(error => ({
+        verified: false,
+        error: String(error && error.message || error).slice(0, 300)
+      }));
+    }
+
+    // Public visibility is independent of the exceptional audience-edit attempt.
     const publicUrl = await verifyPublicVideo(
       page,
       publishPayload.newVideoCode,
@@ -4649,6 +4719,79 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
   }
 
   return result;
+}
+
+async function verifyAndRepairEmergencyAudienceFlags(page, code, expectedTitle) {
+  if (!code || !expectedTitle) throw new Error('emergency_audience_edit_identity_missing');
+  const editUrl = BASE + '/video/edit?c=' + encodeURIComponent(code);
+  const waitForEditForm = async () => {
+    await page.waitForFunction(() => {
+      const title = document.querySelector('input[name="title"]');
+      return Boolean(
+        title && title.value.trim().length > 0 &&
+        document.querySelector('#hasComment') &&
+        document.querySelector('#madeForKids') &&
+        document.querySelector('#over18')
+      );
+    }, null, { timeout: 30000 });
+  };
+  const readFlags = () => page.evaluate(() => ({
+    videoCode: new URL(location.href).searchParams.get('c') || '',
+    title: document.querySelector('input[name="title"]')?.value || '',
+    hasComment: Boolean(document.querySelector('#hasComment')?.checked),
+    madeForKids: Boolean(document.querySelector('#madeForKids')?.checked),
+    over18: Boolean(document.querySelector('#over18')?.checked)
+  }));
+
+  await page.goto(editUrl, { waitUntil: 'domcontentloaded', timeout: 20000 });
+  await waitForEditForm();
+  const before = await readFlags();
+  if (before.videoCode !== code) throw new Error('emergency_audience_edit_code_mismatch');
+  const normalizedExpectedTitle = normalizeComparable(expectedTitle);
+  if (!normalizeComparable(before.title).includes(normalizedExpectedTitle)) {
+    throw new Error('emergency_audience_edit_title_mismatch');
+  }
+
+  const changed = before.hasComment !== true ||
+    before.madeForKids !== false ||
+    before.over18 !== false;
+  let saveHttpStatus = null;
+  if (changed) {
+    await setAndVerifyFiloCheckbox(page, '#hasComment', true);
+    await setAndVerifyFiloCheckbox(page, '#madeForKids', false);
+    await setAndVerifyFiloCheckbox(page, '#over18', false);
+
+    const responsePromise = page.waitForResponse(response => {
+      try {
+        const url = new URL(response.url());
+        return url.hostname === 'ifilo.net' &&
+          url.pathname === '/api/v1/video/edit' &&
+          response.request().method() === 'PUT';
+      } catch { return false; }
+    }, { timeout: 15000 }).catch(() => null);
+
+    const saveButton = page.locator('button.saveEditVideo:visible').first();
+    if (!(await saveButton.isVisible().catch(() => false)) ||
+        !(await saveButton.isEnabled().catch(() => false))) {
+      throw new Error('emergency_audience_edit_save_not_ready');
+    }
+    await saveButton.click();
+    const saveResponse = await responsePromise;
+    saveHttpStatus = saveResponse ? saveResponse.status() : null;
+    if (!saveResponse || saveHttpStatus < 200 || saveHttpStatus >= 400) {
+      throw new Error('emergency_audience_edit_save_unconfirmed');
+    }
+    await page.goto(editUrl, { waitUntil: 'domcontentloaded', timeout: 20000 });
+    await waitForEditForm();
+  }
+
+  const after = await readFlags();
+  const verified = after.videoCode === code &&
+    normalizeComparable(after.title).includes(normalizedExpectedTitle) &&
+    after.hasComment === true &&
+    after.madeForKids === false &&
+    after.over18 === false;
+  return { videoCode: code, before, after, changed, saveHttpStatus, verified };
 }
 
 async function verifyPublicVideo(page, code, expectedTitle) {
@@ -4673,23 +4816,48 @@ async function verifyPublicVideo(page, code, expectedTitle) {
 async function reconcilePreviouslySubmitted(page, state) {
   const candidates = (state.posts || []).filter(post =>
     post &&
-    ['submitted_pending_approval', 'submitted_unconfirmed'].includes(post.status) &&
     post.newVideoCode &&
-    post.repostTitle
+    post.repostTitle &&
+    (
+      ['submitted_pending_approval', 'submitted_unconfirmed'].includes(post.status) ||
+      (post.emergencyAudienceRepairRequired === true && post.emergencyAudienceRepair?.verified !== true)
+    )
   ).sort((a,b)=>Date.parse(b.submittedAt||'')-Date.parse(a.submittedAt||'')).slice(0,1);
   let verified = 0;
+  let audienceFlagsRepaired = 0;
+  let changed = false;
   for (const post of candidates) {
-    // Reconciliation checks publication visibility only. Audience flags are
-    // already a hard pre-submit requirement and are never repaired afterwards.
-    const publicUrl = await verifyPublicVideo(page, post.newVideoCode, post.repostTitle).catch(() => null);
-    if (!publicUrl) continue;
-    post.status = 'public_verified';
-    post.publicUrl = publicUrl;
-    post.verifiedAt = new Date().toISOString();
-    verified += 1;
+    if (post.emergencyAudienceRepairRequired === true &&
+        post.emergencyAudienceRepair?.verified !== true) {
+      post.emergencyAudienceRepair = await verifyAndRepairEmergencyAudienceFlags(
+        page, post.newVideoCode, post.repostTitle
+      ).catch(error => ({
+        verified: false,
+        error: String(error && error.message || error).slice(0, 300)
+      }));
+      post.emergencyAudienceRepairAttemptedAt = new Date().toISOString();
+      if (post.emergencyAudienceRepair.verified === true) audienceFlagsRepaired += 1;
+      changed = true;
+    }
+
+    if (['submitted_pending_approval', 'submitted_unconfirmed'].includes(post.status)) {
+      const publicUrl = await verifyPublicVideo(page, post.newVideoCode, post.repostTitle).catch(() => null);
+      if (publicUrl) {
+        post.status = 'public_verified';
+        post.publicUrl = publicUrl;
+        post.verifiedAt = new Date().toISOString();
+        verified += 1;
+        changed = true;
+      }
+    }
   }
-  if (verified) state.updatedAt = new Date().toISOString();
-  return { checked: candidates.length, newlyPublic: verified, changed: verified > 0 };
+  if (changed) state.updatedAt = new Date().toISOString();
+  return {
+    checked: candidates.length,
+    newlyPublic: verified,
+    audienceFlagsRepaired,
+    changed
+  };
 }
 
 
@@ -4734,7 +4902,12 @@ async function main() {
       errors: []
     },
     selected: null,
-    result: null
+    result: null,
+    lastResortFallback: {
+      enabled: NATIVE_LAST_RESORT_FALLBACK,
+      policy: 'one-time-only-after-all-standard-sources-return-no-video',
+      postSubmitAudienceEditAllowedOnlyWhenControlsAndRequestRewriteAreUnavailable: true
+    }
   };
   const platformTrendSnapshot = loadPlatformTrendSnapshot();
   const platformTopicWeights = buildFreshPlatformTrendWeights(
@@ -4761,7 +4934,19 @@ async function main() {
 
   try {
     const previousCycleStartedAt = state.lastCycleStartedAt || null;
-    if (!shouldStartPublishingCycle(previousCycleStartedAt, Date.parse(report.createdAt))) {
+    const emergencyFallbackRunId = String(process.env.GITHUB_RUN_ID || ('manual-' + report.createdAt));
+    if (NATIVE_LAST_RESORT_FALLBACK &&
+        state.lastEmergencyFallbackRunId === emergencyFallbackRunId) {
+      report.status = 'last_resort_fallback_already_used';
+      report.result = {
+        status: report.status,
+        reason: 'one_last_resort_native_fallback_is_allowed_per_scheduled_publication_slot',
+        retryOnNextScheduledRun: true
+      };
+      return;
+    }
+    if (!NATIVE_LAST_RESORT_FALLBACK &&
+        !shouldStartPublishingCycle(previousCycleStartedAt, Date.parse(report.createdAt))) {
       report.status = 'cycle_throttled';
       report.cycleThrottle = {
         minimumIntervalMs: MIN_CYCLE_INTERVAL_MS,
@@ -4775,7 +4960,12 @@ async function main() {
       };
       return;
     }
-    state.lastCycleStartedAt = report.createdAt;
+    if (NATIVE_LAST_RESORT_FALLBACK) {
+      state.lastEmergencyFallbackRunId = emergencyFallbackRunId;
+      state.lastEmergencyFallbackAt = report.createdAt;
+    } else {
+      state.lastCycleStartedAt = report.createdAt;
+    }
     fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n', 'utf8');
 
     browser = await chromium.launch({ headless: true });
@@ -5129,13 +5319,27 @@ async function main() {
       cycleAt,
       MAX_PERMISSION_HINT_METRIC_PROBES
     );
-    const candidatesForDetailCheck = [
+    const lastResortNativeQueue = NATIVE_LAST_RESORT_FALLBACK
+      ? buildLastResortNativeFallbackQueue(ranked, cycleAt, state)
+      : [];
+    const standardCandidateQueue = [
       ...currentDetailQueue,
       ...persistedDetailQueue,
       ...permissionHintMetricProbeQueue
-    ].slice(0, MAX_DETAIL_CHECKS);
+    ];
+    const candidatesForDetailCheck = (NATIVE_LAST_RESORT_FALLBACK
+      ? [...lastResortNativeQueue, ...standardCandidateQueue]
+      : standardCandidateQueue
+    ).filter((entry, index, all) => {
+      const code = String(entry && entry.item && entry.item.video_code || '');
+      return code && all.findIndex(other =>
+        String(other && other.item && other.item.video_code || '') === code
+      ) === index;
+    }).slice(0, MAX_DETAIL_CHECKS);
     report.discovery.persistedReserveFallbackCandidates = persistedDetailQueue.length;
     report.discovery.permissionHintMetricProbeCandidates = permissionHintMetricProbeQueue.length;
+    report.discovery.lastResortNativeFallbackCandidates = lastResortNativeQueue.length;
+    report.discovery.lastResortNativeFallbackEnabled = NATIVE_LAST_RESORT_FALLBACK;
     report.discovery.permissionHintMetricProbeMaximum = MAX_PERMISSION_HINT_METRIC_PROBES;
     report.discovery.topPersistedReserveFallback = persistedDetailQueue.slice(0, 5).map(entry => ({
       code: entry.item.video_code,
@@ -5749,6 +5953,9 @@ async function main() {
         externalTopicTrendScore: selected.externalTopicTrendScore,
         newVideoCode: result.newVideoCode || null,
         publicUrl: result.publicUrl || null,
+        emergencyAudienceRepairRequired: result.publishPayload &&
+          result.publishPayload.postSubmitAudienceRepairRequired === true,
+        emergencyAudienceRepair: result.emergencyAudienceRepair || null,
         status: result.status,
         score: selected.editorialScore,
         submittedAt: new Date().toISOString()
@@ -5885,6 +6092,8 @@ module.exports = {
   absoluteEngagementSnapshot,
   compareAbsoluteEngagement,
   buildCandidateDetailCheckQueue,
+  buildLastResortNativeFallbackQueue,
+  emergencyAudienceRepairFields,
   buildPermissionHintMetricProbeQueue,
   buildPersistedReserveFallbackCandidates,
   isInsufficientAccelerationSampleReason,
