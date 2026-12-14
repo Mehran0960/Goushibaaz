@@ -5367,7 +5367,7 @@ async function main() {
       ...permissionHintMetricProbeQueue
     ];
     const candidatesForDetailCheck = (NATIVE_LAST_RESORT_FALLBACK
-      ? [...lastResortNativeQueue, ...standardCandidateQueue]
+      ? lastResortNativeQueue
       : standardCandidateQueue
     ).filter((entry, index, all) => {
       const code = String(entry && entry.item && entry.item.video_code || '');
