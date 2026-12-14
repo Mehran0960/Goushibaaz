@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-14T20:26:49.137Z",
-  "trendsFetchedAt": "2026-12-14T20:25:42.269Z",
+  "updatedAt": "2026-12-14T20:47:21.017Z",
+  "trendsFetchedAt": "2026-12-14T20:46:28.367Z",
   "trends": [
     {
       "title": "سرزمین مادری",
@@ -12,7 +12,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Mon, 14 Dec 2026 11:10:00 -0800",
-      "ageHours": 1.3
+      "ageHours": 1.6
     },
     {
       "title": "خاتمی",
@@ -21,18 +21,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Mon, 14 Dec 2026 11:50:00 -0800",
-      "ageHours": 0.6
-    },
-    {
-      "title": "سریال مدیر کل",
-      "keywords": [
-        "سریال",
-        "مدیر",
-        "کل"
-      ],
-      "traffic": 500,
-      "publishedAt": "Mon, 14 Dec 2026 10:10:00 -0800",
-      "ageHours": 2.3
+      "ageHours": 0.9
     },
     {
       "title": "هال سیتی مقابل تاتنهام",
@@ -42,9 +31,18 @@
         "مقابل",
         "تاتنهام"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Mon, 14 Dec 2026 11:30:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.3
+    },
+    {
+      "title": "یوونتوس",
+      "keywords": [
+        "یوونتوس"
+      ],
+      "traffic": 200,
+      "publishedAt": "Mon, 14 Dec 2026 12:00:00 -0800",
+      "ageHours": 0.8
     },
     {
       "title": "استان کهگیلویه و بویراحمد",
@@ -55,7 +53,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 14 Dec 2026 11:00:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.8
     },
     {
       "title": "امید نورافکن",
@@ -65,16 +63,28 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 14 Dec 2026 10:20:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
-      "title": "یوونتوس",
+      "title": "juventus vs monza",
       "keywords": [
-        "یوونتوس"
+        "juventus",
+        "vs",
+        "monza"
       ],
       "traffic": 100,
-      "publishedAt": "Mon, 14 Dec 2026 12:00:00 -0800",
-      "ageHours": 0.4
+      "publishedAt": "Mon, 14 Dec 2026 12:30:00 -0800",
+      "ageHours": 0.3
+    },
+    {
+      "title": "باشگاه استقلال",
+      "keywords": [
+        "باشگاه",
+        "استقلال"
+      ],
+      "traffic": 100,
+      "publishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "لاشا تالاخادزه",
@@ -84,7 +94,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Mon, 14 Dec 2026 12:00:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.8
     },
     {
       "title": "بوندسلیگا",
@@ -93,17 +103,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Mon, 14 Dec 2026 11:30:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "مهران غفوریان",
-      "keywords": [
-        "مهران",
-        "غفوریان"
-      ],
-      "traffic": 100,
-      "publishedAt": "Mon, 14 Dec 2026 10:10:00 -0800",
-      "ageHours": 2.3
+      "ageHours": 1.3
     }
   ],
   "queries": {
@@ -147,7 +147,7 @@
         "سرزمین",
         "مادری"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T20:07:08.159Z",
@@ -173,7 +173,7 @@
         "کل"
       ],
       "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T20:07:08.161Z",
       "refreshOnly": false,
@@ -198,7 +198,7 @@
         "کل"
       ],
       "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T20:07:08.161Z",
       "refreshOnly": false,
@@ -1622,58 +1622,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-12T12:09:01.695Z"
     },
-    "الاتحاد مقابل الاهلی عربستان": {
-      "query": "الاتحاد مقابل الاهلی عربستان",
-      "normalized": "الاتحاد مقابل الاهلی عربستان",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 7,
-      "videosSeen": 51,
-      "createdAt": "2026-12-11T17:08:08.130Z",
-      "lastAttemptAt": "2026-12-11T19:50:49.479Z",
-      "lastError": null,
-      "trendTitle": "الاتحاد مقابل الاهلی عربستان",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Fri, 11 Dec 2026 08:40:00 -0800",
-      "trendKeywords": [
-        "الاتحاد",
-        "مقابل",
-        "الاهلی",
-        "عربستان"
-      ],
-      "lastTrendSeenAt": "2026-12-11T20:25:52.898Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T19:50:49.479Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T19:50:49.479Z"
-    },
-    "گل اول الخلود به الهلال ایکر کورتاجارنا": {
-      "query": "گل اول الخلود به الهلال (ایکر کورتاجارنا)",
-      "normalized": "گل اول الخلود به الهلال ایکر کورتاجارنا",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-11T17:08:08.130Z",
-      "lastAttemptAt": "2026-12-11T20:26:36.500Z",
-      "lastError": null,
-      "trendTitle": "الاتحاد مقابل الاهلی عربستان",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Fri, 11 Dec 2026 08:40:00 -0800",
-      "trendKeywords": [
-        "الاتحاد",
-        "مقابل",
-        "الاهلی",
-        "عربستان"
-      ],
-      "lastTrendSeenAt": "2026-12-11T20:25:52.898Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T20:26:36.500Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T20:26:36.500Z"
-    },
     "انتقامجویان دومزدی": {
       "query": "انتقامجویان دومزدی",
       "normalized": "انتقامجویان دومزدی",
@@ -1721,31 +1669,6 @@
       "completedAt": "2026-12-12T18:47:07.955Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-12T18:47:07.955Z"
-    },
-    "رزیدنت اویل ورونیکا": {
-      "query": "رزیدنت اویل ورونیکا",
-      "normalized": "رزیدنت اویل ورونیکا",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 26,
-      "videosSeen": 475,
-      "createdAt": "2026-12-11T17:25:34.012Z",
-      "lastAttemptAt": "2026-12-11T19:50:49.485Z",
-      "lastError": null,
-      "trendTitle": "رزیدنت اویل ورونیکا",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Fri, 11 Dec 2026 09:00:00 -0800",
-      "trendKeywords": [
-        "رزیدنت",
-        "اویل",
-        "ورونیکا"
-      ],
-      "lastTrendSeenAt": "2026-12-11T20:45:43.409Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T19:50:49.485Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T19:50:49.485Z"
     },
     "farsnews بازگشت معمولی یک خاطره خوب": {
       "query": "Farsnews | بازگشت معمولی یک خاطره خوب",
@@ -1997,30 +1920,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-11T22:45:46.386Z"
     },
-    "عرشیا خبر فوری دکلان رایس قرارداد جدیدی با آرسنال تا سال ۲۰۳۱ امضا کرده است تمامی مراحل رسمی این قرارداد به پایان رسیده است او قرار است هفته ای حدود ۳۵": {
-      "query": "عرشیا: 🖼️ 🚨 خبر فوری: دکلان رایس قرارداد جدیدی با آرسنال تا سال ۲۰۳۱ امضا کرده است! تمامی مراحل رسمی این قرارداد به پایان رسیده است. او قرار است هفته‌ای حدود ۳۵...",
-      "normalized": "عرشیا خبر فوری دکلان رایس قرارداد جدیدی با آرسنال تا سال ۲۰۳۱ امضا کرده است تمامی مراحل رسمی این قرارداد به پایان رسیده است او قرار است هفته ای حدود ۳۵",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-11T19:09:29.729Z",
-      "lastAttemptAt": "2026-12-11T20:26:36.508Z",
-      "lastError": null,
-      "trendTitle": "دکلان رایس",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Fri, 11 Dec 2026 10:50:00 -0800",
-      "trendKeywords": [
-        "دکلان",
-        "رایس"
-      ],
-      "lastTrendSeenAt": "2026-12-11T20:25:52.898Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T20:26:36.508Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T20:26:36.508Z"
-    },
     "خلاصه بازی آرسنال رئال مادرید ۲ ۴ هفته ششم لیگ قهرمانان اروپا دیجی کالا مگ": {
       "query": "خلاصه بازی آرسنال – رئال مادرید؛ ۲ - ۴ (هفته ششم لیگ قهرمانان اروپا) • دیجی‌کالا مگ",
       "normalized": "خلاصه بازی آرسنال رئال مادرید ۲ ۴ هفته ششم لیگ قهرمانان اروپا دیجی کالا مگ",
@@ -2140,30 +2039,6 @@
       "completedAt": "2026-12-11T21:46:08.471Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-11T21:46:08.471Z"
-    },
-    "توقف الهلال و هدیه گران بها به النصر و رونالدو": {
-      "query": "توقف الهلال و هدیه گران‌بها به النصر و رونالدو",
-      "normalized": "توقف الهلال و هدیه گران بها به النصر و رونالدو",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-11T20:25:52.898Z",
-      "lastAttemptAt": "2026-12-11T20:26:36.508Z",
-      "lastError": null,
-      "trendTitle": "الاتحاد مقابل الاهلی عربستان",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Fri, 11 Dec 2026 08:40:00 -0800",
-      "trendKeywords": [
-        "الاتحاد",
-        "مقابل",
-        "الاهلی",
-        "عربستان"
-      ],
-      "lastTrendSeenAt": "2026-12-11T20:25:52.898Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-11T20:26:36.508Z"
     },
     "پهپاد رد دراگون": {
       "query": "پهپاد رد دراگون",
@@ -2314,29 +2189,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-12T03:26:55.536Z"
     },
-    "رد دراگون های آمریکایی در دام جنگ الکترونیک سپاه گرفتار شدند تصاویر": {
-      "query": "رد دراگون‌های آمریکایی در دام جنگ الکترونیک سپاه گرفتار شدند | تصاویر",
-      "normalized": "رد دراگون های آمریکایی در دام جنگ الکترونیک سپاه گرفتار شدند تصاویر",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-11T20:45:43.409Z",
-      "lastAttemptAt": "2026-12-11T20:46:32.051Z",
-      "lastError": null,
-      "trendTitle": "پهپاد رد دراگون",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Fri, 11 Dec 2026 12:00:00 -0800",
-      "trendKeywords": [
-        "پهپاد",
-        "رد",
-        "دراگون"
-      ],
-      "lastTrendSeenAt": "2026-12-11T20:45:43.409Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-11T20:46:32.051Z"
-    },
     "مکرون": {
       "query": "مکرون",
       "normalized": "مکرون",
@@ -2377,27 +2229,6 @@
         "مکرون"
       ],
       "lastTrendSeenAt": "2026-12-11T21:45:20.670Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-11T20:46:32.058Z"
-    },
-    "تصمیم جنجالی مکرون برنامه هسته ای فرانسه با 6 رآکتور کلید می خورد": {
-      "query": "تصمیم جنجالی مکرون/ برنامه هسته ای فرانسه با 6 رآکتور کلید می خورد",
-      "normalized": "تصمیم جنجالی مکرون برنامه هسته ای فرانسه با 6 رآکتور کلید می خورد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-11T20:45:43.409Z",
-      "lastAttemptAt": "2026-12-11T20:46:32.058Z",
-      "lastError": null,
-      "trendTitle": "مکرون",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Fri, 11 Dec 2026 12:10:00 -0800",
-      "trendKeywords": [
-        "مکرون"
-      ],
-      "lastTrendSeenAt": "2026-12-11T20:45:43.409Z",
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-11T20:46:32.058Z"
@@ -10142,7 +9973,7 @@
         "کل"
       ],
       "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T20:07:08.161Z",
       "refreshOnly": false,
@@ -10480,7 +10311,7 @@
         "سرزمین",
         "مادری"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T20:07:08.161Z",
@@ -19710,7 +19541,7 @@
       "trendKeywords": [
         "بوندسلیگا"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T20:07:08.163Z",
@@ -20331,7 +20162,7 @@
         "سرزمین",
         "مادری"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T20:07:08.163Z",
@@ -29640,7 +29471,7 @@
         "غفوریان"
       ],
       "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T20:07:08.167Z",
       "refreshOnly": false,
@@ -29664,7 +29495,7 @@
         "غفوریان"
       ],
       "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T20:07:08.167Z",
       "refreshOnly": false,
@@ -29812,7 +29643,7 @@
       "lastAttemptAt": "2026-12-14T20:07:08.167Z",
       "lastError": null,
       "trendTitle": "هال سیتی مقابل تاتنهام",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Mon, 14 Dec 2026 11:30:00 -0800",
       "trendKeywords": [
         "هال",
@@ -29820,7 +29651,7 @@
         "مقابل",
         "تاتنهام"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:07:08.167Z"
@@ -29836,7 +29667,7 @@
       "lastAttemptAt": "2026-12-14T20:07:08.167Z",
       "lastError": null,
       "trendTitle": "هال سیتی مقابل تاتنهام",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Mon, 14 Dec 2026 11:30:00 -0800",
       "trendKeywords": [
         "هال",
@@ -29844,7 +29675,7 @@
         "مقابل",
         "تاتنهام"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:07:08.167Z"
@@ -29869,7 +29700,7 @@
         "تاتنهام"
       ],
       "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:07:08.167Z"
     },
@@ -29890,7 +29721,7 @@
         "امید",
         "نورافکن"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:07:08.172Z"
@@ -29912,7 +29743,7 @@
         "امید",
         "نورافکن"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:07:08.172Z"
@@ -29935,7 +29766,7 @@
         "نورافکن"
       ],
       "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:07:08.172Z"
     },
@@ -29997,7 +29828,7 @@
       "trendKeywords": [
         "بوندسلیگا"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:07:08.172Z"
@@ -30018,7 +29849,7 @@
       "trendKeywords": [
         "بوندسلیگا"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:07:08.172Z"
@@ -30041,7 +29872,7 @@
         "کهگیلویه",
         "بویراحمد"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:07:08.174Z"
@@ -30064,7 +29895,7 @@
         "کهگیلویه",
         "بویراحمد"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:26:46.803Z"
@@ -30087,7 +29918,7 @@
         "کهگیلویه",
         "بویراحمد"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:26:46.803Z"
@@ -30110,7 +29941,7 @@
         "غفوریان"
       ],
       "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:26:46.803Z"
     },
@@ -30196,7 +30027,7 @@
       "trendKeywords": [
         "خاتمی"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:26:46.813Z"
@@ -30217,7 +30048,7 @@
       "trendKeywords": [
         "خاتمی"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:26:46.813Z"
@@ -30238,7 +30069,7 @@
       "trendKeywords": [
         "خاتمی"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:26:46.813Z"
@@ -30254,12 +30085,12 @@
       "lastAttemptAt": "2026-12-14T20:26:46.826Z",
       "lastError": null,
       "trendTitle": "یوونتوس",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 14 Dec 2026 12:00:00 -0800",
       "trendKeywords": [
         "یوونتوس"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:26:46.826Z"
@@ -30275,12 +30106,12 @@
       "lastAttemptAt": "2026-12-14T20:26:46.826Z",
       "lastError": null,
       "trendTitle": "یوونتوس",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 14 Dec 2026 12:00:00 -0800",
       "trendKeywords": [
         "یوونتوس"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:26:46.826Z"
@@ -30296,12 +30127,12 @@
       "lastAttemptAt": "2026-12-14T20:26:46.826Z",
       "lastError": null,
       "trendTitle": "یوونتوس",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 14 Dec 2026 12:00:00 -0800",
       "trendKeywords": [
         "یوونتوس"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:26:46.826Z"
@@ -30323,7 +30154,7 @@
         "لاشا",
         "تالاخادزه"
       ],
-      "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:26:46.826Z"
@@ -30346,7 +30177,7 @@
         "تالاخادزه"
       ],
       "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:26:46.826Z"
     },
@@ -30368,9 +30199,234 @@
         "تالاخادزه"
       ],
       "lastTrendSeenAt": "2026-12-14T20:25:42.447Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-14T20:26:46.826Z"
+    },
+    "پخش بازی هال سیتی و تاتنهام": {
+      "query": "پخش بازی هال سیتی و تاتنهام",
+      "normalized": "پخش بازی هال سیتی و تاتنهام",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-14T20:46:28.974Z",
+      "lastAttemptAt": "2026-12-14T20:47:18.765Z",
+      "lastError": null,
+      "trendTitle": "هال سیتی مقابل تاتنهام",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Mon, 14 Dec 2026 11:30:00 -0800",
+      "trendKeywords": [
+        "هال",
+        "سیتی",
+        "مقابل",
+        "تاتنهام"
+      ],
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-14T20:47:18.765Z"
+    },
+    "پرسپولیس برنامه ای برای جذب نورافکن ندارد": {
+      "query": "پرسپولیس برنامه‌‌ای برای جذب نورافکن ندارد",
+      "normalized": "پرسپولیس برنامه ای برای جذب نورافکن ندارد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-14T20:46:28.974Z",
+      "lastAttemptAt": "2026-12-14T20:47:18.765Z",
+      "lastError": null,
+      "trendTitle": "امید نورافکن",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 14 Dec 2026 10:20:00 -0800",
+      "trendKeywords": [
+        "امید",
+        "نورافکن"
+      ],
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-14T20:47:18.765Z"
+    },
+    "juventus vs monza": {
+      "query": "juventus vs monza",
+      "normalized": "juventus vs monza",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 3,
+      "createdAt": "2026-12-14T20:46:28.974Z",
+      "lastAttemptAt": "2026-12-14T20:47:18.766Z",
+      "lastError": null,
+      "trendTitle": "juventus vs monza",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 14 Dec 2026 12:30:00 -0800",
+      "trendKeywords": [
+        "juventus",
+        "vs",
+        "monza"
+      ],
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-14T20:47:18.766Z"
+    },
+    "serie a week 15 liveblog juventus vs monza and atalanta vs genoa": {
+      "query": "Serie A Week 15 Liveblog: Juventus vs. Monza and Atalanta vs. Genoa",
+      "normalized": "serie a week 15 liveblog juventus vs monza and atalanta vs genoa",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-14T20:46:28.974Z",
+      "lastAttemptAt": "2026-12-14T20:47:18.766Z",
+      "lastError": null,
+      "trendTitle": "juventus vs monza",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 14 Dec 2026 12:30:00 -0800",
+      "trendKeywords": [
+        "juventus",
+        "vs",
+        "monza"
+      ],
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-14T20:47:18.766Z"
+    },
+    "matchday stats juventus vs monza": {
+      "query": "Matchday Stats | Juventus vs Monza",
+      "normalized": "matchday stats juventus vs monza",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-14T20:46:28.974Z",
+      "lastAttemptAt": "2026-12-14T20:47:18.766Z",
+      "lastError": null,
+      "trendTitle": "juventus vs monza",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 14 Dec 2026 12:30:00 -0800",
+      "trendKeywords": [
+        "juventus",
+        "vs",
+        "monza"
+      ],
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-14T20:47:18.766Z"
+    },
+    "باشگاه استقلال": {
+      "query": "باشگاه استقلال",
+      "normalized": "باشگاه استقلال",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 248,
+      "createdAt": "2026-12-14T20:46:28.974Z",
+      "lastAttemptAt": "2026-12-14T20:47:18.777Z",
+      "lastError": null,
+      "trendTitle": "باشگاه استقلال",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "استقلال"
+      ],
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-14T20:47:18.777Z"
+    },
+    "تغییر در باشگاه استقلال زرندی جانشین واعظی شد": {
+      "query": "تغییر در باشگاه استقلال/ زرندی جانشین واعظی شد",
+      "normalized": "تغییر در باشگاه استقلال زرندی جانشین واعظی شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-14T20:46:28.974Z",
+      "lastAttemptAt": "2026-12-14T20:47:18.777Z",
+      "lastError": null,
+      "trendTitle": "باشگاه استقلال",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "استقلال"
+      ],
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-14T20:47:18.777Z"
+    },
+    "محمدحسین زرندی مدیر روابط عمومی استقلال شد": {
+      "query": "محمدحسین زرندی، مدیر روابط عمومی استقلال شد",
+      "normalized": "محمدحسین زرندی مدیر روابط عمومی استقلال شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-14T20:46:28.974Z",
+      "lastAttemptAt": "2026-12-14T20:47:18.777Z",
+      "lastError": null,
+      "trendTitle": "باشگاه استقلال",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "استقلال"
+      ],
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-14T20:47:18.777Z"
+    },
+    "تالاخادزه برگشت": {
+      "query": "تالاخادزه برگشت",
+      "normalized": "تالاخادزه برگشت",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 271,
+      "createdAt": "2026-12-14T20:46:28.974Z",
+      "lastAttemptAt": "2026-12-14T20:47:18.789Z",
+      "lastError": null,
+      "trendTitle": "لاشا تالاخادزه",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 14 Dec 2026 12:00:00 -0800",
+      "trendKeywords": [
+        "لاشا",
+        "تالاخادزه"
+      ],
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-14T20:47:18.789Z"
+    },
+    "بازگشت تالاخادزه غول فوق سنگین های جهان در دوحه روی تخته می رود": {
+      "query": "بازگشت تالاخادزه/ غول فوق‌سنگین‌های جهان در دوحه روی تخته می‌رود",
+      "normalized": "بازگشت تالاخادزه غول فوق سنگین های جهان در دوحه روی تخته می رود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-14T20:46:28.974Z",
+      "lastAttemptAt": "2026-12-14T20:47:18.789Z",
+      "lastError": null,
+      "trendTitle": "لاشا تالاخادزه",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 14 Dec 2026 12:00:00 -0800",
+      "trendKeywords": [
+        "لاشا",
+        "تالاخادزه"
+      ],
+      "lastTrendSeenAt": "2026-12-14T20:46:28.974Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-14T20:47:18.789Z"
     }
   },
   "items": {
@@ -48619,10 +48675,10 @@
       "sender_name": "عبدالله قنبری نژاد بهبهان",
       "category_id": 11,
       "duration": 507,
-      "visit_count": 30,
+      "visit_count": 32,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-12T15:06:44.685Z",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:12.725Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -48635,6 +48691,10 @@
         {
           "at": "2026-12-12T15:06:44.685Z",
           "value": 30
+        },
+        {
+          "at": "2026-12-14T20:47:12.725Z",
+          "value": 32
         }
       ],
       "playMetricHistory": [],
@@ -48664,9 +48724,20 @@
             "استقلال"
           ],
           "page": 2
+        },
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T15:07:03.118Z"
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.776Z"
     },
     "wKXQ7HS": {
       "video_code": "wKXQ7HS",
@@ -52648,10 +52719,10 @@
       "sender_name": "مجید",
       "category_id": 11,
       "duration": 33,
-      "visit_count": 43,
+      "visit_count": 47,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T13:35:44.952Z",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:04.051Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -52668,6 +52739,10 @@
         {
           "at": "2026-12-08T13:35:44.952Z",
           "value": 43
+        },
+        {
+          "at": "2026-12-14T20:47:04.051Z",
+          "value": 47
         }
       ],
       "playMetricHistory": [],
@@ -52694,9 +52769,20 @@
             "سوخت"
           ],
           "page": 2
+        },
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T13:35:59.002Z"
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.772Z"
     },
     "bkaWFf2": {
       "video_code": "bkaWFf2",
@@ -190162,59 +190248,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-13T11:16:01.273Z"
     },
-    "NuiIeHh": {
-      "video_code": "NuiIeHh",
-      "title": "مارکوس از آینده به جی تی ای وی برگشت با علی ایکس شات!",
-      "sender_name": "امیر ویدیو",
-      "category_id": 17,
-      "duration": 1919,
-      "visit_count": 38,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-13T18:46:44.694Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T11:15:52.512Z",
-          "value": 37
-        },
-        {
-          "at": "2026-12-13T18:46:44.694Z",
-          "value": 38
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بانک آینده",
-          "trendTitle": "بانک آینده",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 13 Dec 2026 02:50:00 -0800",
-          "trendKeywords": [
-            "بانک",
-            "آینده"
-          ],
-          "page": 8
-        },
-        {
-          "query": "مارکوس رشفورد",
-          "trendTitle": "مارکوس رشفورد",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 13 Dec 2026 10:30:00 -0800",
-          "trendKeywords": [
-            "مارکوس",
-            "رشفورد"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T18:47:09.549Z"
-    },
     "WWwHcne": {
       "video_code": "WWwHcne",
       "title": "این پسربچه عجب فهم و شعوری داره ؟ خوشبخت زنی هست که آینده این پسربچه است",
@@ -194565,44 +194598,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-13T14:57:42.330Z"
-    },
-    "1TtnJJi": {
-      "video_code": "1TtnJJi",
-      "title": "لهجه حسن روشن برگشت: بر پدر مادر دشمنان بیرانوند لعنت!",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 3,
-      "duration": 18,
-      "visit_count": 22,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T15:37:45.723Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T15:37:45.723Z",
-          "value": 22
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "حسن جوهرچی",
-          "trendTitle": "حسن جوهرچی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 13 Dec 2026 07:00:00 -0800",
-          "trendKeywords": [
-            "حسن",
-            "جوهرچی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T15:38:08.311Z"
     },
     "djwhKEa": {
       "video_code": "djwhKEa",
@@ -215264,44 +215259,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T07:36:32.683Z"
     },
-    "JymUIuf": {
-      "video_code": "JymUIuf",
-      "title": "خلاصه بازی استقلال ۱-۰ صنعت نفت لیگ برتر ۱۴۰۵-۱۴۰۶",
-      "sender_name": "پرشین فیلم",
-      "category_id": 11,
-      "duration": 185,
-      "visit_count": 20,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-14T07:35:54.227Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T07:35:54.227Z",
-          "value": 20
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "نفت سفید",
-          "trendTitle": "نفت سفید",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 13 Dec 2026 22:00:00 -0800",
-          "trendKeywords": [
-            "نفت",
-            "سفید"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T07:36:32.684Z"
-    },
     "mXatT9Q": {
       "video_code": "mXatT9Q",
       "title": "نفت واقعا از چی درست شده؟",
@@ -222918,43 +222875,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T18:08:15.566Z"
     },
-    "hiwJH26": {
-      "video_code": "hiwJH26",
-      "title": "چه کسانی به حمایت از کاوه مدنی برخاستند",
-      "sender_name": "محمد هادی ریحانی",
-      "category_id": 1,
-      "duration": 180,
-      "visit_count": 9,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-14T18:07:59.451Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T18:07:59.451Z",
-          "value": 9
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "حمایت",
-          "trendTitle": "حمایت",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 09:40:00 -0800",
-          "trendKeywords": [
-            "حمایت"
-          ],
-          "page": 6
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T18:08:15.566Z"
-    },
     "GCeecpZ": {
       "video_code": "GCeecpZ",
       "title": "شادمهر عقیلی من از شاهزاده حمایت می کنم",
@@ -224434,43 +224354,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T18:08:15.570Z"
     },
-    "hMaEQUH": {
-      "video_code": "hMaEQUH",
-      "title": "آموزش نکات و مثال های بیشتر از انتگرال گیری با تغییر متغیر – ریاضیات برای اقتصاد ۱ – آکادمی نیک درس",
-      "sender_name": "آکادمی نیک درس",
-      "category_id": 7,
-      "duration": 1584,
-      "visit_count": 20,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T18:07:54.823Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T18:07:54.823Z",
-          "value": 20
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مثقال",
-          "trendTitle": "مثقال",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 14 Dec 2026 09:40:00 -0800",
-          "trendKeywords": [
-            "مثقال"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T18:08:15.570Z"
-    },
     "87Yh11n": {
       "video_code": "87Yh11n",
       "title": "مثال برای حروف الفبا فارسی",
@@ -224734,44 +224617,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T18:27:02.653Z"
     },
-    "dhjpOTq": {
-      "video_code": "dhjpOTq",
-      "title": "فیلم با مدیر برنامه ام تماس بگیر! Call My Agent! The Movie زیرنویس فارسی",
-      "sender_name": "امیر",
-      "category_id": 3,
-      "duration": 6717,
-      "visit_count": 18,
-      "create_date": " ۴ هفته پیش",
-      "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-14T18:26:45.294Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T18:26:45.294Z",
-          "value": 18
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مدیر کل",
-          "trendTitle": "مدیر کل",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:00:00 -0800",
-          "trendKeywords": [
-            "مدیر",
-            "کل"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T18:27:02.654Z"
-    },
     "BfEdngf": {
       "video_code": "BfEdngf",
       "title": "فیلم/ معرفی سامانه ۱۳۶ بازرسی کل کشور از زبان آقای قاضی",
@@ -224883,45 +224728,6 @@
             "کل"
           ],
           "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:07:08.160Z"
-    },
-    "dJxUnVq": {
-      "video_code": "dJxUnVq",
-      "title": "فیلم/ بازدید فرمانده کل سپاه از یکی از شهرهای موشکی",
-      "sender_name": "امیر",
-      "category_id": 3,
-      "duration": 318,
-      "visit_count": 15,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:06:29.238Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:06:29.238Z",
-          "value": 15
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیر کل",
-          "trendTitle": "سریال مدیر کل",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:10:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیر",
-            "کل"
-          ],
-          "page": 4
         }
       ],
       "lastTrendMatchedAt": "2026-12-14T20:07:08.160Z"
@@ -226457,44 +226263,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T20:07:08.168Z"
     },
-    "eYRBy05": {
-      "video_code": "eYRBy05",
-      "title": "دیدنی 1584 امید و مجید جت اسکی در سد لتیان",
-      "sender_name": "قاسم",
-      "category_id": 22,
-      "duration": 89,
-      "visit_count": 14,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:06:48.615Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:06:48.615Z",
-          "value": 14
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "امید نورافکن",
-          "trendTitle": "امید نورافکن",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "امید",
-            "نورافکن"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:07:08.168Z"
-    },
     "JNeNgpo": {
       "video_code": "JNeNgpo",
       "title": "پت و مت 6- با امید، خلاقیت و همکاری می توان دوباره تلاش کرد",
@@ -226627,44 +226395,6 @@
         {
           "at": "2026-12-14T20:06:48.615Z",
           "value": 38
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "امید نورافکن",
-          "trendTitle": "امید نورافکن",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "امید",
-            "نورافکن"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:07:08.168Z"
-    },
-    "b4X9c1G": {
-      "video_code": "b4X9c1G",
-      "title": "پت و مت 9 - با امید، خلاقیت و همکاری می توان دوباره تلاش کرد",
-      "sender_name": "Nimi Honar",
-      "category_id": 21,
-      "duration": 524,
-      "visit_count": 20,
-      "create_date": " ۴ هفته پیش",
-      "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:06:48.615Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:06:48.615Z",
-          "value": 20
         }
       ],
       "playMetricHistory": [],
@@ -227065,44 +226795,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T20:07:08.168Z"
     },
-    "VCHrFLQ": {
-      "video_code": "VCHrFLQ",
-      "title": "فیلم/ گل محمدی: بدون هیچ درنگی پیشنهاد تیم ملی امید را قبول کردم",
-      "sender_name": "امیر",
-      "category_id": 11,
-      "duration": 81,
-      "visit_count": 22,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:06:51.834Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:06:51.834Z",
-          "value": 22
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "امید نورافکن",
-          "trendTitle": "امید نورافکن",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "امید",
-            "نورافکن"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:07:08.168Z"
-    },
     "ApDen9n": {
       "video_code": "ApDen9n",
       "title": "انیمیشن هوش مصنوعی سکانس دوم سریال مربای امید",
@@ -227197,44 +226889,6 @@
         {
           "at": "2026-12-14T20:06:53.368Z",
           "value": 73
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "امید نورافکن",
-          "trendTitle": "امید نورافکن",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "امید",
-            "نورافکن"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:07:08.169Z"
-    },
-    "jwcmJbS": {
-      "video_code": "jwcmJbS",
-      "title": "پت و مت 7 - با امید، خلاقیت و همکاری می توان دوباره تلاش کرد",
-      "sender_name": "Nimi Honar",
-      "category_id": 21,
-      "duration": 502,
-      "visit_count": 20,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:06:53.368Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:06:53.368Z",
-          "value": 20
         }
       ],
       "playMetricHistory": [],
@@ -227749,82 +227403,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T20:07:08.170Z"
     },
-    "UrJnkx9": {
-      "video_code": "UrJnkx9",
-      "title": "لحظه سکته مرحوم امید جهان حین کنسرت",
-      "sender_name": "setareh",
-      "category_id": 9,
-      "duration": 12,
-      "visit_count": 20,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:06:58.201Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:06:58.201Z",
-          "value": 20
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "امید نورافکن",
-          "trendTitle": "امید نورافکن",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "امید",
-            "نورافکن"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:07:08.170Z"
-    },
-    "Gy1cRpw": {
-      "video_code": "Gy1cRpw",
-      "title": "سوپرگل امید، گل سوم سپاهان به مس شهربابک",
-      "sender_name": "شیرزاد TV",
-      "category_id": 11,
-      "duration": 44,
-      "visit_count": 20,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:06:59.259Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:06:59.259Z",
-          "value": 20
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "امید نورافکن",
-          "trendTitle": "امید نورافکن",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "امید",
-            "نورافکن"
-          ],
-          "page": 9
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:07:08.170Z"
-    },
     "ttWpirI": {
       "video_code": "ttWpirI",
       "title": "کلیپ زیبای عاشقانه با آهنگ «دردت بجونم» با صدای امید افخم // ویژه وضعیت و استوری های عاشقانه",
@@ -227897,44 +227475,6 @@
             "نورافکن"
           ],
           "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:07:08.171Z"
-    },
-    "SrTIn4O": {
-      "video_code": "SrTIn4O",
-      "title": "امید معلم : اگر کسی سند یا مدرکی دارد نشان دهد",
-      "sender_name": "ویدیو کده",
-      "category_id": 7,
-      "duration": 2186,
-      "visit_count": 20,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:07:01.773Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:07:01.773Z",
-          "value": 20
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "امید نورافکن",
-          "trendTitle": "امید نورافکن",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "امید",
-            "نورافکن"
-          ],
-          "page": 11
         }
       ],
       "lastTrendMatchedAt": "2026-12-14T20:07:08.171Z"
@@ -228167,158 +227707,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T20:07:08.172Z"
     },
-    "2BLV78x": {
-      "video_code": "2BLV78x",
-      "title": "دیدنی 1284 امید و مجید مهاجرانی من چادری",
-      "sender_name": "قاسم",
-      "category_id": 3,
-      "duration": 22,
-      "visit_count": 22,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:07:04.622Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:07:04.622Z",
-          "value": 22
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "امید نورافکن",
-          "trendTitle": "امید نورافکن",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "امید",
-            "نورافکن"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:07:08.172Z"
-    },
-    "3anOixX": {
-      "video_code": "3anOixX",
-      "title": "دیدنی 1308 امید و مجید سخنگوی وزیر خارجه قطر",
-      "sender_name": "قاسم",
-      "category_id": 1,
-      "duration": 38,
-      "visit_count": 21,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:07:04.622Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:07:04.622Z",
-          "value": 21
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "امید نورافکن",
-          "trendTitle": "امید نورافکن",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "امید",
-            "نورافکن"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:07:08.172Z"
-    },
-    "airjyKt": {
-      "video_code": "airjyKt",
-      "title": "دیدنی 1254 امید و مجید فوری فوری فراخوان",
-      "sender_name": "قاسم",
-      "category_id": 22,
-      "duration": 106,
-      "visit_count": 21,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:07:04.622Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:07:04.622Z",
-          "value": 21
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "امید نورافکن",
-          "trendTitle": "امید نورافکن",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "امید",
-            "نورافکن"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:07:08.172Z"
-    },
-    "twCMo5Q": {
-      "video_code": "twCMo5Q",
-      "title": "دیدنی 1285 امید و مجید مذاکره تنها راه نجات",
-      "sender_name": "قاسم",
-      "category_id": 3,
-      "duration": 41,
-      "visit_count": 20,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:07:05.921Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:07:05.921Z",
-          "value": 20
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "امید نورافکن",
-          "trendTitle": "امید نورافکن",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "امید",
-            "نورافکن"
-          ],
-          "page": 14
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:07:08.172Z"
-    },
     "qoF9UFO": {
       "video_code": "qoF9UFO",
       "title": "دیدنی 1286 امید و مجید ترامپ تعرفه علیه بیش",
@@ -228395,81 +227783,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T20:07:08.172Z"
     },
-    "yzNH4Sj": {
-      "video_code": "yzNH4Sj",
-      "title": "دیدنی 1294 امید و مجید تغییر رویکرد صدا و سیما",
-      "sender_name": "قاسم",
-      "category_id": 1,
-      "duration": 106,
-      "visit_count": 21,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:07:07.096Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:07:07.096Z",
-          "value": 21
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "امید نورافکن",
-          "trendTitle": "امید نورافکن",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "امید",
-            "نورافکن"
-          ],
-          "page": 15
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:07:08.172Z"
-    },
-    "eSRqXhp": {
-      "video_code": "eSRqXhp",
-      "title": "رضا عطاران 19 سال پیش حرکت خاتمی رابازی کرده بود.mp4",
-      "sender_name": "محمد",
-      "category_id": 1,
-      "duration": 17,
-      "visit_count": 20,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:26:06.302Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:26:06.302Z",
-          "value": 20
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "خاتمی",
-          "trendTitle": "خاتمی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 14 Dec 2026 11:50:00 -0800",
-          "trendKeywords": [
-            "خاتمی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:26:46.803Z"
-    },
     "ixss7ks": {
       "video_code": "ixss7ks",
       "title": "خلاصه بازی آلکمار 1 - یوونتوس 2 (گزارش اختصاصی )",
@@ -228543,44 +227856,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-14T20:26:46.813Z"
-    },
-    "7Q58JTm": {
-      "video_code": "7Q58JTm",
-      "title": "ضبط از شرکت پایونر",
-      "sender_name": "امیر",
-      "category_id": 25,
-      "duration": 19,
-      "visit_count": 9,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:26:27.677Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:26:27.677Z",
-          "value": 9
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "شرکت سایپا",
-          "trendTitle": "شرکت سایپا",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:10:00 -0800",
-          "trendKeywords": [
-            "شرکت",
-            "سایپا"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:26:46.827Z"
     },
     "qjrmjnT": {
       "video_code": "qjrmjnT",
@@ -228962,82 +228237,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T20:26:46.828Z"
     },
-    "z4a6dPV": {
-      "video_code": "z4a6dPV",
-      "title": "بهترین شرکت خدمات پرستاری",
-      "sender_name": "Nurse Parsian",
-      "category_id": 30,
-      "duration": 36,
-      "visit_count": 19,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:26:32.267Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:26:32.267Z",
-          "value": 19
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "شرکت سایپا",
-          "trendTitle": "شرکت سایپا",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:10:00 -0800",
-          "trendKeywords": [
-            "شرکت",
-            "سایپا"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:26:46.828Z"
-    },
-    "oI06qmm": {
-      "video_code": "oI06qmm",
-      "title": "تصاویر آتش سوزی گسترده در شرکت دارویی ساوه",
-      "sender_name": "امیرسالم",
-      "category_id": 1,
-      "duration": 8,
-      "visit_count": 19,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:26:33.350Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:26:33.350Z",
-          "value": 19
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "شرکت سایپا",
-          "trendTitle": "شرکت سایپا",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:10:00 -0800",
-          "trendKeywords": [
-            "شرکت",
-            "سایپا"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:26:46.828Z"
-    },
     "cTc4Gb6": {
       "video_code": "cTc4Gb6",
       "title": "فیلم/ تشکیل ۷۱ پرونده مربوط به شرکت های موسوم به تراستی ها",
@@ -229304,44 +228503,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T20:26:46.829Z"
     },
-    "y6vm3SI": {
-      "video_code": "y6vm3SI",
-      "title": "کل کل فوتبالی🤣🤣🤣🏟️🏟️",
-      "sender_name": "فرزاد",
-      "category_id": 11,
-      "duration": 9,
-      "visit_count": 9,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-14T20:26:43.883Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T20:26:43.883Z",
-          "value": 9
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مدیر کل",
-          "trendTitle": "مدیر کل",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 14 Dec 2026 10:00:00 -0800",
-          "trendKeywords": [
-            "مدیر",
-            "کل"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T20:26:46.834Z"
-    },
     "Co6eklP": {
       "video_code": "Co6eklP",
       "title": "وقتی دانش آموز ادای مدیر مدرسه را در میاره",
@@ -229379,8 +228540,920 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-14T20:26:46.834Z"
+    },
+    "1MkSwNB": {
+      "video_code": "1MkSwNB",
+      "title": "خوشحالی بازیکنان وسرمربی باشگاه استقلال تهران بردبرابرگل گهر",
+      "sender_name": "رضا داوری",
+      "category_id": 4,
+      "duration": 68,
+      "visit_count": 43,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:46:53.222Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:46:53.222Z",
+          "value": 43
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.766Z"
+    },
+    "NNSZQZr": {
+      "video_code": "NNSZQZr",
+      "title": "شبنم/قسمت جدید/یک شب در تاریکی مطلق باشگاه موندم؛ولی یکی تو باشگاه بود(پارت اول)",
+      "sender_name": "AHIL",
+      "category_id": 3,
+      "duration": 1407,
+      "visit_count": 36,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:46:53.222Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:46:53.222Z",
+          "value": 36
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.767Z"
+    },
+    "xWBa4Pg": {
+      "video_code": "xWBa4Pg",
+      "title": "خلاصه بازی استقلال 1 - صنعت نفت 0 - لیگ برتر ایران - هفته 14 (شنبه 7 آذر)",
+      "sender_name": "سریالها",
+      "category_id": 11,
+      "duration": 185,
+      "visit_count": 51,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:46:54.585Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:46:54.585Z",
+          "value": 51
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.767Z"
+    },
+    "QppLwZm": {
+      "video_code": "QppLwZm",
+      "title": "فیلم سینمایی باشگاه مشت زنی دوبله فارسی ۱۹۹۹",
+      "sender_name": "هجران وطن",
+      "category_id": 3,
+      "duration": 8056,
+      "visit_count": 32,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:46:59.139Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:46:59.139Z",
+          "value": 32
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.769Z"
+    },
+    "iXNSCmz": {
+      "video_code": "iXNSCmz",
+      "title": "مدل موی جمع( مناسب باشگاه) / ایده / ترفند/ مدل مو / استایل / میکاپ",
+      "sender_name": "همچی _اینجاست ۴",
+      "category_id": 7,
+      "duration": 39,
+      "visit_count": 123,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:46:59.139Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:46:59.139Z",
+          "value": 123
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.769Z"
+    },
+    "opPrR9e": {
+      "video_code": "opPrR9e",
+      "title": "خلاصه بازی استقلال یک صنعت نفت آبادان صفر لیگ برتر فوتبال",
+      "sender_name": "عبدالله قنبری نژاد بهبهان",
+      "category_id": 11,
+      "duration": 388,
+      "visit_count": 25,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:01.535Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:47:01.535Z",
+          "value": 25
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.770Z"
+    },
+    "LHpQoFZ": {
+      "video_code": "LHpQoFZ",
+      "title": "گل اول استقلال به صنعت نفت توسط اسلامی",
+      "sender_name": "شیرزاد TV",
+      "category_id": 11,
+      "duration": 37,
+      "visit_count": 11,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:01.535Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:47:01.535Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.771Z"
+    },
+    "0gIDER4": {
+      "video_code": "0gIDER4",
+      "title": "طنز خنده دار گنده گو باشگاه",
+      "sender_name": "فقط برای خنده (only for laugh)",
+      "category_id": 6,
+      "duration": 21,
+      "visit_count": 14,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:01.535Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:47:01.535Z",
+          "value": 14
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.771Z"
+    },
+    "W1QHorQ": {
+      "video_code": "W1QHorQ",
+      "title": "منصور پور حیدری پدر استقلال روحت شاد پدر",
+      "sender_name": "مجید",
+      "category_id": 11,
+      "duration": 101,
+      "visit_count": 12,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:02.795Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:47:02.795Z",
+          "value": 12
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.771Z"
+    },
+    "Dad92Wn": {
+      "video_code": "Dad92Wn",
+      "title": "ارسال دقیق آسانی العین ۰-[۱] استقلال",
+      "sender_name": "منتخب فیلو¹✅",
+      "category_id": 11,
+      "duration": 34,
+      "visit_count": 14,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:02.795Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:47:02.795Z",
+          "value": 14
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.771Z"
+    },
+    "7VLEyWO": {
+      "video_code": "7VLEyWO",
+      "title": "خلاصه بازی العین 1 - استقلال 1",
+      "sender_name": "شیرزاد TV",
+      "category_id": 11,
+      "duration": 197,
+      "visit_count": 18,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:04.051Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:47:04.051Z",
+          "value": 18
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.772Z"
+    },
+    "mxabDMk": {
+      "video_code": "mxabDMk",
+      "title": "فیلم/ خلاصه دیدار العین ۱ - استقلال ۱",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 197,
+      "visit_count": 15,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:04.051Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:47:04.051Z",
+          "value": 15
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.772Z"
+    },
+    "E8n00Zu": {
+      "video_code": "E8n00Zu",
+      "title": "خلاصه بازی العین 1 - استقلال 1 لیگ نخبگان 1405",
+      "sender_name": "اینجا همه چی درهمه",
+      "category_id": 11,
+      "duration": 197,
+      "visit_count": 11,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:04.051Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:47:04.051Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.772Z"
+    },
+    "HY65SKx": {
+      "video_code": "HY65SKx",
+      "title": "خلاصه بازی استقلال باالعین امارات توخونه العین",
+      "sender_name": "Jamahid Edalat",
+      "category_id": 11,
+      "duration": 156,
+      "visit_count": 12,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:04.051Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:47:04.051Z",
+          "value": 12
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.772Z"
+    },
+    "wIANuMM": {
+      "video_code": "wIANuMM",
+      "title": "فیلم/ گل اول العین به استقلال توسط پالاسیوس",
+      "sender_name": "امیر",
+      "category_id": 11,
+      "duration": 23,
+      "visit_count": 13,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:04.051Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:47:04.051Z",
+          "value": 13
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.772Z"
+    },
+    "IK92HoM": {
+      "video_code": "IK92HoM",
+      "title": "فیلم/ گل اول العین به استقلال توسط پالاسیوس",
+      "sender_name": "امیرسالم",
+      "category_id": 11,
+      "duration": 23,
+      "visit_count": 13,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:04.051Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:47:04.051Z",
+          "value": 13
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.772Z"
+    },
+    "tfE2Dvk": {
+      "video_code": "tfE2Dvk",
+      "title": "فیلم/ خلاصه دیدار العین ۱ - استقلال ۱",
+      "sender_name": "امیر",
+      "category_id": 3,
+      "duration": 197,
+      "visit_count": 16,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:04.051Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:47:04.051Z",
+          "value": 16
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.772Z"
+    },
+    "dE3wrxB": {
+      "video_code": "dE3wrxB",
+      "title": "باب اسفنجی - باشگاه باب اسفنجی - سریالهاپلاس",
+      "sender_name": "سریالها",
+      "category_id": 21,
+      "duration": 654,
+      "visit_count": 25,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:47:07.159Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:47:07.159Z",
+          "value": 25
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "باشگاه استقلال",
+          "trendTitle": "باشگاه استقلال",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "استقلال"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.773Z"
+    },
+    "GvRsE6v": {
+      "video_code": "GvRsE6v",
+      "title": "منتظرِ برگشت طوفانیش باش.⚡️/ سکانسی از سریال زخم کاری / جدید / فیلم / معرفی سریال",
+      "sender_name": "همچی _اینجاست ۴",
+      "category_id": 3,
+      "duration": 11,
+      "visit_count": 39,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:46:58.256Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:46:58.256Z",
+          "value": 39
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "تالاخادزه برگشت",
+          "trendTitle": "لاشا تالاخادزه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:00:00 -0800",
+          "trendKeywords": [
+            "لاشا",
+            "تالاخادزه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.777Z"
+    },
+    "iZshS6A": {
+      "video_code": "iZshS6A",
+      "title": "دید هیشکی مثه من نمیشه برگشت و miss میشی",
+      "sender_name": "Kayan",
+      "category_id": 9,
+      "duration": 16,
+      "visit_count": 17,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:46:58.256Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:46:58.256Z",
+          "value": 17
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "تالاخادزه برگشت",
+          "trendTitle": "لاشا تالاخادزه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:00:00 -0800",
+          "trendKeywords": [
+            "لاشا",
+            "تالاخادزه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.780Z"
+    },
+    "EVIqQSV": {
+      "video_code": "EVIqQSV",
+      "title": "و بله بالاخره عشقتون وینی برگشت🤣🤣",
+      "sender_name": "امین",
+      "category_id": 4,
+      "duration": 110,
+      "visit_count": 144,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:46:58.256Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:46:58.256Z",
+          "value": 144
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "تالاخادزه برگشت",
+          "trendTitle": "لاشا تالاخادزه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:00:00 -0800",
+          "trendKeywords": [
+            "لاشا",
+            "تالاخادزه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.780Z"
+    },
+    "qvhvMlR": {
+      "video_code": "qvhvMlR",
+      "title": "مصاحبه با فردی که از مرگ برگشت ‼️😨",
+      "sender_name": "☠️ وحشــتـــــــــ انگـــــــــیز ☠️",
+      "category_id": 1,
+      "duration": 2084,
+      "visit_count": 37,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:46:58.256Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:46:58.256Z",
+          "value": 37
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "تالاخادزه برگشت",
+          "trendTitle": "لاشا تالاخادزه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:00:00 -0800",
+          "trendKeywords": [
+            "لاشا",
+            "تالاخادزه"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.781Z"
+    },
+    "ZXNqBxT": {
+      "video_code": "ZXNqBxT",
+      "title": "کلیپ طنز سینمایی . برگشت عمل",
+      "sender_name": "d1400",
+      "category_id": 6,
+      "duration": 10,
+      "visit_count": 31,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:46:59.584Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:46:59.584Z",
+          "value": 31
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "تالاخادزه برگشت",
+          "trendTitle": "لاشا تالاخادزه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:00:00 -0800",
+          "trendKeywords": [
+            "لاشا",
+            "تالاخادزه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.781Z"
+    },
+    "p85Jcuy": {
+      "video_code": "p85Jcuy",
+      "title": "با پسرم یه خرده دعوا کرده بودیم، از مدرسه برگشت و اینجوری باهام آشتی کرد",
+      "sender_name": "احمدکیاستی",
+      "category_id": 6,
+      "duration": 22,
+      "visit_count": 41,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-14T20:46:59.584Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-14T20:46:59.584Z",
+          "value": 41
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "تالاخادزه برگشت",
+          "trendTitle": "لاشا تالاخادزه",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 14 Dec 2026 12:00:00 -0800",
+          "trendKeywords": [
+            "لاشا",
+            "تالاخادزه"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-14T20:47:18.781Z"
     }
   },
-  "totalPagesFetched": 52128,
-  "totalVideosSeen": 685537
+  "totalPagesFetched": 52177,
+  "totalVideosSeen": 686059
 }
