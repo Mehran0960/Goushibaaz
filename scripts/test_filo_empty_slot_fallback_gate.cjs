@@ -50,4 +50,44 @@ assert.equal(evaluateEmptySlotFallback({
   externalStepOutcome: 'failure', externalDue: true, now
 }).eligible, false, 'stale or out-of-order empty-source evidence must be rejected');
 
+const readOnlyDiscovery = evaluateEmptySlotFallback({
+  nativeReport,
+  externalState: {
+    externalDiscovery: {
+      checkedAt: new Date(nativeAt + 2 * 60 * 1000).toISOString(),
+      publicationAttempted: false
+    }
+  },
+  externalDue: false,
+  externalDiscoveryDue: true,
+  externalDiscoveryStepOutcome: 'success',
+  externalDiscoveryEligibleCandidateCount: '0',
+  now
+});
+assert.equal(readOnlyDiscovery.eligible, true,
+  'a fresh read-only licensed-source discovery with zero eligible candidates can confirm an empty slot');
+
+assert.equal(evaluateEmptySlotFallback({
+  nativeReport,
+  externalState: {
+    externalDiscovery: {
+      checkedAt: new Date(nativeAt + 2 * 60 * 1000).toISOString(),
+      publicationAttempted: false
+    }
+  },
+  externalDue: false,
+  externalDiscoveryDue: true,
+  externalDiscoveryStepOutcome: 'success',
+  externalDiscoveryEligibleCandidateCount: '1',
+  now
+}).eligible, false, 'a read-only discovery with any eligible video must block native fallback');
+
+assert.equal(evaluateEmptySlotFallback({
+  nativeReport: { ...nativeReport, createdAt: new Date(nativeAt - 45 * 60 * 1000).toISOString() },
+  externalState,
+  externalStepOutcome: 'failure',
+  externalDue: true,
+  now
+}).eligible, false, 'stale native empty-slot evidence must block fallback');
+
 console.log('FILO_EMPTY_SLOT_FALLBACK_GATE_TESTS_OK');
