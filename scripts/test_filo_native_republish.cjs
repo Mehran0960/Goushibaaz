@@ -36,6 +36,7 @@ const {
   getPublishBodyParam,
   setPublishBodyParam,
   setAndVerifyFiloCheckbox,
+  inspectNativeAudienceControlAvailability,
   serializeFiloPublishRequestBody,
   setJsonPublishBodyField,
   safeApiDiagnosticValue,
@@ -3262,7 +3263,7 @@ async function testNativeAudienceCheckboxes() {
     // while leaving its associated label as the only clickable control.
     const hiddenInputPage = await browser.newPage();
     await hiddenInputPage.setContent(`
-      <label><input id="hiddenKids" type="checkbox" style="display:none" checked> این ویدیو مخصوص کودکان ساخته شده است</label>
+      <label><input id="hiddenKids" type="checkbox" style="display:none" checked> این ویدیو اختصاصی برای بچه‌ها ساخته شده است</label>
       <label><input id="hiddenAge" type="checkbox" style="display:none" checked> این ویدیو برای افراد زیر ۱۸ سال مناسب است</label>
       <label><input id="comments" type="checkbox" checked> اجازه ثبت نظر</label>
     `);
@@ -3274,6 +3275,9 @@ async function testNativeAudienceCheckboxes() {
     assert.equal(await hiddenInputPage.locator('#hiddenAge').isChecked(), false);
     assert.equal(await hiddenInputPage.locator('#comments').isChecked(), true,
       'unrelated settings must remain unchanged');
+    assert.deepEqual(await inspectNativeAudienceControlAvailability(hiddenInputPage),
+      { madeForKids: true, over18: true },
+      'hidden checkboxes with Persian audience labels, including بچه‌ها, must count as available controls');
     await hiddenInputPage.close();
 
     // The live native repost route can omit audience controls entirely. In that
@@ -3291,6 +3295,9 @@ async function testNativeAudienceCheckboxes() {
       'the native repost route may omit the age control');
     assert.equal(await repostPage.locator('#hasComment').isChecked(), true,
       'the comments checkbox must remain untouched when audience controls are absent');
+    assert.deepEqual(await inspectNativeAudienceControlAvailability(repostPage),
+      { madeForKids: false, over18: false },
+      'a repost form with only the comments checkbox must report audience controls as truly absent');
     await repostPage.close();
   } finally {
     await browser.close();
