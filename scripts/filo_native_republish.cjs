@@ -1649,6 +1649,9 @@ function evaluateLastResortFallbackGate({
   const prior = Date.parse(previousFallbackAt || '');
   const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
   const minGap = Math.max(0, Number(minimumGapMs) || MIN_PUBLISH_GAP_MS);
+  if (Number.isFinite(prior) && prior > nowMs + 60_000) {
+    return { allowed: false, reason: 'previous_empty_slot_fallback_timestamp_is_in_the_future' };
+  }
   if (Number.isFinite(prior) && prior <= nowMs && nowMs - prior < minGap) {
     return {
       allowed: false,
