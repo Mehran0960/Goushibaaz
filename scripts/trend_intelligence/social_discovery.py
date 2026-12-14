@@ -1299,6 +1299,12 @@ def attach_view_trajectory(results, previous_items, now):
                 item["views_delta_last_interval"] = None
                 item["views_measurement_interval_hours"] = None
                 item["views_acceleration_per_hour2"] = 0.0
+                item["likes_velocity_per_hour"] = 0.0
+                item["likes_velocity_kind"] = "stale_trusted_metric"
+                item["likes_acceleration_per_hour2"] = 0.0
+                item["comments_velocity_per_hour"] = 0.0
+                item["comments_velocity_kind"] = "stale_trusted_metric"
+                item["comments_acceleration_per_hour2"] = 0.0
                 stale_trusted_count += 1
                 continue
 
