@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-14T07:36:34.449Z",
-  "trendsFetchedAt": "2026-12-14T07:35:28.801Z",
+  "updatedAt": "2026-12-14T07:56:31.666Z",
+  "trendsFetchedAt": "2026-12-14T07:55:55.288Z",
   "trends": [
     {
       "title": "ساعات کاری",
@@ -12,7 +12,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sun, 13 Dec 2026 23:00:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "ابلاغیه",
@@ -21,18 +21,6 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sun, 13 Dec 2026 22:10:00 -0800",
-      "ageHours": 1.4
-    },
-    {
-      "title": "پایگاه هوایی علی السالم",
-      "keywords": [
-        "پایگاه",
-        "هوایی",
-        "علی",
-        "السالم"
-      ],
-      "traffic": 2000,
-      "publishedAt": "Sun, 13 Dec 2026 21:50:00 -0800",
       "ageHours": 1.8
     },
     {
@@ -43,7 +31,20 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 13 Dec 2026 22:50:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.1
+    },
+    {
+      "title": "ساعت کاری بانک ها آذر ۱۴۰۵",
+      "keywords": [
+        "ساعت",
+        "کاری",
+        "بانک",
+        "آذر",
+        "۱۴۰۵"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 13 Dec 2026 23:00:00 -0800",
+      "ageHours": 0.9
     },
     {
       "title": "قیمت لوکانو l5",
@@ -54,7 +55,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 13 Dec 2026 22:20:00 -0800",
-      "ageHours": 1.3
+      "ageHours": 1.6
     },
     {
       "title": "تیم",
@@ -63,7 +64,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 13 Dec 2026 22:00:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "نفت سفید",
@@ -73,7 +74,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 13 Dec 2026 22:00:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "جام جهانی فوتبال زیر ۱۷ سال",
@@ -87,7 +88,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 13 Dec 2026 23:00:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "آنر",
@@ -96,7 +97,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 13 Dec 2026 22:50:00 -0800",
-      "ageHours": 0.8
+      "ageHours": 1.1
     },
     {
       "title": "مجلس خبرگان رهبری",
@@ -107,7 +108,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 13 Dec 2026 22:00:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     }
   ],
   "queries": {
@@ -1365,30 +1366,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-11T08:06:01.606Z"
     },
-    "اخبار روز": {
-      "query": "اخبار روز",
-      "normalized": "اخبار روز",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 365,
-      "createdAt": "2026-12-11T05:25:45.021Z",
-      "lastAttemptAt": "2026-12-11T06:46:38.519Z",
-      "lastError": null,
-      "trendTitle": "اخبار روز",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-      "trendKeywords": [
-        "اخبار",
-        "روز"
-      ],
-      "lastTrendSeenAt": "2026-12-11T07:45:43.466Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-11T06:46:38.519Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-11T06:46:38.519Z"
-    },
     "حقوق کارمندان در سال ۱۴۰۶": {
       "query": "حقوق کارمندان در سال ۱۴۰۶",
       "normalized": "حقوق کارمندان در سال ۱۴۰۶",
@@ -1974,50 +1951,6 @@
       "completedAt": "2026-12-11T09:05:49.738Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-11T09:05:49.738Z"
-    },
-    "یخبندان کرمانشاه تا جمعه ادامه دارد ثبت دمای ۱۱ درجه زیر صفر در سرمست": {
-      "query": "یخبندان کرمانشاه تا جمعه ادامه دارد/ ثبت دمای ۱۱ درجه زیر صفر در «سرمست»",
-      "normalized": "یخبندان کرمانشاه تا جمعه ادامه دارد ثبت دمای ۱۱ درجه زیر صفر در سرمست",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-11T07:45:43.466Z",
-      "lastAttemptAt": "2026-12-11T07:46:23.514Z",
-      "lastError": null,
-      "trendTitle": "اخبار روز",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-      "trendKeywords": [
-        "اخبار",
-        "روز"
-      ],
-      "lastTrendSeenAt": "2026-12-11T07:45:43.466Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-11T07:46:23.514Z"
-    },
-    "دمای هوای بیشتر شهرهای استان کرمانشاه امشب به زیر صفر درجه می رسد": {
-      "query": "دمای هوای بیشتر شهرهای استان کرمانشاه امشب به زیر صفر درجه می‌رسد",
-      "normalized": "دمای هوای بیشتر شهرهای استان کرمانشاه امشب به زیر صفر درجه می رسد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-11T07:45:43.466Z",
-      "lastAttemptAt": "2026-12-11T07:46:23.514Z",
-      "lastError": null,
-      "trendTitle": "اخبار روز",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-      "trendKeywords": [
-        "اخبار",
-        "روز"
-      ],
-      "lastTrendSeenAt": "2026-12-11T07:45:43.466Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-11T07:46:23.514Z"
     },
     "تعطیلی مدارس خراسان رضوی": {
       "query": "تعطیلی مدارس خراسان رضوی",
@@ -3185,7 +3118,7 @@
       "trendKeywords": [
         "تیم"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.683Z",
@@ -19045,10 +18978,10 @@
       "normalized": "مظفری زاده نمی توانم در برابر اجحاف به تراکتور سکوت کنم پای صحبت هایم هستم",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-13T05:58:35.027Z",
-      "lastAttemptAt": "2026-12-14T06:47:11.893Z",
+      "lastAttemptAt": "2026-12-14T07:56:29.509Z",
       "lastError": null,
       "trendTitle": "ابلاغیه",
       "trendTraffic": 2000,
@@ -19056,12 +18989,12 @@
       "trendKeywords": [
         "ابلاغیه"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-14T06:47:11.893Z",
+      "completedAt": "2026-12-14T07:56:29.509Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-14T06:47:11.893Z"
+      "lastRefreshAt": "2026-12-14T07:56:29.509Z"
     },
     "بانک تجارت": {
       "query": "بانک تجارت",
@@ -23480,7 +23413,7 @@
         "ساعات",
         "کاری"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.683Z",
@@ -28573,7 +28506,7 @@
         "۱۷",
         "سال"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.683Z",
@@ -28754,7 +28687,7 @@
       "trendKeywords": [
         "تیم"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.683Z",
@@ -30107,7 +30040,7 @@
         "السالم"
       ],
       "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.683Z",
       "refreshOnly": false,
@@ -30133,7 +30066,7 @@
         "السالم"
       ],
       "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.683Z",
       "refreshOnly": false,
@@ -30312,7 +30245,7 @@
         "السالم"
       ],
       "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.683Z",
       "refreshOnly": false,
@@ -30398,7 +30331,7 @@
         "نفت",
         "سفید"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.687Z",
@@ -30422,7 +30355,7 @@
         "نفت",
         "سفید"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.687Z",
@@ -30446,7 +30379,7 @@
         "نفت",
         "سفید"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-14T07:36:32.687Z",
@@ -30456,12 +30389,12 @@
     "ابلاغیه": {
       "query": "ابلاغیه",
       "normalized": "ابلاغیه",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 23,
+      "pagesFetched": 7,
+      "videosSeen": 46,
       "createdAt": "2026-12-14T06:46:37.350Z",
-      "lastAttemptAt": "2026-12-14T06:47:11.895Z",
+      "lastAttemptAt": "2026-12-14T07:56:29.511Z",
       "lastError": null,
       "trendTitle": "ابلاغیه",
       "trendTraffic": 2000,
@@ -30469,20 +30402,22 @@
       "trendKeywords": [
         "ابلاغیه"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T06:47:11.895Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-14T07:56:29.511Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-14T07:56:29.511Z"
     },
     "بازخوانی همه اتفاقات روز جنجالی ورزشگاه مدرن و ناگهان دوباره دعوا": {
       "query": "بازخوانی همه اتفاقات روز جنجالی ورزشگاه مدرن؛ و ناگهان دوباره دعوا",
       "normalized": "بازخوانی همه اتفاقات روز جنجالی ورزشگاه مدرن و ناگهان دوباره دعوا",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-14T06:46:37.350Z",
-      "lastAttemptAt": "2026-12-14T06:47:11.895Z",
+      "lastAttemptAt": "2026-12-14T07:56:29.511Z",
       "lastError": null,
       "trendTitle": "ابلاغیه",
       "trendTraffic": 2000,
@@ -30490,10 +30425,12 @@
       "trendKeywords": [
         "ابلاغیه"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T06:47:11.895Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-14T07:56:29.511Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-14T07:56:29.511Z"
     },
     "سپاه پاسداران از حمله به پایگاه هوایی علی السالم کویت خبر داد": {
       "query": "سپاه پاسداران از حمله به پایگاه هوایی علی‌السالم کویت خبر داد",
@@ -30585,12 +30522,12 @@
     "قیمت لوکانو l5": {
       "query": "قیمت لوکانو l5",
       "normalized": "قیمت لوکانو l5",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-14T06:46:37.350Z",
-      "lastAttemptAt": "2026-12-14T06:47:11.895Z",
+      "lastAttemptAt": "2026-12-14T07:56:29.511Z",
       "lastError": null,
       "trendTitle": "قیمت لوکانو l5",
       "trendTraffic": 200,
@@ -30600,20 +30537,22 @@
         "لوکانو",
         "l5"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T06:47:11.895Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-14T07:56:29.511Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-14T07:56:29.511Z"
     },
     "شرایط فروش خودروهای لوکانو مکث موتور با تحویل ۱ ماهه جدول آذر ۱۴۰۵": {
       "query": "شرایط فروش خودروهای لوکانو مکث موتور با تحویل ۱ ماهه + جدول آذر ۱۴۰۵",
       "normalized": "شرایط فروش خودروهای لوکانو مکث موتور با تحویل ۱ ماهه جدول آذر ۱۴۰۵",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-14T06:46:37.350Z",
-      "lastAttemptAt": "2026-12-14T06:47:11.895Z",
+      "lastAttemptAt": "2026-12-14T07:56:29.511Z",
       "lastError": null,
       "trendTitle": "قیمت لوکانو l5",
       "trendTraffic": 200,
@@ -30623,20 +30562,22 @@
         "لوکانو",
         "l5"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T06:47:11.895Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-14T07:56:29.511Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-14T07:56:29.511Z"
     },
     "لوکانو l7 فلسفه طراحی با نگاهی به طبیعت و ماجراجویی": {
       "query": "لوکانو L7؛ فلسفه طراحی با نگاهی به طبیعت و ماجراجویی",
       "normalized": "لوکانو l7 فلسفه طراحی با نگاهی به طبیعت و ماجراجویی",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-14T06:46:37.350Z",
-      "lastAttemptAt": "2026-12-14T06:47:11.895Z",
+      "lastAttemptAt": "2026-12-14T07:56:29.511Z",
       "lastError": null,
       "trendTitle": "قیمت لوکانو l5",
       "trendTraffic": 200,
@@ -30646,20 +30587,22 @@
         "لوکانو",
         "l5"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T06:47:11.895Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-14T07:56:29.511Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-14T07:56:29.511Z"
     },
     "مجلس خبرگان رهبری": {
       "query": "مجلس خبرگان رهبری",
       "normalized": "مجلس خبرگان رهبری",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 6,
-      "videosSeen": 74,
+      "pagesFetched": 11,
+      "videosSeen": 145,
       "createdAt": "2026-12-14T06:46:37.350Z",
-      "lastAttemptAt": "2026-12-14T06:47:11.899Z",
+      "lastAttemptAt": "2026-12-14T07:56:29.514Z",
       "lastError": null,
       "trendTitle": "مجلس خبرگان رهبری",
       "trendTraffic": 100,
@@ -30669,20 +30612,22 @@
         "خبرگان",
         "رهبری"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T06:47:11.899Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-14T07:56:29.514Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-14T07:56:29.514Z"
     },
     "مخالفت عضو مجلس خبرگان با دف زنی زنان در اجلاس اکو رئیس جمهور حواسش به تصمیم سازانی که اطرافش هستند باشد": {
       "query": "مخالفت عضو مجلس خبرگان با دف زنی زنان در اجلاس اکو/ رئیس‌جمهور حواسش به تصمیم‌سازانی که اطرافش هستند باشد",
       "normalized": "مخالفت عضو مجلس خبرگان با دف زنی زنان در اجلاس اکو رئیس جمهور حواسش به تصمیم سازانی که اطرافش هستند باشد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-14T06:46:37.350Z",
-      "lastAttemptAt": "2026-12-14T06:47:11.899Z",
+      "lastAttemptAt": "2026-12-14T07:56:29.514Z",
       "lastError": null,
       "trendTitle": "مجلس خبرگان رهبری",
       "trendTraffic": 100,
@@ -30692,20 +30637,22 @@
         "خبرگان",
         "رهبری"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T06:47:11.899Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-14T07:56:29.514Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-14T07:56:29.514Z"
     },
     "حواشی سانسور دف نوازی مساله دف نیست": {
       "query": "حواشی سانسور ‌دف‌نوازی/ مساله «دف» نیست",
       "normalized": "حواشی سانسور دف نوازی مساله دف نیست",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-14T06:46:37.350Z",
-      "lastAttemptAt": "2026-12-14T06:47:11.899Z",
+      "lastAttemptAt": "2026-12-14T07:56:29.514Z",
       "lastError": null,
       "trendTitle": "مجلس خبرگان رهبری",
       "trendTraffic": 100,
@@ -30715,10 +30662,12 @@
         "خبرگان",
         "رهبری"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:05:40.147Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T06:47:11.899Z"
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-14T07:56:29.514Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-14T07:56:29.514Z"
     },
     "سپاه مدعی انهدام مرکز هدایت پهپادهای آمریکایی در کویت شد": {
       "query": "سپاه مدعی «انهدام» مرکز هدایت پهپادهای آمریکایی در کویت شد",
@@ -30825,7 +30774,7 @@
         "ساعات",
         "کاری"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.193Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.697Z"
@@ -30848,7 +30797,7 @@
         "کاری"
       ],
       "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.697Z"
     },
@@ -30869,7 +30818,7 @@
         "نخستوزیر",
         "اسرائیل"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.703Z"
@@ -30891,7 +30840,7 @@
         "نخستوزیر",
         "اسرائیل"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.703Z"
@@ -30913,7 +30862,7 @@
         "نخستوزیر",
         "اسرائیل"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.703Z"
@@ -30934,7 +30883,7 @@
       "trendKeywords": [
         "تیم"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.703Z"
@@ -30960,7 +30909,7 @@
         "۱۷",
         "سال"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.703Z"
@@ -30986,7 +30935,7 @@
         "۱۷",
         "سال"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.704Z"
@@ -31007,7 +30956,7 @@
       "trendKeywords": [
         "آنر"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.710Z"
@@ -31028,7 +30977,7 @@
       "trendKeywords": [
         "آنر"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.710Z"
@@ -31049,7 +30998,7 @@
       "trendKeywords": [
         "آنر"
       ],
-      "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.710Z"
@@ -31073,9 +31022,81 @@
         "رهبری"
       ],
       "lastTrendSeenAt": "2026-12-14T07:35:29.194Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-14T07:36:32.710Z"
+    },
+    "مصاحبه قدیمی خبر تغییر ساعت کاری ادارات را دوباره داغ کرد": {
+      "query": "مصاحبه قدیمی، خبر تغییر ساعت کاری ادارات را دوباره داغ کرد",
+      "normalized": "مصاحبه قدیمی خبر تغییر ساعت کاری ادارات را دوباره داغ کرد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-14T07:55:55.676Z",
+      "lastAttemptAt": "2026-12-14T07:56:29.514Z",
+      "lastError": null,
+      "trendTitle": "ساعات کاری",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Sun, 13 Dec 2026 23:00:00 -0800",
+      "trendKeywords": [
+        "ساعات",
+        "کاری"
+      ],
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-14T07:56:29.514Z"
+    },
+    "ساعت کاری بانک ها آذر ۱۴۰۵": {
+      "query": "ساعت کاری بانک ها آذر ۱۴۰۵",
+      "normalized": "ساعت کاری بانک ها آذر ۱۴۰۵",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-14T07:55:55.676Z",
+      "lastAttemptAt": "2026-12-14T07:56:29.514Z",
+      "lastError": null,
+      "trendTitle": "ساعت کاری بانک ها آذر ۱۴۰۵",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 13 Dec 2026 23:00:00 -0800",
+      "trendKeywords": [
+        "ساعت",
+        "کاری",
+        "بانک",
+        "آذر",
+        "۱۴۰۵"
+      ],
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-14T07:56:29.514Z"
+    },
+    "ساعت کاری بانک آذر ۱۴۰۵": {
+      "query": "ساعت کاری بانک آذر ۱۴۰۵",
+      "normalized": "ساعت کاری بانک آذر ۱۴۰۵",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-14T07:55:55.676Z",
+      "lastAttemptAt": "2026-12-14T07:56:29.514Z",
+      "lastError": null,
+      "trendTitle": "ساعت کاری بانک ها آذر ۱۴۰۵",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 13 Dec 2026 23:00:00 -0800",
+      "trendKeywords": [
+        "ساعت",
+        "کاری",
+        "بانک",
+        "آذر",
+        "۱۴۰۵"
+      ],
+      "lastTrendSeenAt": "2026-12-14T07:55:55.676Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-14T07:56:29.514Z"
     }
   },
   "items": {
@@ -230152,6 +230173,6 @@
       "lastTrendMatchedAt": "2026-12-14T07:36:32.710Z"
     }
   },
-  "totalPagesFetched": 50841,
-  "totalVideosSeen": 671733
+  "totalPagesFetched": 50862,
+  "totalVideosSeen": 671827
 }
