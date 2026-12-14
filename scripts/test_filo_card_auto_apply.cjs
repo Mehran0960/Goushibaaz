@@ -2,7 +2,7 @@
 
 const assert = require('node:assert/strict');
 const {
-  normalizeText, tokens, relevance, toStartTime, chooseCardTimes,
+  normalizeText, tokens, relevance, selectTargetWindow, toStartTime, chooseCardTimes,
   freePosition, buildVideoCard, hasFollowCard, hasVideoCard
 } = require('./filo_card_auto_apply.cjs');
 
@@ -22,3 +22,16 @@ assert.deepEqual(card.startTime,[0,0,20]);
 assert.equal(hasFollowCard([{type:'f'}]),true);
 assert.equal(hasVideoCard([card]),true);
 console.log('FILO_CARD_AUTO_APPLY_TESTS_PASSED');
+
+
+const records = Array.from({length: 250}, (_, index) => ({ code: String(index), at: 250 - index }));
+const windowA = selectTargetWindow(records, 1);
+const windowB = selectTargetWindow(records, 2);
+assert.equal(windowA.length, 120);
+assert.equal(windowA[0].code, "0");
+assert.equal(windowB[0].code, "0");
+assert.notDeepStrictEqual(windowA.slice(24).map(x => x.code), windowB.slice(24).map(x => x.code));
+const olderSeen = new Set([...windowA.slice(24), ...windowB.slice(24)].map(x => x.code));
+assert.ok(olderSeen.has("24"));
+assert.ok(olderSeen.has("119"));
+assert.ok(olderSeen.has("120") || olderSeen.has("121"));
