@@ -239,6 +239,11 @@ class AdditionalPlatformDiscoveryTests(unittest.TestCase):
             ("https://rutube.ru/video/a930fc3d073038eaf4fdc962e0e6b5cb/", "rutube"),
             ("https://vk.com/video-123_456", "vk"),
             ("https://www.threads.com/@creator/post/Abc_123", "threads"),
+            ("https://sharechat.com/video/abc12345", "sharechat"),
+            ("https://mojapp.in/@creator/video/abc12345", "moj"),
+            ("https://www.pexels.com/video/close-up-of-a-cat-12345/", "pexels"),
+            ("https://pixabay.com/videos/kitten-cat-cute-123456/", "pixabay"),
+            ("https://commons.wikimedia.org/wiki/File:Example_video.webm", "wikimedia_commons"),
         ]
         for url, expected in cases:
             with self.subTest(url=url):
@@ -249,7 +254,9 @@ class AdditionalPlatformDiscoveryTests(unittest.TestCase):
         urls = [
             "https://www.snapchat.com/creator", "https://likee.video/@creator",
             "https://www.kwai.com/@creator", "https://www.bilibili.com/",
-            "https://rutube.ru/", "https://vk.com/video", "https://www.threads.com/@creator"
+            "https://rutube.ru/", "https://vk.com/video", "https://www.threads.com/@creator",
+            "https://sharechat.com/", "https://mojapp.in/", "https://www.pexels.com/videos/",
+            "https://pixabay.com/videos/", "https://commons.wikimedia.org/wiki/Main_Page"
         ]
         for url in urls:
             with self.subTest(url=url):
@@ -263,7 +270,12 @@ class AdditionalPlatformDiscoveryTests(unittest.TestCase):
             ("site:bilibili.com/video 搞笑", "bilibili"),
             ("site:rutube.ru/video/ смешное", "rutube"),
             ("site:vk.com/video- клип", "vk"),
-            ("site:threads.com/@*/post/ video", "threads")
+            ("site:threads.com/@*/post/ video", "threads"),
+            ("site:sharechat.com/video/ funny", "sharechat"),
+            ("site:mojapp.in/ viral video", "moj"),
+            ("site:pexels.com/video/ vertical", "pexels"),
+            ("site:pixabay.com/videos/ nature", "pixabay"),
+            ("site:commons.wikimedia.org/wiki/File: webm", "wikimedia_commons")
         ]
         for query, expected in checks:
             with self.subTest(query=query):
