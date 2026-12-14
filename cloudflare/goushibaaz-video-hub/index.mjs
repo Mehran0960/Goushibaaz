@@ -307,7 +307,7 @@ function renderHome(catalog, canonical, catalogError, googleSiteVerification) {
     description: "فهرست موضوعی و پخش انتخابی ویدئوهای عمومی گوشی‌باز؛ با پلیر رسمی فیلو.",
     canonical,
     googleSiteVerification,
-    robots: group.videos.length >= 2 ? "index,follow" : "noindex,follow",
+    robots: catalog.videos.length >= 2 ? "index,follow" : "noindex,follow",
     body
   });
 }
