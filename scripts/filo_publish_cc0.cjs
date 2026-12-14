@@ -33,6 +33,13 @@ const WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED =
 const DISCOVERY_ONLY = /^(1|true|yes)$/i.test(process.env.DISCOVERY_ONLY || '');
 const DISCOVERY_REPORT_PATH = path.join('out', 'filo-external-discovery.json');
 const LOOKBACK_HOURS = DEFAULT_LOOKBACK_HOURS;
+
+function writeGitHubOutput(name, value) {
+  const outputPath = process.env.GITHUB_OUTPUT;
+  if (!outputPath || !/^[A-Za-z_][A-Za-z0-9_]*$/.test(String(name || ''))) return;
+  const safeValue = String(value ?? '').replace(/[\r\n]/g, ' ').slice(0, 180);
+  fs.appendFileSync(outputPath, String(name) + '=' + safeValue + '\n', 'utf8');
+}
 const STATE_PATH = path.join('state', 'filo-published.json');
 const VIDEO_DIR = path.join(process.cwd(), 'work', 'filo-publish');
 const INPUT_FILE = path.join(VIDEO_DIR, 'source-video.bin');
@@ -1651,6 +1658,7 @@ async function main() {
     const status = publicationCandidates.length ? 'no_prepared_candidate_including_original_backup' : 'no_eligible_candidate_including_original_backup';
     state.lastOutcome = { status, checkedAt: new Date().toISOString() };
     fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2), 'utf8');
+    writeGitHubOutput('publication_status', status);
     const result = {
       status,
       candidateCount: candidates.length,
@@ -2211,6 +2219,7 @@ async function main() {
     await browser.close().catch(() => {});
   }
 
+  writeGitHubOutput('publication_status', result && result.status || 'unknown');
   console.log('FILO_PUBLISH_RESULT', JSON.stringify(result));
   if (!['published', 'submitted_pending_approval', 'skipped_duplicate', 'no_eligible_candidate', 'skipped_existing_unconfirmed_attempt'].includes(result.status)) process.exitCode = 2;
 }
@@ -2234,6 +2243,7 @@ main().catch(error => {
   } catch (stateError) {
     console.error('FILO_FAILURE_STATE_WRITE_FAILED', String(stateError && stateError.message || stateError).slice(0, 160));
   }
+  writeGitHubOutput('publication_status', 'failed');
   console.log('FILO_PUBLISH_RESULT', JSON.stringify({
     status: 'failed',
     errorKind: String(error && error.name || 'Error').slice(0, 60),
