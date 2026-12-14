@@ -1,7 +1,9 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const { accountTopicWeightsFromProfile } = require('./filo_native_republish.cjs');
+const fs = require('node:fs');
+const path = require('node:path');
+const { accountTopicWeightsFromProfile, buildFreshPlatformTrendWeights } = require('./filo_native_republish.cjs');
 
 const now = Date.parse('2026-12-14T18:00:00.000Z');
 const fresh = {
@@ -27,5 +29,17 @@ assert.deepEqual(accountTopicWeightsFromProfile({
   topics: { performance_magic: { score: 9, sampleCount: 10, eligibleForRanking: true } },
 }, now), {});
 assert.deepEqual(accountTopicWeightsFromProfile(null, now), {});
+
+const profilePath = path.join(__dirname, '..', 'state', 'filo-account-performance-profile.json');
+const hadPriorProfile = fs.existsSync(profilePath);
+const priorProfile = hadPriorProfile ? fs.readFileSync(profilePath, 'utf8') : null;
+try {
+  fs.mkdirSync(path.dirname(profilePath), { recursive: true });
+  fs.writeFileSync(profilePath, JSON.stringify(fresh), 'utf8');
+  assert.deepEqual(buildFreshPlatformTrendWeights(null, now), { performance_magic: 8.4 });
+} finally {
+  if (hadPriorProfile) fs.writeFileSync(profilePath, priorProfile, 'utf8');
+  else fs.rmSync(profilePath, { force: true });
+}
 
 console.log('FILO_ACCOUNT_PROFILE_WEIGHT_TESTS_PASSED');
