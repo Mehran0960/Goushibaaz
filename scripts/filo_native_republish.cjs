@@ -5626,6 +5626,20 @@ async function main() {
         throw error;
       }
 
+      if (attemptResult && attemptResult.status === 'blocked_before_filo_submission') {
+        // Treat a pre-submit audience-flag/body-format mismatch as a candidate-level
+        // skip. Never submit unsafe flags, but do not terminate the 40-minute cycle:
+        // continue immediately to the next eligible source while preserving cadence.
+        check.publishAttempt = 'blocked_before_submission_candidate_skipped';
+        check.gate = 'audience_flags_not_safely_applicable_to_request';
+        check.retryOnNextScheduledRun = true;
+        check.publishError = (attemptResult.publishPayload &&
+          Array.isArray(attemptResult.publishPayload.guardFailures)
+          ? attemptResult.publishPayload.guardFailures.join(',')
+          : 'publish_request_not_safely_rewritable').slice(0, 220);
+        continue;
+      }
+
       if (markMetadataPolicyRetry(state, candidate.video_code, Date.parse(report.createdAt))) {
         check.metadataPolicyRetryAttempted = true;
       }
