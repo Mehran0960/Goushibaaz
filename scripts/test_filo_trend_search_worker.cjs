@@ -208,8 +208,9 @@ const metricItem = (views, plays, minutesAfterBase) => ({
   globalTrendSearch: { query: 'ترند آزمایشی', trendTitle: 'ترند آزمایشی' }
 });
 mergeCandidate(measuredState, metricItem(1000, 100, 0));
-assert.equal(candidateGrowthEvidence(measuredState.Speed01, cacheNow).metric, 'views_per_age_proxy',
-  'before two independent snapshots, only the lower-confidence age proxy is available');
+assert.equal(candidateGrowthEvidence(measuredState.Speed01, cacheNow).metric, 'cumulative_plays',
+  'before two independent snapshots, the cumulative play count is used only after social engagement counters are unavailable');
+assert.equal(candidateGrowthEvidence(measuredState.Speed01, cacheNow).tier, 2);
 mergeCandidate(measuredState, metricItem(1500, 180, 5));
 assert.equal(measuredState.Speed01.viewMetricHistory.length, 1,
   'overlapping query results inside 15 minutes must not become independent metric samples');
