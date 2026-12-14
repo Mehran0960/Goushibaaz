@@ -31,7 +31,7 @@ on:
         default: 0
 
 permissions:
-  contents: write
+  contents: read
   id-token: write
 
 jobs:
@@ -240,6 +240,9 @@ jobs:
 
 
   auto-apply:
+    permissions:
+      contents: write
+      id-token: write
     if: ${{ inputs.mode == 'auto_apply' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
