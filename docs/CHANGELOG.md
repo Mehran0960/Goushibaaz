@@ -1386,3 +1386,20 @@
 
 
 **تکمیل بررسی فیلد تصویر:** اجرای run 49161713590 نشان داد API علاوه بر مسیرهای player/wall، image_thumb_url را نیز حذف می‌کند؛ image_path همان فیلدی است که رابط کارت واقعاً برای تصویر استفاده می‌کند. Verification به video_code، title، duration و image_path محدود شد. rollback در این اجرا نیز موفق بود و کارت‌های قبلی حفظ شدند.
+
+
+## 2026-12-14 — Guarded post-publication Filo card automation
+
+**Goal:** Move from one-video card pilots to a repeatable, isolated post-publication process without changing the existing publisher cadence.
+
+**Implementation in this change:** Add `scripts/filo_card_auto_apply.cjs` and pure helper tests. The native republisher can dispatch the existing `filo-card-transaction.yml` workflow only after its publication ledger persistence succeeds. The dispatch is non-blocking. The card transaction workflow gains an `auto_apply` mode and persists a dedicated per-video idempotency ledger.
+
+**Eligibility:** Only ledger records marked `public_verified` from 2026-12-14 00:00 UTC onward are considered. Every target is re-read from Filo; the script requires the exact video code, a public status, an unlocked edit form, and matching title evidence. At most one target is processed per dispatch.
+
+**Card policy:** Add a follow card if missing. Add a related-video card only when a distinct public same-account video passes a conservative title/category relevance check; otherwise keep the target eligible for a later retry. Existing cards and metadata are preserved, and the five-card limit is enforced.
+
+**Recovery:** The complete edit model is round-tripped through the encrypted Cloudflare Vault before a write. The saved model is re-read and compared; failed verification attempts a full restore. The Vault keeps encrypted backups for seven days.
+
+**Non-goals:** No upload, publish, delete, cadence, queue, 36-per-rolling-day limit, or audience/download setting is changed. Videos submitted before the rollout cutoff are not mass-edited by this automation.
+
+**Validation:** Unit tests and workflow checks are added to the PR. Production auto-apply remains inactive until this change is merged and a workflow_dispatch run is verified.
