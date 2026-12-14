@@ -4,6 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const { chromium } = require('playwright');
+const { dispatchFiloCardAutomation } = require('./filo_card_dispatch.cjs');
 const { buildTrendWeights, categoryFor } = require('./quality_rank.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
 const { validateFiloPublishFlags } = require('./filo_publish_flags.cjs');
@@ -4645,6 +4646,23 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
         verified: false,
         error: String(error && error.message || error).slice(0, 300)
       }));
+
+      // Post-publication cards are a best-effort, isolated enhancement.
+      // Their failure must never downgrade publication or block later slots.
+      try {
+        result.cardAutomation = await dispatchFiloCardAutomation({
+          repository: process.env.GITHUB_REPOSITORY || '',
+          videoCode: publishPayload.newVideoCode,
+          token: process.env.GITHUB_TOKEN || ''
+        });
+        console.log('FILO_POST_PUBLIC_CARD_DISPATCH ' + JSON.stringify(result.cardAutomation));
+      } catch (error) {
+        result.cardAutomation = {
+          status: 'dispatch_failed',
+          reason: String(error && error.message || error).replace(/[\r\n]+/g, ' ').slice(0, 160)
+        };
+        console.log('FILO_POST_PUBLIC_CARD_DISPATCH_FAILED ' + JSON.stringify(result.cardAutomation));
+      }
     }
   }
 
