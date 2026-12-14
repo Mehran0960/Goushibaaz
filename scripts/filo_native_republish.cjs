@@ -4761,21 +4761,41 @@ async function verifyPublicVideo(page, code, expectedTitle) {
 async function reconcilePreviouslySubmitted(page, state) {
   const candidates = (state.posts || []).filter(post =>
     post &&
-    ['submitted_pending_approval', 'submitted_unconfirmed'].includes(post.status) &&
     post.newVideoCode &&
-    post.repostTitle
+    post.repostTitle &&
+    (
+      post.publicationFlagsRepair?.verified !== true ||
+      ['submitted_pending_approval', 'submitted_unconfirmed'].includes(post.status)
+    )
   ).sort((a,b)=>Date.parse(b.submittedAt||'')-Date.parse(a.submittedAt||'')).slice(0,1);
   let verified = 0;
+  let repaired = 0;
+  let changed = false;
   for (const post of candidates) {
+    // Retry an unconfirmed flag correction on the next scheduled cycle even
+    // while Filo moderation keeps the video non-public.
+    if (post.publicationFlagsRepair?.verified !== true) {
+      post.publicationFlagsRepair = await verifyAndRepairPublishedVideoFlags(
+        page, post.newVideoCode, post.repostTitle
+      ).catch(error => ({
+        verified: false,
+        error: String(error && error.message || error).slice(0, 300)
+      }));
+      post.publicationFlagsRepairAttemptedAt = new Date().toISOString();
+      if (post.publicationFlagsRepair.verified === true) repaired += 1;
+      changed = true;
+    }
+
     const publicUrl = await verifyPublicVideo(page, post.newVideoCode, post.repostTitle).catch(() => null);
     if (!publicUrl) continue;
     post.status = 'public_verified';
     post.publicUrl = publicUrl;
     post.verifiedAt = new Date().toISOString();
     verified += 1;
+    changed = true;
   }
-  if (verified) state.updatedAt = new Date().toISOString();
-  return { checked: candidates.length, newlyPublic: verified, changed: verified > 0 };
+  if (changed) state.updatedAt = new Date().toISOString();
+  return { checked: candidates.length, newlyPublic: verified, audienceFlagsRepaired: repaired, changed };
 }
 
 
@@ -5821,6 +5841,7 @@ async function main() {
         externalTopicTrendScore: selected.externalTopicTrendScore,
         newVideoCode: result.newVideoCode || null,
         publicUrl: result.publicUrl || null,
+        publicationFlagsRepair: result.publicationFlagsRepair || null,
         status: result.status,
         score: selected.editorialScore,
         submittedAt: new Date().toISOString()
