@@ -103,6 +103,11 @@ QUERIES = [
     'site:bilibili.com/video/ (搞笑 OR 动物 OR 技巧 OR 美食 OR 惊喜 OR 短视频)',
     'site:clips.twitch.tv/ (funny OR skill OR unexpected OR amazing)',
     'site:rumble.com/v (funny OR animals OR skill OR nature OR satisfying)',
+    'site:rutube.ru/video/ (shorts OR клип OR видео) (юмор OR животные OR спорт OR умение OR удивительное)',
+    'site:vk.com/video- (клип OR видео) (юмор OR животные OR трюк OR спорт OR необычное)',
+    'site:vkvideo.ru/video- (shorts OR клип OR видео) (funny OR skill OR animals OR sports)',
+    'site:threads.com/@*/post/ (video OR clip OR reel) (funny OR animals OR unexpected OR skill)',
+    'site:threads.net/@*/post/ (video OR clip OR reel) (funny OR animals OR unexpected OR skill)',
     'viral short videos trending in the last 24 hours funny unexpected animal skill science satisfying',
     'ویدئوهای وایرال و پربازدید ۲۴ ساعت اخیر طنز حیوانات مهارت اتفاق غیرمنتظره علم ترفند',
 ]
@@ -113,7 +118,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/130 Safari/537.3
 DISCOVERABLE_PLATFORMS = {
     "instagram", "tiktok", "youtube", "x", "aparat", "telegram",
     "facebook", "reddit", "vimeo", "dailymotion", "twitch", "rumble",
-    "snapchat", "likee", "kwai", "bilibili",
+    "snapchat", "likee", "kwai", "bilibili", "rutube", "vk", "threads",
 }
 
 
@@ -304,6 +309,9 @@ def platform(url):
     if "likee.video" in h or "likee.com" in h: return "likee"
     if "kwai.com" in h or "kwai.video" in h: return "kwai"
     if "bilibili.com" in h or "b23.tv" in h: return "bilibili"
+    if "rutube.ru" in h: return "rutube"
+    if h in {"vk.com", "vk.ru", "vkvideo.ru"}: return "vk"
+    if "threads.com" in h or "threads.net" in h: return "threads"
     return "web"
 
 
@@ -354,6 +362,12 @@ def is_video_post(url):
                     re.search(r"/@[^/]+/video/[A-Za-z0-9_-]+", path))
     if p == "bilibili":
         return bool(re.match(r"^/video/(?:BV[0-9A-Za-z]+|av[0-9]+)", path, re.I))
+    if p == "rutube":
+        return bool(re.match(r"^/(?:video|shorts)/[A-Za-z0-9_-]{8,64}/?$", path, re.I))
+    if p == "vk":
+        return bool(re.match(r"^/(?:video|clip)-?-?\d+_\d+/?$", path, re.I))
+    if p == "threads":
+        return bool(re.match(r"^/(?:@[^/]+/post/[A-Za-z0-9_-]+|t/[A-Za-z0-9_-]+)/?$", path, re.I))
     return False
 
 
