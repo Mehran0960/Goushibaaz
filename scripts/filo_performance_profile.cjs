@@ -30,8 +30,10 @@ function validNumber(value) {
 
 function videoEvidence(video) {
   const snapshots = Array.isArray(video.snapshots) ? video.snapshots : [];
+  // JSON-LD WatchAction is a metadata fallback, not a verified public visit counter.
+  // Never let it influence learned topic performance until the platform exposes a reliable counter.
   const usable = snapshots.filter(s => s && Number.isFinite(Date.parse(s.checkedAt)) &&
-    validNumber(s.primaryCount) && s.counterSource);
+    validNumber(s.primaryCount) && s.counterSource === 'displayed_visit');
   if (usable.length < 2) return null;
   const latest = usable[usable.length - 1];
   let prior = null;
@@ -89,6 +91,8 @@ function buildProfile(state, now = new Date()) {
     topics,
     safeguards: {
       minimumSamplesForRanking: 3,
+      acceptedCounterSource: 'displayed_visit',
+      structuredWatchActionExcluded: true,
       noMixedCounterSources: true,
       negativeCounterDeltasExcluded: true,
       lowSampleTopicsDoNotInfluenceRanking: true,
