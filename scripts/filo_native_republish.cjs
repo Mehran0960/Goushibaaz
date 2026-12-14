@@ -3433,7 +3433,7 @@ async function inspectNativeAudienceControlAvailability(page) {
       return visibleElement || visibleLabel || visibleContainer;
     };
     const kidsPattern = /(?:کودک|کودکان|اطفال|طفل|بچه(?:‌ها|ها)?|kids?|children?)/iu;
-    const agePattern = /(?:زیر|بالای|محدودیت|رده.?سنی|under.?18|over.?18).{0,24}(?:۱۸|18|18s?)|(?:۱۸|18).{0,24}(?:سال|سن|بزرگسال|years?)/iu;
+    const agePattern = /(?:زیر|بالای|محدودیت|رده.?سنی).{0,24}(?:۱۸|18)|(?:under.?18|over.?18)|(?:۱۸|18).{0,24}(?:سال|سن|بزرگسال|years?)/iu;
     return {
       madeForKids: controls.some(element => hasAccessibleControl(element, kidsPattern)),
       over18: controls.some(element => hasAccessibleControl(element, agePattern))
@@ -6175,6 +6175,7 @@ module.exports = {
   getPublishBodyParam,
   setPublishBodyParam,
   setAndVerifyFiloCheckbox,
+  inspectNativeAudienceControlAvailability,
   serializeFiloPublishRequestBody,
   setJsonPublishBodyField,
   safeApiDiagnosticValue,
