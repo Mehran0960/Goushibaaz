@@ -36,6 +36,29 @@ async function main() {
   page.setDefaultTimeout(20000);
 
   const observations = [];
+  const requestObservations = [];
+  page.on('request', request => {
+    try {
+      const url = new URL(request.url());
+      if (url.hostname !== 'ifilo.net' || !url.pathname.startsWith('/api/')) return;
+      const raw = request.postData();
+      let bodyShape = null;
+      if (raw) {
+        try {
+          bodyShape = shape(JSON.parse(raw));
+        } catch {
+          const params = new URLSearchParams(raw);
+          bodyShape = { type: 'form', keys: [...new Set([...params.keys()])].slice(0, 40) };
+        }
+      }
+      requestObservations.push({
+        path: url.pathname,
+        method: request.method(),
+        queryKeys: [...url.searchParams.keys()].slice(0, 30),
+        bodyShape,
+      });
+    } catch {}
+  });
   const pending = new Set();
   page.on('response', response => {
     const task = (async () => {
@@ -95,6 +118,7 @@ async function main() {
       authenticated: true,
       routes: routeResults,
       apiObservations: [...unique.values()].slice(0, 80),
+      apiRequestShapes: requestObservations.filter((item, index, all) => all.findIndex(other => other.path === item.path && other.method === item.method) === index).slice(0, 80),
       rawMetricsValuesLogged: false,
       pageTextLogged: false,
       credentialsLogged: false,
