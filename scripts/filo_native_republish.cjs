@@ -3258,7 +3258,7 @@ async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
   const semanticTarget = selector === '#hasComment'
     ? /(?:اجازه.{0,16}ثبت نظر|ثبت نظر توسط کاربرا|ثبت نظر)/iu
     : selector === '#madeForKids'
-      ? /(?:کودک|کودکان|اطفال|طفل)/iu
+      ? /(?:کودک|کودکان|اطفال|طفل|بچه(?:‌ها|ها)?)/iu
     : selector === '#over18'
       ? /(?:زیر|بالای|محدودیت|رده.?سنی).{0,24}(?:۱۸|18)|(?:۱۸|18).{0,24}(?:سال|سن|بزرگسال)/iu
       : null;
@@ -3350,7 +3350,7 @@ async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
     const pattern = targetSelector === '#hasComment'
       ? /(?:اجازه.{0,16}ثبت نظر|ثبت نظر توسط کاربرا|ثبت نظر)/iu
       : targetSelector === '#madeForKids'
-        ? /(?:کودک|کودکان|اطفال|طفل)/iu
+        ? /(?:کودک|کودکان|اطفال|طفل|بچه(?:‌ها|ها)?)/iu
         : /(?:زیر|بالای|محدودیت|رده.?سنی).{0,24}(?:۱۸|18)|(?:۱۸|18).{0,24}(?:سال|سن|بزرگسال)/iu;
     const hasAudienceControl = controls.some(element => {
       const labelText = element.labels
