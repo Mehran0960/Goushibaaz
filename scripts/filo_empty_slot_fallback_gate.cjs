@@ -19,38 +19,69 @@ function evaluateEmptySlotFallback({
   externalState,
   externalStepOutcome,
   externalDue,
+  externalDiscoveryStepOutcome,
+  externalDiscoveryDue,
+  externalDiscoveryEligibleCandidateCount,
   now = Date.now(),
   maxEvidenceGapMs = MAX_EVIDENCE_GAP_MS
 } = {}) {
-  if (externalDue !== true && externalDue !== 'true') {
-    return { eligible: false, reason: 'licensed_external_publication_not_due' };
-  }
-  if (!['success', 'failure'].includes(String(externalStepOutcome || ''))) {
-    return { eligible: false, reason: 'licensed_external_publisher_did_not_run' };
-  }
-
   const nativeStatus = String(nativeReport && nativeReport.status || '');
   if (!NATIVE_EMPTY_SLOT_STATUSES.has(nativeStatus)) {
     return { eligible: false, reason: 'native_cycle_did_not_confirm_empty_candidate_slot', nativeStatus };
   }
 
-  const outcome = externalState && externalState.lastOutcome || {};
-  const externalStatus = String(outcome.status || '');
-  if (!EXTERNAL_EMPTY_SLOT_STATUSES.has(externalStatus)) {
-    return {
-      eligible: false,
-      reason: 'licensed_external_sources_not_confirmed_empty',
-      externalStatus: externalStatus || null
-    };
-  }
-
-  const nativeAt = Date.parse(nativeReport && nativeReport.createdAt || '');
-  const externalAt = Date.parse(outcome.checkedAt || '');
   const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
   const maxGap = Math.max(60_000, Number(maxEvidenceGapMs) || MAX_EVIDENCE_GAP_MS);
-  if (!Number.isFinite(nativeAt) || !Number.isFinite(externalAt) ||
-      externalAt < nativeAt || externalAt > nowMs + 60_000 ||
-      externalAt - nativeAt > maxGap || nowMs - externalAt > maxGap) {
+  const nativeAt = Date.parse(nativeReport && nativeReport.createdAt || '');
+  if (!Number.isFinite(nativeAt) || nativeAt > nowMs + 60_000 || nowMs - nativeAt > maxGap) {
+    return { eligible: false, reason: 'native_empty_slot_evidence_missing_or_stale' };
+  }
+
+  let externalStatus = '';
+  let externalAt = Number.NaN;
+  let externalEvidenceMode = '';
+
+  if (externalDue === true || externalDue === 'true') {
+    if (!['success', 'failure'].includes(String(externalStepOutcome || ''))) {
+      return { eligible: false, reason: 'licensed_external_publisher_did_not_run' };
+    }
+    const outcome = externalState && externalState.lastOutcome || {};
+    externalStatus = String(outcome.status || '');
+    if (!EXTERNAL_EMPTY_SLOT_STATUSES.has(externalStatus)) {
+      return {
+        eligible: false,
+        reason: 'licensed_external_sources_not_confirmed_empty',
+        externalStatus: externalStatus || null
+      };
+    }
+    externalAt = Date.parse(outcome.checkedAt || '');
+    externalEvidenceMode = 'licensed_external_publication_attempt';
+  } else if (
+    externalDiscoveryDue === true || externalDiscoveryDue === 'true'
+  ) {
+    if (String(externalDiscoveryStepOutcome || '') !== 'success') {
+      return { eligible: false, reason: 'licensed_external_read_only_discovery_did_not_complete' };
+    }
+    const count = Number(externalDiscoveryEligibleCandidateCount);
+    const discovery = externalState && externalState.externalDiscovery || {};
+    if (!Number.isFinite(count) || count !== 0 ||
+        discovery.publicationAttempted !== false) {
+      return {
+        eligible: false,
+        reason: 'licensed_external_read_only_discovery_found_candidates_or_incomplete',
+        eligibleCandidateCount: Number.isFinite(count) ? count : null
+      };
+    }
+    externalStatus = 'discovery_only_completed_no_eligible_candidates';
+    externalAt = Date.parse(discovery.checkedAt || '');
+    externalEvidenceMode = 'licensed_external_read_only_discovery';
+  } else {
+    return { eligible: false, reason: 'licensed_external_publication_and_discovery_not_due' };
+  }
+
+  if (!Number.isFinite(externalAt) || externalAt < nativeAt ||
+      externalAt > nowMs + 60_000 || externalAt - nativeAt > maxGap ||
+      nowMs - externalAt > maxGap) {
     return { eligible: false, reason: 'empty_slot_evidence_missing_stale_or_out_of_order' };
   }
 
@@ -59,6 +90,7 @@ function evaluateEmptySlotFallback({
     reason: 'native_and_licensed_external_candidate_sources_confirmed_empty',
     nativeStatus,
     externalStatus,
+    externalEvidenceMode,
     evidenceGapMs: externalAt - nativeAt,
     maxEvidenceGapMs: maxGap
   };
@@ -76,6 +108,9 @@ function main() {
     externalState: readJson(path.join('state', 'filo-published.json')),
     externalStepOutcome: process.env.EXTERNAL_STEP_OUTCOME,
     externalDue: process.env.EXTERNAL_PUBLICATION_DUE,
+    externalDiscoveryStepOutcome: process.env.EXTERNAL_DISCOVERY_STEP_OUTCOME,
+    externalDiscoveryDue: process.env.EXTERNAL_DISCOVERY_DUE,
+    externalDiscoveryEligibleCandidateCount: process.env.EXTERNAL_DISCOVERY_ELIGIBLE_CANDIDATE_COUNT,
     now: Date.now()
   });
 
