@@ -9,6 +9,7 @@ const {
   buildNativeCandidateReserve,
   buildLastResortNativeFallbackQueue,
   emergencyAudienceRepairFields,
+  evaluateLastResortFallbackGate,
   shouldStartPublishingCycle,
   feedCandidateEligible,
   feedGateHintScore,
@@ -204,6 +205,48 @@ assert.deepEqual(emergencyAudienceRepairFields({
 }), [],
   'successful pre-submit request rewriting means no post-submit repair is allowed or needed');
 
+const fallbackRunNow = Date.parse('2026-12-14T10:40:00.000Z');
+assert.deepEqual(evaluateLastResortFallbackGate({
+  enabled: true,
+  runId: 'workflow-100',
+  previousRunId: '',
+  previousFallbackAt: '',
+  now: fallbackRunNow,
+  minimumGapMs: 40 * 60 * 1000
+}), { allowed: true, reason: 'one_empty_slot_fallback_available' });
+assert.equal(evaluateLastResortFallbackGate({
+  enabled: true,
+  runId: 'workflow-100',
+  previousRunId: 'workflow-100',
+  previousFallbackAt: '',
+  now: fallbackRunNow
+}).allowed, false, 'the fallback may run only once within the same workflow run');
+assert.equal(evaluateLastResortFallbackGate({
+  enabled: true,
+  runId: 'workflow-101',
+  previousRunId: 'workflow-100',
+  previousFallbackAt: new Date(fallbackRunNow - 15 * 60 * 1000).toISOString(),
+  now: fallbackRunNow,
+  minimumGapMs: 40 * 60 * 1000
+}).allowed, false, 'a new workflow run must not repeat the empty-slot exception inside the same 40-minute slot');
+assert.equal(evaluateLastResortFallbackGate({
+  enabled: true,
+  runId: 'workflow-102',
+  previousRunId: 'workflow-100',
+  previousFallbackAt: new Date(fallbackRunNow - 41 * 60 * 1000).toISOString(),
+  now: fallbackRunNow,
+  minimumGapMs: 40 * 60 * 1000
+}).allowed, true, 'a later publication slot may independently use its own one-time fallback');
+assert.equal(evaluateLastResortFallbackGate({
+  enabled: false,
+  runId: 'workflow-103',
+  now: fallbackRunNow
+}).allowed, false);
+assert.equal(evaluateLastResortFallbackGate({
+  enabled: true,
+  runId: '',
+  now: fallbackRunNow
+}).allowed, false, 'a missing workflow token must fail closed');
 
 const measuredCandidate = {
   item: { video_code: 'Measured01', can_republish: false },
