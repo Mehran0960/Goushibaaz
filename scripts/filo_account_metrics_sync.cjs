@@ -93,7 +93,7 @@ function buildAccountPerformanceProfile(snapshots, now = new Date()) {
 
   if (latest) {
     for (const video of latest.videos) {
-      if (!video || video.statusId !== 1) continue;
+      if (!video || !isPublishedStatus(video)) continue;
       const match = selectComparableSnapshot(video, ordered.slice(1), latest.capturedAt);
       if (!match) continue;
 
