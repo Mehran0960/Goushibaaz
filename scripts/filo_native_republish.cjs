@@ -3412,11 +3412,13 @@ async function inspectNativeAudienceControlAvailability(page) {
           element.parentElement.parentElement.innerText || ''
       ].join(' ').replace(/[_-]/g, ' ');
     };
-    const kidsPattern = /(?:کودک|کودکان|اطفال|طفل)/iu;
-    const agePattern = /(?:زیر|بالای|محدودیت|رده.?سنی).{0,24}(?:۱۸|18)|(?:۱۸|18).{0,24}(?:سال|سن|بزرگسال)/iu;
+    const kidsPattern = /(?:کودک|کودکان|اطفال|طفل|بچه(?:‌ها|ها)?|kids?|children?)/iu;
+    const agePattern = /(?:زیر|بالای|محدودیت|رده.?سنی|under.?18|over.?18).{0,24}(?:۱۸|18|18s?)|(?:۱۸|18).{0,24}(?:سال|سن|بزرگسال|years?)/iu;
     return {
-      madeForKids: controls.some(element => kidsPattern.test(nearbyText(element))),
-      over18: controls.some(element => agePattern.test(nearbyText(element)))
+      madeForKids: Boolean(document.querySelector('#madeForKids')) ||
+        controls.some(element => kidsPattern.test(nearbyText(element))),
+      over18: Boolean(document.querySelector('#over18')) ||
+        controls.some(element => agePattern.test(nearbyText(element)))
     };
   }).catch(() => ({ madeForKids: null, over18: null }));
 }
