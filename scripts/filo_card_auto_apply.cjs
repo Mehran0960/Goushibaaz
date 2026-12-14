@@ -69,6 +69,16 @@ function extractCode(value) {
   return match ? match[1] : '';
 }
 
+function selectTargetWindow(records, runNumber = 1, hotLimit = 24, chunkSize = 96) {
+  const hot = records.slice(0, hotLimit);
+  const older = records.slice(hotLimit);
+  if (!older.length) return hot;
+  const chunkCount = Math.ceil(older.length / chunkSize);
+  const run = Math.max(1, Number(runNumber) || 1);
+  const bucket = (run - 1) % chunkCount;
+  return [...hot, ...older.slice(bucket * chunkSize, (bucket + 1) * chunkSize)];
+}
+
 function loadTargets() {
   const records = [];
   const add = (code, title, at, status) => {
@@ -91,7 +101,8 @@ function loadTargets() {
   } catch {}
   records.sort((a, b) => b.at - a.at);
   const seen = new Set();
-  return records.filter(item => !seen.has(item.code) && seen.add(item.code)).slice(0, 120);
+  const unique = records.filter(item => !seen.has(item.code) && seen.add(item.code));
+  return selectTargetWindow(unique, Number(process.env.GITHUB_RUN_NUMBER || 1));
 }
 
 function toStartTime(seconds) {
@@ -409,6 +420,6 @@ if (require.main === module) {
 }
 
 module.exports = {
-  normalizeText, tokens, familyFor, relevance, loadTargets, toStartTime,
+  normalizeText, tokens, familyFor, relevance, loadTargets, selectTargetWindow, toStartTime,
   chooseCardTimes, freePosition, buildVideoCard, hasFollowCard, hasVideoCard
 };
