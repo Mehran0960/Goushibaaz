@@ -312,6 +312,7 @@ jobs:
         env:
           EXTERNAL_STEP_OUTCOME: ${{ steps.external_publish.outcome }}
           EXTERNAL_PUBLICATION_DUE: ${{ steps.external_due.outputs.due }}
+          EXTERNAL_DUE_REASON: ${{ steps.external_due.outputs.reason }}
           EXTERNAL_DISCOVERY_STEP_OUTCOME: ${{ steps.external_discovery.outcome }}
           EXTERNAL_DISCOVERY_DUE: ${{ steps.external_due.outputs.discovery_due }}
           EXTERNAL_DISCOVERY_ELIGIBLE_CANDIDATE_COUNT: ${{ steps.external_discovery.outputs.eligible_candidate_count }}
