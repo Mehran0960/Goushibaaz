@@ -3235,6 +3235,9 @@ async function testNativeAudienceCheckboxes() {
     assert.equal(await page.locator('#over18').isChecked(), false);
     assert.equal(await page.locator('#allowComments').isChecked(), true,
       'the comments permission must remain unchanged');
+    assert.deepEqual(await inspectNativeAudienceControlAvailability(page),
+      { madeForKids: true, over18: true },
+      'the presence of standard Filo audience controls must be detected even after they are unchecked');
 
     // Regression: Filo may rename/remove the old ids while retaining accessible labels.
     const renamedPage = await browser.newPage();
