@@ -6,6 +6,7 @@ on:
     paths:
       - "scripts/filo_account_metrics_sync.cjs"
       - "scripts/test_filo_account_metrics_sync.cjs"
+      - "scripts/test_filo_account_profile_weights.cjs"
       - ".github/workflows/filo-account-metrics-sync.yml"
   schedule:
     - cron: "23 6,18 * * *"
@@ -35,7 +36,6 @@ jobs:
           node --check scripts/filo_account_metrics_sync.cjs
           node scripts/test_filo_account_metrics_sync.cjs
           node scripts/test_filo_account_profile_weights.cjs
-          node scripts/test_filo_account_profile_weights.cjs
 
   sync:
     if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
@@ -63,6 +63,7 @@ jobs:
         run: |
           node --check scripts/filo_account_metrics_sync.cjs
           node scripts/test_filo_account_metrics_sync.cjs
+          node scripts/test_filo_account_profile_weights.cjs
       - name: Read Filo creator analytics and store raw snapshot encrypted
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
