@@ -1632,6 +1632,33 @@ function emergencyAudienceRepairFields({
   );
 }
 
+function evaluateLastResortFallbackGate({
+  enabled = false,
+  runId = '',
+  previousRunId = '',
+  previousFallbackAt = '',
+  now = Date.now(),
+  minimumGapMs = MIN_PUBLISH_GAP_MS
+} = {}) {
+  if (enabled !== true) return { allowed: false, reason: 'fallback_not_enabled' };
+  const token = String(runId || '').trim();
+  if (!token) return { allowed: false, reason: 'fallback_run_id_missing' };
+  if (token === String(previousRunId || '').trim()) {
+    return { allowed: false, reason: 'fallback_already_used_in_this_workflow_run' };
+  }
+  const prior = Date.parse(previousFallbackAt || '');
+  const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
+  const minGap = Math.max(0, Number(minimumGapMs) || MIN_PUBLISH_GAP_MS);
+  if (Number.isFinite(prior) && prior <= nowMs && nowMs - prior < minGap) {
+    return {
+      allowed: false,
+      reason: 'previous_empty_slot_fallback_still_within_40_minute_slot',
+      retryAfterAt: new Date(prior + minGap).toISOString()
+    };
+  }
+  return { allowed: true, reason: 'one_empty_slot_fallback_available' };
+}
+
 function buildPermissionHintMetricProbeQueue(
   ranked = [], alreadyQueued = [], ledger = {}, now = Date.now(),
   limit = MAX_PERMISSION_HINT_METRIC_PROBES
@@ -4974,12 +5001,20 @@ async function main() {
   try {
     const previousCycleStartedAt = state.lastCycleStartedAt || null;
     const emergencyFallbackRunId = String(process.env.GITHUB_RUN_ID || ('manual-' + report.createdAt));
-    if (NATIVE_LAST_RESORT_FALLBACK &&
-        state.lastEmergencyFallbackRunId === emergencyFallbackRunId) {
-      report.status = 'last_resort_fallback_already_used';
+    const emergencyFallbackGate = evaluateLastResortFallbackGate({
+      enabled: NATIVE_LAST_RESORT_FALLBACK,
+      runId: emergencyFallbackRunId,
+      previousRunId: state.lastEmergencyFallbackRunId,
+      previousFallbackAt: state.lastEmergencyFallbackAt,
+      now: Date.parse(report.createdAt),
+      minimumGapMs: MIN_PUBLISH_GAP_MS
+    });
+    if (NATIVE_LAST_RESORT_FALLBACK && !emergencyFallbackGate.allowed) {
+      report.status = 'last_resort_fallback_throttled';
       report.result = {
         status: report.status,
-        reason: 'one_last_resort_native_fallback_is_allowed_per_scheduled_publication_slot',
+        reason: emergencyFallbackGate.reason,
+        retryAfterAt: emergencyFallbackGate.retryAfterAt || null,
         retryOnNextScheduledRun: true
       };
       return;
@@ -6133,6 +6168,7 @@ module.exports = {
   buildCandidateDetailCheckQueue,
   buildLastResortNativeFallbackQueue,
   emergencyAudienceRepairFields,
+  evaluateLastResortFallbackGate,
   buildPermissionHintMetricProbeQueue,
   buildPersistedReserveFallbackCandidates,
   isInsufficientAccelerationSampleReason,
