@@ -22,7 +22,7 @@ const sanitized = sanitizeCatalog({
   ]
 });
 assert.equal(sanitized.videos.length, 1);
-assert.equal(sanitized.schemaVersion, 2);
+assert.equal(sanitized.schemaVersion, 3);
 assert.equal(sanitized.videos[0].videoUrl, "https://ifilo.net/v/Vid_123");
 assert.equal(sanitized.videos[0].embedUrl, "https://ifilo.net/embed/Vid_123");
 assert.equal(sanitized.videos[0].thumbnailUrl, validThumbnail);
