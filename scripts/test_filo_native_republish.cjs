@@ -377,6 +377,20 @@ assert.deepEqual(qualifiedAbsoluteEngagementSnapshot(strongerViewFallback),
   { metric: 'views', value: 6000, minimumRequired: 5000 },
   'a qualifying view count can serve as fallback when the available play count is too small');
 
+const lastResortFallbackNow = Date.parse('2026-12-07T10:00:00.000Z');
+const strongLastResortCandidate = {
+  ...strongerViewFallback,
+  item: { ...strongerViewFallback.item, video_code: 'StrongViews96h01' }
+};
+const lastResortQueue = buildLastResortNativeFallbackQueue(
+  [weakAbsoluteFallbackCandidate, strongLastResortCandidate],
+  lastResortFallbackNow,
+  {},
+  10
+);
+assert.deepEqual(lastResortQueue.map(entry => entry.item.video_code), ['StrongViews96h01'],
+  'the emergency native path must keep the same minimum engagement floor and never fill with weak uploads');
+
 const detailQueueResult = buildCandidateDetailCheckQueue(
   [measuredCandidate, hintedCandidateA, weakMeasuredCandidate, measuredRateWithoutAcceleration, lowTrendCandidate, tooOldCandidate, stalledHighViewsFallbackCandidate, highLikesFallbackCandidate, highSharesFallbackCandidate, weakAbsoluteFallbackCandidate, highAgeWeakPopularityCandidate],
   [measuredCandidate]
