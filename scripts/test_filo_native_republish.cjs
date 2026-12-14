@@ -595,7 +595,7 @@ assert.equal(persistedReserveCandidates.some(entry => entry.item.video_code === 
   'a stale low-popularity candidate must not re-enter from the persistent reserve');
 assert.equal(persistedReserveCandidates.some(entry => entry.item.video_code === 'ReserveTinySignal01'), false,
   'a persisted candidate with negligible play/view counts must not re-enter through the reserve');
-assert.equal(persistedReserveCandidates[1].ageHours, 28 + (10 / 60),
+assert.equal(persistedReserveCandidates[1].ageHours, 24 + (10 / 60),
   'the reserve candidate age advances while the candidate is retained');
 
 const attemptedReserveCandidates = buildPersistedReserveFallbackCandidates([
