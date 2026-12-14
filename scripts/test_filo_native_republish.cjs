@@ -158,19 +158,49 @@ assert.equal(buildLastResortNativeFallbackQueue(emergencyRanked, emergencyNow, {
 
 assert.deepEqual(emergencyAudienceRepairFields({
   enabled: false,
+  requestFormat: 'multipart',
   checkboxStates: { madeForKids: false, over18: false },
-  preSubmitWrites: { madeForKids: false, over18: false }
+  preSubmitWrites: { isMadeByMe: true, hasComment: true, madeForKids: false, over18: false },
+  controlAvailability: { madeForKids: false, over18: false }
 }), [], 'routine cycles must never defer audience settings to post-publication editing');
 assert.deepEqual(emergencyAudienceRepairFields({
   enabled: true,
+  requestFormat: 'multipart',
   checkboxStates: { madeForKids: false, over18: false },
-  preSubmitWrites: { madeForKids: false, over18: false }
+  preSubmitWrites: { isMadeByMe: true, hasComment: true, madeForKids: false, over18: false },
+  controlAvailability: { madeForKids: false, over18: false }
 }), ['madeForKids', 'over18'],
-  'only the explicit last-resort fallback may defer a missing UI and unrewritable request flag to edit recovery');
+  'only the armed last-resort multipart pass may defer flags when the controls truly do not exist');
 assert.deepEqual(emergencyAudienceRepairFields({
   enabled: true,
+  requestFormat: 'multipart',
+  checkboxStates: { madeForKids: false, over18: false },
+  preSubmitWrites: { isMadeByMe: true, hasComment: true, madeForKids: false, over18: false },
+  controlAvailability: { madeForKids: true, over18: true }
+}), [],
+  'a visible checkbox that is already unchecked is available, not missing');
+assert.deepEqual(emergencyAudienceRepairFields({
+  enabled: true,
+  requestFormat: 'urlencoded',
+  checkboxStates: { madeForKids: false, over18: false },
+  preSubmitWrites: { isMadeByMe: true, hasComment: true, madeForKids: false, over18: false },
+  controlAvailability: { madeForKids: false, over18: false }
+}), [],
+  'JSON and URL-encoded requests must be repaired before submission, never deferred');
+assert.deepEqual(emergencyAudienceRepairFields({
+  enabled: true,
+  requestFormat: 'multipart',
+  checkboxStates: { madeForKids: false, over18: false },
+  preSubmitWrites: { isMadeByMe: true, hasComment: false, madeForKids: false, over18: false },
+  controlAvailability: { madeForKids: false, over18: false }
+}), [],
+  'comments and self-production flags remain mandatory before any exceptional submit');
+assert.deepEqual(emergencyAudienceRepairFields({
+  enabled: true,
+  requestFormat: 'multipart',
   checkboxStates: { madeForKids: true, over18: false },
-  preSubmitWrites: { madeForKids: false, over18: true }
+  preSubmitWrites: { isMadeByMe: true, hasComment: true, madeForKids: true, over18: true },
+  controlAvailability: { madeForKids: true, over18: true }
 }), [],
   'successful pre-submit request rewriting means no post-submit repair is allowed or needed');
 
