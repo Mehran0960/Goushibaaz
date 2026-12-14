@@ -22,13 +22,15 @@ const metricAliases = compactVideo({
 assert.equal(metricAliases.video_code, 'Metric01');
 const compactFiloAliases = compactVideo({
   v: 'Compact01', t: 'عنوان نتیجه جست‌وجوی فیلو', c: 6, du: 32,
-  vc: 1234, pd: 321, cd: '۲ ساعت پیش', hst: 1, co: 1, cr: 1, ac: 1
+  vc: 1234, pd: 321, cd: '۲ ساعت پیش', hst: 1, co: 1, cr: 1, ac: 1,
+  comment_count: 77
 });
 assert.equal(compactFiloAliases.video_code, 'Compact01');
 assert.equal(compactFiloAliases.title, 'عنوان نتیجه جست‌وجوی فیلو');
 assert.equal(compactFiloAliases.category_id, 6);
 assert.equal(compactFiloAliases.visit_count, 1234);
 assert.equal(compactFiloAliases.play_count, 321);
+assert.equal(compactFiloAliases.comment_count, 77);
 assert.equal(compactFiloAliases.can_republish, 1,
   'compact Filo search flags must be normalized and retained for the authoritative detail recheck');
 assert.equal(metricAliases.plays, 75);
@@ -243,8 +245,8 @@ assert.equal(candidateGrowthEvidence(viewOnlyState.ViewOnly1, cacheNow).velocity
 const flatState = {};
 mergeCandidate(flatState, viewOnlyItem(5000, 0));
 mergeCandidate(flatState, viewOnlyItem(5000, 60));
-assert.equal(candidateGrowthEvidence(flatState.ViewOnly1, cacheNow).tier, -1,
-  'a measured flat view counter must not be rescued by lifetime popularity per age');
+assert.equal(candidateGrowthEvidence(flatState.ViewOnly1, cacheNow).tier, 1,
+  'when measured views are flat and no social metrics exist, retain the lower-confidence age-based popularity fallback');
 
 const socialState = {};
 const socialItem = (shares, likes, minutesAfterBase) => ({
@@ -259,9 +261,10 @@ mergeCandidate(socialState, socialItem(10, 20, 0));
 mergeCandidate(socialState, socialItem(50, 80, 60));
 assert.equal(socialState.Social01.shareMetricHistory.length, 2);
 assert.equal(socialState.Social01.favoriteMetricHistory.length, 2);
-assert.equal(candidateGrowthEvidence(socialState.Social01, cacheNow).metric, 'shares');
+assert.equal(candidateGrowthEvidence(socialState.Social01, cacheNow).metric, 'social_engagement_velocity');
 assert.equal(candidateGrowthEvidence(socialState.Social01, cacheNow).tier, 4,
-  'measured share velocity is used only after play and view histories are absent');
+  'measured shares and likes are combined after play and view velocity are unavailable');
+assert.equal(candidateGrowthEvidence(socialState.Social01, cacheNow).velocityPerHour, 100);
 
 const likesOnlyState = {};
 const likesOnlyItem = (likes, minutesAfterBase) => ({
@@ -273,17 +276,17 @@ const likesOnlyItem = (likes, minutesAfterBase) => ({
 });
 mergeCandidate(likesOnlyState, likesOnlyItem(20, 0));
 mergeCandidate(likesOnlyState, likesOnlyItem(100, 60));
-assert.equal(candidateGrowthEvidence(likesOnlyState.Likes001).metric, 'likes');
-assert.equal(candidateGrowthEvidence(likesOnlyState.Likes001).tier, 3,
-  'measured like velocity is used after plays, views and shares');
+assert.equal(candidateGrowthEvidence(likesOnlyState.Likes001).metric, 'social_engagement_velocity');
+assert.equal(candidateGrowthEvidence(likesOnlyState.Likes001).tier, 4,
+  'measured like velocity belongs to the combined social engagement fallback');
 
 assert.equal(candidateGrowthEvidence({
   visit_count: 10000, share_count: 100, favorite_count: 200
 }).metric, 'social_engagement');
 assert.equal(candidateGrowthEvidence({
   visit_count: 10000, share_count: 100, favorite_count: 200
-}).tier, 2,
-  'weighted like/share engagement is the fallback before views-per-age popularity');
+}).tier, 3,
+  'cumulative social engagement is the fallback before cumulative plays and views');
 
 assert.equal(candidateGrowthEvidence({
   playMetricHistory: [
@@ -297,7 +300,8 @@ assert.equal(candidateGrowthEvidence({
   visit_count: 9000,
   share_count: 2000,
   favorite_count: 5000
-}).metric, 'plays');
+}).metric, 'views',
+  'a flat play counter must allow measured view velocity to serve as the next fallback');
 assert.equal(candidateGrowthEvidence({
   playMetricHistory: [
     { at: new Date(metricBaseAt).toISOString(), value: 10 },
@@ -310,8 +314,23 @@ assert.equal(candidateGrowthEvidence({
   visit_count: 9000,
   share_count: 2000,
   favorite_count: 5000
-}).tier, -1,
-  'a measured flat play counter blocks all lower-priority growth and engagement fallbacks');
+}).tier, 5,
+  'measured view velocity must outrank lower-priority cumulative engagement when play velocity is flat');
+
+const commentsState = {};
+const commentsOnlyItem = (comments, minutesAfterBase) => ({
+  video_code: 'Comment1',
+  title: 'ویدئوی فارسی با افزایش نظرها',
+  comment_count: comments,
+  created_at: new Date(metricBaseAt - 24 * 3600000).toISOString(),
+  lastMetricsFetchedAt: new Date(metricBaseAt + minutesAfterBase * 60000).toISOString()
+});
+mergeCandidate(commentsState, commentsOnlyItem(5, 0));
+mergeCandidate(commentsState, commentsOnlyItem(35, 60));
+assert.equal(commentsState.Comment1.commentMetricHistory.length, 2);
+assert.equal(candidateGrowthEvidence(commentsState.Comment1).metric, 'social_engagement_velocity');
+assert.equal(candidateGrowthEvidence(commentsState.Comment1).velocityPerHour, 30,
+  'comment growth is measured and combined with share/like velocity after play/view velocity');
 
 const cache = {
   OldViral01: {
