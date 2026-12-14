@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 const { chromium } = require('playwright');
+const { dispatchFiloCardAutomation } = require('./filo_card_dispatch.cjs');
 const { rankCandidates, buildTrendWeights } = require('./quality_rank.cjs');
 const { buildTrendSearches, rotateSearchBatch } = require('./trend_discovery.cjs');
 const { probeMedia, validateSourceOrientation, convertToPortrait } = require('./media_format.cjs');
@@ -2085,6 +2086,25 @@ async function main() {
       const activeStatusText = /(?:^|\s)فعال(?:\s|$)/.test(targetCardText) && !pendingStatusText;
       const confirmedPublic = activeStatusText;
       const finalStatus = confirmedPublic ? 'published' : 'submitted_pending_approval';
+      let cardAutomation = null;
+      if (confirmedPublic) {
+        const videoCode = new URL(postUrl).pathname.split('/').filter(Boolean).pop() || '';
+        // This is a separate workflow dispatch, not part of video publication.
+        try {
+          cardAutomation = await dispatchFiloCardAutomation({
+            repository: process.env.GITHUB_REPOSITORY || '',
+            videoCode,
+            token: process.env.GITHUB_TOKEN || ''
+          });
+          console.log('FILO_POST_PUBLIC_CARD_DISPATCH ' + JSON.stringify(cardAutomation));
+        } catch (error) {
+          cardAutomation = {
+            status: 'dispatch_failed',
+            reason: String(error && error.message || error).replace(/[\r\n]+/g, ' ').slice(0, 160)
+          };
+          console.log('FILO_POST_PUBLIC_CARD_DISPATCH_FAILED ' + JSON.stringify(cardAutomation));
+        }
+      }
       const now = new Date().toISOString();
       const entry = {
         sourcePage: COMMONS_PAGE,
@@ -2118,7 +2138,7 @@ async function main() {
         convertedBytes: uploadMethod === 'direct_file' ? converted.outputBytes : null,
         finalVideoBytes: uploadMethod === 'direct_file' ? endCard.outputBytes : rights.sourceBytes,
         coverBytes: cover.coverBytes, endCardSeconds: endCard.endCardSeconds, durationSeconds: sourceDurationSeconds,
-        coverUpload, publishHttpStatus, publishApiAccepted,
+        coverUpload, publishHttpStatus, publishApiAccepted, cardAutomation,
         note: confirmedPublic ? 'Filo showed the new video as active.'
           : 'Filo accepted the submission, but its public/active status was not confirmed; review may still be pending.',
         requests: observedRequests.slice(-20), responses: observedResponses.slice(-20)
