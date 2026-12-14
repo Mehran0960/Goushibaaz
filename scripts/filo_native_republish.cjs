@@ -2003,7 +2003,7 @@ function buildFreshPlatformTrendWeights(snapshot, now = Date.now()) {
   // backed by at least three measured videos per topic; it never outranks
   // measured candidate-level play/view velocity.
   try {
-    const profilePath = path.join(ROOT, 'state', 'filo-account-performance-profile.json');
+    const profilePath = path.join(__dirname, '..', 'state', 'filo-account-performance-profile.json');
     if (fs.existsSync(profilePath)) {
       const profile = JSON.parse(fs.readFileSync(profilePath, 'utf8'));
       const accountWeights = accountTopicWeightsFromProfile(profile, nowMs);
