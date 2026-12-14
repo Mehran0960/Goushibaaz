@@ -5,6 +5,7 @@ const POLICY_PATH = path.join('config', 'content-policy.json');
 const POLICY = JSON.parse(fs.readFileSync(POLICY_PATH, 'utf8'));
 const OUT_JSON = path.join('out', 'shorts-priority.json');
 const OUT_MD = path.join('out', 'shorts-priority.md');
+const MAX_SHORTLIST_CANDIDATES = 1000;
 
 function readJson(file) {
   try { return JSON.parse(fs.readFileSync(file, 'utf8')); }
@@ -98,15 +99,21 @@ function candidateFrom(item, origin, licenseLookup) {
     views: item.views ?? item.view_count ?? null,
     likes: item.likes ?? item.like_count ?? item.favorites ?? item.favorite_count ?? null,
     shares: item.shares ?? item.share_count ?? item.forwards ?? item.forward_count ?? null,
+    comments: item.comments ?? item.comment_count ?? item.commentCount ?? item.replies ?? item.reply_count ?? null,
+    social_engagement_count: (Number(item.shares ?? item.share_count ?? item.forwards ?? item.forward_count ?? 0) || 0) +
+      (Number(item.comments ?? item.comment_count ?? item.commentCount ?? item.replies ?? item.reply_count ?? 0) || 0) +
+      (Number(item.likes ?? item.like_count ?? item.favorites ?? item.favorite_count ?? 0) || 0),
     age_hours: age,
     observed_plays_per_hour: item.observed_plays_per_hour ?? item.observedPlaysPerHour ?? null,
     observed_views_per_hour: observed,
     observed_likes_per_hour: item.observed_likes_per_hour ?? item.observedLikesPerHour ?? item.observed_favorites_per_hour ?? null,
     observed_shares_per_hour: item.observed_shares_per_hour ?? item.observedSharesPerHour ?? null,
+    observed_comments_per_hour: item.observed_comments_per_hour ?? item.observedCommentsPerHour ?? null,
     observed_plays_acceleration_per_hour2: item.observed_plays_acceleration_per_hour2 ?? null,
     observed_views_acceleration_per_hour2: item.observed_views_acceleration_per_hour2 ?? null,
     observed_likes_acceleration_per_hour2: item.observed_likes_acceleration_per_hour2 ?? null,
     observed_shares_acceleration_per_hour2: item.observed_shares_acceleration_per_hour2 ?? null,
+    observed_comments_acceleration_per_hour2: item.observed_comments_acceleration_per_hour2 ?? null,
     views_per_hour_proxy: proxy,
     format_fit: item.format_fit || null,
     license: rights.license_label,
@@ -122,25 +129,59 @@ function score(item) {
   const firstPositive = (...values) => values.map(rate).find(value => value !== null && value > 0) ?? null;
   const playsRate = firstPositive(item.observed_plays_per_hour);
   const viewsRate = firstPositive(item.observed_views_per_hour);
-  const likesRate = firstPositive(item.observed_likes_per_hour);
   const sharesRate = firstPositive(item.observed_shares_per_hour);
-  // Match the policy hierarchy: plays > views > likes > shares.
-  // Lower tiers are used only when a higher-priority measured rate is absent or stalled.
+  const commentsRate = firstPositive(item.observed_comments_per_hour);
+  const likesRate = firstPositive(item.observed_likes_per_hour);
+
+  const engagementRates = [sharesRate, commentsRate, likesRate]
+    .filter(value => value !== null && value > 0);
+  const engagementRate = engagementRates.length
+    ? engagementRates.reduce((sum, value) => sum + value, 0) : null;
+  const engagementAccelerationValues = [
+    [sharesRate, item.observed_shares_acceleration_per_hour2],
+    [commentsRate, item.observed_comments_acceleration_per_hour2],
+    [likesRate, item.observed_likes_acceleration_per_hour2]
+  ].filter(([measuredRate, acceleration]) =>
+    measuredRate !== null && measuredRate > 0 &&
+    acceleration !== null && acceleration !== undefined && acceleration !== '' &&
+    Number.isFinite(Number(acceleration))
+  ).map(([, acceleration]) => Number(acceleration));
+  const engagementAcceleration = engagementAccelerationValues.length
+    ? engagementAccelerationValues.reduce((sum, value) => sum + value, 0) : -1e30;
+
+  // Strict fallback order: measured plays, measured views, combined measured engagement.
+  // Acceleration only breaks ties within the same measured-velocity tier.
   let tier = 0, measured = -1, acceleration = -1e30;
-  if (playsRate !== null) { tier = 5; measured = playsRate; acceleration = rate(item.observed_plays_acceleration_per_hour2) ?? -1e30; }
-  else if (viewsRate !== null) { tier = 4; measured = viewsRate; acceleration = rate(item.observed_views_acceleration_per_hour2) ?? -1e30; }
-  else if (likesRate !== null) { tier = 3; measured = likesRate; acceleration = rate(item.observed_likes_acceleration_per_hour2) ?? -1e30; }
-  else if (sharesRate !== null) { tier = 2; measured = sharesRate; acceleration = rate(item.observed_shares_acceleration_per_hour2) ?? -1e30; }
-  else {
+  if (playsRate !== null) {
+    tier = 5;
+    measured = playsRate;
+    acceleration = rate(item.observed_plays_acceleration_per_hour2) ?? -1e30;
+  } else if (viewsRate !== null) {
+    tier = 4;
+    measured = viewsRate;
+    acceleration = rate(item.observed_views_acceleration_per_hour2) ?? -1e30;
+  } else if (engagementRate !== null) {
+    tier = 3;
+    measured = engagementRate;
+    acceleration = engagementAcceleration;
+  } else {
     const plays = rate(item.plays) ?? 0;
     const views = rate(item.views) ?? 0;
-    const likes = rate(item.likes) ?? 0;
-    const shares = rate(item.shares) ?? 0;
-    if (plays > 0) { tier = 1; measured = plays; }
-    else if (views > 0) { tier = 0; measured = views; }
-    else if (likes > 0) { tier = -1; measured = likes; }
-    else if (shares > 0) { tier = -2; measured = shares; }
-    else { tier = -4; measured = rate(item.views_per_hour_proxy) ?? -1; }
+    const engagementTotal = rate(item.social_engagement_count) ??
+      ((rate(item.shares) ?? 0) + (rate(item.comments) ?? 0) + (rate(item.likes) ?? 0));
+    if (engagementTotal > 0) {
+      tier = 2;
+      measured = engagementTotal;
+    } else if (plays > 0) {
+      tier = 1;
+      measured = plays;
+    } else if (views > 0) {
+      tier = 0;
+      measured = views;
+    } else {
+      tier = -4;
+      measured = rate(item.views_per_hour_proxy) ?? -1;
+    }
   }
   const age = rate(item.age_hours);
   const freshness = age === null ? 0 : age <= 48 ? 2 : age <= 168 ? 1 : 0;
@@ -172,7 +213,7 @@ function main() {
     const old = unique.get(item.source_url);
     if (!old || compare(item, old) < 0) unique.set(item.source_url, item);
   }
-  const candidates = [...unique.values()].sort(compare).slice(0, 200);
+  const candidates = [...unique.values()].sort(compare).slice(0, MAX_SHORTLIST_CANDIDATES);
   const report = {
     generated_at: new Date().toISOString(),
     content_policy: {
@@ -203,7 +244,7 @@ function main() {
     'Generated: ' + report.generated_at,
     '',
     '**No media is downloaded or published by this merge step.**',
-    'Ranking: measured play velocity → view velocity → like velocity → share velocity; cumulative counters/proxies are lower-confidence fallbacks, then freshness and editorial/format fit.',
+    'Ranking: measured play velocity → measured view velocity → combined measured shares + comments + likes velocity → cumulative shares + comments + likes → cumulative plays → cumulative views → low-confidence popularity proxies. Acceleration is a tie-breaker within the same measured metric tier.',
     'Target output: 1080×1920 (9:16). Exact source ratio is only confirmed when source dimensions are available.',
     'Unknown rights remain pending review, not falsely labelled as prohibited; pending-review and restricted candidates are not publishable. Only cleared assets are publish-eligible.',
     '',
@@ -231,4 +272,4 @@ function main() {
 }
 
 if (require.main === module) main();
-module.exports = { rightsStatus, candidateFrom, score, compare };
+module.exports = { MAX_SHORTLIST_CANDIDATES, rightsStatus, candidateFrom, score, compare };
