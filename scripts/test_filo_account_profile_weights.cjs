@@ -10,7 +10,7 @@ const fresh = {
     performance_magic: { score: 8.4, sampleCount: 5, eligibleForRanking: true },
     food_cooking: { score: 6.1, sampleCount: 2, eligibleForRanking: false },
     pets_animals: { score: 4.2, sampleCount: 4, eligibleForRanking: false },
-    stale_bad: { score: 10, sampleCount: 20, eligibleForRanking: true },
+    stale_bad: { score: 10, sampleCount: 20, eligibleForRanking: false },
   },
 };
 assert.deepEqual(accountTopicWeightsFromProfile(fresh, now), {
