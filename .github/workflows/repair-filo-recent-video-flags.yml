@@ -3,7 +3,7 @@ name: Repair historical Filo audience flags across the editable archive
 on:
   workflow_dispatch:
   # User-approved run: a main-branch update to this workflow triggers a full historical archive repair.
-  # Re-audit requested on 2026-12-14: enforce madeForKids=false across every editable account video.
+  # Re-audit requested on 2026-12-14 19:00 Iran time: enforce madeForKids=false and over18=false across every editable account video.
   push:
     paths:
       - ".github/workflows/repair-filo-recent-video-flags.yml"
