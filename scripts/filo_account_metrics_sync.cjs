@@ -56,7 +56,7 @@ function normalizeVideo(video) {
 
 function isPublishedStatus(video, statusMap = {}) {
   const label = String(video && (video.statusTitle || statusMap[video.statusId]) || '').normalize('NFKC').toLocaleLowerCase('fa-IR');
-  if (/(منتشر\s*نشده|در\s*انتظار|در\s*حال\s*بررسی|رد\s*شده|حذف\s*شده|مسدود|pending|review|rejected|deleted|blocked)/i.test(label)) return false;
+  if (/(منتشر\s*نشده|تایید\s*نشده|تأیید\s*نشده|در\s*انتظار|در\s*حال\s*بررسی|رد\s*شده|حذف\s*شده|مسدود|pending|review|rejected|deleted|blocked)/i.test(label)) return false;
   if (/(منتشر|تایید|تأیید|approved|published|public)/i.test(label)) return true;
   return Number(video && video.statusId) === 1;
 }
