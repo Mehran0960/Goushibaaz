@@ -111,6 +111,25 @@ function extractPublicMetadata(html, title) {
   return { thumbnailUrl, description };
 }
 
+function classifyVideoCategory(title, description = '', sourceLabel = '') {
+  const text = (String(sourceLabel || '') + ' ' + String(title || '') + ' ' + String(description || ''))
+    .normalize('NFKC').toLocaleLowerCase('fa-IR');
+  const categories = [
+    { slug: 'music', label: 'موسیقی', pattern: /موسیقی|موزیک|آهنگ|اهنگ|ترانه|خواننده|خوانندگی|نوازند|سنتور|گیتار|پیانو|دستگاه موسیقی|رقص|dance|music|song|singer|instrument/i },
+    { slug: 'comedy', label: 'طنز و سرگرمی', pattern: /طنز|خنده|بامزه|کمدی|شوخی|سوتی|دوربین مخفی|جوکر|prank|funny|comedy|humou?r|fail/i },
+    { slug: 'food', label: 'آشپزی و غذا', pattern: /آشپزی|آشپز|غذا|خوراک|دستور پخت|طرز تهیه|کیک|شیرینی|نان پزی|قنادی|cooking|recipe|food|baking/i },
+    { slug: 'animals', label: 'حیوانات', pattern: /حیوان|گربه|سگ|پرنده|طوطی|سنجاب|حیات وحش|cat|dog|animal|pet|wildlife/i },
+    { slug: 'sports', label: 'ورزش و مهارت', pattern: /ورزش|فوتبال|بسکتبال|والیبال|تنیس|پارکور|ورزشکار|شنا|بدنسازی|تمرین|مهارت|trick shot|football|sport|basketball|tennis/i },
+    { slug: 'technology', label: 'فناوری و هوش مصنوعی', pattern: /هوش مصنوعی|فناوری|تکنولوژی|ربات|گجت|موبایل|گوشی|کامپیوتر|نرم افزار|AI|robot|technology|gadget/i },
+    { slug: 'learning', label: 'آموزش و ترفند', pattern: /آموزش|ترفند|نکته|روش|چگونه|چطور|راهنما|یاد بگیر|ساختن|کاردستی|DIY|tutorial|how to|guide|life hack/i },
+    { slug: 'travel', label: 'طبیعت و سفر', pattern: /سفر|گردشگری|ایرانگردی|طبیعت|جنگل|دریا|آبشار|منظره|شهر|روستا|travel|nature|waterfall|ocean/i }
+  ];
+  for (const category of categories) {
+    if (category.pattern.test(text)) return { categorySlug: category.slug, categoryLabel: category.label };
+  }
+  return { categorySlug: 'other', categoryLabel: 'ویدئوهای دیگر' };
+}
+
 function buildCatalog(nativeLedger) {
   const posts = Array.isArray(nativeLedger && nativeLedger.posts) ? nativeLedger.posts : [];
   const unique = new Map();
@@ -124,10 +143,20 @@ function buildCatalog(nativeLedger) {
 
     if (!code || !title || title.length > 180 || !Number.isFinite(timestamp)) continue;
 
+    const sourceDescription = String(
+      post.repostDescription || post.description || post.sourceDescription || ''
+    ).trim();
+    const description = cleanDescription(sourceDescription, title);
+    const sourceLabel = String(
+      post.feedTagLabel || post.categoryName || post.category_name || post.categoryTitle || ''
+    ).trim();
+    const category = classifyVideoCategory(title, description, sourceLabel);
     const item = {
       videoCode: code,
       title,
-      description: title,
+      description,
+      categorySlug: category.categorySlug,
+      categoryLabel: category.categoryLabel,
       submittedAt: new Date(timestamp).toISOString(),
       videoUrl: 'https://ifilo.net/v/' + code,
       embedUrl: 'https://ifilo.net/embed/' + code,
@@ -144,7 +173,7 @@ function buildCatalog(nativeLedger) {
     .slice(0, MAX_VIDEOS);
 
   return {
-    schemaVersion: 2,
+    schemaVersion: 3,
     channelName: 'گوشی‌باز',
     profileUrl: 'https://ifilo.net/funtime24',
     videos
@@ -271,6 +300,7 @@ module.exports = {
   safeThumbnailUrl,
   cleanDescription,
   extractPublicMetadata,
+  classifyVideoCategory,
   buildCatalog,
   enrichCatalog,
   build
