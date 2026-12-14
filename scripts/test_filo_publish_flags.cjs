@@ -14,7 +14,7 @@ const nativeSafe = validateFiloPublishFlags({
 assert.equal(nativeSafe.ok, true);
 assert.deepEqual(nativeSafe.flags, {
   over18: false, madeForKids: false, isMadeByMe: false,
-  canRepublish: true, republishFrom: 'Source001'
+  canRepublish: true, isRepost: true, republishFrom: 'Source001'
 });
 
 assert.ok(validateFiloPublishFlags({ republishFrom: 'Source001', isMadeByMe: 'false',
@@ -34,16 +34,45 @@ assert.ok(validateFiloPublishFlags({ republishFrom: 'AnotherSource', isMadeByMe:
 }, { sourceCode: 'Source001' }).failures.includes('source_code_mismatch'));
 
 const externalSafe = validateFiloPublishFlags({
-  republishFrom: '', isMadeByMe: false, madeForKids: false, over18: false, canRepublish: true
+  republishFrom: '', isMadeByMe: false, madeForKids: false, over18: false, canRepublish: false
 });
 assert.equal(externalSafe.ok, true);
-assert.ok(validateFiloPublishFlags({ republishFrom: 'FiloSource01', isMadeByMe: false,
-  madeForKids: false, over18: false, canRepublish: true
+assert.deepEqual(externalSafe.flags, {
+  over18: false, madeForKids: false, isMadeByMe: false,
+  canRepublish: false, isRepost: false, republishFrom: ''
+});
+
+assert.ok(validateFiloPublishFlags({
+  republishFrom: '', isMadeByMe: false, madeForKids: false, over18: false, canRepublish: true
+}).failures.includes('external_republish_toggle_not_disabled'),
+'external new uploads must not enable the Filo republish toggle');
+
+assert.ok(validateFiloPublishFlags({
+  republishFrom: '', isRepost: true, isMadeByMe: false,
+  madeForKids: false, over18: false, canRepublish: false
+}).failures.includes('unexpected_native_repost_marker'));
+
+assert.ok(validateFiloPublishFlags({
+  republishFrom: 'FiloSource01', isMadeByMe: false,
+  madeForKids: false, over18: false, canRepublish: false
 }).failures.includes('unexpected_republish_source'));
+
+assert.ok(validateFiloPublishFlags({
+  republishFrom: '', isMadeByMe: false, madeForKids: false, over18: false
+}).failures.includes('external_republish_toggle_not_disabled'),
+'external new uploads must fail closed when the republish toggle is missing');
 assert.equal(validateFiloPublishFlags({ data: {
   republish_from: 'Source001', is_made_by_me: 'false', made_for_kids: 0,
   over_18: 0, can_republish: 1
 }}, { sourceCode: 'Source001' }).ok, true,
 'nested JSON and snake_case API aliases should validate');
+
+assert.equal(validateFiloPublishFlags({ data: {
+  republish_from: '', is_made_by_me: 'false', made_for_kids: 0,
+  over_18: 0, can_republish: 0
+}}).ok, true,
+'new external uploads must validate the unchecked repost toggle in nested snake_case API payloads');
+
+console.log('Filo publish flag tests passed.');
 
 console.log('Filo publish flag tests passed.');
