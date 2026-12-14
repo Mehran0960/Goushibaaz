@@ -131,7 +131,8 @@ const emergencyNow = Date.parse('2026-12-14T12:00:00.000Z');
 const emergencyRanked = [
   {
     item: { video_code: 'Fresh001', title: 'ویدئوی تازه', create_date: emergencyNow - 2 * 3600000 },
-    ageHours: 2, rankingScore: 25, feedHintScore: 4, rankingTier: 0
+    ageHours: 2, playMetric: { available: true, value: 10 },
+    rankingScore: 25, feedHintScore: 4, rankingTier: 0
   },
   {
     item: { video_code: 'Old0001', title: 'ویدئوی قدیمی', create_date: emergencyNow - 8 * 86400000 },
@@ -143,7 +144,8 @@ const emergencyRanked = [
   },
   {
     item: { video_code: 'Already1', title: 'قبلاً ارسال‌شده', create_date: emergencyNow - 3600000 },
-    ageHours: 1, rankingScore: 100, feedHintScore: 10, rankingTier: 0
+    ageHours: 1, playMetric: { available: true, value: 10 },
+    rankingScore: 100, feedHintScore: 10, rankingTier: 0
   }
 ];
 const emergencyQueue = buildLastResortNativeFallbackQueue(
