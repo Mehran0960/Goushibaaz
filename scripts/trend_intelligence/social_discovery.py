@@ -6,6 +6,7 @@ This is discovery intelligence only: it does not publish or download media.
 """
 import hashlib
 import json
+import math
 import os
 import re
 from datetime import datetime, timedelta, timezone
@@ -1167,6 +1168,84 @@ def _observation_time(value):
         return None
 
 
+def attach_youtube_engagement_trajectories(item, old, evidence, now_text, now_utc):
+    """Track only official YouTube API likes/comments as native engagement counters."""
+    if evidence != "native_youtube_api_statistics":
+        return
+    old_evidence = trusted_view_metric_evidence(old)
+    for metric in ("likes", "comments"):
+        history_key = metric + "_history"
+        history = []
+        old_history = old.get(history_key) or []
+        if old_evidence == evidence:
+            for row in old_history if isinstance(old_history, list) else []:
+                if not isinstance(row, dict):
+                    continue
+                stamp = _observation_time(row.get("observed_at") or row.get("at"))
+                if not stamp:
+                    continue
+                history.append({
+                    "observed_at": stamp.isoformat(),
+                    metric: safe_quota_count(row.get(metric)),
+                })
+            old_count = safe_quota_count(old.get(metric))
+            old_stamp = _observation_time(
+                old.get("metrics_observed_at") or old.get("discovered_at") or old.get("last_seen_at")
+            )
+            if old_stamp:
+                history.append({"observed_at": old_stamp.isoformat(), metric: old_count})
+
+        history.append({
+            "observed_at": now_text,
+            metric: safe_quota_count(item.get(metric)),
+        })
+        by_time = {}
+        for row in history:
+            by_time[row["observed_at"]] = row
+        history = sorted(by_time.values(), key=lambda row: row["observed_at"])[-8:]
+        item[history_key] = history
+
+        parsed = [
+            (_observation_time(row["observed_at"]), safe_quota_count(row.get(metric)))
+            for row in history
+        ]
+        parsed = [(stamp, count) for stamp, count in parsed if stamp is not None]
+        rate = None
+        delta = interval = None
+        if len(parsed) >= 2:
+            newer_at, newer_count = parsed[-1]
+            eligible_older = [
+                (stamp, count) for stamp, count in parsed[:-1]
+                if (newer_at - stamp).total_seconds() / 3600.0 >= 0.10
+            ]
+            if eligible_older:
+                older_at, older_count = eligible_older[-1]
+                interval = (newer_at - older_at).total_seconds() / 3600.0
+                delta = newer_count - older_count
+                rate = round(delta / interval, 2)
+
+        item[metric + "_velocity_per_hour"] = rate if rate is not None else 0.0
+        item[metric + "_velocity_kind"] = (
+            "observed" if rate is not None else "insufficient_trusted_samples"
+        )
+        item[metric + "_delta_last_interval"] = delta
+        item[metric + "_measurement_interval_hours"] = (
+            round(interval, 3) if interval is not None else None
+        )
+        acceleration = 0.0
+        if len(parsed) >= 3:
+            (t0, v0), (t1, v1), (t2, v2) = parsed[-3:]
+            h0 = (t1 - t0).total_seconds() / 3600.0
+            h1 = (t2 - t1).total_seconds() / 3600.0
+            if h0 >= 0.10 and h1 >= 0.10:
+                prior_rate = (v1 - v0) / h0
+                recent_rate = (v2 - v1) / h1
+                acceleration = round(
+                    (recent_rate - prior_rate) / max((h0 + h1) / 2.0, 0.10), 2
+                )
+        item[metric + "_acceleration_per_hour2"] = acceleration
+
+
 def attach_view_trajectory(results, previous_items, now):
     """Measure velocity only from trusted native counters, never search snippets."""
     old_by_id = {
@@ -1235,6 +1314,7 @@ def attach_view_trajectory(results, previous_items, now):
             continue
 
         item["metric_evidence"] = evidence
+        attach_youtube_engagement_trajectories(item, old, evidence, now_text, now_utc)
         views = parse_views(item)
         if views <= 0:
             item["views_history"] = []
