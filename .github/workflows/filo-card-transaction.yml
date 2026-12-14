@@ -7,7 +7,7 @@ on:
         description: Transaction mode
         required: true
         type: choice
-        options: [preflight, apply_follow, apply_video]
+        options: [preflight, apply_follow, apply_video, auto_apply]
         default: preflight
       video_code:
         description: Allowlisted pilot video code
@@ -31,7 +31,7 @@ on:
         default: 0
 
 permissions:
-  contents: read
+  contents: write
   id-token: write
 
 jobs:
@@ -237,3 +237,70 @@ jobs:
           test -n "$FILO_USER" && test -n "$FILO_PASS"
           test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
           node scripts/filo_card_video_pilot.cjs
+
+
+  auto-apply:
+    if: \${{ inputs.mode == 'auto_apply' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: goushibaaz-filo-card-auto-apply
+      cancel-in-progress: false
+    steps:
+      - name: Check out the allowlisted transaction code
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: true
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+
+      - name: Validate automatic card logic
+        run: |
+          node --check scripts/filo_card_auto_apply.cjs
+          node scripts/test_filo_card_auto_apply.cjs
+
+      - name: Apply one safe post-publication card transaction
+        env:
+          FILO_USER: \${{ secrets.FILO_USER }}
+          FILO_PASS: \${{ secrets.FILO_PASS }}
+          GITHUB_REPOSITORY: \${{ github.repository }}
+          GITHUB_REF: \${{ github.ref }}
+        run: |
+          test -n "$FILO_USER" && test -n "$FILO_PASS"
+          test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
+          node scripts/filo_card_auto_apply.cjs
+
+      - name: Persist automatic card idempotency state
+        if: always()
+        run: |
+          state_file="state/filo-card-automation.json"
+          if [[ ! -f "$state_file" ]] || [[ -z "$(git status --porcelain -- "$state_file")" ]]; then
+            echo "FILO_CARD_STATE_NO_CHANGE"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$state_file"
+          git commit -m "chore: persist Filo card automation state [skip ci]"
+          for attempt in 1 2 3 4 5 6 7 8 9 10; do
+            if git pull --rebase origin main && git push; then
+              echo "FILO_CARD_STATE_PERSISTED attempt=$attempt"
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Filo card state persistence attempt $attempt failed; retrying."
+            sleep $((attempt * 3))
+          done
+          echo "FILO_CARD_STATE_PERSIST_FAILED"
+          exit 1
