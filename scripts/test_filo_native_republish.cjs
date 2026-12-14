@@ -3054,20 +3054,66 @@ const diversityRank = rankCandidatesByMomentum(
   diversityItems, diversityState, diversityNow, {}, diversityRates
 );
 assert.equal(diversityRank[0].item.video_code, 'SportsFresh1',
-  'when measured growth is within 20%, a fresh topic should outrank a category that dominated the recent twelve-submission window');
+  'a less-repeated eligible topic must be tried before a topic dominating the latest twelve submissions');
 assert.equal(diversityRank.find(entry => entry.item.video_code === 'MusicRepeat01').recentCategoryPenalty, 6);
-const strongGrowthStillWins = rankCandidatesByMomentum(
+assert.equal(diversityRank.find(entry => entry.item.video_code === 'MusicRepeat01').recentTopicCount, 8);
+assert.equal(diversityRank.find(entry => entry.item.video_code === 'SportsFresh1').recentTopicCount, 0);
+const strongMusicGrowthStillRotates = rankCandidatesByMomentum(
   diversityItems,
   diversityState,
   diversityNow,
   {},
   { ...diversityRates,
-    MusicRepeat01: { ...diversityRates.MusicRepeat01, playsPerMinute:6 },
-    SportsFresh1: { ...diversityRates.SportsFresh1, playsPerMinute:4 }
+    MusicRepeat01: { ...diversityRates.MusicRepeat01, playsPerMinute:8 },
+    SportsFresh1: { ...diversityRates.SportsFresh1, playsPerMinute:2 }
   }
 );
-assert.equal(strongGrowthStillWins[0].item.video_code, 'MusicRepeat01',
-  'a clearly stronger measured growth rate must still beat the diversity preference');
+assert.equal(strongMusicGrowthStillRotates[0].item.video_code, 'SportsFresh1',
+  'topic rotation must not be overridden by stronger growth in an over-represented topic');
+
+assert.equal(candidateExternalTopicKey({
+  title:'نیما تکیدو و نیواد عشق محسن لرستانی', feed_tag:'6'
+}), 'music_audio', 'known music feed IDs must classify artist-only titles as music');
+assert.equal(candidateExternalTopicKey({
+  title:'ویدیوی کوتاه', feed_tag:'46'
+}), 'music_audio', 'the second observed music feed ID maps to the same semantic lane');
+assert.equal(candidateExternalTopicKey({
+  title:'ویدیوی کوتاه', feedTag:'44'
+}), 'music_audio', 'camelCase persisted feedTag values must be recognized too');
+
+const tagOnlyMusicState = { posts: Array.from({ length: 8 }, (_, index) => ({
+  status:'public_verified',
+  submittedAt:new Date(diversityNow - (index + 1) * 45 * 60 * 1000).toISOString(),
+  sourceTitle:'نیما تکیدو و نیواد عشق محسن لرستانی',
+  feedTag:index % 2 ? '46' : '6'
+})) };
+const artistOnlyMusic = {
+  video_code:'ArtistOnlyMusic1', title:'نیما تکیدو و نیواد عشق محسن لرستانی',
+  feed_tag:'6', create_date:'۲ ساعت پیش', duration:25, visit_count:1000, play_count:100
+};
+const artistOnlySports = {
+  video_code:'FreshSports02', title:'مهارت فوتبالی شگفت‌انگیز',
+  feed_tag:'q-sports', feed_tag_label:'ورزش',
+  create_date:'۲ ساعت پیش', duration:25, visit_count:1000, play_count:100
+};
+const tagOnlyRank = rankCandidatesByMomentum(
+  [artistOnlyMusic, artistOnlySports], tagOnlyMusicState, diversityNow, {},
+  {
+    ArtistOnlyMusic1:{ ...diversityRates.MusicRepeat01, playsPerMinute:8 },
+    FreshSports02:{ ...diversityRates.SportsFresh1, playsPerMinute:4 }
+  }
+);
+assert.equal(tagOnlyRank.find(entry => entry.item.video_code === 'ArtistOnlyMusic1').recentTopicCount, 8,
+  'persisted feedTag IDs must count music even without music keywords or a feed label');
+assert.equal(tagOnlyRank[0].item.video_code,'FreshSports02',
+  'music-tag history must be counted before growth comparison, preventing repetitive music dominance');
+
+const musicOnlyRank = rankCandidatesByMomentum(
+  [artistOnlyMusic], tagOnlyMusicState, diversityNow, {},
+  { ArtistOnlyMusic1:{ ...diversityRates.MusicRepeat01, playsPerMinute:8 } }
+);
+assert.equal(musicOnlyRank[0].item.video_code,'ArtistOnlyMusic1',
+  'music must remain eligible when it is the only available candidate; diversity is not a blacklist');
 
 const durationTieState = { posts: [] };
 const durationTieBaseline = [
