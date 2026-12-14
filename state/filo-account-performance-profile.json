@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T17:05:09.309Z",
+  "source": "authenticated Filo creator analytics; encrypted raw snapshots; aggregate topic scores only",
+  "summary": {
+    "snapshotsUsed": 1,
+    "measuredVideos": 0,
+    "topicCount": 0,
+    "rankingEligibleTopics": 0,
+    "commentReportAvailable": true
+  },
+  "topics": {},
+  "safeguards": {
+    "minimumVideosPerTopicForRanking": 3,
+    "onlyPublishedVideos": true,
+    "sameVideoCodeComparisonsOnly": true,
+    "comparisonWindowHours": [
+      6,
+      72
+    ],
+    "negativeCounterDeltasExcluded": true,
+    "perVideoCommentCountsUnavailable": true,
+    "noVideoTitlesOrIdsInProfile": true,
+    "rawAccountMetricsEncryptedInCloudflareD1": true
+  }
+}
