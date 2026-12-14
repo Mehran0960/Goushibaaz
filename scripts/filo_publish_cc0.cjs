@@ -1608,7 +1608,8 @@ async function main() {
     }, null, 2) + '\n', 'utf8');
     fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n', 'utf8');
     writeGitHubOutput('publication_status', 'discovery_only_completed');
-    writeGitHubOutput('eligible_candidate_count', candidates.length);
+    writeGitHubOutput('eligible_candidate_count', publicationCandidates.length);
+    writeGitHubOutput('discovered_candidate_count', candidates.length);
     console.log('FILO_DISCOVERY_ONLY_RESULT', JSON.stringify({
       status: 'discovery_only_completed',
       publicationAttempted: false,
