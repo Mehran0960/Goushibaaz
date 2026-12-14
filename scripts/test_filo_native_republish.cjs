@@ -3032,6 +3032,43 @@ assert.deepEqual(velocityFirstRank.map(entry => entry.item.video_code),
   'measured play velocity orders candidates before audience/topic score; acceleration breaks equal-velocity ties');
 assert.ok(velocityFirstRank[0].momentum.playsPerMinute > velocityFirstRank[2].momentum.playsPerMinute);
 
+const diversityNow = Date.parse('2026-12-14T18:00:00.000Z');
+const diversityState = { posts: Array.from({ length: 5 }, (_, index) => ({
+  status: 'public_verified',
+  submittedAt: new Date(diversityNow - (index + 1) * 45 * 60 * 1000).toISOString(),
+  sourceTitle: 'موزیک تازه از افشین',
+  repostTitle: 'موزیک تازه از افشین',
+  feedTagLabel: 'آهنگ',
+  categoryId: 9,
+  feedTag: index % 2 ? '46' : '6'
+})) };
+const diversityItems = [
+  { video_code:'MusicRepeat01', title:'موزیک تازه از افشین', feed_tag:'46', feed_tag_label:'آهنگ', create_date:'۲ ساعت پیش', duration:25, visit_count:1000, play_count:100 },
+  { video_code:'SportsFresh1', title:'مهارت فوتبالی شگفت‌انگیز', feed_tag:'q-sports', feed_tag_label:'ورزش', create_date:'۲ ساعت پیش', duration:25, visit_count:1000, play_count:100 }
+];
+const diversityRates = {
+  MusicRepeat01: { playsAvailable:true, playCounterPresent:true, playsPerMinute:5, playsAccelerationPerMinute:0.1, playsAccelerationAvailable:true, playsSampleCount:3, viewsPerMinute:25, viewsAccelerationPerMinute:1, viewsAccelerationAvailable:true, viewsSampleCount:3, sampleCount:3 },
+  SportsFresh1: { playsAvailable:true, playCounterPresent:true, playsPerMinute:4.7, playsAccelerationPerMinute:0.1, playsAccelerationAvailable:true, playsSampleCount:3, viewsPerMinute:25, viewsAccelerationPerMinute:1, viewsAccelerationAvailable:true, viewsSampleCount:3, sampleCount:3 }
+};
+const diversityRank = rankCandidatesByMomentum(
+  diversityItems, diversityState, diversityNow, {}, diversityRates
+);
+assert.equal(diversityRank[0].item.video_code, 'SportsFresh1',
+  'when measured growth is within 20%, a fresh topic should outrank a category that dominated the last eight submissions');
+assert.equal(diversityRank.find(entry => entry.item.video_code === 'MusicRepeat01').recentCategoryPenalty, 5);
+const strongGrowthStillWins = rankCandidatesByMomentum(
+  diversityItems,
+  diversityState,
+  diversityNow,
+  {},
+  { ...diversityRates,
+    MusicRepeat01: { ...diversityRates.MusicRepeat01, playsPerMinute:6 },
+    SportsFresh1: { ...diversityRates.SportsFresh1, playsPerMinute:4 }
+  }
+);
+assert.equal(strongGrowthStillWins[0].item.video_code, 'MusicRepeat01',
+  'a clearly stronger measured growth rate must still beat the diversity preference');
+
 const durationTieState = { posts: [] };
 const durationTieBaseline = [
   { video_code:'Short01', title:'ویدئوی سرگرم کننده', feed_tag:'q-same-topic', create_date:'۱ ساعت پیش', duration:20, visit_count:100, plays:10 },
