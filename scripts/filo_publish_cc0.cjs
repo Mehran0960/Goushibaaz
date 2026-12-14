@@ -1507,6 +1507,10 @@ async function main() {
   const candidatesAfterEditorialExclusions = candidatesWithValidTitles.filter(candidate =>
     !isExcludedEditorialContent([candidate.fileTitle, candidate.title, candidate.description].filter(Boolean).join(' '))
   );
+  const discoveryPublishableCandidateCount = publishableWithinSevenDays.filter(candidate =>
+    Boolean(candidate.title) &&
+    !isExcludedEditorialContent([candidate.fileTitle, candidate.title, candidate.description].filter(Boolean).join(' '))
+  ).length;
   console.log('FILO_EXTERNAL_EDITORIAL_FILTER', JSON.stringify({
     discovered: discoveredCandidates.length,
     rejectedTitlePolicy: discoveredCandidates.filter(candidate => !candidate.title).length,
@@ -1608,7 +1612,7 @@ async function main() {
     }, null, 2) + '\n', 'utf8');
     fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n', 'utf8');
     writeGitHubOutput('publication_status', 'discovery_only_completed');
-    writeGitHubOutput('eligible_candidate_count', publicationCandidates.length);
+    writeGitHubOutput('eligible_candidate_count', discoveryPublishableCandidateCount);
     writeGitHubOutput('discovered_candidate_count', candidates.length);
     console.log('FILO_DISCOVERY_ONLY_RESULT', JSON.stringify({
       status: 'discovery_only_completed',
