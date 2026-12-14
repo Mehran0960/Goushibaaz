@@ -34,18 +34,18 @@ assert.ok(validateFiloPublishFlags({ republishFrom: 'AnotherSource', isMadeByMe:
 }, { sourceCode: 'Source001' }).failures.includes('source_code_mismatch'));
 
 const externalSafe = validateFiloPublishFlags({
-  republishFrom: '', isMadeByMe: false, madeForKids: false, over18: false, canRepublish: false
+  republishFrom: '', isMadeByMe: false, madeForKids: false, over18: false, canRepublish: true
 });
 assert.equal(externalSafe.ok, true);
 assert.deepEqual(externalSafe.flags, {
   over18: false, madeForKids: false, isMadeByMe: false,
-  canRepublish: false, isRepost: false, republishFrom: ''
+  canRepublish: true, isRepost: false, republishFrom: ''
 });
 
 assert.ok(validateFiloPublishFlags({
-  republishFrom: '', isMadeByMe: false, madeForKids: false, over18: false, canRepublish: true
-}).failures.includes('external_republish_toggle_not_disabled'),
-'external new uploads must not enable the Filo republish toggle');
+  republishFrom: '', isMadeByMe: false, madeForKids: false, over18: false, canRepublish: false
+}).failures.includes('external_republish_permission_not_enabled'),
+'external uploads must keep permission for others to republish enabled');
 
 assert.ok(validateFiloPublishFlags({
   republishFrom: '', isRepost: true, isMadeByMe: false,
@@ -69,9 +69,27 @@ assert.equal(validateFiloPublishFlags({ data: {
 
 assert.equal(validateFiloPublishFlags({ data: {
   republish_from: '', is_made_by_me: 'false', made_for_kids: 0,
-  over_18: 0, can_republish: 0
+  over_18: 0, can_republish: 1
 }}).ok, true,
-'new external uploads must validate the unchecked repost toggle in nested snake_case API payloads');
+'new external uploads must keep republish permission enabled in nested snake_case API payloads');
+
+assert.ok(validateFiloPublishFlags({ data: {
+  republish_from: '', is_made_by_me: 'false', made_for_kids: 0,
+  over_18: 0, can_republish: 0
+}}).failures.includes('external_republish_permission_not_enabled'),
+'new external uploads must fail when permission for others to republish is disabled');
+
+assert.equal(validateFiloPublishFlags({ data: {
+  republish_from: '', is_repost: false, is_made_by_me: 'false',
+  made_for_kids: 0, over_18: 0, can_republish: 1
+}}).ok, true,
+'an explicit false native-repost marker is valid for external uploads');
+
+assert.ok(validateFiloPublishFlags({ data: {
+  republish_from: '', is_repost: 'unknown', is_made_by_me: 'false',
+  made_for_kids: 0, over_18: 0, can_republish: 1
+}}).failures.includes('unexpected_native_repost_marker'),
+'an unreadable native-repost marker must fail closed when the API includes it');
 
 console.log('Filo publish flag tests passed.');
 
