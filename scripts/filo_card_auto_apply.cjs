@@ -317,10 +317,20 @@ async function runAutoApply() {
         const relatedVideo = selectRelatedVideo(video, related);
         const additions = buildAutoCards(snapshot, video, relatedVideo);
         if (!additions.length) {
+          const hasFollow = snapshot.cards.some(card => card && card.type === 'f');
+          const hasVideo = snapshot.cards.some(card => card && card.type === 'v');
+          if (hasFollow && !hasVideo && !relatedVideo && Number(video.duration || 0) >= 24 && snapshot.cards.length < 5) {
+            cardState.deferred[target.videoCode] = {
+              checkedAt: new Date().toISOString(),
+              reason: 'no_relevant_public_related_video_yet'
+            };
+            deferredCount++;
+            continue;
+          }
           cardState.processed[target.videoCode] = {
             status: 'no_change_needed',
             processedAt: new Date().toISOString(),
-            reason: snapshot.cards.length >= 5 ? 'card_limit_or_existing_cards' : 'follow_already_present_or_video_too_short',
+            reason: snapshot.cards.length >= 5 ? 'card_limit_or_existing_cards' : 'all_available_cards_already_present_or_video_too_short',
             source: target.source
           };
           delete cardState.deferred[target.videoCode];
