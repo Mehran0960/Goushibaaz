@@ -261,6 +261,12 @@ def expected_platform_for_query(query):
         return "kwai"
     if "bilibili.com" in q or "b23.tv" in q:
         return "bilibili"
+    if "rutube.ru" in q:
+        return "rutube"
+    if "vk.com" in q or "vk.ru" in q or "vkvideo.ru" in q:
+        return "vk"
+    if "threads.com" in q or "threads.net" in q:
+        return "threads"
     return ""
 
 
