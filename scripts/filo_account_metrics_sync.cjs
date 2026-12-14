@@ -319,7 +319,7 @@ async function main() {
       : { schemaVersion: 1, transactionIds: [] };
     const previousSnapshots = await readPreviousSnapshots(index, token);
     const capturedAt = new Date().toISOString();
-    const transactionId = 'metrics-' + capturedAt.replace(/[^0-9]/g, '').slice(0, 14);
+    const transactionId = 'metrics-' + capturedAt.replace(/[^0-9]/g, '').slice(0, 14) + '-' + String(process.env.GITHUB_RUN_ID || 'manual').replace(/[^A-Za-z0-9-]/g, '').slice(0, 24);
     const snapshot = {
       id: transactionId,
       title: 'Encrypted Filo creator analytics snapshot',
@@ -338,6 +338,8 @@ async function main() {
       videos,
       reports,
     };
+
+    if (JSON.stringify(snapshot).length > 480000) throw new Error('metrics_snapshot_size_safety_limit');
 
     const created = await vaultRequest('POST', VAULT_BASE + '/v1/backups', token, {
       repository: REPOSITORY,
