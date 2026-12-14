@@ -238,6 +238,14 @@ assert.equal(evaluateLastResortFallbackGate({
   minimumGapMs: 40 * 60 * 1000
 }).allowed, true, 'a later publication slot may independently use its own one-time fallback');
 assert.equal(evaluateLastResortFallbackGate({
+  enabled: true,
+  runId: 'workflow-future-clock',
+  previousRunId: 'workflow-100',
+  previousFallbackAt: new Date(fallbackRunNow + 5 * 60 * 1000).toISOString(),
+  now: fallbackRunNow,
+  minimumGapMs: 40 * 60 * 1000
+}).allowed, false, 'future timestamps must fail closed rather than re-arm the exception');
+assert.equal(evaluateLastResortFallbackGate({
   enabled: false,
   runId: 'workflow-103',
   now: fallbackRunNow
