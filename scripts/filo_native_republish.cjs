@@ -2027,17 +2027,27 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     ? currentRatesOverride : updateCandidateMomentum(state, items, nowMs);
   const trendWeights = platformTopicWeights && typeof platformTopicWeights === 'object'
     ? platformTopicWeights : {};
-  const recentCategories = (state && Array.isArray(state.posts) ? state.posts : [])
-    .filter(post => post && (post.feedTag != null || post.categoryId != null) &&
-      ['public_verified', 'submitted_pending_approval', 'submitted_unconfirmed'].includes(post.status))
+  // Keep the last eight successful submissions in a rolling 24-hour window.
+  // Group by semantic topic (not raw Filo tag IDs), so music tags 6/46 and
+  // category IDs still count as the same lane when their titles/labels say music.
+  const recentTopicCounts = new Map();
+  const recentPosts = (state && Array.isArray(state.posts) ? state.posts : [])
+    .filter(post => post && ['public_verified', 'submitted_pending_approval', 'submitted_unconfirmed'].includes(post.status))
     .filter(post => {
       const at = Date.parse(post.submittedAt || post.at || '');
-      return Number.isFinite(at) && nowMs - at <= 48 * 60 * 60 * 1000;
+      return Number.isFinite(at) && at <= nowMs && nowMs - at <= 24 * 60 * 60 * 1000;
     })
     .sort((a, b) => Date.parse(b.submittedAt || b.at || '') - Date.parse(a.submittedAt || a.at || ''))
-    .slice(0, 2)
-    .map(post => String(post.feedTag || post.categoryId));
-  const recentCategorySet = new Set(recentCategories);
+    .slice(0, 8);
+  for (const post of recentPosts) {
+    const key = candidateExternalTopicKey({
+      title: post.repostTitle || post.sourceTitle || '',
+      description: post.repostDescription || '',
+      feed_tag_label: post.feedTagLabel || '',
+      category_name: post.feedTagLabel || ''
+    });
+    recentTopicCounts.set(key, (recentTopicCounts.get(key) || 0) + 1);
+  }
 
   const prepared = (Array.isArray(items) ? items : []).map(item => {
     const code = String(item && (item.video_code || item.videoCode || item.code) || '').trim();
@@ -2183,7 +2193,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
           : age <= 24 ? 75
             : age <= 48 ? 50
               : age <= 72 ? 25 : 0,
-      recentCategoryPenalty: categoryId && recentCategorySet.has(categoryId) ? 1 : 0
+      recentCategoryPenalty: Math.min(5, recentTopicCounts.get(candidateExternalTopicKey(item)) || 0)
     };
     entry.accelerationEvidence = candidateAccelerationEvidence(entry);
     entry.recencyMomentumEvidence = candidateRecencyMomentumEvidence(entry);
@@ -2239,7 +2249,8 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       0.10 * externalTopicTrendScore +
       0.08 * entry.durationPreferenceScore +
       0.10 * entry.freshnessScore +
-      0.12 * audienceFitRankScore;
+      0.12 * audienceFitRankScore -
+      Math.min(15, entry.recentCategoryPenalty * 3);
     return {
       ...entry,
       topicDemandScore: topic.demandScore,
@@ -2259,6 +2270,14 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     if (a.rankingTier > 0) {
       const velocityA = num(a.accelerationEvidence && a.accelerationEvidence.velocityPerMinute, -1);
       const velocityB = num(b.accelerationEvidence && b.accelerationEvidence.velocityPerMinute, -1);
+      const relativeVelocityGap = Math.abs(velocityA - velocityB) /
+        Math.max(Math.abs(velocityA), Math.abs(velocityB), 0.0001);
+      // Growth remains decisive when one candidate is clearly stronger.
+      // Within a 20% velocity band, prefer a topic not already dominating recent posts.
+      if (relativeVelocityGap <= 0.20 &&
+          a.recentCategoryPenalty !== b.recentCategoryPenalty) {
+        return a.recentCategoryPenalty - b.recentCategoryPenalty;
+      }
       if (velocityA !== velocityB) return velocityB - velocityA;
       const accelerationA = num(a.accelerationEvidence && a.accelerationEvidence.accelerationPerMinute, 0);
       const accelerationB = num(b.accelerationEvidence && b.accelerationEvidence.accelerationPerMinute, 0);
