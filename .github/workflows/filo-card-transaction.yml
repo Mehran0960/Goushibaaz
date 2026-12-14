@@ -240,7 +240,7 @@ jobs:
 
 
   apply-auto:
-    if: \${{ inputs.mode == 'apply_auto' }}
+    if: ${{ inputs.mode == 'apply_auto' }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -264,8 +264,8 @@ jobs:
 
       - name: Validate the dynamic video target and card selection logic
         env:
-          VIDEO_CODE: \${{ inputs.video_code }}
-          GITHUB_REPOSITORY: \${{ github.repository }}
+          VIDEO_CODE: ${{ inputs.video_code }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           test "$GITHUB_REPOSITORY" = "Mehran0960/Goushibaaz"
           [[ "$VIDEO_CODE" =~ ^[A-Za-z0-9_-]{5,40}$ ]]
@@ -274,11 +274,11 @@ jobs:
 
       - name: Apply relevant follow/video cards with encrypted rollback
         env:
-          FILO_USER: \${{ secrets.FILO_USER }}
-          FILO_PASS: \${{ secrets.FILO_PASS }}
-          VIDEO_CODE: \${{ inputs.video_code }}
-          GITHUB_REPOSITORY: \${{ github.repository }}
-          GITHUB_REF: \${{ github.ref }}
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          VIDEO_CODE: ${{ inputs.video_code }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REF: ${{ github.ref }}
         run: |
           test -n "$FILO_USER" && test -n "$FILO_PASS"
           test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
