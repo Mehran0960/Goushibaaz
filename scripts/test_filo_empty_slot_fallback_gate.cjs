@@ -100,11 +100,58 @@ assert.equal(evaluateEmptySlotFallback({
     }
   },
   externalDue: false,
+  externalDueReason: 'external_scan_interval_not_elapsed',
   externalDiscoveryDue: true,
   externalDiscoveryStepOutcome: 'success',
   externalDiscoveryEligibleCandidateCount: '1',
   now
 }).eligible, false, 'a read-only discovery with any eligible video must block native fallback');
+
+assert.equal(evaluateEmptySlotFallback({
+  nativeReport,
+  externalState: {
+    externalDiscovery: {
+      checkedAt: new Date(nativeAt + 2 * 60 * 1000).toISOString(),
+      publicationAttempted: false
+    }
+  },
+  externalDue: false,
+  externalDueReason: 'filo_publication_pacing_deferred',
+  externalDiscoveryDue: true,
+  externalDiscoveryStepOutcome: 'success',
+  externalDiscoveryEligibleCandidateCount: '0',
+  now
+}).eligible, false, 'a read-only zero-candidate result must not bypass the shared 40-minute publication cooldown');
+
+assert.equal(evaluateEmptySlotFallback({
+  nativeReport,
+  externalState,
+  externalStepOutcome: 'failure',
+  externalDue: true,
+  nativeState: {
+    accountRepublishQuotaCooldown: {
+      retryAfterAt: new Date(now + 24 * 60 * 60 * 1000).toISOString()
+    }
+  },
+  now
+}).eligible, false, 'account-wide republish quota cooldown must disable exceptional fallback');
+
+assert.equal(evaluateEmptySlotFallback({
+  nativeReport,
+  externalState: {
+    externalDiscovery: {
+      checkedAt: new Date(nativeAt + 2 * 60 * 1000).toISOString(),
+      publicationAttempted: false
+    }
+  },
+  externalDue: false,
+  externalDueReason: 'external_scan_interval_not_elapsed',
+  externalDiscoveryDue: true,
+  externalDiscoveryStepOutcome: 'success',
+  externalDiscoveryEligibleCandidateCount: '0',
+  nativeReport: { ...nativeReport, discovery: { globalGateBlock: 'filo_session_or_quota_gate' } },
+  now
+}).eligible, false, 'a native global publish gate must block fallback even with an empty external scan');
 
 assert.equal(evaluateEmptySlotFallback({
   nativeReport: { ...nativeReport, createdAt: new Date(nativeAt - 45 * 60 * 1000).toISOString() },
