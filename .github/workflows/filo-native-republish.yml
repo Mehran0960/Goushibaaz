@@ -4,6 +4,10 @@ on:
   pull_request:
     paths:
       - "scripts/filo_native_republish.cjs"
+      - "scripts/filo_card_dispatch.cjs"
+      - "scripts/test_filo_card_dispatch.cjs"
+      - "scripts/filo_card_auto_apply.cjs"
+      - "scripts/test_filo_card_auto_apply.cjs"
       - "scripts/original_puzzle_queue.cjs"
       - "scripts/test_original_puzzle_queue.cjs"
       - "scripts/original_puzzle_video.cjs"
@@ -105,6 +109,7 @@ jobs:
   republish:
     if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' }}
     permissions:
+      actions: write
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 40
@@ -231,6 +236,7 @@ jobs:
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/filo_native_republish.cjs
 
       - name: Evaluate independent catalog discovery and licensed-source publication windows
@@ -284,6 +290,7 @@ jobs:
           WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED: "true"
           PEXELS_AUTOMATED_REPUBLISH_APPROVED: ${{ vars.PEXELS_AUTOMATED_REPUBLISH_APPROVED || 'false' }}
           FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "false"
+          GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/filo_publish_cc0.cjs
 
       - name: Persist external scan cadence
