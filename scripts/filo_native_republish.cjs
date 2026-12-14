@@ -3398,6 +3398,15 @@ async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
 async function inspectNativeAudienceControlAvailability(page) {
   return page.evaluate(() => {
     const controls = [...document.querySelectorAll('input[type="checkbox"], [role="checkbox"]')];
+    const isVisible = element => {
+      if (!element || element.disabled ||
+          element.getAttribute('aria-disabled') === 'true') return false;
+      const rect = element.getBoundingClientRect();
+      const style = getComputedStyle(element);
+      return rect.width > 0 && rect.height > 0 &&
+        style.display !== 'none' && style.visibility !== 'hidden' &&
+        Number(style.opacity || 1) > 0;
+    };
     const nearbyText = element => {
       const labels = element.labels
         ? [...element.labels].map(label => label.innerText || label.textContent || '').join(' ')
@@ -3412,13 +3421,22 @@ async function inspectNativeAudienceControlAvailability(page) {
           element.parentElement.parentElement.innerText || ''
       ].join(' ').replace(/[_-]/g, ' ');
     };
+    const hasAccessibleControl = (element, pattern) => {
+      if (!pattern.test(nearbyText(element))) return false;
+      const labels = element.labels ? [...element.labels] : [];
+      const visibleLabel = labels.some(isVisible);
+      const visibleElement = isVisible(element);
+      const visibleContainer = [
+        element.parentElement,
+        element.parentElement && element.parentElement.parentElement
+      ].some(parent => isVisible(parent) && pattern.test(String(parent.innerText || parent.textContent || '')));
+      return visibleElement || visibleLabel || visibleContainer;
+    };
     const kidsPattern = /(?:کودک|کودکان|اطفال|طفل|بچه(?:‌ها|ها)?|kids?|children?)/iu;
     const agePattern = /(?:زیر|بالای|محدودیت|رده.?سنی|under.?18|over.?18).{0,24}(?:۱۸|18|18s?)|(?:۱۸|18).{0,24}(?:سال|سن|بزرگسال|years?)/iu;
     return {
-      madeForKids: Boolean(document.querySelector('#madeForKids')) ||
-        controls.some(element => kidsPattern.test(nearbyText(element))),
-      over18: Boolean(document.querySelector('#over18')) ||
-        controls.some(element => agePattern.test(nearbyText(element)))
+      madeForKids: controls.some(element => hasAccessibleControl(element, kidsPattern)),
+      over18: controls.some(element => hasAccessibleControl(element, agePattern))
     };
   }).catch(() => ({ madeForKids: null, over18: null }));
 }
@@ -4465,22 +4483,39 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
   // Explicitly correct the actual form controls, not only the intercepted request.
   // Filo can prepopulate "made for kids" from source metadata. This general-audience
   // pipeline must submit with both audience restrictions disabled.
-  let publicationCheckboxes;
-  try {
-    publicationCheckboxes = {
-      hasComment: await setAndVerifyFiloCheckbox(page, '#hasComment', true),
-      madeForKids: await setAndVerifyFiloCheckbox(page, '#madeForKids', false),
-      over18: await setAndVerifyFiloCheckbox(page, '#over18', false)
-    };
-  } catch (error) {
-    // A checkbox/UI failure invalidates this candidate only. Keep the cycle alive
-    // so the caller can try the next eligible video; never submit unknown flags.
-    throw new Error(
-      'filo_audience_flags_unverified_before_submission:' +
-      String(error && error.message || error).replace(/[\r\n]+/g, ' ').slice(0, 180)
-    );
+  const publicationCheckboxes = {
+    hasComment: await setAndVerifyFiloCheckbox(page, '#hasComment', true),
+    madeForKids: false,
+    over18: false
+  };
+  if (publicationCheckboxes.hasComment !== true) {
+    throw new Error('filo_audience_flags_unverified_before_submission:comments_permission_not_enabled');
+  }
+  const deferredCheckboxInteractionErrors = {};
+  for (const [field, selector] of [
+    ['madeForKids', '#madeForKids'],
+    ['over18', '#over18']
+  ]) {
+    try {
+      publicationCheckboxes[field] = await setAndVerifyFiloCheckbox(page, selector, false);
+    } catch (error) {
+      // In normal cycles, an inaccessible audience control skips this candidate.
+      // Only the armed last-resort pass may defer it to the edit page, and only
+      // after the live form confirms that the control is not accessible at all.
+      const availability = await inspectNativeAudienceControlAvailability(page);
+      if (!NATIVE_LAST_RESORT_FALLBACK || availability[field] !== false) {
+        throw new Error(
+          'filo_audience_flags_unverified_before_submission:' +
+          String(error && error.message || error).replace(/[\r\n]+/g, ' ').slice(0, 180)
+        );
+      }
+      publicationCheckboxes[field] = null;
+      deferredCheckboxInteractionErrors[field] =
+        String(error && error.message || error).replace(/[\r\n]+/g, ' ').slice(0, 180);
+    }
   }
   report.publicationCheckboxes = publicationCheckboxes;
+  report.deferredCheckboxInteractionErrors = deferredCheckboxInteractionErrors;
   const nativeAudienceControlAvailability = await inspectNativeAudienceControlAvailability(page);
   report.nativeAudienceControlAvailability = nativeAudienceControlAvailability;
 
