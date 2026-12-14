@@ -261,7 +261,11 @@ async function fetchAllPublishedVideos(page, statusMap = {}) {
     if (!response.ok()) throw new Error('filo_my_videos_http_' + response.status());
     const payload = await response.json();
     const rows = extractVideoItems(payload);
-    videos.push(...rows.map(normalizeVideo).filter(Boolean).filter(item => isPublishedStatus(item, statusMap)));
+    const normalizedRows = rows.map(normalizeVideo).filter(Boolean).map(item => ({
+      ...item,
+      statusTitle: item.statusTitle || String(statusMap[item.statusId] || ''),
+    }));
+    videos.push(...normalizedRows.filter(item => isPublishedStatus(item, statusMap)));
     hasMore = Number(payload && payload.has_more_load || 0) === 1 && rows.length > 0;
     pageNumber += 1;
   }
