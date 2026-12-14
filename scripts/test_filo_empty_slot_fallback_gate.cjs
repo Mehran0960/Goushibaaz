@@ -50,6 +50,20 @@ assert.equal(evaluateEmptySlotFallback({
 
 assert.equal(evaluateEmptySlotFallback({
   nativeReport,
+  nativeState: {
+    accountRepublishQuotaCooldown: {
+      retryAfterAt: new Date(now + 60 * 60 * 1000).toISOString()
+    }
+  },
+  externalState,
+  externalStepOutcome: 'failure',
+  externalDue: true,
+  now
+}).eligible, false,
+  'an active Filo account republish quota cooldown must block the exceptional rescan');
+
+assert.equal(evaluateEmptySlotFallback({
+  nativeReport,
   externalState: { lastOutcome: { ...externalState.lastOutcome, status: 'submitted_pending_approval' } },
   externalStepOutcome: 'success', externalDue: true, now
 }).eligible, false, 'an accepted external submission means the slot was not empty');
