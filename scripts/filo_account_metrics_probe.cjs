@@ -55,6 +55,13 @@ async function main() {
         path: url.pathname,
         method: request.method(),
         queryKeys: [...url.searchParams.keys()].slice(0, 30),
+        safeQueryValues: Object.fromEntries([...url.searchParams.entries()].filter(([key]) => key === 'd')),
+        safeBodyValues: (() => {
+          try {
+            const parsed = raw ? JSON.parse(raw) : {};
+            return Object.fromEntries(['page', 'rowCount', 'videoType'].filter(key => parsed[key] !== undefined).map(key => [key, parsed[key]]));
+          } catch { return {}; }
+        })(),
         bodyShape,
       });
     } catch {}
