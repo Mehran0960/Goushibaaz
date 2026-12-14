@@ -3280,6 +3280,18 @@ async function testNativeAudienceCheckboxes() {
       'hidden checkboxes with Persian audience labels, including بچه‌ها, must count as available controls');
     await hiddenInputPage.close();
 
+    const unlabelledHiddenPage = await browser.newPage();
+    await unlabelledHiddenPage.setContent(`
+      <input id="madeForKids" type="checkbox" style="display:none" checked>
+      <input id="over18" type="checkbox" style="display:none" checked>
+    `);
+    assert.deepEqual(
+      await inspectNativeAudienceControlAvailability(unlabelledHiddenPage),
+      { madeForKids: false, over18: false },
+      'hidden controls without a visible label or surface are inaccessible'
+    );
+    await unlabelledHiddenPage.close();
+
     // The live native repost route can omit audience controls entirely. In that
     // case the request-body guard, not a nonexistent UI checkbox, is authoritative.
     const repostPage = await browser.newPage();
