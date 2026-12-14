@@ -24,6 +24,11 @@ assert.equal(observedHistoryRate([
   { at: '2026-12-06T16:00:00.000Z', views: 700 }
 ], now), 600);
 assert.equal(observedHistoryRate([
+  { at: '2026-12-04T11:00:00.000Z', views: 100 },
+  { at: '2026-12-04T11:30:00.000Z', views: 400 },
+  { at: '2026-12-04T12:00:00.000Z', views: 700 }
+], now), null, 'observed velocity must expire when its latest sample is older than 48 hours');
+assert.equal(observedHistoryRate([
   { at: '2026-12-06T15:00:00.000Z', views: 100 },
   { at: '2026-12-06T16:00:00.000Z', views: 700 }
 ], now), null,
@@ -648,5 +653,3 @@ const expandedReserve = buildCandidateReserve({
 });
 assert.equal(expandedReserve.candidates.length, 1000,
   'expanded reserve must retain up to 1000 unique candidates, rather than silently truncating at 500');
-
-console.log('FILO_CANDIDATE_RESERVE_TESTS_PASSED');
