@@ -7,6 +7,8 @@ const {
   isWithinFiloTrendBackfillWindow,
   editorialCandidatePrefilterReason,
   buildNativeCandidateReserve,
+  buildLastResortNativeFallbackQueue,
+  emergencyAudienceRepairFields,
   shouldStartPublishingCycle,
   feedCandidateEligible,
   feedGateHintScore,
@@ -121,6 +123,57 @@ assert.equal(
   null,
   'unrelated errors must retain the existing cycle-level error handling'
 );
+
+const emergencyNow = Date.parse('2026-12-14T12:00:00.000Z');
+const emergencyRanked = [
+  {
+    item: { video_code: 'Fresh001', title: 'ویدئوی تازه', create_date: emergencyNow - 2 * 3600000 },
+    ageHours: 2, rankingScore: 25, feedHintScore: 4, rankingTier: 0
+  },
+  {
+    item: { video_code: 'Old0001', title: 'ویدئوی قدیمی', create_date: emergencyNow - 8 * 86400000 },
+    ageHours: 192, rankingScore: 99, feedHintScore: 9, rankingTier: 0
+  },
+  {
+    item: { video_code: 'NoDate1', title: 'بدون تاریخ' },
+    ageHours: null, rankingScore: 80, feedHintScore: 8, rankingTier: 0
+  },
+  {
+    item: { video_code: 'Already1', title: 'قبلاً ارسال‌شده', create_date: emergencyNow - 3600000 },
+    ageHours: 1, rankingScore: 100, feedHintScore: 10, rankingTier: 0
+  }
+];
+const emergencyQueue = buildLastResortNativeFallbackQueue(
+  emergencyRanked,
+  emergencyNow,
+  { posts: [{ sourceCode: 'Already1', status: 'submitted_pending_approval' }] }
+);
+assert.deepEqual(emergencyQueue.map(entry => entry.item.video_code), ['Fresh001'],
+  'the one-time fallback may relax momentum only; it must retain the seven-day date gate and skip prior submissions');
+assert.equal(emergencyQueue[0].lastResortNativeFallback, true);
+assert.equal(emergencyQueue[0].detailProbeOnly, false);
+assert.equal(emergencyQueue[0].selectionMode, 'one_time_last_resort_native_catalog');
+assert.equal(buildLastResortNativeFallbackQueue(emergencyRanked, emergencyNow, {}, 99).length, 2,
+  'the emergency native candidate review must stay bounded');
+
+assert.deepEqual(emergencyAudienceRepairFields({
+  enabled: false,
+  checkboxStates: { madeForKids: false, over18: false },
+  preSubmitWrites: { madeForKids: false, over18: false }
+}), [], 'routine cycles must never defer audience settings to post-publication editing');
+assert.deepEqual(emergencyAudienceRepairFields({
+  enabled: true,
+  checkboxStates: { madeForKids: false, over18: false },
+  preSubmitWrites: { madeForKids: false, over18: false }
+}), ['madeForKids', 'over18'],
+  'only the explicit last-resort fallback may defer a missing UI and unrewritable request flag to edit recovery');
+assert.deepEqual(emergencyAudienceRepairFields({
+  enabled: true,
+  checkboxStates: { madeForKids: true, over18: false },
+  preSubmitWrites: { madeForKids: false, over18: true }
+}), [],
+  'successful pre-submit request rewriting means no post-submit repair is allowed or needed');
+
 
 const measuredCandidate = {
   item: { video_code: 'Measured01', can_republish: false },
