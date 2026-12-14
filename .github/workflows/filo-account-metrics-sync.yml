@@ -34,6 +34,7 @@ jobs:
         run: |
           node --check scripts/filo_account_metrics_sync.cjs
           node scripts/test_filo_account_metrics_sync.cjs
+          node scripts/test_filo_account_profile_weights.cjs
 
   sync:
     if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
