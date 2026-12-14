@@ -18,6 +18,10 @@ assert.equal(videoEvidence({ snapshots: [
   { checkedAt: '2026-12-01T01:00:00Z', primaryCount: 120, counterSource: 'displayed_visit' }
 ]}), null);
 assert.equal(videoEvidence({ snapshots: [
+  { checkedAt: '2026-12-01T00:00:00Z', primaryCount: 100, counterSource: 'jsonld_watch_action' },
+  { checkedAt: '2026-12-01T02:00:00Z', primaryCount: 160, counterSource: 'jsonld_watch_action' }
+]}), null);
+assert.equal(videoEvidence({ snapshots: [
   { checkedAt: '2026-12-01T00:00:00Z', primaryCount: 120, counterSource: 'displayed_visit' },
   { checkedAt: '2026-12-01T01:00:00Z', primaryCount: 100, counterSource: 'displayed_visit' }
 ]}), null);
