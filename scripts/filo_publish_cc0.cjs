@@ -1970,23 +1970,23 @@ async function main() {
     }
 
     // External-license media is uploaded as a new Filo video, not as a native Filo repost.
-    // Keep "can be republished" OFF, keep republishFrom absent/empty, and verify
-    // both the form checkbox and the actual publish API request before submission.
+    // Keep permission for other Filo users to republish this video ON. The native
+    // repost marker is separate: use the normal upload route and keep republishFrom
+    // empty; if the API exposes isRepost, the request validator requires it to be false.
     const publicationCheckboxes = {
       hasComment: await setAndVerifyFiloCheckbox(page, '#hasComment', true),
       isMadeByMe: await setAndVerifyFiloCheckbox(page, '#isMadeByMe', false),
       madeForKids: await setAndVerifyFiloCheckbox(page, '#madeForKids', false),
       over18: await setAndVerifyFiloCheckbox(page, '#over18', false),
-      canRepublish: await setAndVerifyFiloCheckbox(page, '#canRepublish', false)
+      canRepublish: await setAndVerifyFiloCheckbox(page, '#canRepublish', true)
     };
-    // These states are mandatory before upload. The republish-permission checkbox
-    // is explicitly OFF for external new uploads; the API guard below also rejects
-    // a Filo-native repost source marker or a checked canRepublish value.
+    // These states are mandatory before upload. Permission for other people
+    // to republish is explicitly ON; only a Filo-native source marker is forbidden.
     if (publicationCheckboxes.hasComment !== true ||
         publicationCheckboxes.isMadeByMe !== false ||
         publicationCheckboxes.madeForKids !== false ||
         publicationCheckboxes.over18 !== false ||
-        publicationCheckboxes.canRepublish !== false) {
+        publicationCheckboxes.canRepublish !== true) {
       throw new Error('filo_external_upload_flags_not_verified_before_publish');
     }
 
