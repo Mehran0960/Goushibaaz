@@ -334,7 +334,8 @@ const shortsPopularityReserve = buildCandidateReserve({
 assert.equal(shortsPopularityReserve.candidates.length, 2,
   'recent Shorts with positive cumulative views remain in the popularity fallback reserve even when measured velocity is unavailable');
 assert.equal(shortsPopularityReserve.candidates[0].candidateTier, 'cumulative_view_fallback');
-assert.equal(shortsPopularityReserve.candidates[0].rankTier, 6);
+assert.equal(shortsPopularityReserve.candidates[0].rankTier, 6,
+  'cumulative views remain behind cumulative social engagement and play counts');
 assert.equal(shortsPopularityReserve.candidates[1].candidateTier, 'cumulative_view_fallback');
 assert.equal(shortsPopularityReserve.candidates[0].viewsPerHour, null,
   'an estimated view-rate proxy must not be relabelled as measured growth');
@@ -435,6 +436,20 @@ const engagementFallbackReserve = buildCandidateReserve({
       },
       {
         platform: 'telegram',
+        title: 'ویدئوی فارسی با تاریخچه نظرها',
+        url: 'https://t.me/example/comment-history',
+        published_at: '2026-12-06T12:00:00.000Z',
+        discovered_at: '2026-12-06T16:20:00.000Z',
+        views: 5000,
+        comments: 60,
+        commentMetricHistory: [
+          { at: '2026-12-06T15:00:00.000Z', value: 0 },
+          { at: '2026-12-06T15:15:00.000Z', value: 15 },
+          { at: '2026-12-06T15:30:00.000Z', value: 45 }
+        ]
+      },
+      {
+        platform: 'telegram',
         title: 'ویدئوی فارسی با شتاب اشتراک‌گذاری بالا',
         url: 'https://t.me/example/share-velocity',
         published_at: '2026-12-06T12:00:00.000Z',
@@ -494,15 +509,18 @@ const engagementFallbackReserve = buildCandidateReserve({
 const byTitle = title => engagementFallbackReserve.candidates.find(item => item.title === title);
 assert.equal(byTitle('ویدئوی فارسی با تاریخچه پخش و بازدید مستقل').candidateTier, 'play_velocity');
 assert.equal(byTitle('ویدئوی فارسی با تاریخچه پخش و بازدید مستقل').playsPerHour, 120);
-assert.equal(byTitle('ویدئوی فارسی با تاریخچه اشتراک').candidateTier, 'share_velocity');
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه اشتراک').candidateTier, 'engagement_velocity');
 assert.equal(byTitle('ویدئوی فارسی با تاریخچه اشتراک').sharesPerHour, 18);
-assert.equal(byTitle('ویدئوی فارسی با تاریخچه پسندیدن').candidateTier, 'like_velocity');
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه پسندیدن').candidateTier, 'engagement_velocity');
 assert.equal(byTitle('ویدئوی فارسی با تاریخچه پسندیدن').likesPerHour, 240);
-assert.equal(byTitle('ویدئوی فارسی با شتاب اشتراک‌گذاری بالا').candidateTier, 'share_velocity');
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه نظرها').candidateTier, 'engagement_velocity');
+assert.equal(byTitle('ویدئوی فارسی با تاریخچه نظرها').commentsPerHour, 90);
+assert.equal(byTitle('ویدئوی فارسی با شتاب اشتراک‌گذاری بالا').candidateTier, 'engagement_velocity');
 assert.equal(byTitle('ویدئوی فارسی با شتاب اشتراک‌گذاری بالا').sharesPerHour, 12);
-assert.equal(byTitle('ویدئوی فارسی با شتاب پسندیدن بالا').candidateTier, 'like_velocity');
-assert.equal(byTitle('ویدئوی فارسی با تعامل اجتماعی بالا').candidateTier, 'cumulative_view_fallback');
-assert.equal(byTitle('ویدئوی فارسی با تعامل اجتماعی بالا').socialEngagementRatePercent, 5);
+assert.equal(byTitle('ویدئوی فارسی با شتاب پسندیدن بالا').candidateTier, 'engagement_velocity');
+assert.equal(byTitle('ویدئوی فارسی با تعامل اجتماعی بالا').candidateTier, 'cumulative_social_engagement');
+assert.equal(byTitle('ویدئوی فارسی با تعامل اجتماعی بالا').socialEngagementCount, 300);
+assert.equal(byTitle('ویدئوی فارسی با تعامل اجتماعی بالا').socialEngagementRatePercent, 3);
 assert.equal(byTitle('ویدئوی فارسی با ترند و بازدید بالا').candidateTier, 'cumulative_view_fallback');
 assert.equal(byTitle('شمارنده پخش ثابت و آمار بازدید بالاتر').candidateTier, 'view_velocity',
   'a flat play counter must not suppress positive measured view velocity');
