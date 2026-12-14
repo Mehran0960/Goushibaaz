@@ -3222,6 +3222,7 @@ async function testNativeAudienceCheckboxes() {
         <label><input id="over18" type="checkbox" checked> محدودیت زیر ۱۸ سال</label>
       </section>
       <label><input id="allowComments" type="checkbox" checked> اجازه ثبت نظر</label>
+      <label><input id="canRepublish" type="checkbox" checked> اجازه بازنشر این ویدئو توسط دیگران</label>
       <script>
         document.getElementById('advanced').addEventListener('click', () => {
           document.getElementById('advanced-panel').hidden = false;
@@ -3235,6 +3236,10 @@ async function testNativeAudienceCheckboxes() {
     assert.equal(await page.locator('#over18').isChecked(), false);
     assert.equal(await page.locator('#allowComments').isChecked(), true,
       'the comments permission must remain unchanged');
+    assert.equal(await setAndVerifyFiloCheckbox(page, '#canRepublish', false), false,
+      'external new uploads must leave the Filo can-republish checkbox unchecked');
+    assert.equal(await page.locator('#canRepublish').isChecked(), false,
+      'the republish permission toggle must be verified as unchecked in the form');
     assert.deepEqual(await inspectNativeAudienceControlAvailability(page),
       { madeForKids: true, over18: true },
       'the presence of standard Filo audience controls must be detected even after they are unchecked');
