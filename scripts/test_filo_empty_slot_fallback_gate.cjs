@@ -24,10 +24,14 @@ assert.equal(eligible.eligible, true);
 assert.equal(eligible.reason, 'native_and_licensed_external_candidate_sources_confirmed_empty');
 
 assert.equal(evaluateEmptySlotFallback({
-  nativeReport: { ...nativeReport, status: 'no_candidate_published_this_cycle' },
+  nativeReport: {
+    ...nativeReport,
+    status: 'no_candidate_published_this_cycle',
+    result: { filoRejections: [{ sourceCode: 'Rejected01' }] }
+  },
   externalState, externalStepOutcome: 'failure', externalDue: true, now
-}).eligible, false,
-  'a Filo-rejected or otherwise attempted native candidate is not an empty source slot');
+}).eligible, true,
+  'if all normal native candidates fail to publish, the one-time pass may try other unattempted Filo candidates');
 
 assert.equal(evaluateEmptySlotFallback({
   nativeReport, externalState, externalStepOutcome: 'skipped',
