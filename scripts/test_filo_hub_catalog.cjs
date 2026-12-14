@@ -4,6 +4,7 @@ async function main() {
 const assert = require('node:assert/strict');
 const {
   MAX_VIDEOS,
+  classifyVideoCategory,
   buildCatalog,
   extractVideoCode,
   safeThumbnailUrl,
@@ -45,6 +46,7 @@ const catalog = buildCatalog({
   posts: [
     { status: 'public_verified', newVideoCode: 'New_123', repostTitle: 'New title', submittedAt: '2026-12-05T12:00:00Z', sourceCode: 'private-a', score: 999 },
     { status: 'public_verified', newVideoCode: 'Old_123', repostTitle: 'Old title', submittedAt: '2026-12-04T12:00:00Z' },
+    { status: 'public_verified', newVideoCode: 'Food_123', repostTitle: 'طرز تهیه کیک شکلاتی', repostDescription: 'آموزش مرحله به مرحله پخت کیک شکلاتی خانگی با مواد ساده.', feedTagLabel: 'آشپزی', submittedAt: '2026-12-05T14:30:00Z' },
     { status: 'submitted_unconfirmed', newVideoCode: 'Pending123', repostTitle: 'Pending title', submittedAt: '2026-12-05T13:00:00Z' },
     { status: 'rejected_by_filo', newVideoCode: 'Reject123', repostTitle: 'Rejected title', submittedAt: '2026-12-05T14:00:00Z' },
     { status: 'public_verified', newVideoCode: 'New_123', repostTitle: 'Updated title', submittedAt: '2026-12-05T15:00:00Z' },
@@ -53,15 +55,20 @@ const catalog = buildCatalog({
   ]
 });
 
-assert.equal(catalog.schemaVersion, 2);
+assert.equal(catalog.schemaVersion, 3);
 assert.equal(catalog.channelName, 'گوشی‌باز');
 assert.equal(catalog.profileUrl, 'https://ifilo.net/funtime24');
-assert.equal(catalog.videos.length, 2);
+assert.equal(catalog.videos.length, 3);
 assert.equal(catalog.videos[0].videoCode, 'New_123');
 assert.equal(catalog.videos[0].title, 'Updated title');
 assert.equal(catalog.videos[0].embedUrl, 'https://ifilo.net/embed/New_123');
 assert.equal(catalog.videos[0].thumbnailUrl, null);
-assert.equal(catalog.videos[1].videoCode, 'Old_123');
+assert.equal(catalog.videos[1].videoCode, 'Food_123');
+assert.equal(catalog.videos[1].description, 'آموزش مرحله به مرحله پخت کیک شکلاتی خانگی با مواد ساده.');
+assert.equal(catalog.videos[1].categorySlug, 'food');
+assert.equal(catalog.videos[1].categoryLabel, 'آشپزی و غذا');
+assert.equal(catalog.videos[2].videoCode, 'Old_123');
+assert.deepEqual(classifyVideoCategory('گربه بازیگوش با توپ', '', '').categorySlug, 'animals');
 assert.equal(Object.hasOwn(catalog.videos[0], 'sourceCode'), false);
 assert.equal(Object.hasOwn(catalog.videos[0], 'score'), false);
 
