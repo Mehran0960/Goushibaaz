@@ -4577,10 +4577,10 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     });
     const deferredAudienceFields = new Set(deferredAudienceRepairFields);
     const actionableGuardFailures = guardFailures.filter(reason => {
-      if (postSubmitAudienceRepairRequired &&
-          (reason === 'age_restriction_not_disabled' || reason === 'kids_only_flag_unexpected')) {
-        return false;
-      }
+      if (reason === 'age_restriction_not_disabled' &&
+          deferredAudienceFields.has('over18')) return false;
+      if (reason === 'kids_only_flag_unexpected' &&
+          deferredAudienceFields.has('madeForKids')) return false;
       return true;
     });
     for (const [field, applied] of Object.entries(preSubmitFlagWrites)) {
