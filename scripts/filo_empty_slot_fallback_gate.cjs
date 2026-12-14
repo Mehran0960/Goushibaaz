@@ -3,8 +3,7 @@
 const NATIVE_EMPTY_SLOT_STATUSES = new Set([
   'no_candidate_passed_measured_velocity_gate',
   'no_recent_feed_candidates',
-  'no_feed_candidates_after_safety_filters',
-  'no_candidate_published_this_cycle'
+  'no_feed_candidates_after_safety_filters'
 ]);
 
 const EXTERNAL_EMPTY_SLOT_STATUSES = new Set([
@@ -22,6 +21,7 @@ function evaluateEmptySlotFallback({
   externalDiscoveryStepOutcome,
   externalDiscoveryDue,
   externalDiscoveryEligibleCandidateCount,
+  externalDueReason = '',
   now = Date.now(),
   maxEvidenceGapMs = MAX_EVIDENCE_GAP_MS
 } = {}) {
@@ -59,6 +59,16 @@ function evaluateEmptySlotFallback({
   } else if (
     externalDiscoveryDue === true || externalDiscoveryDue === 'true'
   ) {
+    // Discovery-only runs may be used only when the publication cadence itself
+    // is open and the 15-minute licensed scan interval is the sole reason the
+    // external publisher did not run. Quota/cooldown/session errors are not empty slots.
+    if (String(externalDueReason || '') !== 'external_scan_interval_not_elapsed') {
+      return {
+        eligible: false,
+        reason: 'publication_cadence_or_external_global_gate_blocks_fallback',
+        externalDueReason: String(externalDueReason || '') || null
+      };
+    }
     if (String(externalDiscoveryStepOutcome || '') !== 'success') {
       return { eligible: false, reason: 'licensed_external_read_only_discovery_did_not_complete' };
     }
@@ -111,6 +121,7 @@ function main() {
     externalDiscoveryStepOutcome: process.env.EXTERNAL_DISCOVERY_STEP_OUTCOME,
     externalDiscoveryDue: process.env.EXTERNAL_DISCOVERY_DUE,
     externalDiscoveryEligibleCandidateCount: process.env.EXTERNAL_DISCOVERY_ELIGIBLE_CANDIDATE_COUNT,
+    externalDueReason: process.env.EXTERNAL_DUE_REASON,
     now: Date.now()
   });
 
