@@ -308,7 +308,8 @@ jobs:
         if: >-
           steps.cadence.outputs.due == 'true' &&
           (steps.external_due.outputs.due == 'true' ||
-           steps.external_due.outputs.discovery_due == 'true')
+           steps.external_due.outputs.discovery_due == 'true' ||
+           steps.external_due.outputs.reason == 'external_scan_interval_not_elapsed')
         env:
           EXTERNAL_STEP_OUTCOME: ${{ steps.external_publish.outcome }}
           EXTERNAL_PUBLICATION_DUE: ${{ steps.external_due.outputs.due }}
