@@ -189,6 +189,9 @@ function inferPlatform(item, fallbackPlatform) {
     if (value.includes('likee')) return 'likee';
     if (value.includes('kwai')) return 'kwai';
     if (value.includes('bilibili')) return 'bilibili';
+    if (value.includes('rutube.ru')) return 'rutube';
+    if (value.includes('vk.com') || value.includes('vk.ru') || value.includes('vkvideo.ru')) return 'vk';
+    if (value.includes('threads.com') || value.includes('threads.net')) return 'threads';
     if (value.includes('filo') || value.includes('ifilo.net')) return 'filo';
   }
   return candidates.find(value => value !== 'social') || candidates[0] || 'unknown';
@@ -687,11 +690,10 @@ function candidateSort(a, b) {
     const ageA = a.contentAgeHoursAtObservation ?? Number.POSITIVE_INFINITY;
     const ageB = b.contentAgeHoursAtObservation ?? Number.POSITIVE_INFINITY;
     if (ageA !== ageB) return ageA - ageB;
-  } else {
-    for (const key of ['playsPerHour', 'viewsPerHour', 'engagementPerHour']) {
-      const rateA = a[key] ?? -1, rateB = b[key] ?? -1;
-      if (rateA !== rateB) return rateB - rateA;
-    }
+  } else if (a.rankTier >= 1 && a.rankTier <= 3) {
+    const key = ({ 1: 'playsPerHour', 2: 'viewsPerHour', 3: 'engagementPerHour' })[a.rankTier];
+    const rateA = a[key] ?? -1, rateB = b[key] ?? -1;
+    if (rateA !== rateB) return rateB - rateA;
   }
   const accelerationA = a.momentumAccelerationPerHour2 ?? Number.NEGATIVE_INFINITY;
   const accelerationB = b.momentumAccelerationPerHour2 ?? Number.NEGATIVE_INFINITY;
