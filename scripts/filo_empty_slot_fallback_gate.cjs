@@ -3,7 +3,8 @@
 const NATIVE_EMPTY_SLOT_STATUSES = new Set([
   'no_candidate_passed_measured_velocity_gate',
   'no_recent_feed_candidates',
-  'no_feed_candidates_after_safety_filters'
+  'no_feed_candidates_after_safety_filters',
+  'no_candidate_published_this_cycle'
 ]);
 
 const EXTERNAL_EMPTY_SLOT_STATUSES = new Set([
