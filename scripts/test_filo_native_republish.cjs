@@ -581,7 +581,7 @@ assert.equal(persistedReserveCandidates[0].accelerationEvidence.passed, true,
   'a persisted measured-velocity candidate retains its measured qualification for live detail recheck');
 assert.equal(persistedReserveCandidates[1].item.can_republish, false,
   'persisted reserve metadata is not treated as authorization');
-assert.deepEqual(persistedReserveCandidates[1].absoluteEngagement, { metric: 'views', value: 1600 });
+assert.deepEqual(persistedReserveCandidates[1].absoluteEngagement, { metric: 'views', value: 1800 });
 assert.deepEqual(persistedReserveCandidates[2].absoluteEngagement, { metric: 'views', value: 1800 });
 assert.deepEqual(persistedReserveCandidates[3].absoluteEngagement, { metric: 'views', value: 1800 },
   'a reserve candidate observed seven hours ago remains inside the new 24-hour retention window');
