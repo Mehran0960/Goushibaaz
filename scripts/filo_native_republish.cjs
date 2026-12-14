@@ -1547,7 +1547,7 @@ function qualifiedAbsoluteEngagementSnapshot(entry = {}) {
     if (!counter.snapshot || counter.snapshot.available !== true) continue;
     const value = num(counter.snapshot.value, 0);
     if (value >= num(thresholds[counter.metric], Infinity)) {
-      return { metric: counter.metric, value, minimumRequired: thresholds[counter.metric] };
+      return { metric: counter.metric, value };
     }
   }
   return null;
