@@ -2063,7 +2063,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     ? currentRatesOverride : updateCandidateMomentum(state, items, nowMs);
   const trendWeights = platformTopicWeights && typeof platformTopicWeights === 'object'
     ? platformTopicWeights : {};
-  // Keep the last eight successful submissions in a rolling 24-hour window.
+  // Keep the last twelve successful submissions in a rolling 24-hour window.
   // Group by semantic topic (not raw Filo tag IDs), so music tags 6/46 and
   // category IDs still count as the same lane when their titles/labels say music.
   const recentTopicCounts = new Map();
@@ -2074,7 +2074,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       return Number.isFinite(at) && at <= nowMs && nowMs - at <= 24 * 60 * 60 * 1000;
     })
     .sort((a, b) => Date.parse(b.submittedAt || b.at || '') - Date.parse(a.submittedAt || a.at || ''))
-    .slice(0, 8);
+    .slice(0, 12);
   for (const post of recentPosts) {
     const key = candidateExternalTopicKey({
       title: post.repostTitle || post.sourceTitle || '',
@@ -2229,7 +2229,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
           : age <= 24 ? 75
             : age <= 48 ? 50
               : age <= 72 ? 25 : 0,
-      recentCategoryPenalty: Math.min(5, recentTopicCounts.get(candidateExternalTopicKey(item)) || 0)
+      recentCategoryPenalty: Math.min(6, recentTopicCounts.get(candidateExternalTopicKey(item)) || 0)
     };
     entry.accelerationEvidence = candidateAccelerationEvidence(entry);
     entry.recencyMomentumEvidence = candidateRecencyMomentumEvidence(entry);
@@ -2286,7 +2286,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       0.08 * entry.durationPreferenceScore +
       0.10 * entry.freshnessScore +
       0.12 * audienceFitRankScore -
-      Math.min(15, entry.recentCategoryPenalty * 3);
+      Math.min(36, entry.recentCategoryPenalty * 6);
     return {
       ...entry,
       topicDemandScore: topic.demandScore,

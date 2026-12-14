@@ -3033,7 +3033,7 @@ assert.deepEqual(velocityFirstRank.map(entry => entry.item.video_code),
 assert.ok(velocityFirstRank[0].momentum.playsPerMinute > velocityFirstRank[2].momentum.playsPerMinute);
 
 const diversityNow = Date.parse('2026-12-14T18:00:00.000Z');
-const diversityState = { posts: Array.from({ length: 5 }, (_, index) => ({
+const diversityState = { posts: Array.from({ length: 8 }, (_, index) => ({
   status: 'public_verified',
   submittedAt: new Date(diversityNow - (index + 1) * 45 * 60 * 1000).toISOString(),
   sourceTitle: 'موزیک تازه از افشین',
@@ -3054,8 +3054,8 @@ const diversityRank = rankCandidatesByMomentum(
   diversityItems, diversityState, diversityNow, {}, diversityRates
 );
 assert.equal(diversityRank[0].item.video_code, 'SportsFresh1',
-  'when measured growth is within 35%, a fresh topic should outrank a category that dominated the last eight submissions');
-assert.equal(diversityRank.find(entry => entry.item.video_code === 'MusicRepeat01').recentCategoryPenalty, 5);
+  'when measured growth is within 20%, a fresh topic should outrank a category that dominated the recent twelve-submission window');
+assert.equal(diversityRank.find(entry => entry.item.video_code === 'MusicRepeat01').recentCategoryPenalty, 6);
 const strongGrowthStillWins = rankCandidatesByMomentum(
   diversityItems,
   diversityState,
