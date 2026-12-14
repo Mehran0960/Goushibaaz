@@ -59,8 +59,8 @@ assert.ok(validateFiloPublishFlags({
 
 assert.ok(validateFiloPublishFlags({
   republishFrom: '', isMadeByMe: false, madeForKids: false, over18: false
-}).failures.includes('external_republish_toggle_not_disabled'),
-'external new uploads must fail closed when the republish toggle is missing');
+}).failures.includes('external_republish_permission_not_enabled'),
+'external new uploads must fail closed when permission for others to republish is missing');
 assert.equal(validateFiloPublishFlags({ data: {
   republish_from: 'Source001', is_made_by_me: 'false', made_for_kids: 0,
   over_18: 0, can_republish: 1
