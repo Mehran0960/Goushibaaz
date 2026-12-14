@@ -1286,6 +1286,9 @@ def attach_view_trajectory(results, previous_items, now):
             if old_evidence:
                 for key in (
                     "views", "likes", "comments", "shares", "views_history",
+                    "likes_history", "comments_history",
+                    "likes_velocity_per_hour", "comments_velocity_per_hour",
+                    "likes_velocity_kind", "comments_velocity_kind",
                     "metrics_observed_at", "last_views", "last_seen_at",
                 ):
                     if key in old:
