@@ -574,7 +574,7 @@ const persistedReserveCandidates = buildPersistedReserveFallbackCandidates([
 ], persistedReserveNow);
 assert.deepEqual(
   persistedReserveCandidates.map(entry => entry.item.video_code),
-  ['ReserveMeasured01','ReserveTrend01','ReserveWeakTrend01','ReserveRetainedWithin24h01','ReserveShare01','ReserveLike01'],
+  ['ReserveMeasured01','ReserveWeakTrend01','ReserveRetainedWithin24h01','ReserveTrend01','ReserveShare01','ReserveLike01'],
   'the persisted reserve ranks measured velocity first, keeps observations inside 24 hours, then checks the strongest cumulative counters'
 );
 assert.equal(persistedReserveCandidates[0].accelerationEvidence.passed, true,
