@@ -126,7 +126,10 @@ function evaluateEmptySlotFallback({
     return { eligible: false, reason: 'licensed_external_publication_and_discovery_not_due' };
   }
 
+  const usesPersistedPriorExternalEvidence =
+    externalEvidenceMode === 'recent_persisted_licensed_external_empty_result';
   if (!Number.isFinite(externalAt) || externalAt > nowMs + 60_000 ||
+      (!usesPersistedPriorExternalEvidence && externalAt < nativeAt) ||
       Math.abs(externalAt - nativeAt) > maxGap || nowMs - externalAt > maxGap) {
     return { eligible: false, reason: 'empty_slot_evidence_missing_stale_or_out_of_order' };
   }
