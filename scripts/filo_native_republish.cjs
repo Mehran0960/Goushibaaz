@@ -2310,7 +2310,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
         Math.max(Math.abs(velocityA), Math.abs(velocityB), 0.0001);
       // Growth remains decisive when one candidate is clearly stronger.
       // Within a 20% velocity band, prefer a topic not already dominating recent posts.
-      if (relativeVelocityGap <= 0.35 &&
+      if (relativeVelocityGap <= 0.20 &&
           a.recentCategoryPenalty !== b.recentCategoryPenalty) {
         return a.recentCategoryPenalty - b.recentCategoryPenalty;
       }
