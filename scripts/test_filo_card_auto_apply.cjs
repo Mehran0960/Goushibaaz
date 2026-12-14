@@ -11,7 +11,9 @@ assert.ok(tokens('آهنگ جدید پروانه از پالت').has('پروان
 assert.equal(relevance({title:'آهنگ سنتور گروه موسیقی'}, {title:'موسیقی دف و نوازندگی'}).acceptable, true);
 assert.equal(relevance({title:'معمای عددی'}, {title:'اسپری خوشبوکننده خودرو'}).acceptable, false);
 assert.deepEqual(toStartTime(3723), [1,2,3]);
-assert.deepEqual(chooseCardTimes(12), {follow:5,video:9});
+assert.equal(chooseCardTimes(12), null);
+assert.deepEqual(chooseCardTimes(20), {follow:5,video:10});
+assert.deepEqual(chooseCardTimes(30), {follow:7,video:19});
 assert.equal(chooseCardTimes(8), null);
 assert.equal(freePosition([{position:1}],1),0);
 assert.equal(freePosition([{position:0},{position:1},{position:2},{position:3},{position:4}],0),-1);
