@@ -1351,3 +1351,5 @@ const mixedRejectionLedger = {posts:[
 assert.equal(feedCandidateEligible(valid,mixedRejectionLedger),false,
   'any non-metadata rejection for the same source must block the metadata-only retry exception');
 assert.equal(feedCandidateEligible(valid,{posts:[{sourceCode:valid.video_code,status:'public_verified'}]}),false,
+  'a public-verified source must not be republished again');
+console.log('FILO_NATIVE_REPUBLISH_TESTS_PASSED');
