@@ -222,7 +222,7 @@ async function fetchCreatorAnalytics(page) {
   for (const [key, endpoint] of Object.entries(endpoints)) {
     const response = await page.request.post(BASE + endpoint, {
       data: {},
-      headers: { Accept: 'application/json' },
+      headers: { Accept: 'application/json', Origin: BASE, Referer: BASE + '/user/analytics' },
       timeout: 20000,
     });
     if (!response.ok()) throw new Error('filo_analytics_' + key + '_http_' + response.status());
@@ -234,7 +234,7 @@ async function fetchCreatorAnalytics(page) {
 async function fetchStatusMap(page) {
   const response = await page.request.post(BASE + '/api/v1/videos/video-status-list', {
     data: {},
-    headers: { Accept: 'application/json' },
+    headers: { Accept: 'application/json', Origin: BASE, Referer: BASE + '/my/videos' },
     timeout: 20000,
   });
   if (!response.ok()) throw new Error('filo_video_status_list_http_' + response.status());
@@ -255,7 +255,7 @@ async function fetchAllPublishedVideos(page, statusMap = {}) {
         filter: '',
         videoType: 'all',
       },
-      headers: { Accept: 'application/json' },
+      headers: { Accept: 'application/json', Origin: BASE, Referer: BASE + '/my/videos' },
       timeout: 20000,
     });
     if (!response.ok()) throw new Error('filo_my_videos_http_' + response.status());
