@@ -42,6 +42,11 @@ def growth_evidence(candidate):
         ("shares_velocity_per_hour", "share_velocity_per_hour", "sharesVelocityPerHour"),
         ("shares_velocity_kind", "share_velocity_kind", "sharesVelocityKind"),
     )
+    comments_rate = measured_rate(
+        ("observed_comments_per_hour", "observedCommentsPerHour"),
+        ("comments_velocity_per_hour", "comment_velocity_per_hour", "commentsPerHour"),
+        ("comments_velocity_kind", "comment_velocity_kind", "commentsVelocityKind"),
+    )
     likes_rate = measured_rate(
         ("observed_likes_per_hour", "observedLikesPerHour", "observed_favorites_per_hour"),
         ("likes_velocity_per_hour", "like_velocity_per_hour", "favorites_velocity_per_hour", "likesPerHour"),
@@ -50,6 +55,7 @@ def growth_evidence(candidate):
     play_acceleration = _number(item.get("observed_plays_acceleration_per_hour2"))
     view_acceleration = _number(item.get("observed_views_acceleration_per_hour2"))
     share_acceleration = _number(item.get("observed_shares_acceleration_per_hour2"))
+    comment_acceleration = _number(item.get("observed_comments_acceleration_per_hour2"))
     like_acceleration = _number(item.get("observed_likes_acceleration_per_hour2"))
 
     # A flat higher-priority counter cannot veto the next useful positive rate.
@@ -57,24 +63,33 @@ def growth_evidence(candidate):
         return 5, plays_rate, play_acceleration if play_acceleration is not None else -1e30
     if views_rate is not None and views_rate > 0:
         return 4, views_rate, view_acceleration if view_acceleration is not None else -1e30
-    if shares_rate is not None and shares_rate > 0:
-        return 3, shares_rate, share_acceleration if share_acceleration is not None else -1e30
-    if likes_rate is not None and likes_rate > 0:
-        return 2, likes_rate, like_acceleration if like_acceleration is not None else -1e30
 
-    # No usable positive rate: keep the best cumulative counters in the reserve.
+    # Shares, comments and likes are one fallback layer; use only verified rates.
+    engagement_rates = [rate for rate in (shares_rate, comments_rate, likes_rate)
+                        if rate is not None and rate > 0]
+    if engagement_rates:
+        engagement_accelerations = [
+            acceleration for rate, acceleration in (
+                (shares_rate, share_acceleration),
+                (comments_rate, comment_acceleration),
+                (likes_rate, like_acceleration),
+            ) if rate is not None and rate > 0 and acceleration is not None
+        ]
+        return 3, sum(engagement_rates), sum(engagement_accelerations) if engagement_accelerations else -1e30
+
+    # With no measured play/view velocity, cumulative engagement outranks lifetime plays/views.
     plays = _number(item.get("plays", item.get("play_count", item.get("playCount")))) or 0
     views = _number(item.get("views", item.get("view_count", item.get("visit_count")))) or 0
     shares = _number(item.get("shares", item.get("share_count", item.get("forwards", item.get("forward_count"))))) or 0
+    comments = _number(item.get("comments", item.get("comment_count", item.get("commentCount")))) or 0
     likes = _number(item.get("likes", item.get("like_count", item.get("favorites", item.get("favorite_count"))))) or 0
+    engagement_total = shares + comments + likes
+    if engagement_total > 0:
+        return 2, engagement_total, -1e30
     if plays > 0:
         return 1, plays, -1e30
     if views > 0:
         return 0, views, -1e30
-    if shares > 0:
-        return -1, shares, -1e30
-    if likes > 0:
-        return -2, likes, -1e30
 
     proxy = _number(item.get("views_per_hour_proxy"))
     if proxy is not None and proxy > 0:
