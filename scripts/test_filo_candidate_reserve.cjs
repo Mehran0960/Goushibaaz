@@ -630,4 +630,23 @@ const staleObservationReserve = buildCandidateReserve({
 assert.equal(staleObservationReserve.candidates.length, 0,
   'old cached observations must not be re-used as current trend evidence');
 
+const largeCandidateInput = Array.from({ length: 1005 }, (_, i) => ({
+  platform: 'telegram',
+  title: 'ویدئوی فارسی جذاب شماره ' + i + ' با بازدید بالا',
+  url: 'https://t.me/capacity/' + (i + 1),
+  published_at: '2026-12-06T15:00:00.000Z',
+  discovered_at: '2026-12-06T16:25:00.000Z',
+  views: 1000 + i,
+}));
+const expandedReserve = buildCandidateReserve({
+  trendIntelligence: {
+    updated_at: '2026-12-06T16:25:00.000Z',
+    items: largeCandidateInput,
+  },
+  now,
+  maxCandidates: 1500,
+});
+assert.equal(expandedReserve.candidates.length, 1000,
+  'expanded reserve must retain up to 1000 unique candidates, rather than silently truncating at 500');
+
 console.log('FILO_CANDIDATE_RESERVE_TESTS_PASSED');
