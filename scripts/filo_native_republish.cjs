@@ -1616,11 +1616,19 @@ function buildLastResortNativeFallbackQueue(
 }
 
 function emergencyAudienceRepairFields({
-  enabled = false, checkboxStates = {}, preSubmitWrites = {}
+  enabled = false,
+  requestFormat = '',
+  checkboxStates = {},
+  preSubmitWrites = {},
+  controlAvailability = {}
 } = {}) {
-  if (enabled !== true) return [];
+  // The exception is only for the native multipart form where the request
+  // cannot be safely rebuilt and the corresponding audience control truly
+  // does not exist. A present-but-unchecked control is NOT "unavailable".
+  if (enabled !== true || requestFormat !== 'multipart') return [];
+  if (preSubmitWrites.isMadeByMe !== true || preSubmitWrites.hasComment !== true) return [];
   return ['madeForKids', 'over18'].filter(field =>
-    checkboxStates[field] !== true && preSubmitWrites[field] !== true
+    preSubmitWrites[field] !== true && controlAvailability[field] === false
   );
 }
 
@@ -3357,6 +3365,32 @@ async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
   throw new Error('filo_publish_checkbox_not_found:' + selector + ':diagnostics=' + JSON.stringify(diagnostics).slice(0, 1800));
 }
 
+async function inspectNativeAudienceControlAvailability(page) {
+  return page.evaluate(() => {
+    const controls = [...document.querySelectorAll('input[type="checkbox"], [role="checkbox"]')];
+    const nearbyText = element => {
+      const labels = element.labels
+        ? [...element.labels].map(label => label.innerText || label.textContent || '').join(' ')
+        : '';
+      return [
+        labels,
+        element.getAttribute('aria-label') || '',
+        element.id || '',
+        element.getAttribute('name') || '',
+        element.parentElement && element.parentElement.innerText || '',
+        element.parentElement && element.parentElement.parentElement &&
+          element.parentElement.parentElement.innerText || ''
+      ].join(' ').replace(/[_-]/g, ' ');
+    };
+    const kidsPattern = /(?:کودک|کودکان|اطفال|طفل)/iu;
+    const agePattern = /(?:زیر|بالای|محدودیت|رده.?سنی).{0,24}(?:۱۸|18)|(?:۱۸|18).{0,24}(?:سال|سن|بزرگسال)/iu;
+    return {
+      madeForKids: controls.some(element => kidsPattern.test(nearbyText(element))),
+      over18: controls.some(element => agePattern.test(nearbyText(element)))
+    };
+  }).catch(() => ({ madeForKids: null, over18: null }));
+}
+
 function candidateRetryGateForPublishError(reason) {
   const text = String(reason || '');
   if (text.startsWith('filo_audience_flags_unverified_before_submission:')) {
@@ -4415,6 +4449,8 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     );
   }
   report.publicationCheckboxes = publicationCheckboxes;
+  const nativeAudienceControlAvailability = await inspectNativeAudienceControlAvailability(page);
+  report.nativeAudienceControlAvailability = nativeAudienceControlAvailability;
 
   // Refresh native repost permission immediately before submission. The scheduler
   // and Filo's own upload-limit response determine the next eligible opportunity.
@@ -4443,8 +4479,10 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     };
     const deferredAudienceRepairFields = emergencyAudienceRepairFields({
       enabled: NATIVE_LAST_RESORT_FALLBACK,
+      requestFormat: parsedBody.format,
       checkboxStates: publicationCheckboxes,
-      preSubmitWrites: preSubmitFlagWrites
+      preSubmitWrites: preSubmitFlagWrites,
+      controlAvailability: nativeAudienceControlAvailability
     });
     const postSubmitAudienceRepairRequired = deferredAudienceRepairFields.length > 0;
     parsedBody.keys = [...params.keys()];
@@ -4535,6 +4573,7 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
       coverAspectRatio: coverAspectRatio || null,
       coverAspectOk,
       publicationCheckboxes,
+      nativeAudienceControlAvailability,
       preSubmitFlagWrites,
       deferredAudienceRepairFields,
       postSubmitAudienceRepairRequired,
