@@ -206,7 +206,8 @@ function observedHistoryRate(history, nowMs) {
       'comment_count', 'comments', 'reply_count', 'replyCount',
       'favorite_count', 'favorites', 'like_count', 'likes'
     ]));
-    if (at === null || views === null || at > nowMs) continue;
+    if (at === null || views === null || at > nowMs ||
+        nowMs - at > MAX_OBSERVATION_AGE_HOURS * 3600000) continue;
     byTimestamp.set(at, { at, views });
   }
   const samples = [...byTimestamp.values()].sort((a, b) => a.at - b.at);
@@ -226,7 +227,8 @@ function observedHistoryAcceleration(history, nowMs) {
       'value', 'count', 'plays', 'play_count', 'views', 'view_count',
       'share_count', 'shares', 'favorite_count', 'favorites', 'like_count', 'likes'
     ]));
-    if (at === null || value === null || at > nowMs) continue;
+    if (at === null || value === null || at > nowMs ||
+        nowMs - at > MAX_OBSERVATION_AGE_HOURS * 3600000) continue;
     byTimestamp.set(at, { at, value });
   }
 
