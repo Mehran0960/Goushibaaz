@@ -2206,6 +2206,12 @@ assert.ok(buildNativePublishGuardFailures({...safePublishContext,canMakeMoney:'f
 assert.ok(buildNativePublishGuardFailures({...safePublishContext,canRepublish:'false'})
   .includes('native_republish_permission_missing'),
   'missing native repost permission must remain a hard publishing guard');
+assert.ok(buildNativePublishGuardFailures({...safePublishContext,over18:undefined})
+  .includes('age_restriction_not_disabled'),
+  'missing age-restriction field must block native publication before submission');
+assert.ok(buildNativePublishGuardFailures({...safePublishContext,madeForKids:undefined})
+  .includes('kids_only_flag_unexpected'),
+  'missing made-for-children field must block native publication before submission');
 assert.ok(buildNativePublishGuardFailures({...safePublishContext,over18:'true'})
   .includes('age_restriction_not_disabled'),
   'general-audience reposts must never submit with the under-18 restriction checked');
