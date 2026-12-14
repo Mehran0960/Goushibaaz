@@ -34,14 +34,15 @@
     ]
   },
   "ranking_order": [
-    "Verified candidate-level play-count velocity; play count is the primary signal and a nonzero measured play counter remains authoritative even when flat or below the velocity floor",
+    "Recent semantic topic balance across the latest 12 successful Filo publications in the rolling 24-hour window; try the least-repeated eligible topic first",
+    "Within equally repeated topics, verified candidate-level play-count velocity; play count remains the primary growth signal",
     "Verified candidate-level view-count velocity only when play count is unavailable, has fewer than three independent samples, or is a zero counter proven stalled across repeated observations",
     "Verified candidate-level like/favorite velocity only when higher-priority play and view counters are unavailable or stalled; likes never override a live higher-priority counter",
     "Verified candidate-level share/forward velocity only when play count, view count, and like velocity are unavailable or demonstrably stalled across the full trailing observation window",
     "When direct candidate velocity cannot be measured, use bounded views-per-hour proxies and corroborated topic growth as lower-confidence discovery signals; cumulative popularity alone never proves acceleration",
     "Freshness and vertical/format suitability, with videos published within the last 7 days preferred",
-    "Persian-audience relevance, source-specific hook, watchability, and editorial quality",
-    "Measured trend demand and category diversity"
+    "Persian-audience relevance, source-specific hook, watchability, editorial quality, and measured trend demand",
+    "Among candidates within the same recent-topic count, measured acceleration and topic demand break ties"
   ],
   "ranking_evidence_policy": {
     "measured_play_velocity_first": true,
@@ -58,7 +59,11 @@
     "nonzero_flat_play_counter_remains_authoritative": true,
     "measured_acceleration_is_a_ranking_tiebreaker_not_a_hard_gate": true,
     "measured_like_velocity_is_third_tier_fallback": true,
-    "measured_share_velocity_is_fourth_tier_fallback": true
+    "measured_share_velocity_is_fourth_tier_fallback": true,
+    "recent_topic_diversity_precedes_velocity_across_different_topics": true,
+    "same_topic_candidates_still_rank_by_measured_velocity": true,
+    "music_feed_tag_aliases_counted_as_music": true,
+    "music_is_not_blacklisted_when_no_alternative_is_eligible": true
   },
   "rights_gate": {
     "require_verified_republication_rights": true,
