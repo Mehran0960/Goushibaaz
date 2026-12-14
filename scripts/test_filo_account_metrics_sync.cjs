@@ -5,6 +5,7 @@ const {
   normalizeVideo,
   selectComparableSnapshot,
   buildAccountPerformanceProfile,
+  isPublishedStatus,
 } = require('./filo_account_metrics_sync.cjs');
 
 const normalized = normalizeVideo({
