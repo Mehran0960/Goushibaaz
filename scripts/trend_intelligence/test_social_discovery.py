@@ -147,6 +147,34 @@ class TrustedMetricProvenanceTests(unittest.TestCase):
         self.assertEqual(result["views_delta_last_interval"], 600)
         self.assertAlmostEqual(result["views_velocity_per_hour"], 600.0)
 
+    def test_official_youtube_likes_and_comments_get_observed_histories(self):
+        now = datetime(2026, 10, 30, 12, 0, tzinfo=timezone.utc)
+        previous = [{
+            "id": "youtube-engagement",
+            "source": "youtube_public_api",
+            "metric_evidence": "native_youtube_api_statistics",
+            "views": 2000,
+            "likes": 120,
+            "comments": 22,
+            "metrics_observed_at": (now - timedelta(hours=1)).isoformat(),
+        }]
+        current = [{
+            "id": "youtube-engagement",
+            "url": "https://www.youtube.com/watch?v=engagement01",
+            "source": "youtube_public_api",
+            "metric_evidence": "native_youtube_api_statistics",
+            "views": 2600,
+            "likes": 240,
+            "comments": 42,
+            "age_hours": 2,
+        }]
+        result = attach_view_trajectory(current, previous, now)[0]
+        self.assertEqual(result["likes_velocity_kind"], "observed")
+        self.assertEqual(result["comments_velocity_kind"], "observed")
+        self.assertEqual(result["likes_velocity_per_hour"], 120.0)
+        self.assertEqual(result["comments_velocity_per_hour"], 20.0)
+        self.assertEqual(len(result["likes_history"]), 2)
+        self.assertEqual(len(result["comments_history"]), 2)
 
 class RotatingDiscoveryBatchTests(unittest.TestCase):
     def test_two_telegram_batches_cover_all_channels_without_overlap(self):
