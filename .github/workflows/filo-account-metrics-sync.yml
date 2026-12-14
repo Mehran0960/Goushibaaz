@@ -1,0 +1,86 @@
+name: Filo encrypted account metrics sync
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/filo_account_metrics_sync.cjs"
+      - "scripts/test_filo_account_metrics_sync.cjs"
+      - ".github/workflows/filo-account-metrics-sync.yml"
+  schedule:
+    - cron: "23 6,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: goushibaaz-trend-state-writers
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: ${{ github.event_name == 'pull_request' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Validate read-only metrics sync and aggregate profile
+        run: |
+          node --check scripts/filo_account_metrics_sync.cjs
+          node scripts/test_filo_account_metrics_sync.cjs
+
+  sync:
+    if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
+    permissions:
+      contents: write
+      id-token: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the main branch
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Validate metrics sync before account access
+        run: |
+          node --check scripts/filo_account_metrics_sync.cjs
+          node scripts/test_filo_account_metrics_sync.cjs
+      - name: Read Filo creator analytics and store raw snapshot encrypted
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REF: ${{ github.ref }}
+        run: |
+          test -n "$FILO_USER" && test -n "$FILO_PASS"
+          test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
+          node scripts/filo_account_metrics_sync.cjs
+      - name: Persist opaque snapshot index and aggregate-only topic profile
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/filo-account-metrics-index.json state/filo-account-performance-profile.json
+          if git diff --cached --quiet; then
+            echo "No metrics profile changes to persist."
+          else
+            git commit -m "Update encrypted Filo account performance profile [skip ci]"
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
