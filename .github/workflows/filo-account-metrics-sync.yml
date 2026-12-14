@@ -31,6 +31,10 @@ jobs:
         with:
           node-version: 22
           package-manager-cache: false
+      - name: Install lightweight Playwright dependency for module tests
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright
       - name: Validate read-only metrics sync and aggregate profile
         run: |
           node --check scripts/filo_account_metrics_sync.cjs
