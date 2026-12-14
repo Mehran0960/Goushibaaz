@@ -1129,16 +1129,48 @@ async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
   await checkbox.waitFor({ state: 'attached', timeout: 12000 });
   if (!(await checkbox.isVisible().catch(() => false))) {
     const advancedTab = page.getByText('اطلاعات تکمیلی', { exact: true }).first();
-    if (await advancedTab.isVisible().catch(() => false)) await advancedTab.click();
+    if (await advancedTab.isVisible().catch(() => false)) {
+      await advancedTab.click();
+      await sleep(250);
+    }
   }
   await checkbox.waitFor({ state: 'visible', timeout: 8000 });
-  if ((await checkbox.isChecked()) !== expectedChecked) {
-    if (expectedChecked) await checkbox.check({ timeout: 7000 });
-    else await checkbox.uncheck({ timeout: 7000 });
+
+  // Transient UI state/late hydration should not consume a publishing slot.
+  // Retry the same control and fall back to its associated visible label,
+  // verifying the actual checkbox after every interaction.
+  let lastError = '';
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    const current = await checkbox.isChecked().catch(() => null);
+    if (current === expectedChecked) return true;
+    try {
+      if (expectedChecked) await checkbox.check({ timeout: 5000 });
+      else await checkbox.uncheck({ timeout: 5000 });
+    } catch (error) {
+      lastError = String(error && error.message || error).slice(0, 120);
+    }
+    const afterDirect = await checkbox.isChecked().catch(() => null);
+    if (afterDirect === expectedChecked) return true;
+
+    const id = await checkbox.getAttribute('id').catch(() => '');
+    const label = id ? page.locator('label[for="' + id.replace(/["\\]/g, '') + '"]').first()
+      : page.locator('label').filter({ has: checkbox }).first();
+    if (await label.isVisible().catch(() => false)) {
+      await label.click({ timeout: 5000 }).catch(error => {
+        lastError = String(error && error.message || error).slice(0, 120);
+      });
+    }
+    await sleep(150);
+    const afterLabel = await checkbox.isChecked().catch(() => null);
+    if (afterLabel === expectedChecked) return true;
   }
-  const verified = await checkbox.isChecked();
-  if (verified !== expectedChecked) throw new Error('filo_publish_checkbox_state_mismatch:' + selector);
-  return verified;
+
+  throw new Error(
+    'filo_publish_checkbox_state_mismatch:' + selector +
+    ':expected=' + String(expectedChecked) +
+    ':actual=' + String(await checkbox.isChecked().catch(() => 'unreadable')) +
+    (lastError ? ':interaction=' + lastError : '')
+  );
 }
 
 async function visibleFieldReport(page) {
