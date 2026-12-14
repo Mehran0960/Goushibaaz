@@ -374,7 +374,7 @@ const strongerViewFallback = {
   viewMetric: { available: true, value: 6000 }
 };
 assert.deepEqual(qualifiedAbsoluteEngagementSnapshot(strongerViewFallback),
-  { metric: 'views', value: 6000, minimumRequired: 5000 },
+  { metric: 'views', value: 6000 },
   'a qualifying view count can serve as fallback when the available play count is too small');
 
 const lastResortFallbackNow = Date.parse('2026-12-07T10:00:00.000Z');
