@@ -106,13 +106,28 @@ function evaluateEmptySlotFallback({
     externalStatus = 'discovery_only_completed_no_eligible_candidates';
     externalAt = Date.parse(discovery.checkedAt || '');
     externalEvidenceMode = 'licensed_external_read_only_discovery';
+  } else if (
+    String(externalDueReason || '') === 'external_scan_interval_not_elapsed' &&
+    EXTERNAL_EMPTY_SLOT_STATUSES.has(String(externalState && externalState.lastOutcome &&
+      externalState.lastOutcome.status || ''))
+  ) {
+    // A recent external publication scan can remain valid for the 15-minute
+    // scan cadence. Reuse it only while fresh and only when no quota/cadence
+    // gate is active; this avoids suppressing the one empty-slot retry.
+    const outcome = externalState.lastOutcome;
+    externalStatus = String(outcome.status || '');
+    externalAt = Date.parse(outcome.checkedAt || '');
+    externalEvidenceMode = 'recent_persisted_licensed_external_empty_result';
+    if (!Number.isFinite(externalAt) || externalAt > nowMs + 60_000 ||
+        nowMs - externalAt > 15 * 60 * 1000) {
+      return { eligible: false, reason: 'persisted_external_empty_result_stale' };
+    }
   } else {
     return { eligible: false, reason: 'licensed_external_publication_and_discovery_not_due' };
   }
 
-  if (!Number.isFinite(externalAt) || externalAt < nativeAt ||
-      externalAt > nowMs + 60_000 || externalAt - nativeAt > maxGap ||
-      nowMs - externalAt > maxGap) {
+  if (!Number.isFinite(externalAt) || externalAt > nowMs + 60_000 ||
+      Math.abs(externalAt - nativeAt) > maxGap || nowMs - externalAt > maxGap) {
     return { eligible: false, reason: 'empty_slot_evidence_missing_stale_or_out_of_order' };
   }
 
