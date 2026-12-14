@@ -98,8 +98,8 @@ assert.equal(fetched, 3);
 assert.equal(enriched.schemaVersion, 3);
 assert.equal(enriched.videos[0].thumbnailUrl, 'https://star.ifilo.net/filo/video/new/thumb.webp');
 assert.equal(enriched.videos[0].description, 'توضیح تازه');
-assert.equal(enriched.videos[1].thumbnailUrl, 'https://star.ifilo.net/filo/video/old/thumb.webp');
-assert.equal(enriched.videos[1].description, 'Old title');
+assert.equal(enriched.videos[2].thumbnailUrl, 'https://star.ifilo.net/filo/video/old/thumb.webp');
+assert.equal(enriched.videos[2].description, 'Old title');
 
 const many = Array.from({ length: 60 }, (_, i) => ({
   status: 'public_verified',
