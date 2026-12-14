@@ -1489,6 +1489,7 @@ function candidateAccelerationEvidence(entry) {
 const MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS = CATEGORY_LOOKBACK_HOURS;
 const MAX_PERMISSION_HINT_FALLBACK_CANDIDATES = 36;
 const MAX_PERSISTED_RESERVE_DETAIL_CHECKS = 20;
+const MIN_TREND_FALLBACK_PLAY_COUNT = 10;
 const MIN_TREND_FALLBACK_VIEW_COUNT = 500;
 const MIN_TREND_FALLBACK_SHARE_COUNT = 20;
 const MIN_TREND_FALLBACK_LIKE_COUNT = 100;
@@ -1500,12 +1501,13 @@ const MIN_TREND_FALLBACK_SCORE = 35;
 function trendPopularityFallbackThresholds(ageHours) {
   const age = Number(ageHours);
   if (!Number.isFinite(age) || age < 0) {
-    return { views: Infinity, shares: Infinity, likes: Infinity, trend: Infinity };
+    return { plays: Infinity, views: Infinity, shares: Infinity, likes: Infinity, trend: Infinity };
   }
-  if (age > 168) return { views: 25000, shares: 500, likes: 2500, trend: 50 };
-  if (age > 72) return { views: 5000, shares: 150, likes: 750, trend: 40 };
-  if (age > 24) return { views: 1500, shares: 50, likes: 300, trend: 35 };
+  if (age > 168) return { plays: 250, views: 25000, shares: 500, likes: 2500, trend: 50 };
+  if (age > 72) return { plays: 75, views: 5000, shares: 150, likes: 750, trend: 40 };
+  if (age > 24) return { plays: 25, views: 1500, shares: 50, likes: 300, trend: 35 };
   return {
+    plays: MIN_TREND_FALLBACK_PLAY_COUNT,
     views: MIN_TREND_FALLBACK_VIEW_COUNT,
     shares: MIN_TREND_FALLBACK_SHARE_COUNT,
     likes: MIN_TREND_FALLBACK_LIKE_COUNT,
@@ -1533,9 +1535,27 @@ function absoluteEngagementSnapshot(entry = {}) {
   return null;
 }
 
+function qualifiedAbsoluteEngagementSnapshot(entry = {}) {
+  const thresholds = trendPopularityFallbackThresholds(entry.ageHours);
+  const counters = [
+    { metric: 'plays', snapshot: entry.playMetric },
+    { metric: 'views', snapshot: entry.viewMetric },
+    { metric: 'shares', snapshot: entry.shareMetric },
+    { metric: 'likes', snapshot: entry.likeMetric }
+  ];
+  for (const counter of counters) {
+    if (!counter.snapshot || counter.snapshot.available !== true) continue;
+    const value = num(counter.snapshot.value, 0);
+    if (value >= num(thresholds[counter.metric], Infinity)) {
+      return { metric: counter.metric, value, minimumRequired: thresholds[counter.metric] };
+    }
+  }
+  return null;
+}
+
 function compareAbsoluteEngagement(a, b) {
-  const left = absoluteEngagementSnapshot(a);
-  const right = absoluteEngagementSnapshot(b);
+  const left = qualifiedAbsoluteEngagementSnapshot(a);
+  const right = qualifiedAbsoluteEngagementSnapshot(b);
   const priority = snapshot => snapshot ? ABSOLUTE_ENGAGEMENT_PRIORITY[snapshot.metric] || 0 : 0;
   const priorityDifference = priority(right) - priority(left);
   if (priorityDifference) return priorityDifference;
@@ -1546,15 +1566,15 @@ function compareAbsoluteEngagement(a, b) {
   return leftAge - rightAge || num(b && b.rankingScore, 0) - num(a && a.rankingScore, 0);
 }
 
-// A candidate enters this fallback only when the measured-velocity gate has not
-// already passed. Any positive, current counter inside seven days may request a
-// live detail check, even when its trend score or measured rate is low.
+// A candidate enters this fallback only when measured velocity has not passed
+// and at least one current counter clears the age-adjusted popularity floor.
+// Small positive counters alone are not evidence of an earning opportunity.
 function isPermissionHintFallbackCandidate(entry) {
   if (!entry || !entry.item) return false;
   const age = Number(entry.ageHours);
   if (!Number.isFinite(age) || age < 0 || age > MAX_PERMISSION_HINT_FALLBACK_AGE_HOURS) return false;
   if (entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed === true) return false;
-  return Boolean(absoluteEngagementSnapshot(entry));
+  return Boolean(qualifiedAbsoluteEngagementSnapshot(entry));
 }
 
 function buildCandidateDetailCheckQueue(ranked = [], accelerationQualified = []) {
@@ -1563,7 +1583,7 @@ function buildCandidateDetailCheckQueue(ranked = [], accelerationQualified = [])
     .sort(compareAbsoluteEngagement)
     .slice(0, MAX_PERMISSION_HINT_FALLBACK_CANDIDATES)
     .map(entry => {
-      const absoluteEngagement = absoluteEngagementSnapshot(entry);
+      const absoluteEngagement = qualifiedAbsoluteEngagementSnapshot(entry);
       return {
         ...entry,
         selectionMode: 'absolute_engagement_fallback',
@@ -1603,8 +1623,11 @@ function buildLastResortNativeFallbackQueue(
       if (!/^[A-Za-z0-9_-]{5,40}$/.test(code)) return false;
       if (isSourceAlreadyAttempted(ledger, code)) return false;
       if (!Number.isFinite(age) || age < 0 || age > CATEGORY_LOOKBACK_HOURS) return false;
-      // Emergency mode relaxes measured momentum only, not the seven-day window.
-      return isWithinFiloLookback(item, nowMs, CATEGORY_LOOKBACK_HOURS);
+      // Emergency mode may relax measured momentum, never the quality floor.
+      const measured = Boolean(entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed === true);
+      const absolute = qualifiedAbsoluteEngagementSnapshot(entry);
+      return (measured || Boolean(absolute)) &&
+        isWithinFiloLookback(item, nowMs, CATEGORY_LOOKBACK_HOURS);
     })
     // Keep the shared diversity-first ranking order, then measured momentum,
     // relevance, feed hints and freshness. No random or arbitrary content fill.
@@ -1730,7 +1753,7 @@ function buildPersistedReserveFallbackCandidates(
       shareMetric: { available: saved.shareCount !== null && saved.shareCount !== undefined, value: num(saved.shareCount, 0) },
       likeMetric: { available: saved.likeCount !== null && saved.likeCount !== undefined, value: num(saved.likeCount, 0) }
     };
-    const absoluteEngagement = absoluteEngagementSnapshot(metrics);
+    const absoluteEngagement = qualifiedAbsoluteEngagementSnapshot({ ...metrics, ageHours });
     const measuredQualified = status === 'measured_velocity_qualified' &&
       ['plays', 'views', 'shares', 'likes'].includes(metric) &&
       Number.isFinite(velocity) && sampleCount >= MIN_ACCELERATION_SAMPLES &&
@@ -5895,8 +5918,9 @@ async function main() {
           shareMetric: candidateMetricSnapshot(detailMetricsItem, ['share_count', 'shareCount', 'shares_count', 'sharesCount', 'forward_count', 'forwardCount', 'forwards']),
           likeMetric: candidateMetricSnapshot(detailMetricsItem, ['favorite_count', 'favoriteCount', 'favorites_count', 'favoritesCount', 'like_count', 'likeCount', 'likes_count', 'likesCount', 'favorites', 'likes'])
         };
-        const detailAbsoluteEngagement = absoluteEngagementSnapshot({
+        const detailAbsoluteEngagement = qualifiedAbsoluteEngagementSnapshot({
           ...detailCounters,
+          ageHours: entry.ageHours,
           playCounterZeroStalled: entry.playCounterZeroStalled === true
         });
         const detailVelocityPassed = Boolean(
@@ -6274,6 +6298,7 @@ module.exports = {
   candidateRecencyMomentumEvidence,
   isPermissionHintFallbackCandidate,
   absoluteEngagementSnapshot,
+  qualifiedAbsoluteEngagementSnapshot,
   compareAbsoluteEngagement,
   buildCandidateDetailCheckQueue,
   buildLastResortNativeFallbackQueue,
