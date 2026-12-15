@@ -72,6 +72,8 @@ const {
   buildCandidateDetailCheckQueue,
   buildPermissionHintMetricProbeQueue,
   buildNoMetricsFallbackQueue,
+  buildRecentFreshnessFallbackQueue,
+  isRecentFreshnessFallbackDetailAllowed,
   topicDiversityMetricEvidence,
   isTopicDiversityFallbackCandidate,
   isTopicDiversityFallbackDetailAllowed,
@@ -1152,6 +1154,98 @@ assert.equal(isNoMetricsFallbackDetailAllowed({
   shareMetric: { available: false, value: 0 },
   likeMetric: { available: false, value: 0 }
 }), false, 'no-metrics publication fallback is restricted to the newest 24 hours');
+
+
+const recentFreshnessNow = Date.parse('2026-12-15T10:00:00.000Z');
+const recentFreshnessBase = {
+  item: {
+    video_code: 'FreshnessFallback01',
+    title: 'ویدئوی تازه بدون شتاب اندازه‌گیری‌شده',
+    create_date: new Date(recentFreshnessNow - 3 * 60 * 60 * 1000).toISOString(),
+    can_republish: 0,
+    play_count: 0,
+    visit_count: 4
+  },
+  ageHours: 3,
+  playMetric: { available: true, value: 0 },
+  viewMetric: { available: true, value: 4 },
+  shareMetric: { available: false, value: 0 },
+  likeMetric: { available: false, value: 0 },
+  recencyMomentumEvidence: { passed: false, reason: 'insufficient_independent_samples' },
+  externalTopicTrendScore: 0,
+  topicDemandScore: 0,
+  recentTopicCount: 0,
+  freshnessScore: 75,
+  feedHintScore: -2,
+  audienceFitScore: 1,
+  durationPreferenceScore: 80,
+  rankingScore: 28
+};
+const recentFreshnessQueue = buildRecentFreshnessFallbackQueue([
+  recentFreshnessBase,
+  {
+    ...recentFreshnessBase,
+    item: {
+      ...recentFreshnessBase.item,
+      video_code: 'FreshnessFallbackOverused',
+      create_date: new Date(recentFreshnessNow - 5 * 60 * 60 * 1000).toISOString()
+    },
+    ageHours: 5,
+    recentTopicCount: 3,
+    freshnessScore: 75
+  },
+  {
+    ...recentFreshnessBase,
+    item: {
+      ...recentFreshnessBase.item,
+      video_code: 'FreshnessFallbackOld',
+      create_date: new Date(recentFreshnessNow - 169 * 60 * 60 * 1000).toISOString()
+    },
+    ageHours: 169
+  },
+  {
+    ...recentFreshnessBase,
+    item: { ...recentFreshnessBase.item, video_code: 'FreshnessFallbackAttempted' }
+  },
+  {
+    ...recentFreshnessBase,
+    item: { ...recentFreshnessBase.item, video_code: 'FreshnessFallbackAlreadyQueued' }
+  },
+  {
+    ...recentFreshnessBase,
+    item: { ...recentFreshnessBase.item, video_code: 'FreshnessFallbackMeasured' },
+    recencyMomentumEvidence: { passed: true }
+  },
+  {
+    ...recentFreshnessBase,
+    item: { ...recentFreshnessBase.item, video_code: 'FreshnessFallbackPopular', visit_count: 6000 },
+    viewMetric: { available: true, value: 6000 }
+  }
+], [
+  { item: { video_code: 'FreshnessFallbackAlreadyQueued' } }
+], {
+  posts: [{ sourceCode: 'FreshnessFallbackAttempted', status: 'public_verified' }]
+}, recentFreshnessNow, 12);
+assert.deepEqual(recentFreshnessQueue.map(entry => entry.item.video_code), [
+  'FreshnessFallback01', 'FreshnessFallbackOverused'
+],
+  'freshness fallback must prefer underused topics and exclude old, attempted, queued, measured, or already-popular candidates');
+assert.equal(recentFreshnessQueue.length, 2);
+assert.equal(recentFreshnessQueue[0].detailProbeOnly, true);
+assert.equal(recentFreshnessQueue[0].recentFreshnessFallback, true);
+assert.equal(recentFreshnessQueue[0].selectionMode, 'recent_freshness_permission_probe');
+assert.equal(recentFreshnessQueue[0].item.can_republish, 0,
+  'a feed permission hint is not authoritative; the candidate is only queued for live detail authorization');
+assert.equal(isRecentFreshnessFallbackDetailAllowed(recentFreshnessQueue[0], recentFreshnessNow), true,
+  'low or zero counters must not block a fresh candidate after the live permission gate');
+assert.equal(isRecentFreshnessFallbackDetailAllowed({
+  ...recentFreshnessQueue[0], ageHours: 169
+}, recentFreshnessNow), false,
+  'the recent-freshness lane is limited to the seven-day publication window');
+assert.equal(isRecentFreshnessFallbackDetailAllowed({
+  ...recentFreshnessQueue[0], recentFreshnessFallback: false
+}, recentFreshnessNow), false,
+  'only candidates explicitly tagged by the bounded fallback lane may use it');
 
 const topicDiversityNow = Date.parse('2026-12-15T10:00:00.000Z');
 const freshDiverseFoodCandidate = {
