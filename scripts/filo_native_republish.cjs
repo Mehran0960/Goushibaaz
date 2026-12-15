@@ -147,7 +147,8 @@ const MAX_NO_METRICS_FALLBACK_CANDIDATES = 12;
 // A separate exploration lane prevents one fast-growing category from monopolizing
 // the channel. It only creates detail probes; the live Filo permission gate remains final.
 const MAX_TOPIC_DIVERSITY_PROBE_CANDIDATES = 24;
-const TOPIC_DIVERSITY_PROBE_MAX_AGE_HOURS = 24;
+// A no-metrics trend/diversity probe can use the full seven-day discovery window.
+const TOPIC_DIVERSITY_PROBE_MAX_AGE_HOURS = CATEGORY_LOOKBACK_HOURS;
 const TOPIC_DIVERSITY_MIN_PLAYS = 3;
 const TOPIC_DIVERSITY_MIN_VIEWS = 100;
 const TOPIC_DIVERSITY_MIN_SHARES = 3;
