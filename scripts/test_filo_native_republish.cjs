@@ -1259,7 +1259,7 @@ assert.equal(isTopicDiversityFallbackDetailAllowed(noStatsDiversityQueue[0], {
 }), false, 'observed zero counters are not treated as missing');
 assert.equal(isTopicDiversityFallbackDetailAllowed({
   ...noStatsDiversityQueue[0],
-  ageHours: 25
+  ageHours: 169
 }, {
   playMetric: { available: false, value: 0 },
   viewMetric: { available: false, value: 0 },
