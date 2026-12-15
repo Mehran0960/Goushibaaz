@@ -71,7 +71,10 @@ const {
   qualifiedAbsoluteEngagementSnapshot,
   buildCandidateDetailCheckQueue,
   buildPermissionHintMetricProbeQueue,
+  buildNoMetricsFallbackQueue,
   buildPersistedReserveFallbackCandidates,
+  isFreshNoMetricsCandidate,
+  isNoMetricsFallbackDetailAllowed,
   isInsufficientAccelerationSampleReason,
   classifyAudienceFit,
   durationPreferenceScore,
@@ -1050,6 +1053,163 @@ assert.ok(permissionProbeQueue.every(entry => entry.detailProbeOnly === true));
 assert.ok(permissionProbeQueue.every(entry => entry.selectionMode === 'explicit_permission_metric_probe'));
 assert.ok(permissionProbeQueue.every(entry => !entry.recencyMomentumEvidence || entry.recencyMomentumEvidence.passed !== true),
   'a probe hint must not be presented as measured growth or publication authorization');
+
+const noMetricsFallbackNow = Date.parse('2026-12-15T10:00:00.000Z');
+const freshNoMetricsEntry = {
+  item: {
+    video_code: 'NoStatsFresh01',
+    title: 'ویدئوی تازه بدون شمارنده آماری',
+    create_date: new Date(noMetricsFallbackNow - 3 * 60 * 60 * 1000).toISOString()
+  },
+  ageHours: 3,
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: false, value: 0 },
+  shareMetric: { available: false, value: 0 },
+  likeMetric: { available: false, value: 0 },
+  externalTopicTrendScore: 92,
+  topicDemandScore: 70,
+  freshnessScore: 75,
+  audienceFitRankScore: 85,
+  durationPreferenceScore: 80,
+  recentCategoryPenalty: 0,
+  rankingScore: 48
+};
+const noMetricsFallbackQueue = buildNoMetricsFallbackQueue([
+  freshNoMetricsEntry,
+  {
+    ...freshNoMetricsEntry,
+    item: {
+      ...freshNoMetricsEntry.item,
+      video_code: 'NoStatsTooOld',
+      create_date: new Date(noMetricsFallbackNow - 26 * 60 * 60 * 1000).toISOString()
+    },
+    ageHours: 26
+  },
+  {
+    ...freshNoMetricsEntry,
+    item: { ...freshNoMetricsEntry.item, video_code: 'NumericZeroIsNotMissing' },
+    playMetric: { available: true, value: 0 }
+  },
+  {
+    ...freshNoMetricsEntry,
+    item: { ...freshNoMetricsEntry.item, video_code: 'NoStatsAlreadyQueued' }
+  },
+  {
+    ...freshNoMetricsEntry,
+    item: { ...freshNoMetricsEntry.item, video_code: 'NoStatsAlreadyAttempted' }
+  }
+], [
+  { item: { video_code: 'NoStatsAlreadyQueued' } }
+], {
+  posts: [{ sourceCode: 'NoStatsAlreadyAttempted', status: 'public_verified' }]
+}, noMetricsFallbackNow, 12);
+assert.deepEqual(noMetricsFallbackQueue.map(entry => entry.item.video_code), ['NoStatsFresh01'],
+  'a recent no-counter candidate can enter a bounded fallback, while numeric zero, old, queued and attempted items stay out');
+assert.equal(noMetricsFallbackQueue[0].detailProbeOnly, true);
+assert.equal(noMetricsFallbackQueue[0].noMetricsFallback, true);
+assert.equal(noMetricsFallbackQueue[0].selectionMode, 'no_metrics_freshness_trend_fallback');
+assert.equal(isFreshNoMetricsCandidate(freshNoMetricsEntry, noMetricsFallbackNow), true);
+assert.equal(isFreshNoMetricsCandidate({
+  ...freshNoMetricsEntry,
+  playMetric: { available: true, value: 0 }
+}, noMetricsFallbackNow), false,
+  'a numeric zero is an observed counter, not a missing counter');
+assert.equal(isNoMetricsFallbackDetailAllowed(freshNoMetricsEntry, {
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: false, value: 0 },
+  shareMetric: { available: false, value: 0 },
+  likeMetric: { available: false, value: 0 }
+}), false, 'the detail endpoint must confirm the no-metrics lane flag before it is used');
+assert.equal(isNoMetricsFallbackDetailAllowed({
+  ...freshNoMetricsEntry,
+  noMetricsFallback: true
+}, {
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: false, value: 0 },
+  shareMetric: { available: false, value: 0 },
+  likeMetric: { available: false, value: 0 }
+}), true, 'the fallback is allowed only when all live counters are absent and the item is recent');
+assert.equal(isNoMetricsFallbackDetailAllowed({
+  ...freshNoMetricsEntry,
+  noMetricsFallback: true
+}, {
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: true, value: 0 },
+  shareMetric: { available: false, value: 0 },
+  likeMetric: { available: false, value: 0 }
+}), false, 'a zero counter returned by live detail is not treated as missing');
+assert.equal(isNoMetricsFallbackDetailAllowed({
+  ...freshNoMetricsEntry,
+  ageHours: 25,
+  noMetricsFallback: true
+}, {
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: false, value: 0 },
+  shareMetric: { available: false, value: 0 },
+  likeMetric: { available: false, value: 0 }
+}), false, 'no-metrics publication fallback is restricted to the newest 24 hours');
+
+const persistedNoMetricsFallback = buildPersistedReserveFallbackCandidates([{
+  sourceCode: 'PersistNoStats01',
+  sourceTitle: 'ویدئوی تازه بدون شمارنده آماری',
+  ageHours: 3,
+  playCount: null,
+  viewCount: null,
+  shareCount: null,
+  likeCount: null,
+  reserveStatus: 'no_metrics_freshness_trend_fallback',
+  requiresLiveDetailAndPermissionRecheck: true,
+  lastObservedAt: new Date(noMetricsFallbackNow).toISOString(),
+  rankingScore: 48,
+  externalTopicTrendScore: 92,
+  topicDemandScore: 70
+}], noMetricsFallbackNow, 8, { posts: [] });
+assert.equal(persistedNoMetricsFallback.length, 1);
+assert.equal(persistedNoMetricsFallback[0].noMetricsFallback, true);
+assert.equal(persistedNoMetricsFallback[0].detailProbeOnly, true);
+assert.equal(persistedNoMetricsFallback[0].selectionMode, 'persisted_no_metrics_freshness_trend_fallback');
+assert.equal(buildPersistedReserveFallbackCandidates([{
+  sourceCode: 'PersistNumericZero01',
+  sourceTitle: 'شمارنده‌های صفر',
+  ageHours: 3,
+  playCount: 0,
+  viewCount: 0,
+  shareCount: null,
+  likeCount: null,
+  reserveStatus: 'awaiting_independent_samples',
+  requiresLiveDetailAndPermissionRecheck: true,
+  lastObservedAt: new Date(noMetricsFallbackNow).toISOString()
+}], noMetricsFallbackNow, 8, { posts: [] }).length, 0,
+  'persisted numeric-zero counters do not enter the no-metrics fallback');
+assert.equal(buildPersistedReserveFallbackCandidates([{
+  sourceCode: 'PersistNoStatsOld01',
+  sourceTitle: 'ویدئوی بدون آمار قدیمی',
+  ageHours: 25,
+  playCount: null,
+  viewCount: null,
+  shareCount: null,
+  likeCount: null,
+  reserveStatus: 'no_metrics_freshness_trend_fallback',
+  requiresLiveDetailAndPermissionRecheck: true,
+  lastObservedAt: new Date(noMetricsFallbackNow).toISOString()
+}], noMetricsFallbackNow, 8, { posts: [] }).length, 0,
+  'persisted no-metrics candidates older than 24 hours stay out of automatic fallback');
+
+const noMetricsLastResortQueue = buildLastResortNativeFallbackQueue(
+  [freshNoMetricsEntry], noMetricsFallbackNow, { posts: [] }, 4
+);
+assert.equal(noMetricsLastResortQueue.length, 1);
+assert.equal(noMetricsLastResortQueue[0].detailProbeOnly, true);
+assert.equal(noMetricsLastResortQueue[0].noMetricsFallback, true);
+
+const noMetricsReserveState = { candidateReserve: [] };
+const noMetricsReserve = buildNativeCandidateReserve(
+  noMetricsReserveState, [freshNoMetricsEntry], noMetricsFallbackNow
+);
+assert.equal(noMetricsReserve.length, 1);
+assert.equal(noMetricsReserve[0].reserveStatus, 'no_metrics_freshness_trend_fallback');
+assert.equal(noMetricsReserve[0].playCount, null);
+assert.equal(noMetricsReserve[0].viewCount, null);
 
 const detailEnrichmentState = { candidateMomentum: {} };
 const detailEnrichmentNow = permissionProbeNow + 5 * 60 * 1000;
