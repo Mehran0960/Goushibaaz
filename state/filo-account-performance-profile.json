@@ -1,15 +1,160 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T17:05:09.309Z",
+  "generatedAt": "2026-12-15T14:14:16.780Z",
   "source": "authenticated Filo creator analytics; encrypted raw snapshots; aggregate topic scores only",
   "summary": {
-    "snapshotsUsed": 1,
-    "measuredVideos": 0,
-    "topicCount": 0,
-    "rankingEligibleTopics": 0,
+    "snapshotsUsed": 2,
+    "measuredVideos": 1184,
+    "topicCount": 24,
+    "rankingEligibleTopics": 20,
     "commentReportAvailable": true
   },
-  "topics": {},
+  "topics": {
+    "music_audio": {
+      "sampleCount": 211,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "general_entertainment": {
+      "sampleCount": 478,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "society_law": {
+      "sampleCount": 7,
+      "score": 0,
+      "confidence": "medium",
+      "eligibleForRanking": true
+    },
+    "film_media_art": {
+      "sampleCount": 83,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "economy_finance": {
+      "sampleCount": 31,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "news_current_affairs": {
+      "sampleCount": 21,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "persian_comedy": {
+      "sampleCount": 171,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "pets_animals": {
+      "sampleCount": 39,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "food_cooking": {
+      "sampleCount": 35,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "education_books": {
+      "sampleCount": 27,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "technology_demo": {
+      "sampleCount": 22,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "travel_culture": {
+      "sampleCount": 8,
+      "score": 5.5,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "religion_philosophy": {
+      "sampleCount": 14,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "satisfying_craft": {
+      "sampleCount": 8,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "sports_skill": {
+      "sampleCount": 5,
+      "score": 0,
+      "confidence": "medium",
+      "eligibleForRanking": true
+    },
+    "transport_energy": {
+      "sampleCount": 4,
+      "score": 0,
+      "confidence": "medium",
+      "eligibleForRanking": true
+    },
+    "nature_wildlife": {
+      "sampleCount": 4,
+      "score": 0,
+      "confidence": "medium",
+      "eligibleForRanking": true
+    },
+    "health_medicine": {
+      "sampleCount": 3,
+      "score": 0,
+      "confidence": "medium",
+      "eligibleForRanking": true
+    },
+    "surprise_reveal": {
+      "sampleCount": 5,
+      "score": 0,
+      "confidence": "medium",
+      "eligibleForRanking": true
+    },
+    "performance_magic": {
+      "sampleCount": 2,
+      "score": 5.5,
+      "confidence": "low",
+      "eligibleForRanking": false
+    },
+    "diy_creativity": {
+      "sampleCount": 3,
+      "score": 0,
+      "confidence": "medium",
+      "eligibleForRanking": true
+    },
+    "heartwarming": {
+      "sampleCount": 1,
+      "score": 0,
+      "confidence": "low",
+      "eligibleForRanking": false
+    },
+    "life_hacks": {
+      "sampleCount": 1,
+      "score": 0,
+      "confidence": "low",
+      "eligibleForRanking": false
+    },
+    "science_tech": {
+      "sampleCount": 1,
+      "score": 0,
+      "confidence": "low",
+      "eligibleForRanking": false
+    }
+  },
   "safeguards": {
     "minimumVideosPerTopicForRanking": 3,
     "onlyPublishedVideos": true,
