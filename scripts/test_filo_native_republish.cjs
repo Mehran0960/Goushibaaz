@@ -72,6 +72,10 @@ const {
   buildCandidateDetailCheckQueue,
   buildPermissionHintMetricProbeQueue,
   buildNoMetricsFallbackQueue,
+  topicDiversityMetricEvidence,
+  isTopicDiversityFallbackCandidate,
+  isTopicDiversityFallbackDetailAllowed,
+  buildTopicDiversityFallbackQueue,
   buildPersistedReserveFallbackCandidates,
   isFreshNoMetricsCandidate,
   isNoMetricsFallbackDetailAllowed,
@@ -1148,6 +1152,129 @@ assert.equal(isNoMetricsFallbackDetailAllowed({
   shareMetric: { available: false, value: 0 },
   likeMetric: { available: false, value: 0 }
 }), false, 'no-metrics publication fallback is restricted to the newest 24 hours');
+
+const topicDiversityNow = Date.parse('2026-12-15T10:00:00.000Z');
+const freshDiverseFoodCandidate = {
+  item: {
+    video_code: 'DiverseFood01',
+    title: 'آموزش غذای تازه و ساده',
+    create_date: new Date(topicDiversityNow - 3 * 60 * 60 * 1000).toISOString(),
+    play_count: 0,
+    visit_count: 145,
+    share_count: null,
+    favorite_count: null
+  },
+  ageHours: 3,
+  playMetric: { available: true, value: 0 },
+  viewMetric: { available: true, value: 145 },
+  shareMetric: { available: false, value: 0 },
+  likeMetric: { available: false, value: 0 },
+  externalTopicKey: 'food_cooking',
+  externalTopicTrendScore: 62,
+  topicDemandScore: 48,
+  recentTopicCount: 0,
+  rankingScore: 52,
+  recencyMomentumEvidence: { passed: false }
+};
+const topicDiversityQueue = buildTopicDiversityFallbackQueue([
+  freshDiverseFoodCandidate,
+  {
+    ...freshDiverseFoodCandidate,
+    item: { ...freshDiverseFoodCandidate.item, video_code: 'DiverseOverused01' },
+    recentTopicCount: 3
+  },
+  {
+    ...freshDiverseFoodCandidate,
+    item: { ...freshDiverseFoodCandidate.item, video_code: 'DiverseWeakTrend01' },
+    externalTopicTrendScore: 20,
+    topicDemandScore: 10
+  },
+  {
+    ...freshDiverseFoodCandidate,
+    item: {
+      ...freshDiverseFoodCandidate.item,
+      video_code: 'DiverseOld01',
+      create_date: new Date(topicDiversityNow - 27 * 60 * 60 * 1000).toISOString()
+    },
+    ageHours: 27
+  },
+  {
+    ...freshDiverseFoodCandidate,
+    item: {
+      ...freshDiverseFoodCandidate.item,
+      video_code: 'DiverseZeroCounters01',
+      visit_count: 0
+    },
+    viewMetric: { available: true, value: 0 }
+  },
+  {
+    ...freshDiverseFoodCandidate,
+    item: { ...freshDiverseFoodCandidate.item, video_code: 'DiverseAlreadyAttempted01' }
+  }
+], [], {
+  posts: [{ sourceCode: 'DiverseAlreadyAttempted01', status: 'public_verified' }]
+}, topicDiversityNow, 24);
+assert.deepEqual(topicDiversityQueue.map(entry => entry.item.video_code), ['DiverseFood01'],
+  'the exploration lane must select a fresh, trending, underrepresented topic and reject overused, weak, old, zero-counter and attempted candidates');
+assert.equal(topicDiversityQueue[0].detailProbeOnly, true);
+assert.equal(topicDiversityQueue[0].topicDiversityFallback, true);
+assert.equal(topicDiversityQueue[0].selectionMode, 'topic_diversity_trend_probe');
+assert.equal(topicDiversityMetricEvidence(freshDiverseFoodCandidate).metric, 'views');
+assert.equal(isTopicDiversityFallbackCandidate(freshDiverseFoodCandidate, topicDiversityNow), true);
+
+const freshDiverseNoStats = {
+  item: {
+    video_code: 'DiverseNoStats01',
+    title: 'ویدئوی تازه و ترند بدون شمارنده',
+    create_date: new Date(topicDiversityNow - 4 * 60 * 60 * 1000).toISOString()
+  },
+  ageHours: 4,
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: false, value: 0 },
+  shareMetric: { available: false, value: 0 },
+  likeMetric: { available: false, value: 0 },
+  externalTopicKey: 'science_tech',
+  externalTopicTrendScore: 55,
+  topicDemandScore: 42,
+  recentTopicCount: 0,
+  recencyMomentumEvidence: { passed: false }
+};
+const noStatsDiversityQueue = buildTopicDiversityFallbackQueue(
+  [freshDiverseNoStats], [], { posts: [] }, topicDiversityNow, 24
+);
+assert.equal(noStatsDiversityQueue.length, 1,
+  'a strong fresh trend from an underrepresented topic must remain eligible even when all four source counters are unavailable');
+assert.equal(noStatsDiversityQueue[0].noMetricsFallback, true);
+assert.equal(isTopicDiversityFallbackDetailAllowed(noStatsDiversityQueue[0], {
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: false, value: 0 },
+  shareMetric: { available: false, value: 0 },
+  likeMetric: { available: false, value: 0 }
+}), true, 'missing live counters must not block a fresh, trending, underrepresented candidate after live permission is confirmed');
+assert.equal(isTopicDiversityFallbackDetailAllowed(noStatsDiversityQueue[0], {
+  playMetric: { available: true, value: 0 },
+  viewMetric: { available: true, value: 0 },
+  shareMetric: { available: true, value: 0 },
+  likeMetric: { available: true, value: 0 }
+}), false, 'observed zero counters are not treated as missing');
+assert.equal(isTopicDiversityFallbackDetailAllowed({
+  ...noStatsDiversityQueue[0],
+  ageHours: 25
+}, {
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: false, value: 0 },
+  shareMetric: { available: false, value: 0 },
+  likeMetric: { available: false, value: 0 }
+}), false, 'topic-diversity fallback is limited to the freshest 24 hours');
+assert.equal(isTopicDiversityFallbackDetailAllowed({
+  ...noStatsDiversityQueue[0],
+  recentTopicCount: 2
+}, {
+  playMetric: { available: false, value: 0 },
+  viewMetric: { available: false, value: 0 },
+  shareMetric: { available: false, value: 0 },
+  likeMetric: { available: false, value: 0 }
+}), false, 'a topic already repeated in the latest twelve publications cannot use the exploration fallback');
 
 const persistedNoMetricsFallback = buildPersistedReserveFallbackCandidates([{
   sourceCode: 'PersistNoStats01',
