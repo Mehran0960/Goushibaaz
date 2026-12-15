@@ -1194,9 +1194,9 @@ const topicDiversityQueue = buildTopicDiversityFallbackQueue([
     item: {
       ...freshDiverseFoodCandidate.item,
       video_code: 'DiverseOld01',
-      create_date: new Date(topicDiversityNow - 27 * 60 * 60 * 1000).toISOString()
+      create_date: new Date(topicDiversityNow - 169 * 60 * 60 * 1000).toISOString()
     },
-    ageHours: 27
+    ageHours: 169
   },
   {
     ...freshDiverseFoodCandidate,
@@ -1226,9 +1226,9 @@ const freshDiverseNoStats = {
   item: {
     video_code: 'DiverseNoStats01',
     title: 'ویدئوی تازه و ترند بدون شمارنده',
-    create_date: new Date(topicDiversityNow - 4 * 60 * 60 * 1000).toISOString()
+    create_date: new Date(topicDiversityNow - 48 * 60 * 60 * 1000).toISOString()
   },
-  ageHours: 4,
+  ageHours: 48,
   playMetric: { available: false, value: 0 },
   viewMetric: { available: false, value: 0 },
   shareMetric: { available: false, value: 0 },
@@ -1243,7 +1243,7 @@ const noStatsDiversityQueue = buildTopicDiversityFallbackQueue(
   [freshDiverseNoStats], [], { posts: [] }, topicDiversityNow, 24
 );
 assert.equal(noStatsDiversityQueue.length, 1,
-  'a strong fresh trend from an underrepresented topic must remain eligible even when all four source counters are unavailable');
+  'a strong trend from an underrepresented topic inside the seven-day window must remain eligible even when all four source counters are unavailable');
 assert.equal(noStatsDiversityQueue[0].noMetricsFallback, true);
 assert.equal(isTopicDiversityFallbackDetailAllowed(noStatsDiversityQueue[0], {
   playMetric: { available: false, value: 0 },
@@ -1265,7 +1265,7 @@ assert.equal(isTopicDiversityFallbackDetailAllowed({
   viewMetric: { available: false, value: 0 },
   shareMetric: { available: false, value: 0 },
   likeMetric: { available: false, value: 0 }
-}), false, 'topic-diversity fallback is limited to the freshest 24 hours');
+}), false, 'topic-diversity fallback remains limited to the seven-day discovery window');
 assert.equal(isTopicDiversityFallbackDetailAllowed({
   ...noStatsDiversityQueue[0],
   recentTopicCount: 2
