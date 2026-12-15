@@ -144,6 +144,8 @@ const MIN_LIKES_VELOCITY_PER_MINUTE = 0.1; // 6 likes per hour.
 // A recent-only fallback prevents missing counters from blocking every publication.
 const NO_METRICS_FALLBACK_MAX_AGE_HOURS = 24;
 const MAX_NO_METRICS_FALLBACK_CANDIDATES = 12;
+// Last selection lane: freshness/diversity may request a live permission check even when counters are absent, zero, or too weak to prove velocity.
+const MAX_RECENT_FRESHNESS_FALLBACK_CANDIDATES = 12;
 // A separate exploration lane prevents one fast-growing category from monopolizing
 // the channel. It only creates detail probes; the live Filo permission gate remains final.
 const MAX_TOPIC_DIVERSITY_PROBE_CANDIDATES = 24;
@@ -1798,6 +1800,67 @@ function buildNoMetricsFallbackQueue(
       noMetricsFallback: true,
       selectionMode: 'no_metrics_freshness_trend_fallback',
       rankingMetric: 'freshness_trend'
+    }));
+}
+
+
+function isRecentFreshnessFallbackDetailAllowed(entry, now = Date.now()) {
+  const age = Number(entry && entry.ageHours);
+  const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
+  return Boolean(entry && entry.recentFreshnessFallback === true &&
+    Number.isFinite(age) && age >= 0 && age <= CATEGORY_LOOKBACK_HOURS &&
+    entry.item && isWithinFiloLookback(entry.item, nowMs, CATEGORY_LOOKBACK_HOURS));
+}
+
+// This lane does not interpret missing/zero/weak counters as popularity. It is
+// deliberately the final bounded probe lane: measured velocity and qualified
+// cumulative engagement stay ahead of it. The live detailGate and pre-submit
+// permission recheck remain mandatory, so this queue never grants publication rights.
+function buildRecentFreshnessFallbackQueue(
+  ranked = [], alreadyQueued = [], ledger = {}, now = Date.now(),
+  limit = MAX_RECENT_FRESHNESS_FALLBACK_CANDIDATES
+) {
+  const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
+  const maxItems = Math.max(0, Math.min(
+    MAX_RECENT_FRESHNESS_FALLBACK_CANDIDATES,
+    Math.trunc(num(limit, MAX_RECENT_FRESHNESS_FALLBACK_CANDIDATES))
+  ));
+  if (!maxItems || !Array.isArray(ranked)) return [];
+  const seen = new Set((Array.isArray(alreadyQueued) ? alreadyQueued : [])
+    .map(entry => String(entry && entry.item && entry.item.video_code || '').trim())
+    .filter(Boolean));
+
+  return ranked
+    .filter(entry => {
+      const item = entry && entry.item;
+      const code = String(item && item.video_code || '').trim();
+      const age = Number(entry && entry.ageHours);
+      if (!/^[A-Za-z0-9_-]{5,40}$/.test(code) || seen.has(code) ||
+          isSourceAlreadyAttempted(ledger, code)) return false;
+      if (!Number.isFinite(age) || age < 0 || age > CATEGORY_LOOKBACK_HOURS ||
+          !isWithinFiloLookback(item, nowMs, CATEGORY_LOOKBACK_HOURS)) return false;
+      if (entry.recencyMomentumEvidence && entry.recencyMomentumEvidence.passed === true) return false;
+      if (qualifiedAbsoluteEngagementSnapshot(entry)) return false;
+      return true;
+    })
+    .sort((a, b) =>
+      num(a.recentTopicCount, 0) - num(b.recentTopicCount, 0) ||
+      num(b.freshnessScore, 0) - num(a.freshnessScore, 0) ||
+      Math.max(num(b.externalTopicTrendScore, 0), num(b.topicDemandScore, 0)) -
+        Math.max(num(a.externalTopicTrendScore, 0), num(a.topicDemandScore, 0)) ||
+      num(b.feedHintScore, 0) - num(a.feedHintScore, 0) ||
+      num(b.audienceFitScore, 0) - num(a.audienceFitScore, 0) ||
+      num(b.durationPreferenceScore, 0) - num(a.durationPreferenceScore, 0) ||
+      Number(a.ageHours) - Number(b.ageHours) ||
+      num(b.rankingScore, 0) - num(a.rankingScore, 0)
+    )
+    .slice(0, maxItems)
+    .map(entry => ({
+      ...entry,
+      detailProbeOnly: true,
+      recentFreshnessFallback: true,
+      selectionMode: 'recent_freshness_permission_probe',
+      rankingMetric: 'freshness'
     }));
 }
 
@@ -5758,6 +5821,14 @@ async function main() {
       cycleAt,
       MAX_TOPIC_DIVERSITY_PROBE_CANDIDATES
     );
+    const recentFreshnessFallbackQueue = buildRecentFreshnessFallbackQueue(
+      ranked,
+      [...currentDetailQueue, ...persistedDetailQueue, ...permissionHintMetricProbeQueue,
+        ...noMetricsFallbackQueue, ...topicDiversityFallbackQueue],
+      state,
+      cycleAt,
+      MAX_RECENT_FRESHNESS_FALLBACK_CANDIDATES
+    );
     const lastResortNativeQueue = NATIVE_LAST_RESORT_FALLBACK
       ? buildLastResortNativeFallbackQueue(ranked, cycleAt, state)
       : [];
@@ -5769,7 +5840,8 @@ async function main() {
       ...currentDetailQueue,
       ...persistedDetailQueue,
       ...permissionHintMetricProbeQueue,
-      ...noMetricsFallbackQueue
+      ...noMetricsFallbackQueue,
+      ...recentFreshnessFallbackQueue
     ];
     const candidatesForDetailCheck = (NATIVE_LAST_RESORT_FALLBACK
       ? lastResortNativeQueue
@@ -5784,6 +5856,18 @@ async function main() {
     report.discovery.permissionHintMetricProbeCandidates = permissionHintMetricProbeQueue.length;
     report.discovery.noMetricsFallbackCandidates = noMetricsFallbackQueue.length;
     report.discovery.topicDiversityFallbackCandidates = topicDiversityFallbackQueue.length;
+    report.discovery.recentFreshnessFallbackCandidates = recentFreshnessFallbackQueue.length;
+    report.discovery.recentFreshnessFallbackMaximum = MAX_RECENT_FRESHNESS_FALLBACK_CANDIDATES;
+    report.discovery.recentFreshnessFallbackMaxAgeHours = CATEGORY_LOOKBACK_HOURS;
+    report.discovery.topRecentFreshnessFallback = recentFreshnessFallbackQueue.slice(0, 8).map(entry => ({
+      code: String(entry.item.video_code),
+      title: String(entry.item.title || '').slice(0, 160),
+      topic: entry.externalTopicKey,
+      recentTopicCount: entry.recentTopicCount,
+      freshnessScore: entry.freshnessScore,
+      ageHours: entry.ageHours,
+      feedHintScore: entry.feedHintScore
+    }));
     report.discovery.topicDiversityFallbackMaximum = MAX_TOPIC_DIVERSITY_PROBE_CANDIDATES;
     report.discovery.topicDiversityFallbackMaxAgeHours = TOPIC_DIVERSITY_PROBE_MAX_AGE_HOURS;
     report.discovery.topicDiversityFallbackTop = topicDiversityFallbackQueue.slice(0, 8).map(entry => ({
@@ -5867,6 +5951,12 @@ async function main() {
       noMetricsFallbackRequiresAllFourCountersUnavailable: true,
       noMetricsFallbackMaximumAgeHours: NO_METRICS_FALLBACK_MAX_AGE_HOURS,
       noMetricsFallbackStillRequiresLiveFiloPermission: true,
+      recentFreshnessFallbackEnabled: true,
+      recentFreshnessFallbackMaximumCandidates: MAX_RECENT_FRESHNESS_FALLBACK_CANDIDATES,
+      recentFreshnessFallbackMaximumAgeHours: CATEGORY_LOOKBACK_HOURS,
+      recentFreshnessFallbackRequiresLiveFiloPermission: true,
+      recentFreshnessFallbackFeedPermissionHintRequired: false,
+      recentFreshnessFallbackIsNotPublicationAuthorization: true,
       candidatesEvaluated: ranked.length,
       candidatesBelowMinimumVelocity: ranked.filter(entry =>
         entry.recencyMomentumEvidence.reason === 'age_adjusted_velocity_below_minimum'
@@ -5912,7 +6002,8 @@ async function main() {
     report.discovery.permissionHintFallbackCandidates = permissionHintFallback.length;
     report.discovery.selectionFallbackUsed = !accelerationQualified.length &&
       (permissionHintFallback.length > 0 || persistedDetailQueue.length > 0 ||
-       noMetricsFallbackQueue.length > 0 || topicDiversityFallbackQueue.length > 0);
+       noMetricsFallbackQueue.length > 0 || topicDiversityFallbackQueue.length > 0 ||
+       recentFreshnessFallbackQueue.length > 0);
     report.discovery.selectionMode = accelerationQualified.length
       ? 'measured_velocity'
       : topicDiversityFallbackQueue.length
@@ -5923,7 +6014,9 @@ async function main() {
             ? 'persisted_recent_candidate_reserve_revalidation'
             : noMetricsFallbackQueue.length
               ? 'no_metrics_freshness_trend_fallback'
-              : 'no_publish_candidate';
+              : recentFreshnessFallbackQueue.length
+                ? 'recent_freshness_permission_probe'
+                : 'no_publish_candidate';
     report.discovery.topNoMetricsFallback = noMetricsFallbackQueue.slice(0, 8).map(entry => ({
       code: String(entry.item.video_code),
       title: String(entry.item.title || '').slice(0, 160),
@@ -6044,7 +6137,7 @@ async function main() {
       report.status = 'no_candidate_passed_measured_velocity_gate';
       report.result = {
         status: report.status,
-        reason: `No seven-day candidate with measured velocity or a positive absolute engagement counter was eligible for a bounded live-detail recheck. Every candidate still requires authoritative detail permission, editorial/audio/monetization checks and a final pre-submit permission recheck.`,
+        reason: `No measured-velocity, qualified cumulative-engagement, missing-metrics, trend-diversity, persisted-reserve, or bounded recent-freshness candidate was eligible for a live-detail recheck. The recent-freshness lane is capped at ${MAX_RECENT_FRESHNESS_FALLBACK_CANDIDATES} and seven days; every candidate still requires authoritative live permission, audio/monetization, safety, editorial, and final pre-submit checks.`,
         retryOnNextScheduledRun: true,
         discoveryContinues: true
       };
@@ -6202,8 +6295,10 @@ async function main() {
         );
         const noMetricsDetailFallbackPassed = isNoMetricsFallbackDetailAllowed(entry, detailCounters);
         const topicDiversityDetailFallbackPassed = isTopicDiversityFallbackDetailAllowed(entry, detailCounters);
+        const recentFreshnessDetailFallbackPassed = isRecentFreshnessFallbackDetailAllowed(entry, cycleAt);
         if (!detailVelocityPassed && !detailAbsoluteEngagement &&
-            !noMetricsDetailFallbackPassed && !topicDiversityDetailFallbackPassed) {
+            !noMetricsDetailFallbackPassed && !topicDiversityDetailFallbackPassed &&
+            !recentFreshnessDetailFallbackPassed) {
           check.gate = 'creator_permission_confirmed_waiting_for_velocity_or_engagement';
           check.detailProbeOnly = true;
           check.detailMetricsUnavailable = detailMetricsUnavailable;
@@ -6242,13 +6337,21 @@ async function main() {
           noMetricsFallback: detailMetricsUnavailable,
           selectionMode: 'topic_diversity_trend_fallback_after_detail_permission',
           rankingMetric: 'trend_and_freshness'
-        } : {
+        } : noMetricsDetailFallbackPassed ? {
           ...(detailRank || entry),
           item: detailMetricsItem,
           detailProbeOnly: false,
           noMetricsFallback: true,
           selectionMode: 'freshness_trend_fallback_after_detail_permission',
           rankingMetric: 'freshness_trend'
+        } : {
+          ...(detailRank || entry),
+          item: detailMetricsItem,
+          detailProbeOnly: false,
+          recentFreshnessFallback: true,
+          noMetricsFallback: detailMetricsUnavailable,
+          selectionMode: 'recent_freshness_fallback_after_detail_permission',
+          rankingMetric: 'freshness'
         };
         check.topicDiversityFallback = topicDiversityDetailFallbackPassed;
         check.selectionMode = effectiveEntry.selectionMode;
@@ -6256,6 +6359,7 @@ async function main() {
         check.detailMetricEnriched = true;
         check.detailMetricsUnavailable = detailMetricsUnavailable;
         check.noMetricsFallback = noMetricsDetailFallbackPassed;
+        check.recentFreshnessFallback = recentFreshnessDetailFallbackPassed;
         check.detailMetricAvailability = {
           plays: detailCounters.playMetric.available,
           views: detailCounters.viewMetric.available,
@@ -6592,6 +6696,8 @@ module.exports = {
   isFreshNoMetricsCandidate,
   isNoMetricsFallbackDetailAllowed,
   buildNoMetricsFallbackQueue,
+  buildRecentFreshnessFallbackQueue,
+  isRecentFreshnessFallbackDetailAllowed,
   topicDiversityMetricEvidence,
   isTopicDiversityFallbackCandidate,
   isTopicDiversityFallbackDetailAllowed,
