@@ -18,12 +18,6 @@ const {
 const { inspectFiloUrlImportCandidate, isVerticalMediaForUrlImport } = require('./filo_url_import.cjs');
 const { validateFiloPublishFlags, readNestedPublishField, readPublishFlag } = require('./filo_publish_flags.cjs');
 const { DEFAULT_LOOKBACK_HOURS, isPublishedWithinLookback, parsePublicationTimestamp } = require('./recent_publication.cjs');
-const {
-  selectNextOriginalPuzzleCandidate,
-  countAvailableOriginalPuzzles,
-  buildFiloPublicationCandidates
-} = require('./original_puzzle_queue.cjs');
-const { buildOriginalPuzzleVideo } = require('./original_puzzle_video.cjs');
 const ACCOUNT = 'https://ifilo.net';
 const CC0_LICENSE_URL = 'https://creativecommons.org/publicdomain/zero/1.0/';
 // Commons is included in read-only discovery. Automated Commons publication remains explicitly opt-in.
@@ -48,8 +42,6 @@ const COVER_FILE = path.join(VIDEO_DIR, 'filo-video-cover.jpg');
 const MAX_SOURCE_BYTES = 45_000_000;
 const CONTENT_POLICY = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'config', 'content-policy.json'), 'utf8'));
 const DRY_RUN = /^(1|true|yes)$/i.test(process.env.DRY_RUN || '');
-const ORIGINAL_CONTENT_ONLY = false; // Owner instruction: only previously published third-party videos.
-const ORIGINAL_PUZZLE_FALLBACK_ENABLED = false; // Hard-disabled: no in-house generated content.
 const PEXELS_AUTOMATED_REPUBLISH_APPROVED =
   /^(1|true|yes)$/i.test(process.env.PEXELS_AUTOMATED_REPUBLISH_APPROVED || '');
 const FILO_PROFILE = CONTENT_POLICY.platform_profiles && CONTENT_POLICY.platform_profiles.filo || {};
@@ -64,7 +56,6 @@ const MAX_DAILY_PUBLICATIONS = DEFAULT_MAX_DAILY_PUBLICATIONS;
 const MIN_PUBLICATION_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
 const MIN_DURATION_SECONDS = 8;
 const MAX_DURATION_SECONDS = 180;
-const ORIGINAL_BACKUP_RESERVE_TARGET = 36;
 const ACTIVE_SOURCE_STATUSES = new Set([
   'published', 'submitted_pending_approval', 'submit_started',
   'submitted_unconfirmed', 'submit_result_unconfirmed', 'upload_staged_unpublished', 'rejected_by_filo'
@@ -288,17 +279,6 @@ function descriptionForCandidate(candidate) {
       'مجوز: Pexels License — ' + PEXELS_LICENSE_URL
     ].join('\n'));
   }
-  if (candidate.contentOrigin === 'original_goushibaaz') {
-    const optionLine = candidate.options.map((value, i) => ['۱', '۲', '۳'][i] + ') ' + value).join(' | ');
-    return appendFiloCallToAction([
-      candidate.title + '؛ یک معمای هوش و چالش فکری کوتاه درباره ' + candidate.topic + '.',
-      'قبل از دیدن پاسخ، سؤال را حل کن و جواب خودت را در دیدگاه‌ها بنویس.',
-      'گزینه‌ها: ' + optionLine,
-      '',
-      'تولید اختصاصی گوشی‌باز؛ متن، روایت فارسی و تصویرسازی این ویدئو برای این کانال ساخته شده است.'
-    ].join('\n'));
-  }
-
   const licenseType = candidate.licenseType || commercialLicenseProfile(candidate.licenseName, candidate.licenseUrl)?.type || 'CC0 1.0';
   const licenseUrl = candidate.licenseUrl || (licenseType === 'CC BY 4.0'
     ? 'https://creativecommons.org/licenses/by/4.0/'
@@ -817,59 +797,6 @@ async function discoverInternetArchiveCandidates(state) {
 }
 
 async function downloadVerifiedCommercialVideo(candidate) {
-  if (candidate && candidate.contentOrigin === 'original_goushibaaz') {
-    if (!candidate.puzzle || !candidate.puzzleId || !candidate.sourcePage) {
-      throw new Error('original_puzzle_candidate_missing_required_fields');
-    }
-    fs.mkdirSync(VIDEO_DIR, { recursive: true });
-    const generatedPath = path.join(VIDEO_DIR, 'original-' + candidate.puzzleId + '.webm');
-    const generated = buildOriginalPuzzleVideo(candidate.puzzle, {
-      outputPath: generatedPath,
-      workDir: path.join(VIDEO_DIR, 'original-audio-' + candidate.puzzleId),
-      espeakBin: process.env.ESPEAK_NG_BIN || 'espeak-ng',
-      width: TARGET_WIDTH,
-      height: TARGET_HEIGHT
-    });
-    const bytes = fs.readFileSync(generatedPath);
-    if (bytes.length < 50000 || bytes.length > MAX_SOURCE_BYTES) {
-      throw new Error('original_puzzle_video_size_out_of_range');
-    }
-    fs.writeFileSync(INPUT_FILE, bytes);
-    const media = probeMedia(INPUT_FILE);
-    if (!media.audio || !Number.isFinite(media.durationSeconds) ||
-        media.durationSeconds < MIN_DURATION_SECONDS || media.durationSeconds > MAX_DURATION_SECONDS) {
-      throw new Error('original_puzzle_video_media_validation_failed');
-    }
-    const sourceOrientation = validateSourceOrientation(media, {
-      allowedAspectRatioRange: CONTENT_POLICY.vertical_video.allowed_source_aspect_ratio_range
-    });
-    console.log('FILO_ORIGINAL_CONTENT_READY', JSON.stringify({
-      puzzleId: candidate.puzzleId,
-      topic: candidate.topic,
-      durationSeconds: media.durationSeconds,
-      sourceBytes: bytes.length,
-      dimensions: [media.width, media.height],
-      audio: media.audio.codec
-    }));
-    return {
-      sourcePage: candidate.sourcePage,
-      sourceTitle: candidate.fileTitle,
-      directFilePath: generatedPath,
-      licenseName: candidate.licenseName,
-      licenseUrl: candidate.licenseUrl,
-      licenseType: 'original_goushibaaz',
-      author: 'Goushibaaz editorial team',
-      authorUrl: 'https://github.com/Mehran0960/Goushibaaz',
-      sourceBytes: bytes.length,
-      sourceDescription: String(candidate.description || '').slice(0, 180),
-      durationSeconds: Math.round(media.durationSeconds * 100) / 100,
-      sourceAudio: media.audio,
-      sourceWidth: media.width,
-      sourceHeight: media.height,
-      originalBuild: generated,
-      sourceOrientation
-    };
-  }
   if (!candidate || !candidate.fileUrl || !candidate.sourcePage || !candidate.fileTitle) {
     throw new Error('commercial_candidate_missing_required_fields');
   }
@@ -1450,24 +1377,14 @@ async function main() {
     return;
   }
 
-  const originalBackupCandidate = selectNextOriginalPuzzleCandidate({ state, now: Date.now() });
-  const originalBackupRemainingCount = countAvailableOriginalPuzzles({ state });
-  console.log('FILO_ORIGINAL_BACKUP_RESERVE', JSON.stringify({
-    remaining: originalBackupRemainingCount,
-    target: ORIGINAL_BACKUP_RESERVE_TARGET,
-    healthy: originalBackupRemainingCount >= ORIGINAL_BACKUP_RESERVE_TARGET,
-    nextPuzzleId: originalBackupCandidate && originalBackupCandidate.puzzleId || null
-  }));
   const usedSources = new Set((state.posts || [])
     .filter(item => ACTIVE_SOURCE_STATUSES.has(item.status) || item.status === 'ineligible_source')
     .map(item => item.sourcePage));
-  const [commonsCandidates, archiveCandidates, pexelsCandidates] = ORIGINAL_CONTENT_ONLY
-    ? [[], [], []]
-    : await Promise.all([
-      discoverCommercialCandidates(state),
-      discoverInternetArchiveCandidates(state),
-      discoverPexelsCandidates({ state, used: usedSources, limit: 120 })
-    ]);
+  const [commonsCandidates, archiveCandidates, pexelsCandidates] = await Promise.all([
+    discoverCommercialCandidates(state),
+    discoverInternetArchiveCandidates(state),
+    discoverPexelsCandidates({ state, used: usedSources, limit: 120 })
+  ]);
   const allDiscoveredCandidates = [...commonsCandidates, ...archiveCandidates, ...pexelsCandidates];
   const withinSevenDays = allDiscoveredCandidates.filter(candidate =>
     isPublishedWithinLookback(candidate.publishedAt, Date.now(), LOOKBACK_HOURS)
@@ -1487,7 +1404,7 @@ async function main() {
   // licensed-source, Pexels and project-original videos share one caption policy.
   for (const item of discoveredCandidates) {
     const fallbackTitle = item.title || persianFiloTitle(item.fileTitle || '', item.description || '');
-    const sourceTitle = item.contentOrigin === 'original_goushibaaz' || item.sourceType === 'pexels'
+    const sourceTitle = item.sourceType === 'pexels'
       ? fallbackTitle
       : String(item.fileTitle || item.sourceTitle || fallbackTitle || '');
     const builtTitle = buildFiloSourceTitle(
@@ -1534,15 +1451,8 @@ async function main() {
     trendWeights,
     recentPosts: state.posts || []
   });
-  if (originalBackupCandidate) {
-    originalBackupCandidate.descriptionText = descriptionForCandidate(originalBackupCandidate);
-  }
-  const publicationCandidates = buildFiloPublicationCandidates({
-    rankedCandidates: candidates,
-    originalBackupCandidate,
-    originalFallbackEnabled: ORIGINAL_PUZZLE_FALLBACK_ENABLED,
-    originalContentOnly: ORIGINAL_CONTENT_ONLY
-  });
+  // External publication is ready-made-only: no project-generated content enters this queue.
+  const publicationCandidates = candidates.slice(0, 8);
   console.log('FILO_EDITORIAL_RANKING', JSON.stringify({
     trendWeights,
     topCandidates: candidates.slice(0, 8).map(item => ({
@@ -1571,13 +1481,8 @@ async function main() {
     candidates_with_unknown_publication_date: unknownPublicationDateCount,
     candidates_available_for_this_publication_cycle: publishableWithinSevenDays.length,
     unique_eligible_sources: candidates.length,
-    original_backup_available: Boolean(originalBackupCandidate),
-    original_backup_publication_enabled: ORIGINAL_PUZZLE_FALLBACK_ENABLED,
-    original_backup_puzzle_id: originalBackupCandidate && originalBackupCandidate.puzzleId || null,
-    original_backup_remaining_count: originalBackupRemainingCount,
-    original_backup_reserve_target: ORIGINAL_BACKUP_RESERVE_TARGET,
-    original_backup_reserve_healthy: originalBackupRemainingCount >= ORIGINAL_BACKUP_RESERVE_TARGET,
-    original_content_only_mode: ORIGINAL_CONTENT_ONLY,
+    ready_made_only: true,
+    in_house_content_publication_enabled: false,
     lookback_hours: LOOKBACK_HOURS
   };
   console.log('FILO_DISCOVERY_SOURCE_COVERAGE', JSON.stringify(sourceCoverage));
@@ -1663,7 +1568,7 @@ async function main() {
 
   if (!candidate || !rights) {
     state.posts = state.posts.slice(-500);
-    const status = publicationCandidates.length ? 'no_prepared_candidate_including_original_backup' : 'no_eligible_candidate_including_original_backup';
+    const status = publicationCandidates.length ? 'no_prepared_licensed_ready_made_candidate' : 'no_eligible_licensed_ready_made_candidate';
     state.lastOutcome = { status, checkedAt: new Date().toISOString() };
     fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2), 'utf8');
     writeGitHubOutput('publication_status', status);
@@ -1671,14 +1576,10 @@ async function main() {
       status,
       candidateCount: candidates.length,
       discoveryOnlyPexelsCandidateCount: pexelsCandidates.length - publishablePexelsCandidates.length,
-      originalBackupAvailable: Boolean(originalBackupCandidate),
-      originalBackupEnabled: ORIGINAL_PUZZLE_FALLBACK_ENABLED,
-      originalBackupPuzzleId: originalBackupCandidate && originalBackupCandidate.puzzleId || null,
-      originalBackupRemainingCount: originalBackupRemainingCount,
-      originalBackupReserveTarget: ORIGINAL_BACKUP_RESERVE_TARGET,
-      originalBackupReserveHealthy: originalBackupRemainingCount >= ORIGINAL_BACKUP_RESERVE_TARGET,
+      readyMadeOnly: true,
+      inHouseContentPublished: false,
       preparationFailures: preparationErrors.slice(0, 8),
-      note: 'No licensed external or in-house original video passed preparation checks; nothing was published.'
+      note: 'No licensed third-party ready-made video passed preparation checks; project-generated content is never a fallback.'
     };
     console.log('FILO_PUBLISH_RESULT', JSON.stringify(result));
     return;
@@ -1704,7 +1605,7 @@ async function main() {
   fs.renameSync(OUTPUT_FILE + '.endcard.mp4', OUTPUT_FILE);
   const finalMedia = probeMedia(OUTPUT_FILE);
   if (!finalMedia.audio) throw new Error('final_filo_video_audio_track_missing');
-  const cover = extractCoverFrame(candidate.contentOrigin === 'original_goushibaaz' ? (candidate.coverSeekSeconds || 3) : 1);
+  const cover = extractCoverFrame(1);
 
   if (DRY_RUN) {
     console.log('FILO_PUBLISH_RESULT', JSON.stringify({
