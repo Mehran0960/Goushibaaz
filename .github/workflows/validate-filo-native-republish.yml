@@ -19,6 +19,7 @@ on:
       - "scripts/pexels_source.cjs"
       - "scripts/test_pexels_source.cjs"
       - "scripts/filo_publish_cc0.cjs"
+      - "scripts/test_filo_ready_made_policy.cjs"
       - "scripts/archive_search.cjs"
       - "scripts/test_archive_search.cjs"
       - "scripts/filo_publication_cadence.cjs"
@@ -66,6 +67,7 @@ on:
       - "scripts/pexels_source.cjs"
       - "scripts/test_pexels_source.cjs"
       - "scripts/filo_publish_cc0.cjs"
+      - "scripts/test_filo_ready_made_policy.cjs"
       - "scripts/archive_search.cjs"
       - "scripts/test_archive_search.cjs"
       - "scripts/filo_publication_cadence.cjs"
@@ -122,6 +124,7 @@ jobs:
           node --check scripts/filo_publish_flags.cjs
           node scripts/test_filo_publish_flags.cjs
           node --check scripts/filo_publish_cc0.cjs
+          node scripts/test_filo_ready_made_policy.cjs
           node --check scripts/recent_publication.cjs
           node scripts/test_recent_publication.cjs
           node --check scripts/pexels_source.cjs
