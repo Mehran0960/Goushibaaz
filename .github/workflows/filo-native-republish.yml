@@ -88,6 +88,7 @@ jobs:
           node --check scripts/original_puzzle_queue.cjs
           node scripts/test_original_puzzle_queue.cjs
           node scripts/test_filo_native_republish.cjs
+          node scripts/test_filo_ready_made_policy.cjs
           node --check scripts/dispatch_filo_native_due.cjs
           node scripts/test_dispatch_filo_native_due.cjs
           node --check scripts/archive_search.cjs
@@ -203,6 +204,7 @@ jobs:
           node --check scripts/filo_url_import.cjs
           node scripts/test_filo_url_import.cjs
           node scripts/test_filo_native_republish.cjs
+          node scripts/test_filo_ready_made_policy.cjs
           node --check scripts/dispatch_filo_native_due.cjs
           node scripts/test_dispatch_filo_native_due.cjs
           node --check scripts/filo_trend_search_worker.cjs
