@@ -47,9 +47,9 @@ YOUTUBE_SEARCH_INTERVAL_SECONDS = 48 * 60
 YOUTUBE_DAILY_SEARCH_BUDGET = 30
 TELEGRAM_CHANNELS_PER_SCAN = 24
 YOUTUBE_CHART_BUCKETS_PER_SCAN = 24
-TREND_SCAN_WINDOW_SECONDS = 60 * 60
-# Keep all rotating source batches aligned with the actual hourly GitHub schedule.
-BING_ROTATION_WINDOW_SECONDS = 60 * 60
+TREND_SCAN_WINDOW_SECONDS = 15 * 60
+# The free discovery workflow runs every 15 minutes; rotate on each scheduled opportunity.
+BING_ROTATION_WINDOW_SECONDS = 15 * 60
 # One-time conservative estimate for quota already spent before the ledger existed.
 # The saved ledger carries forward afterward; the estimate is only used if no ledger exists.
 QUOTA_BOOTSTRAP_MONTH = "2026-10"
@@ -111,6 +111,24 @@ QUERIES = [
     'site:threads.net/@*/post/ (video OR clip OR reel) (funny OR animals OR unexpected OR skill)',
     'site:sharechat.com/video/ (funny OR animals OR skill OR cooking OR satisfying OR viral)',
     'site:mojapp.in/ (funny OR animals OR sports OR food OR satisfying OR viral) video',
+    # Persian-specific lanes fill the gap left by global/English-only social-platform searches.
+    'site:facebook.com/reel/ (فارسی OR ایرانی OR ایران OR طنز OR کلیپ OR حیوانات OR مهارت)',
+    'site:reddit.com/r/videos/comments/ (فارسی OR ایرانی OR ایران OR کلیپ OR طنز OR آموزش تصویری)',
+    'site:vimeo.com/ (فارسی OR پارسی OR Persian OR Farsi OR Iranian) (کلیپ OR کوتاه OR فیلم)',
+    'site:dailymotion.com/video/ (فارسی OR ایرانی OR ایران OR Persian OR Farsi) (طنز OR کلیپ OR حیوانات OR مهارت)',
+    'site:snapchat.com/spotlight/ (فارسی OR ایرانی OR ایران OR Persian OR Farsi) (طنز OR حیوانات OR ورزش)',
+    'site:likee.video/ (فارسی OR ایرانی OR ایران OR Persian OR Farsi) (طنز OR واکنش OR مهارت OR حیوانات)',
+    'site:kwai.com/short-video/ (فارسی OR ایرانی OR ایران OR Persian OR Farsi) (طنز OR حیوانات OR غذا OR ورزش)',
+    'site:bilibili.com/video/ (فارسی OR ایرانی OR 波斯语 OR 伊朗 OR 波斯) (搞笑 OR 动物 OR 技巧 OR 美食)',
+    'site:clips.twitch.tv/ (فارسی OR ایرانی OR ایران OR Persian OR Farsi) (کلیپ OR بازی OR مهارت OR واکنش)',
+    'site:rumble.com/v (فارسی OR ایرانی OR ایران OR Persian OR Farsi) (کلیپ OR حیوانات OR مهارت OR طبیعت)',
+    'site:rutube.ru/video/ (فارسی OR ایرانی OR Persian OR Farsi OR Иран OR персидский) (طنز OR клип OR юмор)',
+    'site:vk.com/video- (فارسی OR ایرانی OR Persian OR Farsi) (ویدیو OR کلیپ OR طنز OR مهارت)',
+    'site:vkvideo.ru/video/ (فارسی OR ایرانی OR Persian OR Farsi) (ویدیو OR کلیپ OR طنز OR مهارت)',
+    'site:threads.com/@*/post/ (فارسی OR ایرانی OR ایران OR Persian OR Farsi) (کلیپ OR طنز OR حیوانات OR مهارت)',
+    'site:threads.net/@*/post/ (فارسی OR ایرانی OR ایران OR Persian OR Farsi) (کلیپ OR طنز OR حیوانات OR مهارت)',
+    'site:sharechat.com/video/ (فارسی OR ایرانی OR ایران OR Persian OR Farsi) (طنز OR کلیپ OR حیوانات OR غذا)',
+    'site:mojapp.in/ (فارسی OR ایرانی OR ایران OR Persian OR Farsi) (طنز OR کلیپ OR حیوانات OR ورزش)',
     'site:pexels.com/video/ (animal OR food OR nature OR funny OR satisfying OR vertical)',
     'site:pixabay.com/videos/ (animal OR food OR nature OR funny OR satisfying OR vertical)',
     'site:commons.wikimedia.org/wiki/File: (webm OR ogv OR mp4) (nature OR animal OR science OR sports)',

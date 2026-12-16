@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from social_discovery import attach_view_trajectory, rotating_batch, rotating_query_index, select_language_weighted_queries, youtube_search_due, platform, is_video_post, QUERIES
+from social_discovery import attach_view_trajectory, rotating_batch, rotating_query_index, select_language_weighted_queries, youtube_search_due, platform, is_video_post, QUERIES, TREND_SCAN_WINDOW_SECONDS, BING_ROTATION_WINDOW_SECONDS
 from follower_growth import expected_platform_for_query
 
 
@@ -180,23 +180,28 @@ class RotatingDiscoveryBatchTests(unittest.TestCase):
     def test_two_telegram_batches_cover_all_channels_without_overlap(self):
         now = datetime(2026, 10, 30, 12, 0, tzinfo=timezone.utc)
         channels = [f"channel-{i}" for i in range(48)]
-        first = rotating_batch(channels, now, batch_size=24, window_seconds=60 * 60)
-        second = rotating_batch(channels, now + timedelta(hours=1), batch_size=24, window_seconds=60 * 60)
+        self.assertEqual(TREND_SCAN_WINDOW_SECONDS, 15 * 60)
+        first = rotating_batch(channels, now, batch_size=24, window_seconds=TREND_SCAN_WINDOW_SECONDS)
+        second = rotating_batch(channels, now + timedelta(minutes=15), batch_size=24, window_seconds=TREND_SCAN_WINDOW_SECONDS)
         self.assertEqual(len(first), 24)
         self.assertEqual(len(second), 24)
         self.assertFalse(set(first) & set(second))
         self.assertEqual(set(first) | set(second), set(channels))
         self.assertEqual(
             first,
-            rotating_batch(channels, now + timedelta(hours=2), batch_size=24, window_seconds=60 * 60)
+            rotating_batch(channels, now + timedelta(minutes=30), batch_size=24, window_seconds=TREND_SCAN_WINDOW_SECONDS)
+        )
+        self.assertEqual(
+            first,
+            rotating_batch(channels, now + timedelta(minutes=14), batch_size=24, window_seconds=TREND_SCAN_WINDOW_SECONDS)
         )
 
     def test_two_chart_batches_cover_all_region_category_pairs(self):
         now = datetime(2026, 10, 30, 12, 0, tzinfo=timezone.utc)
         buckets = [(region, category) for region in ["US", "GB", "CA", "IN", "BR", "DE", "TR", "AU"]
                    for category in ["15", "17", "23", "24", "26", "28"]]
-        first = rotating_batch(buckets, now, batch_size=24, window_seconds=60 * 60)
-        second = rotating_batch(buckets, now + timedelta(hours=1), batch_size=24, window_seconds=60 * 60)
+        first = rotating_batch(buckets, now, batch_size=24, window_seconds=TREND_SCAN_WINDOW_SECONDS)
+        second = rotating_batch(buckets, now + timedelta(minutes=15), batch_size=24, window_seconds=TREND_SCAN_WINDOW_SECONDS)
         self.assertFalse(set(first) & set(second))
         self.assertEqual(set(first) | set(second), set(buckets))
 
@@ -208,26 +213,66 @@ class RotatingDiscoveryBatchTests(unittest.TestCase):
 
     def test_full_web_query_pool_rotates_without_skipping_entries(self):
         now = datetime(2026, 10, 30, 12, 0, tzinfo=timezone.utc)
+        self.assertEqual(BING_ROTATION_WINDOW_SECONDS, 15 * 60)
         indexes = {
-            rotating_query_index(now + timedelta(hours=slot), query_count=len(QUERIES))
+            rotating_query_index(
+                now + timedelta(minutes=15 * slot),
+                query_count=len(QUERIES),
+                window_seconds=BING_ROTATION_WINDOW_SECONDS,
+            )
             for slot in range(len(QUERIES))
         }
         self.assertEqual(indexes, set(range(len(QUERIES))))
 
-    def test_hourly_free_scan_rotates_through_full_multi_platform_pool(self):
+    def test_15_minute_free_scan_rotates_through_full_multi_platform_pool(self):
         now = datetime(2026, 10, 30, 12, 0, tzinfo=timezone.utc)
         selected_batches = [
             select_language_weighted_queries(
                 QUERIES,
-                now + timedelta(hours=slot),
+                now + timedelta(minutes=15 * slot),
                 count=3,
-                window_seconds=60 * 60,
+                window_seconds=BING_ROTATION_WINDOW_SECONDS,
             )
             for slot in range(len(QUERIES))
         ]
         covered = {query for batch in selected_batches for query in batch}
         self.assertEqual(covered, set(QUERIES))
+        self.assertTrue(all(len(batch) == 3 for batch in selected_batches))
+        self.assertTrue(all(len(set(batch)) == 3 for batch in selected_batches))
         self.assertNotEqual(selected_batches[0], selected_batches[1])
+
+    def test_persian_first_queries_cover_social_platforms(self):
+        targets = {
+            "facebook": "site:facebook.com/reel/",
+            "reddit": "site:reddit.com/r/videos/comments/",
+            "vimeo": "site:vimeo.com/",
+            "dailymotion": "site:dailymotion.com/video/",
+            "snapchat": "site:snapchat.com/spotlight/",
+            "likee": "site:likee.video/",
+            "kwai": "site:kwai.com/short-video/",
+            "bilibili": "site:bilibili.com/video/",
+            "twitch": "site:clips.twitch.tv/",
+            "rumble": "site:rumble.com/v",
+            "rutube": "site:rutube.ru/video/",
+            "vk": "site:vk.com/video-",
+            "vkvideo": "site:vkvideo.ru/video/",
+            "threads_com": "site:threads.com/@*/post/",
+            "threads_net": "site:threads.net/@*/post/",
+            "sharechat": "site:sharechat.com/video/",
+            "moj": "site:mojapp.in/",
+        }
+        for label, prefix in targets.items():
+            matching = [
+                query for query in QUERIES
+                if prefix in query and any("\u0600" <= ch <= "\u06ff" for ch in query)
+            ]
+            with self.subTest(platform=label):
+                self.assertTrue(matching, f"no Persian-targeted query for {label}")
+                for query in matching:
+                    self.assertEqual(expected_platform_for_query(query), "vk" if label == "vkvideo" else "threads" if label.startswith("threads_") else label)
+
+        self.assertTrue(any("site:instagram.com/reel/" in q and any("\u0600" <= ch <= "\u06ff" for ch in q) for q in QUERIES))
+        self.assertTrue(any("site:tiktok.com/@*/video/" in q and any("\u0600" <= ch <= "\u06ff" for ch in q) for q in QUERIES))
 
 class AdditionalPlatformDiscoveryTests(unittest.TestCase):
     def test_new_short_video_domains_are_recognized(self):
