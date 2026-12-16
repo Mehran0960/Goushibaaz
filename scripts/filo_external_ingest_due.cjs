@@ -3,6 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { evaluatePublicationCadence } = require('./filo_publication_cadence.cjs');
+const { activeExternalUploadCooldown } = require('./filo_upload_throttle.cjs');
 
 const NATIVE_REPORT_PATH = path.join('out', 'filo-native-republish.json');
 const EXTERNAL_STATE_PATH = path.join('state', 'filo-published.json');
@@ -82,6 +83,19 @@ function evaluateExternalIngestDue({
     minGapMs: EXTERNAL_MIN_PUBLICATION_GAP_MS,
     maxDaily: null
   });
+  const externalUploadCooldown = activeExternalUploadCooldown(externalState, nowMs);
+  if (externalUploadCooldown) {
+    return {
+      due: false,
+      reason: 'filo_external_upload_cooldown',
+      nextAllowedAt: externalUploadCooldown.retryAfterAt,
+      cooldownReason: externalUploadCooldown.reason,
+      cadence,
+      originalFallbackDue: false,
+      originalFallbackReason: null,
+      ...discovery
+    };
+  }
   // In-house generic content is not a trend-led video substitute. Keep this
   // lane disabled unless explicitly enabled as an emergency operational choice.
   const originalFallbackEligible = enableOriginalFallback === true &&
