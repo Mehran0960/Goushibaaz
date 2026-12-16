@@ -584,7 +584,9 @@ async function discoverInternetArchiveCandidates(state) {
     ...broadSearches.map(term => ({ key: term.key, term })),
     ...trendSearches.map(item => ({ key: item.key, term: {
       term: item.searchTerms.join(' '), localPriority: item.localPriority,
-      trendTitle: item.trendTitle, trendUrl: item.trendUrl, trendVelocity: item.trendVelocity
+      trendTitle: item.trendTitle, trendUrl: item.trendUrl,
+      trendVelocity: item.trendVelocity, trendAcceleration: item.trendAcceleration,
+      trendLane: item.trendLane
     }}))
   ];
   console.log('FILO_ARCHIVE_ROTATING_BATCH', JSON.stringify({
