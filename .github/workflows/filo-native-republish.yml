@@ -241,7 +241,7 @@ jobs:
 
       - name: Evaluate independent catalog discovery and licensed-source publication windows
         id: external_due
-        if: steps.republish.outcome == 'success'
+        if: always()
         env:
           FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "false"
         run: node scripts/filo_external_ingest_due.cjs
