@@ -39,7 +39,7 @@ on:
       - "docs/CHANGELOG.md"
       - ".github/pull_request_template.md"
       - "README.md"
-  # GitHub's minimum scheduled polling interval; publishing still has an independent 40-minute / 36-per-rolling-day guard.
+  # Native reposts poll every five minutes; the native lane retains its 40-minute / 36-per-rolling-day guard.
   schedule:
     - cron: "*/5 * * * *"
   workflow_dispatch:
@@ -117,6 +117,16 @@ jobs:
           ref: main
           persist-credentials: true
 
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+
+      - name: Evaluate independent 15-minute licensed publication and discovery windows
+        id: external_due
+        continue-on-error: true
+        run: node scripts/filo_external_ingest_due.cjs
+
       - name: Gate native Filo discovery before browser setup
         id: cadence
         env:
@@ -171,15 +181,10 @@ jobs:
         env:
           REASON: ${{ steps.cadence.outputs.reason }}
 
-      - uses: actions/setup-node@v7
-        if: steps.cadence.outputs.due == 'true'
-        with:
-          node-version: 22
-          package-manager-cache: false
 
       # Reuse browser assets so each dispatched scan starts quickly.
       - name: Restore publisher tool caches
-        if: steps.cadence.outputs.due == 'true'
+        if: steps.cadence.outputs.due == 'true' || steps.external_due.outputs.due == 'true' || steps.external_due.outputs.discovery_due == 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -190,7 +195,7 @@ jobs:
             ${{ runner.os }}-filo-native-tools-v2-
 
       - name: Install browser and validate the Filo publisher
-        if: steps.cadence.outputs.due == 'true'
+        if: steps.cadence.outputs.due == 'true' || steps.external_due.outputs.due == 'true' || steps.external_due.outputs.discovery_due == 'true'
         run: |
           npm init -y >/dev/null
           npm install --no-save playwright >/dev/null
@@ -214,6 +219,60 @@ jobs:
           node scripts/test_filo_external_ingest_due.cjs
           node --check scripts/filo_empty_slot_fallback_gate.cjs
           node scripts/test_filo_empty_slot_fallback_gate.cjs
+      - name: Refresh Filo catalog and platform-trend intelligence
+        id: global_filo_search
+        if: steps.external_due.outputs.discovery_due == 'true'
+        continue-on-error: true
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+        run: node scripts/filo_trend_search_worker.cjs
+
+      - name: Persist global trend-search observations
+        if: always() && steps.external_due.outputs.discovery_due == 'true'
+        run: bash scripts/persist_state_file.sh state/filo-global-search-candidates.json "Record independent Filo global trend observations [skip ci]"
+
+      - name: Discover and rank licensed external videos during publication cooldown
+        id: external_discovery
+        if: steps.external_due.outputs.discovery_due == 'true' && steps.external_due.outputs.due != 'true'
+        continue-on-error: true
+        env:
+          DISCOVERY_ONLY: "true"
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || vars.PEXELS_API_KEY }}
+          WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED: "true"
+          PEXELS_AUTOMATED_REPUBLISH_APPROVED: ${{ vars.PEXELS_AUTOMATED_REPUBLISH_APPROVED || 'false' }}
+        run: node scripts/filo_publish_cc0.cjs
+
+      - name: Install media tools for an eligible licensed publication
+        if: steps.external_due.outputs.due == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core espeak-ng
+
+      - name: Publish one highest-ranked ready-made video with verified reuse rights
+        id: external_publish
+        if: steps.external_due.outputs.due == 'true'
+        continue-on-error: true
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || vars.PEXELS_API_KEY }}
+          WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED: "true"
+          PEXELS_AUTOMATED_REPUBLISH_APPROVED: ${{ vars.PEXELS_AUTOMATED_REPUBLISH_APPROVED || 'false' }}
+        run: node scripts/filo_publish_cc0.cjs
+
+      - name: Persist independent licensed-publisher scan cadence
+        if: always() && steps.external_due.outputs.due == 'true'
+        run: bash scripts/persist_state_file.sh state/filo-external-ingest-schedule.json "Record independent licensed Filo publication cadence [skip ci]"
+
+      - name: Persist independent global-discovery cadence
+        if: always() && steps.external_due.outputs.discovery_due == 'true'
+        run: bash scripts/persist_state_file.sh state/filo-global-discovery-schedule.json "Record independent Filo discovery cadence [skip ci]"
+
+      - name: Persist licensed external publication and candidate ledger
+        if: always() && (steps.external_due.outputs.due == 'true' || steps.external_due.outputs.discovery_due == 'true')
+        run: bash scripts/persist_state_file.sh state/filo-published.json "Record licensed Filo publication and discovery state [skip ci]"
+
       - name: Record native Filo scheduler trigger diagnostics
         if: steps.cadence.outputs.due == 'true'
         env:
@@ -238,72 +297,6 @@ jobs:
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
         run: node scripts/filo_native_republish.cjs
-
-      - name: Evaluate independent catalog discovery and licensed-source publication windows
-        id: external_due
-        if: steps.republish.outcome == 'success'
-        env:
-          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "false"
-        run: node scripts/filo_external_ingest_due.cjs
-
-      - name: Search Filo global catalog using current Iranian trends
-        id: global_filo_search
-        if: steps.external_due.outputs.discovery_due == 'true'
-        continue-on-error: true
-        env:
-          FILO_USER: ${{ secrets.FILO_USER }}
-          FILO_PASS: ${{ secrets.FILO_PASS }}
-        run: node scripts/filo_trend_search_worker.cjs
-
-      - name: Persist global Filo trend-search observations
-        if: always() && steps.external_due.outputs.discovery_due == 'true'
-        run: bash scripts/persist_state_file.sh state/filo-global-search-candidates.json "Record global Filo trend-search observations [skip ci]"
-
-      - name: Persist independent global discovery cadence
-        if: always() && steps.external_due.outputs.discovery_due == 'true'
-        run: bash scripts/persist_state_file.sh state/filo-global-discovery-schedule.json "Record independent Filo discovery cadence [skip ci]"
-
-      - name: Discover external sources during publication cooldown without publishing
-        id: external_discovery
-        if: steps.external_due.outputs.discovery_due == 'true' && steps.external_due.outputs.due != 'true'
-        env:
-          DISCOVERY_ONLY: "true"
-          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || vars.PEXELS_API_KEY }}
-          WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED: "true"
-          PEXELS_AUTOMATED_REPUBLISH_APPROVED: ${{ vars.PEXELS_AUTOMATED_REPUBLISH_APPROVED || 'false' }}
-        run: node scripts/filo_publish_cc0.cjs
-
-      - name: Persist independent external source discovery
-        if: always() && steps.external_due.outputs.discovery_due == 'true' && steps.external_due.outputs.due != 'true'
-        run: bash scripts/persist_state_file.sh state/filo-published.json "Record read-only Filo external source discovery [skip ci]"
-
-      - name: Install media tools for external or original backup publication
-        if: steps.external_due.outputs.due == 'true'
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-noto-core espeak-ng
-
-
-      - name: Independently search Persian trend-led open-license sources and publish one eligible video
-        id: external_publish
-        if: steps.external_due.outputs.due == 'true'
-        continue-on-error: true
-        env:
-          FILO_USER: ${{ secrets.FILO_USER }}
-          FILO_PASS: ${{ secrets.FILO_PASS }}
-          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || vars.PEXELS_API_KEY }}
-          WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED: "true"
-          PEXELS_AUTOMATED_REPUBLISH_APPROVED: ${{ vars.PEXELS_AUTOMATED_REPUBLISH_APPROVED || 'false' }}
-          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "false"
-        run: node scripts/filo_publish_cc0.cjs
-
-      - name: Persist external scan cadence
-        if: always() && steps.external_due.outputs.due == 'true'
-        run: bash scripts/persist_state_file.sh state/filo-external-ingest-schedule.json "Record Filo external ingestion scan cadence [skip ci]"
-
-      - name: Persist licensed external publication ledger
-        if: always() && steps.external_due.outputs.due == 'true'
-        run: bash scripts/persist_state_file.sh state/filo-published.json "Record Filo licensed external publication state [skip ci]"
 
       - name: Gate one-time native fallback after all normal sources are empty
         id: empty_slot_fallback_gate

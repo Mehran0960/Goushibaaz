@@ -116,6 +116,34 @@ const {
   isCandidateLevelFiloRejection,
   buildFiloRejectionAuditRecord
 } = require('./filo_native_republish.cjs');
+ 
+// Native repost pacing is intentionally account-lane-specific: licensed external
+// uploads must not consume this 40-minute / 36-per-rolling-24-hour allowance.
+const nativePacingNow = Date.parse('2026-12-16T12:00:00.000Z');
+const nativeOnlyPacing = getPublicationPacingGate({
+  posts: [{ status: 'public_verified', submittedAt: new Date(nativePacingNow - 20 * 60 * 1000).toISOString() }]
+}, nativePacingNow);
+assert.equal(nativeOnlyPacing.blocked, true);
+assert.equal(nativeOnlyPacing.rolling24hOperations, 1);
+assert.equal(nativeOnlyPacing.minimumGapMs, 40 * 60 * 1000);
+assert.equal(nativeOnlyPacing.nextEligibleAt, new Date(nativePacingNow + 20 * 60 * 1000).toISOString());
+
+const nativeAtRollingCap = getPublicationPacingGate({
+  posts: Array.from({ length: 36 }, (_, index) => ({
+    status: 'public_verified',
+    submittedAt: new Date(nativePacingNow - (index + 1) * 60 * 1000).toISOString()
+  }))
+}, nativePacingNow);
+assert.equal(nativeAtRollingCap.blocked, true);
+assert.equal(nativeAtRollingCap.dailyLimitReached, true);
+assert.equal(nativeAtRollingCap.rolling24hOperations, 36);
+
+// An empty native ledger remains eligible; the external licensed publisher has
+// its own ledger and must not be passed into or counted by this gate.
+const emptyNativeLane = getPublicationPacingGate({ posts: [] }, nativePacingNow);
+assert.equal(emptyNativeLane.blocked, false);
+assert.equal(emptyNativeLane.rolling24hOperations, 0);
+
 
 assert.equal(
   candidateRetryGateForPublishError(

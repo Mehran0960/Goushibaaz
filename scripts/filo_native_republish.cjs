@@ -3996,15 +3996,6 @@ function loadState() {
   return { schemaVersion: 1, posts: [] };
 }
 
-function loadExternalPublicationPosts() {
-  try {
-    const external = JSON.parse(fs.readFileSync(path.join('state', 'filo-published.json'), 'utf8'));
-    return Array.isArray(external.posts) ? external.posts : [];
-  } catch {
-    return [];
-  }
-}
-
 function publicationOperationTimestamp(post) {
   return sharedPublicationTimestamp(post);
 }
@@ -4013,23 +4004,22 @@ function isPublicationOperation(post) {
   return isSharedPublicationOperation(post);
 }
 
-function getPublicationOperationTimes(state, now = Date.now(), externalPosts = []) {
+function getPublicationOperationTimes(state, now = Date.now()) {
   return getCombinedPublicationOperationTimes({
     nativePosts: state && Array.isArray(state.posts) ? state.posts : [],
-    externalPosts,
     now
   });
 }
 
-function dailyCount(state, now = Date.now(), externalPosts = []) {
+function dailyCount(state, now = Date.now()) {
   const windowStart = now - 24 * 60 * 60 * 1000;
-  return getPublicationOperationTimes(state, now, externalPosts)
+  return getPublicationOperationTimes(state, now)
     .filter(at => at > windowStart).length;
 }
 
-function getPublicationPacingGate(state, now = Date.now(), externalPosts = []) {
+function getPublicationPacingGate(state, now = Date.now()) {
   const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
-  const times = getPublicationOperationTimes(state, nowMs, externalPosts);
+  const times = getPublicationOperationTimes(state, nowMs);
   const hourStart = nowMs - 60 * 60 * 1000;
   const dayStart = nowMs - 24 * 60 * 60 * 1000;
   const rollingHour = times.filter(at => at > hourStart);
@@ -4074,11 +4064,10 @@ function getPublicationPacingGate(state, now = Date.now(), externalPosts = []) {
 async function waitForPublicationWindow(state, {
   nowFn = Date.now,
   sleepFn = sleep,
-  maxWaitMs = MAX_PACING_WAIT_MS,
-  externalPosts = []
+  maxWaitMs = MAX_PACING_WAIT_MS
 } = {}) {
   const checkedAtMs = nowFn();
-  let gate = getPublicationPacingGate(state, checkedAtMs, externalPosts);
+  let gate = getPublicationPacingGate(state, checkedAtMs);
   if (!gate.blocked) {
     return {
       gate,
@@ -4102,7 +4091,7 @@ async function waitForPublicationWindow(state, {
 
   if (requiredWaitMs > 0) await sleepFn(requiredWaitMs);
   const resumedAtMs = nowFn();
-  gate = getPublicationPacingGate(state, resumedAtMs, externalPosts);
+  gate = getPublicationPacingGate(state, resumedAtMs);
   return {
     gate,
     checkedAt: new Date(resumedAtMs).toISOString(),
@@ -6144,8 +6133,7 @@ async function main() {
       return;
     }
 
-    const externalPublicationPosts = loadExternalPublicationPosts();
-    const pacingWait = await waitForPublicationWindow(state, { externalPosts: externalPublicationPosts });
+    const pacingWait = await waitForPublicationWindow(state);
     const publicationPacing = pacingWait.gate;
     report.discovery.publicationPacing = {
       ...publicationPacing,
@@ -6156,7 +6144,7 @@ async function main() {
       waitSkipped: pacingWait.waitSkipped
     };
     const pacingCheckedAt = Date.parse(pacingWait.checkedAt);
-    report.discovery.dailyPublicationOperationCount = dailyCount(state, pacingCheckedAt, externalPublicationPosts);
+    report.discovery.dailyPublicationOperationCount = dailyCount(state, pacingCheckedAt);
     if (publicationPacing.blocked) {
       report.status = 'filo_publication_pacing_deferred';
       report.result = {
