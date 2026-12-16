@@ -190,7 +190,7 @@ jobs:
             ${{ runner.os }}-filo-native-tools-v2-
 
       - name: Install browser and validate the Filo publisher
-        if: steps.cadence.outputs.due == 'true'
+        if: steps.cadence.outcome == 'success'
         run: |
           npm init -y >/dev/null
           npm install --no-save playwright >/dev/null
@@ -241,7 +241,7 @@ jobs:
 
       - name: Evaluate independent catalog discovery and licensed-source publication windows
         id: external_due
-        if: always()
+        if: always() && steps.cadence.outcome == 'success'
         env:
           FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "false"
         run: node scripts/filo_external_ingest_due.cjs
