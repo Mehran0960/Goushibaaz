@@ -65,6 +65,37 @@ const externalOver36 = evaluateExternalIngestDue({
 });
 assert.equal(externalOver36.due, true);
 
+// An explicit Filo upload throttle pauses only the licensed-upload path,
+// while read-only trend discovery remains available and native reposts stay separate.
+const activeUploadCooldown = evaluateExternalIngestDue({
+  externalState: {
+    posts: [],
+    externalUploadCooldown: {
+      retryAfterAt: new Date(now + 6 * 60 * 60 * 1000).toISOString(),
+      reason: 'explicit_daily_external_upload_quota'
+    }
+  },
+  globalDiscoveryScheduleState: {
+    lastAttemptAt: new Date(now - 20 * 60 * 1000).toISOString()
+  },
+  now
+});
+assert.equal(activeUploadCooldown.due, false);
+assert.equal(activeUploadCooldown.reason, 'filo_external_upload_cooldown');
+assert.equal(activeUploadCooldown.discoveryDue, true);
+
+const expiredUploadCooldown = evaluateExternalIngestDue({
+  externalState: {
+    posts: [],
+    externalUploadCooldown: {
+      retryAfterAt: new Date(now - 1000).toISOString(),
+      reason: 'expired'
+    }
+  },
+  now
+});
+assert.equal(expiredUploadCooldown.due, true);
+
 // A failed/old native cycle must not suppress the external lane.
 const staleNativeReport = evaluateExternalIngestDue({
   nativeReport: { status: 'unknown_or_failed' },
