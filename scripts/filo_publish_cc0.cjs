@@ -1373,7 +1373,7 @@ async function main() {
       todayCount: cadence.todayCount,
       maxDaily: null,
       nextAllowedAt: cadence.nextAllowedAt || null,
-      note: 'Licensed fresh uploads use an independent minimum 15-minute interval and a short cross-lane safety gap. They do not consume the native Filo repost ceiling of 36 operations per rolling 24 hours; any platform-side rate limit remains authoritative.'
+      note: 'Licensed fresh uploads use an independent minimum 10-minute interval and a short cross-lane safety gap. They do not consume the native Filo repost ceiling of 36 operations per rolling 24 hours; any platform-side rate limit remains authoritative.'
     }));
     return;
   }
