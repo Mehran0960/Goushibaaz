@@ -1733,4 +1733,63 @@ assert.equal(feedCandidateEligible(valid,mixedRejectionLedger),false,
   'any non-metadata rejection for the same source must block the metadata-only retry exception');
 assert.equal(feedCandidateEligible(valid,{posts:[{sourceCode:valid.video_code,status:'public_verified'}]}),false,
   'a public-verified source must not be republished again');
+
+const cadenceNow = Date.parse('2026-12-16T12:00:00.000Z');
+const nativeOnlyLedger = {
+  posts: Array.from({ length: 35 }, (_, index) => ({
+    status: 'public_verified',
+    submittedAt: new Date(cadenceNow - (index + 1) * 40 * 60 * 1000).toISOString()
+  }))
+};
+const manyLicensedUploads = Array.from({ length: 50 }, (_, index) => ({
+  status: 'public_verified',
+  submittedAt: new Date(cadenceNow - (index + 1) * 16 * 60 * 1000).toISOString()
+}));
+const nativeLaneIgnoresLicensedDailyVolume = getPublicationPacingGate(
+  nativeOnlyLedger, cadenceNow, manyLicensedUploads
+);
+assert.equal(nativeLaneIgnoresLicensedDailyVolume.rolling24hOperations, 35,
+  'licensed upload attempts must not be included in the native 36-per-24-hour counter');
+assert.equal(nativeLaneIgnoresLicensedDailyVolume.blocked, false,
+  'a licensed upload volume above 36 does not consume native repost slots when the cross-lane gap has elapsed');
+
+const licensedOnlyDoesNotHitNativeCap = getPublicationPacingGate(
+  { posts: [] },
+  cadenceNow,
+  Array.from({ length: 50 }, (_, index) => ({
+    status: 'public_verified',
+    submittedAt: new Date(cadenceNow - (index + 1) * 16 * 60 * 1000).toISOString()
+  }))
+);
+assert.equal(licensedOnlyDoesNotHitNativeCap.rolling24hOperations, 0);
+assert.equal(licensedOnlyDoesNotHitNativeCap.blocked, false,
+  'licensed uploads must not consume the native daily repost cap');
+
+const nativeOwnDailyCapStillApplies = getPublicationPacingGate(
+  {
+    posts: Array.from({ length: 36 }, (_, index) => ({
+      status: 'public_verified',
+      submittedAt: new Date(cadenceNow - (index + 1) * 39 * 60 * 1000).toISOString()
+    }))
+  },
+  cadenceNow,
+  []
+);
+assert.equal(nativeOwnDailyCapStillApplies.rolling24hOperations, 36);
+assert.equal(nativeOwnDailyCapStillApplies.dailyLimitReached, true,
+  '36 native repost operations in the rolling 24-hour window still block another repost');
+
+const crossLaneSafetyStillApplies = getPublicationPacingGate(
+  { posts: [] },
+  cadenceNow,
+  [{
+    status: 'submitted_pending_approval',
+    submittedAt: new Date(cadenceNow - 4 * 60 * 1000).toISOString()
+  }]
+);
+assert.equal(crossLaneSafetyStillApplies.blocked, true);
+assert.ok(crossLaneSafetyStillApplies.reasons.includes('short_cross_lane_safety_gap_after_licensed_upload'));
+assert.equal(crossLaneSafetyStillApplies.rolling24hOperations, 0,
+  'the five-minute cross-lane safety delay does not add the licensed upload to the native quota');
+
 console.log('FILO_NATIVE_REPUBLISH_TESTS_PASSED');

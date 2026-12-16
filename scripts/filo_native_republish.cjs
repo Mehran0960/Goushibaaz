@@ -114,6 +114,7 @@ const ACCOUNT_REPUBLISH_QUOTA_COOLDOWN_MS = 24 * 60 * 60 * 1000;
 // account-wide quota from genuinely video-specific access denials.
 const ACCOUNT_QUOTA_403_PROBE_INTERVAL_MS = 12 * 60 * 60 * 1000;
 const MIN_PUBLISH_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
+const CROSS_LANE_PUBLICATION_GAP_MS = 5 * 60 * 1000;
 // A five-minute poll can finish its discovery pass just before a due publication slot.
 // Wait up to four minutes for that imminent slot; longer waits defer to the next poll.
 const MAX_PACING_WAIT_MS = 4 * 60 * 1000;
@@ -4013,32 +4014,45 @@ function isPublicationOperation(post) {
   return isSharedPublicationOperation(post);
 }
 
-function getPublicationOperationTimes(state, now = Date.now(), externalPosts = []) {
+function getPublicationOperationTimes(state, now = Date.now()) {
+  // Native reposts own their 40-minute spacing and rolling 36/24h quota.
+  // Licensed fresh uploads are deliberately excluded from this operation list.
   return getCombinedPublicationOperationTimes({
     nativePosts: state && Array.isArray(state.posts) ? state.posts : [],
-    externalPosts,
+    externalPosts: [],
     now
   });
 }
 
-function dailyCount(state, now = Date.now(), externalPosts = []) {
+function dailyCount(state, now = Date.now()) {
   const windowStart = now - 24 * 60 * 60 * 1000;
-  return getPublicationOperationTimes(state, now, externalPosts)
+  return getPublicationOperationTimes(state, now)
     .filter(at => at > windowStart).length;
 }
 
 function getPublicationPacingGate(state, now = Date.now(), externalPosts = []) {
   const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
-  const times = getPublicationOperationTimes(state, nowMs, externalPosts);
+  const times = getPublicationOperationTimes(state, nowMs);
+  const externalTimes = getCombinedPublicationOperationTimes({
+    nativePosts: [],
+    externalPosts,
+    now: nowMs
+  });
   const hourStart = nowMs - 60 * 60 * 1000;
   const dayStart = nowMs - 24 * 60 * 60 * 1000;
   const rollingHour = times.filter(at => at > hourStart);
   const rolling24h = times.filter(at => at > dayStart);
-  const latestOperationAt = times.at(-1) ?? null;
-  const gapNextEligibleAt = latestOperationAt === null
+  const latestNativeOperationAt = times.at(-1) ?? null;
+  const latestExternalOperationAt = externalTimes.at(-1) ?? null;
+  const nativeGapNextEligibleAt = latestNativeOperationAt === null
     ? null
-    : latestOperationAt + MIN_PUBLISH_GAP_MS;
-  const gapBlocked = gapNextEligibleAt !== null && gapNextEligibleAt > nowMs;
+    : latestNativeOperationAt + MIN_PUBLISH_GAP_MS;
+  const crossLaneGapNextEligibleAt = latestExternalOperationAt === null
+    ? null
+    : latestExternalOperationAt + CROSS_LANE_PUBLICATION_GAP_MS;
+  const gapNextEligibleAt = [nativeGapNextEligibleAt, crossLaneGapNextEligibleAt]
+    .filter(Number.isFinite).reduce((latest, value) => Math.max(latest, value), nowMs);
+  const gapBlocked = gapNextEligibleAt > nowMs;
   const dailyLimitReached = rolling24h.length >= DEFAULT_MAX_DAILY_PUBLICATIONS;
   const dailyReleaseIndex = dailyLimitReached
     ? rolling24h.length - DEFAULT_MAX_DAILY_PUBLICATIONS
@@ -4048,8 +4062,13 @@ function getPublicationPacingGate(state, now = Date.now(), externalPosts = []) {
     : null;
   const blocked = gapBlocked || dailyLimitReached;
   const reasons = [];
-  if (gapBlocked) reasons.push('minimum_gap_between_republish_operations');
-  if (dailyLimitReached) reasons.push('rolling_24h_publication_cap_reached');
+  if (nativeGapNextEligibleAt !== null && nativeGapNextEligibleAt > nowMs) {
+    reasons.push('minimum_gap_between_native_reposts');
+  }
+  if (crossLaneGapNextEligibleAt !== null && crossLaneGapNextEligibleAt > nowMs) {
+    reasons.push('short_cross_lane_safety_gap_after_licensed_upload');
+  }
+  if (dailyLimitReached) reasons.push('rolling_24h_native_repost_cap_reached');
   const nextEligibleAt = blocked
     ? Math.max(
       gapBlocked ? gapNextEligibleAt : nowMs,
@@ -4062,7 +4081,9 @@ function getPublicationPacingGate(state, now = Date.now(), externalPosts = []) {
     reasons,
     nextEligibleAt: nextEligibleAt === null ? null : new Date(nextEligibleAt).toISOString(),
     minimumGapMs: MIN_PUBLISH_GAP_MS,
-    lastOperationAt: latestOperationAt === null ? null : new Date(latestOperationAt).toISOString(),
+    crossLaneGapMs: CROSS_LANE_PUBLICATION_GAP_MS,
+    lastOperationAt: latestNativeOperationAt === null ? null : new Date(latestNativeOperationAt).toISOString(),
+    lastExternalPublicationAt: latestExternalOperationAt === null ? null : new Date(latestExternalOperationAt).toISOString(),
     rollingHourOperations: rollingHour.length,
     rolling24hOperations: rolling24h.length,
     internalHourlyCap: null,
