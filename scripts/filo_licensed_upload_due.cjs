@@ -3,7 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
-const LICENSED_UPLOAD_INTERVAL_MS = 15 * 60 * 1000;
+const LICENSED_UPLOAD_INTERVAL_MS = 10 * 60 * 1000;
 const SCHEDULE_STATE_PATH = path.join('state', 'filo-licensed-upload-schedule.json');
 
 function evaluateLicensedUploadDispatch({
@@ -59,7 +59,7 @@ function main() {
       schemaVersion: 1,
       lastStartedAt: now.toISOString(),
       intervalMs: LICENSED_UPLOAD_INTERVAL_MS,
-      trigger: 'independent_15_minute_licensed_fresh_upload'
+      trigger: 'independent_10_minute_licensed_fresh_upload'
     }, null, 2) + '\n', 'utf8');
   }
 
