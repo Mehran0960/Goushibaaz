@@ -813,6 +813,7 @@ assert.equal(unknownThird.length, 0,
 const earlyViralOpportunity = candidateViralOpportunity({
   playMetric:{available:true,value:300},
   viewMetric:{available:false,value:null},
+  recencyMomentumEvidence:{passed:true,metric:'plays'},
   momentum:{playsPerMinute:0.18,playsSampleCount:4,sampleCount:4,playsAccelerationAvailable:false}
 });
 assert.equal(earlyViralOpportunity.level,'early_signal',
@@ -823,6 +824,7 @@ assert.equal(earlyViralOpportunity.accelerationAvailable,false);
 const breakoutViralOpportunity = candidateViralOpportunity({
   playMetric:{available:true,value:300},
   viewMetric:{available:true,value:900},
+  recencyMomentumEvidence:{passed:true,metric:'plays'},
   momentum:{
     playsPerMinute:0.18,playsSampleCount:4,
     viewsPerMinute:6,viewsSampleCount:4,sampleCount:4,
