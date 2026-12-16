@@ -4,7 +4,7 @@
 - با این تنظیم، ۴۸ فید تلگرام و ۴۸ bucket نمودار YouTube در دو اجرای متوالی طی حدود ۳۰ دقیقه پوشش داده می‌شوند؛ پرس‌وجوهای وب نیز به‌جای تکرار چهارباره در هر ساعت، در هر اجرای ۱۵دقیقه‌ای به batch بعدی می‌روند.
 - ۱۷ پرس‌وجوی فارسی هدفمند برای Facebook Reels، Reddit، Vimeo، Dailymotion، Snapchat Spotlight، Likee، Kwai، Bilibili، Twitch، Rumble، Rutube، VK/VK Video، Threads، ShareChat و Moj افزوده شد. پوشش فارسی Instagram، TikTok، YouTube و Aparat حفظ شد.
 - تغییر فقط به کشف metadata/URL عمومی مربوط است: دادهٔ جست‌وجو همچنان hint است، downloader یا ingest جدیدی ساخته نشد و گیت حقوق/مجوز، فایل مجاز، ایمنی، انتشار فیلو و سقف ۳۶ عملیات/۲۴ ساعت دست‌نخورده‌اند.
-- وضعیت: implemented on branch `feature/persian-multiplatform-discovery-2026-12-16`; validation pending. Timestamp ثبت اقدام: 2026-12-16T10:05:57.515Z.
+- وضعیت: **validated by GitHub Actions** روی PR شمارهٔ ۲۰۶. workflowهای `Validate Trusted Trend Metrics` (کامپایل Python و آزمون‌های رگرسیون چندمنبعی)، `Validate Filo public view metrics` و `Validate Filo native republisher` همگی موفق شدند. اجرای validation فرعی ناشر بومی نیز در انتظار تکمیل است؛ مسیر `republish` برای رویداد PR به‌درستی skipped است. تغییر هنوز merge/deploy نشده است. Timestamp ثبت: 2026-12-16T10:05:57.515Z.
 
 ## 2026-12-15 — قفل دائمی محتوای آماده و گسترش fallback بی‌آماری تا هفت روز
 
