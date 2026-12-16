@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-16T20:25:46.050Z",
-  "trendsFetchedAt": "2026-12-16T20:24:51.282Z",
+  "updatedAt": "2026-12-16T20:45:34.927Z",
+  "trendsFetchedAt": "2026-12-16T20:44:48.143Z",
   "trends": [
     {
       "title": "لیورپول مقابل بورنموث",
@@ -13,17 +13,6 @@
       ],
       "traffic": 1000,
       "publishedAt": "Wed, 16 Dec 2026 11:20:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "رجب طیب اردوغان",
-      "keywords": [
-        "رجب",
-        "طیب",
-        "اردوغان"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Wed, 16 Dec 2026 11:00:00 -0800",
       "ageHours": 1.4
     },
     {
@@ -41,7 +30,18 @@
       ],
       "traffic": 500,
       "publishedAt": "Wed, 16 Dec 2026 12:00:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
+    },
+    {
+      "title": "arosa vs atlético",
+      "keywords": [
+        "arosa",
+        "vs",
+        "atlético"
+      ],
+      "traffic": 200,
+      "publishedAt": "Wed, 16 Dec 2026 12:10:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "جواد عزتی",
@@ -51,7 +51,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 16 Dec 2026 11:50:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "کوبا",
@@ -60,7 +60,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 16 Dec 2026 11:50:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "liverpool vs bournemouth",
@@ -71,16 +71,15 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 16 Dec 2026 11:30:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
     },
     {
-      "title": "امین حیایی",
+      "title": "خاموشی",
       "keywords": [
-        "امین",
-        "حیایی"
+        "خاموشی"
       ],
       "traffic": 200,
-      "publishedAt": "Wed, 16 Dec 2026 11:00:00 -0800",
+      "publishedAt": "Wed, 16 Dec 2026 11:20:00 -0800",
       "ageHours": 1.4
     },
     {
@@ -89,18 +88,19 @@
         "دارا",
         "حیایی"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Wed, 16 Dec 2026 11:20:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     },
     {
-      "title": "خاموشی",
+      "title": "عباس جدیدی",
       "keywords": [
-        "خاموشی"
+        "عباس",
+        "جدیدی"
       ],
-      "traffic": 100,
-      "publishedAt": "Wed, 16 Dec 2026 11:20:00 -0800",
-      "ageHours": 1.1
+      "traffic": 200,
+      "publishedAt": "Wed, 16 Dec 2026 11:10:00 -0800",
+      "ageHours": 1.6
     },
     {
       "title": "زنوزی تراکتور",
@@ -108,9 +108,9 @@
         "زنوزی",
         "تراکتور"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Wed, 16 Dec 2026 11:10:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     }
   ],
   "queries": {
@@ -1371,29 +1371,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-13T22:36:20.767Z"
     },
-    "خبر خوب برای میلان پیش از جدال ناپولی": {
-      "query": "خبر خوب برای میلان پیش از جدال ناپولی",
-      "normalized": "خبر خوب برای میلان پیش از جدال ناپولی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-13T19:35:25.321Z",
-      "lastAttemptAt": "2026-12-13T19:37:09.391Z",
-      "lastError": null,
-      "trendTitle": "ناپولی مقابل میلان",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sun, 13 Dec 2026 11:10:00 -0800",
-      "trendKeywords": [
-        "ناپولی",
-        "مقابل",
-        "میلان"
-      ],
-      "lastTrendSeenAt": "2026-12-13T20:35:46.385Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-13T19:37:09.391Z"
-    },
     "تیم ملی فوتسال افغانستان": {
       "query": "تیم ملی فوتسال افغانستان",
       "normalized": "تیم ملی فوتسال افغانستان",
@@ -1520,30 +1497,6 @@
       "termination": "empty_page",
       "completedAt": "2026-12-13T19:56:14.180Z"
     },
-    "licensable picture laliga real madrid v osasuna": {
-      "query": "Licensable picture: LaLiga - Real Madrid v Osasuna",
-      "normalized": "licensable picture laliga real madrid v osasuna",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-13T19:55:44.861Z",
-      "lastAttemptAt": "2026-12-13T19:56:14.180Z",
-      "lastError": null,
-      "trendTitle": "real madrid vs osasuna",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Sun, 13 Dec 2026 11:10:00 -0800",
-      "trendKeywords": [
-        "real",
-        "madrid",
-        "vs",
-        "osasuna"
-      ],
-      "lastTrendSeenAt": "2026-12-13T20:35:46.385Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-13T19:56:14.180Z"
-    },
     "فوتبال دپورتیوو آکرونیا اتلتیک بیلبائو": {
       "query": "فوتبال دپورتیوو آکرونیا - اتلتیک بیلبائو",
       "normalized": "فوتبال دپورتیوو آکرونیا اتلتیک بیلبائو",
@@ -1616,30 +1569,6 @@
       "completedAt": "2026-12-14T01:58:07.527Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-14T01:58:07.527Z"
-    },
-    "تیم های فوتسال صداقت و ظاهر اسد حریفان خود را شکست دادند": {
-      "query": "تیم های فوتسال صداقت و ظاهر اسد حریفان خود را شکست دادند",
-      "normalized": "تیم های فوتسال صداقت و ظاهر اسد حریفان خود را شکست دادند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-13T20:15:50.575Z",
-      "lastAttemptAt": "2026-12-13T20:16:45.662Z",
-      "lastError": null,
-      "trendTitle": "تیم ملی فوتسال افغانستان",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sun, 13 Dec 2026 11:00:00 -0800",
-      "trendKeywords": [
-        "تیم",
-        "ملی",
-        "فوتسال",
-        "افغانستان"
-      ],
-      "lastTrendSeenAt": "2026-12-13T20:35:46.385Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-13T20:16:45.662Z"
     },
     "تخصیص زمین برای بیش از ۲۸ هزار واحد مسکن حمایتی در استان زنجان": {
       "query": "تخصیص زمین برای بیش از ۲۸ هزار واحد مسکن حمایتی در استان زنجان",
@@ -1850,29 +1779,6 @@
       "completedAt": "2026-12-14T01:58:07.527Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-14T01:58:07.527Z"
-    },
-    "defensive approach or a moreira enabler amorim eyes tomori solution against napoli": {
-      "query": "Defensive approach or a Moreira enabler: Amorim eyes Tomori solution against Napoli",
-      "normalized": "defensive approach or a moreira enabler amorim eyes tomori solution against napoli",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-13T20:35:46.385Z",
-      "lastAttemptAt": "2026-12-13T20:36:32.949Z",
-      "lastError": null,
-      "trendTitle": "napoli vs milan",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sun, 13 Dec 2026 12:00:00 -0800",
-      "trendKeywords": [
-        "napoli",
-        "vs",
-        "milan"
-      ],
-      "lastTrendSeenAt": "2026-12-13T20:35:46.385Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-13T20:36:32.949Z"
     },
     "licensable picture serie a napoli v ac milan": {
       "query": "Licensable picture: Serie A - Napoli v AC Milan",
@@ -27424,7 +27330,7 @@
         "اردوغان"
       ],
       "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-16T19:35:46.784Z"
     },
@@ -27477,46 +27383,50 @@
     "زنوزی تراکتور": {
       "query": "زنوزی تراکتور",
       "normalized": "زنوزی تراکتور",
-      "nextPage": 18,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 265,
+      "pagesFetched": 22,
+      "videosSeen": 345,
       "createdAt": "2026-12-16T19:34:51.403Z",
-      "lastAttemptAt": "2026-12-16T19:35:46.793Z",
+      "lastAttemptAt": "2026-12-16T20:45:32.604Z",
       "lastError": null,
       "trendTitle": "زنوزی تراکتور",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Wed, 16 Dec 2026 11:10:00 -0800",
       "trendKeywords": [
         "زنوزی",
         "تراکتور"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.669Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T19:35:46.793Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-16T20:45:32.604Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-16T20:45:32.604Z"
     },
     "واگذاری تراکتور به استانداری منتفی شد زنوزی به فعالیتش ادامه می دهد": {
       "query": "واگذاری تراکتور به استانداری منتفی شد، زنوزی به فعالیتش ادامه می‌دهد",
       "normalized": "واگذاری تراکتور به استانداری منتفی شد زنوزی به فعالیتش ادامه می دهد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-16T19:34:51.403Z",
-      "lastAttemptAt": "2026-12-16T19:35:46.793Z",
+      "lastAttemptAt": "2026-12-16T20:45:32.604Z",
       "lastError": null,
       "trendTitle": "زنوزی تراکتور",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Wed, 16 Dec 2026 11:10:00 -0800",
       "trendKeywords": [
         "زنوزی",
         "تراکتور"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.669Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T19:35:46.793Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-16T20:45:32.604Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-16T20:45:32.604Z"
     },
     "مظفری زاده از مدیریت تراکتور کناره گیری کرد": {
       "query": "مظفری‌زاده از مدیریت تراکتور کناره‌گیری کرد",
@@ -27558,7 +27468,7 @@
         "حیایی"
       ],
       "lastTrendSeenAt": "2026-12-16T20:24:51.669Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-16T19:35:46.801Z"
     },
@@ -27646,7 +27556,7 @@
         "مقابل",
         "بورنموث"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:05:39.703Z"
@@ -27669,7 +27579,7 @@
         "مقابل",
         "بورنموث"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:05:39.703Z"
@@ -27715,7 +27625,7 @@
         "vs",
         "bournemouth"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:05:39.703Z"
@@ -27738,8 +27648,8 @@
         "vs",
         "bournemouth"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:04:45.521Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:05:39.703Z"
     },
@@ -27784,7 +27694,7 @@
         "حیایی"
       ],
       "lastTrendSeenAt": "2026-12-16T20:24:51.669Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:05:39.703Z"
     },
@@ -27806,7 +27716,7 @@
         "حیایی"
       ],
       "lastTrendSeenAt": "2026-12-16T20:24:51.669Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:05:39.703Z"
     },
@@ -27821,13 +27731,13 @@
       "lastAttemptAt": "2026-12-16T20:05:39.713Z",
       "lastError": null,
       "trendTitle": "دارا حیایی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Wed, 16 Dec 2026 11:20:00 -0800",
       "trendKeywords": [
         "دارا",
         "حیایی"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.669Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:05:39.713Z"
@@ -27887,12 +27797,12 @@
       "lastAttemptAt": "2026-12-16T20:05:39.722Z",
       "lastError": null,
       "trendTitle": "خاموشی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Wed, 16 Dec 2026 11:20:00 -0800",
       "trendKeywords": [
         "خاموشی"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.669Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:05:39.722Z"
@@ -27908,12 +27818,12 @@
       "lastAttemptAt": "2026-12-16T20:05:39.722Z",
       "lastError": null,
       "trendTitle": "خاموشی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Wed, 16 Dec 2026 11:20:00 -0800",
       "trendKeywords": [
         "خاموشی"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.669Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:05:39.722Z"
@@ -27929,12 +27839,12 @@
       "lastAttemptAt": "2026-12-16T20:05:39.722Z",
       "lastError": null,
       "trendTitle": "خاموشی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Wed, 16 Dec 2026 11:20:00 -0800",
       "trendKeywords": [
         "خاموشی"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.669Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:05:39.722Z"
@@ -27950,13 +27860,13 @@
       "lastAttemptAt": "2026-12-16T20:05:39.722Z",
       "lastError": null,
       "trendTitle": "زنوزی تراکتور",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Wed, 16 Dec 2026 11:10:00 -0800",
       "trendKeywords": [
         "زنوزی",
         "تراکتور"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.669Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:05:39.722Z"
@@ -27979,7 +27889,7 @@
         "مقابل",
         "بورنموث"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:25:44.409Z"
@@ -28003,7 +27913,7 @@
         "اردوغان"
       ],
       "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:25:44.409Z"
     },
@@ -28026,7 +27936,7 @@
         "اردوغان"
       ],
       "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:25:44.409Z"
     },
@@ -28054,7 +27964,7 @@
         "صن",
         "داونز"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:25:44.409Z"
@@ -28083,7 +27993,7 @@
         "صن",
         "داونز"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:25:44.413Z"
@@ -28112,7 +28022,7 @@
         "صن",
         "داونز"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:25:44.413Z"
@@ -28134,7 +28044,7 @@
         "جواد",
         "عزتی"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:25:44.419Z"
@@ -28156,7 +28066,7 @@
         "جواد",
         "عزتی"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:25:44.419Z"
@@ -28178,7 +28088,7 @@
         "جواد",
         "عزتی"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:25:44.419Z"
@@ -28199,7 +28109,7 @@
       "trendKeywords": [
         "کوبا"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:25:44.427Z"
@@ -28220,7 +28130,7 @@
       "trendKeywords": [
         "کوبا"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:25:44.427Z"
@@ -28241,7 +28151,7 @@
       "trendKeywords": [
         "کوبا"
       ],
-      "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:25:44.427Z"
@@ -28265,7 +28175,7 @@
         "bournemouth"
       ],
       "lastTrendSeenAt": "2026-12-16T20:24:51.668Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:25:44.427Z"
     },
@@ -28288,9 +28198,145 @@
         "bournemouth"
       ],
       "lastTrendSeenAt": "2026-12-16T20:24:51.669Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-16T20:25:44.427Z"
+    },
+    "arosa vs atlético": {
+      "query": "arosa vs atlético",
+      "normalized": "arosa vs atlético",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-16T20:44:49.557Z",
+      "lastAttemptAt": "2026-12-16T20:45:32.604Z",
+      "lastError": null,
+      "trendTitle": "arosa vs atlético",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 16 Dec 2026 12:10:00 -0800",
+      "trendKeywords": [
+        "arosa",
+        "vs",
+        "atlético"
+      ],
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-16T20:45:32.604Z"
+    },
+    "el atlético viaja a galicia sin grimaldo julián alvarez sorloth lookman y baena": {
+      "query": "El Atlético viaja a Galicia sin Grimaldo, Julián Alvarez, Sorloth, Lookman y Baena",
+      "normalized": "el atlético viaja a galicia sin grimaldo julián alvarez sorloth lookman y baena",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-16T20:44:49.557Z",
+      "lastAttemptAt": "2026-12-16T20:45:32.605Z",
+      "lastError": null,
+      "trendTitle": "arosa vs atlético",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 16 Dec 2026 12:10:00 -0800",
+      "trendKeywords": [
+        "arosa",
+        "vs",
+        "atlético"
+      ],
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-16T20:45:32.605Z"
+    },
+    "simeone alinea un once con rotaciones condicionado por las bajas": {
+      "query": "Simeone alinea un once con rotaciones condicionado por las bajas",
+      "normalized": "simeone alinea un once con rotaciones condicionado por las bajas",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-16T20:44:49.557Z",
+      "lastAttemptAt": "2026-12-16T20:45:32.605Z",
+      "lastError": null,
+      "trendTitle": "arosa vs atlético",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 16 Dec 2026 12:10:00 -0800",
+      "trendKeywords": [
+        "arosa",
+        "vs",
+        "atlético"
+      ],
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-16T20:45:32.605Z"
+    },
+    "van dijk and gravenberch remain absent with little certainty regarding returns": {
+      "query": "Van Dijk and Gravenberch Remain Absent with Little Certainty Regarding Returns",
+      "normalized": "van dijk and gravenberch remain absent with little certainty regarding returns",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-16T20:44:49.557Z",
+      "lastAttemptAt": "2026-12-16T20:45:32.605Z",
+      "lastError": null,
+      "trendTitle": "liverpool vs bournemouth",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 16 Dec 2026 11:30:00 -0800",
+      "trendKeywords": [
+        "liverpool",
+        "vs",
+        "bournemouth"
+      ],
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-16T20:45:32.605Z"
+    },
+    "عباس جدیدی": {
+      "query": "عباس جدیدی",
+      "normalized": "عباس جدیدی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 280,
+      "createdAt": "2026-12-16T20:44:49.557Z",
+      "lastAttemptAt": "2026-12-16T20:45:32.619Z",
+      "lastError": null,
+      "trendTitle": "عباس جدیدی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 16 Dec 2026 11:10:00 -0800",
+      "trendKeywords": [
+        "عباس",
+        "جدیدی"
+      ],
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-16T20:45:32.619Z"
+    },
+    "ویدیوی غریب از درگیری خیابانی عباس جدیدی": {
+      "query": "ویدیوی غریب از درگیری خیابانی عباس جدیدی",
+      "normalized": "ویدیوی غریب از درگیری خیابانی عباس جدیدی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-16T20:44:49.557Z",
+      "lastAttemptAt": "2026-12-16T20:45:32.619Z",
+      "lastError": null,
+      "trendTitle": "عباس جدیدی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 16 Dec 2026 11:10:00 -0800",
+      "trendKeywords": [
+        "عباس",
+        "جدیدی"
+      ],
+      "lastTrendSeenAt": "2026-12-16T20:44:49.557Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-16T20:45:32.619Z"
     }
   },
   "items": {
@@ -41361,44 +41407,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-07T14:16:46.368Z"
     },
-    "JxzMY6h": {
-      "video_code": "JxzMY6h",
-      "title": "موزیک ویدیو عاشقانه گمونم رضا صادقی",
-      "sender_name": "Reza.mim68",
-      "category_id": 9,
-      "duration": 59,
-      "visit_count": 46,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-07T14:16:42.010Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T14:16:42.010Z",
-          "value": 46
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "رضا درویش",
-          "trendTitle": "رضا درویش",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 7 Dec 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "رضا",
-            "درویش"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-07T14:16:46.368Z"
-    },
     "5XoXZyR": {
       "video_code": "5XoXZyR",
       "title": "آهنگ جدید رضا صادقی - اگه بی من ورژن پیانو",
@@ -42183,44 +42191,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-07T14:36:43.515Z"
     },
-    "v45Lg7q": {
-      "video_code": "v45Lg7q",
-      "title": "ورزش صبحگاهی مجریان برنامه",
-      "sender_name": "Danestanyrooz",
-      "category_id": 11,
-      "duration": 80,
-      "visit_count": 46,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-07T14:36:24.524Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T14:36:24.524Z",
-          "value": 46
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "شبکه ورزش",
-          "trendTitle": "شبکه ورزش",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 7 Dec 2026 06:00:00 -0800",
-          "trendKeywords": [
-            "شبکه",
-            "ورزش"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-07T14:36:43.516Z"
-    },
     "sdV5mA0": {
       "video_code": "sdV5mA0",
       "title": "آیا رها به پزشکی مسیریه یا نه ببیتم",
@@ -42367,43 +42337,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-07T14:36:43.521Z"
     },
-    "Bgkvzay": {
-      "video_code": "Bgkvzay",
-      "title": "فیلم پینوکیو رها از بند Pinocchio: Unstrung",
-      "sender_name": "امیر",
-      "category_id": 3,
-      "duration": 4761,
-      "visit_count": 46,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-07T14:36:29.679Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T14:36:29.679Z",
-          "value": 46
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سها",
-          "trendTitle": "سها",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 7 Dec 2026 06:10:00 -0800",
-          "trendKeywords": [
-            "سها"
-          ],
-          "page": 6
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-07T14:36:43.521Z"
-    },
     "RNn11Gl": {
       "video_code": "RNn11Gl",
       "title": "فیلم پینوکیو رها از بند با دوبله فارسی / Pinocchio: Unstrung 2026",
@@ -42514,43 +42447,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-07T14:36:43.521Z"
-    },
-    "BzTKJJR": {
-      "video_code": "BzTKJJR",
-      "title": "منو به حال من رها نکن - احسان خواجه امیری",
-      "sender_name": "کلیپ موسیقی",
-      "category_id": 9,
-      "duration": 26,
-      "visit_count": 46,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-07T14:36:35.611Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T14:36:35.611Z",
-          "value": 46
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سها",
-          "trendTitle": "سها",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 7 Dec 2026 06:10:00 -0800",
-          "trendKeywords": [
-            "سها"
-          ],
-          "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-07T14:36:43.522Z"
     },
     "o7zSZQI": {
       "video_code": "o7zSZQI",
@@ -47632,43 +47528,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-14T08:56:33.890Z"
-    },
-    "hPSBWy7": {
-      "video_code": "hPSBWy7",
-      "title": "خطرناکترین عملیات هلیپرد یا نجات خلبان در خاک دشمن(برترو بهتراز نجات امریکاییها)",
-      "sender_name": "AHIL",
-      "category_id": 2,
-      "duration": 127,
-      "visit_count": 46,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T05:36:02.968Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T05:36:02.968Z",
-          "value": 46
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "خلبان",
-          "trendTitle": "خلبان",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 7 Dec 2026 19:40:00 -0800",
-          "trendKeywords": [
-            "خلبان"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T05:36:04.852Z"
     },
     "5b4SMJZ": {
       "video_code": "5b4SMJZ",
@@ -107102,7 +106961,7 @@
       "visit_count": 33,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T19:35:16.898Z",
+      "lastMetricsFetchedAt": "2026-12-16T20:45:10.784Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -107118,6 +106977,10 @@
         },
         {
           "at": "2026-12-16T19:35:16.898Z",
+          "value": 33
+        },
+        {
+          "at": "2026-12-16T20:45:10.784Z",
           "value": 33
         }
       ],
@@ -107159,7 +107022,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T19:35:46.785Z",
+      "lastTrendMatchedAt": "2026-12-16T20:45:32.602Z",
       "commentMetricHistory": []
     },
     "qe9Wr5f": {
@@ -148551,7 +148414,7 @@
       "visit_count": 25,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T19:35:16.898Z",
+      "lastMetricsFetchedAt": "2026-12-16T20:45:10.784Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -148563,6 +148426,10 @@
         },
         {
           "at": "2026-12-16T19:35:16.898Z",
+          "value": 25
+        },
+        {
+          "at": "2026-12-16T20:45:10.784Z",
           "value": 25
         }
       ],
@@ -148593,7 +148460,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T19:35:46.784Z",
+      "lastTrendMatchedAt": "2026-12-16T20:45:32.601Z",
       "commentMetricHistory": []
     },
     "3xAvR4i": {
@@ -148757,7 +148624,7 @@
       "visit_count": 27,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T19:35:16.898Z",
+      "lastMetricsFetchedAt": "2026-12-16T20:45:10.784Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -148769,6 +148636,10 @@
         },
         {
           "at": "2026-12-16T19:35:16.898Z",
+          "value": 27
+        },
+        {
+          "at": "2026-12-16T20:45:10.784Z",
           "value": 27
         }
       ],
@@ -148799,7 +148670,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T19:35:46.784Z",
+      "lastTrendMatchedAt": "2026-12-16T20:45:32.601Z",
       "commentMetricHistory": []
     },
     "b9GbyFa": {
@@ -236555,7 +236426,7 @@
       "visit_count": 41,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T15:18:10.330Z",
+      "lastMetricsFetchedAt": "2026-12-16T20:45:14.127Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -236563,6 +236434,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-16T15:18:10.330Z",
+          "value": 41
+        },
+        {
+          "at": "2026-12-16T20:45:14.127Z",
           "value": 41
         }
       ],
@@ -236580,9 +236455,20 @@
             "ایران"
           ],
           "page": 5
+        },
+        {
+          "query": "عباس جدیدی",
+          "trendTitle": "عباس جدیدی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Wed, 16 Dec 2026 11:10:00 -0800",
+          "trendKeywords": [
+            "عباس",
+            "جدیدی"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T15:18:44.340Z"
+      "lastTrendMatchedAt": "2026-12-16T20:45:32.605Z"
     },
     "x59pv1F": {
       "video_code": "x59pv1F",
@@ -238712,7 +238598,7 @@
       "visit_count": 32,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T19:35:16.898Z",
+      "lastMetricsFetchedAt": "2026-12-16T20:45:10.784Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -238720,6 +238606,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-16T19:35:16.898Z",
+          "value": 32
+        },
+        {
+          "at": "2026-12-16T20:45:10.784Z",
           "value": 32
         }
       ],
@@ -238740,7 +238630,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T19:35:46.784Z"
+      "lastTrendMatchedAt": "2026-12-16T20:45:32.600Z"
     },
     "Zq1fBp6": {
       "video_code": "Zq1fBp6",
@@ -238751,7 +238641,7 @@
       "visit_count": 23,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T19:35:16.898Z",
+      "lastMetricsFetchedAt": "2026-12-16T20:45:10.784Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -238759,6 +238649,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-16T19:35:16.898Z",
+          "value": 23
+        },
+        {
+          "at": "2026-12-16T20:45:10.784Z",
           "value": 23
         }
       ],
@@ -238779,7 +238673,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T19:35:46.784Z"
+      "lastTrendMatchedAt": "2026-12-16T20:45:32.601Z"
     },
     "vMGirCj": {
       "video_code": "vMGirCj",
@@ -238790,7 +238684,7 @@
       "visit_count": 59,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-16T19:35:18.398Z",
+      "lastMetricsFetchedAt": "2026-12-16T20:45:15.138Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -238798,6 +238692,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-16T19:35:18.398Z",
+          "value": 59
+        },
+        {
+          "at": "2026-12-16T20:45:15.138Z",
           "value": 59
         }
       ],
@@ -238818,7 +238716,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T19:35:46.785Z"
+      "lastTrendMatchedAt": "2026-12-16T20:45:32.604Z"
     },
     "eoVRMFs": {
       "video_code": "eoVRMFs",
@@ -238868,7 +238766,7 @@
       "visit_count": 54,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-16T19:35:21.204Z",
+      "lastMetricsFetchedAt": "2026-12-16T20:45:15.138Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -238876,6 +238774,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-16T19:35:21.204Z",
+          "value": 54
+        },
+        {
+          "at": "2026-12-16T20:45:15.138Z",
           "value": 54
         }
       ],
@@ -238896,7 +238798,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T19:35:46.786Z"
+      "lastTrendMatchedAt": "2026-12-16T20:45:32.604Z"
     },
     "Ec6B5W5": {
       "video_code": "Ec6B5W5",
@@ -238907,7 +238809,7 @@
       "visit_count": 46,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-16T19:35:21.204Z",
+      "lastMetricsFetchedAt": "2026-12-16T20:45:15.138Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -238915,6 +238817,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-16T19:35:21.204Z",
+          "value": 46
+        },
+        {
+          "at": "2026-12-16T20:45:15.138Z",
           "value": 46
         }
       ],
@@ -238935,7 +238841,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T19:35:46.786Z"
+      "lastTrendMatchedAt": "2026-12-16T20:45:32.604Z"
     },
     "cHCUdnV": {
       "video_code": "cHCUdnV",
@@ -240302,8 +240208,203 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-16T20:25:44.426Z"
+    },
+    "LMHfSUJ": {
+      "video_code": "LMHfSUJ",
+      "title": "شعرخوانی امیر جدیدی بازیگر",
+      "sender_name": "دی",
+      "category_id": 3,
+      "duration": 44,
+      "visit_count": 162,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-16T20:45:14.127Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-16T20:45:14.127Z",
+          "value": 162
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "عباس جدیدی",
+          "trendTitle": "عباس جدیدی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Wed, 16 Dec 2026 11:10:00 -0800",
+          "trendKeywords": [
+            "عباس",
+            "جدیدی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-16T20:45:32.605Z"
+    },
+    "9SqpIV9": {
+      "video_code": "9SqpIV9",
+      "title": "تریلر جدیدی از انیمه The Apothecary Diaries: The Late Lady’s Treasure منتشر شد",
+      "sender_name": "عباس",
+      "category_id": 21,
+      "duration": 94,
+      "visit_count": 28,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-16T20:45:14.127Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-16T20:45:14.127Z",
+          "value": 28
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "عباس جدیدی",
+          "trendTitle": "عباس جدیدی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Wed, 16 Dec 2026 11:10:00 -0800",
+          "trendKeywords": [
+            "عباس",
+            "جدیدی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-16T20:45:32.605Z"
+    },
+    "ekD2vSU": {
+      "video_code": "ekD2vSU",
+      "title": "آهنگ عباس عباسی_ای بی خبر",
+      "sender_name": "منتخب فیلو¹✅",
+      "category_id": 9,
+      "duration": 220,
+      "visit_count": 37,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-16T20:45:14.127Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-16T20:45:14.127Z",
+          "value": 37
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "عباس جدیدی",
+          "trendTitle": "عباس جدیدی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Wed, 16 Dec 2026 11:10:00 -0800",
+          "trendKeywords": [
+            "عباس",
+            "جدیدی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-16T20:45:32.605Z"
+    },
+    "4diSwyr": {
+      "video_code": "4diSwyr",
+      "title": "آقا عباس دانشگردرد را انسان بی هوش نمی کشَد؛انسان خواب نمی فهمد",
+      "sender_name": "شهید عباس دانشگر",
+      "category_id": 6,
+      "duration": 10,
+      "visit_count": 68,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-16T20:45:14.127Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-16T20:45:14.127Z",
+          "value": 68
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "عباس جدیدی",
+          "trendTitle": "عباس جدیدی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Wed, 16 Dec 2026 11:10:00 -0800",
+          "trendKeywords": [
+            "عباس",
+            "جدیدی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-16T20:45:32.606Z"
+    },
+    "t2vphW1": {
+      "video_code": "t2vphW1",
+      "title": "✅آهنگ عباس قادری نمیخوامت مگه زوره Abbas Ghaderi – Nemikhamet Mage Zore",
+      "sender_name": "🌺 ثـــریا 🌺",
+      "category_id": 9,
+      "duration": 310,
+      "visit_count": 228,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-16T20:45:15.611Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-16T20:45:15.611Z",
+          "value": 228
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "عباس جدیدی",
+          "trendTitle": "عباس جدیدی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Wed, 16 Dec 2026 11:10:00 -0800",
+          "trendKeywords": [
+            "عباس",
+            "جدیدی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-16T20:45:32.606Z"
     }
   },
-  "totalPagesFetched": 56894,
-  "totalVideosSeen": 735083
+  "totalPagesFetched": 56926,
+  "totalVideosSeen": 735443
 }
