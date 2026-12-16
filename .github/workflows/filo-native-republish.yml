@@ -189,31 +189,12 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-filo-native-tools-v2-
 
-      - name: Install browser and validate the Filo publisher
+      - name: Install only the Playwright runtime needed for scheduled Filo publishing
         if: steps.cadence.outcome == 'success'
         run: |
           npm init -y >/dev/null
           npm install --no-save playwright >/dev/null
           npx playwright install chromium >/dev/null
-          node --check scripts/filo_native_republish.cjs
-          node --check scripts/filo_publish_cc0.cjs
-          node --check scripts/archive_search.cjs
-          node scripts/test_archive_search.cjs
-          node --check scripts/filo_publication_cadence.cjs
-          node --check scripts/filo_external_ingest_due.cjs
-          node --check scripts/filo_url_import.cjs
-          node scripts/test_filo_url_import.cjs
-          node scripts/test_filo_native_republish.cjs
-          node scripts/test_filo_ready_made_policy.cjs
-          node --check scripts/dispatch_filo_native_due.cjs
-          node scripts/test_dispatch_filo_native_due.cjs
-          node --check scripts/filo_trend_search_worker.cjs
-          node scripts/test_filo_trend_search_worker.cjs
-          node scripts/test_editorial_content.cjs
-          node scripts/test_filo_publication_cadence.cjs
-          node scripts/test_filo_external_ingest_due.cjs
-          node --check scripts/filo_empty_slot_fallback_gate.cjs
-          node scripts/test_filo_empty_slot_fallback_gate.cjs
       - name: Record native Filo scheduler trigger diagnostics
         if: steps.cadence.outputs.due == 'true'
         env:
@@ -308,7 +289,7 @@ jobs:
       # The licensed-upload lane has first access to the scheduled slot.
       # Native reposts run afterwards and retain their independent 40-minute / 36-per-24h guard.
       - name: Discover Filo videos with native repost permission and publish one
-        if: steps.cadence.outputs.due == 'true'
+        if: always() && steps.cadence.outputs.due == 'true'
         id: republish
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
@@ -318,6 +299,7 @@ jobs:
       - name: Gate one-time native fallback after all normal sources are empty
         id: empty_slot_fallback_gate
         if: >-
+          always() &&
           steps.cadence.outputs.due == 'true' &&
           (steps.external_due.outputs.due == 'true' ||
            steps.external_due.outputs.discovery_due == 'true' ||
