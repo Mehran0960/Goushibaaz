@@ -243,7 +243,7 @@ jobs:
           FILO_PASS: ${{ secrets.FILO_PASS }}
         run: node scripts/filo_native_republish.cjs
 
-      - name: Check independent 15-minute licensed fresh-upload slot
+      - name: Check independent 10-minute licensed fresh-upload slot
         if: steps.cadence.outputs.due == 'true'
         id: licensed_upload_due
         run: node scripts/filo_licensed_upload_due.cjs
