@@ -11,9 +11,9 @@ const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay
 const { discoverPexelsCandidates, PEXELS_LICENSE_URL } = require('./pexels_source.cjs');
 const { buildInternetArchiveSearchQuery } = require('./archive_search.cjs');
 const {
-  DEFAULT_MIN_PUBLICATION_GAP_MS,
-  DEFAULT_MAX_DAILY_PUBLICATIONS,
-  evaluatePublicationCadence
+  DEFAULT_MIN_LICENSED_UPLOAD_GAP_MS,
+  DEFAULT_MIN_CROSS_LANE_PUBLICATION_GAP_MS,
+  evaluateLicensedUploadCadence
 } = require('./filo_publication_cadence.cjs');
 const { inspectFiloUrlImportCandidate, isVerticalMediaForUrlImport } = require('./filo_url_import.cjs');
 const { validateFiloPublishFlags, readNestedPublishField, readPublishFlag } = require('./filo_publish_flags.cjs');
@@ -52,8 +52,8 @@ const COVER_HEIGHT = Number(FILO_PROFILE.cover_height) || 1280;
 const WORK_HEIGHT = 1080;
 const WORK_WIDTH = Math.round(WORK_HEIGHT * TARGET_WIDTH / TARGET_HEIGHT);
 // Fail closed on reuse rights: item-level CC0 1.0, CC BY 4.0 or CC BY-SA 4.0 metadata is required; Pexels remains separately opt-in.
-const MAX_DAILY_PUBLICATIONS = DEFAULT_MAX_DAILY_PUBLICATIONS;
-const MIN_PUBLICATION_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
+const MIN_LICENSED_UPLOAD_GAP_MS = DEFAULT_MIN_LICENSED_UPLOAD_GAP_MS;
+const CROSS_LANE_PUBLICATION_GAP_MS = DEFAULT_MIN_CROSS_LANE_PUBLICATION_GAP_MS;
 const MIN_DURATION_SECONDS = 8;
 const MAX_DURATION_SECONDS = 180;
 const ACTIVE_SOURCE_STATUSES = new Set([
@@ -311,32 +311,33 @@ function publicationCadenceDecision(state, now = new Date()) {
     nativeState = JSON.parse(fs.readFileSync(path.join('state', 'filo-native-republished.json'), 'utf8'));
     if (!Array.isArray(nativeState.posts)) nativeState.posts = [];
   } catch {
-    // The native ledger may not exist on a first deployment; the external ledger remains active.
+    // Native ledger is optional on first setup; the licensed upload ledger remains independent.
   }
 
   const nowMs = now instanceof Date ? now.getTime() : Number(now);
-  const cadence = evaluatePublicationCadence({
+  const cadence = evaluateLicensedUploadCadence({
     nativePosts: nativeState.posts,
     externalPosts: Array.isArray(state.posts) ? state.posts : [],
     now: nowMs,
-    minGapMs: MIN_PUBLICATION_GAP_MS,
-    maxDaily: MAX_DAILY_PUBLICATIONS
+    minGapMs: MIN_LICENSED_UPLOAD_GAP_MS,
+    crossLaneGapMs: CROSS_LANE_PUBLICATION_GAP_MS
   });
-  const quotaRetryAt = Date.parse(
-    nativeState.accountRepublishQuotaCooldown && nativeState.accountRepublishQuotaCooldown.retryAfterAt || ''
+  const retryAt = Date.parse(
+    state.licensedUploadCooldown && state.licensedUploadCooldown.retryAfterAt || ''
   );
-  if (Number.isFinite(quotaRetryAt) && quotaRetryAt > nowMs) {
+  if (Number.isFinite(retryAt) && retryAt > nowMs) {
     return {
       ...cadence,
       allowed: false,
-      status: 'filo_account_republish_quota_cooldown',
-      maxDaily: MAX_DAILY_PUBLICATIONS,
-      nextAllowedAt: new Date(quotaRetryAt).toISOString()
+      status: 'filo_licensed_upload_rate_limit_cooldown',
+      nextAllowedAt: new Date(retryAt).toISOString(),
+      remainingMs: retryAt - nowMs
     };
   }
   return {
     ...cadence,
-    maxDaily: MAX_DAILY_PUBLICATIONS,
+    todayCount: cadence.uploadOperations24h,
+    maxDaily: null,
     nextAllowedAt: cadence.nextAllowedAt
   };
 }
@@ -1370,9 +1371,9 @@ async function main() {
     console.log('FILO_PUBLISH_RESULT', JSON.stringify({
       status: cadence.status,
       todayCount: cadence.todayCount,
-      maxDaily: cadence.maxDaily,
+      maxDaily: null,
       nextAllowedAt: cadence.nextAllowedAt || null,
-      note: 'The shared safety ceiling is 36 publication operations in any rolling 24-hour window across native and licensed external paths. Rejected, pending and unconfirmed attempts also consume the local ceiling.'
+      note: 'Licensed fresh uploads use an independent minimum 15-minute interval and a short cross-lane safety gap. They do not consume the native Filo repost ceiling of 36 operations per rolling 24 hours; any platform-side rate limit remains authoritative.'
     }));
     return;
   }
