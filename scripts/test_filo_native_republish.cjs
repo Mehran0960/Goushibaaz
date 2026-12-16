@@ -65,6 +65,8 @@ const {
   extractFreshGlobalSearchCandidates,
   update24HourCandidateCatalog,
   candidateAccelerationEvidence,
+  candidateViralOpportunity,
+  candidateMomentumScore,
   candidateRecencyMomentumEvidence,
   isPermissionHintFallbackCandidate,
   absoluteEngagementSnapshot,
@@ -807,6 +809,89 @@ const unknownThird = rankCandidatesByMomentum([
 ], windowMomentumState, ageWindowNow + 10*60*1000);
 assert.equal(unknownThird.length, 0,
   'unknown-age sources must never enter automatic publication, even after three metric samples');
+
+const earlyViralOpportunity = candidateViralOpportunity({
+  playMetric:{available:true,value:300},
+  viewMetric:{available:false,value:null},
+  recencyMomentumEvidence:{passed:true,metric:'plays'},
+  momentum:{playsPerMinute:0.18,playsSampleCount:4,sampleCount:4,playsAccelerationAvailable:false}
+});
+assert.equal(earlyViralOpportunity.level,'early_signal',
+  '0.18 observed plays per minute is a modest early signal, not a strong viral candidate');
+assert.ok(earlyViralOpportunity.score > 0,
+  'a measured positive velocity must receive a momentum score even before acceleration is measurable');
+assert.equal(earlyViralOpportunity.accelerationAvailable,false);
+const breakoutViralOpportunity = candidateViralOpportunity({
+  playMetric:{available:true,value:300},
+  viewMetric:{available:true,value:900},
+  recencyMomentumEvidence:{passed:true,metric:'plays'},
+  momentum:{
+    playsPerMinute:0.18,playsSampleCount:4,
+    viewsPerMinute:6,viewsSampleCount:4,sampleCount:4,
+    playsAccelerationAvailable:false,viewsAccelerationAvailable:false
+  }
+});
+assert.equal(breakoutViralOpportunity.level,'breakout');
+assert.equal(breakoutViralOpportunity.metric,'views',
+  'viral triage must consider the strongest measured reach metric, not only the primary eligibility metric');
+assert.ok(candidateMomentumScore({
+  accelerationEvidence:{passed:true,metric:'plays',accelerationAvailable:false},
+  momentum:{playsPerMinute:0.18}
+}) > 0,'positive measured velocity must not be assigned a zero momentum score when acceleration is unavailable');
+
+const viralRankingNow = Date.parse('2026-12-16T18:00:00.000Z');
+const viralRankingState = {
+  candidateMomentum:{},
+  posts:Array.from({length:4},(_,index)=>({
+    sourceTitle:'یک کلیپ طنز و خنده',
+    repostTitle:'یک کلیپ طنز و خنده',
+    feedTagLabel:'طنز',
+    status:'public_verified',
+    submittedAt:new Date(viralRankingNow-(index+1)*60*60*1000).toISOString()
+  }))
+};
+const measuredRate = velocity => ({
+  playsPerMinute:velocity,
+  viewsPerMinute:velocity,
+  playsAccelerationPerMinute:0,
+  viewsAccelerationPerMinute:0,
+  playsAccelerationAvailable:false,
+  viewsAccelerationAvailable:false,
+  playsAvailable:true,
+  viewsAvailable:true,
+  playCounterPresent:true,
+  playsSampleCount:6,
+  viewsSampleCount:6,
+  sampleCount:6
+});
+const viralPriorityRank = rankCandidatesByMomentum([
+  {
+    video_code:'HighMomentumComedy01',
+    title:'کلیپ کوتاه طنز و خنده',
+    feed_tag_label:'طنز',
+    create_date:new Date(viralRankingNow-2*60*60*1000).toISOString(),
+    play_count:100,
+    visit_count:200,
+    duration:25
+  },
+  {
+    video_code:'LowMomentumFood01',
+    title:'آموزش آشپزی کوتاه و ساده',
+    feed_tag_label:'آشپزی',
+    create_date:new Date(viralRankingNow-2*60*60*1000).toISOString(),
+    play_count:100,
+    visit_count:200,
+    duration:25
+  }
+],viralRankingState,viralRankingNow,{},{
+  HighMomentumComedy01:measuredRate(1.5),
+  LowMomentumFood01:measuredRate(0.18)
+});
+assert.deepEqual(viralPriorityRank.map(entry=>entry.item.video_code),
+  ['HighMomentumComedy01','LowMomentumFood01'],
+  'a materially faster-growing clip must outrank a less-repeated topic; diversity must not hide a stronger viral signal');
+assert.equal(viralPriorityRank[0].viralOpportunity.level,'emerging');
+assert.equal(viralPriorityRank[1].viralOpportunity.level,'early_signal');
 
 const recencyFresh = candidateRecencyMomentumEvidence({
   ageHours: 4,

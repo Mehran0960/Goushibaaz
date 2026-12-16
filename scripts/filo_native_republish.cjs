@@ -141,6 +141,10 @@ const MIN_STALE_MEASURED_VELOCITY_PER_MINUTE = 0.08; // Back-catalog items (>72h
 const MIN_SHARES_VELOCITY_PER_MINUTE = 1 / 60;
 // Likes are a fourth-tier signal: lower priority than play, view and share velocity.
 const MIN_LIKES_VELOCITY_PER_MINUTE = 0.1; // 6 likes per hour.
+// Reach-velocity bands are ranking/reporting heuristics only; they never grant publish eligibility.
+const VIRAL_EMERGING_VELOCITY_PER_MINUTE = 0.5; // 30 observed plays/views per hour.
+const VIRAL_STRONG_VELOCITY_PER_MINUTE = 2; // 120 per hour.
+const VIRAL_BREAKOUT_VELOCITY_PER_MINUTE = 5; // 300 per hour.
 // A recent-only fallback prevents missing counters from blocking every publication.
 const NO_METRICS_FALLBACK_MAX_AGE_HOURS = 24;
 const MAX_NO_METRICS_FALLBACK_CANDIDATES = 12;
@@ -1337,26 +1341,127 @@ function summarizeTopicDemand(entries) {
   return result;
 }
 
+function candidateViralOpportunity(entry) {
+  const momentum = entry && entry.momentum && typeof entry.momentum === 'object'
+    ? entry.momentum : {};
+  const gate = entry && entry.recencyMomentumEvidence;
+  if (!gate || gate.passed !== true || !['plays', 'views'].includes(gate.metric)) {
+    return {
+      tier: -1,
+      level: 'unmeasured',
+      metric: null,
+      velocityPerMinute: null,
+      accelerationPerMinute: null,
+      accelerationAvailable: false,
+      sampleCount: 0,
+      score: 0
+    };
+  }
+  const candidates = [];
+  const add = (metric, available, stalled, velocityValue, sampleValue, accelerationAvailable, accelerationValue) => {
+    const velocity = velocityValue == null ? NaN : Number(velocityValue);
+    const samples = Math.trunc(num(sampleValue, 0));
+    if (available !== true || stalled === true || samples < MIN_ACCELERATION_SAMPLES ||
+        !Number.isFinite(velocity) || velocity <= 0) return;
+    const acceleration = accelerationValue == null ? NaN : Number(accelerationValue);
+    candidates.push({
+      metric,
+      velocityPerMinute: velocity,
+      sampleCount: samples,
+      accelerationAvailable: accelerationAvailable === true && Number.isFinite(acceleration),
+      accelerationPerMinute: accelerationAvailable === true && Number.isFinite(acceleration)
+        ? acceleration : null
+    });
+  };
+  add('plays', Boolean(entry && entry.playMetric && entry.playMetric.available),
+    entry && entry.playCounterZeroStalled === true, momentum.playsPerMinute,
+    momentum.playsSampleCount ?? momentum.sampleCount, momentum.playsAccelerationAvailable,
+    momentum.playsAccelerationPerMinute);
+  add('views', Boolean(entry && entry.viewMetric && entry.viewMetric.available),
+    entry && entry.viewCounterStalled === true, momentum.viewsPerMinute,
+    momentum.viewsSampleCount ?? momentum.sampleCount, momentum.viewsAccelerationAvailable,
+    momentum.viewsAccelerationPerMinute ?? momentum.accelerationPerMinute);
+
+  candidates.sort((a, b) =>
+    b.velocityPerMinute - a.velocityPerMinute ||
+    num(b.accelerationPerMinute, 0) - num(a.accelerationPerMinute, 0)
+  );
+  const strongest = candidates[0];
+  if (!strongest) {
+    return {
+      tier: -1,
+      level: 'unmeasured',
+      metric: null,
+      velocityPerMinute: null,
+      accelerationPerMinute: null,
+      accelerationAvailable: false,
+      sampleCount: 0,
+      score: 0
+    };
+  }
+
+  const velocity = strongest.velocityPerMinute;
+  const tier = velocity >= VIRAL_BREAKOUT_VELOCITY_PER_MINUTE ? 3
+    : velocity >= VIRAL_STRONG_VELOCITY_PER_MINUTE ? 2
+      : velocity >= VIRAL_EMERGING_VELOCITY_PER_MINUTE ? 1 : 0;
+  const level = tier === 3 ? 'breakout'
+    : tier === 2 ? 'strong'
+      : tier === 1 ? 'emerging' : 'early_signal';
+  const velocityScore = logScaleScore(velocity, 20);
+  const accelerationScore = strongest.accelerationAvailable
+    ? logScaleScore(Math.max(0, strongest.accelerationPerMinute), 1) : null;
+  const score = accelerationScore === null
+    ? velocityScore
+    : 0.85 * velocityScore + 0.15 * accelerationScore;
+  return {
+    ...strongest,
+    tier,
+    level,
+    score: Math.round(score * 100) / 100
+  };
+}
+
 function candidateMomentumScore(entry) {
   const evidence = entry && entry.accelerationEvidence;
-  if (!evidence || evidence.accelerationAvailable !== true || evidence.passed !== true) return 0;
-  if (evidence.metric === 'plays') {
-    return 0.70 * logScaleScore(entry.momentum.playsPerMinute, 20) +
-      0.30 * logScaleScore(Math.max(0, entry.momentum.playsAccelerationPerMinute), 5);
+  if (!evidence || evidence.passed !== true) return 0;
+  const momentum = entry.momentum || {};
+  const config = {
+    plays: {
+      velocity: momentum.playsPerMinute,
+      acceleration: momentum.playsAccelerationPerMinute,
+      velocityCeiling: 20,
+      accelerationCeiling: 5
+    },
+    views: {
+      velocity: momentum.viewsPerMinute,
+      acceleration: momentum.viewsAccelerationPerMinute ?? momentum.accelerationPerMinute,
+      velocityCeiling: 20,
+      accelerationCeiling: 5
+    },
+    shares: {
+      velocity: momentum.sharesPerMinute,
+      acceleration: momentum.sharesAccelerationPerMinute,
+      velocityCeiling: 1,
+      accelerationCeiling: 0.25
+    },
+    likes: {
+      velocity: momentum.likesPerMinute,
+      acceleration: momentum.likesAccelerationPerMinute,
+      velocityCeiling: 10,
+      accelerationCeiling: 2
+    }
+  }[evidence.metric];
+  if (!config) return 0;
+  const velocity = Number(config.velocity);
+  if (!Number.isFinite(velocity) || velocity <= 0) return 0;
+  const velocityScore = logScaleScore(velocity, config.velocityCeiling);
+  const acceleration = Number(config.acceleration);
+  // A missing acceleration sample must not erase already verified positive velocity.
+  if (evidence.accelerationAvailable !== true || !Number.isFinite(acceleration)) {
+    return velocityScore;
   }
-  if (evidence.metric === 'views') {
-    return 0.70 * logScaleScore(entry.momentum.viewsPerMinute, 20) +
-      0.30 * logScaleScore(Math.max(0, entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute), 5);
-  }
-  if (evidence.metric === 'shares') {
-    return 0.70 * logScaleScore(entry.momentum.sharesPerMinute, 1) +
-      0.30 * logScaleScore(Math.max(0, entry.momentum.sharesAccelerationPerMinute), 0.25);
-  }
-  if (evidence.metric === 'likes') {
-    return 0.70 * logScaleScore(entry.momentum.likesPerMinute, 10) +
-      0.30 * logScaleScore(Math.max(0, entry.momentum.likesAccelerationPerMinute), 2);
-  }
-  return 0;
+  return 0.70 * velocityScore +
+    0.30 * logScaleScore(Math.max(0, acceleration), config.accelerationCeiling);
 }
 
 function isInsufficientAccelerationSampleReason(reason) {
@@ -2568,6 +2673,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'views' ? 3
         : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'shares' ? 2
           : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'likes' ? 1 : 0;
+    entry.viralOpportunity = candidateViralOpportunity(entry);
     entry.momentumScore = candidateMomentumScore(entry);
     return entry;
   }).filter(entry => {
@@ -2613,26 +2719,32 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       rankingScore: Math.round(rankingScore * 100) / 100
     };
   }).sort((a, b) => {
-    // Try the least-repeated topics from the latest twelve successful submissions first.
-    // This is a soft order, not a music blacklist: remaining eligible music can still publish.
-    const recentCountA = Number(a.recentTopicCount) || 0;
-    const recentCountB = Number(b.recentTopicCount) || 0;
-    if (recentCountA !== recentCountB) return recentCountA - recentCountB;
-
-    // Among equally repeated topics, verified play velocity leads, then view fallback;
-    // measured acceleration and editorial evidence break ties.
-    if (a.rankingTier !== b.rankingTier) return b.rankingTier - a.rankingTier;
-    if (a.rankingTier > 0) {
-      const velocityA = num(a.accelerationEvidence && a.accelerationEvidence.velocityPerMinute, -1);
-      const velocityB = num(b.accelerationEvidence && b.accelerationEvidence.velocityPerMinute, -1);
-      const relativeVelocityGap = Math.abs(velocityA - velocityB) /
-        Math.max(Math.abs(velocityA), Math.abs(velocityB), 0.0001);
-      // Growth remains decisive when one candidate is clearly stronger.
-      // Within a 20% velocity band, prefer a topic not already dominating recent posts.
+    // Measured reach velocity leads: underused topics must never outrank a materially
+    // faster-growing video. Plays and views are both considered for viral triage.
+    const viralA = a.viralOpportunity || { tier: -1, velocityPerMinute: null, accelerationPerMinute: null };
+    const viralB = b.viralOpportunity || { tier: -1, velocityPerMinute: null, accelerationPerMinute: null };
+    if (viralA.tier !== viralB.tier) return viralB.tier - viralA.tier;
+    const viralVelocityA = num(viralA.velocityPerMinute, -1);
+    const viralVelocityB = num(viralB.velocityPerMinute, -1);
+    if (viralVelocityA !== viralVelocityB) {
+      const relativeVelocityGap = Math.abs(viralVelocityA - viralVelocityB) /
+        Math.max(Math.abs(viralVelocityA), Math.abs(viralVelocityB), 0.0001);
+      // Topic diversity only breaks a near-tie; it cannot beat a materially stronger trend.
       if (relativeVelocityGap <= 0.20 &&
           a.recentCategoryPenalty !== b.recentCategoryPenalty) {
         return a.recentCategoryPenalty - b.recentCategoryPenalty;
       }
+      return viralVelocityB - viralVelocityA;
+    }
+    const viralAccelerationA = num(viralA.accelerationPerMinute, 0);
+    const viralAccelerationB = num(viralB.accelerationPerMinute, 0);
+    if (viralAccelerationA !== viralAccelerationB) return viralAccelerationB - viralAccelerationA;
+
+    // If reach is unavailable, preserve the native play > view > share > like evidence order.
+    if (a.rankingTier !== b.rankingTier) return b.rankingTier - a.rankingTier;
+    if (a.rankingTier > 0) {
+      const velocityA = num(a.accelerationEvidence && a.accelerationEvidence.velocityPerMinute, -1);
+      const velocityB = num(b.accelerationEvidence && b.accelerationEvidence.velocityPerMinute, -1);
       if (velocityA !== velocityB) return velocityB - velocityA;
       const accelerationA = num(a.accelerationEvidence && a.accelerationEvidence.accelerationPerMinute, 0);
       const accelerationB = num(b.accelerationEvidence && b.accelerationEvidence.accelerationPerMinute, 0);
@@ -2647,6 +2759,8 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     }
     if (a.playMetric.value !== b.playMetric.value) return b.playMetric.value - a.playMetric.value;
     if (a.viewMetric.value !== b.viewMetric.value) return b.viewMetric.value - a.viewMetric.value;
+    // Diversity remains useful after measured momentum and the primary quality score.
+    if (a.recentTopicCount !== b.recentTopicCount) return a.recentTopicCount - b.recentTopicCount;
     return b.audienceFitScore - a.audienceFitScore ||
       a.recentCategoryPenalty - b.recentCategoryPenalty ||
       b.durationPreferenceScore - a.durationPreferenceScore ||
@@ -6009,6 +6123,31 @@ async function main() {
       recentFreshnessFallbackFeedPermissionHintRequired: false,
       recentFreshnessFallbackIsNotPublicationAuthorization: true,
       candidatesEvaluated: ranked.length,
+      viralOpportunityThresholdsPerMinute: {
+        emerging: VIRAL_EMERGING_VELOCITY_PER_MINUTE,
+        strong: VIRAL_STRONG_VELOCITY_PER_MINUTE,
+        breakout: VIRAL_BREAKOUT_VELOCITY_PER_MINUTE
+      },
+      viralOpportunityCounts: {
+        earlySignal: ranked.filter(entry => entry.viralOpportunity && entry.viralOpportunity.tier === 0).length,
+        emerging: ranked.filter(entry => entry.viralOpportunity && entry.viralOpportunity.tier === 1).length,
+        strong: ranked.filter(entry => entry.viralOpportunity && entry.viralOpportunity.tier === 2).length,
+        breakout: ranked.filter(entry => entry.viralOpportunity && entry.viralOpportunity.tier === 3).length,
+        unmeasured: ranked.filter(entry => !entry.viralOpportunity || entry.viralOpportunity.tier < 0).length
+      },
+      topViralOpportunities: ranked
+        .filter(entry => entry.viralOpportunity && entry.viralOpportunity.tier >= 0)
+        .slice(0, 10)
+        .map(entry => ({
+          code: String(entry.item.video_code),
+          title: String(entry.item.title || '').slice(0, 160),
+          level: entry.viralOpportunity.level,
+          metric: entry.viralOpportunity.metric,
+          velocityPerMinute: entry.viralOpportunity.velocityPerMinute,
+          accelerationPerMinute: entry.viralOpportunity.accelerationPerMinute,
+          score: entry.viralOpportunity.score,
+          sampleCount: entry.viralOpportunity.sampleCount
+        })),
       candidatesBelowMinimumVelocity: ranked.filter(entry =>
         entry.recencyMomentumEvidence.reason === 'age_adjusted_velocity_below_minimum'
       ).length,
@@ -6586,6 +6725,11 @@ async function main() {
       durationPreferenceScore: selected.durationPreferenceScore,
       momentumScore: Math.round(selected.momentumScore * 100) / 100,
       rankingScore: selected.rankingScore,
+      viralOpportunityLevel: selected.viralOpportunity && selected.viralOpportunity.level || 'unmeasured',
+      viralOpportunityMetric: selected.viralOpportunity && selected.viralOpportunity.metric || null,
+      viralOpportunityVelocityPerMinute: selected.viralOpportunity && selected.viralOpportunity.velocityPerMinute,
+      viralOpportunityAccelerationPerMinute: selected.viralOpportunity && selected.viralOpportunity.accelerationPerMinute,
+      viralOpportunityScore: selected.viralOpportunity && selected.viralOpportunity.score || 0,
       playCounterPresent: selected.momentum.playCounterPresent === true,
       playsPerMinute: selected.momentum.playsPerMinute,
       playAccelerationPerMinute: selected.momentum.playsAccelerationPerMinute || 0,
@@ -6757,6 +6901,8 @@ module.exports = {
   extractFreshGlobalSearchCandidates,
   update24HourCandidateCatalog,
   candidateAccelerationEvidence,
+  candidateViralOpportunity,
+  candidateMomentumScore,
   candidateRecencyMomentumEvidence,
   isPermissionHintFallbackCandidate,
   absoluteEngagementSnapshot,
