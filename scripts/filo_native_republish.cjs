@@ -4014,9 +4014,11 @@ function isPublicationOperation(post) {
 }
 
 function getPublicationOperationTimes(state, now = Date.now(), externalPosts = []) {
+  // Native Filo reposts alone consume the 36-per-rolling-24-hour allowance.
+  // Licensed external uploads have a separate cadence and ledger.
   return getCombinedPublicationOperationTimes({
     nativePosts: state && Array.isArray(state.posts) ? state.posts : [],
-    externalPosts,
+    externalPosts: [],
     now
   });
 }
