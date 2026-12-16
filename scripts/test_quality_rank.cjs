@@ -142,6 +142,9 @@ const trends = buildTrendWeights({
   telegram: {
     a: {
       title: 'آرایشگاه زنونه در برابر آرایشگاه مردونه طنز',
+      velocity_kind: 'observed',
+      velocity_per_hour: 1800,
+      acceleration_per_hour2: 250,
       last_seen_at: new Date(now).toISOString(),
       last_views: 10000,
       history: [
@@ -191,12 +194,60 @@ const acceleratingTrendMatch = scoreCandidate({
   sourceAspectRatio: 0.5625,
   trendSearchTitle: 'Unexpected athletic skill trick shot',
   trendSearchLane: 'skill_or_spectacle',
+  trendSearchVelocity: 250000,
   trendSearchAcceleration: 12000
 });
 assert.ok(acceleratingTrendMatch.score > trendLaneMatch.score,
   'a licensed clip matching an accelerating observed trend should receive an additional ranking bonus');
 assert.ok(acceleratingTrendMatch.reasons.some(reason => reason.startsWith('observed_trend_acceleration:')),
   'the acceleration bonus should be auditable');
+assert.ok(acceleratingTrendMatch.reasons.some(reason => reason.startsWith('observed_related_trend_velocity:')),
+  'measured velocity of a closely matched trend should be auditable separately from the candidate own metrics');
+
+const trendNow = Date.parse('2026-12-16T12:00:00.000Z');
+const trendWeights = buildTrendWeights({
+  social: {
+    observedSocial: {
+      title: 'مهارت ورزشی و حرکت نمایشی',
+      content_lane: 'skill_or_spectacle',
+      velocity_kind: 'observed',
+      velocity_per_hour: 1200,
+      acceleration_per_hour2: 90,
+      last_views: 25000,
+      last_seen_at: new Date(trendNow).toISOString(),
+      history: [
+        { at: new Date(trendNow - 3600000).toISOString(), views: 10000 },
+        { at: new Date(trendNow).toISOString(), views: 25000 }
+      ]
+    },
+    estimatedSocial: {
+      title: 'دستگاه فناوری و ابزار هوشمند',
+      content_lane: 'technology_demo',
+      velocity_kind: 'estimated_from_lifetime_views',
+      velocity_per_hour: 999999,
+      acceleration_per_hour2: 999999,
+      last_views: 999999999,
+      last_seen_at: new Date(trendNow).toISOString(),
+      history: [{ at: new Date(trendNow).toISOString(), views: 999999999 }]
+    }
+  },
+  youtube_cc: {
+    insufficient: {
+      title: 'دستگاه فناوری و ابزار هوشمند',
+      content_lane: 'technology_demo',
+      velocity_kind: 'insufficient_trusted_samples',
+      velocity_per_hour: 500000,
+      acceleration_per_hour2: 500000,
+      last_views: 500000000,
+      last_seen_at: new Date(trendNow).toISOString(),
+      history: [{ at: new Date(trendNow).toISOString(), views: 500000000 }]
+    }
+  }
+}, trendNow);
+assert.ok(trendWeights.sports_skill > 0,
+  'observed social-platform trend velocity and acceleration must contribute to topic weights');
+assert.equal(trendWeights.technology_demo, undefined,
+  'estimated or insufficient-sample popularity must never inflate measured trend weights');
 
 const currentAffairs = scoreCandidate({
   fileTitle: 'Election campaign and political rally footage',

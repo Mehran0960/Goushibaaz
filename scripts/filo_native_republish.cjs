@@ -4014,9 +4014,11 @@ function isPublicationOperation(post) {
 }
 
 function getPublicationOperationTimes(state, now = Date.now(), externalPosts = []) {
+  // Native Filo reposts alone consume the 36-per-rolling-24-hour allowance.
+  // Licensed external uploads have a separate cadence and ledger.
   return getCombinedPublicationOperationTimes({
     nativePosts: state && Array.isArray(state.posts) ? state.posts : [],
-    externalPosts,
+    externalPosts: [],
     now
   });
 }
@@ -4144,28 +4146,77 @@ async function login(page) {
   await page.waitForLoadState('networkidle', { timeout: 10000 }).catch(() => {});
   await sleep(1200);
 
-  const username = await visibleFirst(page, [
+  const passwordForm = password.locator('xpath=ancestor::form[1]');
+  const usernameSelectors = [
     'input[autocomplete="username"]',
     'input[type="tel"]',
     'input[name*="phone" i]',
     'input[name*="mobile" i]',
     'input[placeholder*="شماره"]',
+    'input[placeholder="شماره موبایل یا ایمیل"]',
     'input[placeholder*="موبایل"]',
     'input[placeholder*="ایمیل"]',
     'input[type="email"]',
     'input[name*="user" i]',
     'input[name*="email" i]',
     'input[type="text"]'
-  ]);
+  ];
+  let username = await visibleFirst(passwordForm, usernameSelectors);
+  if (!username) username = await visibleFirst(page, usernameSelectors);
   if (!username) throw new Error('filo_username_field_not_found');
 
   await username.fill(process.env.FILO_USER);
+  await username.dispatchEvent('input').catch(() => {});
+  await username.dispatchEvent('change').catch(() => {});
   await password.fill(process.env.FILO_PASS);
+  await password.dispatchEvent('input').catch(() => {});
+  await password.dispatchEvent('change').catch(() => {});
+  const submit = await visibleFirst(passwordForm, [
+    'button[type="submit"]', 'input[type="submit"]'
+  ]) || await visibleFirst(page, [
+    'button[type="submit"]', 'input[type="submit"]'
+  ]);
+  if (!submit) throw new Error('filo_login_submit_not_found');
+  await username.press('Tab').catch(() => {});
   await password.press('Tab').catch(() => {});
-
-  const submit = await visibleFirst(page, ['button[type="submit"]', 'input[type="submit"]']);
-  if (!submit || !(await submit.isEnabled().catch(() => false))) {
-    throw new Error('filo_login_submit_not_ready');
+  let submitEnabled = false;
+  for (let attempt = 0; attempt < 24; attempt++) {
+    submitEnabled = await submit.isEnabled().catch(() => false);
+    if (submitEnabled) break;
+    await sleep(400);
+  }
+  if (!submitEnabled) {
+    // Retry only via ordinary trusted keyboard input. Never force-click a disabled
+    // submit control or bypass any verification/challenge enforced by Filo.
+    await username.fill('');
+    await username.type(process.env.FILO_USER, { delay: 25 });
+    await password.fill('');
+    await password.type(process.env.FILO_PASS, { delay: 25 });
+    await password.press('Tab').catch(() => {});
+    await sleep(900);
+    for (let attempt = 0; attempt < 16; attempt++) {
+      submitEnabled = await submit.isEnabled().catch(() => false);
+      if (submitEnabled) break;
+      await sleep(350);
+    }
+  }
+  if (!submitEnabled) {
+    const fieldState = await page.locator('input').evaluateAll(nodes => nodes
+      .filter(el => el.offsetParent !== null && ['text','email','tel','password'].includes(el.type))
+      .slice(0, 8)
+      .map(el => ({
+        type: el.type,
+        placeholder: String(el.getAttribute('placeholder') || '').slice(0, 60),
+        required: Boolean(el.required),
+        disabled: Boolean(el.disabled),
+        valid: el.checkValidity(),
+        valueLength: String(el.value || '').length,
+        validationMessage: String(el.validationMessage || '').slice(0, 120)
+      }))).catch(() => []);
+    throw new Error('filo_login_submit_stayed_disabled:' + JSON.stringify({
+      fieldState,
+      ordinaryTypingRetry: true
+    }));
   }
 
   const loginResponsePromise = page.waitForResponse(response => {

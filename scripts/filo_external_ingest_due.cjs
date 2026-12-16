@@ -2,18 +2,15 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
-const {
-  DEFAULT_MIN_PUBLICATION_GAP_MS,
-  DEFAULT_MAX_DAILY_PUBLICATIONS,
-  evaluatePublicationCadence
-} = require('./filo_publication_cadence.cjs');
+const { evaluatePublicationCadence } = require('./filo_publication_cadence.cjs');
+const { activeExternalUploadCooldown } = require('./filo_upload_throttle.cjs');
 
 const NATIVE_REPORT_PATH = path.join('out', 'filo-native-republish.json');
-const NATIVE_STATE_PATH = path.join('state', 'filo-native-republished.json');
 const EXTERNAL_STATE_PATH = path.join('state', 'filo-published.json');
 const SCHEDULE_STATE_PATH = path.join('state', 'filo-external-ingest-schedule.json');
 const GLOBAL_DISCOVERY_SCHEDULE_STATE_PATH = path.join('state', 'filo-global-discovery-schedule.json');
-const EXTERNAL_SCAN_INTERVAL_MS = 15 * 60 * 1000;
+const EXTERNAL_SCAN_INTERVAL_MS = 5 * 60 * 1000;
+const EXTERNAL_MIN_PUBLICATION_GAP_MS = 5 * 60 * 1000;
 const GLOBAL_DISCOVERY_INTERVAL_MS = 15 * 60 * 1000;
 const ORIGINAL_FALLBACK_NATIVE_STATUSES = new Set([
   'no_candidate_passed_measured_velocity_gate',
@@ -41,26 +38,18 @@ function readJson(filePath, fallback = {}) {
 
 function evaluateExternalIngestDue({
   nativeReport,
-  nativeState = {},
   externalState = {},
   scheduleState = {},
   globalDiscoveryScheduleState = {},
   now = Date.now(),
-  minGapMs = DEFAULT_MIN_PUBLICATION_GAP_MS,
   intervalMs = EXTERNAL_SCAN_INTERVAL_MS,
   discoveryIntervalMs = GLOBAL_DISCOVERY_INTERVAL_MS,
   enableOriginalFallback = false
 } = {}) {
   const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
-  const nativeStatus = String(nativeReport && nativeReport.status || '');
-  if (!nativeReport || !NATIVE_REPORT_STATUSES.has(nativeStatus)) {
-    return {
-      due: false,
-      reason: 'native_cycle_report_missing_or_unrecognized',
-      discoveryDue: false,
-      discoveryReason: 'native_cycle_report_missing_or_unrecognized'
-    };
-  }
+  // Licensed external uploads are independent of whether the native repost
+  // cycle ran, found a candidate, or reached its separate repost quota.
+  const nativeStatus = String(nativeReport && nativeReport.status || 'independent_external_cycle');
 
   // Authenticated catalog discovery is read-only and intentionally independent
   // of the publication cooldown and rolling operation cap. Those controls only
@@ -87,28 +76,26 @@ function evaluateExternalIngestDue({
     };
   }
 
-  const quotaRetryAt = Date.parse(
-    nativeState.accountRepublishQuotaCooldown && nativeState.accountRepublishQuotaCooldown.retryAfterAt || ''
-  );
-  if (Number.isFinite(quotaRetryAt) && quotaRetryAt > nowMs) {
+  const cadence = evaluatePublicationCadence({
+    nativePosts: [],
+    externalPosts: externalState.posts,
+    now: nowMs,
+    minGapMs: EXTERNAL_MIN_PUBLICATION_GAP_MS,
+    maxDaily: null
+  });
+  const externalUploadCooldown = activeExternalUploadCooldown(externalState, nowMs);
+  if (externalUploadCooldown) {
     return {
       due: false,
-      reason: 'filo_account_republish_quota_cooldown',
-      retryAfterAt: new Date(quotaRetryAt).toISOString(),
-      nextAllowedAt: new Date(quotaRetryAt).toISOString(),
+      reason: 'filo_external_upload_cooldown',
+      nextAllowedAt: externalUploadCooldown.retryAfterAt,
+      cooldownReason: externalUploadCooldown.reason,
+      cadence,
       originalFallbackDue: false,
       originalFallbackReason: null,
       ...discovery
     };
   }
-
-  const cadence = evaluatePublicationCadence({
-    nativePosts: nativeState.posts,
-    externalPosts: externalState.posts,
-    now: nowMs,
-    minGapMs,
-    maxDaily: DEFAULT_MAX_DAILY_PUBLICATIONS
-  });
   // In-house generic content is not a trend-led video substitute. Keep this
   // lane disabled unless explicitly enabled as an emergency operational choice.
   const originalFallbackEligible = enableOriginalFallback === true &&
@@ -169,13 +156,11 @@ function evaluateExternalIngestDue({
 function main() {
   const now = new Date();
   const nativeReport = readJson(NATIVE_REPORT_PATH, null);
-  const nativeState = readJson(NATIVE_STATE_PATH, { posts: [] });
   const externalState = readJson(EXTERNAL_STATE_PATH, { posts: [] });
   const scheduleState = readJson(SCHEDULE_STATE_PATH, {});
   const globalDiscoveryScheduleState = readJson(GLOBAL_DISCOVERY_SCHEDULE_STATE_PATH, {});
   const decision = evaluateExternalIngestDue({
     nativeReport,
-    nativeState,
     externalState,
     scheduleState,
     globalDiscoveryScheduleState,
@@ -198,7 +183,7 @@ function main() {
     fs.writeFileSync(SCHEDULE_STATE_PATH, JSON.stringify({
       schemaVersion: 1,
       lastAttemptAt: now.toISOString(),
-      trigger: 'independent_15_minute_licensed_scan',
+      trigger: 'independent_5_minute_licensed_upload',
       intervalMs: EXTERNAL_SCAN_INTERVAL_MS
     }, null, 2) + '\n', 'utf8');
   }
@@ -216,7 +201,7 @@ function main() {
     checkedAt: now.toISOString(),
     scanIntervalMs: EXTERNAL_SCAN_INTERVAL_MS,
     globalDiscoveryIntervalMs: GLOBAL_DISCOVERY_INTERVAL_MS,
-    minPublicationGapMs: DEFAULT_MIN_PUBLICATION_GAP_MS
+    minPublicationGapMs: EXTERNAL_MIN_PUBLICATION_GAP_MS
   }));
 }
 
@@ -224,6 +209,7 @@ if (require.main === module) main();
 
 module.exports = {
   EXTERNAL_SCAN_INTERVAL_MS,
+  EXTERNAL_MIN_PUBLICATION_GAP_MS,
   GLOBAL_DISCOVERY_INTERVAL_MS,
   evaluateExternalIngestDue
 };

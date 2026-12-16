@@ -10,11 +10,11 @@ const { appendFiloEndCard } = require('./filo_endcard.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
 const { discoverPexelsCandidates, PEXELS_LICENSE_URL } = require('./pexels_source.cjs');
 const { buildInternetArchiveSearchQuery } = require('./archive_search.cjs');
+const { evaluatePublicationCadence } = require('./filo_publication_cadence.cjs');
 const {
-  DEFAULT_MIN_PUBLICATION_GAP_MS,
-  DEFAULT_MAX_DAILY_PUBLICATIONS,
-  evaluatePublicationCadence
-} = require('./filo_publication_cadence.cjs');
+  activeExternalUploadCooldown,
+  detectExternalUploadCooldown
+} = require('./filo_upload_throttle.cjs');
 const { inspectFiloUrlImportCandidate, isVerticalMediaForUrlImport } = require('./filo_url_import.cjs');
 const { validateFiloPublishFlags, readNestedPublishField, readPublishFlag } = require('./filo_publish_flags.cjs');
 const { DEFAULT_LOOKBACK_HOURS, isPublishedWithinLookback, parsePublicationTimestamp } = require('./recent_publication.cjs');
@@ -52,8 +52,7 @@ const COVER_HEIGHT = Number(FILO_PROFILE.cover_height) || 1280;
 const WORK_HEIGHT = 1080;
 const WORK_WIDTH = Math.round(WORK_HEIGHT * TARGET_WIDTH / TARGET_HEIGHT);
 // Fail closed on reuse rights: item-level CC0 1.0, CC BY 4.0 or CC BY-SA 4.0 metadata is required; Pexels remains separately opt-in.
-const MAX_DAILY_PUBLICATIONS = DEFAULT_MAX_DAILY_PUBLICATIONS;
-const MIN_PUBLICATION_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
+const EXTERNAL_MIN_PUBLICATION_GAP_MS = 5 * 60 * 1000;
 const MIN_DURATION_SECONDS = 8;
 const MAX_DURATION_SECONDS = 180;
 const ACTIVE_SOURCE_STATUSES = new Set([
@@ -306,39 +305,28 @@ function descriptionForCandidate(candidate) {
 }
 
 function publicationCadenceDecision(state, now = new Date()) {
-  let nativeState = { posts: [] };
-  try {
-    nativeState = JSON.parse(fs.readFileSync(path.join('state', 'filo-native-republished.json'), 'utf8'));
-    if (!Array.isArray(nativeState.posts)) nativeState.posts = [];
-  } catch {
-    // The native ledger may not exist on a first deployment; the external ledger remains active.
-  }
-
   const nowMs = now instanceof Date ? now.getTime() : Number(now);
-  const cadence = evaluatePublicationCadence({
-    nativePosts: nativeState.posts,
-    externalPosts: Array.isArray(state.posts) ? state.posts : [],
-    now: nowMs,
-    minGapMs: MIN_PUBLICATION_GAP_MS,
-    maxDaily: MAX_DAILY_PUBLICATIONS
-  });
-  const quotaRetryAt = Date.parse(
-    nativeState.accountRepublishQuotaCooldown && nativeState.accountRepublishQuotaCooldown.retryAfterAt || ''
-  );
-  if (Number.isFinite(quotaRetryAt) && quotaRetryAt > nowMs) {
+  const externalUploadCooldown = activeExternalUploadCooldown(state, nowMs);
+  if (externalUploadCooldown) {
     return {
-      ...cadence,
       allowed: false,
-      status: 'filo_account_republish_quota_cooldown',
-      maxDaily: MAX_DAILY_PUBLICATIONS,
-      nextAllowedAt: new Date(quotaRetryAt).toISOString()
+      status: 'filo_external_upload_cooldown',
+      todayCount: 0,
+      maxDaily: null,
+      minGapMs: EXTERNAL_MIN_PUBLICATION_GAP_MS,
+      nextAllowedAt: externalUploadCooldown.retryAfterAt,
+      cooldownReason: externalUploadCooldown.reason
     };
   }
-  return {
-    ...cadence,
-    maxDaily: MAX_DAILY_PUBLICATIONS,
-    nextAllowedAt: cadence.nextAllowedAt
-  };
+  // Licensed-source uploads use their own ledger and five-minute minimum gap.
+  // They do not consume the native repost lane's 36-per-rolling-day allowance.
+  return evaluatePublicationCadence({
+    nativePosts: [],
+    externalPosts: Array.isArray(state.posts) ? state.posts : [],
+    now: nowMs,
+    minGapMs: EXTERNAL_MIN_PUBLICATION_GAP_MS,
+    maxDaily: null
+  });
 }
 
 function parsedDurationSeconds(info) {
@@ -612,7 +600,9 @@ async function discoverInternetArchiveCandidates(state) {
     ...broadSearches.map(term => ({ key: term.key, term })),
     ...trendSearches.map(item => ({ key: item.key, term: {
       term: item.searchTerms.join(' '), localPriority: item.localPriority,
-      trendTitle: item.trendTitle, trendUrl: item.trendUrl, trendVelocity: item.trendVelocity
+      trendTitle: item.trendTitle, trendUrl: item.trendUrl,
+      trendVelocity: item.trendVelocity, trendAcceleration: item.trendAcceleration,
+      trendLane: item.trendLane
     }}))
   ];
   console.log('FILO_ARCHIVE_ROTATING_BATCH', JSON.stringify({
@@ -1372,7 +1362,7 @@ async function main() {
       todayCount: cadence.todayCount,
       maxDaily: cadence.maxDaily,
       nextAllowedAt: cadence.nextAllowedAt || null,
-      note: 'The shared safety ceiling is 36 publication operations in any rolling 24-hour window across native and licensed external paths. Rejected, pending and unconfirmed attempts also consume the local ceiling.'
+      note: 'Licensed external uploads use their own five-minute minimum gap and do not consume the native repost lane cap. Filo-side upload throttles and all rights/media/policy gates remain authoritative.'
     }));
     return;
   }
@@ -1995,6 +1985,12 @@ async function main() {
     await sleep(5000);
 
     let bodyText = (await page.locator('body').innerText().catch(() => '')).slice(0, 6000);
+    const externalUploadCooldown = detectExternalUploadCooldown({
+      httpStatus: publishHttpStatus,
+      errorText: [publishApiError, bodyText].filter(Boolean).join(' '),
+      retryAfter: publishResponse ? (publishResponse.headers()['retry-after'] || null) : null,
+      now: Date.now()
+    });
     let postUrl = '';
     let targetCardText = '';
     if (/^https?:\/\/(?:www\.)?ifilo\.net\/(?:v|video)\//i.test(page.url()) &&
@@ -2100,7 +2096,14 @@ async function main() {
         publishApiError: publishApiError || undefined
       };
       state.posts = [...(state.posts || []).filter(x => !(x.sourcePage === COMMONS_PAGE && x.status === 'submit_started')), updated].slice(-500);
-      state.lastOutcome = { status: finalStatus, checkedAt: new Date().toISOString(), sourcePage: COMMONS_PAGE, postUrl: null };
+      if (externalUploadCooldown) state.externalUploadCooldown = externalUploadCooldown;
+      state.lastOutcome = {
+        status: finalStatus,
+        checkedAt: new Date().toISOString(),
+        sourcePage: COMMONS_PAGE,
+        postUrl: null,
+        externalUploadCooldown: externalUploadCooldown || undefined
+      };
       fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2), 'utf8');
       result = {
         status: finalStatus,
@@ -2111,6 +2114,7 @@ async function main() {
         publishHttpStatus,
         publishApiAccepted,
         publishApiError: publishApiError || undefined,
+        externalUploadCooldown: externalUploadCooldown || undefined,
         coverUpload,
         note: confirmedAcceptance
           ? 'Filo accepted the publish request, but a new public post URL was not confirmed; platform review may take up to 72 hours.'
