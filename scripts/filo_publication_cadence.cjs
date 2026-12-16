@@ -83,11 +83,11 @@ function evaluatePublicationCadence({
 }
 
 
-const DEFAULT_MIN_LICENSED_UPLOAD_GAP_MS = 15 * 60 * 1000;
+const DEFAULT_MIN_LICENSED_UPLOAD_GAP_MS = 10 * 60 * 1000;
 const DEFAULT_MIN_CROSS_LANE_PUBLICATION_GAP_MS = 5 * 60 * 1000;
 
 /**
- * Fresh, item-level rights-cleared uploads use an independent 15-minute cadence.
+ * Fresh, item-level rights-cleared uploads use an independent 10-minute cadence.
  * Native Filo reposts do not consume this lane's spacing or daily count. The
  * short cross-lane gap only prevents two publication methods from firing back-to-back.
  */
@@ -127,7 +127,7 @@ function evaluateLicensedUploadCadence({
   const windowStart = nowMs - 24 * 60 * 60 * 1000;
   const uploadOperations24h = licensedTimes.filter(timestamp => timestamp > windowStart).length;
   const reasons = [];
-  if (blockedByUploadGap) reasons.push('licensed_upload_15_minute_gap');
+  if (blockedByUploadGap) reasons.push('licensed_upload_10_minute_gap');
   if (blockedByCrossLaneGap) reasons.push('cross_lane_safety_gap');
 
   return {
