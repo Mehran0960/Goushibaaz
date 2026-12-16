@@ -37,12 +37,10 @@ function readJson(filePath, fallback = {}) {
 
 function evaluateExternalIngestDue({
   nativeReport,
-  nativeState = {},
   externalState = {},
   scheduleState = {},
   globalDiscoveryScheduleState = {},
   now = Date.now(),
-  minGapMs = DEFAULT_MIN_PUBLICATION_GAP_MS,
   intervalMs = EXTERNAL_SCAN_INTERVAL_MS,
   discoveryIntervalMs = GLOBAL_DISCOVERY_INTERVAL_MS,
   enableOriginalFallback = false
@@ -144,13 +142,11 @@ function evaluateExternalIngestDue({
 function main() {
   const now = new Date();
   const nativeReport = readJson(NATIVE_REPORT_PATH, null);
-  const nativeState = readJson(NATIVE_STATE_PATH, { posts: [] });
   const externalState = readJson(EXTERNAL_STATE_PATH, { posts: [] });
   const scheduleState = readJson(SCHEDULE_STATE_PATH, {});
   const globalDiscoveryScheduleState = readJson(GLOBAL_DISCOVERY_SCHEDULE_STATE_PATH, {});
   const decision = evaluateExternalIngestDue({
     nativeReport,
-    nativeState,
     externalState,
     scheduleState,
     globalDiscoveryScheduleState,
@@ -173,7 +169,7 @@ function main() {
     fs.writeFileSync(SCHEDULE_STATE_PATH, JSON.stringify({
       schemaVersion: 1,
       lastAttemptAt: now.toISOString(),
-      trigger: 'independent_15_minute_licensed_scan',
+      trigger: 'independent_5_minute_licensed_upload',
       intervalMs: EXTERNAL_SCAN_INTERVAL_MS
     }, null, 2) + '\n', 'utf8');
   }
