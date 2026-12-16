@@ -12,7 +12,7 @@ const {
 } = require('./filo_licensed_upload_due.cjs');
 
 const now = Date.parse('2026-12-16T12:00:00.000Z');
-assert.equal(DEFAULT_MIN_LICENSED_UPLOAD_GAP_MS, 15 * 60 * 1000);
+assert.equal(DEFAULT_MIN_LICENSED_UPLOAD_GAP_MS, 10 * 60 * 1000);
 assert.equal(DEFAULT_MIN_CROSS_LANE_PUBLICATION_GAP_MS, 5 * 60 * 1000);
 assert.equal(LICENSED_UPLOAD_INTERVAL_MS, 15 * 60 * 1000);
 
@@ -33,7 +33,7 @@ const licensedGapBlocked = evaluateLicensedUploadCadence({
   nativePosts: [],
   externalPosts: [{
     status: 'submitted_pending_approval',
-    submittedAt: new Date(now - 14 * 60 * 1000).toISOString()
+    submittedAt: new Date(now - 9 * 60 * 1000).toISOString()
   }],
   now
 });
@@ -50,7 +50,7 @@ const licensedExactBoundary = evaluateLicensedUploadCadence({
   now
 });
 assert.equal(licensedExactBoundary.allowed, true,
-  'a licensed upload slot opens at the exact 15-minute boundary');
+  'a licensed upload slot opens at the exact 10-minute boundary');
 
 const crossLaneSafety = evaluateLicensedUploadCadence({
   nativePosts: [{
@@ -76,7 +76,7 @@ const nativeAndLicensedCapsAreIndependent = evaluateLicensedUploadCadence({
   now
 });
 assert.equal(nativeAndLicensedCapsAreIndependent.allowed, true,
-  'historical upload volume has no local 36-per-24-hour ceiling; only 15-minute pacing applies');
+  'historical upload volume has no local 36-per-24-hour ceiling; only 10-minute pacing applies');
 
 const noLastStart = evaluateLicensedUploadDispatch({ scheduleState: {}, now });
 assert.equal(noLastStart.due, true);
