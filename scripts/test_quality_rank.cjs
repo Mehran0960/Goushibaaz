@@ -142,6 +142,9 @@ const trends = buildTrendWeights({
   telegram: {
     a: {
       title: 'آرایشگاه زنونه در برابر آرایشگاه مردونه طنز',
+      velocity_kind: 'observed',
+      velocity_per_hour: 1800,
+      acceleration_per_hour2: 250,
       last_seen_at: new Date(now).toISOString(),
       last_views: 10000,
       history: [
