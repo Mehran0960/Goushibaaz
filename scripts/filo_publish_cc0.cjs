@@ -10,11 +10,7 @@ const { appendFiloEndCard } = require('./filo_endcard.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
 const { discoverPexelsCandidates, PEXELS_LICENSE_URL } = require('./pexels_source.cjs');
 const { buildInternetArchiveSearchQuery } = require('./archive_search.cjs');
-const {
-  DEFAULT_MIN_PUBLICATION_GAP_MS,
-  DEFAULT_MAX_DAILY_PUBLICATIONS,
-  evaluatePublicationCadence
-} = require('./filo_publication_cadence.cjs');
+const { evaluatePublicationCadence } = require('./filo_publication_cadence.cjs');
 const { inspectFiloUrlImportCandidate, isVerticalMediaForUrlImport } = require('./filo_url_import.cjs');
 const { validateFiloPublishFlags, readNestedPublishField, readPublishFlag } = require('./filo_publish_flags.cjs');
 const { DEFAULT_LOOKBACK_HOURS, isPublishedWithinLookback, parsePublicationTimestamp } = require('./recent_publication.cjs');
@@ -52,8 +48,7 @@ const COVER_HEIGHT = Number(FILO_PROFILE.cover_height) || 1280;
 const WORK_HEIGHT = 1080;
 const WORK_WIDTH = Math.round(WORK_HEIGHT * TARGET_WIDTH / TARGET_HEIGHT);
 // Fail closed on reuse rights: item-level CC0 1.0, CC BY 4.0 or CC BY-SA 4.0 metadata is required; Pexels remains separately opt-in.
-const MAX_DAILY_PUBLICATIONS = DEFAULT_MAX_DAILY_PUBLICATIONS;
-const MIN_PUBLICATION_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
+const EXTERNAL_MIN_PUBLICATION_GAP_MS = 5 * 60 * 1000;
 const MIN_DURATION_SECONDS = 8;
 const MAX_DURATION_SECONDS = 180;
 const ACTIVE_SOURCE_STATUSES = new Set([
@@ -306,39 +301,16 @@ function descriptionForCandidate(candidate) {
 }
 
 function publicationCadenceDecision(state, now = new Date()) {
-  let nativeState = { posts: [] };
-  try {
-    nativeState = JSON.parse(fs.readFileSync(path.join('state', 'filo-native-republished.json'), 'utf8'));
-    if (!Array.isArray(nativeState.posts)) nativeState.posts = [];
-  } catch {
-    // The native ledger may not exist on a first deployment; the external ledger remains active.
-  }
-
   const nowMs = now instanceof Date ? now.getTime() : Number(now);
-  const cadence = evaluatePublicationCadence({
-    nativePosts: nativeState.posts,
+  // Licensed-source uploads use their own ledger and five-minute minimum gap.
+  // They do not consume the native repost lane's 36-per-rolling-day allowance.
+  return evaluatePublicationCadence({
+    nativePosts: [],
     externalPosts: Array.isArray(state.posts) ? state.posts : [],
     now: nowMs,
-    minGapMs: MIN_PUBLICATION_GAP_MS,
-    maxDaily: MAX_DAILY_PUBLICATIONS
+    minGapMs: EXTERNAL_MIN_PUBLICATION_GAP_MS,
+    maxDaily: null
   });
-  const quotaRetryAt = Date.parse(
-    nativeState.accountRepublishQuotaCooldown && nativeState.accountRepublishQuotaCooldown.retryAfterAt || ''
-  );
-  if (Number.isFinite(quotaRetryAt) && quotaRetryAt > nowMs) {
-    return {
-      ...cadence,
-      allowed: false,
-      status: 'filo_account_republish_quota_cooldown',
-      maxDaily: MAX_DAILY_PUBLICATIONS,
-      nextAllowedAt: new Date(quotaRetryAt).toISOString()
-    };
-  }
-  return {
-    ...cadence,
-    maxDaily: MAX_DAILY_PUBLICATIONS,
-    nextAllowedAt: cadence.nextAllowedAt
-  };
 }
 
 function parsedDurationSeconds(info) {
@@ -1372,7 +1344,7 @@ async function main() {
       todayCount: cadence.todayCount,
       maxDaily: cadence.maxDaily,
       nextAllowedAt: cadence.nextAllowedAt || null,
-      note: 'The shared safety ceiling is 36 publication operations in any rolling 24-hour window across native and licensed external paths. Rejected, pending and unconfirmed attempts also consume the local ceiling.'
+      note: 'Licensed external uploads use their own five-minute minimum gap and do not consume the native repost lane cap. Filo-side upload throttles and all rights/media/policy gates remain authoritative.'
     }));
     return;
   }
