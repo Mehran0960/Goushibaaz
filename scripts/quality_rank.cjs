@@ -430,11 +430,19 @@ function scoreCandidate(candidate, options = {}) {
   if (trendMatchBonus > 0) {
     score += trendMatchBonus;
     reasons.push('observed_trend_title_overlap:' + trendMatchBonus);
-    const acceleration = safeNumber(c.trendSearchAcceleration) || 0;
-    if (acceleration > 0 && trendMatchBonus >= 4) {
-      const accelerationBonus = Math.min(4, Math.log10(acceleration + 1) * 1.5);
-      score += accelerationBonus;
-      reasons.push('observed_trend_acceleration:' + Math.round(accelerationBonus * 10) / 10);
+    if (trendMatchBonus >= 4) {
+      const relatedVelocity = safeNumber(c.trendSearchVelocity);
+      if (relatedVelocity !== null && relatedVelocity > 0) {
+        const velocityBonus = Math.min(3, Math.log10(relatedVelocity + 1) * 0.9);
+        score += velocityBonus;
+        reasons.push('observed_related_trend_velocity:' + Math.round(velocityBonus * 10) / 10);
+      }
+      const acceleration = safeNumber(c.trendSearchAcceleration) || 0;
+      if (acceleration > 0) {
+        const accelerationBonus = Math.min(4, Math.log10(acceleration + 1) * 1.5);
+        score += accelerationBonus;
+        reasons.push('observed_trend_acceleration:' + Math.round(accelerationBonus * 10) / 10);
+      }
     }
   }
   if (c.trendSearchLocalPriority === true) {
@@ -488,11 +496,11 @@ function rankCandidates(candidates, options = {}) {
 function buildTrendWeights(snapshot, nowMs = Date.now()) {
   const totals = Object.create(null);
   if (!snapshot || typeof snapshot !== 'object') return totals;
-  for (const group of ['telegram', 'aparat', 'youtube_cc']) {
+  for (const group of ['telegram', 'aparat', 'youtube_cc', 'social']) {
     const collection = snapshot[group];
     if (!collection || typeof collection !== 'object') continue;
     for (const item of Object.values(collection)) {
-      if (!item || typeof item !== 'object') continue;
+      if (!item || typeof item !== 'object' || item.velocity_kind !== 'observed') continue;
       const seenAt = Date.parse(item.last_seen_at || item.updated_at || '');
       if (!Number.isFinite(seenAt) || nowMs - seenAt > 48 * 3600000 || seenAt > nowMs + 5 * 60000) continue;
       const topic = categoryFor(item);
@@ -509,10 +517,18 @@ function buildTrendWeights(snapshot, nowMs = Date.now()) {
           growthWeight = Math.min(6, Math.log10(rate + 1) * 1.8);
         }
       }
+      const measuredVelocity = safeNumber(item.velocity_per_hour);
+      if (measuredVelocity !== null && measuredVelocity > 0) {
+        growthWeight = Math.max(growthWeight, Math.min(6, Math.log10(measuredVelocity + 1) * 1.8));
+      }
+      const acceleration = safeNumber(item.acceleration_per_hour2) || 0;
+      const accelerationWeight = acceleration > 0
+        ? Math.min(2.5, Math.log10(acceleration + 1) * 0.75) : 0;
       const views = safeNumber(item.last_views) || 0;
       const viewWeight = Math.min(3, Math.log10(views + 1) * 0.45);
       const recency = Math.max(0.25, 1 - Math.max(0, nowMs - seenAt) / (48 * 3600000));
-      totals[topic] = (totals[topic] || 0) + (growthWeight + viewWeight + 0.5) * recency;
+      totals[topic] = (totals[topic] || 0) +
+        (growthWeight + accelerationWeight + viewWeight + 0.5) * recency;
     }
   }
   const max = Math.max(0, ...Object.values(totals));
