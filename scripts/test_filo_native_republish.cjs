@@ -117,6 +117,27 @@ const {
   buildFiloRejectionAuditRecord
 } = require('./filo_native_republish.cjs');
 
+const cadenceNow = Date.parse('2026-12-16T12:00:00.000Z');
+const externalOnlyOperations = Array.from({ length: 40 }, (_, index) => ({
+  status: 'public_verified',
+  submittedAt: new Date(cadenceNow - (index + 1) * 6 * 60 * 1000).toISOString()
+}));
+assert.equal(
+  getPublicationPacingGate({ posts: [] }, cadenceNow, externalOnlyOperations).blocked,
+  false,
+  'licensed external uploads must not consume the native 36-per-rolling-24-hour repost allowance'
+);
+assert.equal(
+  getPublicationPacingGate({
+    posts: Array.from({ length: 36 }, (_, index) => ({
+      status: 'public_verified',
+      submittedAt: new Date(cadenceNow - (index + 1) * 60 * 1000).toISOString()
+    }))
+  }, cadenceNow, []).dailyLimitReached,
+  true,
+  'native reposts must retain the hard rolling 36-operation cap'
+);
+
 assert.equal(
   candidateRetryGateForPublishError(
     'filo_audience_flags_unverified_before_submission:timeout'
