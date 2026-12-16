@@ -149,6 +149,8 @@ jobs:
           node scripts/test_trend_discovery.cjs
           node scripts/test_filo_upload_throttle.cjs
           node scripts/test_filo_external_ingest_due.cjs
+          node scripts/test_filo_upload_throttle.cjs
+          node scripts/test_filo_external_ingest_due.cjs
       - name: Validate destination wiring and publishing-policy invariants
         run: |
           set -euo pipefail
@@ -277,6 +279,18 @@ jobs:
             'native repost must remain eligible even if the independent external lane fails');
           console.log('FILO_EXTERNAL_FIRST_ORDER_CHECK_OK');
           NODE
+          node - <<'NODE'
+          const assert = require('node:assert/strict');
+          const fs = require('node:fs');
+          const workflow = fs.readFileSync('.github/workflows/filo-native-republish.yml', 'utf8');
+          const licensed = workflow.indexOf('id: external_publish');
+          const native = workflow.indexOf('id: republish');
+          assert.ok(licensed >= 0 && native > licensed,
+            'licensed external upload must run before native repost scanning in each scheduled slot');
+          assert.ok(workflow.includes("if: always() && steps.cadence.outputs.due == 'true'"),
+            'native repost must remain eligible even if the independent external lane fails');
+          console.log('FILO_EXTERNAL_FIRST_ORDER_CHECK_OK');
+          NODE
           check_contains scripts/filo_publish_cc0.cjs 'buildTrendSearches(undefined, { limit: 4 })'
           check_contains scripts/filo_publication_cadence.cjs 'DEFAULT_MIN_PUBLICATION_GAP_MS = 40 * 60 * 1000'
           check_contains scripts/filo_external_ingest_due.cjs 'EXTERNAL_SCAN_INTERVAL_MS = 5 * 60 * 1000'
@@ -327,6 +341,9 @@ jobs:
           check_absent .github/workflows/publish-approved-video-to-filo.yml 'cron: "*/5 * * * *"'
           check_absent .github/workflows/publish-approved-video-to-filo.yml 'five-minute best-effort attempts'
           check_contains scripts/filo_publish_cc0.cjs 'const EXTERNAL_MIN_PUBLICATION_GAP_MS = 5 * 60 * 1000'
+          check_contains scripts/filo_publish_cc0.cjs 'detectExternalUploadCooldown'
+          check_contains scripts/filo_external_ingest_due.cjs 'filo_external_upload_cooldown'
+          check_contains scripts/filo_upload_throttle.cjs 'explicit_daily_external_upload_quota'
           check_contains scripts/filo_publish_cc0.cjs 'detectExternalUploadCooldown'
           check_contains scripts/filo_external_ingest_due.cjs 'filo_external_upload_cooldown'
           check_contains scripts/filo_upload_throttle.cjs 'explicit_daily_external_upload_quota'
