@@ -33,13 +33,14 @@ on:
       - ".github/workflows/publish-approved-video-to-filo.yml"
       - "docs/FILO-INBOUND-INGESTION-ROADMAP.md"
       - ".github/workflows/filo-native-republish.yml"
+      - ".github/workflows/filo-external-publisher.yml"
       - ".github/workflows/dispatch-filo-native-watchdog.yml"
       - ".github/workflows/validate-filo-native-republish.yml"
       - "docs/FILO-NATIVE-REPUBLICATION.md"
       - "docs/CHANGELOG.md"
       - ".github/pull_request_template.md"
       - "README.md"
-  # GitHub's minimum scheduled polling interval; publishing still has an independent 40-minute / 36-per-rolling-day guard.
+  # Native reposts poll every five minutes; the native lane retains its 40-minute / 36-per-rolling-day guard.
   schedule:
     - cron: "*/5 * * * *"
   workflow_dispatch:
@@ -239,98 +240,6 @@ jobs:
           FILO_PASS: ${{ secrets.FILO_PASS }}
         run: node scripts/filo_native_republish.cjs
 
-      - name: Evaluate independent catalog discovery and licensed-source publication windows
-        id: external_due
-        if: steps.republish.outcome == 'success'
-        env:
-          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "false"
-        run: node scripts/filo_external_ingest_due.cjs
-
-      - name: Search Filo global catalog using current Iranian trends
-        id: global_filo_search
-        if: steps.external_due.outputs.discovery_due == 'true'
-        continue-on-error: true
-        env:
-          FILO_USER: ${{ secrets.FILO_USER }}
-          FILO_PASS: ${{ secrets.FILO_PASS }}
-        run: node scripts/filo_trend_search_worker.cjs
-
-      - name: Persist global Filo trend-search observations
-        if: always() && steps.external_due.outputs.discovery_due == 'true'
-        run: bash scripts/persist_state_file.sh state/filo-global-search-candidates.json "Record global Filo trend-search observations [skip ci]"
-
-      - name: Persist independent global discovery cadence
-        if: always() && steps.external_due.outputs.discovery_due == 'true'
-        run: bash scripts/persist_state_file.sh state/filo-global-discovery-schedule.json "Record independent Filo discovery cadence [skip ci]"
-
-      - name: Discover external sources during publication cooldown without publishing
-        id: external_discovery
-        if: steps.external_due.outputs.discovery_due == 'true' && steps.external_due.outputs.due != 'true'
-        env:
-          DISCOVERY_ONLY: "true"
-          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || vars.PEXELS_API_KEY }}
-          WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED: "true"
-          PEXELS_AUTOMATED_REPUBLISH_APPROVED: ${{ vars.PEXELS_AUTOMATED_REPUBLISH_APPROVED || 'false' }}
-        run: node scripts/filo_publish_cc0.cjs
-
-      - name: Persist independent external source discovery
-        if: always() && steps.external_due.outputs.discovery_due == 'true' && steps.external_due.outputs.due != 'true'
-        run: bash scripts/persist_state_file.sh state/filo-published.json "Record read-only Filo external source discovery [skip ci]"
-
-      - name: Install media tools for external or original backup publication
-        if: steps.external_due.outputs.due == 'true'
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-noto-core espeak-ng
-
-
-      - name: Independently search Persian trend-led open-license sources and publish one eligible video
-        id: external_publish
-        if: steps.external_due.outputs.due == 'true'
-        continue-on-error: true
-        env:
-          FILO_USER: ${{ secrets.FILO_USER }}
-          FILO_PASS: ${{ secrets.FILO_PASS }}
-          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || vars.PEXELS_API_KEY }}
-          WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED: "true"
-          PEXELS_AUTOMATED_REPUBLISH_APPROVED: ${{ vars.PEXELS_AUTOMATED_REPUBLISH_APPROVED || 'false' }}
-          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "false"
-        run: node scripts/filo_publish_cc0.cjs
-
-      - name: Persist external scan cadence
-        if: always() && steps.external_due.outputs.due == 'true'
-        run: bash scripts/persist_state_file.sh state/filo-external-ingest-schedule.json "Record Filo external ingestion scan cadence [skip ci]"
-
-      - name: Persist licensed external publication ledger
-        if: always() && steps.external_due.outputs.due == 'true'
-        run: bash scripts/persist_state_file.sh state/filo-published.json "Record Filo licensed external publication state [skip ci]"
-
-      - name: Gate one-time native fallback after all normal sources are empty
-        id: empty_slot_fallback_gate
-        if: >-
-          steps.cadence.outputs.due == 'true' &&
-          (steps.external_due.outputs.due == 'true' ||
-           steps.external_due.outputs.discovery_due == 'true' ||
-           steps.external_due.outputs.reason == 'external_scan_interval_not_elapsed')
-        env:
-          EXTERNAL_STEP_OUTCOME: ${{ steps.external_publish.outcome }}
-          EXTERNAL_PUBLICATION_DUE: ${{ steps.external_due.outputs.due }}
-          EXTERNAL_DUE_REASON: ${{ steps.external_due.outputs.reason }}
-          EXTERNAL_DISCOVERY_STEP_OUTCOME: ${{ steps.external_discovery.outcome }}
-          EXTERNAL_DISCOVERY_DUE: ${{ steps.external_due.outputs.discovery_due }}
-          EXTERNAL_DISCOVERY_ELIGIBLE_CANDIDATE_COUNT: ${{ steps.external_discovery.outputs.eligible_candidate_count }}
-        run: node scripts/filo_empty_slot_fallback_gate.cjs
-
-      - name: One-time last-resort rescan of Filo-native candidates
-        id: native_last_resort
-        if: steps.empty_slot_fallback_gate.outputs.fallback_due == 'true'
-        continue-on-error: true
-        env:
-          FILO_USER: ${{ secrets.FILO_USER }}
-          FILO_PASS: ${{ secrets.FILO_PASS }}
-          FILO_NATIVE_LAST_RESORT_FALLBACK: "true"
-        run: node scripts/filo_native_republish.cjs
-
       - name: Persist idempotency ledger after a submission
         if: always() && steps.cadence.outputs.due == 'true'
         run: bash scripts/persist_state_file.sh state/filo-native-republished.json "Record Filo native republish state [skip ci]"
@@ -341,7 +250,5 @@ jobs:
           name: filo-native-republish-${{ github.run_id }}
           path: |
             out/filo-native-republish.json
-            out/filo-global-search-worker.json
-            out/filo-external-discovery.json
           if-no-files-found: warn
           retention-days: 14
