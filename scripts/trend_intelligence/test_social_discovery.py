@@ -264,15 +264,15 @@ class RotatingDiscoveryBatchTests(unittest.TestCase):
         for label, prefix in targets.items():
             matching = [
                 query for query in QUERIES
-                if prefix in query and any("\\u0600" <= ch <= "\\u06ff" for ch in query)
+                if prefix in query and any("\u0600" <= ch <= "\u06ff" for ch in query)
             ]
             with self.subTest(platform=label):
                 self.assertTrue(matching, f"no Persian-targeted query for {label}")
                 for query in matching:
                     self.assertEqual(expected_platform_for_query(query), "vk" if label == "vkvideo" else "threads" if label.startswith("threads_") else label)
 
-        self.assertTrue(any("site:instagram.com/reel/" in q and any("\\u0600" <= ch <= "\\u06ff" for ch in q) for q in QUERIES))
-        self.assertTrue(any("site:tiktok.com/@*/video/" in q and any("\\u0600" <= ch <= "\\u06ff" for ch in q) for q in QUERIES))
+        self.assertTrue(any("site:instagram.com/reel/" in q and any("\u0600" <= ch <= "\u06ff" for ch in q) for q in QUERIES))
+        self.assertTrue(any("site:tiktok.com/@*/video/" in q and any("\u0600" <= ch <= "\u06ff" for ch in q) for q in QUERIES))
 
 class AdditionalPlatformDiscoveryTests(unittest.TestCase):
     def test_new_short_video_domains_are_recognized(self):
