@@ -474,7 +474,7 @@ jobs:
               url.searchParams.set('prop', 'imageinfo');
               url.searchParams.set('iiprop', 'url|mime|size|extmetadata|commonmetadata');
               const response = await fetch(url, {
-                headers: { 'User-Agent': 'GoushibaazFiloPublisherValidation/1.0' },
+                headers: { 'User-Agent': 'GoushibaazPublisher/1.1 (https://github.com/Mehran0960/Goushibaaz; CC0 and CC BY 4.0 validation)' },
                 signal: AbortSignal.timeout(18000)
               });
               if (!response.ok) throw new Error('commons_http_' + response.status + '_' + query);
