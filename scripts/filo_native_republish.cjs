@@ -1344,6 +1344,19 @@ function summarizeTopicDemand(entries) {
 function candidateViralOpportunity(entry) {
   const momentum = entry && entry.momentum && typeof entry.momentum === 'object'
     ? entry.momentum : {};
+  const gate = entry && entry.recencyMomentumEvidence;
+  if (!gate || gate.passed !== true || !['plays', 'views'].includes(gate.metric)) {
+    return {
+      tier: -1,
+      level: 'unmeasured',
+      metric: null,
+      velocityPerMinute: null,
+      accelerationPerMinute: null,
+      accelerationAvailable: false,
+      sampleCount: 0,
+      score: 0
+    };
+  }
   const candidates = [];
   const add = (metric, available, stalled, velocityValue, sampleValue, accelerationAvailable, accelerationValue) => {
     const velocity = velocityValue == null ? NaN : Number(velocityValue);
