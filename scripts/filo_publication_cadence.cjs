@@ -82,12 +82,79 @@ function evaluatePublicationCadence({
   };
 }
 
+
+const DEFAULT_MIN_LICENSED_UPLOAD_GAP_MS = 15 * 60 * 1000;
+const DEFAULT_MIN_CROSS_LANE_PUBLICATION_GAP_MS = 5 * 60 * 1000;
+
+/**
+ * Fresh, item-level rights-cleared uploads use an independent 15-minute cadence.
+ * Native Filo reposts do not consume this lane's spacing or daily count. The
+ * short cross-lane gap only prevents two publication methods from firing back-to-back.
+ */
+function evaluateLicensedUploadCadence({
+  nativePosts = [],
+  externalPosts = [],
+  now = Date.now(),
+  minGapMs = DEFAULT_MIN_LICENSED_UPLOAD_GAP_MS,
+  crossLaneGapMs = DEFAULT_MIN_CROSS_LANE_PUBLICATION_GAP_MS
+} = {}) {
+  const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
+  const safeGap = Math.max(0, Number(minGapMs) || 0);
+  const safeCrossLaneGap = Math.max(0, Number(crossLaneGapMs) || 0);
+  const licensedTimes = getCombinedPublicationOperationTimes({
+    nativePosts: [],
+    externalPosts,
+    now: nowMs
+  });
+  const nativeTimes = getCombinedPublicationOperationTimes({
+    nativePosts,
+    externalPosts: [],
+    now: nowMs
+  });
+  const lastLicensedAt = licensedTimes.at(-1) ?? null;
+  const lastNativeAt = nativeTimes.at(-1) ?? null;
+  const uploadNextAt = lastLicensedAt === null ? null : lastLicensedAt + safeGap;
+  const crossLaneNextAt = lastNativeAt === null ? null : lastNativeAt + safeCrossLaneGap;
+  const blockedByUploadGap = uploadNextAt !== null && uploadNextAt > nowMs;
+  const blockedByCrossLaneGap = crossLaneNextAt !== null && crossLaneNextAt > nowMs;
+  const blocked = blockedByUploadGap || blockedByCrossLaneGap;
+  const nextAllowedAt = blocked
+    ? Math.max(
+      blockedByUploadGap ? uploadNextAt : nowMs,
+      blockedByCrossLaneGap ? crossLaneNextAt : nowMs
+    )
+    : null;
+  const windowStart = nowMs - 24 * 60 * 60 * 1000;
+  const uploadOperations24h = licensedTimes.filter(timestamp => timestamp > windowStart).length;
+  const reasons = [];
+  if (blockedByUploadGap) reasons.push('licensed_upload_15_minute_gap');
+  if (blockedByCrossLaneGap) reasons.push('cross_lane_safety_gap');
+
+  return {
+    allowed: !blocked,
+    status: !blocked ? 'allowed'
+      : blockedByUploadGap ? 'licensed_upload_cooldown' : 'cross_lane_safety_gap',
+    uploadOperations24h,
+    maxDaily: null,
+    minGapMs: safeGap,
+    crossLaneGapMs: safeCrossLaneGap,
+    lastUploadAt: lastLicensedAt === null ? null : new Date(lastLicensedAt).toISOString(),
+    lastNativePublicationAt: lastNativeAt === null ? null : new Date(lastNativeAt).toISOString(),
+    nextAllowedAt: nextAllowedAt === null ? null : new Date(nextAllowedAt).toISOString(),
+    remainingMs: nextAllowedAt === null ? 0 : Math.max(0, nextAllowedAt - nowMs),
+    reasons
+  };
+}
+
 module.exports = {
   DEFAULT_MIN_PUBLICATION_GAP_MS,
   DEFAULT_MAX_DAILY_PUBLICATIONS,
+  DEFAULT_MIN_LICENSED_UPLOAD_GAP_MS,
+  DEFAULT_MIN_CROSS_LANE_PUBLICATION_GAP_MS,
   OPERATION_STATUSES,
   operationTimestamp,
   isPublicationOperation,
   getCombinedPublicationOperationTimes,
-  evaluatePublicationCadence
+  evaluatePublicationCadence,
+  evaluateLicensedUploadCadence
 };
