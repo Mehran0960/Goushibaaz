@@ -23,6 +23,8 @@ on:
       - "scripts/editorial_content.cjs"
       - "scripts/test_editorial_content.cjs"
       - "scripts/filo_publication_cadence.cjs"
+      - "scripts/filo_licensed_upload_due.cjs"
+      - "scripts/test_filo_licensed_upload_cadence.cjs"
       - "scripts/filo_thumbnail_overlay.cjs"
       - "scripts/test_filo_thumbnail_overlay.cjs"
       - "scripts/filo_external_ingest_due.cjs"
@@ -97,6 +99,8 @@ jobs:
           node --check scripts/editorial_content.cjs
           node scripts/test_editorial_content.cjs
           node --check scripts/filo_publication_cadence.cjs
+          node --check scripts/filo_licensed_upload_due.cjs
+          node scripts/test_filo_licensed_upload_cadence.cjs
           node --check scripts/filo_thumbnail_overlay.cjs
           node scripts/test_filo_thumbnail_overlay.cjs
           node --check scripts/filo_external_ingest_due.cjs
@@ -231,6 +235,36 @@ jobs:
           echo "run_attempt=$RUN_ATTEMPT"
           echo "runner_utc=$(date -u +%FT%TZ)"
 
+      - name: Check independent 15-minute licensed fresh-upload slot
+        if: steps.cadence.outputs.due == 'true'
+        id: licensed_upload_due
+        run: node scripts/filo_licensed_upload_due.cjs
+
+      - name: Install media tools for licensed fresh upload
+        if: steps.licensed_upload_due.outputs.due == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core espeak-ng
+
+      - name: Publish one highest-ranked rights-cleared fresh video to Filo
+        if: steps.licensed_upload_due.outputs.due == 'true'
+        id: licensed_fresh_upload
+        continue-on-error: true
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || vars.PEXELS_API_KEY }}
+          WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED: "true"
+          PEXELS_AUTOMATED_REPUBLISH_APPROVED: ${{ vars.PEXELS_AUTOMATED_REPUBLISH_APPROVED || 'false' }}
+          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "false"
+        run: node scripts/filo_publish_cc0.cjs
+
+      - name: Persist independent licensed-upload scheduler state
+        if: always() && steps.licensed_upload_due.outputs.due == 'true'
+        run: |
+          bash scripts/persist_state_file.sh state/filo-licensed-upload-schedule.json "Record independent Filo licensed upload cadence [skip ci]"
+          bash scripts/persist_state_file.sh state/filo-published.json "Record Filo licensed fresh-upload result [skip ci]"
+
       - name: Discover Filo videos with native repost permission and publish one
         if: steps.cadence.outputs.due == 'true'
         id: republish
@@ -284,18 +318,10 @@ jobs:
           sudo apt-get install -y -qq ffmpeg fonts-noto-core espeak-ng
 
 
-      - name: Independently search Persian trend-led open-license sources and publish one eligible video
+      - name: Legacy shared-cadence external publish slot retired
         id: external_publish
         if: steps.external_due.outputs.due == 'true'
-        continue-on-error: true
-        env:
-          FILO_USER: ${{ secrets.FILO_USER }}
-          FILO_PASS: ${{ secrets.FILO_PASS }}
-          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || vars.PEXELS_API_KEY }}
-          WIKIMEDIA_COMMONS_AUTOMATED_REPUBLISH_APPROVED: "true"
-          PEXELS_AUTOMATED_REPUBLISH_APPROVED: ${{ vars.PEXELS_AUTOMATED_REPUBLISH_APPROVED || 'false' }}
-          FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "false"
-        run: node scripts/filo_publish_cc0.cjs
+        run: echo "Licensed fresh uploads are dispatched by the independent 15-minute lane above; no second external upload is attempted here."
 
       - name: Persist external scan cadence
         if: always() && steps.external_due.outputs.due == 'true'
