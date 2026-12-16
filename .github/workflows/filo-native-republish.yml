@@ -235,6 +235,14 @@ jobs:
           echo "run_attempt=$RUN_ATTEMPT"
           echo "runner_utc=$(date -u +%FT%TZ)"
 
+      - name: Discover Filo videos with native repost permission and publish one
+        if: steps.cadence.outputs.due == 'true'
+        id: republish
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+        run: node scripts/filo_native_republish.cjs
+
       - name: Check independent 15-minute licensed fresh-upload slot
         if: steps.cadence.outputs.due == 'true'
         id: licensed_upload_due
@@ -264,14 +272,6 @@ jobs:
         run: |
           bash scripts/persist_state_file.sh state/filo-licensed-upload-schedule.json "Record independent Filo licensed upload cadence [skip ci]"
           bash scripts/persist_state_file.sh state/filo-published.json "Record Filo licensed fresh-upload result [skip ci]"
-
-      - name: Discover Filo videos with native repost permission and publish one
-        if: steps.cadence.outputs.due == 'true'
-        id: republish
-        env:
-          FILO_USER: ${{ secrets.FILO_USER }}
-          FILO_PASS: ${{ secrets.FILO_PASS }}
-        run: node scripts/filo_native_republish.cjs
 
       - name: Evaluate independent catalog discovery and licensed-source publication windows
         id: external_due
