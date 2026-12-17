@@ -1,19 +1,61 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:32:34.153Z",
+  "generatedAt": "2026-12-17T22:19:22.036Z",
   "source": "authenticated Filo creator analytics; encrypted raw snapshots; aggregate topic scores only",
   "summary": {
-    "snapshotsUsed": 5,
-    "measuredVideos": 1247,
+    "snapshotsUsed": 6,
+    "measuredVideos": 1266,
     "topicCount": 24,
     "rankingEligibleTopics": 21,
     "commentReportAvailable": true
   },
   "topics": {
     "general_entertainment": {
-      "sampleCount": 502,
+      "sampleCount": 509,
       "score": 0,
       "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "surprise_reveal": {
+      "sampleCount": 9,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "heartwarming": {
+      "sampleCount": 2,
+      "score": 5.5,
+      "confidence": "low",
+      "eligibleForRanking": false
+    },
+    "music_audio": {
+      "sampleCount": 228,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "persian_comedy": {
+      "sampleCount": 180,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "health_medicine": {
+      "sampleCount": 4,
+      "score": 1.5,
+      "confidence": "medium",
+      "eligibleForRanking": true
+    },
+    "travel_culture": {
+      "sampleCount": 9,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true
+    },
+    "performance_magic": {
+      "sampleCount": 4,
+      "score": 0,
+      "confidence": "medium",
       "eligibleForRanking": true
     },
     "society_law": {
@@ -28,20 +70,8 @@
       "confidence": "medium",
       "eligibleForRanking": true
     },
-    "performance_magic": {
-      "sampleCount": 3,
-      "score": 0,
-      "confidence": "medium",
-      "eligibleForRanking": true
-    },
     "education_books": {
       "sampleCount": 29,
-      "score": 0,
-      "confidence": "high",
-      "eligibleForRanking": true
-    },
-    "music_audio": {
-      "sampleCount": 226,
       "score": 0,
       "confidence": "high",
       "eligibleForRanking": true
@@ -56,18 +86,6 @@
       "sampleCount": 89,
       "score": 0,
       "confidence": "high",
-      "eligibleForRanking": true
-    },
-    "persian_comedy": {
-      "sampleCount": 177,
-      "score": 0,
-      "confidence": "high",
-      "eligibleForRanking": true
-    },
-    "surprise_reveal": {
-      "sampleCount": 6,
-      "score": 5.5,
-      "confidence": "medium",
       "eligibleForRanking": true
     },
     "technology_demo": {
@@ -94,15 +112,9 @@
       "confidence": "high",
       "eligibleForRanking": true
     },
-    "travel_culture": {
-      "sampleCount": 8,
-      "score": 0,
-      "confidence": "high",
-      "eligibleForRanking": true
-    },
     "religion_philosophy": {
       "sampleCount": 14,
-      "score": 1.5,
+      "score": 0,
       "confidence": "high",
       "eligibleForRanking": true
     },
@@ -124,23 +136,11 @@
       "confidence": "medium",
       "eligibleForRanking": true
     },
-    "health_medicine": {
-      "sampleCount": 3,
-      "score": 0,
-      "confidence": "medium",
-      "eligibleForRanking": true
-    },
     "diy_creativity": {
       "sampleCount": 3,
       "score": 0,
       "confidence": "medium",
       "eligibleForRanking": true
-    },
-    "heartwarming": {
-      "sampleCount": 1,
-      "score": 0,
-      "confidence": "low",
-      "eligibleForRanking": false
     },
     "life_hacks": {
       "sampleCount": 1,
