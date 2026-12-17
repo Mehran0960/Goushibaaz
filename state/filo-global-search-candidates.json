@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-17T08:45:02.079Z",
-  "trendsFetchedAt": "2026-12-17T08:44:39.859Z",
+  "updatedAt": "2026-12-17T09:05:13.989Z",
+  "trendsFetchedAt": "2026-12-17T09:04:41.237Z",
   "trends": [
     {
       "title": "محمدباقر قالیباف",
@@ -12,7 +12,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
-      "ageHours": 3.6
+      "ageHours": 3.9
     },
     {
       "title": "صندوق بازنشستگی",
@@ -22,7 +22,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Wed, 16 Dec 2026 20:40:00 -0800",
-      "ageHours": 4.1
+      "ageHours": 4.4
     },
     {
       "title": "efootball",
@@ -31,16 +31,18 @@
       ],
       "traffic": 1000,
       "publishedAt": "Wed, 16 Dec 2026 22:10:00 -0800",
-      "ageHours": 2.6
+      "ageHours": 2.9
     },
     {
-      "title": "سیما",
+      "title": "همسر الهام اخوان",
       "keywords": [
-        "سیما"
+        "همسر",
+        "الهام",
+        "اخوان"
       ],
-      "traffic": 500,
-      "publishedAt": "Wed, 16 Dec 2026 20:40:00 -0800",
-      "ageHours": 4.1
+      "traffic": 200,
+      "publishedAt": "Wed, 16 Dec 2026 23:30:00 -0800",
+      "ageHours": 1.6
     },
     {
       "title": "امیر قلعهنویی",
@@ -50,7 +52,16 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 16 Dec 2026 22:10:00 -0800",
-      "ageHours": 2.6
+      "ageHours": 2.9
+    },
+    {
+      "title": "سوخت",
+      "keywords": [
+        "سوخت"
+      ],
+      "traffic": 200,
+      "publishedAt": "Wed, 16 Dec 2026 21:20:00 -0800",
+      "ageHours": 3.7
     },
     {
       "title": "خسرو علیکردی",
@@ -60,18 +71,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 16 Dec 2026 20:50:00 -0800",
-      "ageHours": 3.9
-    },
-    {
-      "title": "همسر الهام اخوان",
-      "keywords": [
-        "همسر",
-        "الهام",
-        "اخوان"
-      ],
-      "traffic": 100,
-      "publishedAt": "Wed, 16 Dec 2026 23:30:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 4.2
     },
     {
       "title": "اخبار ورزشی",
@@ -81,7 +81,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
-      "ageHours": 3.6
+      "ageHours": 3.9
     }
   ],
   "queries": {
@@ -223,7 +223,7 @@
         "سیما"
       ],
       "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T07:45:17.792Z",
       "refreshOnly": false,
@@ -1412,30 +1412,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-14T09:15:53.129Z"
     },
-    "ازسرگیری حملات به ایران یا عملیات مخفی ترامپ و آیزنکوت احتمالا هفته آینده در فلوریدا دیدار می کنند": {
-      "query": "ازسرگیری حملات به ایران یا «عملیات مخفی»؛ ترامپ و آیزنکوت احتمالا هفته آینده در فلوریدا دیدار می‌کنند",
-      "normalized": "ازسرگیری حملات به ایران یا عملیات مخفی ترامپ و آیزنکوت احتمالا هفته آینده در فلوریدا دیدار می کنند",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T07:35:29.194Z",
-      "lastAttemptAt": "2026-12-14T08:56:33.896Z",
-      "lastError": null,
-      "trendTitle": "نخستوزیر اسرائیل",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sun, 13 Dec 2026 22:50:00 -0800",
-      "trendKeywords": [
-        "نخستوزیر",
-        "اسرائیل"
-      ],
-      "lastTrendSeenAt": "2026-12-14T08:55:45.682Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-14T08:56:33.896Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-14T08:56:33.896Z"
-    },
     "جام جهانی فوتبال زیر ۱۷ سال": {
       "query": "جام جهانی فوتبال زیر ۱۷ سال",
       "normalized": "جام جهانی فوتبال زیر ۱۷ سال",
@@ -1560,28 +1536,6 @@
       "completedAt": "2026-12-14T08:56:33.901Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-14T08:56:33.901Z"
-    },
-    "مصاحبه قدیمی خبر تغییر ساعت کاری ادارات را دوباره داغ کرد": {
-      "query": "مصاحبه قدیمی، خبر تغییر ساعت کاری ادارات را دوباره داغ کرد",
-      "normalized": "مصاحبه قدیمی خبر تغییر ساعت کاری ادارات را دوباره داغ کرد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T07:55:55.676Z",
-      "lastAttemptAt": "2026-12-14T07:56:29.514Z",
-      "lastError": null,
-      "trendTitle": "ساعات کاری",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sun, 13 Dec 2026 23:00:00 -0800",
-      "trendKeywords": [
-        "ساعات",
-        "کاری"
-      ],
-      "lastTrendSeenAt": "2026-12-14T08:55:45.682Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T07:56:29.514Z"
     },
     "واردات": {
       "query": "واردات",
@@ -1746,28 +1700,6 @@
       "completedAt": "2026-12-14T10:16:42.663Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-14T10:16:42.663Z"
-    },
-    "کیفیة شراء تذاکر ریال سوسییداد ضد أوساسونا الأسعار وموعد المباراة وتذاکر اللحظات الأخیرة والمزید": {
-      "query": "كيفية شراء تذاكر ريال سوسييداد ضد أوساسونا: الأسعار وموعد المباراة وتذاكر اللحظات الأخيرة والمزيد",
-      "normalized": "کیفیة شراء تذاکر ریال سوسییداد ضد أوساسونا الأسعار وموعد المباراة وتذاکر اللحظات الأخیرة والمزید",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T08:55:45.682Z",
-      "lastAttemptAt": "2026-12-14T08:56:33.911Z",
-      "lastError": null,
-      "trendTitle": "رئال سوسیداد",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Mon, 14 Dec 2026 00:30:00 -0800",
-      "trendKeywords": [
-        "رئال",
-        "سوسیداد"
-      ],
-      "lastTrendSeenAt": "2026-12-14T08:55:45.682Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T08:56:33.911Z"
     },
     "برگزاری پانزدهمین دوره مسابقات ملی مناظره دانشجویان در سیستان و بلوچستان": {
       "query": "برگزاری پانزدهمین دوره مسابقات ملی مناظره دانشجویان در سیستان و بلوچستان",
@@ -24054,7 +23986,7 @@
         "محمدباقر",
         "قالیباف"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T08:06:03.878Z",
@@ -25010,10 +24942,10 @@
       "normalized": "صندوق بازنشستگی",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 26,
-      "videosSeen": 425,
+      "pagesFetched": 31,
+      "videosSeen": 515,
       "createdAt": "2026-12-17T05:04:52.858Z",
-      "lastAttemptAt": "2026-12-17T07:45:17.794Z",
+      "lastAttemptAt": "2026-12-17T09:05:12.393Z",
       "lastError": null,
       "trendTitle": "صندوق بازنشستگی",
       "trendTraffic": 2000,
@@ -25022,12 +24954,12 @@
         "صندوق",
         "بازنشستگی"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-17T07:45:17.794Z",
+      "completedAt": "2026-12-17T09:05:12.393Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-17T07:45:17.794Z"
+      "lastRefreshAt": "2026-12-17T09:05:12.393Z"
     },
     "پرداخت کمک هزینه ماهانه ۳ میلیون تومانی به بازنشستگان تامین اجتماعی تقریبا قطعی است": {
       "query": "پرداخت کمک‌هزینه ماهانه ۳ میلیون تومانی به بازنشستگان تامین اجتماعی تقریبا قطعی است",
@@ -25091,7 +25023,7 @@
         "سیما"
       ],
       "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T07:45:17.794Z",
       "refreshOnly": false,
@@ -25265,7 +25197,7 @@
         "محمدباقر",
         "قالیباف"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T08:06:03.881Z",
@@ -25311,7 +25243,7 @@
         "اخبار",
         "ورزشی"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T08:06:03.883Z",
@@ -25466,12 +25398,12 @@
     "سوخت": {
       "query": "سوخت",
       "normalized": "سوخت",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 267,
+      "pagesFetched": 21,
+      "videosSeen": 355,
       "createdAt": "2026-12-17T06:24:45.735Z",
-      "lastAttemptAt": "2026-12-17T06:25:29.392Z",
+      "lastAttemptAt": "2026-12-17T09:05:12.396Z",
       "lastError": null,
       "trendTitle": "سوخت",
       "trendTraffic": 200,
@@ -25479,10 +25411,12 @@
       "trendKeywords": [
         "سوخت"
       ],
-      "lastTrendSeenAt": "2026-12-17T06:24:45.735Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-17T06:25:29.392Z"
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-17T09:05:12.396Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-17T09:05:12.396Z"
     },
     "هزینه مرغداری های سمنان بر اثر سرما بالا رفت": {
       "query": "هزینه مرغداری‌های سمنان بر اثر سرما بالا رفت",
@@ -25531,10 +25465,10 @@
       "normalized": "خسرو علیکردی",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 338,
+      "pagesFetched": 26,
+      "videosSeen": 421,
       "createdAt": "2026-12-17T06:24:45.735Z",
-      "lastAttemptAt": "2026-12-17T07:45:17.797Z",
+      "lastAttemptAt": "2026-12-17T09:05:12.399Z",
       "lastError": null,
       "trendTitle": "خسرو علیکردی",
       "trendTraffic": 200,
@@ -25543,22 +25477,22 @@
         "خسرو",
         "علیکردی"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-17T07:45:17.797Z",
+      "completedAt": "2026-12-17T09:05:12.399Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-17T07:45:17.797Z"
+      "lastRefreshAt": "2026-12-17T09:05:12.399Z"
     },
     "احضار سمیرا صفا همسر خسرو علیکردی به اداره اطلاعات مشهد در سالگرد فوت همسرم شمع روشن کنید": {
       "query": "احضار سمیرا صفا، همسر خسرو علیکردی، به اداره اطلاعات مشهد؛ «در سالگرد فوت همسرم شمع روشن کنید",
       "normalized": "احضار سمیرا صفا همسر خسرو علیکردی به اداره اطلاعات مشهد در سالگرد فوت همسرم شمع روشن کنید",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-17T06:24:45.735Z",
-      "lastAttemptAt": "2026-12-17T07:45:17.797Z",
+      "lastAttemptAt": "2026-12-17T09:05:12.399Z",
       "lastError": null,
       "trendTitle": "خسرو علیکردی",
       "trendTraffic": 200,
@@ -25567,22 +25501,22 @@
         "خسرو",
         "علیکردی"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-17T07:45:17.797Z",
+      "completedAt": "2026-12-17T09:05:12.399Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-17T07:45:17.797Z"
+      "lastRefreshAt": "2026-12-17T09:05:12.399Z"
     },
     "احضار همسر خسرو علیکردی برای جلوگیری از برگزاری مراسم سالگرد": {
       "query": "احضار همسر خسرو علیکردی برای جلوگیری از برگزاری مراسم سالگرد",
       "normalized": "احضار همسر خسرو علیکردی برای جلوگیری از برگزاری مراسم سالگرد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-17T06:24:45.735Z",
-      "lastAttemptAt": "2026-12-17T07:45:17.797Z",
+      "lastAttemptAt": "2026-12-17T09:05:12.399Z",
       "lastError": null,
       "trendTitle": "خسرو علیکردی",
       "trendTraffic": 200,
@@ -25591,12 +25525,12 @@
         "خسرو",
         "علیکردی"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-17T07:45:17.797Z",
+      "completedAt": "2026-12-17T09:05:12.399Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-17T07:45:17.797Z"
+      "lastRefreshAt": "2026-12-17T09:05:12.399Z"
     },
     "فیلم های آخر هفته تلویزیون از آواز گنجشک ها تا جنگ داخلی": {
       "query": "فیلم‌های آخر هفته تلویزیون/ از «آواز گنجشک‌ها» تا «جنگ داخلی»",
@@ -25635,7 +25569,7 @@
       "trendKeywords": [
         "efootball"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T08:06:03.886Z",
@@ -25682,7 +25616,7 @@
         "efootball"
       ],
       "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T08:45:01.779Z",
       "refreshOnly": false,
@@ -25705,7 +25639,7 @@
         "امیر",
         "قلعهنویی"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T08:06:03.891Z",
@@ -25729,7 +25663,7 @@
         "امیر",
         "قلعهنویی"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T08:06:03.891Z",
@@ -25753,7 +25687,7 @@
         "امیر",
         "قلعهنویی"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T08:06:03.891Z",
@@ -25890,7 +25824,7 @@
         "سیما"
       ],
       "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T08:06:03.891Z",
       "refreshOnly": false,
@@ -25912,7 +25846,7 @@
       "trendKeywords": [
         "efootball"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T08:25:34.006Z",
@@ -25930,13 +25864,13 @@
       "lastAttemptAt": "2026-12-17T08:25:34.006Z",
       "lastError": null,
       "trendTitle": "efootball",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Wed, 16 Dec 2026 22:10:00 -0800",
       "trendKeywords": [
         "efootball"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:24:58.011Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T08:25:34.006Z",
       "refreshOnly": false,
@@ -25959,7 +25893,7 @@
         "صندوق",
         "بازنشستگی"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T08:45:01.779Z",
@@ -25983,7 +25917,7 @@
         "صندوق",
         "بازنشستگی"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T08:45:01.779Z",
@@ -26073,7 +26007,7 @@
         "محمدباقر",
         "قالیباف"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T08:06:03.891Z"
@@ -26110,14 +26044,14 @@
       "lastAttemptAt": "2026-12-17T08:06:03.894Z",
       "lastError": null,
       "trendTitle": "همسر الهام اخوان",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Wed, 16 Dec 2026 23:30:00 -0800",
       "trendKeywords": [
         "همسر",
         "الهام",
         "اخوان"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T08:06:03.894Z"
@@ -26209,7 +26143,7 @@
         "اخوان"
       ],
       "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-17T08:25:34.006Z"
     },
@@ -26232,7 +26166,7 @@
         "اخوان"
       ],
       "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-17T08:25:34.006Z"
     },
@@ -26253,7 +26187,7 @@
         "اخبار",
         "ورزشی"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T08:45:01.780Z"
@@ -26275,10 +26209,98 @@
         "اخبار",
         "ورزشی"
       ],
-      "lastTrendSeenAt": "2026-12-17T08:44:40.134Z",
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T08:45:01.780Z"
+    },
+    "الهام اخوان مهریه عجیبش را اعلام کرد": {
+      "query": "الهام اخوان مهریه عجیبش را اعلام کرد",
+      "normalized": "الهام اخوان مهریه عجیبش را اعلام کرد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-17T09:04:41.486Z",
+      "lastAttemptAt": "2026-12-17T09:05:12.399Z",
+      "lastError": null,
+      "trendTitle": "همسر الهام اخوان",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 16 Dec 2026 23:30:00 -0800",
+      "trendKeywords": [
+        "همسر",
+        "الهام",
+        "اخوان"
+      ],
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-17T09:05:12.399Z"
+    },
+    "رقابت استایل ۴ بازیگر ایرانی برای عنوان عروس شایسته سال": {
+      "query": "رقابت استایل ۴ بازیگر ایرانی برای عنوان عروس شایسته سال",
+      "normalized": "رقابت استایل ۴ بازیگر ایرانی برای عنوان عروس شایسته سال",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-17T09:04:41.486Z",
+      "lastAttemptAt": "2026-12-17T09:05:12.399Z",
+      "lastError": null,
+      "trendTitle": "همسر الهام اخوان",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 16 Dec 2026 23:30:00 -0800",
+      "trendKeywords": [
+        "همسر",
+        "الهام",
+        "اخوان"
+      ],
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-17T09:05:12.399Z"
+    },
+    "آتش سوزی در بازارچه ۲۲ بهمن بندرعباس ۲۵ غرفه در آتش سوخت": {
+      "query": "آتش سوزی در بازارچه ۲۲ بهمن بندرعباس؛ ۲۵ غرفه در آتش سوخت",
+      "normalized": "آتش سوزی در بازارچه ۲۲ بهمن بندرعباس ۲۵ غرفه در آتش سوخت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-17T09:04:41.486Z",
+      "lastAttemptAt": "2026-12-17T09:05:12.399Z",
+      "lastError": null,
+      "trendTitle": "سوخت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 16 Dec 2026 21:20:00 -0800",
+      "trendKeywords": [
+        "سوخت"
+      ],
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-17T09:05:12.399Z"
+    },
+    "آتش سوزی در بازارچه ۲۲ بهمن بندرعباس بیش از ۲۵ غرفه سوخت": {
+      "query": "آتش‌سوزی در بازارچه ۲۲ بهمن بندرعباس؛ بیش از ۲۵ غرفه سوخت",
+      "normalized": "آتش سوزی در بازارچه ۲۲ بهمن بندرعباس بیش از ۲۵ غرفه سوخت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-17T09:04:41.486Z",
+      "lastAttemptAt": "2026-12-17T09:05:12.399Z",
+      "lastError": null,
+      "trendTitle": "سوخت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 16 Dec 2026 21:20:00 -0800",
+      "trendKeywords": [
+        "سوخت"
+      ],
+      "lastTrendSeenAt": "2026-12-17T09:04:41.486Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-17T09:05:12.399Z"
     }
   },
   "items": {
@@ -54649,7 +54671,7 @@
       "visit_count": 50,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-17T06:25:08.520Z",
+      "lastMetricsFetchedAt": "2026-12-17T09:05:02.763Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -54661,6 +54683,10 @@
         },
         {
           "at": "2026-12-17T06:25:08.520Z",
+          "value": 50
+        },
+        {
+          "at": "2026-12-17T09:05:02.763Z",
           "value": 50
         }
       ],
@@ -54690,7 +54716,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T06:25:29.381Z",
+      "lastTrendMatchedAt": "2026-12-17T09:05:12.393Z",
       "commentMetricHistory": []
     },
     "U1nM3Xd": {
@@ -54702,7 +54728,7 @@
       "visit_count": 101,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-17T06:25:08.520Z",
+      "lastMetricsFetchedAt": "2026-12-17T09:05:02.763Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -54714,6 +54740,10 @@
         },
         {
           "at": "2026-12-17T06:25:08.520Z",
+          "value": 101
+        },
+        {
+          "at": "2026-12-17T09:05:02.763Z",
           "value": 101
         }
       ],
@@ -54743,7 +54773,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T06:25:29.381Z",
+      "lastTrendMatchedAt": "2026-12-17T09:05:12.393Z",
       "commentMetricHistory": []
     },
     "BmPKzGT": {
@@ -54752,10 +54782,10 @@
       "sender_name": "دانلود رایگان از فیلو",
       "category_id": 3,
       "duration": 183,
-      "visit_count": 66,
+      "visit_count": 67,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-17T06:25:08.520Z",
+      "lastMetricsFetchedAt": "2026-12-17T09:05:02.763Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -54768,6 +54798,10 @@
         {
           "at": "2026-12-17T06:25:08.520Z",
           "value": 66
+        },
+        {
+          "at": "2026-12-17T09:05:02.763Z",
+          "value": 67
         }
       ],
       "playMetricHistory": [],
@@ -54796,7 +54830,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T06:25:29.381Z",
+      "lastTrendMatchedAt": "2026-12-17T09:05:12.393Z",
       "commentMetricHistory": []
     },
     "3lVh2LR": {
@@ -54808,7 +54842,7 @@
       "visit_count": 18,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-17T06:25:08.520Z",
+      "lastMetricsFetchedAt": "2026-12-17T09:05:02.763Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -54820,6 +54854,10 @@
         },
         {
           "at": "2026-12-17T06:25:08.520Z",
+          "value": 18
+        },
+        {
+          "at": "2026-12-17T09:05:02.763Z",
           "value": 18
         }
       ],
@@ -54849,7 +54887,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T06:25:29.381Z",
+      "lastTrendMatchedAt": "2026-12-17T09:05:12.394Z",
       "commentMetricHistory": []
     },
     "5SXARft": {
@@ -54861,7 +54899,7 @@
       "visit_count": 23,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-17T06:25:08.520Z",
+      "lastMetricsFetchedAt": "2026-12-17T09:05:02.763Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -54873,6 +54911,10 @@
         },
         {
           "at": "2026-12-17T06:25:08.520Z",
+          "value": 23
+        },
+        {
+          "at": "2026-12-17T09:05:02.763Z",
           "value": 23
         }
       ],
@@ -54902,7 +54944,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T06:25:29.381Z",
+      "lastTrendMatchedAt": "2026-12-17T09:05:12.393Z",
       "commentMetricHistory": []
     },
     "lRuz1X4": {
@@ -54914,7 +54956,7 @@
       "visit_count": 92,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-17T06:25:09.618Z",
+      "lastMetricsFetchedAt": "2026-12-17T09:05:04.110Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -54926,6 +54968,10 @@
         },
         {
           "at": "2026-12-17T06:25:09.618Z",
+          "value": 92
+        },
+        {
+          "at": "2026-12-17T09:05:04.110Z",
           "value": 92
         }
       ],
@@ -54955,7 +55001,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T06:25:29.382Z",
+      "lastTrendMatchedAt": "2026-12-17T09:05:12.394Z",
       "commentMetricHistory": []
     },
     "KRBPc6t": {
@@ -119378,7 +119424,7 @@
       "visit_count": 34,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-17T07:45:12.641Z",
+      "lastMetricsFetchedAt": "2026-12-17T09:05:03.164Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -119394,6 +119440,10 @@
         },
         {
           "at": "2026-12-17T07:45:12.641Z",
+          "value": 34
+        },
+        {
+          "at": "2026-12-17T09:05:03.164Z",
           "value": 34
         }
       ],
@@ -119424,7 +119474,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T07:45:17.794Z",
+      "lastTrendMatchedAt": "2026-12-17T09:05:12.396Z",
       "commentMetricHistory": []
     },
     "aXWPTJm": {
@@ -237814,7 +237864,7 @@
       "visit_count": 44,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-17T07:45:01.967Z",
+      "lastMetricsFetchedAt": "2026-12-17T09:05:02.947Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -237830,6 +237880,10 @@
         },
         {
           "at": "2026-12-17T07:45:01.967Z",
+          "value": 44
+        },
+        {
+          "at": "2026-12-17T09:05:02.947Z",
           "value": 44
         }
       ],
@@ -237850,7 +237904,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T07:45:17.792Z"
+      "lastTrendMatchedAt": "2026-12-17T09:05:12.390Z"
     },
     "HERzfUl": {
       "video_code": "HERzfUl",
@@ -237861,7 +237915,7 @@
       "visit_count": 38,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-17T07:45:01.967Z",
+      "lastMetricsFetchedAt": "2026-12-17T09:05:02.947Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -237877,6 +237931,10 @@
         },
         {
           "at": "2026-12-17T07:45:01.967Z",
+          "value": 38
+        },
+        {
+          "at": "2026-12-17T09:05:02.947Z",
           "value": 38
         }
       ],
@@ -237897,7 +237955,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T07:45:17.792Z"
+      "lastTrendMatchedAt": "2026-12-17T09:05:12.390Z"
     },
     "mZsSA5f": {
       "video_code": "mZsSA5f",
@@ -237908,7 +237966,7 @@
       "visit_count": 79,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-17T07:45:01.967Z",
+      "lastMetricsFetchedAt": "2026-12-17T09:05:02.947Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -237924,6 +237982,10 @@
         },
         {
           "at": "2026-12-17T07:45:01.967Z",
+          "value": 79
+        },
+        {
+          "at": "2026-12-17T09:05:02.947Z",
           "value": 79
         }
       ],
@@ -237944,7 +238006,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T07:45:17.792Z"
+      "lastTrendMatchedAt": "2026-12-17T09:05:12.391Z"
     },
     "HkQqODa": {
       "video_code": "HkQqODa",
@@ -238174,7 +238236,7 @@
       "visit_count": 47,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-17T06:25:09.618Z",
+      "lastMetricsFetchedAt": "2026-12-17T09:05:04.110Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -238182,6 +238244,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-17T06:25:09.618Z",
+          "value": 47
+        },
+        {
+          "at": "2026-12-17T09:05:04.110Z",
           "value": 47
         }
       ],
@@ -238201,7 +238267,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T06:25:29.382Z"
+      "lastTrendMatchedAt": "2026-12-17T09:05:12.394Z"
     },
     "FEUkIDb": {
       "video_code": "FEUkIDb",
@@ -238212,7 +238278,7 @@
       "visit_count": 192,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-17T07:45:12.641Z",
+      "lastMetricsFetchedAt": "2026-12-17T09:05:03.164Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -238224,6 +238290,10 @@
         },
         {
           "at": "2026-12-17T07:45:12.641Z",
+          "value": 192
+        },
+        {
+          "at": "2026-12-17T09:05:03.164Z",
           "value": 192
         }
       ],
@@ -238244,7 +238314,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T07:45:17.794Z"
+      "lastTrendMatchedAt": "2026-12-17T09:05:12.396Z"
     },
     "FGvmeBa": {
       "video_code": "FGvmeBa",
@@ -239882,6 +239952,6 @@
       "lastTrendMatchedAt": "2026-12-17T08:06:03.891Z"
     }
   },
-  "totalPagesFetched": 57659,
-  "totalVideosSeen": 742463
+  "totalPagesFetched": 57684,
+  "totalVideosSeen": 742724
 }
