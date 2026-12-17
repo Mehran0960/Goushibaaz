@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-17T12:45:07.352Z",
-  "trendsFetchedAt": "2026-12-17T12:44:42.386Z",
+  "updatedAt": "2026-12-17T13:05:32.398Z",
+  "trendsFetchedAt": "2026-12-17T13:04:53.986Z",
   "trends": [
     {
       "title": "تراکتور مقابل نساجی مازندران",
@@ -14,7 +14,7 @@
       ],
       "traffic": 10000,
       "publishedAt": "Thu, 17 Dec 2026 03:10:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "سردار ازمون استقلال",
@@ -25,7 +25,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Thu, 17 Dec 2026 03:20:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.7
     },
     {
       "title": "شمس آذر مقابل مس شهربابک",
@@ -38,17 +38,28 @@
       ],
       "traffic": 2000,
       "publishedAt": "Thu, 17 Dec 2026 03:10:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
-      "title": "شبکه ورزش",
+      "title": "تراکتور",
       "keywords": [
+        "تراکتور"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Thu, 17 Dec 2026 04:30:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "پخش زنده شبکه ورزش",
+      "keywords": [
+        "پخش",
+        "زنده",
         "شبکه",
         "ورزش"
       ],
-      "traffic": 500,
+      "traffic": 1000,
       "publishedAt": "Thu, 17 Dec 2026 03:30:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
       "title": "بحران انرژی",
@@ -56,32 +67,9 @@
         "بحران",
         "انرژی"
       ],
-      "traffic": 500,
+      "traffic": 1000,
       "publishedAt": "Thu, 17 Dec 2026 02:30:00 -0800",
-      "ageHours": 2.2
-    },
-    {
-      "title": "افزایش ۳ میلیونی حقوق بازنشستگان تامین اجتماعی",
-      "keywords": [
-        "افزایش",
-        "میلیونی",
-        "حقوق",
-        "بازنشستگان",
-        "تامین",
-        "اجتماعی"
-      ],
-      "traffic": 500,
-      "publishedAt": "Thu, 17 Dec 2026 02:10:00 -0800",
       "ageHours": 2.6
-    },
-    {
-      "title": "ویچر ۴",
-      "keywords": [
-        "ویچر"
-      ],
-      "traffic": 500,
-      "publishedAt": "Thu, 17 Dec 2026 01:50:00 -0800",
-      "ageHours": 2.9
     },
     {
       "title": "فرماندهی انتظامی جمهوری اسلامی ایران",
@@ -94,7 +82,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 17 Dec 2026 03:10:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "تهدید",
@@ -103,7 +91,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 17 Dec 2026 02:40:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     }
   ],
   "queries": {
@@ -1757,27 +1745,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-14T13:37:43.687Z"
     },
-    "نشست مدیرعامل و اعضای شورای معاونان کانون با مدیران کل استانی": {
-      "query": "نشست مدیرعامل و اعضای شورای معاونان کانون با مدیران کل استانی",
-      "normalized": "نشست مدیرعامل و اعضای شورای معاونان کانون با مدیران کل استانی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T12:56:34.735Z",
-      "lastAttemptAt": "2026-12-14T12:57:00.488Z",
-      "lastError": null,
-      "trendTitle": "گفتوگو",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Mon, 14 Dec 2026 02:20:00 -0800",
-      "trendKeywords": [
-        "گفتوگو"
-      ],
-      "lastTrendSeenAt": "2026-12-14T12:56:34.735Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T12:57:00.488Z"
-    },
     "کانون پرورش فکری کودکان و نوجوانان از شمارش فعالیت ها تا سنجش فرصت ها": {
       "query": "کانون پرورش فکری کودکان و نوجوانان؛ از شمارش فعالیت‌ها تا سنجش فرصت‌ها",
       "normalized": "کانون پرورش فکری کودکان و نوجوانان از شمارش فعالیت ها تا سنجش فرصت ها",
@@ -1988,7 +1955,7 @@
         "ویچر"
       ],
       "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T11:45:46.865Z",
       "refreshOnly": false,
@@ -2011,7 +1978,7 @@
         "ویچر"
       ],
       "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T11:45:46.870Z",
       "refreshOnly": false,
@@ -16392,7 +16359,7 @@
         "ازمون",
         "استقلال"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.338Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T12:25:39.380Z",
@@ -23522,7 +23489,7 @@
         "اجتماعی"
       ],
       "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T12:25:39.390Z",
       "refreshOnly": false,
@@ -25038,7 +25005,7 @@
         "ویچر"
       ],
       "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T11:45:46.870Z",
       "refreshOnly": false,
@@ -25138,7 +25105,7 @@
         "اجتماعی"
       ],
       "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T12:25:39.390Z",
       "refreshOnly": false,
@@ -25166,7 +25133,7 @@
         "اجتماعی"
       ],
       "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T12:25:39.390Z",
       "refreshOnly": false,
@@ -25183,13 +25150,13 @@
       "lastAttemptAt": "2026-12-17T12:25:39.385Z",
       "lastError": null,
       "trendTitle": "بحران انرژی",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 17 Dec 2026 02:30:00 -0800",
       "trendKeywords": [
         "بحران",
         "انرژی"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.339Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T12:25:39.385Z",
@@ -25256,7 +25223,7 @@
       "trendKeywords": [
         "تهدید"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.339Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T12:25:39.390Z",
@@ -25316,13 +25283,13 @@
       "lastAttemptAt": "2026-12-17T12:45:07.057Z",
       "lastError": null,
       "trendTitle": "بحران انرژی",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 17 Dec 2026 02:30:00 -0800",
       "trendKeywords": [
         "بحران",
         "انرژی"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.339Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T12:45:07.057Z",
@@ -25340,13 +25307,13 @@
       "lastAttemptAt": "2026-12-17T12:45:07.057Z",
       "lastError": null,
       "trendTitle": "بحران انرژی",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 17 Dec 2026 02:30:00 -0800",
       "trendKeywords": [
         "بحران",
         "انرژی"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.339Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T12:45:07.057Z",
@@ -25377,12 +25344,12 @@
     "تراکتور مقابل نساجی مازندران": {
       "query": "تراکتور مقابل نساجی مازندران",
       "normalized": "تراکتور مقابل نساجی مازندران",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 15,
+      "pagesFetched": 5,
+      "videosSeen": 30,
       "createdAt": "2026-12-17T11:45:11.777Z",
-      "lastAttemptAt": "2026-12-17T11:45:46.874Z",
+      "lastAttemptAt": "2026-12-17T13:05:30.748Z",
       "lastError": null,
       "trendTitle": "تراکتور مقابل نساجی مازندران",
       "trendTraffic": 10000,
@@ -25393,10 +25360,12 @@
         "نساجی",
         "مازندران"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.338Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-17T11:45:46.874Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-17T13:05:30.748Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-17T13:05:30.748Z"
     },
     "کار عجیب تراکتور از کسر امتیاز ترسید": {
       "query": "کار عجیب تراکتور؛ از کسر امتیاز ترسید؟",
@@ -25449,12 +25418,12 @@
     "شمس آذر مقابل مس شهربابک": {
       "query": "شمس آذر مقابل مس شهربابک",
       "normalized": "شمس آذر مقابل مس شهربابک",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 1,
+      "pagesFetched": 5,
+      "videosSeen": 2,
       "createdAt": "2026-12-17T11:45:11.778Z",
-      "lastAttemptAt": "2026-12-17T11:45:46.875Z",
+      "lastAttemptAt": "2026-12-17T13:05:30.748Z",
       "lastError": null,
       "trendTitle": "شمس آذر مقابل مس شهربابک",
       "trendTraffic": 2000,
@@ -25466,20 +25435,22 @@
         "مس",
         "شهربابک"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.338Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-17T11:45:46.875Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-17T13:05:30.748Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-17T13:05:30.748Z"
     },
     "جنگ سرنوشت ساز قعرنشین ها در قزوین بردی به ارزش 6 امتیاز": {
       "query": "جنگ سرنوشت‌ساز قعرنشین‌ها در قزوین؛ «بردی به ارزش 6 امتیاز!»",
       "normalized": "جنگ سرنوشت ساز قعرنشین ها در قزوین بردی به ارزش 6 امتیاز",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-17T11:45:11.778Z",
-      "lastAttemptAt": "2026-12-17T11:45:46.875Z",
+      "lastAttemptAt": "2026-12-17T13:05:30.748Z",
       "lastError": null,
       "trendTitle": "شمس آذر مقابل مس شهربابک",
       "trendTraffic": 2000,
@@ -25491,10 +25462,12 @@
         "مس",
         "شهربابک"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.338Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-17T11:45:46.875Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-17T13:05:30.748Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-17T13:05:30.748Z"
     },
     "شمس در سودای بازگشت آخرین تمرین شاگردان وریا": {
       "query": "شمس‌ در سودای بازگشت؛ آخرین تمرین شاگردان وریا",
@@ -25540,7 +25513,7 @@
         "نساجی",
         "مازندران"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.338Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T12:25:39.390Z"
@@ -25587,7 +25560,7 @@
         "ورزش"
       ],
       "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-17T12:06:14.397Z"
     },
@@ -25601,14 +25574,16 @@
       "createdAt": "2026-12-17T12:04:52.887Z",
       "lastAttemptAt": "2026-12-17T12:06:14.397Z",
       "lastError": null,
-      "trendTitle": "شبکه ورزش",
-      "trendTraffic": 500,
+      "trendTitle": "پخش زنده شبکه ورزش",
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 17 Dec 2026 03:30:00 -0800",
       "trendKeywords": [
+        "پخش",
+        "زنده",
         "شبکه",
         "ورزش"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.339Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T12:06:14.397Z"
@@ -25631,7 +25606,7 @@
         "ورزش"
       ],
       "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-17T12:06:14.397Z"
     },
@@ -25655,7 +25630,7 @@
         "اسلامی",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.339Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T12:06:14.397Z"
@@ -25680,7 +25655,7 @@
         "اسلامی",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.339Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T12:06:14.397Z"
@@ -25705,7 +25680,7 @@
         "اسلامی",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.339Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T12:06:14.397Z"
@@ -25728,7 +25703,7 @@
         "ازمون",
         "استقلال"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.338Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T12:25:39.396Z"
@@ -25751,8 +25726,8 @@
         "ازمون",
         "استقلال"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:24:53.148Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-17T13:04:54.338Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T12:25:39.396Z"
     },
@@ -25776,7 +25751,7 @@
         "مس",
         "شهربابک"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.338Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T12:25:39.396Z"
@@ -25792,7 +25767,7 @@
       "lastAttemptAt": "2026-12-17T12:25:39.399Z",
       "lastError": null,
       "trendTitle": "پخش زنده شبکه ورزش",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 17 Dec 2026 03:30:00 -0800",
       "trendKeywords": [
         "پخش",
@@ -25800,8 +25775,8 @@
         "شبکه",
         "ورزش"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:24:53.148Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-17T13:04:54.339Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T12:25:39.399Z"
     },
@@ -25842,8 +25817,8 @@
       "trendKeywords": [
         "تهدید"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:24:53.148Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-17T13:04:54.339Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T12:25:39.399Z"
     },
@@ -25866,7 +25841,7 @@
         "نساجی",
         "مازندران"
       ],
-      "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
+      "lastTrendSeenAt": "2026-12-17T13:04:54.338Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T12:45:07.057Z"
@@ -25890,9 +25865,117 @@
         "استقلال"
       ],
       "lastTrendSeenAt": "2026-12-17T12:44:42.855Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-17T12:45:07.057Z"
+    },
+    "تراکتور": {
+      "query": "تراکتور",
+      "normalized": "تراکتور",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 281,
+      "createdAt": "2026-12-17T13:04:54.338Z",
+      "lastAttemptAt": "2026-12-17T13:05:30.755Z",
+      "lastError": null,
+      "trendTitle": "تراکتور",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Thu, 17 Dec 2026 04:30:00 -0800",
+      "trendKeywords": [
+        "تراکتور"
+      ],
+      "lastTrendSeenAt": "2026-12-17T13:04:54.338Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-17T13:05:30.755Z"
+    },
+    "احکام انضباطی جدید کنفدراسیون فوتبال آسیا باشگاه استقلال و مدافع تراکتور جریمه شدند": {
+      "query": "احکام انضباطی جدید کنفدراسیون فوتبال آسیا؛ باشگاه استقلال و مدافع تراکتور جریمه شدند",
+      "normalized": "احکام انضباطی جدید کنفدراسیون فوتبال آسیا باشگاه استقلال و مدافع تراکتور جریمه شدند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-17T13:04:54.338Z",
+      "lastAttemptAt": "2026-12-17T13:05:30.755Z",
+      "lastError": null,
+      "trendTitle": "تراکتور",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Thu, 17 Dec 2026 04:30:00 -0800",
+      "trendKeywords": [
+        "تراکتور"
+      ],
+      "lastTrendSeenAt": "2026-12-17T13:04:54.338Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-17T13:05:30.755Z"
+    },
+    "جریمه استقلال و محرومیت دانشگر احکام انضباطی afc اعلام شد": {
+      "query": "جریمه استقلال و محرومیت دانشگر؛ احکام انضباطی AFC اعلام شد",
+      "normalized": "جریمه استقلال و محرومیت دانشگر احکام انضباطی afc اعلام شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-17T13:04:54.338Z",
+      "lastAttemptAt": "2026-12-17T13:05:30.755Z",
+      "lastError": null,
+      "trendTitle": "تراکتور",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Thu, 17 Dec 2026 04:30:00 -0800",
+      "trendKeywords": [
+        "تراکتور"
+      ],
+      "lastTrendSeenAt": "2026-12-17T13:04:54.338Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-17T13:05:30.755Z"
+    },
+    "لیست رئال مادرید برای جدال در کوپادل ری اعلام شد عکس": {
+      "query": "لیست رئال مادرید برای جدال در کوپادل‌ری اعلام شد (عکس)",
+      "normalized": "لیست رئال مادرید برای جدال در کوپادل ری اعلام شد عکس",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-17T13:04:54.339Z",
+      "lastAttemptAt": "2026-12-17T13:05:30.755Z",
+      "lastError": null,
+      "trendTitle": "پخش زنده شبکه ورزش",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Thu, 17 Dec 2026 03:30:00 -0800",
+      "trendKeywords": [
+        "پخش",
+        "زنده",
+        "شبکه",
+        "ورزش"
+      ],
+      "lastTrendSeenAt": "2026-12-17T13:04:54.339Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-17T13:05:30.755Z"
+    },
+    "تهدید ۲۵ مسجد و مدرسه اسلامی در انگلیس پلیس تدابیر امنیتی را تشدید کرد": {
+      "query": "تهدید ۲۵ مسجد و مدرسه اسلامی در انگلیس؛ پلیس تدابیر امنیتی را تشدید کرد",
+      "normalized": "تهدید ۲۵ مسجد و مدرسه اسلامی در انگلیس پلیس تدابیر امنیتی را تشدید کرد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-17T13:04:54.339Z",
+      "lastAttemptAt": "2026-12-17T13:05:30.755Z",
+      "lastError": null,
+      "trendTitle": "تهدید",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Thu, 17 Dec 2026 02:40:00 -0800",
+      "trendKeywords": [
+        "تهدید"
+      ],
+      "lastTrendSeenAt": "2026-12-17T13:04:54.339Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-17T13:05:30.755Z"
     }
   },
   "items": {
@@ -104485,7 +104568,7 @@
       "visit_count": 33,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T20:45:10.784Z",
+      "lastMetricsFetchedAt": "2026-12-17T13:05:15.335Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -104505,6 +104588,10 @@
         },
         {
           "at": "2026-12-16T20:45:10.784Z",
+          "value": 33
+        },
+        {
+          "at": "2026-12-17T13:05:15.335Z",
           "value": 33
         }
       ],
@@ -104544,9 +104631,19 @@
             "تراکتور"
           ],
           "page": 1
+        },
+        {
+          "query": "تراکتور",
+          "trendTitle": "تراکتور",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Thu, 17 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "تراکتور"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T20:45:32.602Z",
+      "lastTrendMatchedAt": "2026-12-17T13:05:30.748Z",
       "commentMetricHistory": []
     },
     "qe9Wr5f": {
@@ -145708,7 +145805,7 @@
       "visit_count": 25,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T20:45:10.784Z",
+      "lastMetricsFetchedAt": "2026-12-17T13:05:15.335Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -145724,6 +145821,10 @@
         },
         {
           "at": "2026-12-16T20:45:10.784Z",
+          "value": 25
+        },
+        {
+          "at": "2026-12-17T13:05:15.335Z",
           "value": 25
         }
       ],
@@ -145752,9 +145853,19 @@
             "تراکتور"
           ],
           "page": 1
+        },
+        {
+          "query": "تراکتور",
+          "trendTitle": "تراکتور",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Thu, 17 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "تراکتور"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T20:45:32.601Z",
+      "lastTrendMatchedAt": "2026-12-17T13:05:30.748Z",
       "commentMetricHistory": []
     },
     "3xAvR4i": {
@@ -145918,7 +146029,7 @@
       "visit_count": 27,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T20:45:10.784Z",
+      "lastMetricsFetchedAt": "2026-12-17T13:05:15.335Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -145934,6 +146045,10 @@
         },
         {
           "at": "2026-12-16T20:45:10.784Z",
+          "value": 27
+        },
+        {
+          "at": "2026-12-17T13:05:15.335Z",
           "value": 27
         }
       ],
@@ -145962,9 +146077,19 @@
             "تراکتور"
           ],
           "page": 1
+        },
+        {
+          "query": "تراکتور",
+          "trendTitle": "تراکتور",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Thu, 17 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "تراکتور"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T20:45:32.601Z",
+      "lastTrendMatchedAt": "2026-12-17T13:05:30.748Z",
       "commentMetricHistory": []
     },
     "b9GbyFa": {
@@ -235038,10 +235163,10 @@
       "sender_name": "🏆فیلو_فیلو۲۹🏆",
       "category_id": 7,
       "duration": 348,
-      "visit_count": 32,
+      "visit_count": 33,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T20:45:10.784Z",
+      "lastMetricsFetchedAt": "2026-12-17T13:05:15.335Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -235054,6 +235179,10 @@
         {
           "at": "2026-12-16T20:45:10.784Z",
           "value": 32
+        },
+        {
+          "at": "2026-12-17T13:05:15.335Z",
+          "value": 33
         }
       ],
       "playMetricHistory": [],
@@ -235071,9 +235200,19 @@
             "تراکتور"
           ],
           "page": 1
+        },
+        {
+          "query": "تراکتور",
+          "trendTitle": "تراکتور",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Thu, 17 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "تراکتور"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T20:45:32.600Z"
+      "lastTrendMatchedAt": "2026-12-17T13:05:30.748Z"
     },
     "Zq1fBp6": {
       "video_code": "Zq1fBp6",
@@ -235084,7 +235223,7 @@
       "visit_count": 23,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T20:45:10.784Z",
+      "lastMetricsFetchedAt": "2026-12-17T13:05:15.335Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -235096,6 +235235,10 @@
         },
         {
           "at": "2026-12-16T20:45:10.784Z",
+          "value": 23
+        },
+        {
+          "at": "2026-12-17T13:05:15.335Z",
           "value": 23
         }
       ],
@@ -235114,9 +235257,19 @@
             "تراکتور"
           ],
           "page": 1
+        },
+        {
+          "query": "تراکتور",
+          "trendTitle": "تراکتور",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Thu, 17 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "تراکتور"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T20:45:32.601Z"
+      "lastTrendMatchedAt": "2026-12-17T13:05:30.748Z"
     },
     "vMGirCj": {
       "video_code": "vMGirCj",
@@ -235170,7 +235323,7 @@
       "visit_count": 48,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-16T19:35:21.204Z",
+      "lastMetricsFetchedAt": "2026-12-17T13:05:16.745Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -235178,6 +235331,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-16T19:35:21.204Z",
+          "value": 48
+        },
+        {
+          "at": "2026-12-17T13:05:16.745Z",
           "value": 48
         }
       ],
@@ -235196,9 +235353,19 @@
             "تراکتور"
           ],
           "page": 4
+        },
+        {
+          "query": "تراکتور",
+          "trendTitle": "تراکتور",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Thu, 17 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "تراکتور"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T19:35:46.786Z"
+      "lastTrendMatchedAt": "2026-12-17T13:05:30.749Z"
     },
     "G2FjW7s": {
       "video_code": "G2FjW7s",
@@ -240182,6 +240349,6 @@
       "lastTrendMatchedAt": "2026-12-17T12:25:39.388Z"
     }
   },
-  "totalPagesFetched": 57979,
-  "totalVideosSeen": 745723
+  "totalPagesFetched": 58008,
+  "totalVideosSeen": 746020
 }
