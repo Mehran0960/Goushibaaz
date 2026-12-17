@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-17T05:05:30.710Z",
-  "trendsFetchedAt": "2026-12-17T05:04:52.314Z",
+  "updatedAt": "2026-12-17T05:25:27.009Z",
+  "trendsFetchedAt": "2026-12-17T05:24:47.291Z",
   "trends": [
     {
       "title": "صندوق بازنشستگی",
@@ -12,6 +12,16 @@
       ],
       "traffic": 5000,
       "publishedAt": "Wed, 16 Dec 2026 20:40:00 -0800",
+      "ageHours": 0.7
+    },
+    {
+      "title": "سهراب بختیاریزاده",
+      "keywords": [
+        "سهراب",
+        "بختیاریزاده"
+      ],
+      "traffic": 2000,
+      "publishedAt": "Wed, 16 Dec 2026 21:00:00 -0800",
       "ageHours": 0.4
     },
     {
@@ -21,26 +31,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 16 Dec 2026 20:40:00 -0800",
-      "ageHours": 0.4
-    },
-    {
-      "title": "hava durumu",
-      "keywords": [
-        "hava",
-        "durumu"
-      ],
-      "traffic": 100,
-      "publishedAt": "Wed, 16 Dec 2026 19:30:00 -0800",
-      "ageHours": 1.6
-    },
-    {
-      "title": "پذیرهنویسی",
-      "keywords": [
-        "پذیرهنویسی"
-      ],
-      "traffic": 100,
-      "publishedAt": "Wed, 16 Dec 2026 19:30:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 0.7
     }
   ],
   "queries": {
@@ -181,7 +172,7 @@
       "trendKeywords": [
         "سیما"
       ],
-      "lastTrendSeenAt": "2026-12-17T05:04:52.858Z",
+      "lastTrendSeenAt": "2026-12-17T05:24:47.479Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T05:05:29.045Z",
@@ -927,7 +918,7 @@
         "صندوق",
         "بازنشستگی"
       ],
-      "lastTrendSeenAt": "2026-12-17T05:04:52.858Z",
+      "lastTrendSeenAt": "2026-12-17T05:24:47.479Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T05:05:29.045Z",
@@ -1295,53 +1286,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-14T05:06:01.468Z"
     },
-    "شهید": {
-      "query": "شهید",
-      "normalized": "شهید",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 344,
-      "createdAt": "2026-12-14T03:18:25.205Z",
-      "lastAttemptAt": "2026-12-14T04:40:02.994Z",
-      "lastError": null,
-      "trendTitle": "شهید",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 13 Dec 2026 18:40:00 -0800",
-      "trendKeywords": [
-        "شهید"
-      ],
-      "lastTrendSeenAt": "2026-12-14T05:05:28.473Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-14T04:40:02.994Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-14T04:40:02.994Z"
-    },
-    "احمد زیدآبادی": {
-      "query": "احمد زیدآبادی",
-      "normalized": "احمد زیدآبادی",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 331,
-      "createdAt": "2026-12-14T03:18:25.205Z",
-      "lastAttemptAt": "2026-12-14T04:40:03.000Z",
-      "lastError": null,
-      "trendTitle": "احمد زیدآبادی",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sun, 13 Dec 2026 18:30:00 -0800",
-      "trendKeywords": [
-        "احمد",
-        "زیدآبادی"
-      ],
-      "lastTrendSeenAt": "2026-12-14T05:05:28.473Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-14T04:40:03.000Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-14T04:40:03.000Z"
-    },
     "واکنش احمد زیدآبادی به پیام نتانیاهو خطاب به مردم ایران": {
       "query": "واکنش احمد زیدآبادی به پیام نتانیاهو خطاب به مردم ایران",
       "normalized": "واکنش احمد زیدآبادی به پیام نتانیاهو خطاب به مردم ایران",
@@ -1364,76 +1308,6 @@
       "completedAt": "2026-12-15T05:56:20.168Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-15T05:56:20.168Z"
-    },
-    "نقش کردها در ماجراجویی شکست خورده آمریکا و اسرائیل در ایران": {
-      "query": "نقش کردها در ماجراجویی شکست خورده آمریکا و اسرائیل در ایران",
-      "normalized": "نقش کردها در ماجراجویی شکست خورده آمریکا و اسرائیل در ایران",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T03:18:25.205Z",
-      "lastAttemptAt": "2026-12-14T04:40:03.000Z",
-      "lastError": null,
-      "trendTitle": "احمد زیدآبادی",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sun, 13 Dec 2026 18:30:00 -0800",
-      "trendKeywords": [
-        "احمد",
-        "زیدآبادی"
-      ],
-      "lastTrendSeenAt": "2026-12-14T05:05:28.473Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-14T04:40:03.000Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-14T04:40:03.000Z"
-    },
-    "تکریم خانواده شهدا و رسیدگی به مطالبات جانبازان از اولویت های بنیاد شهید است": {
-      "query": "تکریم خانواده شهدا و رسیدگی به مطالبات جانبازان از اولویت‌های بنیاد شهید است",
-      "normalized": "تکریم خانواده شهدا و رسیدگی به مطالبات جانبازان از اولویت های بنیاد شهید است",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T03:35:38.999Z",
-      "lastAttemptAt": "2026-12-14T05:06:01.468Z",
-      "lastError": null,
-      "trendTitle": "شهید",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 13 Dec 2026 18:40:00 -0800",
-      "trendKeywords": [
-        "شهید"
-      ],
-      "lastTrendSeenAt": "2026-12-14T05:05:28.473Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-14T05:06:01.468Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-14T05:06:01.468Z"
-    },
-    "شهادت به دست آوردن مقام و منزلتی الهی است": {
-      "query": "شهادت به دست آوردن مقام و منزلتی الهی است",
-      "normalized": "شهادت به دست آوردن مقام و منزلتی الهی است",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T03:35:38.999Z",
-      "lastAttemptAt": "2026-12-14T05:06:01.468Z",
-      "lastError": null,
-      "trendTitle": "شهید",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 13 Dec 2026 18:40:00 -0800",
-      "trendKeywords": [
-        "شهید"
-      ],
-      "lastTrendSeenAt": "2026-12-14T05:05:28.473Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-14T05:06:01.468Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-14T05:06:01.468Z"
     },
     "قیمت": {
       "query": "قیمت",
@@ -1481,29 +1355,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-14T05:06:01.471Z"
     },
-    "کاهش قیمت طلا و سکه در بازار طلای ۱۸ عیار چند شد جدول قیمت ها": {
-      "query": "کاهش قیمت طلا و سکه در بازار؛ طلای ۱۸ عیار چند شد؟ | جدول قیمت ها",
-      "normalized": "کاهش قیمت طلا و سکه در بازار طلای ۱۸ عیار چند شد جدول قیمت ها",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T03:58:50.743Z",
-      "lastAttemptAt": "2026-12-14T05:06:01.471Z",
-      "lastError": null,
-      "trendTitle": "قیمت",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Sun, 13 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "قیمت"
-      ],
-      "lastTrendSeenAt": "2026-12-14T05:05:28.473Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-14T05:06:01.471Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-14T05:06:01.471Z"
-    },
     "فؤاد حسین": {
       "query": "فؤاد حسین",
       "normalized": "فؤاد حسین",
@@ -1527,28 +1378,6 @@
       "completedAt": "2026-12-14T06:07:04.059Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-14T06:07:04.059Z"
-    },
-    "عراق در آزمون حاکمیت ملی دشواری مهار گروه های مسلح و موازنۀ قدرت های منطقه ای": {
-      "query": "عراق در آزمون حاکمیت ملی؛ دشواری مهار گروه‌های مسلح و موازنۀ قدرت‌های منطقه‌ای",
-      "normalized": "عراق در آزمون حاکمیت ملی دشواری مهار گروه های مسلح و موازنۀ قدرت های منطقه ای",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T04:15:43.416Z",
-      "lastAttemptAt": "2026-12-14T04:16:05.085Z",
-      "lastError": null,
-      "trendTitle": "فؤاد حسین",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sun, 13 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "فؤاد",
-        "حسین"
-      ],
-      "lastTrendSeenAt": "2026-12-14T05:05:28.473Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T04:16:05.085Z"
     },
     "انتقاد نماینده ولی فقیه در مازندران از محدودیت مرزی و هوایی اعمالی از سوی عراق علیه ایران ایران در مقابله با جریان داعش به مردم و ملت عراق کمک کرد": {
       "query": "انتقاد نماینده ولی‌فقیه در مازندران از محدودیت‌ مرزی و هوایی اعمالی از سوی عراق علیه ایران؛ ایران در مقابله با جریان داعش به مردم و ملت عراق کمک کرد",
@@ -19629,46 +19458,48 @@
       "normalized": "در بازار شایعات آزمون و حسین نژاد به استقلال لینک شدند",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
+      "pagesFetched": 6,
       "videosSeen": 0,
       "createdAt": "2026-12-16T09:35:44.420Z",
-      "lastAttemptAt": "2026-12-16T16:56:09.343Z",
+      "lastAttemptAt": "2026-12-17T05:25:24.799Z",
       "lastError": null,
-      "trendTitle": "سردار آزمون",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Wed, 16 Dec 2026 07:20:00 -0800",
+      "trendTitle": "سهراب بختیاریزاده",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Wed, 16 Dec 2026 21:00:00 -0800",
       "trendKeywords": [
-        "سردار",
-        "آزمون"
+        "سهراب",
+        "بختیاریزاده"
       ],
-      "lastTrendSeenAt": "2026-12-16T17:15:07.407Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-17T05:24:47.479Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T16:56:09.343Z",
+      "completedAt": "2026-12-17T05:25:24.799Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T16:56:09.343Z"
+      "lastRefreshAt": "2026-12-17T05:25:24.799Z"
     },
     "بختیاری زاده به مدیران استقلال پول چند بازیکن را برای جذب آزمون بدهید": {
       "query": "بختیاری‌زاده به مدیران استقلال: پول چند بازیکن را برای جذب آزمون بدهید",
       "normalized": "بختیاری زاده به مدیران استقلال پول چند بازیکن را برای جذب آزمون بدهید",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-16T09:55:42.153Z",
-      "lastAttemptAt": "2026-12-16T09:56:10.854Z",
+      "lastAttemptAt": "2026-12-17T05:25:24.799Z",
       "lastError": null,
-      "trendTitle": "اخبار استقلال",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 00:40:00 -0800",
+      "trendTitle": "سهراب بختیاریزاده",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Wed, 16 Dec 2026 21:00:00 -0800",
       "trendKeywords": [
-        "اخبار",
-        "استقلال"
+        "سهراب",
+        "بختیاریزاده"
       ],
-      "lastTrendSeenAt": "2026-12-16T10:55:35.862Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T09:56:10.854Z"
+      "lastTrendSeenAt": "2026-12-17T05:24:47.479Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-17T05:25:24.799Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-17T05:25:24.799Z"
     },
     "خبر تازه از پرداخت وام یارانه برای خانوار های کم درآمد شرط واریز کمک بلاعوض ۳۰۰ میلیونی": {
       "query": "خبر تازه از پرداخت وام یارانه برای خانوار‌های کم‌درآمد| شرط واریز کمک بلاعوض ۳۰۰ میلیونی",
@@ -26745,7 +26576,7 @@
         "صندوق",
         "بازنشستگی"
       ],
-      "lastTrendSeenAt": "2026-12-17T05:04:52.858Z",
+      "lastTrendSeenAt": "2026-12-17T05:24:47.479Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:05:29.052Z"
@@ -26767,7 +26598,7 @@
         "صندوق",
         "بازنشستگی"
       ],
-      "lastTrendSeenAt": "2026-12-17T05:04:52.858Z",
+      "lastTrendSeenAt": "2026-12-17T05:24:47.479Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:05:29.052Z"
@@ -26788,7 +26619,7 @@
       "trendKeywords": [
         "سیما"
       ],
-      "lastTrendSeenAt": "2026-12-17T05:04:52.858Z",
+      "lastTrendSeenAt": "2026-12-17T05:24:47.480Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:05:29.052Z"
@@ -26809,7 +26640,7 @@
       "trendKeywords": [
         "سیما"
       ],
-      "lastTrendSeenAt": "2026-12-17T05:04:52.858Z",
+      "lastTrendSeenAt": "2026-12-17T05:24:47.480Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:05:29.052Z"
@@ -26832,7 +26663,7 @@
         "durumu"
       ],
       "lastTrendSeenAt": "2026-12-17T05:04:52.858Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:05:29.052Z"
     },
@@ -26854,7 +26685,7 @@
         "durumu"
       ],
       "lastTrendSeenAt": "2026-12-17T05:04:52.858Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:05:29.052Z"
     },
@@ -26876,7 +26707,7 @@
         "durumu"
       ],
       "lastTrendSeenAt": "2026-12-17T05:04:52.858Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:05:29.052Z"
     },
@@ -26897,7 +26728,7 @@
         "پذیرهنویسی"
       ],
       "lastTrendSeenAt": "2026-12-17T05:04:52.858Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:05:29.052Z"
     },
@@ -26918,7 +26749,7 @@
         "پذیرهنویسی"
       ],
       "lastTrendSeenAt": "2026-12-17T05:04:52.858Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:05:29.052Z"
     },
@@ -26939,9 +26770,31 @@
         "پذیرهنویسی"
       ],
       "lastTrendSeenAt": "2026-12-17T05:04:52.858Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:05:29.052Z"
+    },
+    "سهراب بختیاریزاده": {
+      "query": "سهراب بختیاریزاده",
+      "normalized": "سهراب بختیاریزاده",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 283,
+      "createdAt": "2026-12-17T05:24:47.479Z",
+      "lastAttemptAt": "2026-12-17T05:25:24.818Z",
+      "lastError": null,
+      "trendTitle": "سهراب بختیاریزاده",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Wed, 16 Dec 2026 21:00:00 -0800",
+      "trendKeywords": [
+        "سهراب",
+        "بختیاریزاده"
+      ],
+      "lastTrendSeenAt": "2026-12-17T05:24:47.479Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-17T05:25:24.818Z"
     }
   },
   "items": {
@@ -58728,10 +58581,10 @@
       "sender_name": "رنگارنگ",
       "category_id": 9,
       "duration": 275,
-      "visit_count": 59,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:51.415Z",
+      "visit_count": 68,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:08.105Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -58740,6 +58593,10 @@
         {
           "at": "2026-12-08T14:55:51.415Z",
           "value": 59
+        },
+        {
+          "at": "2026-12-17T05:25:08.105Z",
+          "value": 68
         }
       ],
       "playMetricHistory": [],
@@ -58758,7 +58615,8 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.970Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.801Z",
+      "commentMetricHistory": []
     },
     "Q6RkLvZ": {
       "video_code": "Q6RkLvZ",
@@ -58766,10 +58624,10 @@
       "sender_name": "دی",
       "category_id": 9,
       "duration": 59,
-      "visit_count": 22,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:51.415Z",
+      "visit_count": 34,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:08.105Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -58778,6 +58636,10 @@
         {
           "at": "2026-12-08T14:55:51.415Z",
           "value": 22
+        },
+        {
+          "at": "2026-12-17T05:25:08.105Z",
+          "value": 34
         }
       ],
       "playMetricHistory": [],
@@ -58796,7 +58658,8 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.970Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.801Z",
+      "commentMetricHistory": []
     },
     "70TxtlA": {
       "video_code": "70TxtlA",
@@ -58804,10 +58667,10 @@
       "sender_name": "یاسر",
       "category_id": 9,
       "duration": 298,
-      "visit_count": 40,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:51.415Z",
+      "visit_count": 45,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:08.105Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -58816,6 +58679,10 @@
         {
           "at": "2026-12-08T14:55:51.415Z",
           "value": 40
+        },
+        {
+          "at": "2026-12-17T05:25:08.105Z",
+          "value": 45
         }
       ],
       "playMetricHistory": [],
@@ -58834,7 +58701,8 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.970Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.802Z",
+      "commentMetricHistory": []
     },
     "VFJsDzO": {
       "video_code": "VFJsDzO",
@@ -58842,10 +58710,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 61,
-      "visit_count": 239,
+      "visit_count": 245,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:51.415Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:09.361Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -58854,6 +58722,10 @@
         {
           "at": "2026-12-08T14:55:51.415Z",
           "value": 239
+        },
+        {
+          "at": "2026-12-17T05:25:09.361Z",
+          "value": 245
         }
       ],
       "playMetricHistory": [],
@@ -58872,44 +58744,8 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.970Z"
-    },
-    "Qxxv4Zc": {
-      "video_code": "Qxxv4Zc",
-      "title": "آهنگ میسوزم (هوش مصنوعی) سهراب ابوترابی",
-      "sender_name": "film serial۰۰۱۳",
-      "duration": 208,
-      "visit_count": 220,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:51.415Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T14:55:51.415Z",
-          "value": 220
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سهراب بختیاریزاده",
-          "trendTitle": "سهراب بختیاریزاده",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 8 Dec 2026 05:10:00 -0800",
-          "trendKeywords": [
-            "سهراب",
-            "بختیاریزاده"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.970Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.803Z",
+      "commentMetricHistory": []
     },
     "kaeLxTd": {
       "video_code": "kaeLxTd",
@@ -58917,10 +58753,10 @@
       "sender_name": "فیلو باز",
       "category_id": 21,
       "duration": 47,
-      "visit_count": 69,
+      "visit_count": 84,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:51.415Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:13.129Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -58929,6 +58765,10 @@
         {
           "at": "2026-12-08T14:55:51.415Z",
           "value": 69
+        },
+        {
+          "at": "2026-12-17T05:25:13.129Z",
+          "value": 84
         }
       ],
       "playMetricHistory": [],
@@ -58947,7 +58787,8 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.970Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.807Z",
+      "commentMetricHistory": []
     },
     "3oPBeu8": {
       "video_code": "3oPBeu8",
@@ -58955,10 +58796,10 @@
       "sender_name": "یاسر",
       "category_id": 9,
       "duration": 173,
-      "visit_count": 50,
+      "visit_count": 52,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:51.415Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:12.118Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -58967,6 +58808,10 @@
         {
           "at": "2026-12-08T14:55:51.415Z",
           "value": 50
+        },
+        {
+          "at": "2026-12-17T05:25:12.118Z",
+          "value": 52
         }
       ],
       "playMetricHistory": [],
@@ -58985,7 +58830,8 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.970Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.806Z",
+      "commentMetricHistory": []
     },
     "1bQQxp7": {
       "video_code": "1bQQxp7",
@@ -59028,13 +58874,13 @@
     "cSlApOQ": {
       "video_code": "cSlApOQ",
       "title": "سکانس آخر / سریال رستم و سهراب / انیمیشن هوش مصنوعی",
-      "sender_name": "هوش مصنوعی /فیلم و سریال",
+      "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
       "category_id": 21,
       "duration": 47,
-      "visit_count": 788,
+      "visit_count": 790,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:51.415Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:09.361Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59043,6 +58889,10 @@
         {
           "at": "2026-12-08T14:55:51.415Z",
           "value": 788
+        },
+        {
+          "at": "2026-12-17T05:25:09.361Z",
+          "value": 790
         }
       ],
       "playMetricHistory": [],
@@ -59061,17 +58911,18 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.971Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.803Z",
+      "commentMetricHistory": []
     },
     "v6iKNiC": {
       "video_code": "v6iKNiC",
       "title": "سکانس اول / انیمیشن / سریال رستم و سهراب",
-      "sender_name": "هوش مصنوعی /فیلم و سریال",
+      "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
       "duration": 51,
-      "visit_count": 760,
+      "visit_count": 767,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:51.415Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:08.105Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59080,6 +58931,10 @@
         {
           "at": "2026-12-08T14:55:51.415Z",
           "value": 760
+        },
+        {
+          "at": "2026-12-17T05:25:08.105Z",
+          "value": 767
         }
       ],
       "playMetricHistory": [],
@@ -59098,7 +58953,9 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.971Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.802Z",
+      "category_id": 21,
+      "commentMetricHistory": []
     },
     "TTMlge3": {
       "video_code": "TTMlge3",
@@ -59106,10 +58963,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 30,
-      "visit_count": 276,
+      "visit_count": 281,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:51.415Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:08.105Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59118,6 +58975,10 @@
         {
           "at": "2026-12-08T14:55:51.415Z",
           "value": 276
+        },
+        {
+          "at": "2026-12-17T05:25:08.105Z",
+          "value": 281
         }
       ],
       "playMetricHistory": [],
@@ -59136,7 +58997,8 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.971Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.802Z",
+      "commentMetricHistory": []
     },
     "fYP8uhe": {
       "video_code": "fYP8uhe",
@@ -59182,10 +59044,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 100,
-      "visit_count": 223,
+      "visit_count": 229,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:09.361Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59194,6 +59056,10 @@
         {
           "at": "2026-12-08T14:55:52.587Z",
           "value": 223
+        },
+        {
+          "at": "2026-12-17T05:25:09.361Z",
+          "value": 229
         }
       ],
       "playMetricHistory": [],
@@ -59212,7 +59078,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.971Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.803Z",
+      "commentMetricHistory": []
     },
     "WGBVaxc": {
       "video_code": "WGBVaxc",
@@ -59220,10 +59087,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 49,
-      "visit_count": 358,
+      "visit_count": 366,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:08.105Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59232,6 +59099,10 @@
         {
           "at": "2026-12-08T14:55:52.587Z",
           "value": 358
+        },
+        {
+          "at": "2026-12-17T05:25:08.105Z",
+          "value": 366
         }
       ],
       "playMetricHistory": [],
@@ -59250,7 +59121,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.971Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.802Z",
+      "commentMetricHistory": []
     },
     "vFr8fkg": {
       "video_code": "vFr8fkg",
@@ -59258,10 +59130,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 60,
-      "visit_count": 266,
+      "visit_count": 270,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:09.361Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59270,6 +59142,10 @@
         {
           "at": "2026-12-08T14:55:52.587Z",
           "value": 266
+        },
+        {
+          "at": "2026-12-17T05:25:09.361Z",
+          "value": 270
         }
       ],
       "playMetricHistory": [],
@@ -59288,7 +59164,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.971Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.803Z",
+      "commentMetricHistory": []
     },
     "RprDkbt": {
       "video_code": "RprDkbt",
@@ -59296,10 +59173,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 60,
-      "visit_count": 226,
+      "visit_count": 228,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:09.361Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59308,6 +59185,10 @@
         {
           "at": "2026-12-08T14:55:52.587Z",
           "value": 226
+        },
+        {
+          "at": "2026-12-17T05:25:09.361Z",
+          "value": 228
         }
       ],
       "playMetricHistory": [],
@@ -59326,7 +59207,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.971Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.803Z",
+      "commentMetricHistory": []
     },
     "fXavHDL": {
       "video_code": "fXavHDL",
@@ -59334,10 +59216,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 60,
-      "visit_count": 282,
+      "visit_count": 289,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:08.105Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59346,6 +59228,10 @@
         {
           "at": "2026-12-08T14:55:52.587Z",
           "value": 282
+        },
+        {
+          "at": "2026-12-17T05:25:08.105Z",
+          "value": 289
         }
       ],
       "playMetricHistory": [],
@@ -59364,7 +59250,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.971Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.802Z",
+      "commentMetricHistory": []
     },
     "h8w4RUc": {
       "video_code": "h8w4RUc",
@@ -59372,10 +59259,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 61,
-      "visit_count": 204,
+      "visit_count": 208,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:09.361Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59384,6 +59271,10 @@
         {
           "at": "2026-12-08T14:55:52.587Z",
           "value": 204
+        },
+        {
+          "at": "2026-12-17T05:25:09.361Z",
+          "value": 208
         }
       ],
       "playMetricHistory": [],
@@ -59402,45 +59293,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.971Z"
-    },
-    "g8XqNvY": {
-      "video_code": "g8XqNvY",
-      "title": "آهنگ لبان سهراب از داریوش هرمز",
-      "sender_name": "رنگارنگ",
-      "category_id": 0,
-      "duration": 271,
-      "visit_count": 262,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T14:55:52.587Z",
-          "value": 262
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سهراب بختیاریزاده",
-          "trendTitle": "سهراب بختیاریزاده",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 8 Dec 2026 05:10:00 -0800",
-          "trendKeywords": [
-            "سهراب",
-            "بختیاریزاده"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.971Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.803Z",
+      "commentMetricHistory": []
     },
     "DRspTB1": {
       "video_code": "DRspTB1",
@@ -59448,10 +59302,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 60,
-      "visit_count": 202,
+      "visit_count": 205,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:09.361Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59460,6 +59314,10 @@
         {
           "at": "2026-12-08T14:55:52.587Z",
           "value": 202
+        },
+        {
+          "at": "2026-12-17T05:25:09.361Z",
+          "value": 205
         }
       ],
       "playMetricHistory": [],
@@ -59478,7 +59336,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.971Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.804Z",
+      "commentMetricHistory": []
     },
     "qJy3hXy": {
       "video_code": "qJy3hXy",
@@ -59486,10 +59345,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 60,
-      "visit_count": 184,
+      "visit_count": 188,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:09.361Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59498,6 +59357,10 @@
         {
           "at": "2026-12-08T14:55:52.587Z",
           "value": 184
+        },
+        {
+          "at": "2026-12-17T05:25:09.361Z",
+          "value": 188
         }
       ],
       "playMetricHistory": [],
@@ -59516,7 +59379,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.971Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.804Z",
+      "commentMetricHistory": []
     },
     "KZhfbPK": {
       "video_code": "KZhfbPK",
@@ -59524,10 +59388,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 60,
-      "visit_count": 193,
+      "visit_count": 194,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-12T09:05:54.965Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:09.361Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59540,6 +59404,10 @@
         {
           "at": "2026-12-12T09:05:54.965Z",
           "value": 193
+        },
+        {
+          "at": "2026-12-17T05:25:09.361Z",
+          "value": 194
         }
       ],
       "playMetricHistory": [],
@@ -59569,7 +59437,8 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T09:06:05.371Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.804Z",
+      "commentMetricHistory": []
     },
     "wBuGDPT": {
       "video_code": "wBuGDPT",
@@ -59577,10 +59446,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 71,
-      "visit_count": 255,
+      "visit_count": 262,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:09.361Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59589,6 +59458,10 @@
         {
           "at": "2026-12-08T14:55:52.587Z",
           "value": 255
+        },
+        {
+          "at": "2026-12-17T05:25:09.361Z",
+          "value": 262
         }
       ],
       "playMetricHistory": [],
@@ -59607,7 +59480,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.971Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.804Z",
+      "commentMetricHistory": []
     },
     "MlL18ZM": {
       "video_code": "MlL18ZM",
@@ -59615,10 +59489,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 57,
-      "visit_count": 150,
+      "visit_count": 156,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:09.361Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59627,6 +59501,10 @@
         {
           "at": "2026-12-08T14:55:52.587Z",
           "value": 150
+        },
+        {
+          "at": "2026-12-17T05:25:09.361Z",
+          "value": 156
         }
       ],
       "playMetricHistory": [],
@@ -59645,44 +59523,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.971Z"
-    },
-    "dEagnK8": {
-      "video_code": "dEagnK8",
-      "title": "آهنگ یکی بود یکی نبود سهراب ابوترابی",
-      "sender_name": "lashini2022",
-      "duration": 204,
-      "visit_count": 207,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T14:55:52.587Z",
-          "value": 207
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سهراب بختیاریزاده",
-          "trendTitle": "سهراب بختیاریزاده",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 8 Dec 2026 05:10:00 -0800",
-          "trendKeywords": [
-            "سهراب",
-            "بختیاریزاده"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.972Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.804Z",
+      "commentMetricHistory": []
     },
     "DoFQKkj": {
       "video_code": "DoFQKkj",
@@ -59690,10 +59532,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 71,
-      "visit_count": 186,
+      "visit_count": 191,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:09.361Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59702,6 +59544,10 @@
         {
           "at": "2026-12-08T14:55:52.587Z",
           "value": 186
+        },
+        {
+          "at": "2026-12-17T05:25:09.361Z",
+          "value": 191
         }
       ],
       "playMetricHistory": [],
@@ -59720,7 +59566,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.972Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.804Z",
+      "commentMetricHistory": []
     },
     "zCtOlL8": {
       "video_code": "zCtOlL8",
@@ -59728,10 +59575,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 60,
-      "visit_count": 212,
+      "visit_count": 216,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:09.361Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59740,6 +59587,10 @@
         {
           "at": "2026-12-08T14:55:52.587Z",
           "value": 212
+        },
+        {
+          "at": "2026-12-17T05:25:09.361Z",
+          "value": 216
         }
       ],
       "playMetricHistory": [],
@@ -59758,7 +59609,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.972Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.803Z",
+      "commentMetricHistory": []
     },
     "MMkhChU": {
       "video_code": "MMkhChU",
@@ -59766,10 +59618,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 90,
-      "visit_count": 157,
+      "visit_count": 161,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:52.587Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:09.361Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -59778,6 +59630,10 @@
         {
           "at": "2026-12-08T14:55:52.587Z",
           "value": 157
+        },
+        {
+          "at": "2026-12-17T05:25:09.361Z",
+          "value": 161
         }
       ],
       "playMetricHistory": [],
@@ -59796,7 +59652,8 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.972Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.803Z",
+      "commentMetricHistory": []
     },
     "SRCAHvh": {
       "video_code": "SRCAHvh",
@@ -60032,10 +59889,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 105,
-      "visit_count": 162,
+      "visit_count": 170,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:53.787Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:10.689Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -60044,6 +59901,10 @@
         {
           "at": "2026-12-08T14:55:53.787Z",
           "value": 162
+        },
+        {
+          "at": "2026-12-17T05:25:10.689Z",
+          "value": 170
         }
       ],
       "playMetricHistory": [],
@@ -60062,7 +59923,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.972Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.805Z",
+      "commentMetricHistory": []
     },
     "0YH7DBM": {
       "video_code": "0YH7DBM",
@@ -60070,10 +59932,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 108,
-      "visit_count": 163,
+      "visit_count": 171,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:53.787Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:10.689Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -60082,6 +59944,10 @@
         {
           "at": "2026-12-08T14:55:53.787Z",
           "value": 163
+        },
+        {
+          "at": "2026-12-17T05:25:10.689Z",
+          "value": 171
         }
       ],
       "playMetricHistory": [],
@@ -60100,7 +59966,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.972Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.805Z",
+      "commentMetricHistory": []
     },
     "WrefRPq": {
       "video_code": "WrefRPq",
@@ -60108,10 +59975,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 111,
-      "visit_count": 157,
+      "visit_count": 164,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:53.787Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:10.689Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -60120,6 +59987,10 @@
         {
           "at": "2026-12-08T14:55:53.787Z",
           "value": 157
+        },
+        {
+          "at": "2026-12-17T05:25:10.689Z",
+          "value": 164
         }
       ],
       "playMetricHistory": [],
@@ -60138,7 +60009,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.972Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.805Z",
+      "commentMetricHistory": []
     },
     "gnFLvmG": {
       "video_code": "gnFLvmG",
@@ -60146,10 +60018,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 111,
-      "visit_count": 169,
+      "visit_count": 179,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:53.787Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:10.689Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -60158,6 +60030,10 @@
         {
           "at": "2026-12-08T14:55:53.787Z",
           "value": 169
+        },
+        {
+          "at": "2026-12-17T05:25:10.689Z",
+          "value": 179
         }
       ],
       "playMetricHistory": [],
@@ -60176,7 +60052,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.972Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.805Z",
+      "commentMetricHistory": []
     },
     "kYpi6Kb": {
       "video_code": "kYpi6Kb",
@@ -60184,10 +60061,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 111,
-      "visit_count": 202,
+      "visit_count": 209,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:53.787Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:10.689Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -60196,6 +60073,10 @@
         {
           "at": "2026-12-08T14:55:53.787Z",
           "value": 202
+        },
+        {
+          "at": "2026-12-17T05:25:10.689Z",
+          "value": 209
         }
       ],
       "playMetricHistory": [],
@@ -60214,7 +60095,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.972Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.805Z",
+      "commentMetricHistory": []
     },
     "MJC3TGQ": {
       "video_code": "MJC3TGQ",
@@ -60222,10 +60104,10 @@
       "sender_name": "فیلو باز",
       "category_id": 3,
       "duration": 60,
-      "visit_count": 182,
+      "visit_count": 206,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:53.787Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:10.689Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -60234,6 +60116,10 @@
         {
           "at": "2026-12-08T14:55:53.787Z",
           "value": 182
+        },
+        {
+          "at": "2026-12-17T05:25:10.689Z",
+          "value": 206
         }
       ],
       "playMetricHistory": [],
@@ -60252,7 +60138,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.972Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.805Z",
+      "commentMetricHistory": []
     },
     "9aXN1Ej": {
       "video_code": "9aXN1Ej",
@@ -60260,10 +60147,10 @@
       "sender_name": "فیلم کده",
       "category_id": 3,
       "duration": 60,
-      "visit_count": 131,
+      "visit_count": 136,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:53.787Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:10.689Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -60272,6 +60159,10 @@
         {
           "at": "2026-12-08T14:55:53.787Z",
           "value": 131
+        },
+        {
+          "at": "2026-12-17T05:25:10.689Z",
+          "value": 136
         }
       ],
       "playMetricHistory": [],
@@ -60290,7 +60181,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.972Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.805Z",
+      "commentMetricHistory": []
     },
     "9SYCTRs": {
       "video_code": "9SYCTRs",
@@ -60335,10 +60227,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 61,
-      "visit_count": 155,
+      "visit_count": 160,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:53.787Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:10.689Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -60347,6 +60239,10 @@
         {
           "at": "2026-12-08T14:55:53.787Z",
           "value": 155
+        },
+        {
+          "at": "2026-12-17T05:25:10.689Z",
+          "value": 160
         }
       ],
       "playMetricHistory": [],
@@ -60365,7 +60261,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.972Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.805Z",
+      "commentMetricHistory": []
     },
     "7Vf7hm2": {
       "video_code": "7Vf7hm2",
@@ -60373,10 +60270,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 61,
-      "visit_count": 199,
+      "visit_count": 203,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:53.787Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:10.689Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -60385,6 +60282,10 @@
         {
           "at": "2026-12-08T14:55:53.787Z",
           "value": 199
+        },
+        {
+          "at": "2026-12-17T05:25:10.689Z",
+          "value": 203
         }
       ],
       "playMetricHistory": [],
@@ -60403,7 +60304,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.972Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.805Z",
+      "commentMetricHistory": []
     },
     "9igi8oe": {
       "video_code": "9igi8oe",
@@ -60411,10 +60313,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 60,
-      "visit_count": 175,
+      "visit_count": 179,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:53.787Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:10.689Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -60423,6 +60325,10 @@
         {
           "at": "2026-12-08T14:55:53.787Z",
           "value": 175
+        },
+        {
+          "at": "2026-12-17T05:25:10.689Z",
+          "value": 179
         }
       ],
       "playMetricHistory": [],
@@ -60441,7 +60347,8 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.972Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.805Z",
+      "commentMetricHistory": []
     },
     "4Bsrv6U": {
       "video_code": "4Bsrv6U",
@@ -60449,10 +60356,10 @@
       "sender_name": "larisa",
       "category_id": 21,
       "duration": 194,
-      "visit_count": 48,
+      "visit_count": 49,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:54.904Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:12.118Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -60461,6 +60368,10 @@
         {
           "at": "2026-12-08T14:55:54.904Z",
           "value": 48
+        },
+        {
+          "at": "2026-12-17T05:25:12.118Z",
+          "value": 49
         }
       ],
       "playMetricHistory": [],
@@ -60479,7 +60390,8 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.973Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.806Z",
+      "commentMetricHistory": []
     },
     "SdTdfMT": {
       "video_code": "SdTdfMT",
@@ -60638,10 +60550,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 98,
-      "visit_count": 74,
+      "visit_count": 83,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:57.084Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:13.129Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -60650,6 +60562,10 @@
         {
           "at": "2026-12-08T14:55:57.084Z",
           "value": 74
+        },
+        {
+          "at": "2026-12-17T05:25:13.129Z",
+          "value": 83
         }
       ],
       "playMetricHistory": [],
@@ -60668,7 +60584,8 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.974Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.807Z",
+      "commentMetricHistory": []
     },
     "HeTaBQG": {
       "video_code": "HeTaBQG",
@@ -60676,10 +60593,10 @@
       "sender_name": "منتخب فیلو",
       "category_id": 3,
       "duration": 50,
-      "visit_count": 87,
+      "visit_count": 93,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:55:57.084Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:14.101Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -60688,6 +60605,10 @@
         {
           "at": "2026-12-08T14:55:57.084Z",
           "value": 87
+        },
+        {
+          "at": "2026-12-17T05:25:14.101Z",
+          "value": 93
         }
       ],
       "playMetricHistory": [],
@@ -60706,7 +60627,8 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-08T14:56:18.974Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.807Z",
+      "commentMetricHistory": []
     },
     "Tgsb2IT": {
       "video_code": "Tgsb2IT",
@@ -94824,10 +94746,10 @@
       "sender_name": "دی",
       "category_id": 9,
       "duration": 110,
-      "visit_count": 10,
+      "visit_count": 11,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T12:49:43.559Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:08.105Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -94840,6 +94762,10 @@
         {
           "at": "2026-12-12T12:49:43.559Z",
           "value": 10
+        },
+        {
+          "at": "2026-12-17T05:25:08.105Z",
+          "value": 11
         }
       ],
       "playMetricHistory": [],
@@ -94867,9 +94793,21 @@
             "هیز"
           ],
           "page": 7
+        },
+        {
+          "query": "سهراب بختیاریزاده",
+          "trendTitle": "سهراب بختیاریزاده",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Wed, 16 Dec 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "سهراب",
+            "بختیاریزاده"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T12:49:54.266Z"
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.801Z",
+      "commentMetricHistory": []
     },
     "djH0bzJ": {
       "video_code": "djH0bzJ",
@@ -239402,8 +239340,125 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-17T05:05:29.045Z"
+    },
+    "HkQqODa": {
+      "video_code": "HkQqODa",
+      "title": "حرف های اعتراضی سهراب پورناظری در جشن حافظ.mp4",
+      "sender_name": "محمد",
+      "category_id": 9,
+      "duration": 33,
+      "visit_count": 40,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:08.105Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-17T05:25:08.105Z",
+          "value": 40
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهراب بختیاریزاده",
+          "trendTitle": "سهراب بختیاریزاده",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Wed, 16 Dec 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "سهراب",
+            "بختیاریزاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.801Z"
+    },
+    "s96epaF": {
+      "video_code": "s96epaF",
+      "title": "آهنگ جدید سهراب ابوترابی - حالم خرابه",
+      "sender_name": "منتخب فیلو¹✅",
+      "category_id": 9,
+      "duration": 240,
+      "visit_count": 33,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:08.105Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-17T05:25:08.105Z",
+          "value": 33
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهراب بختیاریزاده",
+          "trendTitle": "سهراب بختیاریزاده",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Wed, 16 Dec 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "سهراب",
+            "بختیاریزاده"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.802Z"
+    },
+    "pNfekuD": {
+      "video_code": "pNfekuD",
+      "title": "سریال هوش مصنوعی سهراب و ماهور قسمت 13",
+      "sender_name": "منتخب فیلو",
+      "category_id": 3,
+      "duration": 70,
+      "visit_count": 101,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-17T05:25:12.118Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-17T05:25:12.118Z",
+          "value": 101
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهراب بختیاریزاده",
+          "trendTitle": "سهراب بختیاریزاده",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Wed, 16 Dec 2026 21:00:00 -0800",
+          "trendKeywords": [
+            "سهراب",
+            "بختیاریزاده"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-17T05:25:24.806Z"
     }
   },
-  "totalPagesFetched": 57364,
-  "totalVideosSeen": 739136
+  "totalPagesFetched": 57382,
+  "totalVideosSeen": 739419
 }
