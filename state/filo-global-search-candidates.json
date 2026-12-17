@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-17T05:25:27.009Z",
-  "trendsFetchedAt": "2026-12-17T05:24:47.291Z",
+  "updatedAt": "2026-12-17T05:45:20.634Z",
+  "trendsFetchedAt": "2026-12-17T05:44:38.337Z",
   "trends": [
     {
       "title": "صندوق بازنشستگی",
@@ -12,17 +12,27 @@
       ],
       "traffic": 5000,
       "publishedAt": "Wed, 16 Dec 2026 20:40:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     },
     {
-      "title": "سهراب بختیاریزاده",
+      "title": "محمدباقر قالیباف",
       "keywords": [
-        "سهراب",
-        "بختیاریزاده"
+        "محمدباقر",
+        "قالیباف"
       ],
       "traffic": 2000,
-      "publishedAt": "Wed, 16 Dec 2026 21:00:00 -0800",
-      "ageHours": 0.4
+      "publishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "اخبار ورزشی",
+      "keywords": [
+        "اخبار",
+        "ورزشی"
+      ],
+      "traffic": 2000,
+      "publishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "سیما",
@@ -31,7 +41,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 16 Dec 2026 20:40:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     }
   ],
   "queries": {
@@ -172,7 +182,7 @@
       "trendKeywords": [
         "سیما"
       ],
-      "lastTrendSeenAt": "2026-12-17T05:24:47.479Z",
+      "lastTrendSeenAt": "2026-12-17T05:44:38.672Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T05:05:29.045Z",
@@ -225,29 +235,6 @@
       "completedAt": "2026-12-16T19:15:33.188Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T19:15:33.188Z"
-    },
-    "مجلس": {
-      "query": "مجلس",
-      "normalized": "مجلس",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 32,
-      "videosSeen": 554,
-      "createdAt": "2026-12-11T04:05:41.004Z",
-      "lastAttemptAt": "2026-12-14T05:26:14.843Z",
-      "lastError": null,
-      "trendTitle": "مجلس",
-      "trendTraffic": 10000,
-      "trendPublishedAt": "Sun, 13 Dec 2026 19:20:00 -0800",
-      "trendKeywords": [
-        "مجلس"
-      ],
-      "lastTrendSeenAt": "2026-12-14T05:25:34.672Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-14T05:26:14.843Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-14T05:26:14.843Z"
     },
     "سود سهام": {
       "query": "سود سهام",
@@ -918,7 +905,7 @@
         "صندوق",
         "بازنشستگی"
       ],
-      "lastTrendSeenAt": "2026-12-17T05:24:47.479Z",
+      "lastTrendSeenAt": "2026-12-17T05:44:38.672Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T05:05:29.045Z",
@@ -1449,27 +1436,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-14T05:46:16.141Z"
     },
-    "معارک برلمانیة کیف یخطط نتنیاهو لإسقاط حکومة آیزنکوت": {
-      "query": "معارك برلمانية.. كيف يخطط نتنياهو لإسقاط حكومة آيزنكوت؟",
-      "normalized": "معارک برلمانیة کیف یخطط نتنیاهو لإسقاط حکومة آیزنکوت",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T04:39:16.973Z",
-      "lastAttemptAt": "2026-12-14T04:40:03.013Z",
-      "lastError": null,
-      "trendTitle": "شاس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 13 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "شاس"
-      ],
-      "lastTrendSeenAt": "2026-12-14T05:25:34.672Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T04:40:03.013Z"
-    },
     "۳ میلیون تومان بازنشستگان تامین اجتماعی": {
       "query": "۳ میلیون تومان بازنشستگان تامین اجتماعی",
       "normalized": "۳ میلیون تومان بازنشستگان تامین اجتماعی",
@@ -1593,69 +1559,6 @@
       "completedAt": "2026-12-16T04:59:10.728Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T04:59:10.728Z"
-    },
-    "رأی مجلس به وزیر تعاون کار و رفاه اجتماعی فرصتی برای پیگیری مطالبات اقشار آسیب پذیر است": {
-      "query": "رأی مجلس به وزیر تعاون، کار و رفاه اجتماعی فرصتی برای پیگیری مطالبات اقشار آسیب‌پذیر است",
-      "normalized": "رأی مجلس به وزیر تعاون کار و رفاه اجتماعی فرصتی برای پیگیری مطالبات اقشار آسیب پذیر است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T05:25:34.672Z",
-      "lastAttemptAt": "2026-12-14T05:26:14.843Z",
-      "lastError": null,
-      "trendTitle": "مجلس",
-      "trendTraffic": 10000,
-      "trendPublishedAt": "Sun, 13 Dec 2026 19:20:00 -0800",
-      "trendKeywords": [
-        "مجلس"
-      ],
-      "lastTrendSeenAt": "2026-12-14T05:25:34.672Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T05:26:14.843Z"
-    },
-    "قیمت طلا امروز دوشنبه ۲۳ آذر ۱۴۰۵ کاهش قیمت طلا": {
-      "query": "قیمت طلا امروز دوشنبه ۲۳ آذر ۱۴۰۵ ٪ کاهش قیمت طلا",
-      "normalized": "قیمت طلا امروز دوشنبه ۲۳ آذر ۱۴۰۵ کاهش قیمت طلا",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T05:25:34.672Z",
-      "lastAttemptAt": "2026-12-14T05:26:14.843Z",
-      "lastError": null,
-      "trendTitle": "قیمت",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Sun, 13 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "قیمت"
-      ],
-      "lastTrendSeenAt": "2026-12-14T05:25:34.672Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T05:26:14.843Z"
-    },
-    "قیمت طلا و سکه امروز یکشنبه ۲۲ آذر ۱۴۰۵ رشد طلای ۱۸ عیار در غیاب اونس دیجی کالا مگ": {
-      "query": "قیمت طلا و سکه امروز یکشنبه ۲۲ آذر ۱۴۰۵؛ رشد طلای ۱۸ عیار در غیاب اونس • دیجی‌کالا مگ",
-      "normalized": "قیمت طلا و سکه امروز یکشنبه ۲۲ آذر ۱۴۰۵ رشد طلای ۱۸ عیار در غیاب اونس دیجی کالا مگ",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T05:25:34.672Z",
-      "lastAttemptAt": "2026-12-14T05:26:14.843Z",
-      "lastError": null,
-      "trendTitle": "قیمت",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Sun, 13 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "قیمت"
-      ],
-      "lastTrendSeenAt": "2026-12-14T05:25:34.672Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-14T05:26:14.843Z"
     },
     "کیهان تصمیم الزیدی یا دیکته آمریکا": {
       "query": "کیهان|تصمیم الزیدی یا دیکته آمریکا؟!",
@@ -19463,14 +19366,14 @@
       "createdAt": "2026-12-16T09:35:44.420Z",
       "lastAttemptAt": "2026-12-17T05:25:24.799Z",
       "lastError": null,
-      "trendTitle": "سهراب بختیاریزاده",
+      "trendTitle": "اخبار ورزشی",
       "trendTraffic": 2000,
-      "trendPublishedAt": "Wed, 16 Dec 2026 21:00:00 -0800",
+      "trendPublishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
-        "سهراب",
-        "بختیاریزاده"
+        "اخبار",
+        "ورزشی"
       ],
-      "lastTrendSeenAt": "2026-12-17T05:24:47.479Z",
+      "lastTrendSeenAt": "2026-12-17T05:44:38.672Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T05:25:24.799Z",
@@ -19487,14 +19390,14 @@
       "createdAt": "2026-12-16T09:55:42.153Z",
       "lastAttemptAt": "2026-12-17T05:25:24.799Z",
       "lastError": null,
-      "trendTitle": "سهراب بختیاریزاده",
+      "trendTitle": "اخبار ورزشی",
       "trendTraffic": 2000,
-      "trendPublishedAt": "Wed, 16 Dec 2026 21:00:00 -0800",
+      "trendPublishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
-        "سهراب",
-        "بختیاریزاده"
+        "اخبار",
+        "ورزشی"
       ],
-      "lastTrendSeenAt": "2026-12-17T05:24:47.479Z",
+      "lastTrendSeenAt": "2026-12-17T05:44:38.672Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-17T05:25:24.799Z",
@@ -25591,29 +25494,24 @@
       "normalized": "تقابل ستاد کل نیروهای مسلح با قالیباف برای حملات فقط از رهبر دستور می گیریم",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 6,
+      "pagesFetched": 7,
       "videosSeen": 0,
       "createdAt": "2026-12-16T22:21:10.465Z",
-      "lastAttemptAt": "2026-12-17T03:25:42.165Z",
+      "lastAttemptAt": "2026-12-17T05:45:19.491Z",
       "lastError": null,
-      "trendTitle": "ستاد کل نیروهای مسلح جمهوری اسلامی ایران",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 16 Dec 2026 13:20:00 -0800",
+      "trendTitle": "محمدباقر قالیباف",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
-        "ستاد",
-        "کل",
-        "نیروهای",
-        "مسلح",
-        "جمهوری",
-        "اسلامی",
-        "ایران"
+        "محمدباقر",
+        "قالیباف"
       ],
-      "lastTrendSeenAt": "2026-12-17T03:25:15.299Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-17T05:44:38.672Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-17T03:25:42.165Z",
+      "completedAt": "2026-12-17T05:45:19.491Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-17T03:25:42.165Z"
+      "lastRefreshAt": "2026-12-17T05:45:19.491Z"
     },
     "directo arosa 0 4 atlético de madrid": {
       "query": "Directo: Arosa 0-4 Atlético de Madrid",
@@ -26576,7 +26474,7 @@
         "صندوق",
         "بازنشستگی"
       ],
-      "lastTrendSeenAt": "2026-12-17T05:24:47.479Z",
+      "lastTrendSeenAt": "2026-12-17T05:44:38.671Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:05:29.052Z"
@@ -26598,7 +26496,7 @@
         "صندوق",
         "بازنشستگی"
       ],
-      "lastTrendSeenAt": "2026-12-17T05:24:47.479Z",
+      "lastTrendSeenAt": "2026-12-17T05:44:38.671Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:05:29.052Z"
@@ -26619,7 +26517,7 @@
       "trendKeywords": [
         "سیما"
       ],
-      "lastTrendSeenAt": "2026-12-17T05:24:47.480Z",
+      "lastTrendSeenAt": "2026-12-17T05:44:38.672Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:05:29.052Z"
@@ -26640,7 +26538,7 @@
       "trendKeywords": [
         "سیما"
       ],
-      "lastTrendSeenAt": "2026-12-17T05:24:47.480Z",
+      "lastTrendSeenAt": "2026-12-17T05:44:38.672Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:05:29.052Z"
@@ -26792,9 +26690,75 @@
         "بختیاریزاده"
       ],
       "lastTrendSeenAt": "2026-12-17T05:24:47.479Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-17T05:25:24.818Z"
+    },
+    "محمدباقر قالیباف": {
+      "query": "محمدباقر قالیباف",
+      "normalized": "محمدباقر قالیباف",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 242,
+      "createdAt": "2026-12-17T05:44:38.672Z",
+      "lastAttemptAt": "2026-12-17T05:45:19.497Z",
+      "lastError": null,
+      "trendTitle": "محمدباقر قالیباف",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "محمدباقر",
+        "قالیباف"
+      ],
+      "lastTrendSeenAt": "2026-12-17T05:44:38.672Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-17T05:45:19.497Z"
+    },
+    "ستادکل نیروهای مسلح رئیس ستادکل تنها از فرمانده کل قوا دستور می گیرد": {
+      "query": "ستادکل نیروهای مسلح: رئیس ستادکل تنها از فرمانده کل قوا دستور می‌گیرد",
+      "normalized": "ستادکل نیروهای مسلح رئیس ستادکل تنها از فرمانده کل قوا دستور می گیرد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-17T05:44:38.672Z",
+      "lastAttemptAt": "2026-12-17T05:45:19.497Z",
+      "lastError": null,
+      "trendTitle": "محمدباقر قالیباف",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "محمدباقر",
+        "قالیباف"
+      ],
+      "lastTrendSeenAt": "2026-12-17T05:44:38.672Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-17T05:45:19.497Z"
+    },
+    "اخبار ورزشی": {
+      "query": "اخبار ورزشی",
+      "normalized": "اخبار ورزشی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 251,
+      "createdAt": "2026-12-17T05:44:38.672Z",
+      "lastAttemptAt": "2026-12-17T05:45:19.502Z",
+      "lastError": null,
+      "trendTitle": "اخبار ورزشی",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "اخبار",
+        "ورزشی"
+      ],
+      "lastTrendSeenAt": "2026-12-17T05:44:38.672Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-17T05:45:19.502Z"
     }
   },
   "items": {
@@ -71726,10 +71690,10 @@
       "sender_name": "مهدی ۱۲",
       "category_id": 11,
       "duration": 68,
-      "visit_count": 36,
+      "visit_count": 40,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-09T21:07:45.853Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:45:05.191Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -71742,6 +71706,10 @@
         {
           "at": "2026-12-09T21:07:45.853Z",
           "value": 36
+        },
+        {
+          "at": "2026-12-17T05:45:05.191Z",
+          "value": 40
         }
       ],
       "playMetricHistory": [],
@@ -71769,9 +71737,21 @@
             "امشب"
           ],
           "page": 6
+        },
+        {
+          "query": "اخبار ورزشی",
+          "trendTitle": "اخبار ورزشی",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "ورزشی"
+          ],
+          "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-09T21:08:38.503Z"
+      "lastTrendMatchedAt": "2026-12-17T05:45:19.499Z",
+      "commentMetricHistory": []
     },
     "FAOPQnp": {
       "video_code": "FAOPQnp",
@@ -120327,43 +120307,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T06:06:19.024Z"
     },
-    "4v9eDTk": {
-      "video_code": "4v9eDTk",
-      "title": "سریال فردا سرکار میبینمت قسمت ۲",
-      "sender_name": "اینجا همه چی درهمه",
-      "category_id": 3,
-      "duration": 4207,
-      "visit_count": 46,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T06:06:03.354Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T06:06:03.354Z",
-          "value": 46
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "رادیو فردا",
-          "trendTitle": "رادیو فردا",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:30:00 -0800",
-          "trendKeywords": [
-            "رادیو"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T06:06:19.025Z"
-    },
     "aO3FNpg": {
       "video_code": "aO3FNpg",
       "title": "سریال کره ای فردا سرکار میبینمت قسمت 7",
@@ -125260,44 +125203,6 @@
         {
           "at": "2026-12-11T13:06:26.656Z",
           "value": 75
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فاطمه مهاجرانی",
-          "trendTitle": "فاطمه مهاجرانی",
-          "trendTraffic": 10000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 03:10:00 -0800",
-          "trendKeywords": [
-            "فاطمه",
-            "مهاجرانی"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.706Z"
-    },
-    "NmVF2eX": {
-      "video_code": "NmVF2eX",
-      "title": "کلیپ مداحی برای شهادت حضرت فاطمه زهرا، فاطمیه آمد",
-      "sender_name": "کهکشان سرگرمی",
-      "category_id": 8,
-      "duration": 89,
-      "visit_count": 46,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:26.656Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T13:06:26.656Z",
-          "value": 46
         }
       ],
       "playMetricHistory": [],
@@ -159560,10 +159465,10 @@
       "sender_name": "هجران وطن",
       "category_id": 1,
       "duration": 36,
-      "visit_count": 11,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T13:35:58.192Z",
+      "visit_count": 12,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-17T05:45:01.550Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -159572,6 +159477,10 @@
         {
           "at": "2026-12-13T13:35:58.192Z",
           "value": 11
+        },
+        {
+          "at": "2026-12-17T05:45:01.550Z",
+          "value": 12
         }
       ],
       "playMetricHistory": [],
@@ -159587,9 +159496,21 @@
             "رسایی"
           ],
           "page": 1
+        },
+        {
+          "query": "محمدباقر قالیباف",
+          "trendTitle": "محمدباقر قالیباف",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
+          "trendKeywords": [
+            "محمدباقر",
+            "قالیباف"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T13:36:13.697Z"
+      "lastTrendMatchedAt": "2026-12-17T05:45:19.492Z",
+      "commentMetricHistory": []
     },
     "UFDLzmR": {
       "video_code": "UFDLzmR",
@@ -222782,7 +222703,7 @@
       "visit_count": 80,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T10:36:16.007Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:45:00.238Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -222794,6 +222715,10 @@
         },
         {
           "at": "2026-12-16T10:36:16.007Z",
+          "value": 80
+        },
+        {
+          "at": "2026-12-17T05:45:00.238Z",
           "value": 80
         }
       ],
@@ -222812,9 +222737,20 @@
             "استقلال"
           ],
           "page": 1
+        },
+        {
+          "query": "اخبار ورزشی",
+          "trendTitle": "اخبار ورزشی",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "ورزشی"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T10:36:44.661Z"
+      "lastTrendMatchedAt": "2026-12-17T05:45:19.497Z"
     },
     "AljJfiO": {
       "video_code": "AljJfiO",
@@ -222825,7 +222761,7 @@
       "visit_count": 74,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T15:18:22.109Z",
+      "lastMetricsFetchedAt": "2026-12-17T05:45:00.238Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -222841,6 +222777,10 @@
         },
         {
           "at": "2026-12-16T15:18:22.109Z",
+          "value": 74
+        },
+        {
+          "at": "2026-12-17T05:45:00.238Z",
           "value": 74
         }
       ],
@@ -222869,9 +222809,20 @@
             "ایران"
           ],
           "page": 12
+        },
+        {
+          "query": "اخبار ورزشی",
+          "trendTitle": "اخبار ورزشی",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "ورزشی"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T15:18:44.345Z"
+      "lastTrendMatchedAt": "2026-12-17T05:45:19.498Z"
     },
     "UfQWTjl": {
       "video_code": "UfQWTjl",
@@ -239380,45 +239331,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-17T05:25:24.801Z"
     },
-    "s96epaF": {
-      "video_code": "s96epaF",
-      "title": "آهنگ جدید سهراب ابوترابی - حالم خرابه",
-      "sender_name": "منتخب فیلو¹✅",
-      "category_id": 9,
-      "duration": 240,
-      "visit_count": 33,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-17T05:25:08.105Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-17T05:25:08.105Z",
-          "value": 33
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سهراب بختیاریزاده",
-          "trendTitle": "سهراب بختیاریزاده",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Wed, 16 Dec 2026 21:00:00 -0800",
-          "trendKeywords": [
-            "سهراب",
-            "بختیاریزاده"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-17T05:25:24.802Z"
-    },
     "pNfekuD": {
       "video_code": "pNfekuD",
       "title": "سریال هوش مصنوعی سهراب و ماهور قسمت 13",
@@ -239457,8 +239369,125 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-17T05:25:24.806Z"
+    },
+    "cdOG49S": {
+      "video_code": "cdOG49S",
+      "title": "کلیپ ورزشی باموزیک/کلیپ زیبای آموزش ورزش درمنزل",
+      "sender_name": "hh.",
+      "category_id": 9,
+      "duration": 33,
+      "visit_count": 60,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-17T05:45:00.238Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-17T05:45:00.238Z",
+          "value": 60
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اخبار ورزشی",
+          "trendTitle": "اخبار ورزشی",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "ورزشی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-17T05:45:19.497Z"
+    },
+    "WcniKBr": {
+      "video_code": "WcniKBr",
+      "title": "طنز خنده دار سالن ورزشی ایرانی",
+      "sender_name": "فقط برای خنده (only for laugh)",
+      "category_id": 6,
+      "duration": 63,
+      "visit_count": 49,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-17T05:45:00.238Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-17T05:45:00.238Z",
+          "value": 49
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اخبار ورزشی",
+          "trendTitle": "اخبار ورزشی",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "ورزشی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-17T05:45:19.497Z"
+    },
+    "KW3Nu0p": {
+      "video_code": "KW3Nu0p",
+      "title": "توصیه ورزشی و سلامت، هوش مصنوعی",
+      "sender_name": "فالو = فالو",
+      "category_id": 2,
+      "duration": 12,
+      "visit_count": 33,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-17T05:45:00.238Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-17T05:45:00.238Z",
+          "value": 33
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "اخبار ورزشی",
+          "trendTitle": "اخبار ورزشی",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
+          "trendKeywords": [
+            "اخبار",
+            "ورزشی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-17T05:45:19.498Z"
     }
   },
-  "totalPagesFetched": 57382,
-  "totalVideosSeen": 739419
+  "totalPagesFetched": 57417,
+  "totalVideosSeen": 739912
 }
