@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-18T10:25:25.604Z",
-  "trendsFetchedAt": "2026-12-18T10:24:43.130Z",
+  "updatedAt": "2026-12-18T10:45:37.019Z",
+  "trendsFetchedAt": "2026-12-18T10:44:53.072Z",
   "trends": [
     {
       "title": "باشگاه رئال",
@@ -10,9 +10,9 @@
         "باشگاه",
         "رئال"
       ],
-      "traffic": 20000,
+      "traffic": 10000,
       "publishedAt": "Fri, 18 Dec 2026 02:00:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "استقلال مقابل فجر سپاسی",
@@ -24,16 +24,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Thu, 17 Dec 2026 23:50:00 -0800",
-      "ageHours": 2.6
-    },
-    {
-      "title": "واردات",
-      "keywords": [
-        "واردات"
-      ],
-      "traffic": 2000,
-      "publishedAt": "Thu, 17 Dec 2026 23:10:00 -0800",
-      "ageHours": 3.2
+      "ageHours": 2.9
     },
     {
       "title": "سود سهام عدالت واریز شد",
@@ -45,16 +36,16 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 18 Dec 2026 01:10:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
-      "title": "امریکا",
+      "title": "زیرکوه",
       "keywords": [
-        "امریکا"
+        "زیرکوه"
       ],
-      "traffic": 1000,
-      "publishedAt": "Fri, 18 Dec 2026 01:00:00 -0800",
-      "ageHours": 1.4
+      "traffic": 500,
+      "publishedAt": "Fri, 18 Dec 2026 02:00:00 -0800",
+      "ageHours": 0.7
     },
     {
       "title": "سید محسن خرازی",
@@ -65,7 +56,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 18 Dec 2026 01:10:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
       "title": "افزایش ۵۰۰ هزار تومانی کالابرگ",
@@ -78,7 +69,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 18 Dec 2026 00:30:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.2
     },
     {
       "title": "شب یلدا ۱۴۰۵",
@@ -89,7 +80,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 18 Dec 2026 01:00:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.7
     },
     {
       "title": "رابرت پتینسون",
@@ -99,7 +90,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 18 Dec 2026 01:50:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "نماز روز جمعه ماه رجب",
@@ -112,7 +103,16 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 18 Dec 2026 01:20:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
+    },
+    {
+      "title": "امریکا",
+      "keywords": [
+        "امریکا"
+      ],
+      "traffic": 100,
+      "publishedAt": "Fri, 18 Dec 2026 01:00:00 -0800",
+      "ageHours": 1.7
     }
   ],
   "queries": {
@@ -717,7 +717,7 @@
         "واردات"
       ],
       "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T10:05:56.483Z",
       "refreshOnly": false,
@@ -1681,74 +1681,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-15T11:36:24.043Z"
     },
-    "تعطیلی فردا چهارشنبه": {
-      "query": "تعطیلی فردا چهارشنبه",
-      "normalized": "تعطیلی فردا چهارشنبه",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 50,
-      "createdAt": "2026-12-15T09:36:32.294Z",
-      "lastAttemptAt": "2026-12-15T09:37:12.488Z",
-      "lastError": null,
-      "trendTitle": "تعطیلی فردا چهارشنبه",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 15 Dec 2026 01:00:00 -0800",
-      "trendKeywords": [
-        "تعطیلی",
-        "چهارشنبه"
-      ],
-      "lastTrendSeenAt": "2026-12-15T10:35:39.052Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-15T09:37:12.488Z"
-    },
-    "تعطیلی چهارشنبه": {
-      "query": "تعطیلی چهارشنبه",
-      "normalized": "تعطیلی چهارشنبه",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 274,
-      "createdAt": "2026-12-15T09:36:32.294Z",
-      "lastAttemptAt": "2026-12-15T09:37:12.497Z",
-      "lastError": null,
-      "trendTitle": "تعطیلی فردا چهارشنبه",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 15 Dec 2026 01:00:00 -0800",
-      "trendKeywords": [
-        "تعطیلی",
-        "چهارشنبه"
-      ],
-      "lastTrendSeenAt": "2026-12-15T10:35:39.052Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-15T09:37:12.497Z"
-    },
-    "تعطیلی ادارات فردا سه شنبه 24 آذر ماه ادارات کدام استان ها فردا سه شنبه ۲۴ آذر تعطیل است": {
-      "query": "تعطیلی ادارات فردا سه شنبه 24 آذر ماه | ادارات کدام استان ها فردا سه شنبه ۲۴ آذر تعطیل است؟",
-      "normalized": "تعطیلی ادارات فردا سه شنبه 24 آذر ماه ادارات کدام استان ها فردا سه شنبه ۲۴ آذر تعطیل است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-15T09:36:32.294Z",
-      "lastAttemptAt": "2026-12-15T09:37:12.497Z",
-      "lastError": null,
-      "trendTitle": "تعطیلی چهارشنبه ۲۵ آذر",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 15 Dec 2026 00:40:00 -0800",
-      "trendKeywords": [
-        "تعطیلی",
-        "چهارشنبه",
-        "۲۵",
-        "آذر"
-      ],
-      "lastTrendSeenAt": "2026-12-15T10:35:39.052Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-15T09:37:12.497Z"
-    },
     "سخنگوی دولت اگر گاز استان های شمالی قطع شود وصل آن دستکم یک ماه و نیم طول می کشد": {
       "query": "سخنگوی دولت: اگر گاز استان‌های شمالی قطع شود، وصل آن دستکم یک‌ماه و نیم طول می‌کشد",
       "normalized": "سخنگوی دولت اگر گاز استان های شمالی قطع شود وصل آن دستکم یک ماه و نیم طول می کشد",
@@ -1776,52 +1708,6 @@
       "completedAt": "2026-12-15T13:16:45.589Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-15T13:16:45.589Z"
-    },
-    "مهاجرانی تعطیلی روزهای پایانی هفته قطعی نیست تصمیم تابع مصرف انرژی است": {
-      "query": "مهاجرانی:تعطیلی روزهای پایانی هفته قطعی نیست/تصمیم تابع مصرف انرژی است",
-      "normalized": "مهاجرانی تعطیلی روزهای پایانی هفته قطعی نیست تصمیم تابع مصرف انرژی است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-15T09:55:39.125Z",
-      "lastAttemptAt": "2026-12-15T09:56:06.095Z",
-      "lastError": null,
-      "trendTitle": "تعطیلی فردا چهارشنبه",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 15 Dec 2026 01:00:00 -0800",
-      "trendKeywords": [
-        "تعطیلی",
-        "چهارشنبه"
-      ],
-      "lastTrendSeenAt": "2026-12-15T10:35:39.052Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-15T09:56:06.095Z"
-    },
-    "وضعیت تعطیلی ادارات و بانک ها فردا چهارشنبه ۲۵ آذر ادارات تعطیل می شوند": {
-      "query": "وضعیت تعطیلی ادارات و بانک‌ها فردا چهارشنبه ۲۵ آذر/ ادارات تعطیل می شوند؟",
-      "normalized": "وضعیت تعطیلی ادارات و بانک ها فردا چهارشنبه ۲۵ آذر ادارات تعطیل می شوند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-15T10:16:57.867Z",
-      "lastAttemptAt": "2026-12-15T10:17:31.210Z",
-      "lastError": null,
-      "trendTitle": "تعطیلی چهارشنبه ۲۵ آذر",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 15 Dec 2026 00:40:00 -0800",
-      "trendKeywords": [
-        "تعطیلی",
-        "چهارشنبه",
-        "۲۵",
-        "آذر"
-      ],
-      "lastTrendSeenAt": "2026-12-15T10:35:39.052Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-15T10:17:31.210Z"
     },
     "قیمت لیر": {
       "query": "قیمت لیر",
@@ -11320,10 +11206,10 @@
       "normalized": "فعالیت مدارس و ادارات اول دی با ۲ ساعت تاخیر آغاز می شود",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
+      "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-16T13:36:10.555Z",
-      "lastAttemptAt": "2026-12-18T09:25:47.820Z",
+      "lastAttemptAt": "2026-12-18T10:45:35.245Z",
       "lastError": null,
       "trendTitle": "شب یلدا ۱۴۰۵",
       "trendTraffic": 200,
@@ -11333,12 +11219,12 @@
         "یلدا",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T09:25:47.820Z",
+      "completedAt": "2026-12-18T10:45:35.245Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T09:25:47.820Z"
+      "lastRefreshAt": "2026-12-18T10:45:35.245Z"
     },
     "احمدرضا پوردستان": {
       "query": "احمدرضا پوردستان",
@@ -16900,10 +16786,10 @@
       "normalized": "زنده ترامپ شی جین پینگ خواهان پایان جنگ ایران است",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
+      "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-17T03:04:57.515Z",
-      "lastAttemptAt": "2026-12-18T09:25:47.820Z",
+      "lastAttemptAt": "2026-12-18T10:45:35.245Z",
       "lastError": null,
       "trendTitle": "امریکا",
       "trendTraffic": 100,
@@ -16911,12 +16797,12 @@
       "trendKeywords": [
         "امریکا"
       ],
-      "lastTrendSeenAt": "2026-12-18T09:24:57.015Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T09:25:47.820Z",
+      "completedAt": "2026-12-18T10:45:35.245Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T09:25:47.820Z"
+      "lastRefreshAt": "2026-12-18T10:45:35.245Z"
     },
     "ترامپ شی جین پینگ خواهان پایان جنگ ایران است و نمی خواهد آن ها سلاح هسته ای داشته باشند": {
       "query": "ترامپ: شی جین‌پینگ خواهان پایان جنگ ایران است و نمی‌خواهد آن‌ها سلاح هسته‌ای داشته باشند",
@@ -21663,7 +21549,7 @@
         "تومانی",
         "کالابرگ"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T10:05:56.483Z",
@@ -21690,7 +21576,7 @@
         "تومانی",
         "کالابرگ"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T10:05:56.483Z",
@@ -21977,7 +21863,7 @@
         "امریکا"
       ],
       "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T09:45:36.073Z",
       "refreshOnly": false,
@@ -23902,13 +23788,13 @@
       "lastAttemptAt": "2026-12-18T10:25:24.311Z",
       "lastError": null,
       "trendTitle": "باشگاه رئال",
-      "trendTraffic": 20000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Fri, 18 Dec 2026 02:00:00 -0800",
       "trendKeywords": [
         "باشگاه",
         "رئال"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T10:25:24.311Z",
@@ -25992,7 +25878,7 @@
         "واردات"
       ],
       "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T10:05:56.483Z",
       "refreshOnly": false,
@@ -26015,7 +25901,7 @@
         "واردات"
       ],
       "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T10:05:56.483Z",
       "refreshOnly": false,
@@ -26110,7 +25996,7 @@
         "فجر",
         "سپاسی"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T10:05:56.484Z",
@@ -26163,7 +26049,7 @@
         "سپاسی"
       ],
       "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T09:45:36.074Z",
       "refreshOnly": false,
@@ -26334,7 +26220,7 @@
         "تومانی",
         "کالابرگ"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T10:05:56.484Z",
@@ -26388,12 +26274,12 @@
     "شب یلدا ۱۴۰۵": {
       "query": "شب یلدا ۱۴۰۵",
       "normalized": "شب یلدا ۱۴۰۵",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 285,
+      "pagesFetched": 21,
+      "videosSeen": 376,
       "createdAt": "2026-12-18T09:24:57.015Z",
-      "lastAttemptAt": "2026-12-18T09:25:47.844Z",
+      "lastAttemptAt": "2026-12-18T10:45:35.249Z",
       "lastError": null,
       "trendTitle": "شب یلدا ۱۴۰۵",
       "trendTraffic": 200,
@@ -26403,20 +26289,22 @@
         "یلدا",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-18T09:25:47.844Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-18T10:45:35.249Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-18T10:45:35.249Z"
     },
     "اول دی ۱۴۰۵ تعطیل نیست مدارس و ادارات با دو ساعت تأخیر آغاز می کنند": {
       "query": "اول دی ۱۴۰۵ تعطیل نیست؛ مدارس و ادارات با دو ساعت تأخیر آغاز می‌کنند",
       "normalized": "اول دی ۱۴۰۵ تعطیل نیست مدارس و ادارات با دو ساعت تأخیر آغاز می کنند",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-18T09:24:57.015Z",
-      "lastAttemptAt": "2026-12-18T09:25:47.844Z",
+      "lastAttemptAt": "2026-12-18T10:45:35.249Z",
       "lastError": null,
       "trendTitle": "شب یلدا ۱۴۰۵",
       "trendTraffic": 200,
@@ -26426,41 +26314,22 @@
         "یلدا",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-18T09:25:47.844Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-18T10:45:35.249Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-18T10:45:35.249Z"
     },
     "امریکا": {
       "query": "امریکا",
       "normalized": "امریکا",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 300,
+      "pagesFetched": 21,
+      "videosSeen": 400,
       "createdAt": "2026-12-18T09:24:57.015Z",
-      "lastAttemptAt": "2026-12-18T09:25:47.850Z",
-      "lastError": null,
-      "trendTitle": "امریکا",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Fri, 18 Dec 2026 01:00:00 -0800",
-      "trendKeywords": [
-        "امریکا"
-      ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
-      "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-18T09:25:47.850Z"
-    },
-    "ترامپ چین خواهان پایان جنگ و عدم دستیابی ایران به سلاح هسته ای است": {
-      "query": "ترامپ: چین خواهان پایان جنگ و عدم دستیابی ایران به سلاح هسته‌ای است",
-      "normalized": "ترامپ چین خواهان پایان جنگ و عدم دستیابی ایران به سلاح هسته ای است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-18T09:24:57.015Z",
-      "lastAttemptAt": "2026-12-18T09:25:47.850Z",
+      "lastAttemptAt": "2026-12-18T10:45:35.252Z",
       "lastError": null,
       "trendTitle": "امریکا",
       "trendTraffic": 100,
@@ -26468,10 +26337,35 @@
       "trendKeywords": [
         "امریکا"
       ],
-      "lastTrendSeenAt": "2026-12-18T09:24:57.015Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-18T09:25:47.850Z"
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-18T10:45:35.252Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-18T10:45:35.252Z"
+    },
+    "ترامپ چین خواهان پایان جنگ و عدم دستیابی ایران به سلاح هسته ای است": {
+      "query": "ترامپ: چین خواهان پایان جنگ و عدم دستیابی ایران به سلاح هسته‌ای است",
+      "normalized": "ترامپ چین خواهان پایان جنگ و عدم دستیابی ایران به سلاح هسته ای است",
+      "nextPage": 1,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 0,
+      "createdAt": "2026-12-18T09:24:57.015Z",
+      "lastAttemptAt": "2026-12-18T10:45:35.252Z",
+      "lastError": null,
+      "trendTitle": "امریکا",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 18 Dec 2026 01:00:00 -0800",
+      "trendKeywords": [
+        "امریکا"
+      ],
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-18T10:45:35.252Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-18T10:45:35.252Z"
     },
     "کنگره آمریکا یک صدا وتوی ترامپ را برای جلوگیری از انتشار پرونده های باقیمانده اپستین لغو کرد": {
       "query": "کنگره آمریکا یک‌صدا وتوی ترامپ را برای جلوگیری از انتشار پرونده‌های باقیمانده اپستین لغو کرد",
@@ -26490,7 +26384,7 @@
         "امریکا"
       ],
       "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-18T09:45:36.074Z"
     },
@@ -26513,7 +26407,7 @@
         "عدالت",
         "واریز"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T09:45:36.079Z"
@@ -26537,7 +26431,7 @@
         "عدالت",
         "واریز"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T09:45:36.087Z"
@@ -26560,7 +26454,7 @@
         "محسن",
         "خرازی"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T09:45:36.089Z"
@@ -26631,7 +26525,7 @@
         "ماه",
         "رجب"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T09:45:36.089Z"
@@ -26656,7 +26550,7 @@
         "ماه",
         "رجب"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T09:45:36.089Z"
@@ -26680,7 +26574,7 @@
         "عدالت",
         "واریز"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T10:05:56.484Z"
@@ -26742,13 +26636,13 @@
       "lastAttemptAt": "2026-12-18T10:25:24.317Z",
       "lastError": null,
       "trendTitle": "باشگاه رئال",
-      "trendTraffic": 20000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Fri, 18 Dec 2026 02:00:00 -0800",
       "trendKeywords": [
         "باشگاه",
         "رئال"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.803Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T10:25:24.317Z"
@@ -26764,13 +26658,13 @@
       "lastAttemptAt": "2026-12-18T10:25:24.317Z",
       "lastError": null,
       "trendTitle": "باشگاه رئال",
-      "trendTraffic": 20000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Fri, 18 Dec 2026 02:00:00 -0800",
       "trendKeywords": [
         "باشگاه",
         "رئال"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T10:25:24.317Z"
@@ -26795,7 +26689,7 @@
         "سپاسی"
       ],
       "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-18T10:25:24.317Z"
     },
@@ -26818,7 +26712,7 @@
         "خرازی"
       ],
       "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-18T10:25:24.317Z"
     },
@@ -26841,7 +26735,7 @@
         "خرازی"
       ],
       "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-18T10:25:24.317Z"
     },
@@ -26862,7 +26756,7 @@
         "رابرت",
         "پتینسون"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T10:25:24.324Z"
@@ -26884,7 +26778,7 @@
         "رابرت",
         "پتینسون"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T10:25:24.324Z"
@@ -26906,10 +26800,167 @@
         "رابرت",
         "پتینسون"
       ],
-      "lastTrendSeenAt": "2026-12-18T10:24:43.749Z",
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T10:25:24.324Z"
+    },
+    "استقبال ویژه و متفاوت از بازی استقلال و فجرسپاسی عکس": {
+      "query": "استقبال ویژه و متفاوت از بازی استقلال و فجرسپاسی (عکس)",
+      "normalized": "استقبال ویژه و متفاوت از بازی استقلال و فجرسپاسی عکس",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-18T10:44:53.804Z",
+      "lastAttemptAt": "2026-12-18T10:45:35.252Z",
+      "lastError": null,
+      "trendTitle": "استقلال مقابل فجر سپاسی",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Thu, 17 Dec 2026 23:50:00 -0800",
+      "trendKeywords": [
+        "استقلال",
+        "مقابل",
+        "فجر",
+        "سپاسی"
+      ],
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-18T10:45:35.252Z"
+    },
+    "پرافتخارترین نام استقلال در پوستر تیم رقیب": {
+      "query": "پرافتخارترین نام استقلال در پوستر تیم رقیب!",
+      "normalized": "پرافتخارترین نام استقلال در پوستر تیم رقیب",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-18T10:44:53.804Z",
+      "lastAttemptAt": "2026-12-18T10:45:35.252Z",
+      "lastError": null,
+      "trendTitle": "استقلال مقابل فجر سپاسی",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Thu, 17 Dec 2026 23:50:00 -0800",
+      "trendKeywords": [
+        "استقلال",
+        "مقابل",
+        "فجر",
+        "سپاسی"
+      ],
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-18T10:45:35.252Z"
+    },
+    "زیرکوه": {
+      "query": "زیرکوه",
+      "normalized": "زیرکوه",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 4,
+      "videosSeen": 23,
+      "createdAt": "2026-12-18T10:44:53.804Z",
+      "lastAttemptAt": "2026-12-18T10:45:35.253Z",
+      "lastError": null,
+      "trendTitle": "زیرکوه",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 18 Dec 2026 02:00:00 -0800",
+      "trendKeywords": [
+        "زیرکوه"
+      ],
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-18T10:45:35.253Z"
+    },
+    "تیراندازی پس از نماز جمعه در زیرکوه 11 مجروح برجا گذاشت": {
+      "query": "تیراندازی پس از نماز جمعه در زیرکوه 11 مجروح برجا گذاشت",
+      "normalized": "تیراندازی پس از نماز جمعه در زیرکوه 11 مجروح برجا گذاشت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-18T10:44:53.804Z",
+      "lastAttemptAt": "2026-12-18T10:45:35.253Z",
+      "lastError": null,
+      "trendTitle": "زیرکوه",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 18 Dec 2026 02:00:00 -0800",
+      "trendKeywords": [
+        "زیرکوه"
+      ],
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-18T10:45:35.253Z"
+    },
+    "فرماندار زیرکوه تیراندازی پس از نماز جمعه ۱۱ زخمی بر جای گذاشت": {
+      "query": "فرماندار زیرکوه: تیراندازی پس از نماز جمعه ۱۱ زخمی بر جای گذاشت",
+      "normalized": "فرماندار زیرکوه تیراندازی پس از نماز جمعه ۱۱ زخمی بر جای گذاشت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-18T10:44:53.804Z",
+      "lastAttemptAt": "2026-12-18T10:45:35.253Z",
+      "lastError": null,
+      "trendTitle": "زیرکوه",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 18 Dec 2026 02:00:00 -0800",
+      "trendKeywords": [
+        "زیرکوه"
+      ],
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-18T10:45:35.253Z"
+    },
+    "آیت الله سید محسن خرازی درگذشت": {
+      "query": "آیت‌الله سید محسن خرازی درگذشت",
+      "normalized": "آیت الله سید محسن خرازی درگذشت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-18T10:44:53.804Z",
+      "lastAttemptAt": "2026-12-18T10:45:35.253Z",
+      "lastError": null,
+      "trendTitle": "سید محسن خرازی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 18 Dec 2026 01:10:00 -0800",
+      "trendKeywords": [
+        "سید",
+        "محسن",
+        "خرازی"
+      ],
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-18T10:45:35.253Z"
+    },
+    "پیکر آیت الله خرازی یکشنبه در قم تشییع می شود": {
+      "query": "پیکر آیت الله خرازی یکشنبه در قم تشییع می شود",
+      "normalized": "پیکر آیت الله خرازی یکشنبه در قم تشییع می شود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-18T10:44:53.804Z",
+      "lastAttemptAt": "2026-12-18T10:45:35.253Z",
+      "lastError": null,
+      "trendTitle": "سید محسن خرازی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 18 Dec 2026 01:10:00 -0800",
+      "trendKeywords": [
+        "سید",
+        "محسن",
+        "خرازی"
+      ],
+      "lastTrendSeenAt": "2026-12-18T10:44:53.804Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-18T10:45:35.253Z"
     }
   },
   "items": {
@@ -62642,7 +62693,7 @@
       "visit_count": 150,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-18T09:25:35.911Z",
+      "lastMetricsFetchedAt": "2026-12-18T10:45:26.125Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -62658,6 +62709,10 @@
         },
         {
           "at": "2026-12-18T09:25:35.911Z",
+          "value": 150
+        },
+        {
+          "at": "2026-12-18T10:45:26.125Z",
           "value": 150
         }
       ],
@@ -62686,7 +62741,7 @@
           "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T09:25:47.846Z",
+      "lastTrendMatchedAt": "2026-12-18T10:45:35.252Z",
       "category_id": 4,
       "commentMetricHistory": []
     },
@@ -157299,10 +157354,10 @@
       "sender_name": "کهکشان سرگرمی",
       "category_id": 28,
       "duration": 27,
-      "visit_count": 45,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T16:26:37.750Z",
+      "visit_count": 55,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-18T10:45:24.880Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -157311,6 +157366,10 @@
         {
           "at": "2026-12-13T16:26:37.750Z",
           "value": 45
+        },
+        {
+          "at": "2026-12-18T10:45:24.880Z",
+          "value": 55
         }
       ],
       "playMetricHistory": [],
@@ -157330,7 +157389,8 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-13T16:26:55.270Z"
+      "lastTrendMatchedAt": "2026-12-18T10:45:35.248Z",
+      "commentMetricHistory": []
     },
     "j80SkLj": {
       "video_code": "j80SkLj",
@@ -157341,7 +157401,7 @@
       "visit_count": 65,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T09:25:34.704Z",
+      "lastMetricsFetchedAt": "2026-12-18T10:45:24.880Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -157353,6 +157413,10 @@
         },
         {
           "at": "2026-12-18T09:25:34.704Z",
+          "value": 65
+        },
+        {
+          "at": "2026-12-18T10:45:24.880Z",
           "value": 65
         }
       ],
@@ -157373,7 +157437,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T09:25:47.835Z",
+      "lastTrendMatchedAt": "2026-12-18T10:45:35.249Z",
       "commentMetricHistory": []
     },
     "MFku8Ja": {
@@ -158253,7 +158317,7 @@
       "visit_count": 27,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T09:25:34.704Z",
+      "lastMetricsFetchedAt": "2026-12-18T10:45:24.880Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -158265,6 +158329,10 @@
         },
         {
           "at": "2026-12-18T09:25:34.704Z",
+          "value": 27
+        },
+        {
+          "at": "2026-12-18T10:45:24.880Z",
           "value": 27
         }
       ],
@@ -158285,7 +158353,7 @@
           "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T09:25:47.836Z",
+      "lastTrendMatchedAt": "2026-12-18T10:45:35.249Z",
       "commentMetricHistory": []
     },
     "u01sNHi": {
@@ -158297,7 +158365,7 @@
       "visit_count": 80,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T09:25:34.704Z",
+      "lastMetricsFetchedAt": "2026-12-18T10:45:24.880Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -158309,6 +158377,10 @@
         },
         {
           "at": "2026-12-18T09:25:34.704Z",
+          "value": 80
+        },
+        {
+          "at": "2026-12-18T10:45:24.880Z",
           "value": 80
         }
       ],
@@ -158329,51 +158401,7 @@
           "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T09:25:47.836Z",
-      "commentMetricHistory": []
-    },
-    "LNFQK3F": {
-      "video_code": "LNFQK3F",
-      "title": "کار خلاقانه برای شب یلدا",
-      "sender_name": "دنیای فیلم",
-      "category_id": 28,
-      "duration": 27,
-      "visit_count": 15,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T09:25:34.704Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T17:46:23.604Z",
-          "value": 14
-        },
-        {
-          "at": "2026-12-18T09:25:34.704Z",
-          "value": 15
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "شب یلدا ۱۴۰۵",
-          "trendTitle": "شب یلدا ۱۴۰۵",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 13 Dec 2026 08:00:00 -0800",
-          "trendKeywords": [
-            "شب",
-            "یلدا",
-            "۱۴۰۵"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-18T09:25:47.836Z",
+      "lastTrendMatchedAt": "2026-12-18T10:45:35.249Z",
       "commentMetricHistory": []
     },
     "hYWXev2": {
@@ -246181,7 +246209,7 @@
       "visit_count": 35,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T09:25:29.321Z",
+      "lastMetricsFetchedAt": "2026-12-18T10:45:17.831Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246189,6 +246217,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-18T09:25:29.321Z",
+          "value": 35
+        },
+        {
+          "at": "2026-12-18T10:45:17.831Z",
           "value": 35
         }
       ],
@@ -246210,7 +246242,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T09:25:47.830Z"
+      "lastTrendMatchedAt": "2026-12-18T10:45:35.246Z"
     },
     "sg6I1Xx": {
       "video_code": "sg6I1Xx",
@@ -246258,10 +246290,10 @@
       "sender_name": "کـــافـه تیــوی | Cafe4Tv",
       "category_id": 3,
       "duration": 5386,
-      "visit_count": 127,
+      "visit_count": 128,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-18T09:25:35.911Z",
+      "lastMetricsFetchedAt": "2026-12-18T10:45:26.125Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246270,6 +246302,10 @@
         {
           "at": "2026-12-18T09:25:35.911Z",
           "value": 127
+        },
+        {
+          "at": "2026-12-18T10:45:26.125Z",
+          "value": 128
         }
       ],
       "playMetricHistory": [],
@@ -246288,7 +246324,7 @@
           "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T09:25:47.845Z"
+      "lastTrendMatchedAt": "2026-12-18T10:45:35.251Z"
     },
     "WbQfH2v": {
       "video_code": "WbQfH2v",
@@ -246638,8 +246674,48 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-18T10:25:24.314Z"
+    },
+    "qZTNG7O": {
+      "video_code": "qZTNG7O",
+      "title": "تزیین پرتقال یلدایی/میوه آرایی و تزیین شب یلدا 5",
+      "sender_name": "fa",
+      "category_id": 28,
+      "duration": 11,
+      "visit_count": 44,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-18T10:45:24.880Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-18T10:45:24.880Z",
+          "value": 44
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "شب یلدا ۱۴۰۵",
+          "trendTitle": "شب یلدا ۱۴۰۵",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 18 Dec 2026 01:00:00 -0800",
+          "trendKeywords": [
+            "شب",
+            "یلدا",
+            "۱۴۰۵"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-18T10:45:35.248Z"
     }
   },
-  "totalPagesFetched": 60140,
-  "totalVideosSeen": 769525
+  "totalPagesFetched": 60170,
+  "totalVideosSeen": 769739
 }
