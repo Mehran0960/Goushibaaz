@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-18T04:25:39.015Z",
-  "trendsFetchedAt": "2026-12-18T04:24:51.747Z",
+  "updatedAt": "2026-12-18T04:45:20.775Z",
+  "trendsFetchedAt": "2026-12-18T04:44:51.000Z",
   "trends": [
     {
       "title": "محمدباقر قالیباف",
@@ -12,7 +12,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Thu, 17 Dec 2026 20:00:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "افزایش حقوق",
@@ -22,7 +22,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Thu, 17 Dec 2026 19:50:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "ترامپ",
@@ -31,7 +31,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Thu, 17 Dec 2026 19:50:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "سایپا",
@@ -40,25 +40,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Thu, 17 Dec 2026 19:30:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "گاز",
-      "keywords": [
-        "گاز"
-      ],
-      "traffic": 200,
-      "publishedAt": "Thu, 17 Dec 2026 19:10:00 -0800",
       "ageHours": 1.2
-    },
-    {
-      "title": "سوخت",
-      "keywords": [
-        "سوخت"
-      ],
-      "traffic": 200,
-      "publishedAt": "Thu, 17 Dec 2026 18:40:00 -0800",
-      "ageHours": 1.7
     },
     {
       "title": "وزیر آموزش و پرورش",
@@ -67,9 +49,18 @@
         "آموزش",
         "پرورش"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Thu, 17 Dec 2026 19:20:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
+    },
+    {
+      "title": "گاز",
+      "keywords": [
+        "گاز"
+      ],
+      "traffic": 200,
+      "publishedAt": "Thu, 17 Dec 2026 19:10:00 -0800",
+      "ageHours": 1.6
     },
     {
       "title": "قیمت خودرو امروز",
@@ -77,9 +68,18 @@
         "قیمت",
         "خودرو"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Thu, 17 Dec 2026 19:10:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
+    },
+    {
+      "title": "سوخت",
+      "keywords": [
+        "سوخت"
+      ],
+      "traffic": 200,
+      "publishedAt": "Thu, 17 Dec 2026 18:40:00 -0800",
+      "ageHours": 2.1
     }
   ],
   "queries": {
@@ -140,13 +140,13 @@
       "lastAttemptAt": "2026-12-18T03:45:27.024Z",
       "lastError": null,
       "trendTitle": "قیمت خودرو امروز",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 17 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "قیمت",
         "خودرو"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.946Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T03:45:27.024Z",
@@ -283,13 +283,13 @@
       "lastAttemptAt": "2026-12-18T03:45:27.029Z",
       "lastError": null,
       "trendTitle": "قیمت خودرو امروز",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 17 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "قیمت",
         "خودرو"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.946Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T03:45:27.029Z",
@@ -531,7 +531,7 @@
         "افزایش",
         "حقوق"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.945Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T04:25:37.333Z",
@@ -1141,31 +1141,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-15T20:20:29.338Z"
     },
-    "juventus vs monza": {
-      "query": "juventus vs monza",
-      "normalized": "juventus vs monza",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 15,
-      "videosSeen": 21,
-      "createdAt": "2026-12-14T20:46:28.974Z",
-      "lastAttemptAt": "2026-12-15T04:36:07.171Z",
-      "lastError": null,
-      "trendTitle": "juventus vs monza",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Mon, 14 Dec 2026 12:30:00 -0800",
-      "trendKeywords": [
-        "juventus",
-        "vs",
-        "monza"
-      ],
-      "lastTrendSeenAt": "2026-12-15T04:35:41.667Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-15T04:36:07.171Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-15T04:36:07.171Z"
-    },
     "باشگاه استقلال": {
       "query": "باشگاه استقلال",
       "normalized": "باشگاه استقلال",
@@ -1189,31 +1164,6 @@
       "completedAt": "2026-12-15T14:16:10.243Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-15T14:16:10.243Z"
-    },
-    "hull vs spurs": {
-      "query": "hull vs spurs",
-      "normalized": "hull vs spurs",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 7,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T21:26:49.255Z",
-      "lastAttemptAt": "2026-12-15T03:56:05.694Z",
-      "lastError": null,
-      "trendTitle": "hull vs spurs",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Mon, 14 Dec 2026 12:50:00 -0800",
-      "trendKeywords": [
-        "hull",
-        "vs",
-        "spurs"
-      ],
-      "lastTrendSeenAt": "2026-12-15T04:35:41.667Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-15T03:56:05.694Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-15T03:56:05.694Z"
     },
     "مسکن ملی": {
       "query": "مسکن ملی",
@@ -1309,31 +1259,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-15T03:56:05.700Z"
     },
-    "licensable picture premier league hull city v tottenham hotspur": {
-      "query": "Licensable picture: Premier League - Hull City v Tottenham Hotspur",
-      "normalized": "licensable picture premier league hull city v tottenham hotspur",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T22:47:41.302Z",
-      "lastAttemptAt": "2026-12-15T03:56:05.700Z",
-      "lastError": null,
-      "trendTitle": "hull vs spurs",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Mon, 14 Dec 2026 12:50:00 -0800",
-      "trendKeywords": [
-        "hull",
-        "vs",
-        "spurs"
-      ],
-      "lastTrendSeenAt": "2026-12-15T04:35:41.667Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-15T03:56:05.700Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-15T03:56:05.700Z"
-    },
     "۱۰ هزار واحد مسکونی در لرستان روی ریل ساخت تسهیلات ۸۵۰ میلیونی برای پروژه های مسکن": {
       "query": "۱۰ هزار واحد مسکونی در لرستان روی ریل ساخت؛ تسهیلات ۸۵۰ میلیونی برای پروژه‌های مسکن",
       "normalized": "۱۰ هزار واحد مسکونی در لرستان روی ریل ساخت تسهیلات ۸۵۰ میلیونی برای پروژه های مسکن",
@@ -1358,31 +1283,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-15T03:56:05.700Z"
     },
-    "press room interviews after juventus monza": {
-      "query": "Press Room | Interviews after Juventus-Monza",
-      "normalized": "press room interviews after juventus monza",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 6,
-      "videosSeen": 0,
-      "createdAt": "2026-12-14T23:28:10.532Z",
-      "lastAttemptAt": "2026-12-15T04:36:07.171Z",
-      "lastError": null,
-      "trendTitle": "juventus vs monza",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Mon, 14 Dec 2026 12:30:00 -0800",
-      "trendKeywords": [
-        "juventus",
-        "vs",
-        "monza"
-      ],
-      "lastTrendSeenAt": "2026-12-15T04:35:41.667Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-15T04:36:07.171Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-15T04:36:07.171Z"
-    },
     "loritano vs caldas زنده پخش زنده و استریم hd قهرمانی پرتغال سطح چهارم all football": {
       "query": "Loritano vs Caldas زنده – پخش زنده و استریم HD (قهرمانی پرتغال (سطح چهارم)) | All Football",
       "normalized": "loritano vs caldas زنده پخش زنده و استریم hd قهرمانی پرتغال سطح چهارم all football",
@@ -1405,56 +1305,6 @@
       "completedAt": "2026-12-15T04:16:37.792Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-15T04:16:37.792Z"
-    },
-    "hull accept tottenham s festive gifts to climb into top six after kinsky clanger": {
-      "query": "Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger",
-      "normalized": "hull accept tottenham s festive gifts to climb into top six after kinsky clanger",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 0,
-      "createdAt": "2026-12-15T00:15:14.621Z",
-      "lastAttemptAt": "2026-12-15T04:16:37.792Z",
-      "lastError": null,
-      "trendTitle": "hull vs spurs",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Mon, 14 Dec 2026 12:50:00 -0800",
-      "trendKeywords": [
-        "hull",
-        "vs",
-        "spurs"
-      ],
-      "lastTrendSeenAt": "2026-12-15T04:35:41.667Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-15T04:16:37.792Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-15T04:16:37.792Z"
-    },
-    "juventus 1 monza 2 initial reaction and random observations": {
-      "query": "Juventus 1 - Monza 2: Initial reaction and random observations",
-      "normalized": "juventus 1 monza 2 initial reaction and random observations",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 0,
-      "createdAt": "2026-12-15T00:15:14.621Z",
-      "lastAttemptAt": "2026-12-15T04:36:07.171Z",
-      "lastError": null,
-      "trendTitle": "juventus vs monza",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Mon, 14 Dec 2026 12:30:00 -0800",
-      "trendKeywords": [
-        "juventus",
-        "vs",
-        "monza"
-      ],
-      "lastTrendSeenAt": "2026-12-15T04:35:41.667Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-15T04:36:07.171Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-15T04:36:07.171Z"
     },
     "هزاران کاربر در جهان از اختلال در دسترسی به اینستاگرام واتساپ و فیسبوک خبر دادند": {
       "query": "هزاران کاربر در جهان از اختلال در دسترسی به اینستاگرام، واتساپ و فیسبوک خبر دادند",
@@ -1762,28 +1612,6 @@
       "completedAt": "2026-12-15T05:16:10.381Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-15T05:16:10.381Z"
-    },
-    "بیرانوند از زنوزی خواهش می کنم تصمیم خود را تغییر بدهد اتفاقات شیراز از قبل برنامه ریزی شده بود": {
-      "query": "بیرانوند: از زنوزی خواهش می‌کنم تصمیم خود را تغییر بدهد / اتفاقات شیراز از قبل برنامه‌ریزی شده بود",
-      "normalized": "بیرانوند از زنوزی خواهش می کنم تصمیم خود را تغییر بدهد اتفاقات شیراز از قبل برنامه ریزی شده بود",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-15T03:55:23.574Z",
-      "lastAttemptAt": "2026-12-15T03:56:05.708Z",
-      "lastError": null,
-      "trendTitle": "علیرضا بیرانوند",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Mon, 14 Dec 2026 19:20:00 -0800",
-      "trendKeywords": [
-        "علیرضا",
-        "بیرانوند"
-      ],
-      "lastTrendSeenAt": "2026-12-15T04:35:41.667Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-15T03:56:05.708Z"
     },
     "ایتالیا پیشنهاد میزبانی دور جدید مذاکرات میان لبنان و اسرائیل را مطرح کرد": {
       "query": "ایتالیا پیشنهاد میزبانی دور جدید مذاکرات میان لبنان و اسرائیل را مطرح کرد",
@@ -10223,24 +10051,23 @@
       "normalized": "ثبت نام کوییک آذر ۱۴۰۵ شرایط فروش فوق العاده کوییک sr و قرعه کشی سایپا دیجی کالا مگ",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-16T06:19:01.047Z",
-      "lastAttemptAt": "2026-12-16T07:40:29.559Z",
+      "lastAttemptAt": "2026-12-18T04:45:18.571Z",
       "lastError": null,
-      "trendTitle": "کوییک rs",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 15 Dec 2026 22:00:00 -0800",
+      "trendTitle": "سایپا",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Thu, 17 Dec 2026 19:30:00 -0800",
       "trendKeywords": [
-        "کوییک",
-        "rs"
+        "سایپا"
       ],
-      "lastTrendSeenAt": "2026-12-16T08:35:22.634Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T07:40:29.559Z",
+      "completedAt": "2026-12-18T04:45:18.571Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T07:40:29.559Z"
+      "lastRefreshAt": "2026-12-18T04:45:18.571Z"
     },
     "ثبت نام سایپا از امروز دوشنبه ۲۳ آذر ۱۴۰۵ آغاز شد جزئیات فروش فوق العاده کوییک": {
       "query": "ثبت نام سایپا از امروز دوشنبه ۲۳ آذر ۱۴۰۵ آغاز شد؛ جزئیات فروش فوق‌العاده کوییک",
@@ -12550,7 +12377,7 @@
       "trendKeywords": [
         "گاز"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.946Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T03:45:27.031Z",
@@ -16017,24 +15844,26 @@
     "سرمایه انسانی ارزشمندترین دارایی هر کشور و حمایت و توانمندسازی آن اساس بهره وری و توسعه پایدار است": {
       "query": "سرمایه انسانی ارزشمندترین دارایی هر کشور و حمایت و توانمندسازی آن، اساس بهره‌وری و توسعه پایدار است",
       "normalized": "سرمایه انسانی ارزشمندترین دارایی هر کشور و حمایت و توانمندسازی آن اساس بهره وری و توسعه پایدار است",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-16T18:54:51.438Z",
-      "lastAttemptAt": "2026-12-16T18:55:32.855Z",
+      "lastAttemptAt": "2026-12-18T04:45:18.571Z",
       "lastError": null,
       "trendTitle": "افزایش حقوق",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Wed, 16 Dec 2026 10:30:00 -0800",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Thu, 17 Dec 2026 19:50:00 -0800",
       "trendKeywords": [
         "افزایش",
         "حقوق"
       ],
-      "lastTrendSeenAt": "2026-12-16T19:14:57.518Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T18:55:32.855Z"
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-18T04:45:18.571Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-18T04:45:18.571Z"
     },
     "وحید شمسایی": {
       "query": "وحید شمسایی",
@@ -16865,7 +16694,7 @@
         "سوخت"
       ],
       "lastTrendSeenAt": "2026-12-18T04:24:51.946Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T04:25:37.333Z",
       "refreshOnly": false,
@@ -17806,7 +17635,7 @@
         "محمدباقر",
         "قالیباف"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.945Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T04:25:37.333Z",
@@ -19022,7 +18851,7 @@
         "محمدباقر",
         "قالیباف"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.945Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.428Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-18T04:25:37.335Z",
@@ -19225,10 +19054,10 @@
       "normalized": "سوخت",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 26,
-      "videosSeen": 444,
+      "pagesFetched": 31,
+      "videosSeen": 532,
       "createdAt": "2026-12-17T06:24:45.735Z",
-      "lastAttemptAt": "2026-12-18T03:25:13.410Z",
+      "lastAttemptAt": "2026-12-18T04:45:18.577Z",
       "lastError": null,
       "trendTitle": "سوخت",
       "trendTraffic": 200,
@@ -19236,12 +19065,12 @@
       "trendKeywords": [
         "سوخت"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.946Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T03:25:13.410Z",
+      "completedAt": "2026-12-18T04:45:18.577Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T03:25:13.410Z"
+      "lastRefreshAt": "2026-12-18T04:45:18.577Z"
     },
     "هزینه مرغداری های سمنان بر اثر سرما بالا رفت": {
       "query": "هزینه مرغداری‌های سمنان بر اثر سرما بالا رفت",
@@ -26232,7 +26061,7 @@
       "trendKeywords": [
         "گاز"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.946Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T03:45:27.039Z"
@@ -26269,13 +26098,13 @@
       "lastAttemptAt": "2026-12-18T03:45:27.039Z",
       "lastError": null,
       "trendTitle": "قیمت خودرو امروز",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 17 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "قیمت",
         "خودرو"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.946Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T03:45:27.039Z"
@@ -26296,7 +26125,7 @@
       "trendKeywords": [
         "سایپا"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.945Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T04:05:30.702Z"
@@ -26318,7 +26147,7 @@
         "سایپا"
       ],
       "lastTrendSeenAt": "2026-12-18T04:24:51.946Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-18T04:05:30.702Z"
     },
@@ -26339,7 +26168,7 @@
         "سایپا"
       ],
       "lastTrendSeenAt": "2026-12-18T04:24:51.946Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-18T04:05:30.702Z"
     },
@@ -26354,14 +26183,14 @@
       "lastAttemptAt": "2026-12-18T04:05:30.707Z",
       "lastError": null,
       "trendTitle": "وزیر آموزش و پرورش",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 17 Dec 2026 19:20:00 -0800",
       "trendKeywords": [
         "وزیر",
         "آموزش",
         "پرورش"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.946Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T04:05:30.707Z"
@@ -26377,14 +26206,14 @@
       "lastAttemptAt": "2026-12-18T04:05:30.714Z",
       "lastError": null,
       "trendTitle": "وزیر آموزش و پرورش",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 17 Dec 2026 19:20:00 -0800",
       "trendKeywords": [
         "وزیر",
         "آموزش",
         "پرورش"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.946Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T04:05:30.714Z"
@@ -26429,7 +26258,7 @@
         "محمدباقر",
         "قالیباف"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.945Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T04:25:37.335Z"
@@ -26451,7 +26280,7 @@
         "افزایش",
         "حقوق"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.945Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T04:25:37.335Z"
@@ -26474,7 +26303,7 @@
         "حقوق"
       ],
       "lastTrendSeenAt": "2026-12-18T04:24:51.945Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-18T04:25:37.335Z"
     },
@@ -26494,7 +26323,7 @@
       "trendKeywords": [
         "ترامپ"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.945Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T04:25:37.343Z"
@@ -26515,7 +26344,7 @@
       "trendKeywords": [
         "ترامپ"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.945Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T04:25:37.343Z"
@@ -26536,7 +26365,7 @@
       "trendKeywords": [
         "ترامپ"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.945Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T04:25:37.343Z"
@@ -26558,7 +26387,7 @@
         "گاز"
       ],
       "lastTrendSeenAt": "2026-12-18T04:24:51.946Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-18T04:25:37.343Z"
     },
@@ -26579,7 +26408,7 @@
         "سوخت"
       ],
       "lastTrendSeenAt": "2026-12-18T04:24:51.946Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-18T04:25:37.343Z"
     },
@@ -26594,17 +26423,101 @@
       "lastAttemptAt": "2026-12-18T04:25:37.343Z",
       "lastError": null,
       "trendTitle": "وزیر آموزش و پرورش",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Thu, 17 Dec 2026 19:20:00 -0800",
       "trendKeywords": [
         "وزیر",
         "آموزش",
         "پرورش"
       ],
-      "lastTrendSeenAt": "2026-12-18T04:24:51.946Z",
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-18T04:25:37.343Z"
+    },
+    "تاخیر در تحویل خودروی کوییک rs خریداران را به دردسر انداخت": {
+      "query": "تاخیر در تحویل خودروی کوییک Rs خریداران را به دردسر انداخت",
+      "normalized": "تاخیر در تحویل خودروی کوییک rs خریداران را به دردسر انداخت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-18T04:44:51.429Z",
+      "lastAttemptAt": "2026-12-18T04:45:18.578Z",
+      "lastError": null,
+      "trendTitle": "سایپا",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Thu, 17 Dec 2026 19:30:00 -0800",
+      "trendKeywords": [
+        "سایپا"
+      ],
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-18T04:45:18.578Z"
+    },
+    "وزیر پیشنهادی نفت اولویت تامین گاز خانگی و جلوگیری از آسیب به تولید است": {
+      "query": "وزیر پیشنهادی نفت: اولویت تامین گاز خانگی و جلوگیری از آسیب به تولید است",
+      "normalized": "وزیر پیشنهادی نفت اولویت تامین گاز خانگی و جلوگیری از آسیب به تولید است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-18T04:44:51.429Z",
+      "lastAttemptAt": "2026-12-18T04:45:18.578Z",
+      "lastError": null,
+      "trendTitle": "گاز",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Thu, 17 Dec 2026 19:10:00 -0800",
+      "trendKeywords": [
+        "گاز"
+      ],
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-18T04:45:18.578Z"
+    },
+    "پیشنهاد تامین سوخت با استفاده از توکن به مراجع کشوری ارسال شد": {
+      "query": "پیشنهاد تامین سوخت با استفاده از توکن به مراجع کشوری ارسال شد",
+      "normalized": "پیشنهاد تامین سوخت با استفاده از توکن به مراجع کشوری ارسال شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-18T04:44:51.429Z",
+      "lastAttemptAt": "2026-12-18T04:45:18.578Z",
+      "lastError": null,
+      "trendTitle": "سوخت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Thu, 17 Dec 2026 18:40:00 -0800",
+      "trendKeywords": [
+        "سوخت"
+      ],
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-18T04:45:18.578Z"
+    },
+    "تغییر شیوه استفاده از کارت سوخت در ۱۹ استان": {
+      "query": "تغییر شیوه استفاده از کارت سوخت در ۱۹ استان",
+      "normalized": "تغییر شیوه استفاده از کارت سوخت در ۱۹ استان",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-18T04:44:51.429Z",
+      "lastAttemptAt": "2026-12-18T04:45:18.578Z",
+      "lastError": null,
+      "trendTitle": "سوخت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Thu, 17 Dec 2026 18:40:00 -0800",
+      "trendKeywords": [
+        "سوخت"
+      ],
+      "lastTrendSeenAt": "2026-12-18T04:44:51.429Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-18T04:45:18.578Z"
     }
   },
   "items": {
@@ -54766,16 +54679,12 @@
       "visit_count": 51,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T03:25:04.639Z",
+      "lastMetricsFetchedAt": "2026-12-18T04:45:12.747Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-17T20:05:40.032Z",
-          "value": 51
-        },
         {
           "at": "2026-12-17T21:26:07.640Z",
           "value": 51
@@ -54794,6 +54703,10 @@
         },
         {
           "at": "2026-12-18T03:25:04.639Z",
+          "value": 51
+        },
+        {
+          "at": "2026-12-18T04:45:12.747Z",
           "value": 51
         }
       ],
@@ -54834,7 +54747,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T03:25:13.408Z",
+      "lastTrendMatchedAt": "2026-12-18T04:45:18.573Z",
       "commentMetricHistory": []
     },
     "U1nM3Xd": {
@@ -54846,7 +54759,7 @@
       "visit_count": 105,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T03:25:04.639Z",
+      "lastMetricsFetchedAt": "2026-12-18T04:45:12.747Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -54866,6 +54779,10 @@
         },
         {
           "at": "2026-12-18T03:25:04.639Z",
+          "value": 105
+        },
+        {
+          "at": "2026-12-18T04:45:12.747Z",
           "value": 105
         }
       ],
@@ -54895,7 +54812,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T03:25:13.408Z",
+      "lastTrendMatchedAt": "2026-12-18T04:45:18.572Z",
       "commentMetricHistory": []
     },
     "BmPKzGT": {
@@ -54907,7 +54824,7 @@
       "visit_count": 69,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T03:25:04.639Z",
+      "lastMetricsFetchedAt": "2026-12-18T04:45:12.747Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -54927,6 +54844,10 @@
         },
         {
           "at": "2026-12-18T03:25:04.639Z",
+          "value": 69
+        },
+        {
+          "at": "2026-12-18T04:45:12.747Z",
           "value": 69
         }
       ],
@@ -54956,7 +54877,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T03:25:13.408Z",
+      "lastTrendMatchedAt": "2026-12-18T04:45:18.572Z",
       "commentMetricHistory": []
     },
     "lRuz1X4": {
@@ -54968,7 +54889,7 @@
       "visit_count": 94,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-18T03:25:05.770Z",
+      "lastMetricsFetchedAt": "2026-12-18T04:45:14.073Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -54988,6 +54909,10 @@
         },
         {
           "at": "2026-12-18T03:25:05.770Z",
+          "value": 94
+        },
+        {
+          "at": "2026-12-18T04:45:14.073Z",
           "value": 94
         }
       ],
@@ -55017,7 +54942,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T03:25:13.409Z",
+      "lastTrendMatchedAt": "2026-12-18T04:45:18.575Z",
       "commentMetricHistory": []
     },
     "KRBPc6t": {
@@ -245722,7 +245647,7 @@
       "visit_count": 47,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-18T03:25:07.249Z",
+      "lastMetricsFetchedAt": "2026-12-18T04:45:15.525Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -245730,6 +245655,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-18T03:25:07.249Z",
+          "value": 47
+        },
+        {
+          "at": "2026-12-18T04:45:15.525Z",
           "value": 47
         }
       ],
@@ -245749,7 +245678,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T03:25:13.409Z"
+      "lastTrendMatchedAt": "2026-12-18T04:45:18.575Z"
     },
     "Ouex5U1": {
       "video_code": "Ouex5U1",
@@ -245904,6 +245833,6 @@
       "lastTrendMatchedAt": "2026-12-18T04:25:37.340Z"
     }
   },
-  "totalPagesFetched": 59588,
-  "totalVideosSeen": 763579
+  "totalPagesFetched": 59603,
+  "totalVideosSeen": 763667
 }
