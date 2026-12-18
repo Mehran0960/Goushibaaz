@@ -490,10 +490,12 @@
     }
   ],
   "lastOutcome": {
-    "status": "no_eligible_licensed_ready_made_candidate",
-    "checkedAt": "2026-12-18T20:24:43.513Z"
+    "status": "failed_retryable",
+    "checkedAt": "2026-12-18T20:36:33.172Z",
+    "errorKind": "TimeoutError",
+    "reason": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#hasComment').first() to be visible\n    20 × locator resolved to hidden <input type=\"checkbox\" id=\"hasC"
   },
-  "pexelsLastCheckedAt": "2026-12-18T20:14:42.077Z",
+  "pexelsLastCheckedAt": "2026-12-18T20:34:40.555Z",
   "pexelsLastCheckStatus": "success",
   "pexelsLastResultCount": 80,
   "pexelsLastCandidateCount": 0,
