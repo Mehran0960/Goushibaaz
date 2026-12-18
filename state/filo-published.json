@@ -490,8 +490,10 @@
     }
   ],
   "lastOutcome": {
-    "status": "no_eligible_licensed_ready_made_candidate",
-    "checkedAt": "2026-12-18T17:54:41.159Z"
+    "status": "failed_retryable",
+    "checkedAt": "2026-12-18T18:06:28.362Z",
+    "errorKind": "TimeoutError",
+    "reason": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#hasComment').first() to be visible\n    20 × locator resolved to hidden <input type=\"checkbox\" id=\"hasC"
   },
   "pexelsLastCheckedAt": "2026-12-18T17:54:32.945Z",
   "pexelsLastCheckStatus": "success",
