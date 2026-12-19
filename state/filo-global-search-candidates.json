@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-19T12:05:32.536Z",
-  "trendsFetchedAt": "2026-12-19T12:04:46.435Z",
+  "updatedAt": "2026-12-19T12:25:20.578Z",
+  "trendsFetchedAt": "2026-12-19T12:24:50.160Z",
   "trends": [
     {
       "title": "سازمان تأمین اجتماعی ایران",
@@ -14,7 +14,7 @@
       ],
       "traffic": 5000,
       "publishedAt": "Sat, 19 Dec 2026 02:50:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
       "title": "ساعت بازی پرسپولیس",
@@ -25,7 +25,16 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sat, 19 Dec 2026 02:40:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.7
+    },
+    {
+      "title": "بخشنامه",
+      "keywords": [
+        "بخشنامه"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
+      "ageHours": 0.9
     },
     {
       "title": "مرضیه خندان",
@@ -33,28 +42,21 @@
         "مرضیه",
         "خندان"
       ],
-      "traffic": 500,
+      "traffic": 1000,
       "publishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
-      "title": "بخشنامه",
+      "title": "صنعت نفت مقابل ذوبآهن",
       "keywords": [
-        "بخشنامه"
+        "صنعت",
+        "نفت",
+        "مقابل",
+        "ذوبآهن"
       ],
       "traffic": 500,
-      "publishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
+      "publishedAt": "Sat, 19 Dec 2026 03:50:00 -0800",
       "ageHours": 0.6
-    },
-    {
-      "title": "سیدمحسن خرازی",
-      "keywords": [
-        "سیدمحسن",
-        "خرازی"
-      ],
-      "traffic": 500,
-      "publishedAt": "Sat, 19 Dec 2026 02:10:00 -0800",
-      "ageHours": 1.9
     },
     {
       "title": "چرا سود سهام عدالت واریز نشد",
@@ -67,7 +69,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "امید عالیشاه",
@@ -77,7 +79,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 19 Dec 2026 03:20:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     }
   ],
   "queries": {
@@ -737,31 +739,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T13:56:30.126Z"
     },
-    "مراسم چهلمین روز درگذشت علی اصغر فانی": {
-      "query": "مراسم چهلمین روز درگذشت علی‌اصغر فانی",
-      "normalized": "مراسم چهلمین روز درگذشت علی اصغر فانی",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-15T18:18:16.779Z",
-      "lastAttemptAt": "2026-12-16T11:56:26.722Z",
-      "lastError": null,
-      "trendTitle": "علی اصغر فانی",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 16 Dec 2026 03:30:00 -0800",
-      "trendKeywords": [
-        "علی",
-        "اصغر",
-        "فانی"
-      ],
-      "lastTrendSeenAt": "2026-12-16T12:15:50.452Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T11:56:26.722Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T11:56:26.722Z"
-    },
     "مراسم چهلم زنده یاد علی اصغر فانی": {
       "query": "مراسم چهلم زنده‌یاد «علی‌اصغر فانی»",
       "normalized": "مراسم چهلم زنده یاد علی اصغر فانی",
@@ -1278,77 +1255,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T17:35:21.903Z"
     },
-    "قیمت درهم": {
-      "query": "قیمت درهم",
-      "normalized": "قیمت درهم",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 26,
-      "videosSeen": 395,
-      "createdAt": "2026-12-16T09:35:44.420Z",
-      "lastAttemptAt": "2026-12-16T12:16:34.575Z",
-      "lastError": null,
-      "trendTitle": "قیمت درهم",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 01:10:00 -0800",
-      "trendKeywords": [
-        "قیمت",
-        "درهم"
-      ],
-      "lastTrendSeenAt": "2026-12-16T12:15:50.452Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T12:16:34.575Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T12:16:34.575Z"
-    },
-    "جدیدترین قیمت دینار و سایر ارزهای عربی 22 آذر 1405 جدول": {
-      "query": "جدیدترین قیمت دینار و سایر ارزهای عربی (22 آذر 1405) + جدول",
-      "normalized": "جدیدترین قیمت دینار و سایر ارزهای عربی 22 آذر 1405 جدول",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T09:35:44.420Z",
-      "lastAttemptAt": "2026-12-16T12:16:34.575Z",
-      "lastError": null,
-      "trendTitle": "قیمت درهم",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 01:10:00 -0800",
-      "trendKeywords": [
-        "قیمت",
-        "درهم"
-      ],
-      "lastTrendSeenAt": "2026-12-16T12:15:50.452Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T12:16:34.575Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T12:16:34.575Z"
-    },
-    "عمان": {
-      "query": "عمان",
-      "normalized": "عمان",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 26,
-      "videosSeen": 463,
-      "createdAt": "2026-12-16T09:35:44.420Z",
-      "lastAttemptAt": "2026-12-16T12:16:34.579Z",
-      "lastError": null,
-      "trendTitle": "عمان",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 16 Dec 2026 01:10:00 -0800",
-      "trendKeywords": [
-        "عمان"
-      ],
-      "lastTrendSeenAt": "2026-12-16T12:15:50.452Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T12:16:34.579Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T12:16:34.579Z"
-    },
     "avengers doomsday review messy but diverting dystopian fan service": {
       "query": "'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service",
       "normalized": "avengers doomsday review messy but diverting dystopian fan service",
@@ -1496,122 +1402,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T13:16:41.057Z"
     },
-    "قیمت درهم امروز ۲۵ آذر ۱۴۰۵ نرخ فروش به ۷۸ هزار و ۲۸۰ تومان رسید": {
-      "query": "قیمت درهم امروز ۲۵ آذر ۱۴۰۵/ نرخ فروش به ۷۸ هزار و ۲۸۰ تومان رسید",
-      "normalized": "قیمت درهم امروز ۲۵ آذر ۱۴۰۵ نرخ فروش به ۷۸ هزار و ۲۸۰ تومان رسید",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T10:35:47.130Z",
-      "lastAttemptAt": "2026-12-16T12:16:34.579Z",
-      "lastError": null,
-      "trendTitle": "قیمت درهم",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 01:10:00 -0800",
-      "trendKeywords": [
-        "قیمت",
-        "درهم"
-      ],
-      "lastTrendSeenAt": "2026-12-16T12:15:50.452Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T12:16:34.579Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T12:16:34.579Z"
-    },
-    "محدودیت سالن های سرپوشیده استاندارد برای مسابقات سوارکاری در کشور": {
-      "query": "محدودیت سالن‌های سرپوشیده استاندارد برای مسابقات سوارکاری در کشور",
-      "normalized": "محدودیت سالن های سرپوشیده استاندارد برای مسابقات سوارکاری در کشور",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T10:55:35.862Z",
-      "lastAttemptAt": "2026-12-16T12:16:34.579Z",
-      "lastError": null,
-      "trendTitle": "اسبدوانی",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:00:00 -0800",
-      "trendKeywords": [
-        "اسبدوانی"
-      ],
-      "lastTrendSeenAt": "2026-12-16T12:15:50.452Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T12:16:34.579Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T12:16:34.579Z"
-    },
-    "رسانه توسعه پایدار ایران ظرفیت صنعت اسب و گردشگری سوارکاری در چهارمحال و بختیاری": {
-      "query": "رسانه توسعه پایدار ایران | ظرفیت صنعت اسب و گردشگری سوارکاری در چهارمحال و بختیاری",
-      "normalized": "رسانه توسعه پایدار ایران ظرفیت صنعت اسب و گردشگری سوارکاری در چهارمحال و بختیاری",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T10:55:35.862Z",
-      "lastAttemptAt": "2026-12-16T12:16:34.579Z",
-      "lastError": null,
-      "trendTitle": "اسبدوانی",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:00:00 -0800",
-      "trendKeywords": [
-        "اسبدوانی"
-      ],
-      "lastTrendSeenAt": "2026-12-16T12:15:50.452Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T12:16:34.579Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T12:16:34.579Z"
-    },
-    "london based hedge fund promeritum opens office in oman": {
-      "query": "London-Based Hedge Fund ProMeritum Opens Office in Oman",
-      "normalized": "london based hedge fund promeritum opens office in oman",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T10:55:35.862Z",
-      "lastAttemptAt": "2026-12-16T12:16:34.579Z",
-      "lastError": null,
-      "trendTitle": "عمان",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 16 Dec 2026 01:10:00 -0800",
-      "trendKeywords": [
-        "عمان"
-      ],
-      "lastTrendSeenAt": "2026-12-16T12:15:50.452Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T12:16:34.579Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T12:16:34.579Z"
-    },
-    "london hedge fund promeritum plans oman office as middle east expansion continues": {
-      "query": "London hedge fund ProMeritum plans Oman office as Middle East expansion continues",
-      "normalized": "london hedge fund promeritum plans oman office as middle east expansion continues",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T10:55:35.862Z",
-      "lastAttemptAt": "2026-12-16T12:16:34.579Z",
-      "lastError": null,
-      "trendTitle": "عمان",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 16 Dec 2026 01:10:00 -0800",
-      "trendKeywords": [
-        "عمان"
-      ],
-      "lastTrendSeenAt": "2026-12-16T12:15:50.452Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T12:16:34.579Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T12:16:34.579Z"
-    },
     "skydive": {
       "query": "skydive",
       "normalized": "skydive",
@@ -1753,27 +1543,6 @@
       "completedAt": "2026-12-16T13:56:30.129Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T13:56:30.129Z"
-    },
-    "عراقچی مقاومت ملت نشان داد ایران شکست ناپذیر است": {
-      "query": "عراقچی: مقاومت ملت نشان داد ایران شکست‌ناپذیر است",
-      "normalized": "عراقچی مقاومت ملت نشان داد ایران شکست ناپذیر است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T11:15:31.432Z",
-      "lastAttemptAt": "2026-12-16T11:16:08.870Z",
-      "lastError": null,
-      "trendTitle": "پرستاری",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:50:00 -0800",
-      "trendKeywords": [
-        "پرستاری"
-      ],
-      "lastTrendSeenAt": "2026-12-16T12:15:50.452Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T11:16:08.870Z"
     },
     "وزیر خارجه ایران بر تحکیم پیوندهای تاریخی و گسترش همکاری با غنا مصمم است": {
       "query": "وزیر خارجه: ایران بر تحکیم پیوندهای تاریخی و گسترش همکاری با غنا مصمم است",
@@ -1930,27 +1699,6 @@
       "completedAt": "2026-12-16T13:16:41.057Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T13:16:41.057Z"
-    },
-    "openai skydive further upends digital attention economy": {
-      "query": "OpenAI Skydive further upends digital attention economy",
-      "normalized": "openai skydive further upends digital attention economy",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T11:55:40.757Z",
-      "lastAttemptAt": "2026-12-16T11:56:26.730Z",
-      "lastError": null,
-      "trendTitle": "skydive",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:20:00 -0800",
-      "trendKeywords": [
-        "skydive"
-      ],
-      "lastTrendSeenAt": "2026-12-16T12:15:50.452Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T11:56:26.730Z"
     },
     "گاز": {
       "query": "گاز",
@@ -22518,29 +22266,25 @@
     "افزایش 3 میلیونی دریافتی کارمندان در آذر ماه بدون اعتبار جدید دولت": {
       "query": "افزایش 3 میلیونی دریافتی کارمندان در آذر ماه بدون اعتبار جدید دولت",
       "normalized": "افزایش 3 میلیونی دریافتی کارمندان در آذر ماه بدون اعتبار جدید دولت",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-18T21:04:50.744Z",
-      "lastAttemptAt": "2026-12-18T21:05:46.260Z",
+      "lastAttemptAt": "2026-12-19T12:25:18.437Z",
       "lastError": null,
-      "trendTitle": "واریز ۳ میلیون به حساب مستمری بگیران تامین اجتماعی",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 18 Dec 2026 11:20:00 -0800",
+      "trendTitle": "بخشنامه",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
       "trendKeywords": [
-        "واریز",
-        "میلیون",
-        "حساب",
-        "مستمری",
-        "بگیران",
-        "تامین",
-        "اجتماعی"
+        "بخشنامه"
       ],
-      "lastTrendSeenAt": "2026-12-18T21:45:07.239Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-18T21:05:46.260Z"
+      "lastTrendSeenAt": "2026-12-19T12:24:50.657Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T12:25:18.437Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T12:25:18.437Z"
     },
     "جهانبخش پازوکی درگذشت ترانه سازی که تار و پود شعر و آهنگ را به هم بافت": {
       "query": "جهانبخش پازوکی درگذشت؛ ترانه‌سازی که تار و پود شعر و آهنگ را به هم بافت",
@@ -24932,7 +24676,7 @@
         "اجتماعی",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.657Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T11:25:17.277Z",
@@ -25258,7 +25002,7 @@
         "خرازی"
       ],
       "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T12:05:30.266Z",
       "refreshOnly": false,
@@ -25311,12 +25055,12 @@
     "ساعت بازی پرسپولیس": {
       "query": "ساعت بازی پرسپولیس",
       "normalized": "ساعت بازی پرسپولیس",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 288,
+      "pagesFetched": 21,
+      "videosSeen": 388,
       "createdAt": "2026-12-19T11:05:02.402Z",
-      "lastAttemptAt": "2026-12-19T11:05:42.764Z",
+      "lastAttemptAt": "2026-12-19T12:25:18.442Z",
       "lastError": null,
       "trendTitle": "ساعت بازی پرسپولیس",
       "trendTraffic": 2000,
@@ -25326,20 +25070,22 @@
         "بازی",
         "پرسپولیس"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.657Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T11:05:42.764Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T12:25:18.442Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T12:25:18.442Z"
     },
     "ترکیب احتمالی پرسپولیس مقابل گل گهر سیرجان فرصت طلایی تارتار برای رسیدن به صدر": {
       "query": "ترکیب احتمالی پرسپولیس مقابل گل‌گهر سیرجان؛ فرصت طلایی تارتار برای رسیدن به صدر",
       "normalized": "ترکیب احتمالی پرسپولیس مقابل گل گهر سیرجان فرصت طلایی تارتار برای رسیدن به صدر",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-19T11:05:02.402Z",
-      "lastAttemptAt": "2026-12-19T11:05:42.764Z",
+      "lastAttemptAt": "2026-12-19T12:25:18.442Z",
       "lastError": null,
       "trendTitle": "ساعت بازی پرسپولیس",
       "trendTraffic": 2000,
@@ -25349,20 +25095,22 @@
         "بازی",
         "پرسپولیس"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.657Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T11:05:42.764Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T12:25:18.442Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T12:25:18.442Z"
     },
     "ترکیب احتمالی پرسپولیس برابر گل گهر بازیکن جنجالی به ترکیب رسید": {
       "query": "ترکیب احتمالی پرسپولیس برابر گل گهر؛ بازیکن جنجالی به ترکیب رسید!",
       "normalized": "ترکیب احتمالی پرسپولیس برابر گل گهر بازیکن جنجالی به ترکیب رسید",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-19T11:05:02.402Z",
-      "lastAttemptAt": "2026-12-19T11:05:42.764Z",
+      "lastAttemptAt": "2026-12-19T12:25:18.442Z",
       "lastError": null,
       "trendTitle": "ساعت بازی پرسپولیس",
       "trendTraffic": 2000,
@@ -25372,10 +25120,12 @@
         "بازی",
         "پرسپولیس"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.657Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T11:05:42.764Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T12:25:18.442Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T12:25:18.442Z"
     },
     "پیام تسلیت رهبر معظ م انقلاب در پی ارتحال حضرت آیة الله سی دمحسن خر ازی": {
       "query": "پیام تسلیت رهبر معظّم انقلاب در پی ارتحال حضرت آیة‌الله سیّدمحسن خرّازی",
@@ -25416,7 +25166,7 @@
         "امید",
         "عالیشاه"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.658Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T11:45:23.907Z"
@@ -25438,7 +25188,7 @@
         "امید",
         "عالیشاه"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.658Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T11:45:23.907Z"
@@ -25460,7 +25210,7 @@
         "امید",
         "عالیشاه"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.658Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T11:45:23.907Z"
@@ -25484,7 +25234,7 @@
         "اجتماعی",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.710Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.657Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:05:30.267Z"
@@ -25508,7 +25258,7 @@
         "اجتماعی",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.657Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:05:30.267Z"
@@ -25524,13 +25274,13 @@
       "lastAttemptAt": "2026-12-19T12:05:30.281Z",
       "lastError": null,
       "trendTitle": "مرضیه خندان",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
       "trendKeywords": [
         "مرضیه",
         "خندان"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.657Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:05:30.281Z"
@@ -25553,7 +25303,7 @@
         "خندان"
       ],
       "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:05:30.281Z"
     },
@@ -25568,13 +25318,13 @@
       "lastAttemptAt": "2026-12-19T12:05:30.281Z",
       "lastError": null,
       "trendTitle": "مرضیه خندان",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
       "trendKeywords": [
         "مرضیه",
         "خندان"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.657Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:05:30.281Z"
@@ -25590,12 +25340,12 @@
       "lastAttemptAt": "2026-12-19T12:05:30.281Z",
       "lastError": null,
       "trendTitle": "بخشنامه",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
       "trendKeywords": [
         "بخشنامه"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.657Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:05:30.281Z"
@@ -25617,7 +25367,7 @@
         "بخشنامه"
       ],
       "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:05:30.281Z"
     },
@@ -25632,12 +25382,12 @@
       "lastAttemptAt": "2026-12-19T12:05:30.281Z",
       "lastError": null,
       "trendTitle": "بخشنامه",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
       "trendKeywords": [
         "بخشنامه"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.657Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:05:30.281Z"
@@ -25660,7 +25410,7 @@
         "خرازی"
       ],
       "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:05:30.281Z"
     },
@@ -25682,7 +25432,7 @@
         "خرازی"
       ],
       "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:05:30.281Z"
     },
@@ -25706,7 +25456,7 @@
         "واریز",
         "نشد"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.658Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:05:30.281Z"
@@ -25731,7 +25481,7 @@
         "واریز",
         "نشد"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.658Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:05:30.287Z"
@@ -25756,10 +25506,104 @@
         "واریز",
         "نشد"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:04:46.711Z",
+      "lastTrendSeenAt": "2026-12-19T12:24:50.658Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:05:30.287Z"
+    },
+    "کشتی گیر زن ایران در هند ناپدید شد": {
+      "query": "کشتی‌گیر زن ایران در هند ناپدید شد!",
+      "normalized": "کشتی گیر زن ایران در هند ناپدید شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T12:24:50.657Z",
+      "lastAttemptAt": "2026-12-19T12:25:18.442Z",
+      "lastError": null,
+      "trendTitle": "مرضیه خندان",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
+      "trendKeywords": [
+        "مرضیه",
+        "خندان"
+      ],
+      "lastTrendSeenAt": "2026-12-19T12:24:50.657Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T12:25:18.442Z"
+    },
+    "صنعت نفت مقابل ذوبآهن": {
+      "query": "صنعت نفت مقابل ذوبآهن",
+      "normalized": "صنعت نفت مقابل ذوبآهن",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 12,
+      "createdAt": "2026-12-19T12:24:50.658Z",
+      "lastAttemptAt": "2026-12-19T12:25:18.442Z",
+      "lastError": null,
+      "trendTitle": "صنعت نفت مقابل ذوبآهن",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sat, 19 Dec 2026 03:50:00 -0800",
+      "trendKeywords": [
+        "صنعت",
+        "نفت",
+        "مقابل",
+        "ذوبآهن"
+      ],
+      "lastTrendSeenAt": "2026-12-19T12:24:50.658Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T12:25:18.442Z"
+    },
+    "سرمربی صنعت نفت آبادان برای پیروزی نیازمند حمایت تماشاگران هستیم": {
+      "query": "سرمربی صنعت‌نفت آبادان: برای پیروزی نیازمند حمایت تماشاگران هستیم",
+      "normalized": "سرمربی صنعت نفت آبادان برای پیروزی نیازمند حمایت تماشاگران هستیم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T12:24:50.658Z",
+      "lastAttemptAt": "2026-12-19T12:25:18.443Z",
+      "lastError": null,
+      "trendTitle": "صنعت نفت مقابل ذوبآهن",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sat, 19 Dec 2026 03:50:00 -0800",
+      "trendKeywords": [
+        "صنعت",
+        "نفت",
+        "مقابل",
+        "ذوبآهن"
+      ],
+      "lastTrendSeenAt": "2026-12-19T12:24:50.658Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T12:25:18.443Z"
+    },
+    "ترکیب صنعت نفت مقابل ذوبی ها با تغییر اجباری": {
+      "query": "ترکیب صنعت نفت مقابل ذوبی‌ها با تغییر اجباری",
+      "normalized": "ترکیب صنعت نفت مقابل ذوبی ها با تغییر اجباری",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T12:24:50.658Z",
+      "lastAttemptAt": "2026-12-19T12:25:18.443Z",
+      "lastError": null,
+      "trendTitle": "صنعت نفت مقابل ذوبآهن",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sat, 19 Dec 2026 03:50:00 -0800",
+      "trendKeywords": [
+        "صنعت",
+        "نفت",
+        "مقابل",
+        "ذوبآهن"
+      ],
+      "lastTrendSeenAt": "2026-12-19T12:24:50.658Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T12:25:18.443Z"
     }
   },
   "items": {
@@ -39340,7 +39184,7 @@
       "visit_count": 251,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T11:05:24.400Z",
+      "lastMetricsFetchedAt": "2026-12-19T12:25:11.138Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -39360,6 +39204,10 @@
         },
         {
           "at": "2026-12-19T11:05:24.400Z",
+          "value": 251
+        },
+        {
+          "at": "2026-12-19T12:25:11.138Z",
           "value": 251
         }
       ],
@@ -39402,7 +39250,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T11:05:42.756Z",
+      "lastTrendMatchedAt": "2026-12-19T12:25:18.439Z",
       "commentMetricHistory": []
     },
     "ccNAPBT": {
@@ -133574,19 +133422,15 @@
       "sender_name": "عبدالله قنبری نژاد بهبهان",
       "category_id": 11,
       "duration": 546,
-      "visit_count": 100,
+      "visit_count": 101,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T11:05:25.882Z",
+      "lastMetricsFetchedAt": "2026-12-19T12:25:12.413Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-18T06:45:17.999Z",
-          "value": 97
-        },
         {
           "at": "2026-12-18T08:05:15.626Z",
           "value": 97
@@ -133606,6 +133450,10 @@
         {
           "at": "2026-12-19T11:05:25.882Z",
           "value": 100
+        },
+        {
+          "at": "2026-12-19T12:25:12.413Z",
+          "value": 101
         }
       ],
       "playMetricHistory": [],
@@ -133705,7 +133553,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T11:05:42.757Z",
+      "lastTrendMatchedAt": "2026-12-19T12:25:18.440Z",
       "commentMetricHistory": []
     },
     "irSGgZl": {
@@ -247853,6 +247701,6 @@
       "lastTrendMatchedAt": "2026-12-19T12:05:30.267Z"
     }
   },
-  "totalPagesFetched": 62493,
-  "totalVideosSeen": 794996
+  "totalPagesFetched": 62510,
+  "totalVideosSeen": 795108
 }
