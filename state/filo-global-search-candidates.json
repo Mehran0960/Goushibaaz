@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-19T13:05:27.851Z",
-  "trendsFetchedAt": "2026-12-19T13:04:58.806Z",
+  "updatedAt": "2026-12-19T13:25:49.061Z",
+  "trendsFetchedAt": "2026-12-19T13:24:48.628Z",
   "trends": [
     {
       "title": "گلگهر سیرجان مقابل پرسپولیس",
@@ -12,9 +12,30 @@
         "مقابل",
         "پرسپولیس"
       ],
-      "traffic": 5000,
+      "traffic": 10000,
       "publishedAt": "Sat, 19 Dec 2026 04:20:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
+    },
+    {
+      "title": "پخش زنده شبکه ۳",
+      "keywords": [
+        "پخش",
+        "زنده",
+        "شبکه"
+      ],
+      "traffic": 5000,
+      "publishedAt": "Sat, 19 Dec 2026 04:50:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "شبکه سه",
+      "keywords": [
+        "شبکه",
+        "سه"
+      ],
+      "traffic": 2000,
+      "publishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "بخشنامه",
@@ -23,7 +44,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "مرضیه خندان",
@@ -31,9 +52,9 @@
         "مرضیه",
         "خندان"
       ],
-      "traffic": 1000,
+      "traffic": 2000,
       "publishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "صنعت نفت مقابل ذوبآهن",
@@ -45,7 +66,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sat, 19 Dec 2026 03:50:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
       "title": "چرا سود سهام عدالت واریز نشد",
@@ -58,20 +79,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
-      "ageHours": 1.6
-    },
-    {
-      "title": "عیدی بازنشستگان تامین اجتماعی ۱۴۰۵",
-      "keywords": [
-        "عیدی",
-        "بازنشستگان",
-        "تامین",
-        "اجتماعی",
-        "۱۴۰۵"
-      ],
-      "traffic": 200,
-      "publishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "امید عالیشاه",
@@ -81,7 +89,26 @@
       ],
       "traffic": 200,
       "publishedAt": "Sat, 19 Dec 2026 03:20:00 -0800",
-      "ageHours": 1.7
+      "ageHours": 2.1
+    },
+    {
+      "title": "بابک زنجانی",
+      "keywords": [
+        "بابک",
+        "زنجانی"
+      ],
+      "traffic": 100,
+      "publishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "ageHours": 0.4
+    },
+    {
+      "title": "خبرنگار",
+      "keywords": [
+        "خبرنگار"
+      ],
+      "traffic": 100,
+      "publishedAt": "Sat, 19 Dec 2026 04:50:00 -0800",
+      "ageHours": 0.6
     }
   ],
   "queries": {
@@ -223,29 +250,6 @@
       "completedAt": "2026-12-16T16:39:01.168Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T16:39:01.168Z"
-    },
-    "اسبدوانی": {
-      "query": "اسبدوانی",
-      "normalized": "اسبدوانی",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 15,
-      "videosSeen": 56,
-      "createdAt": "2026-12-11T11:25:25.828Z",
-      "lastAttemptAt": "2026-12-16T13:16:41.055Z",
-      "lastError": null,
-      "trendTitle": "اسبدوانی",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:00:00 -0800",
-      "trendKeywords": [
-        "اسبدوانی"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T13:16:41.055Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T13:16:41.055Z"
     },
     "قیمت خودرو امروز": {
       "query": "قیمت خودرو امروز",
@@ -1161,27 +1165,24 @@
       "normalized": "تصویری خارج از عرف یا خطای دید ساترا سریال تلویزیون را هم توقیف می کند",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
+      "pagesFetched": 6,
       "videosSeen": 0,
       "createdAt": "2026-12-16T08:55:33.217Z",
-      "lastAttemptAt": "2026-12-16T16:39:01.171Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.768Z",
       "lastError": null,
-      "trendTitle": "سکانس جنجالی سریال نسخه آزمایشی",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 16 Dec 2026 07:10:00 -0800",
+      "trendTitle": "شبکه سه",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
       "trendKeywords": [
-        "سکانس",
-        "جنجالی",
-        "سریال",
-        "نسخه",
-        "آزمایشی"
+        "شبکه",
+        "سه"
       ],
-      "lastTrendSeenAt": "2026-12-16T16:38:06.304Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-19T13:24:48.832Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T16:39:01.171Z",
+      "completedAt": "2026-12-19T13:25:46.768Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T16:39:01.171Z"
+      "lastRefreshAt": "2026-12-19T13:25:46.768Z"
     },
     "اختصاصی ورزش سه سردار بمب بزرگ استقلال": {
       "query": "اختصاصی ورزش سه: سردار، بمب بزرگ استقلال!",
@@ -1304,152 +1305,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-17T05:25:24.799Z"
     },
-    "ویرجیل فن دایک": {
-      "query": "ویرجیل فن دایک",
-      "normalized": "ویرجیل فن دایک",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 10,
-      "videosSeen": 102,
-      "createdAt": "2026-12-16T10:35:47.130Z",
-      "lastAttemptAt": "2026-12-16T13:16:41.057Z",
-      "lastError": null,
-      "trendTitle": "ویرجیل فن دایک",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:10:00 -0800",
-      "trendKeywords": [
-        "ویرجیل",
-        "فن",
-        "دایک"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T13:16:41.057Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T13:16:41.057Z"
-    },
-    "بروزرسانی مهم رومانو درباره انتقال ارلینگ هالند و فن دایک به بارسلونا": {
-      "query": "بروزرسانی مهم رومانو درباره انتقال ارلینگ هالند و فن دایک به بارسلونا",
-      "normalized": "بروزرسانی مهم رومانو درباره انتقال ارلینگ هالند و فن دایک به بارسلونا",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T10:35:47.130Z",
-      "lastAttemptAt": "2026-12-16T13:16:41.057Z",
-      "lastError": null,
-      "trendTitle": "ویرجیل فن دایک",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:10:00 -0800",
-      "trendKeywords": [
-        "ویرجیل",
-        "فن",
-        "دایک"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T13:16:41.057Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T13:16:41.057Z"
-    },
-    "skydive": {
-      "query": "skydive",
-      "normalized": "skydive",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 2,
-      "createdAt": "2026-12-16T10:55:35.862Z",
-      "lastAttemptAt": "2026-12-16T12:16:34.579Z",
-      "lastError": null,
-      "trendTitle": "skydive",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:20:00 -0800",
-      "trendKeywords": [
-        "skydive"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T12:16:34.579Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T12:16:34.579Z"
-    },
-    "openai will let users control computers by voice at human speed": {
-      "query": "OpenAI Will Let Users Control Computers by Voice at Human Speed",
-      "normalized": "openai will let users control computers by voice at human speed",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T10:55:35.862Z",
-      "lastAttemptAt": "2026-12-16T12:16:34.579Z",
-      "lastError": null,
-      "trendTitle": "skydive",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:20:00 -0800",
-      "trendKeywords": [
-        "skydive"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T12:16:34.579Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T12:16:34.579Z"
-    },
-    "کامبیز مهدی زاده": {
-      "query": "کامبیز مهدی زاده",
-      "normalized": "کامبیز مهدی زاده",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 375,
-      "createdAt": "2026-12-16T10:55:35.862Z",
-      "lastAttemptAt": "2026-12-16T12:16:34.582Z",
-      "lastError": null,
-      "trendTitle": "کامبیز مهدی زاده",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:10:00 -0800",
-      "trendKeywords": [
-        "کامبیز",
-        "مهدی",
-        "زاده"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T12:16:34.582Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T12:16:34.582Z"
-    },
-    "فلورنتینو پرز برای شکار ستاره منچسترسیتی نقشه کشید": {
-      "query": "فلورنتینو پرز برای شکار ستاره منچسترسیتی نقشه کشید!",
-      "normalized": "فلورنتینو پرز برای شکار ستاره منچسترسیتی نقشه کشید",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T11:15:31.432Z",
-      "lastAttemptAt": "2026-12-16T13:16:41.057Z",
-      "lastError": null,
-      "trendTitle": "ویرجیل فن دایک",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:10:00 -0800",
-      "trendKeywords": [
-        "ویرجیل",
-        "فن",
-        "دایک"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T13:16:41.057Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T13:16:41.057Z"
-    },
     "پرستاری": {
       "query": "پرستاری",
       "normalized": "پرستاری",
@@ -1490,31 +1345,6 @@
         "پرستاری"
       ],
       "lastTrendSeenAt": "2026-12-16T13:36:10.555Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T12:36:22.134Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T12:36:22.134Z"
-    },
-    "واکنش کامبیز مهدی زاده به شایعات طلاق دختر حسن روحانی": {
-      "query": "واکنش کامبیز مهدی‌زاده به شایعات طلاق دختر حسن روحانی",
-      "normalized": "واکنش کامبیز مهدی زاده به شایعات طلاق دختر حسن روحانی",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T11:15:31.432Z",
-      "lastAttemptAt": "2026-12-16T12:36:22.134Z",
-      "lastError": null,
-      "trendTitle": "کامبیز مهدی زاده",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:10:00 -0800",
-      "trendKeywords": [
-        "کامبیز",
-        "مهدی",
-        "زاده"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
       "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-16T12:36:22.134Z",
@@ -1604,69 +1434,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-18T05:05:06.087Z"
     },
-    "عراقچی تجاوز نظامی آمریکا امنیت تنگه هرمز را با مخاطره جدی مواجه کرد": {
-      "query": "عراقچی: تجاوز نظامی آمریکا امنیت تنگه هرمز را با مخاطره جدی مواجه کرد‌",
-      "normalized": "عراقچی تجاوز نظامی آمریکا امنیت تنگه هرمز را با مخاطره جدی مواجه کرد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T12:35:46.362Z",
-      "lastAttemptAt": "2026-12-16T12:36:22.145Z",
-      "lastError": null,
-      "trendTitle": "پرستاری",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:50:00 -0800",
-      "trendKeywords": [
-        "پرستاری"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T12:36:22.145Z"
-    },
-    "لگد اسب در هنگام بازگشت از محل تست دامپزشکی در مجموعه ی سوارکاری گنبدکاووس جان یک نوجوان را گرفت": {
-      "query": "لگد اسب در هنگام بازگشت از محل تست دامپزشکی در مجموعه ی سوارکاری گنبدکاووس جان یک نوجوان را گرفت",
-      "normalized": "لگد اسب در هنگام بازگشت از محل تست دامپزشکی در مجموعه ی سوارکاری گنبدکاووس جان یک نوجوان را گرفت",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T12:35:46.362Z",
-      "lastAttemptAt": "2026-12-16T12:36:22.145Z",
-      "lastError": null,
-      "trendTitle": "اسبدوانی",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:00:00 -0800",
-      "trendKeywords": [
-        "اسبدوانی"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T12:36:22.145Z"
-    },
-    "دلیل مرگ غیرمنتظره نوجوان ۱۵ ساله در گنبدکاووس": {
-      "query": "دلیل مرگ غیرمنتظره نوجوان ۱۵ ساله در گنبدکاووس",
-      "normalized": "دلیل مرگ غیرمنتظره نوجوان ۱۵ ساله در گنبدکاووس",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T12:35:46.362Z",
-      "lastAttemptAt": "2026-12-16T12:36:22.145Z",
-      "lastError": null,
-      "trendTitle": "اسبدوانی",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:00:00 -0800",
-      "trendKeywords": [
-        "اسبدوانی"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T12:36:22.145Z"
-    },
     "هشدار شرکت ملی گاز درباره افزایش مصرف با ورود موج سرما تاکید بر صرفه جویی در روزهای جمعه شنبه و یکشنبه": {
       "query": "هشدار شرکت ملی گاز درباره افزایش مصرف با ورود موج سرما؛ تاکید بر صرفه‌جویی در روزهای جمعه، شنبه و یکشنبه",
       "normalized": "هشدار شرکت ملی گاز درباره افزایش مصرف با ورود موج سرما تاکید بر صرفه جویی در روزهای جمعه شنبه و یکشنبه",
@@ -1713,69 +1480,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T13:56:30.132Z"
     },
-    "پدر": {
-      "query": "پدر",
-      "normalized": "پدر",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 236,
-      "createdAt": "2026-12-16T13:15:53.052Z",
-      "lastAttemptAt": "2026-12-16T13:16:41.070Z",
-      "lastError": null,
-      "trendTitle": "پدر",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:20:00 -0800",
-      "trendKeywords": [
-        "پدر"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T13:16:41.070Z"
-    },
-    "اختلاف نظر قضات درباره جرم بودن دسترسی پدر به اطلاعات گوشی فرزند": {
-      "query": "اختلاف‌نظر قضات درباره جرم بودن دسترسی پدر به اطلاعات گوشی فرزند",
-      "normalized": "اختلاف نظر قضات درباره جرم بودن دسترسی پدر به اطلاعات گوشی فرزند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T13:15:53.052Z",
-      "lastAttemptAt": "2026-12-16T13:16:41.070Z",
-      "lastError": null,
-      "trendTitle": "پدر",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:20:00 -0800",
-      "trendKeywords": [
-        "پدر"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T13:16:41.070Z"
-    },
-    "پدر پناه خانواده نه فقط سرپرست": {
-      "query": "پدر؛ پناه خانواده، نه فقط سرپرست",
-      "normalized": "پدر پناه خانواده نه فقط سرپرست",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T13:15:53.052Z",
-      "lastAttemptAt": "2026-12-16T13:16:41.070Z",
-      "lastError": null,
-      "trendTitle": "پدر",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:20:00 -0800",
-      "trendKeywords": [
-        "پدر"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T13:16:41.070Z"
-    },
     "وزیر خارجه غنا از اهمیت روابط دیپلماتیک با ایران گفت": {
       "query": "وزیر خارجه غنا از اهمیت روابط دیپلماتیک با ایران گفت",
       "normalized": "وزیر خارجه غنا از اهمیت روابط دیپلماتیک با ایران گفت",
@@ -1793,27 +1497,6 @@
         "پرستاری"
       ],
       "lastTrendSeenAt": "2026-12-16T13:56:02.044Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T13:16:41.070Z"
-    },
-    "ai companies fight to get you off your iphone is beginning": {
-      "query": "AI Companies' Fight to Get You Off Your iPhone Is Beginning",
-      "normalized": "ai companies fight to get you off your iphone is beginning",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T13:15:53.052Z",
-      "lastAttemptAt": "2026-12-16T13:16:41.070Z",
-      "lastError": null,
-      "trendTitle": "skydive",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:20:00 -0800",
-      "trendKeywords": [
-        "skydive"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-16T13:16:41.070Z"
@@ -1840,71 +1523,6 @@
       "completedAt": "2026-12-16T14:37:34.251Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T14:37:34.251Z"
-    },
-    "فریب جایزه ۳۲۰۰ دلاری مستربیست را نخورید": {
-      "query": "فریب جایزه ۳۲۰۰ دلاری مستربیست را نخورید",
-      "normalized": "فریب جایزه ۳۲۰۰ دلاری مستربیست را نخورید",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T13:15:53.052Z",
-      "lastAttemptAt": "2026-12-16T13:16:41.078Z",
-      "lastError": null,
-      "trendTitle": "جایزه",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 16 Dec 2026 04:50:00 -0800",
-      "trendKeywords": [
-        "جایزه"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T13:16:41.078Z"
-    },
-    "پلیس فتا نسبت به کلاهبرداری با عنوان جایزه ۳۲۰۰ دلاری مستربیست هشدار داد": {
-      "query": "پلیس فتا نسبت به کلاهبرداری با عنوان جایزه ۳۲۰۰ دلاری مستربیست هشدار داد",
-      "normalized": "پلیس فتا نسبت به کلاهبرداری با عنوان جایزه ۳۲۰۰ دلاری مستربیست هشدار داد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T13:15:53.052Z",
-      "lastAttemptAt": "2026-12-16T13:16:41.078Z",
-      "lastError": null,
-      "trendTitle": "جایزه",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 16 Dec 2026 04:50:00 -0800",
-      "trendKeywords": [
-        "جایزه"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T13:16:41.078Z"
-    },
-    "انتقاد داماد روحانی از مجری های صداوسیما فیلم": {
-      "query": "انتقاد داماد روحانی از مجری های صداوسیما + فیلم",
-      "normalized": "انتقاد داماد روحانی از مجری های صداوسیما فیلم",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T13:15:53.052Z",
-      "lastAttemptAt": "2026-12-16T13:16:41.079Z",
-      "lastError": null,
-      "trendTitle": "کامبیز مهدی زاده",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 16 Dec 2026 02:10:00 -0800",
-      "trendKeywords": [
-        "کامبیز",
-        "مهدی",
-        "زاده"
-      ],
-      "lastTrendSeenAt": "2026-12-16T13:15:53.052Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T13:16:41.079Z"
     },
     "برف": {
       "query": "برف",
@@ -18850,74 +18468,74 @@
       "normalized": "پخش زنده شبکه ۳",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 15,
-      "videosSeen": 247,
+      "pagesFetched": 20,
+      "videosSeen": 339,
       "createdAt": "2026-12-18T13:44:46.793Z",
-      "lastAttemptAt": "2026-12-18T15:06:21.833Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.774Z",
       "lastError": null,
       "trendTitle": "پخش زنده شبکه ۳",
-      "trendTraffic": 10000,
-      "trendPublishedAt": "Fri, 18 Dec 2026 05:10:00 -0800",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Sat, 19 Dec 2026 04:50:00 -0800",
       "trendKeywords": [
         "پخش",
         "زنده",
         "شبکه"
       ],
-      "lastTrendSeenAt": "2026-12-18T16:04:58.222Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-19T13:24:48.832Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T15:06:21.833Z",
+      "completedAt": "2026-12-19T13:25:46.774Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T15:06:21.833Z"
+      "lastRefreshAt": "2026-12-19T13:25:46.774Z"
     },
     "پخش زنده شبکه": {
       "query": "پخش زنده شبکه",
       "normalized": "پخش زنده شبکه",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 349,
+      "pagesFetched": 26,
+      "videosSeen": 448,
       "createdAt": "2026-12-18T13:44:46.793Z",
-      "lastAttemptAt": "2026-12-18T15:06:21.836Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.779Z",
       "lastError": null,
       "trendTitle": "پخش زنده شبکه ۳",
-      "trendTraffic": 10000,
-      "trendPublishedAt": "Fri, 18 Dec 2026 05:10:00 -0800",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Sat, 19 Dec 2026 04:50:00 -0800",
       "trendKeywords": [
         "پخش",
         "زنده",
         "شبکه"
       ],
-      "lastTrendSeenAt": "2026-12-18T16:04:58.222Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-19T13:24:48.832Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T15:06:21.836Z",
+      "completedAt": "2026-12-19T13:25:46.779Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T15:06:21.836Z"
+      "lastRefreshAt": "2026-12-19T13:25:46.779Z"
     },
     "شبکه سه": {
       "query": "شبکه سه",
       "normalized": "شبکه سه",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 358,
+      "pagesFetched": 26,
+      "videosSeen": 450,
       "createdAt": "2026-12-18T13:44:46.793Z",
-      "lastAttemptAt": "2026-12-18T15:06:21.838Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.785Z",
       "lastError": null,
       "trendTitle": "شبکه سه",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Fri, 18 Dec 2026 05:20:00 -0800",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
       "trendKeywords": [
         "شبکه",
         "سه"
       ],
-      "lastTrendSeenAt": "2026-12-18T16:04:58.222Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-19T13:24:48.832Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T15:06:21.838Z",
+      "completedAt": "2026-12-19T13:25:46.785Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T15:06:21.838Z"
+      "lastRefreshAt": "2026-12-19T13:25:46.785Z"
     },
     "پخش پشت صحنه سریال مهران مدیری": {
       "query": "پخش پشت صحنه سریال مهران مدیری",
@@ -24885,7 +24503,7 @@
       "lastAttemptAt": "2026-12-19T12:25:18.442Z",
       "lastError": null,
       "trendTitle": "گلگهر سیرجان مقابل پرسپولیس",
-      "trendTraffic": 5000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Sat, 19 Dec 2026 04:20:00 -0800",
       "trendKeywords": [
         "گلگهر",
@@ -24893,7 +24511,7 @@
         "مقابل",
         "پرسپولیس"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.832Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T12:25:18.442Z",
@@ -24964,7 +24582,7 @@
         "امید",
         "عالیشاه"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T13:05:26.206Z",
@@ -25011,7 +24629,7 @@
         "عالیشاه"
       ],
       "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T13:05:26.206Z",
       "refreshOnly": false,
@@ -25068,24 +24686,26 @@
     "مرضیه خندان": {
       "query": "مرضیه خندان",
       "normalized": "مرضیه خندان",
-      "nextPage": 18,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 282,
+      "pagesFetched": 22,
+      "videosSeen": 373,
       "createdAt": "2026-12-19T12:04:46.711Z",
-      "lastAttemptAt": "2026-12-19T12:05:30.281Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.788Z",
       "lastError": null,
       "trendTitle": "مرضیه خندان",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
       "trendKeywords": [
         "مرضیه",
         "خندان"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T12:05:30.281Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T13:25:46.788Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T13:25:46.788Z"
     },
     "نایب قهرمانی تیم ملی بانوان در مسابقات جهانی کشتی آلیش": {
       "query": "نایب قهرمانی تیم ملی بانوان در مسابقات جهانی کشتی آلیش",
@@ -25134,12 +24754,12 @@
     "بخشنامه": {
       "query": "بخشنامه",
       "normalized": "بخشنامه",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 14,
+      "pagesFetched": 5,
+      "videosSeen": 28,
       "createdAt": "2026-12-19T12:04:46.711Z",
-      "lastAttemptAt": "2026-12-19T12:05:30.281Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.789Z",
       "lastError": null,
       "trendTitle": "بخشنامه",
       "trendTraffic": 2000,
@@ -25147,20 +24767,22 @@
       "trendKeywords": [
         "بخشنامه"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.832Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T12:05:30.281Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T13:25:46.789Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T13:25:46.789Z"
     },
     "ابلاغ بخشنامه پرداخت کمک رفاهی معیشتی سه میلیون تومانی به کارکنان و بازنشستگان در چهارماه پایانی سال 1405": {
       "query": "ابلاغ بخشنامه پرداخت کمک‌ رفاهی-معیشتی سه میلیون تومانی به کارکنان و بازنشستگان در چهارماه پایانی سال 1405",
       "normalized": "ابلاغ بخشنامه پرداخت کمک رفاهی معیشتی سه میلیون تومانی به کارکنان و بازنشستگان در چهارماه پایانی سال 1405",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-19T12:04:46.711Z",
-      "lastAttemptAt": "2026-12-19T12:05:30.281Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.789Z",
       "lastError": null,
       "trendTitle": "بخشنامه",
       "trendTraffic": 2000,
@@ -25168,20 +24790,22 @@
       "trendKeywords": [
         "بخشنامه"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.832Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T12:05:30.281Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T13:25:46.789Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T13:25:46.789Z"
     },
     "بخشنامه افزایش ۳ میلیون تومانی حقوق کارکنان و بازنشستگان ابلاغ شد": {
       "query": "بخشنامه افزایش ۳ میلیون تومانی حقوق کارکنان و بازنشستگان ابلاغ شد",
       "normalized": "بخشنامه افزایش ۳ میلیون تومانی حقوق کارکنان و بازنشستگان ابلاغ شد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-19T12:04:46.711Z",
-      "lastAttemptAt": "2026-12-19T12:05:30.281Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.789Z",
       "lastError": null,
       "trendTitle": "بخشنامه",
       "trendTraffic": 2000,
@@ -25189,10 +24813,12 @@
       "trendKeywords": [
         "بخشنامه"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T12:05:30.281Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T13:25:46.789Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T13:25:46.789Z"
     },
     "پیام تسلیت رهبر معظم انقلاب در پی ارتحال حضرت آیت الله سی د محسن خر ازی": {
       "query": "پیام تسلیت رهبر معظم انقلاب در پی ارتحال حضرت آیت‌الله سیّد محسن خرّازی",
@@ -25241,12 +24867,12 @@
     "چرا سود سهام عدالت واریز نشد": {
       "query": "چرا سود سهام عدالت واریز نشد",
       "normalized": "چرا سود سهام عدالت واریز نشد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-19T12:04:46.711Z",
-      "lastAttemptAt": "2026-12-19T12:05:30.281Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.789Z",
       "lastError": null,
       "trendTitle": "چرا سود سهام عدالت واریز نشد",
       "trendTraffic": 200,
@@ -25258,20 +24884,22 @@
         "واریز",
         "نشد"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T12:05:30.281Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T13:25:46.789Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T13:25:46.789Z"
     },
     "سود سهام عدالت واریز نشد": {
       "query": "سود سهام عدالت واریز نشد",
       "normalized": "سود سهام عدالت واریز نشد",
-      "nextPage": 10,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 9,
-      "videosSeen": 142,
+      "pagesFetched": 14,
+      "videosSeen": 235,
       "createdAt": "2026-12-19T12:04:46.711Z",
-      "lastAttemptAt": "2026-12-19T12:05:30.287Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.791Z",
       "lastError": null,
       "trendTitle": "چرا سود سهام عدالت واریز نشد",
       "trendTraffic": 200,
@@ -25283,20 +24911,22 @@
         "واریز",
         "نشد"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T12:05:30.287Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T13:25:46.791Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T13:25:46.791Z"
     },
     "با واریز به بیش از ۴۵ میلیون سهامدار پرونده سود سهام عدالت ۱۴۰۴ بسته شد": {
       "query": "با واریز به بیش از ۴۵ میلیون سهامدار؛ پرونده سود سهام عدالت ۱۴۰۴ بسته شد",
       "normalized": "با واریز به بیش از ۴۵ میلیون سهامدار پرونده سود سهام عدالت ۱۴۰۴ بسته شد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-19T12:04:46.711Z",
-      "lastAttemptAt": "2026-12-19T12:05:30.287Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.791Z",
       "lastError": null,
       "trendTitle": "چرا سود سهام عدالت واریز نشد",
       "trendTraffic": 200,
@@ -25308,10 +24938,12 @@
         "واریز",
         "نشد"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T12:05:30.287Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T13:25:46.791Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T13:25:46.791Z"
     },
     "کشتی گیر زن ایران در هند ناپدید شد": {
       "query": "کشتی‌گیر زن ایران در هند ناپدید شد!",
@@ -25354,7 +24986,7 @@
         "مقابل",
         "ذوبآهن"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:25:18.442Z"
@@ -25378,7 +25010,7 @@
         "مقابل",
         "ذوبآهن"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:25:18.443Z"
@@ -25440,7 +25072,7 @@
       "lastAttemptAt": "2026-12-19T12:45:44.506Z",
       "lastError": null,
       "trendTitle": "گلگهر سیرجان مقابل پرسپولیس",
-      "trendTraffic": 5000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Sat, 19 Dec 2026 04:20:00 -0800",
       "trendKeywords": [
         "گلگهر",
@@ -25448,7 +25080,7 @@
         "مقابل",
         "پرسپولیس"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.832Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:45:44.506Z"
@@ -25494,7 +25126,7 @@
         "امید",
         "عالیشاه"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:45:44.506Z"
@@ -25516,8 +25148,8 @@
         "امید",
         "عالیشاه"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:44:48.589Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T12:45:44.506Z"
     },
@@ -25532,7 +25164,7 @@
       "lastAttemptAt": "2026-12-19T13:05:26.206Z",
       "lastError": null,
       "trendTitle": "گلگهر سیرجان مقابل پرسپولیس",
-      "trendTraffic": 5000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Sat, 19 Dec 2026 04:20:00 -0800",
       "trendKeywords": [
         "گلگهر",
@@ -25540,7 +25172,7 @@
         "مقابل",
         "پرسپولیس"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.832Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T13:05:26.206Z"
@@ -25556,13 +25188,13 @@
       "lastAttemptAt": "2026-12-19T13:05:26.206Z",
       "lastError": null,
       "trendTitle": "مرضیه خندان",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
       "trendKeywords": [
         "مرضیه",
         "خندان"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T13:05:26.206Z"
@@ -25578,13 +25210,13 @@
       "lastAttemptAt": "2026-12-19T13:05:26.206Z",
       "lastError": null,
       "trendTitle": "مرضیه خندان",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
       "trendKeywords": [
         "مرضیه",
         "خندان"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T13:05:26.206Z"
@@ -25609,7 +25241,7 @@
         "ذوبآهن"
       ],
       "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T13:05:26.206Z"
     },
@@ -25634,9 +25266,207 @@
         "۱۴۰۵"
       ],
       "lastTrendSeenAt": "2026-12-19T13:04:59.423Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T13:05:26.207Z"
+    },
+    "طولانی ترین شب سال با شبکه سه سیما": {
+      "query": "طولانی ترین شب سال با شبکه سه سیما",
+      "normalized": "طولانی ترین شب سال با شبکه سه سیما",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T13:24:48.832Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.791Z",
+      "lastError": null,
+      "trendTitle": "پخش زنده شبکه ۳",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Sat, 19 Dec 2026 04:50:00 -0800",
+      "trendKeywords": [
+        "پخش",
+        "زنده",
+        "شبکه"
+      ],
+      "lastTrendSeenAt": "2026-12-19T13:24:48.832Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T13:25:46.791Z"
+    },
+    "توضیحات سیمافیلم درباره نمای خبرساز سریال نسخه آزمایشی": {
+      "query": "توضیحات سیمافیلم درباره نمای خبرساز سریال «نسخه آزمایشی»",
+      "normalized": "توضیحات سیمافیلم درباره نمای خبرساز سریال نسخه آزمایشی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T13:24:48.832Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.791Z",
+      "lastError": null,
+      "trendTitle": "شبکه سه",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "trendKeywords": [
+        "شبکه",
+        "سه"
+      ],
+      "lastTrendSeenAt": "2026-12-19T13:24:48.832Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T13:25:46.791Z"
+    },
+    "خوشحالی بی فایده ستاره استقلالی در آبادان": {
+      "query": "خوشحالی بی‌فایده ستاره استقلالی در آبادان!",
+      "normalized": "خوشحالی بی فایده ستاره استقلالی در آبادان",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T13:24:48.833Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.791Z",
+      "lastError": null,
+      "trendTitle": "صنعت نفت مقابل ذوبآهن",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sat, 19 Dec 2026 03:50:00 -0800",
+      "trendKeywords": [
+        "صنعت",
+        "نفت",
+        "مقابل",
+        "ذوبآهن"
+      ],
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T13:25:46.791Z"
+    },
+    "بابک زنجانی": {
+      "query": "بابک زنجانی",
+      "normalized": "بابک زنجانی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 252,
+      "createdAt": "2026-12-19T13:24:48.833Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.799Z",
+      "lastError": null,
+      "trendTitle": "بابک زنجانی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "trendKeywords": [
+        "بابک",
+        "زنجانی"
+      ],
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T13:25:46.799Z"
+    },
+    "کلاهبرداران با نام بابک زنجانی سراغ دارایی دیجیتال مردم رفتند": {
+      "query": "کلاهبرداران با نام بابک زنجانی سراغ دارایی دیجیتال مردم رفتند",
+      "normalized": "کلاهبرداران با نام بابک زنجانی سراغ دارایی دیجیتال مردم رفتند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T13:24:48.833Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.799Z",
+      "lastError": null,
+      "trendTitle": "بابک زنجانی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "trendKeywords": [
+        "بابک",
+        "زنجانی"
+      ],
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T13:25:46.799Z"
+    },
+    "بابک زنجانی به دنبال کارخانه خودروسازی رباتیک و واردات ۱۵۰ هزار تاکسی کم مصرف": {
+      "query": "بابک زنجانی به دنبال کارخانه خودروسازی رباتیک و واردات ۱۵۰ هزار تاکسی کم‌مصرف",
+      "normalized": "بابک زنجانی به دنبال کارخانه خودروسازی رباتیک و واردات ۱۵۰ هزار تاکسی کم مصرف",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T13:24:48.833Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.799Z",
+      "lastError": null,
+      "trendTitle": "بابک زنجانی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "trendKeywords": [
+        "بابک",
+        "زنجانی"
+      ],
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T13:25:46.799Z"
+    },
+    "خبرنگار": {
+      "query": "خبرنگار",
+      "normalized": "خبرنگار",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 275,
+      "createdAt": "2026-12-19T13:24:48.833Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.805Z",
+      "lastError": null,
+      "trendTitle": "خبرنگار",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 19 Dec 2026 04:50:00 -0800",
+      "trendKeywords": [
+        "خبرنگار"
+      ],
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T13:25:46.805Z"
+    },
+    "بهروز تورانی روزنامه نگاران ایران در بدترین وضعیت معیشتی و امنیت شغلی قرار دارند": {
+      "query": "بهروز تورانی: روزنامه‌نگاران ایران در بدترین وضعیت معیشتی و امنیت شغلی قرار دارند",
+      "normalized": "بهروز تورانی روزنامه نگاران ایران در بدترین وضعیت معیشتی و امنیت شغلی قرار دارند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T13:24:48.833Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.805Z",
+      "lastError": null,
+      "trendTitle": "خبرنگار",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 19 Dec 2026 04:50:00 -0800",
+      "trendKeywords": [
+        "خبرنگار"
+      ],
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T13:25:46.805Z"
+    },
+    "گزارش کمیته حفاظت از روزنامه نگاران بازداشت خبرنگاران در ایران و صدور احکام سنگین افزایش یافت": {
+      "query": "گزارش کمیته حفاظت از روزنامه‌نگاران؛ بازداشت خبرنگاران در ایران و صدور احکام سنگین افزایش یافت",
+      "normalized": "گزارش کمیته حفاظت از روزنامه نگاران بازداشت خبرنگاران در ایران و صدور احکام سنگین افزایش یافت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T13:24:48.833Z",
+      "lastAttemptAt": "2026-12-19T13:25:46.805Z",
+      "lastError": null,
+      "trendTitle": "خبرنگار",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 19 Dec 2026 04:50:00 -0800",
+      "trendKeywords": [
+        "خبرنگار"
+      ],
+      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T13:25:46.805Z"
     }
   },
   "items": {
@@ -101119,10 +100949,10 @@
       "sender_name": "film serial۰۰۱۳",
       "category_id": 6,
       "duration": 1004,
-      "visit_count": 182,
+      "visit_count": 190,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-10T12:46:46.965Z",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:44.925Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -101131,6 +100961,10 @@
         {
           "at": "2026-12-10T12:46:46.965Z",
           "value": 182
+        },
+        {
+          "at": "2026-12-19T13:25:44.925Z",
+          "value": 190
         }
       ],
       "playMetricHistory": [],
@@ -101146,9 +100980,21 @@
             "بنیامین"
           ],
           "page": 12
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-10T12:46:50.760Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.798Z",
+      "commentMetricHistory": []
     },
     "BRPYBx6": {
       "video_code": "BRPYBx6",
@@ -134839,44 +134685,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-12T15:07:03.100Z"
     },
-    "PqcuQxD": {
-      "video_code": "PqcuQxD",
-      "title": "مومیایی رو زنده میکنه تا خواهرشو نجات بده(اسم فیلم)",
-      "sender_name": "فیلمدونی333",
-      "category_id": 3,
-      "duration": 98,
-      "visit_count": 52,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-12T15:06:29.284Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T15:06:29.284Z",
-          "value": 52
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "نتایج زنده",
-          "trendTitle": "نتایج زنده",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 06:30:00 -0800",
-          "trendKeywords": [
-            "نتایج",
-            "زنده"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T15:07:03.100Z"
-    },
     "6sHl2d7": {
       "video_code": "6sHl2d7",
       "title": "اجرای زنده استاد معین متن آهنگ مسافر",
@@ -136109,44 +135917,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-12T15:26:39.291Z"
-    },
-    "q92aNYx": {
-      "video_code": "q92aNYx",
-      "title": "مرد عنکبوتی در نبرد نهایی: آیا اسپایدرمن می تواند زامبی ها را شکست دهد؟",
-      "sender_name": "امیرسالم",
-      "category_id": 21,
-      "duration": 774,
-      "visit_count": 52,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-12T15:26:37.180Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T15:26:37.180Z",
-          "value": 52
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "آیا تعطیل",
-          "trendTitle": "آیا فردا تعطیل است",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 06:20:00 -0800",
-          "trendKeywords": [
-            "آیا",
-            "تعطیل"
-          ],
-          "page": 14
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T15:26:39.292Z"
     },
     "cnf5CWQ": {
       "video_code": "cnf5CWQ",
@@ -137921,44 +137691,6 @@
         {
           "at": "2026-12-12T20:36:11.771Z",
           "value": 83
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بازی injustice 3",
-          "trendTitle": "بازی injustice 3",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 12:00:00 -0800",
-          "trendKeywords": [
-            "بازی",
-            "injustice"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T20:36:26.204Z"
-    },
-    "nNQGc8S": {
-      "video_code": "nNQGc8S",
-      "title": "سریال بازی تاج و تخت فصل ۳ قسمت ۹ دوبله فارسی سانسور شده",
-      "sender_name": "پروین",
-      "category_id": 3,
-      "duration": 2778,
-      "visit_count": 52,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-12T20:36:11.771Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T20:36:11.771Z",
-          "value": 52
         }
       ],
       "playMetricHistory": [],
@@ -143810,44 +143542,6 @@
         {
           "at": "2026-12-13T05:18:50.382Z",
           "value": 113
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بانک باز",
-          "trendTitle": "امروز بانک ها باز است",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 20:40:00 -0800",
-          "trendKeywords": [
-            "بانک",
-            "باز"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T05:19:01.780Z"
-    },
-    "PTJZRZz": {
-      "video_code": "PTJZRZz",
-      "title": "بابک زنجانی دوباره وسط یه پرونده عجیب؛ این بار با بیـ.ـتکوین!",
-      "sender_name": "کلیپ خنددار و حوادث و دانستنی",
-      "category_id": 1,
-      "duration": 46,
-      "visit_count": 96,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-13T05:18:50.382Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T05:18:50.382Z",
-          "value": 96
         }
       ],
       "playMetricHistory": [],
@@ -158438,42 +158132,6 @@
             "شاس"
           ],
           "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T04:40:03.010Z"
-    },
-    "o9JIzLM": {
-      "video_code": "o9JIzLM",
-      "title": "ترانه کردی شاد و",
-      "sender_name": "کلیپ خنددار و حوادث و دانستنی",
-      "duration": 72,
-      "visit_count": 52,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T04:39:58.886Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T04:39:58.886Z",
-          "value": 52
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "شاس",
-          "trendTitle": "شاس",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 13 Dec 2026 19:40:00 -0800",
-          "trendKeywords": [
-            "شاس"
-          ],
-          "page": 12
         }
       ],
       "lastTrendMatchedAt": "2026-12-14T04:40:03.010Z"
@@ -183243,45 +182901,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-16T19:15:33.188Z"
-    },
-    "wJLCucp": {
-      "video_code": "wJLCucp",
-      "title": "مهران_مدیری_به اجبار برای تلویزیون سریال می سازد!.mp4",
-      "sender_name": "محمد",
-      "category_id": 3,
-      "duration": 33,
-      "visit_count": 52,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-15T05:36:17.284Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T05:36:17.284Z",
-          "value": 52
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهران مدیری",
-          "trendTitle": "مهران مدیری",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 21:00:00 -0800",
-          "trendKeywords": [
-            "مهران",
-            "مدیری"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T05:36:21.275Z"
     },
     "Gfrmgxq": {
       "video_code": "Gfrmgxq",
@@ -228399,7 +228018,7 @@
       "visit_count": 340,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-17T10:25:32.400Z",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:43.904Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -228407,6 +228026,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-17T10:25:32.400Z",
+          "value": 340
+        },
+        {
+          "at": "2026-12-19T13:25:43.904Z",
           "value": 340
         }
       ],
@@ -228425,9 +228048,20 @@
             "انصاری"
           ],
           "page": 13
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T10:25:35.306Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.797Z"
     },
     "75tr3EZ": {
       "video_code": "75tr3EZ",
@@ -231201,10 +230835,10 @@
       "sender_name": "فیلم باز",
       "category_id": 3,
       "duration": 26,
-      "visit_count": 44,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T16:05:18.765Z",
+      "visit_count": 45,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:29.660Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -231221,6 +230855,10 @@
         {
           "at": "2026-12-18T16:05:18.765Z",
           "value": 44
+        },
+        {
+          "at": "2026-12-19T13:25:29.660Z",
+          "value": 45
         }
       ],
       "playMetricHistory": [],
@@ -231238,9 +230876,20 @@
             "بابک"
           ],
           "page": 1
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T16:05:44.268Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.792Z"
     },
     "WcP8iF0": {
       "video_code": "WcP8iF0",
@@ -231552,10 +231201,10 @@
       "sender_name": "خدیجه",
       "category_id": 17,
       "duration": 2604,
-      "visit_count": 304,
+      "visit_count": 313,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-17T14:45:41.113Z",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:34.510Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231564,6 +231213,10 @@
         {
           "at": "2026-12-17T14:45:41.113Z",
           "value": 304
+        },
+        {
+          "at": "2026-12-19T13:25:34.510Z",
+          "value": 313
         }
       ],
       "playMetricHistory": [],
@@ -231581,9 +231234,20 @@
             "بابک"
           ],
           "page": 5
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T14:45:53.490Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.794Z"
     },
     "12fmNDw": {
       "video_code": "12fmNDw",
@@ -231688,10 +231352,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2401,
-      "visit_count": 378,
-      "create_date": " ۴ هفته پیش",
-      "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-17T14:45:44.538Z",
+      "visit_count": 379,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:34.510Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231700,6 +231364,10 @@
         {
           "at": "2026-12-17T14:45:44.538Z",
           "value": 378
+        },
+        {
+          "at": "2026-12-19T13:25:34.510Z",
+          "value": 379
         }
       ],
       "playMetricHistory": [],
@@ -231717,9 +231385,20 @@
             "بابک"
           ],
           "page": 8
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T14:45:53.491Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.794Z"
     },
     "phgrDeW": {
       "video_code": "phgrDeW",
@@ -231844,10 +231523,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2301,
-      "visit_count": 272,
+      "visit_count": 286,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-17T14:45:48.845Z",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:34.510Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -231856,6 +231535,10 @@
         {
           "at": "2026-12-17T14:45:48.845Z",
           "value": 272
+        },
+        {
+          "at": "2026-12-19T13:25:34.510Z",
+          "value": 286
         }
       ],
       "playMetricHistory": [],
@@ -231873,9 +231556,20 @@
             "بابک"
           ],
           "page": 12
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T14:45:53.493Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.794Z"
     },
     "iaA9tDv": {
       "video_code": "iaA9tDv",
@@ -231883,10 +231577,10 @@
       "sender_name": "خدیجه",
       "category_id": 29,
       "duration": 1472,
-      "visit_count": 222,
+      "visit_count": 229,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-17T14:45:49.975Z",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:35.488Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231895,6 +231589,10 @@
         {
           "at": "2026-12-17T14:45:49.975Z",
           "value": 222
+        },
+        {
+          "at": "2026-12-19T13:25:35.488Z",
+          "value": 229
         }
       ],
       "playMetricHistory": [],
@@ -231912,9 +231610,20 @@
             "بابک"
           ],
           "page": 13
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T14:45:53.494Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.794Z"
     },
     "ImzfZth": {
       "video_code": "ImzfZth",
@@ -231922,10 +231631,10 @@
       "sender_name": "خدیجه",
       "category_id": 6,
       "duration": 955,
-      "visit_count": 354,
+      "visit_count": 363,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-17T14:45:49.975Z",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:35.488Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231934,6 +231643,10 @@
         {
           "at": "2026-12-17T14:45:49.975Z",
           "value": 354
+        },
+        {
+          "at": "2026-12-19T13:25:35.488Z",
+          "value": 363
         }
       ],
       "playMetricHistory": [],
@@ -231951,9 +231664,20 @@
             "بابک"
           ],
           "page": 13
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T14:45:53.494Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.794Z"
     },
     "zmih6iI": {
       "video_code": "zmih6iI",
@@ -231961,10 +231685,10 @@
       "sender_name": "خدیجه",
       "category_id": 6,
       "duration": 1678,
-      "visit_count": 180,
+      "visit_count": 182,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-17T14:45:51.023Z",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:35.488Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231973,6 +231697,10 @@
         {
           "at": "2026-12-17T14:45:51.023Z",
           "value": 180
+        },
+        {
+          "at": "2026-12-19T13:25:35.488Z",
+          "value": 182
         }
       ],
       "playMetricHistory": [],
@@ -231990,9 +231718,20 @@
             "بابک"
           ],
           "page": 14
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T14:45:53.495Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.794Z"
     },
     "qoZUHOM": {
       "video_code": "qoZUHOM",
@@ -232000,10 +231739,10 @@
       "sender_name": "خدیجه",
       "category_id": 6,
       "duration": 1678,
-      "visit_count": 225,
+      "visit_count": 227,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-17T14:45:52.523Z",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:41.714Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -232012,6 +231751,10 @@
         {
           "at": "2026-12-17T14:45:52.523Z",
           "value": 225
+        },
+        {
+          "at": "2026-12-19T13:25:41.714Z",
+          "value": 227
         }
       ],
       "playMetricHistory": [],
@@ -232029,9 +231772,20 @@
             "بابک"
           ],
           "page": 15
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-12-17T14:45:53.496Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.797Z"
     },
     "YpxF0Gi": {
       "video_code": "YpxF0Gi",
@@ -240438,7 +240192,7 @@
       "visit_count": 57,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-18T21:05:19.831Z",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:40.570Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -240450,6 +240204,10 @@
         },
         {
           "at": "2026-12-18T21:05:19.831Z",
+          "value": 57
+        },
+        {
+          "at": "2026-12-19T13:25:40.570Z",
           "value": 57
         }
       ],
@@ -240468,9 +240226,20 @@
             "پازوکی"
           ],
           "page": 1
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T21:05:46.250Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.796Z"
     },
     "sXayp1I": {
       "video_code": "sXayp1I",
@@ -240481,7 +240250,7 @@
       "visit_count": 107,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-18T21:05:19.831Z",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:38.496Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -240493,6 +240262,10 @@
         },
         {
           "at": "2026-12-18T21:05:19.831Z",
+          "value": 107
+        },
+        {
+          "at": "2026-12-19T13:25:38.496Z",
           "value": 107
         }
       ],
@@ -240511,9 +240284,20 @@
             "پازوکی"
           ],
           "page": 1
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T21:05:46.250Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.796Z"
     },
     "bl3HlPd": {
       "video_code": "bl3HlPd",
@@ -240521,10 +240305,10 @@
       "sender_name": "AZKURDAN",
       "category_id": 9,
       "duration": 197,
-      "visit_count": 169,
+      "visit_count": 172,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-18T21:05:19.831Z",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:45.890Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -240537,6 +240321,10 @@
         {
           "at": "2026-12-18T21:05:19.831Z",
           "value": 169
+        },
+        {
+          "at": "2026-12-19T13:25:45.890Z",
+          "value": 172
         }
       ],
       "playMetricHistory": [],
@@ -240554,9 +240342,20 @@
             "پازوکی"
           ],
           "page": 1
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 15
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T21:05:46.250Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.798Z"
     },
     "w8Qt7oW": {
       "video_code": "w8Qt7oW",
@@ -240564,10 +240363,10 @@
       "sender_name": "کیوان",
       "category_id": 9,
       "duration": 311,
-      "visit_count": 140,
+      "visit_count": 141,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-18T21:05:19.831Z",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:44.925Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -240580,6 +240379,10 @@
         {
           "at": "2026-12-18T21:05:19.831Z",
           "value": 140
+        },
+        {
+          "at": "2026-12-19T13:25:44.925Z",
+          "value": 141
         }
       ],
       "playMetricHistory": [],
@@ -240597,9 +240400,20 @@
             "پازوکی"
           ],
           "page": 1
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T21:05:46.250Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.798Z"
     },
     "WNuNiem": {
       "video_code": "WNuNiem",
@@ -240607,10 +240421,10 @@
       "sender_name": "کیوان",
       "category_id": 9,
       "duration": 311,
-      "visit_count": 64,
+      "visit_count": 65,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-18T21:05:19.831Z",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:44.925Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -240623,6 +240437,10 @@
         {
           "at": "2026-12-18T21:05:19.831Z",
           "value": 64
+        },
+        {
+          "at": "2026-12-19T13:25:44.925Z",
+          "value": 65
         }
       ],
       "playMetricHistory": [],
@@ -240640,9 +240458,20 @@
             "پازوکی"
           ],
           "page": 1
+        },
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T21:05:46.250Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.798Z"
     },
     "S7YyXmA": {
       "video_code": "S7YyXmA",
@@ -247722,7 +247551,7 @@
       "visit_count": 148,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T12:05:06.827Z",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:16.694Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -247730,6 +247559,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-19T12:05:06.827Z",
+          "value": 148
+        },
+        {
+          "at": "2026-12-19T13:25:16.694Z",
           "value": 148
         }
       ],
@@ -247750,9 +247583,243 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T12:05:30.267Z"
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.785Z"
+    },
+    "QbplimX": {
+      "video_code": "QbplimX",
+      "title": "بابک و آرین/ویدیوی درخواستی/سعی کن نخندی تو دنیای واقعی",
+      "sender_name": "خدیجه",
+      "category_id": 6,
+      "duration": 813,
+      "visit_count": 125,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:35.488Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-19T13:25:35.488Z",
+          "value": 125
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.794Z"
+    },
+    "KhjZT7y": {
+      "video_code": "KhjZT7y",
+      "title": "میلاد فاضلی/،قسمت جدید/،مسابقه چتر نجات با بابک و آرین و گوزن ها",
+      "sender_name": "خدیجه",
+      "category_id": 6,
+      "duration": 2301,
+      "visit_count": 599,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:35.488Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-19T13:25:35.488Z",
+          "value": 599
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.794Z"
+    },
+    "4OuF9PB": {
+      "video_code": "4OuF9PB",
+      "title": "بابک و آرین/قسمت جدید/مسابقه آفتابه با یوتیوبرها",
+      "sender_name": "خدیجه",
+      "category_id": 29,
+      "duration": 1004,
+      "visit_count": 509,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:40.570Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-19T13:25:40.570Z",
+          "value": 509
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.796Z"
+    },
+    "piTOTdh": {
+      "video_code": "piTOTdh",
+      "title": "بابک و آرین / مسابقه آفتابه با یوتوبرا 😂",
+      "sender_name": "یوتیوب",
+      "category_id": 6,
+      "duration": 1004,
+      "visit_count": 56,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:41.714Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-19T13:25:41.714Z",
+          "value": 56
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.797Z"
+    },
+    "vgVQvnR": {
+      "video_code": "vgVQvnR",
+      "title": "بابک و آرین | بعد مدرسه کجا بریم؟ 🧐 / یوتیوب",
+      "sender_name": "یوتیوب",
+      "category_id": 6,
+      "duration": 1351,
+      "visit_count": 56,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:41.714Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-19T13:25:41.714Z",
+          "value": 56
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.797Z"
+    },
+    "XJADt9q": {
+      "video_code": "XJADt9q",
+      "title": "سریال یَل | سکانس بابک حمیدیان و میلاد کیمرام",
+      "sender_name": "naz_br",
+      "category_id": 3,
+      "duration": 26,
+      "visit_count": 66,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-19T13:25:44.925Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-19T13:25:44.925Z",
+          "value": 66
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بابک زنجانی",
+          "trendTitle": "بابک زنجانی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 19 Dec 2026 05:00:00 -0800",
+          "trendKeywords": [
+            "بابک",
+            "زنجانی"
+          ],
+          "page": 14
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-19T13:25:46.798Z"
     }
   },
-  "totalPagesFetched": 62554,
-  "totalVideosSeen": 795495
+  "totalPagesFetched": 62632,
+  "totalVideosSeen": 796503
 }
