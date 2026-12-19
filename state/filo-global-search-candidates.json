@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-19T08:05:32.734Z",
-  "trendsFetchedAt": "2026-12-19T08:04:43.320Z",
+  "updatedAt": "2026-12-19T08:25:23.259Z",
+  "trendsFetchedAt": "2026-12-19T08:24:48.949Z",
   "trends": [
     {
       "title": "1405",
@@ -11,7 +11,7 @@
       ],
       "traffic": 5000,
       "publishedAt": "Fri, 18 Dec 2026 22:30:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "کتائب حزب الله عراق",
@@ -23,16 +23,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 18 Dec 2026 21:20:00 -0800",
-      "ageHours": 2.7
-    },
-    {
-      "title": "سرلشکر",
-      "keywords": [
-        "سرلشکر"
-      ],
-      "traffic": 500,
-      "publishedAt": "Fri, 18 Dec 2026 23:20:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 3.1
     },
     {
       "title": "لانا نسیبه",
@@ -42,7 +33,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 18 Dec 2026 21:50:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.6
     },
     {
       "title": "منصوریان",
@@ -51,7 +42,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 18 Dec 2026 21:50:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.6
     },
     {
       "title": "اندریک",
@@ -60,7 +51,16 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 18 Dec 2026 20:50:00 -0800",
-      "ageHours": 3.2
+      "ageHours": 3.6
+    },
+    {
+      "title": "سرلشکر",
+      "keywords": [
+        "سرلشکر"
+      ],
+      "traffic": 200,
+      "publishedAt": "Fri, 18 Dec 2026 23:20:00 -0800",
+      "ageHours": 1.1
     },
     {
       "title": "ساکت الهامی",
@@ -70,7 +70,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 18 Dec 2026 22:20:00 -0800",
-      "ageHours": 1.7
+      "ageHours": 2.1
     },
     {
       "title": "قرعه کشی سایپا",
@@ -81,7 +81,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 18 Dec 2026 23:30:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "beta",
@@ -90,19 +90,19 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 18 Dec 2026 20:50:00 -0800",
-      "ageHours": 3.2
+      "ageHours": 3.6
     }
   ],
   "queries": {
     "1405": {
       "query": "1405",
       "normalized": "1405",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 270,
+      "pagesFetched": 21,
+      "videosSeen": 355,
       "createdAt": "2026-12-19T07:04:45.898Z",
-      "lastAttemptAt": "2026-12-19T07:05:33.696Z",
+      "lastAttemptAt": "2026-12-19T08:25:21.148Z",
       "lastError": null,
       "trendTitle": "1405",
       "trendTraffic": 5000,
@@ -110,10 +110,12 @@
       "trendKeywords": [
         "1405"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.203Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T07:05:33.696Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T08:25:21.148Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T08:25:21.148Z"
     },
     "beta": {
       "query": "beta",
@@ -131,7 +133,7 @@
       "trendKeywords": [
         "beta"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T08:05:30.502Z",
@@ -1183,7 +1185,7 @@
         "کشی",
         "سایپا"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T08:05:30.503Z",
@@ -1285,31 +1287,6 @@
       "completedAt": "2026-12-16T07:40:29.563Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T07:40:29.563Z"
-    },
-    "عرضه اولیه سلیمان": {
-      "query": "عرضه اولیه سلیمان",
-      "normalized": "عرضه اولیه سلیمان",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 40,
-      "createdAt": "2026-12-16T06:19:01.047Z",
-      "lastAttemptAt": "2026-12-16T07:40:29.564Z",
-      "lastError": null,
-      "trendTitle": "عرضه اولیه سلیمان",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 15 Dec 2026 21:50:00 -0800",
-      "trendKeywords": [
-        "عرضه",
-        "اولیه",
-        "سلیمان"
-      ],
-      "lastTrendSeenAt": "2026-12-16T08:15:43.365Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T07:40:29.564Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T07:40:29.564Z"
     },
     "عرضه اولیه سلیمان در ۲۹ آذر جزئیات و مشخصات کشف قیمت": {
       "query": "عرضه اولیه «سلیمان» در ۲۹ آذر؛ جزئیات و مشخصات کشف قیمت",
@@ -1702,29 +1679,6 @@
       "completedAt": "2026-12-16T08:36:03.903Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T08:36:03.903Z"
-    },
-    "عرضه اولیه سیلمان یکشنبه ۲۹ آذر ۱۴۰۵ دامنه قیمت و نقدینگی موردنیاز": {
-      "query": "عرضه اولیه سیلمان یکشنبه ۲۹ آذر ۱۴۰۵؛ دامنه قیمت و نقدینگی موردنیاز",
-      "normalized": "عرضه اولیه سیلمان یکشنبه ۲۹ آذر ۱۴۰۵ دامنه قیمت و نقدینگی موردنیاز",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T07:39:56.122Z",
-      "lastAttemptAt": "2026-12-16T07:40:29.564Z",
-      "lastError": null,
-      "trendTitle": "عرضه اولیه سلیمان",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 15 Dec 2026 21:50:00 -0800",
-      "trendKeywords": [
-        "عرضه",
-        "اولیه",
-        "سلیمان"
-      ],
-      "lastTrendSeenAt": "2026-12-16T08:15:43.365Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T07:40:29.564Z"
     },
     "اونجرز دومزدی": {
       "query": "اونجرز دومزدی",
@@ -22286,7 +22240,7 @@
         "الله",
         "عراق"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T07:45:26.363Z",
@@ -23408,7 +23362,7 @@
       "trendKeywords": [
         "منصوریان"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T07:45:26.363Z",
@@ -24559,7 +24513,7 @@
       "trendKeywords": [
         "منصوریان"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T07:45:26.363Z",
@@ -24680,7 +24634,7 @@
       "trendKeywords": [
         "اندریک"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T08:05:30.503Z",
@@ -24703,7 +24657,7 @@
       "trendKeywords": [
         "اندریک"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T08:05:30.503Z",
@@ -24940,10 +24894,10 @@
       "normalized": "اندریک",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 9,
-      "videosSeen": 92,
+      "pagesFetched": 13,
+      "videosSeen": 138,
       "createdAt": "2026-12-19T05:25:21.448Z",
-      "lastAttemptAt": "2026-12-19T07:05:33.684Z",
+      "lastAttemptAt": "2026-12-19T08:25:21.145Z",
       "lastError": null,
       "trendTitle": "اندریک",
       "trendTraffic": 500,
@@ -24951,12 +24905,12 @@
       "trendKeywords": [
         "اندریک"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T07:05:33.684Z",
+      "completedAt": "2026-12-19T08:25:21.145Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T07:05:33.684Z"
+      "lastRefreshAt": "2026-12-19T08:25:21.145Z"
     },
     "android auto could replace gemini s live transcription with a waveform": {
       "query": "Android Auto could replace Gemini's live transcription with a waveform",
@@ -25116,10 +25070,10 @@
       "normalized": "کتائب حزب الله عراق",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 10,
+      "pagesFetched": 7,
+      "videosSeen": 15,
       "createdAt": "2026-12-19T05:44:46.834Z",
-      "lastAttemptAt": "2026-12-19T07:05:33.684Z",
+      "lastAttemptAt": "2026-12-19T08:25:21.145Z",
       "lastError": null,
       "trendTitle": "کتائب حزب الله عراق",
       "trendTraffic": 1000,
@@ -25130,12 +25084,12 @@
         "الله",
         "عراق"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T07:05:33.684Z",
+      "completedAt": "2026-12-19T08:25:21.145Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T07:05:33.684Z"
+      "lastRefreshAt": "2026-12-19T08:25:21.145Z"
     },
     "هشدار دبیرکل حزب الله عراق هرگز از دفاع از ایران و فلسطین عقب نمیکشیم": {
       "query": "هشدار دبیرکل حزب‌الله عراق: هرگز از دفاع از ایران و فلسطین عقب‌نمیکشیم",
@@ -25360,7 +25314,7 @@
       "trendKeywords": [
         "منصوریان"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T07:45:26.368Z",
@@ -25426,7 +25380,7 @@
         "لانا",
         "نسیبه"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T07:45:26.372Z",
@@ -25450,7 +25404,7 @@
         "لانا",
         "نسیبه"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T07:45:26.372Z",
@@ -25474,7 +25428,7 @@
         "لانا",
         "نسیبه"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T07:45:26.372Z",
@@ -25500,7 +25454,7 @@
         "الله",
         "عراق"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T08:05:30.503Z",
@@ -25546,7 +25500,7 @@
         "ساکت",
         "الهامی"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T08:05:30.506Z",
@@ -25570,7 +25524,7 @@
         "ساکت",
         "الهامی"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T08:05:30.506Z",
@@ -25594,7 +25548,7 @@
         "ساکت",
         "الهامی"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T08:05:30.506Z",
@@ -25617,7 +25571,7 @@
       "trendKeywords": [
         "beta"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T08:05:30.506Z",
@@ -25640,7 +25594,7 @@
       "trendKeywords": [
         "beta"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T08:05:30.506Z",
@@ -25650,12 +25604,12 @@
     "بحران انرژی در ایران تعطیلی دوباره سراسری و اعتراض دانشجویان به تخلیه اجباری خوابگاه ها": {
       "query": "بحران انرژی در ایران؛ تعطیلی دوباره سراسری و اعتراض دانشجویان به تخلیه اجباری خوابگاه‌ها",
       "normalized": "بحران انرژی در ایران تعطیلی دوباره سراسری و اعتراض دانشجویان به تخلیه اجباری خوابگاه ها",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-19T07:04:45.898Z",
-      "lastAttemptAt": "2026-12-19T07:05:33.696Z",
+      "lastAttemptAt": "2026-12-19T08:25:21.148Z",
       "lastError": null,
       "trendTitle": "1405",
       "trendTraffic": 5000,
@@ -25663,10 +25617,12 @@
       "trendKeywords": [
         "1405"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.203Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T07:05:33.696Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T08:25:21.148Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T08:25:21.148Z"
     },
     "سخنگوی دولت فردا شنبه تعطیل نیست": {
       "query": "سخنگوی دولت: فردا شنبه تعطیل نیست",
@@ -25684,7 +25640,7 @@
       "trendKeywords": [
         "1405"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.203Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T07:45:26.372Z"
@@ -25700,12 +25656,12 @@
       "lastAttemptAt": "2026-12-19T07:45:26.372Z",
       "lastError": null,
       "trendTitle": "سرلشکر",
-      "trendTraffic": 500,
+      "trendTraffic": 200,
       "trendPublishedAt": "Fri, 18 Dec 2026 23:20:00 -0800",
       "trendKeywords": [
         "سرلشکر"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T07:45:26.372Z"
@@ -25727,7 +25683,7 @@
         "سرلشکر"
       ],
       "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T07:45:26.372Z"
     },
@@ -25764,12 +25720,12 @@
       "lastAttemptAt": "2026-12-19T08:05:30.520Z",
       "lastError": null,
       "trendTitle": "سرلشکر",
-      "trendTraffic": 500,
+      "trendTraffic": 200,
       "trendPublishedAt": "Fri, 18 Dec 2026 23:20:00 -0800",
       "trendKeywords": [
         "سرلشکر"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T08:05:30.520Z"
@@ -25792,7 +25748,7 @@
         "کشی",
         "سایپا"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T08:05:30.530Z"
@@ -25815,10 +25771,31 @@
         "کشی",
         "سایپا"
       ],
-      "lastTrendSeenAt": "2026-12-19T08:04:43.675Z",
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T08:05:30.530Z"
+    },
+    "سرلشگر رضایی نظامیان آمریکایی هم دیگر تحمل جنایات جنگ را ندارند": {
+      "query": "سرلشگر رضایی: نظامیان آمریکایی هم دیگر تحمل جنایات جنگ را ندارند",
+      "normalized": "سرلشگر رضایی نظامیان آمریکایی هم دیگر تحمل جنایات جنگ را ندارند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T08:24:49.204Z",
+      "lastAttemptAt": "2026-12-19T08:25:21.148Z",
+      "lastError": null,
+      "trendTitle": "سرلشکر",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 18 Dec 2026 23:20:00 -0800",
+      "trendKeywords": [
+        "سرلشکر"
+      ],
+      "lastTrendSeenAt": "2026-12-19T08:24:49.204Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T08:25:21.148Z"
     }
   },
   "items": {
@@ -155271,7 +155248,7 @@
       "visit_count": 62,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:16.431Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:14.167Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -155287,6 +155264,10 @@
         },
         {
           "at": "2026-12-19T07:05:16.431Z",
+          "value": 62
+        },
+        {
+          "at": "2026-12-19T08:25:14.167Z",
           "value": 62
         }
       ],
@@ -155305,7 +155286,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z",
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.145Z",
       "commentMetricHistory": []
     },
     "XCdCLQB": {
@@ -155313,10 +155294,10 @@
       "title": "بیست و دوم فروردین 1405",
       "sender_name": "skh",
       "duration": 11,
-      "visit_count": 752,
+      "visit_count": 753,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:17.558Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:17.647Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -155329,6 +155310,10 @@
         {
           "at": "2026-12-19T07:05:17.558Z",
           "value": 752
+        },
+        {
+          "at": "2026-12-19T08:25:17.647Z",
+          "value": 753
         }
       ],
       "playMetricHistory": [],
@@ -155346,7 +155331,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z",
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z",
       "category_id": 28,
       "commentMetricHistory": []
     },
@@ -160531,7 +160516,7 @@
       "visit_count": 59,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:16.431Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:14.167Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -160543,6 +160528,10 @@
         },
         {
           "at": "2026-12-19T07:05:16.431Z",
+          "value": 59
+        },
+        {
+          "at": "2026-12-19T08:25:14.167Z",
           "value": 59
         }
       ],
@@ -160571,7 +160560,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z",
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.145Z",
       "commentMetricHistory": []
     },
     "1UiIVqP": {
@@ -240901,49 +240890,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-18T08:05:27.614Z"
     },
-    "ZGEm4M0": {
-      "video_code": "ZGEm4M0",
-      "title": "سریال ترکی اشرف رویا فصل دوم دوبله فارسی قسمت 42",
-      "sender_name": "دانلود روزانه فیلو✅",
-      "category_id": 3,
-      "duration": 4991,
-      "visit_count": 35,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T08:05:18.712Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-18T06:45:23.403Z",
-          "value": 35
-        },
-        {
-          "at": "2026-12-18T08:05:18.712Z",
-          "value": 35
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اشرف بروجردی",
-          "trendTitle": "اشرف بروجردی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 17 Dec 2026 21:20:00 -0800",
-          "trendKeywords": [
-            "اشرف",
-            "بروجردی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-18T08:05:27.615Z"
-    },
     "swuaFGG": {
       "video_code": "swuaFGG",
       "title": "سریال ترکی اشرف رویا فصل دوم دوبله فارسی قسمت 43",
@@ -246058,10 +246004,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 808,
+      "visit_count": 809,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:16.431Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:14.167Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246070,6 +246016,10 @@
         {
           "at": "2026-12-19T07:05:16.431Z",
           "value": 808
+        },
+        {
+          "at": "2026-12-19T08:25:14.167Z",
+          "value": 809
         }
       ],
       "playMetricHistory": [],
@@ -246088,7 +246038,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.145Z"
     },
     "wg1NhBc": {
       "video_code": "wg1NhBc",
@@ -246096,10 +246046,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 1004,
+      "visit_count": 1005,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:16.431Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:14.167Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246108,6 +246058,10 @@
         {
           "at": "2026-12-19T07:05:16.431Z",
           "value": 1004
+        },
+        {
+          "at": "2026-12-19T08:25:14.167Z",
+          "value": 1005
         }
       ],
       "playMetricHistory": [],
@@ -246126,7 +246080,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.145Z"
     },
     "VmYOiH1": {
       "video_code": "VmYOiH1",
@@ -246134,10 +246088,10 @@
       "sender_name": "فیلم باز",
       "category_id": 21,
       "duration": 742,
-      "visit_count": 39,
+      "visit_count": 40,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:16.431Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:14.167Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246146,6 +246100,10 @@
         {
           "at": "2026-12-19T07:05:16.431Z",
           "value": 39
+        },
+        {
+          "at": "2026-12-19T08:25:14.167Z",
+          "value": 40
         }
       ],
       "playMetricHistory": [],
@@ -246164,7 +246122,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "YSjEIP1": {
       "video_code": "YSjEIP1",
@@ -246172,10 +246130,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 802,
+      "visit_count": 803,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:16.431Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:14.167Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246184,6 +246142,10 @@
         {
           "at": "2026-12-19T07:05:16.431Z",
           "value": 802
+        },
+        {
+          "at": "2026-12-19T08:25:14.167Z",
+          "value": 803
         }
       ],
       "playMetricHistory": [],
@@ -246202,7 +246164,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "9Tqaufi": {
       "video_code": "9Tqaufi",
@@ -246210,10 +246172,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 1351,
+      "visit_count": 1353,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:23.898Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:14.167Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246222,6 +246184,10 @@
         {
           "at": "2026-12-19T07:05:23.898Z",
           "value": 1351
+        },
+        {
+          "at": "2026-12-19T08:25:14.167Z",
+          "value": 1353
         }
       ],
       "playMetricHistory": [],
@@ -246240,7 +246206,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "oOJqCAv": {
       "video_code": "oOJqCAv",
@@ -246248,10 +246214,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 854,
+      "visit_count": 856,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:16.431Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:15.723Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246260,6 +246226,10 @@
         {
           "at": "2026-12-19T07:05:16.431Z",
           "value": 854
+        },
+        {
+          "at": "2026-12-19T08:25:15.723Z",
+          "value": 856
         }
       ],
       "playMetricHistory": [],
@@ -246278,7 +246248,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "JPDMms2": {
       "video_code": "JPDMms2",
@@ -246286,10 +246256,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 1448,
+      "visit_count": 1450,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:23.898Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:14.167Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246298,6 +246268,10 @@
         {
           "at": "2026-12-19T07:05:23.898Z",
           "value": 1448
+        },
+        {
+          "at": "2026-12-19T08:25:14.167Z",
+          "value": 1450
         }
       ],
       "playMetricHistory": [],
@@ -246316,7 +246290,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "aT40sED": {
       "video_code": "aT40sED",
@@ -246327,7 +246301,7 @@
       "visit_count": 212,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:17.558Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:14.167Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246335,6 +246309,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-19T07:05:17.558Z",
+          "value": 212
+        },
+        {
+          "at": "2026-12-19T08:25:14.167Z",
           "value": 212
         }
       ],
@@ -246354,7 +246332,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "7wKFe0a": {
       "video_code": "7wKFe0a",
@@ -246362,10 +246340,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 884,
+      "visit_count": 885,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:17.558Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:15.723Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246374,6 +246352,10 @@
         {
           "at": "2026-12-19T07:05:17.558Z",
           "value": 884
+        },
+        {
+          "at": "2026-12-19T08:25:15.723Z",
+          "value": 885
         }
       ],
       "playMetricHistory": [],
@@ -246392,7 +246374,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "quDMpUu": {
       "video_code": "quDMpUu",
@@ -246400,10 +246382,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 801,
+      "visit_count": 802,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:17.558Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:15.723Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246412,6 +246394,10 @@
         {
           "at": "2026-12-19T07:05:17.558Z",
           "value": 801
+        },
+        {
+          "at": "2026-12-19T08:25:15.723Z",
+          "value": 802
         }
       ],
       "playMetricHistory": [],
@@ -246430,7 +246416,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "y5SvBoI": {
       "video_code": "y5SvBoI",
@@ -246438,10 +246424,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 889,
+      "visit_count": 891,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:17.558Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:15.723Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246450,6 +246436,10 @@
         {
           "at": "2026-12-19T07:05:17.558Z",
           "value": 889
+        },
+        {
+          "at": "2026-12-19T08:25:15.723Z",
+          "value": 891
         }
       ],
       "playMetricHistory": [],
@@ -246468,7 +246458,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "sXIdlW6": {
       "video_code": "sXIdlW6",
@@ -246476,10 +246466,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 903,
+      "visit_count": 904,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:17.558Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:15.723Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246488,6 +246478,10 @@
         {
           "at": "2026-12-19T07:05:17.558Z",
           "value": 903
+        },
+        {
+          "at": "2026-12-19T08:25:15.723Z",
+          "value": 904
         }
       ],
       "playMetricHistory": [],
@@ -246506,7 +246500,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "GYJAPvu": {
       "video_code": "GYJAPvu",
@@ -246514,10 +246508,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 871,
+      "visit_count": 872,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:17.558Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:15.723Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246526,6 +246520,10 @@
         {
           "at": "2026-12-19T07:05:17.558Z",
           "value": 871
+        },
+        {
+          "at": "2026-12-19T08:25:15.723Z",
+          "value": 872
         }
       ],
       "playMetricHistory": [],
@@ -246544,7 +246542,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.687Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "XB0jq1A": {
       "video_code": "XB0jq1A",
@@ -246552,10 +246550,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 783,
+      "visit_count": 784,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:17.558Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:15.723Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246564,6 +246562,10 @@
         {
           "at": "2026-12-19T07:05:17.558Z",
           "value": 783
+        },
+        {
+          "at": "2026-12-19T08:25:15.723Z",
+          "value": 784
         }
       ],
       "playMetricHistory": [],
@@ -246582,7 +246584,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "wDxiJKE": {
       "video_code": "wDxiJKE",
@@ -246704,10 +246706,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 859,
+      "visit_count": 860,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:18.795Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:17.647Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246716,6 +246718,10 @@
         {
           "at": "2026-12-19T07:05:18.795Z",
           "value": 859
+        },
+        {
+          "at": "2026-12-19T08:25:17.647Z",
+          "value": 860
         }
       ],
       "playMetricHistory": [],
@@ -246734,7 +246740,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "IDLSQvl": {
       "video_code": "IDLSQvl",
@@ -246742,10 +246748,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 956,
+      "visit_count": 957,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:18.795Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:17.647Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246754,6 +246760,10 @@
         {
           "at": "2026-12-19T07:05:18.795Z",
           "value": 956
+        },
+        {
+          "at": "2026-12-19T08:25:17.647Z",
+          "value": 957
         }
       ],
       "playMetricHistory": [],
@@ -246772,7 +246782,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "jmsmb8y": {
       "video_code": "jmsmb8y",
@@ -246780,10 +246790,10 @@
       "sender_name": "سمیرا خدرلو",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 149,
+      "visit_count": 150,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:18.795Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:15.723Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246792,6 +246802,10 @@
         {
           "at": "2026-12-19T07:05:18.795Z",
           "value": 149
+        },
+        {
+          "at": "2026-12-19T08:25:15.723Z",
+          "value": 150
         }
       ],
       "playMetricHistory": [],
@@ -246810,7 +246824,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.146Z"
     },
     "pu7AnWU": {
       "video_code": "pu7AnWU",
@@ -246894,10 +246908,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 801,
+      "visit_count": 803,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:18.795Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:21.139Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246906,6 +246920,10 @@
         {
           "at": "2026-12-19T07:05:18.795Z",
           "value": 801
+        },
+        {
+          "at": "2026-12-19T08:25:21.139Z",
+          "value": 803
         }
       ],
       "playMetricHistory": [],
@@ -246924,7 +246942,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.147Z"
     },
     "QAOwe1b": {
       "video_code": "QAOwe1b",
@@ -247160,10 +247178,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 462,
+      "visit_count": 464,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:23.898Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:19.525Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -247172,6 +247190,10 @@
         {
           "at": "2026-12-19T07:05:23.898Z",
           "value": 462
+        },
+        {
+          "at": "2026-12-19T08:25:19.525Z",
+          "value": 464
         }
       ],
       "playMetricHistory": [],
@@ -247190,7 +247212,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.147Z"
     },
     "MfbDmx9": {
       "video_code": "MfbDmx9",
@@ -247236,10 +247258,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 743,
+      "visit_count": 744,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:23.898Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:19.525Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -247248,6 +247270,10 @@
         {
           "at": "2026-12-19T07:05:23.898Z",
           "value": 743
+        },
+        {
+          "at": "2026-12-19T08:25:19.525Z",
+          "value": 744
         }
       ],
       "playMetricHistory": [],
@@ -247266,7 +247292,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.689Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.147Z"
     },
     "jdXM9xt": {
       "video_code": "jdXM9xt",
@@ -247274,10 +247300,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 691,
+      "visit_count": 692,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:23.898Z",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:19.525Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -247286,6 +247312,10 @@
         {
           "at": "2026-12-19T07:05:23.898Z",
           "value": 691
+        },
+        {
+          "at": "2026-12-19T08:25:19.525Z",
+          "value": 692
         }
       ],
       "playMetricHistory": [],
@@ -247304,7 +247334,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.689Z"
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.147Z"
     },
     "E0rmDzl": {
       "video_code": "E0rmDzl",
@@ -247424,8 +247454,46 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-19T08:05:30.521Z"
+    },
+    "AdY5OW5": {
+      "video_code": "AdY5OW5",
+      "title": "آخرین وداع فاطمیه ۱۴۰۵ حسین ستوده",
+      "sender_name": "کانال برتر",
+      "category_id": 8,
+      "duration": 263,
+      "visit_count": 90,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-19T08:25:21.139Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-19T08:25:21.139Z",
+          "value": 90
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "1405",
+          "trendTitle": "1405",
+          "trendTraffic": 5000,
+          "trendPublishedAt": "Fri, 18 Dec 2026 22:30:00 -0800",
+          "trendKeywords": [
+            "1405"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-19T08:25:21.147Z"
     }
   },
-  "totalPagesFetched": 62158,
-  "totalVideosSeen": 791362
+  "totalPagesFetched": 62172,
+  "totalVideosSeen": 791498
 }
