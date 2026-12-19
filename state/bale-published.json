@@ -363,7 +363,10 @@
       "attemptedAt": "2026-12-17T02:33:20.824Z",
       "chatId": "6119465834",
       "messageId": "3425",
-      "publishedAt": "2026-12-17T02:33:24.259Z"
+      "publishedAt": "2026-12-17T02:33:24.259Z",
+      "retentionStatus": "outside_api_window",
+      "retentionFailure": "platform_bot_api_cannot_delete_messages_at_or_after_48_hours",
+      "retentionCheckedAt": "2026-12-19T04:17:44.063Z"
     },
     {
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Kin_Wikipedia_25_30%22_Humanity_16x9_Caption.webm",
@@ -387,7 +390,7 @@
     "sha256": "8f8a421e3a41442f7b656256d87784b730d64c4a4753b75d08d7ffec9c7a30f8"
   },
   "lastRetentionRun": {
-    "checkedAt": "2026-12-14T06:53:11.586Z",
+    "checkedAt": "2026-12-19T04:17:44.063Z",
     "deleted": 0,
     "outsideApiWindow": 1,
     "failed": 0
