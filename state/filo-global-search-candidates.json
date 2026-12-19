@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-19T16:05:30.677Z",
-  "trendsFetchedAt": "2026-12-19T16:04:48.895Z",
+  "updatedAt": "2026-12-19T16:26:03.289Z",
+  "trendsFetchedAt": "2026-12-19T16:24:54.943Z",
   "trends": [
     {
       "title": "مجوز حرفه ای پرسپولیس",
@@ -14,7 +14,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Sat, 19 Dec 2026 07:00:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     },
     {
       "title": "انتقال وجه",
@@ -24,19 +24,35 @@
       ],
       "traffic": 1000,
       "publishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
-      "title": "man city vs hull",
+      "title": "بغداد",
       "keywords": [
-        "man",
-        "city",
-        "vs",
-        "hull"
+        "بغداد"
       ],
       "traffic": 500,
-      "publishedAt": "Sat, 19 Dec 2026 06:20:00 -0800",
-      "ageHours": 1.7
+      "publishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
+      "ageHours": 1.9
+    },
+    {
+      "title": "بیانیه",
+      "keywords": [
+        "بیانیه"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "ageHours": 0.4
+    },
+    {
+      "title": "دارا حیایی",
+      "keywords": [
+        "دارا",
+        "حیایی"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sat, 19 Dec 2026 07:50:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "معیشت",
@@ -45,28 +61,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sat, 19 Dec 2026 07:30:00 -0800",
-      "ageHours": 0.6
-    },
-    {
-      "title": "آخرین جدول لیگ برتر",
-      "keywords": [
-        "آخرین",
-        "جدول",
-        "لیگ",
-        "برتر"
-      ],
-      "traffic": 200,
-      "publishedAt": "Sat, 19 Dec 2026 07:20:00 -0800",
-      "ageHours": 0.7
-    },
-    {
-      "title": "بغداد",
-      "keywords": [
-        "بغداد"
-      ],
-      "traffic": 200,
-      "publishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 0.9
     },
     {
       "title": "ردمی نوت ۱۸ پرو مکس",
@@ -79,16 +74,16 @@
       ],
       "traffic": 200,
       "publishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
-      "title": "زمستان",
+      "title": "دانمارک",
       "keywords": [
-        "زمستان"
+        "دانمارک"
       ],
-      "traffic": 200,
-      "publishedAt": "Sat, 19 Dec 2026 06:20:00 -0800",
-      "ageHours": 1.7
+      "traffic": 100,
+      "publishedAt": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "محمد حسین صادقی",
@@ -99,7 +94,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 19 Dec 2026 06:50:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     }
   ],
   "queries": {
@@ -1216,27 +1211,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T18:55:32.855Z"
     },
-    "ایران": {
-      "query": "ایران",
-      "normalized": "ایران",
-      "nextPage": 18,
-      "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 263,
-      "createdAt": "2026-12-16T15:17:07.521Z",
-      "lastAttemptAt": "2026-12-16T15:18:44.349Z",
-      "lastError": null,
-      "trendTitle": "ایران",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Wed, 16 Dec 2026 06:50:00 -0800",
-      "trendKeywords": [
-        "ایران"
-      ],
-      "lastTrendSeenAt": "2026-12-16T16:15:43.496Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T15:18:44.349Z"
-    },
     "پخش زنده والیبال والی رناتا و فولاد سیرجان در شبکه ورزش": {
       "query": "پخش زنده والیبال والی رناتا و فولاد سیرجان در شبکه ورزش",
       "normalized": "پخش زنده والیبال والی رناتا و فولاد سیرجان در شبکه ورزش",
@@ -1261,72 +1235,6 @@
       "completedAt": "2026-12-16T18:27:20.212Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T18:27:20.212Z"
-    },
-    "بازیکن فوتبال": {
-      "query": "بازیکن فوتبال",
-      "normalized": "بازیکن فوتبال",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 268,
-      "createdAt": "2026-12-16T15:17:07.521Z",
-      "lastAttemptAt": "2026-12-16T15:18:44.363Z",
-      "lastError": null,
-      "trendTitle": "بازیکن فوتبال",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 06:40:00 -0800",
-      "trendKeywords": [
-        "بازیکن",
-        "فوتبال"
-      ],
-      "lastTrendSeenAt": "2026-12-16T16:15:43.497Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T15:18:44.363Z"
-    },
-    "تیم منتخب ارزشمندترین بازیکنان لالیگا عکس": {
-      "query": "تیم منتخب ارزشمندترین بازیکنان لالیگا (عکس)",
-      "normalized": "تیم منتخب ارزشمندترین بازیکنان لالیگا عکس",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T15:17:07.521Z",
-      "lastAttemptAt": "2026-12-16T15:18:44.363Z",
-      "lastError": null,
-      "trendTitle": "بازیکن فوتبال",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 06:40:00 -0800",
-      "trendKeywords": [
-        "بازیکن",
-        "فوتبال"
-      ],
-      "lastTrendSeenAt": "2026-12-16T16:15:43.497Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T15:18:44.363Z"
-    },
-    "احمدرضا کاتالانی": {
-      "query": "احمدرضا کاتالانی",
-      "normalized": "احمدرضا کاتالانی",
-      "nextPage": 12,
-      "complete": true,
-      "pagesFetched": 11,
-      "videosSeen": 187,
-      "createdAt": "2026-12-16T15:17:07.521Z",
-      "lastAttemptAt": "2026-12-16T15:18:44.366Z",
-      "lastError": null,
-      "trendTitle": "بازیکن فوتبال",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 06:40:00 -0800",
-      "trendKeywords": [
-        "بازیکن",
-        "فوتبال"
-      ],
-      "lastTrendSeenAt": "2026-12-16T16:15:43.497Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T15:18:44.366Z"
     },
     "الفیحا مقابل النصر": {
       "query": "الفیحا مقابل النصر",
@@ -1475,48 +1383,6 @@
         "النصر"
       ],
       "lastTrendSeenAt": "2026-12-16T16:55:31.226Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T15:58:18.577Z"
-    },
-    "دمکرات ها جنگ علیه ایران ۲۳۴۰ دلار برای هر خانواده آمریکایی هزینه داشته است": {
-      "query": "دمکرات‌ها: جنگ علیه ایران ۲۳۴۰ دلار برای هر خانواده آمریکایی هزینه داشته است",
-      "normalized": "دمکرات ها جنگ علیه ایران ۲۳۴۰ دلار برای هر خانواده آمریکایی هزینه داشته است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T15:57:36.656Z",
-      "lastAttemptAt": "2026-12-16T15:58:18.577Z",
-      "lastError": null,
-      "trendTitle": "ایران",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Wed, 16 Dec 2026 06:50:00 -0800",
-      "trendKeywords": [
-        "ایران"
-      ],
-      "lastTrendSeenAt": "2026-12-16T16:15:43.496Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T15:58:18.577Z"
-    },
-    "کنگره چگونه می تواند دست ترامپ را برای ادامه جنگ با ایران ببندد": {
-      "query": "کنگره چگونه می‌تواند دست ترامپ را برای ادامه جنگ با ایران ببندد؟",
-      "normalized": "کنگره چگونه می تواند دست ترامپ را برای ادامه جنگ با ایران ببندد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T15:57:36.656Z",
-      "lastAttemptAt": "2026-12-16T15:58:18.577Z",
-      "lastError": null,
-      "trendTitle": "ایران",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Wed, 16 Dec 2026 06:50:00 -0800",
-      "trendKeywords": [
-        "ایران"
-      ],
-      "lastTrendSeenAt": "2026-12-16T16:15:43.496Z",
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-16T15:58:18.577Z"
@@ -1811,77 +1677,6 @@
       "completedAt": "2026-12-16T17:15:35.303Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-16T17:15:35.303Z"
-    },
-    "رونالدو در مسیر مالکیت النصر پیشنهاد مشترک با یک شرکت قطری": {
-      "query": "رونالدو در مسیر مالکیت النصر؛ پیشنهاد مشترک با یک شرکت قطری",
-      "normalized": "رونالدو در مسیر مالکیت النصر پیشنهاد مشترک با یک شرکت قطری",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T16:15:43.496Z",
-      "lastAttemptAt": "2026-12-16T16:16:12.088Z",
-      "lastError": null,
-      "trendTitle": "کریستیانو رونالدو جونیور",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 07:40:00 -0800",
-      "trendKeywords": [
-        "کریستیانو",
-        "رونالدو",
-        "جونیور"
-      ],
-      "lastTrendSeenAt": "2026-12-16T16:15:43.496Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T16:16:12.088Z"
-    },
-    "psg vs mamelodi sundown live fifa intercontinental cup final": {
-      "query": "PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup Final",
-      "normalized": "psg vs mamelodi sundown live fifa intercontinental cup final",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T16:15:43.496Z",
-      "lastAttemptAt": "2026-12-16T16:16:12.088Z",
-      "lastError": null,
-      "trendTitle": "psg vs mamelodi sundowns",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 07:30:00 -0800",
-      "trendKeywords": [
-        "psg",
-        "vs",
-        "mamelodi",
-        "sundowns"
-      ],
-      "lastTrendSeenAt": "2026-12-16T16:15:43.496Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T16:16:12.088Z"
-    },
-    "pre match live from al rayyan at 16 00 cet": {
-      "query": "Pre-match live from Al Rayyan at 16:00 CET",
-      "normalized": "pre match live from al rayyan at 16 00 cet",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-16T16:15:43.496Z",
-      "lastAttemptAt": "2026-12-16T16:16:12.088Z",
-      "lastError": null,
-      "trendTitle": "psg vs mamelodi sundowns",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 07:30:00 -0800",
-      "trendKeywords": [
-        "psg",
-        "vs",
-        "mamelodi",
-        "sundowns"
-      ],
-      "lastTrendSeenAt": "2026-12-16T16:15:43.496Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-16T16:16:12.088Z"
     },
     "والیبال مس سونگون تبریز پیکان تهران": {
       "query": "والیبال مس سونگون تبریز - پیکان تهران",
@@ -3991,24 +3786,24 @@
       "normalized": "دارا حیایی",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 336,
+      "pagesFetched": 26,
+      "videosSeen": 424,
       "createdAt": "2026-12-16T20:04:45.521Z",
-      "lastAttemptAt": "2026-12-16T21:25:22.687Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.336Z",
       "lastError": null,
       "trendTitle": "دارا حیایی",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 16 Dec 2026 11:20:00 -0800",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sat, 19 Dec 2026 07:50:00 -0800",
       "trendKeywords": [
         "دارا",
         "حیایی"
       ],
-      "lastTrendSeenAt": "2026-12-16T22:04:46.046Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-16T21:25:22.687Z",
+      "completedAt": "2026-12-19T16:26:01.336Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-16T21:25:22.687Z"
+      "lastRefreshAt": "2026-12-19T16:26:01.336Z"
     },
     "استایل عجیب و مردانه مادر دارا حیایی مقابل آینه همه را شوکه کرد": {
       "query": "استایل عجیب و مردانه مادر دارا حیایی مقابل آینه، همه را شوکه کرد!",
@@ -24475,7 +24270,7 @@
       "lastAttemptAt": "2026-12-19T15:25:34.938Z",
       "lastError": null,
       "trendTitle": "مجوز حرفه ای پرسپولیس",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sat, 19 Dec 2026 07:00:00 -0800",
       "trendKeywords": [
         "مجوز",
@@ -24483,8 +24278,8 @@
         "ای",
         "پرسپولیس"
       ],
-      "lastTrendSeenAt": "2026-12-19T15:24:52.251Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T15:25:34.938Z",
       "refreshOnly": false,
@@ -24510,7 +24305,7 @@
         "پرسپولیس"
       ],
       "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T15:25:34.938Z",
       "refreshOnly": false,
@@ -24808,7 +24603,7 @@
         "hull"
       ],
       "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T15:45:40.761Z",
       "refreshOnly": false,
@@ -24927,7 +24722,7 @@
         "زمستان"
       ],
       "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-19T15:45:40.767Z",
       "refreshOnly": false,
@@ -25011,23 +24806,25 @@
     "بغداد": {
       "query": "بغداد",
       "normalized": "بغداد",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 293,
+      "pagesFetched": 21,
+      "videosSeen": 384,
       "createdAt": "2026-12-19T15:04:48.128Z",
-      "lastAttemptAt": "2026-12-19T15:05:30.757Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.338Z",
       "lastError": null,
       "trendTitle": "بغداد",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
       "trendKeywords": [
         "بغداد"
       ],
-      "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T15:05:30.757Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T16:26:01.338Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T16:26:01.338Z"
     },
     "حادث سیر مروع فی بابل یودی بحیاة 3 تربویین من المثنی": {
       "query": "حادث سير مروع في بابل يودي بحياة 3 تربويين من المثنى",
@@ -25074,12 +24871,12 @@
     "ردمی نوت ۱۸ پرو مکس": {
       "query": "ردمی نوت ۱۸ پرو مکس",
       "normalized": "ردمی نوت ۱۸ پرو مکس",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 1,
+      "pagesFetched": 5,
+      "videosSeen": 2,
       "createdAt": "2026-12-19T15:04:48.128Z",
-      "lastAttemptAt": "2026-12-19T15:05:30.757Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.339Z",
       "lastError": null,
       "trendTitle": "ردمی نوت ۱۸ پرو مکس",
       "trendTraffic": 200,
@@ -25091,20 +24888,22 @@
         "پرو",
         "مکس"
       ],
-      "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T15:05:30.757Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T16:26:01.339Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T16:26:01.339Z"
     },
     "ردمی نوت ۱۸ پرو مکس باتری غول پیکر ۱۰ ۰۸۰ میلی آمپرساعتی دارد": {
       "query": "ردمی نوت ۱۸ پرو مکس باتری غول‌پیکر ۱۰٬۰۸۰ میلی‌آمپرساعتی دارد!",
       "normalized": "ردمی نوت ۱۸ پرو مکس باتری غول پیکر ۱۰ ۰۸۰ میلی آمپرساعتی دارد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-19T15:04:48.128Z",
-      "lastAttemptAt": "2026-12-19T15:05:30.757Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.339Z",
       "lastError": null,
       "trendTitle": "ردمی نوت ۱۸ پرو مکس",
       "trendTraffic": 200,
@@ -25116,20 +24915,22 @@
         "پرو",
         "مکس"
       ],
-      "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T15:05:30.757Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T16:26:01.339Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T16:26:01.339Z"
     },
     "ردمی نوت 18 پرو مکس با باتری غول آسای ۱۰ ۰۸۰ میلی آمپرساعتی می آید دیجی کالا مگ": {
       "query": "ردمی نوت 18 پرو مکس با باتری غول‌آسای ۱۰٬۰۸۰ میلی‌آمپرساعتی می‌آید • دیجی‌کالا مگ",
       "normalized": "ردمی نوت 18 پرو مکس با باتری غول آسای ۱۰ ۰۸۰ میلی آمپرساعتی می آید دیجی کالا مگ",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-19T15:04:48.128Z",
-      "lastAttemptAt": "2026-12-19T15:05:30.757Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.339Z",
       "lastError": null,
       "trendTitle": "ردمی نوت ۱۸ پرو مکس",
       "trendTraffic": 200,
@@ -25141,10 +24942,12 @@
         "پرو",
         "مکس"
       ],
-      "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T15:05:30.757Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-19T16:26:01.339Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-19T16:26:01.339Z"
     },
     "سورپرایز رجب زاده صدرنشینی استقلال با زنگ خطر تاکتیکی": {
       "query": "سورپرایز رجب‌زاده؛ صدرنشینی استقلال با زنگ خطر تاکتیکی",
@@ -25166,7 +24969,7 @@
         "برتر"
       ],
       "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T15:25:34.938Z"
     },
@@ -25213,7 +25016,7 @@
         "ای",
         "پرسپولیس"
       ],
-      "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T15:25:34.938Z"
@@ -25235,7 +25038,7 @@
         "انتقال",
         "وجه"
       ],
-      "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T15:25:34.950Z"
@@ -25257,7 +25060,7 @@
         "انتقال",
         "وجه"
       ],
-      "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T15:25:34.950Z"
@@ -25279,7 +25082,7 @@
         "انتقال",
         "وجه"
       ],
-      "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T15:25:34.950Z"
@@ -25304,7 +25107,7 @@
         "hull"
       ],
       "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T15:25:34.950Z"
     },
@@ -25328,7 +25131,7 @@
         "hull"
       ],
       "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T15:25:34.950Z"
     },
@@ -25376,7 +25179,7 @@
         "برتر"
       ],
       "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T15:45:40.771Z"
     },
@@ -25400,7 +25203,7 @@
         "برتر"
       ],
       "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T15:45:40.771Z"
     },
@@ -25421,7 +25224,7 @@
         "بغداد"
       ],
       "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T15:45:40.771Z"
     },
@@ -25464,7 +25267,7 @@
         "حسین",
         "صادقی"
       ],
-      "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T15:45:40.784Z"
@@ -25488,7 +25291,7 @@
         "صادقی"
       ],
       "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T15:45:40.784Z"
     },
@@ -25534,7 +25337,7 @@
         "ای",
         "پرسپولیس"
       ],
-      "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T16:05:29.028Z"
@@ -25555,7 +25358,7 @@
       "trendKeywords": [
         "معیشت"
       ],
-      "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-19T16:05:29.036Z"
@@ -25577,7 +25380,7 @@
         "معیشت"
       ],
       "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T16:05:29.036Z"
     },
@@ -25598,7 +25401,7 @@
         "معیشت"
       ],
       "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T16:05:29.036Z"
     },
@@ -25619,7 +25422,7 @@
         "بغداد"
       ],
       "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T16:05:29.036Z"
     },
@@ -25642,9 +25445,265 @@
         "صادقی"
       ],
       "lastTrendSeenAt": "2026-12-19T16:04:49.233Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T16:05:29.038Z"
+    },
+    "الخارجیة الأمریکیة ندعم حل القضایا العالقة بین بغداد وأربیل عبر الحوار ووفق الدستور": {
+      "query": "الخارجية الأمريكية: ندعم حل القضايا العالقة بين بغداد وأربيل عبر الحوار ووفق الدستور",
+      "normalized": "الخارجیة الأمریکیة ندعم حل القضایا العالقة بین بغداد وأربیل عبر الحوار ووفق الدستور",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T16:24:55.263Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.339Z",
+      "lastError": null,
+      "trendTitle": "بغداد",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
+      "trendKeywords": [
+        "بغداد"
+      ],
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T16:26:01.339Z"
+    },
+    "النفط والمنافذ والرواتب الجیل الجدید یسلم الزیدی مبادرة شاملة للحل بین بغداد وأربیل": {
+      "query": "النفط والمنافذ والرواتب.. \"الجيل الجديد\" يسلم الزيدي مبادرة شاملة للحل بين بغداد وأربيل",
+      "normalized": "النفط والمنافذ والرواتب الجیل الجدید یسلم الزیدی مبادرة شاملة للحل بین بغداد وأربیل",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T16:24:55.263Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.339Z",
+      "lastError": null,
+      "trendTitle": "بغداد",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
+      "trendKeywords": [
+        "بغداد"
+      ],
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T16:26:01.339Z"
+    },
+    "بیانیه": {
+      "query": "بیانیه",
+      "normalized": "بیانیه",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 298,
+      "createdAt": "2026-12-19T16:24:55.263Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.350Z",
+      "lastError": null,
+      "trendTitle": "بیانیه",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "trendKeywords": [
+        "بیانیه"
+      ],
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T16:26:01.350Z"
+    },
+    "مجلس خبرگان رهبری ولایت فقیه ستون خیمه جامعه اسلامی است": {
+      "query": "مجلس خبرگان رهبری: ولایت فقیه ستون خیمه جامعه اسلامی است",
+      "normalized": "مجلس خبرگان رهبری ولایت فقیه ستون خیمه جامعه اسلامی است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T16:24:55.263Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.351Z",
+      "lastError": null,
+      "trendTitle": "بیانیه",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "trendKeywords": [
+        "بیانیه"
+      ],
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T16:26:01.351Z"
+    },
+    "امام جمعه موقت ساری طرح اصلاح اصل ولایت فقیه در شرایط حساس کشور تفرقه افکنی است": {
+      "query": "امام جمعه موقت ساری: طرح اصلاح اصل ولایت فقیه در شرایط حساس کشور، تفرقه‌افکنی است",
+      "normalized": "امام جمعه موقت ساری طرح اصلاح اصل ولایت فقیه در شرایط حساس کشور تفرقه افکنی است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T16:24:55.263Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.351Z",
+      "lastError": null,
+      "trendTitle": "بیانیه",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "trendKeywords": [
+        "بیانیه"
+      ],
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T16:26:01.351Z"
+    },
+    "معیشت کارگران و توسعه کشاورزی در کانون مطبوعات هرمزگان": {
+      "query": "معیشت کارگران و توسعه کشاورزی در کانون مطبوعات هرمزگان",
+      "normalized": "معیشت کارگران و توسعه کشاورزی در کانون مطبوعات هرمزگان",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T16:24:55.263Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.351Z",
+      "lastError": null,
+      "trendTitle": "معیشت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sat, 19 Dec 2026 07:30:00 -0800",
+      "trendKeywords": [
+        "معیشت"
+      ],
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T16:26:01.351Z"
+    },
+    "زیرساخت های ورزشی هرمزگان در بحران": {
+      "query": "زیرساخت‌های ورزشی هرمزگان در بحران",
+      "normalized": "زیرساخت های ورزشی هرمزگان در بحران",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T16:24:55.263Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.351Z",
+      "lastError": null,
+      "trendTitle": "معیشت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sat, 19 Dec 2026 07:30:00 -0800",
+      "trendKeywords": [
+        "معیشت"
+      ],
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T16:26:01.351Z"
+    },
+    "دانمارک": {
+      "query": "دانمارک",
+      "normalized": "دانمارک",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 289,
+      "createdAt": "2026-12-19T16:24:55.263Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.358Z",
+      "lastError": null,
+      "trendTitle": "دانمارک",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "trendKeywords": [
+        "دانمارک"
+      ],
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T16:26:01.358Z"
+    },
+    "دانمارک می گوید با نمایندگان حکومت طالبان درباره اخراج مهاجران افغان گفتگو کرده است": {
+      "query": "دانمارک می‌گوید با نمایندگان حکومت طالبان درباره «اخراج» مهاجران افغان گفتگو کرده است",
+      "normalized": "دانمارک می گوید با نمایندگان حکومت طالبان درباره اخراج مهاجران افغان گفتگو کرده است",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T16:24:55.263Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.358Z",
+      "lastError": null,
+      "trendTitle": "دانمارک",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "trendKeywords": [
+        "دانمارک"
+      ],
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T16:26:01.358Z"
+    },
+    "پس از آلمان و فرانسه دانمارک نیز برای تسهیل اخراج مهاجران افغان با طالبان وارد مذاکره شد": {
+      "query": "پس از آلمان و فرانسه؛ دانمارک نیز برای تسهیل اخراج مهاجران افغان با طالبان وارد مذاکره شد",
+      "normalized": "پس از آلمان و فرانسه دانمارک نیز برای تسهیل اخراج مهاجران افغان با طالبان وارد مذاکره شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T16:24:55.263Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.358Z",
+      "lastError": null,
+      "trendTitle": "دانمارک",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "trendKeywords": [
+        "دانمارک"
+      ],
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T16:26:01.358Z"
+    },
+    "تارتار عذاب کشیدم و از بازیکنانم دلخورم": {
+      "query": "تارتار: عذاب کشیدم و از بازیکنانم دلخورم!",
+      "normalized": "تارتار عذاب کشیدم و از بازیکنانم دلخورم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T16:24:55.263Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.358Z",
+      "lastError": null,
+      "trendTitle": "محمد حسین صادقی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 19 Dec 2026 06:50:00 -0800",
+      "trendKeywords": [
+        "محمد",
+        "حسین",
+        "صادقی"
+      ],
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T16:26:01.358Z"
+    },
+    "تارتار صادقانه از بازیکنان پرسپولیس دلخورم عذاب کشیدیم تا بردیم": {
+      "query": "تارتار: صادقانه از بازیکنان پرسپولیس دلخورم؛ عذاب کشیدیم تا بردیم",
+      "normalized": "تارتار صادقانه از بازیکنان پرسپولیس دلخورم عذاب کشیدیم تا بردیم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-19T16:24:55.263Z",
+      "lastAttemptAt": "2026-12-19T16:26:01.358Z",
+      "lastError": null,
+      "trendTitle": "محمد حسین صادقی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 19 Dec 2026 06:50:00 -0800",
+      "trendKeywords": [
+        "محمد",
+        "حسین",
+        "صادقی"
+      ],
+      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-19T16:26:01.358Z"
     }
   },
   "items": {
@@ -54534,19 +54593,15 @@
       "sender_name": "محمد",
       "category_id": 11,
       "duration": 45,
-      "visit_count": 44,
+      "visit_count": 45,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T04:05:25.439Z",
+      "lastMetricsFetchedAt": "2026-12-19T16:25:21.779Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-18T21:25:19.772Z",
-          "value": 44
-        },
         {
           "at": "2026-12-18T22:45:50.727Z",
           "value": 44
@@ -54566,6 +54621,10 @@
         {
           "at": "2026-12-19T04:05:25.439Z",
           "value": 44
+        },
+        {
+          "at": "2026-12-19T16:25:21.779Z",
+          "value": 45
         }
       ],
       "playMetricHistory": [],
@@ -54606,7 +54665,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T04:05:58.146Z",
+      "lastTrendMatchedAt": "2026-12-19T16:26:01.334Z",
       "commentMetricHistory": []
     },
     "eWCHeUy": {
@@ -222987,19 +223046,15 @@
       "sender_name": "محمد",
       "category_id": 3,
       "duration": 60,
-      "visit_count": 186,
+      "visit_count": 187,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T04:05:25.439Z",
+      "lastMetricsFetchedAt": "2026-12-19T16:25:21.779Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-18T21:25:19.772Z",
-          "value": 186
-        },
         {
           "at": "2026-12-18T22:45:50.727Z",
           "value": 186
@@ -223019,6 +223074,10 @@
         {
           "at": "2026-12-19T04:05:25.439Z",
           "value": 186
+        },
+        {
+          "at": "2026-12-19T16:25:21.779Z",
+          "value": 187
         }
       ],
       "playMetricHistory": [],
@@ -223049,7 +223108,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T04:05:58.146Z"
+      "lastTrendMatchedAt": "2026-12-19T16:26:01.333Z"
     },
     "rkJSMX2": {
       "video_code": "rkJSMX2",
@@ -223057,19 +223116,15 @@
       "sender_name": "Reza.mim68",
       "category_id": 3,
       "duration": 38,
-      "visit_count": 783,
+      "visit_count": 785,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T04:05:25.439Z",
+      "lastMetricsFetchedAt": "2026-12-19T16:25:21.779Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-18T21:25:19.772Z",
-          "value": 783
-        },
         {
           "at": "2026-12-18T22:45:50.727Z",
           "value": 783
@@ -223089,6 +223144,10 @@
         {
           "at": "2026-12-19T04:05:25.439Z",
           "value": 783
+        },
+        {
+          "at": "2026-12-19T16:25:21.779Z",
+          "value": 785
         }
       ],
       "playMetricHistory": [],
@@ -223119,7 +223178,7 @@
           "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T04:05:58.146Z"
+      "lastTrendMatchedAt": "2026-12-19T16:26:01.334Z"
     },
     "owhhfFe": {
       "video_code": "owhhfFe",
@@ -247983,7 +248042,7 @@
       "visit_count": 115,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T15:05:11.820Z",
+      "lastMetricsFetchedAt": "2026-12-19T16:25:19.015Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -247991,6 +248050,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-19T15:05:11.820Z",
+          "value": 115
+        },
+        {
+          "at": "2026-12-19T16:25:19.015Z",
           "value": 115
         }
       ],
@@ -248010,7 +248073,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T15:05:30.752Z"
+      "lastTrendMatchedAt": "2026-12-19T16:26:01.336Z"
     },
     "DkR72iO": {
       "video_code": "DkR72iO",
@@ -248250,6 +248313,6 @@
       "lastTrendMatchedAt": "2026-12-19T15:45:40.779Z"
     }
   },
-  "totalPagesFetched": 62968,
-  "totalVideosSeen": 800077
+  "totalPagesFetched": 63035,
+  "totalVideosSeen": 800844
 }
