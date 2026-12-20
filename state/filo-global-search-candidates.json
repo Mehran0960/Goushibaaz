@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-20T18:25:23.537Z",
-  "trendsFetchedAt": "2026-12-20T18:24:26.245Z",
+  "updatedAt": "2026-12-20T18:45:02.684Z",
+  "trendsFetchedAt": "2026-12-20T18:44:02.182Z",
   "trends": [
     {
       "title": "النصر",
@@ -11,7 +11,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sun, 20 Dec 2026 08:20:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "بازی النصر",
@@ -19,9 +19,9 @@
         "بازی",
         "النصر"
       ],
-      "traffic": 500,
+      "traffic": 1000,
       "publishedAt": "Sun, 20 Dec 2026 08:20:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "نوید جهانبخش درگذشت",
@@ -30,9 +30,30 @@
         "جهانبخش",
         "درگذشت"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Sun, 20 Dec 2026 09:10:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
+    },
+    {
+      "title": "فیلم آخرین پرواز",
+      "keywords": [
+        "فیلم",
+        "آخرین",
+        "پرواز"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "manchester united",
+      "keywords": [
+        "manchester",
+        "united"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 20 Dec 2026 10:00:00 -0800",
+      "ageHours": 0.7
     },
     {
       "title": "رحمان عموزاد",
@@ -42,16 +63,17 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 20 Dec 2026 08:00:00 -0800",
-      "ageHours": 2.4
+      "ageHours": 2.7
     },
     {
-      "title": "manchester united",
+      "title": "حسام نواب صفوی",
       "keywords": [
-        "manchester",
-        "united"
+        "حسام",
+        "نواب",
+        "صفوی"
       ],
       "traffic": 100,
-      "publishedAt": "Sun, 20 Dec 2026 10:00:00 -0800",
+      "publishedAt": "Sun, 20 Dec 2026 10:20:00 -0800",
       "ageHours": 0.4
     },
     {
@@ -62,7 +84,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 20 Dec 2026 10:00:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "سریال پایتخت ۸",
@@ -72,16 +94,6 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 20 Dec 2026 08:20:00 -0800",
-      "ageHours": 2.1
-    },
-    {
-      "title": "محمد خلیفه",
-      "keywords": [
-        "محمد",
-        "خلیفه"
-      ],
-      "traffic": 100,
-      "publishedAt": "Sun, 20 Dec 2026 08:00:00 -0800",
       "ageHours": 2.4
     }
   ],
@@ -1673,29 +1685,6 @@
       "completedAt": "2026-12-18T09:45:36.073Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-18T09:45:36.073Z"
-    },
-    "الدوری السعودی الهلال یتلقی خبرا سارا بجاهزیة سامرفیل قبل مواجهة أبها": {
-      "query": "الدوري السعودي - الهلال يتلقى خبرا سارا بجاهزية سامرفيل قبل مواجهة أبها",
-      "normalized": "الدوری السعودی الهلال یتلقی خبرا سارا بجاهزیة سامرفیل قبل مواجهة أبها",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-17T17:45:14.413Z",
-      "lastAttemptAt": "2026-12-17T17:46:10.210Z",
-      "lastError": null,
-      "trendTitle": "الهلال مقابل ابها",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 17 Dec 2026 07:40:00 -0800",
-      "trendKeywords": [
-        "الهلال",
-        "مقابل",
-        "ابها"
-      ],
-      "lastTrendSeenAt": "2026-12-17T18:25:08.702Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-17T17:46:10.210Z"
     },
     "سامانه ثبت نام افزایش کالابرگ الکترونیکی hemayat sfara ir": {
       "query": "سامانه ثبت نام افزایش کالابرگ الکترونیکی hemayat sfara ir",
@@ -7143,25 +7132,27 @@
     "حسام نواب صفوی": {
       "query": "حسام نواب صفوی",
       "normalized": "حسام نواب صفوی",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 55,
+      "pagesFetched": 9,
+      "videosSeen": 104,
       "createdAt": "2026-12-18T12:05:28.564Z",
-      "lastAttemptAt": "2026-12-18T12:05:57.414Z",
+      "lastAttemptAt": "2026-12-20T18:45:00.975Z",
       "lastError": null,
       "trendTitle": "حسام نواب صفوی",
       "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 18 Dec 2026 02:00:00 -0800",
+      "trendPublishedAt": "Sun, 20 Dec 2026 10:20:00 -0800",
       "trendKeywords": [
         "حسام",
         "نواب",
         "صفوی"
       ],
-      "lastTrendSeenAt": "2026-12-18T12:05:28.564Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-18T12:05:57.414Z"
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-20T18:45:00.975Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-20T18:45:00.975Z"
     },
     "ادعای حسام نواب صفوی مایکل جکسون شیعه بود": {
       "query": "ادعای حسام نواب صفوی: مایکل جکسون شیعه بود",
@@ -7189,25 +7180,27 @@
     "مایکل جکسون شیعه شده بود و ترور شد ادعاهای جنجالی نواب صفوی شاهین صمدی باعث دق کردن و فوت مادرم شد": {
       "query": "مایکل جکسون شیعه شده بود و ترور شد | ادعاهای جنجالی نواب صفوی: شاهین صمدی باعث دق کردن و فوت مادرم شد",
       "normalized": "مایکل جکسون شیعه شده بود و ترور شد ادعاهای جنجالی نواب صفوی شاهین صمدی باعث دق کردن و فوت مادرم شد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-18T12:05:28.564Z",
-      "lastAttemptAt": "2026-12-18T12:05:57.414Z",
+      "lastAttemptAt": "2026-12-20T18:45:00.975Z",
       "lastError": null,
       "trendTitle": "حسام نواب صفوی",
       "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 18 Dec 2026 02:00:00 -0800",
+      "trendPublishedAt": "Sun, 20 Dec 2026 10:20:00 -0800",
       "trendKeywords": [
         "حسام",
         "نواب",
         "صفوی"
       ],
-      "lastTrendSeenAt": "2026-12-18T12:05:28.564Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-18T12:05:57.414Z"
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-20T18:45:00.975Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-20T18:45:00.975Z"
     },
     "اعلام ترکیب استقلال برای دیدار با فجرسپاسی": {
       "query": "اعلام ترکیب استقلال برای دیدار با فجرسپاسی",
@@ -23252,13 +23245,13 @@
       "lastAttemptAt": "2026-12-20T18:25:22.082Z",
       "lastError": null,
       "trendTitle": "manchester united",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 20 Dec 2026 10:00:00 -0800",
       "trendKeywords": [
         "manchester",
         "united"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T18:25:22.082Z",
@@ -23276,13 +23269,13 @@
       "lastAttemptAt": "2026-12-20T18:25:22.082Z",
       "lastError": null,
       "trendTitle": "manchester united",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 20 Dec 2026 10:00:00 -0800",
       "trendKeywords": [
         "manchester",
         "united"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T18:25:22.082Z",
@@ -23562,7 +23555,7 @@
         "خلیفه"
       ],
       "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T17:34:55.361Z",
       "refreshOnly": false,
@@ -23586,7 +23579,7 @@
         "خلیفه"
       ],
       "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T17:34:55.361Z",
       "refreshOnly": false,
@@ -23619,10 +23612,10 @@
       "normalized": "رحمان عموزاد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 348,
+      "pagesFetched": 26,
+      "videosSeen": 442,
       "createdAt": "2026-12-20T16:24:44.558Z",
-      "lastAttemptAt": "2026-12-20T17:34:55.364Z",
+      "lastAttemptAt": "2026-12-20T18:45:00.978Z",
       "lastError": null,
       "trendTitle": "رحمان عموزاد",
       "trendTraffic": 200,
@@ -23631,22 +23624,22 @@
         "رحمان",
         "عموزاد"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T17:34:55.364Z",
+      "completedAt": "2026-12-20T18:45:00.978Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T17:34:55.364Z"
+      "lastRefreshAt": "2026-12-20T18:45:00.978Z"
     },
     "تیم ملی به جای میلیاردها پول": {
       "query": "تیم ملی به جای میلیاردها پول",
       "normalized": "تیم ملی به جای میلیاردها پول",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-20T16:24:44.558Z",
-      "lastAttemptAt": "2026-12-20T17:34:55.364Z",
+      "lastAttemptAt": "2026-12-20T18:45:00.978Z",
       "lastError": null,
       "trendTitle": "رحمان عموزاد",
       "trendTraffic": 200,
@@ -23655,22 +23648,22 @@
         "رحمان",
         "عموزاد"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T17:34:55.364Z",
+      "completedAt": "2026-12-20T18:45:00.978Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T17:34:55.364Z"
+      "lastRefreshAt": "2026-12-20T18:45:00.978Z"
     },
     "دست رد قهرمان کشتی جهان و عنوان دار المپیک به پیشنهاد ۱۵ میلیاردی لیگ": {
       "query": "دست رد قهرمان کشتی جهان و عنوان‌دار المپیک به پیشنهاد ۱۵ میلیاردی لیگ",
       "normalized": "دست رد قهرمان کشتی جهان و عنوان دار المپیک به پیشنهاد ۱۵ میلیاردی لیگ",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-20T16:24:44.558Z",
-      "lastAttemptAt": "2026-12-20T17:34:55.364Z",
+      "lastAttemptAt": "2026-12-20T18:45:00.978Z",
       "lastError": null,
       "trendTitle": "رحمان عموزاد",
       "trendTraffic": 200,
@@ -23679,12 +23672,12 @@
         "رحمان",
         "عموزاد"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T17:34:55.364Z",
+      "completedAt": "2026-12-20T18:45:00.978Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T17:34:55.364Z"
+      "lastRefreshAt": "2026-12-20T18:45:00.978Z"
     },
     "کامبک تماشایی فولاد در باشگاه های جهان شاگردان عطایی برنز گرفتند": {
       "query": "کامبک تماشایی فولاد در باشگاه‌های جهان/ شاگردان عطایی برنز گرفتند",
@@ -23748,7 +23741,7 @@
       "trendKeywords": [
         "النصر"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T18:05:12.426Z",
@@ -23808,13 +23801,13 @@
       "lastAttemptAt": "2026-12-20T18:05:12.429Z",
       "lastError": null,
       "trendTitle": "بازی النصر",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sun, 20 Dec 2026 08:20:00 -0800",
       "trendKeywords": [
         "بازی",
         "النصر"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T18:05:12.429Z",
@@ -23839,7 +23832,7 @@
         "النصر"
       ],
       "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T18:05:12.429Z",
       "refreshOnly": false,
@@ -23888,7 +23881,7 @@
         "سریال",
         "پایتخت"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T18:05:12.432Z",
@@ -23912,7 +23905,7 @@
         "سریال",
         "پایتخت"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T18:05:12.434Z",
@@ -23936,7 +23929,7 @@
         "سریال",
         "پایتخت"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T18:05:12.434Z",
@@ -23959,7 +23952,7 @@
       "trendKeywords": [
         "النصر"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T18:25:22.082Z",
@@ -24097,7 +24090,7 @@
         "خلیفه"
       ],
       "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T17:34:55.364Z"
     },
@@ -24177,14 +24170,14 @@
       "lastAttemptAt": "2026-12-20T18:05:12.434Z",
       "lastError": null,
       "trendTitle": "نوید جهانبخش درگذشت",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 20 Dec 2026 09:10:00 -0800",
       "trendKeywords": [
         "نوید",
         "جهانبخش",
         "درگذشت"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T18:05:12.434Z"
@@ -24200,14 +24193,14 @@
       "lastAttemptAt": "2026-12-20T18:05:12.434Z",
       "lastError": null,
       "trendTitle": "نوید جهانبخش درگذشت",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 20 Dec 2026 09:10:00 -0800",
       "trendKeywords": [
         "نوید",
         "جهانبخش",
         "درگذشت"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T18:05:12.434Z"
@@ -24229,7 +24222,7 @@
         "النصر"
       ],
       "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T18:25:22.082Z"
     },
@@ -24251,7 +24244,7 @@
         "النصر"
       ],
       "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T18:25:22.082Z"
     },
@@ -24266,13 +24259,13 @@
       "lastAttemptAt": "2026-12-20T18:25:22.085Z",
       "lastError": null,
       "trendTitle": "manchester united",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 20 Dec 2026 10:00:00 -0800",
       "trendKeywords": [
         "manchester",
         "united"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T18:25:22.085Z"
@@ -24294,7 +24287,7 @@
         "مارکوس",
         "رشفورد"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T18:25:22.092Z"
@@ -24316,7 +24309,7 @@
         "مارکوس",
         "رشفورد"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T18:25:22.092Z"
@@ -24338,10 +24331,167 @@
         "مارکوس",
         "رشفورد"
       ],
-      "lastTrendSeenAt": "2026-12-20T18:24:26.452Z",
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T18:25:22.092Z"
+    },
+    "دومینجیز نتحد ی النصراویین بأسلوبنا والروح الواحدة": {
+      "query": "دومينجيز: نتحدّى النصراويين بأسلوبنا والروح الواحدة",
+      "normalized": "دومینجیز نتحد ی النصراویین بأسلوبنا والروح الواحدة",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T18:44:02.403Z",
+      "lastAttemptAt": "2026-12-20T18:45:00.978Z",
+      "lastError": null,
+      "trendTitle": "النصر",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Sun, 20 Dec 2026 08:20:00 -0800",
+      "trendKeywords": [
+        "النصر"
+      ],
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T18:45:00.978Z"
+    },
+    "النصر ۲ ۰ الخلود یاران رونالدو حریف الاهلی در فینال سوپرجام عربستان سعودی": {
+      "query": "النصر ۲-۰ الخلود؛ یاران رونالدو حریف الاهلی در فینال سوپرجام عربستان سعودی",
+      "normalized": "النصر ۲ ۰ الخلود یاران رونالدو حریف الاهلی در فینال سوپرجام عربستان سعودی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T18:44:02.403Z",
+      "lastAttemptAt": "2026-12-20T18:45:00.978Z",
+      "lastError": null,
+      "trendTitle": "بازی النصر",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 20 Dec 2026 08:20:00 -0800",
+      "trendKeywords": [
+        "بازی",
+        "النصر"
+      ],
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T18:45:00.978Z"
+    },
+    "رونالدو این بار ناکام در گلزنی": {
+      "query": "رونالدو این بار ناکام در گلزنی",
+      "normalized": "رونالدو این بار ناکام در گلزنی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T18:44:02.403Z",
+      "lastAttemptAt": "2026-12-20T18:45:00.978Z",
+      "lastError": null,
+      "trendTitle": "بازی النصر",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 20 Dec 2026 08:20:00 -0800",
+      "trendKeywords": [
+        "بازی",
+        "النصر"
+      ],
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T18:45:00.978Z"
+    },
+    "فیلم آخرین پرواز": {
+      "query": "فیلم آخرین پرواز",
+      "normalized": "فیلم آخرین پرواز",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 267,
+      "createdAt": "2026-12-20T18:44:02.403Z",
+      "lastAttemptAt": "2026-12-20T18:45:00.988Z",
+      "lastError": null,
+      "trendTitle": "فیلم آخرین پرواز",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
+      "trendKeywords": [
+        "فیلم",
+        "آخرین",
+        "پرواز"
+      ],
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T18:45:00.988Z"
+    },
+    "فرامرز صدیقی هنوز اشتیاق بازی داشت در پنج سال اخیر کسی احوالش را نپرسید": {
+      "query": "فرامرز صدیقی هنوز اشتیاق بازی داشت/ در پنج سال اخیر کسی احوالش را نپرسید",
+      "normalized": "فرامرز صدیقی هنوز اشتیاق بازی داشت در پنج سال اخیر کسی احوالش را نپرسید",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T18:44:02.403Z",
+      "lastAttemptAt": "2026-12-20T18:45:00.988Z",
+      "lastError": null,
+      "trendTitle": "فیلم آخرین پرواز",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
+      "trendKeywords": [
+        "فیلم",
+        "آخرین",
+        "پرواز"
+      ],
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T18:45:00.988Z"
+    },
+    "فرامرز صدیقی بازیگر پیشکسوت سینما و تلویزیون در ۷۷ سالگی درگذشت دیجی کالا مگ": {
+      "query": "فرامرز صدیقی، بازیگر پیشکسوت سینما و تلویزیون در ۷۷ سالگی درگذشت • دیجی‌کالا مگ",
+      "normalized": "فرامرز صدیقی بازیگر پیشکسوت سینما و تلویزیون در ۷۷ سالگی درگذشت دیجی کالا مگ",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T18:44:02.403Z",
+      "lastAttemptAt": "2026-12-20T18:45:00.988Z",
+      "lastError": null,
+      "trendTitle": "فیلم آخرین پرواز",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
+      "trendKeywords": [
+        "فیلم",
+        "آخرین",
+        "پرواز"
+      ],
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T18:45:00.988Z"
+    },
+    "افشاگری بزرگ حسام نواب صفوی من مسعود ده نمکی را کارگردان کردم": {
+      "query": "افشاگری بزرگ حسام نواب صفوی؛ من مسعود ده نمکی را کارگردان کردم!",
+      "normalized": "افشاگری بزرگ حسام نواب صفوی من مسعود ده نمکی را کارگردان کردم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T18:44:02.403Z",
+      "lastAttemptAt": "2026-12-20T18:45:00.988Z",
+      "lastError": null,
+      "trendTitle": "حسام نواب صفوی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 20 Dec 2026 10:20:00 -0800",
+      "trendKeywords": [
+        "حسام",
+        "نواب",
+        "صفوی"
+      ],
+      "lastTrendSeenAt": "2026-12-20T18:44:02.403Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T18:45:00.988Z"
     }
   },
   "items": {
@@ -29709,42 +29859,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-08T14:16:35.056Z"
-    },
-    "sYugppV": {
-      "video_code": "sYugppV",
-      "title": "دیدار الناز حبیبی با بازیگر دردسرهای عظیم در اکران فیلم.mp4",
-      "sender_name": "محمد",
-      "duration": 5,
-      "visit_count": 39,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-07T07:15:57.684Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T07:15:57.684Z",
-          "value": 39
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بازیگر",
-          "trendTitle": "بازیگر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 6 Dec 2026 20:40:00 -0800",
-          "trendKeywords": [
-            "بازیگر"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-07T07:16:13.130Z"
     },
     "MUmZdTs": {
       "video_code": "MUmZdTs",
@@ -101292,44 +101406,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-10T16:06:55.463Z"
     },
-    "ZszWOWi": {
-      "video_code": "ZszWOWi",
-      "title": "فراگمان اول قسمت اول فیلم «رجب ایودیک 8»",
-      "sender_name": "امیرسالم",
-      "category_id": 3,
-      "duration": 59,
-      "visit_count": 39,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-10T16:06:48.119Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T16:06:48.119Z",
-          "value": 39
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اول رجب",
-          "trendTitle": "اول رجب",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 10 Dec 2026 06:30:00 -0800",
-          "trendKeywords": [
-            "اول",
-            "رجب"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-10T16:06:55.463Z"
-    },
     "d3wuR3D": {
       "video_code": "d3wuR3D",
       "title": "کلیپ ریمیکس مهدی احمدوند... ثانیه چهار تازه شروعشه...",
@@ -128912,44 +128988,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-12T14:46:26.939Z"
     },
-    "p1n7mCq": {
-      "video_code": "p1n7mCq",
-      "title": "اطلاعات عمومی در مورد بستنی هوش مصنوعی",
-      "sender_name": "دنیای فیلم",
-      "category_id": 2,
-      "duration": 25,
-      "visit_count": 39,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T14:46:21.806Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T14:46:21.806Z",
-          "value": 39
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "وزارت اطلاعات",
-          "trendTitle": "وزارت اطلاعات",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sat, 12 Dec 2026 06:10:00 -0800",
-          "trendKeywords": [
-            "وزارت",
-            "اطلاعات"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T14:46:26.941Z"
-    },
     "pa4ddlt": {
       "video_code": "pa4ddlt",
       "title": "فیلم/جزئیات تعطیلی ادارات تهران در روز چهارشنبه از زبان سخنگوی دولت",
@@ -129961,44 +129999,6 @@
             "زنده"
           ],
           "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T15:07:03.098Z"
-    },
-    "rVQxVGt": {
-      "video_code": "rVQxVGt",
-      "title": "اجرای زنده آهنگ عاشقانه فرزاد فرزین",
-      "sender_name": "Sanaz",
-      "category_id": 9,
-      "duration": 37,
-      "visit_count": 39,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T15:06:24.595Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T15:06:24.595Z",
-          "value": 39
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "نتایج زنده",
-          "trendTitle": "نتایج زنده",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 06:30:00 -0800",
-          "trendKeywords": [
-            "نتایج",
-            "زنده"
-          ],
-          "page": 3
         }
       ],
       "lastTrendMatchedAt": "2026-12-12T15:07:03.098Z"
@@ -145281,64 +145281,6 @@
             "منجزی"
           ],
           "page": 2
-        },
-        {
-          "query": "سریال پایتخت",
-          "trendTitle": "سریال پایتخت ۸",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 20 Dec 2026 08:20:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "پایتخت"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-20T18:05:12.432Z",
-      "commentMetricHistory": []
-    },
-    "NUtyP4f": {
-      "video_code": "NUtyP4f",
-      "title": "کلیپ عاشقانه خاطره ها که نمیمیرن:)🥲❤️ پایتخت 7",
-      "sender_name": "محمد ارسام",
-      "category_id": 4,
-      "duration": 14,
-      "visit_count": 34,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T18:04:47.091Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T13:16:01.109Z",
-          "value": 31
-        },
-        {
-          "at": "2026-12-20T16:52:00.557Z",
-          "value": 34
-        },
-        {
-          "at": "2026-12-20T18:04:47.091Z",
-          "value": 34
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال پایتخت",
-          "trendTitle": "سریال پایتخت",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 13 Dec 2026 04:50:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "پایتخت"
-          ],
-          "page": 1
         },
         {
           "query": "سریال پایتخت",
@@ -177739,53 +177681,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-16T19:15:33.188Z"
     },
-    "Gfrmgxq": {
-      "video_code": "Gfrmgxq",
-      "title": "مسعود جلالوند....سفر بخیر مسافرم.....",
-      "sender_name": "وحید",
-      "category_id": 22,
-      "duration": 274,
-      "visit_count": 39,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-15T08:56:25.968Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T05:55:57.756Z",
-          "value": 39
-        },
-        {
-          "at": "2026-12-15T07:16:00.740Z",
-          "value": 39
-        },
-        {
-          "at": "2026-12-15T08:56:25.968Z",
-          "value": 39
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مسعود شصتچی",
-          "trendTitle": "مسعود شصتچی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 21:10:00 -0800",
-          "trendKeywords": [
-            "مسعود",
-            "شصتچی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T08:56:57.697Z"
-    },
     "XfeIqif": {
       "video_code": "XfeIqif",
       "title": "کلیپ طنز رئیس جمهور مسعود پزشکیان وقتی که تو خونه اش میگه من با کاپشن و لباس میخوابم",
@@ -199086,44 +198981,6 @@
         {
           "at": "2026-12-16T04:58:38.155Z",
           "value": 71
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "حمایت",
-          "trendTitle": "حمایت",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 15 Dec 2026 20:40:00 -0800",
-          "trendKeywords": [
-            "حمایت"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-16T04:59:10.730Z"
-    },
-    "NJCksSq": {
-      "video_code": "NJCksSq",
-      "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم باز از ما حمایت کنید (342)",
-      "sender_name": "فیلو باز",
-      "category_id": 21,
-      "duration": 19,
-      "visit_count": 39,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T04:58:38.155Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-16T04:58:38.155Z",
-          "value": 39
         }
       ],
       "playMetricHistory": [],
@@ -231378,10 +231235,10 @@
       "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
       "category_id": 1,
       "duration": 105,
-      "visit_count": 26,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T12:05:53.175Z",
+      "visit_count": 28,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:24.508Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231390,6 +231247,10 @@
         {
           "at": "2026-12-18T12:05:53.175Z",
           "value": 26
+        },
+        {
+          "at": "2026-12-20T18:44:24.508Z",
+          "value": 28
         }
       ],
       "playMetricHistory": [],
@@ -231410,7 +231271,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T12:05:57.413Z"
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.973Z"
     },
     "qHfDBbM": {
       "video_code": "qHfDBbM",
@@ -237811,44 +237672,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-19T09:07:31.977Z"
     },
-    "4ni3JVO": {
-      "video_code": "4ni3JVO",
-      "title": "داستان های هوش مصنوعی 3",
-      "sender_name": "x._.zahra79._.x",
-      "category_id": 2,
-      "duration": 88,
-      "visit_count": 39,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:07:19.492Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-19T09:07:19.492Z",
-          "value": 39
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "تلماسه ۳",
-          "trendTitle": "تلماسه ۳",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 19 Dec 2026 00:30:00 -0800",
-          "trendKeywords": [
-            "تلماسه"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-19T09:07:31.977Z"
-    },
     "T5TbGYE": {
       "video_code": "T5TbGYE",
       "title": "فصل 3 قسمت 6 سریال فرام - From با زیرنویس فارسی",
@@ -238551,44 +238374,6 @@
         {
           "at": "2026-12-19T09:07:22.921Z",
           "value": 46
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "تلماسه ۳",
-          "trendTitle": "تلماسه ۳",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 19 Dec 2026 00:30:00 -0800",
-          "trendKeywords": [
-            "تلماسه"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-19T09:07:31.978Z"
-    },
-    "w5DtcaG": {
-      "video_code": "w5DtcaG",
-      "title": "فصل 3 قسمت 9 سریال بریکینگ بد - Breaking Bad با زیرنویس فارسی",
-      "sender_name": "سایت بی صدا",
-      "category_id": 3,
-      "duration": 2830,
-      "visit_count": 39,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:07:22.921Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-19T09:07:22.921Z",
-          "value": 39
         }
       ],
       "playMetricHistory": [],
@@ -248198,7 +247983,7 @@
       "visit_count": 98,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-20T17:34:42.705Z",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:25.967Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -248210,6 +247995,10 @@
         },
         {
           "at": "2026-12-20T17:34:42.705Z",
+          "value": 98
+        },
+        {
+          "at": "2026-12-20T18:44:25.967Z",
           "value": 98
         }
       ],
@@ -248230,7 +248019,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T17:34:55.361Z"
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.976Z"
     },
     "sKwOx2C": {
       "video_code": "sKwOx2C",
@@ -248241,7 +248030,7 @@
       "visit_count": 97,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-20T17:34:42.705Z",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:25.967Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -248253,6 +248042,10 @@
         },
         {
           "at": "2026-12-20T17:34:42.705Z",
+          "value": 97
+        },
+        {
+          "at": "2026-12-20T18:44:25.967Z",
           "value": 97
         }
       ],
@@ -248273,7 +248066,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T17:34:55.361Z"
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.976Z"
     },
     "M4NN20C": {
       "video_code": "M4NN20C",
@@ -249917,63 +249710,64 @@
       ],
       "lastTrendMatchedAt": "2026-12-20T18:05:12.434Z"
     },
-    "DcAALs9": {
-      "video_code": "DcAALs9",
-      "title": "قسمت ۱۱۶(فصل دوم)سریال ترکی خلیفه/دوبله فارسی",
+    "8n4v3yI": {
+      "video_code": "8n4v3yI",
+      "title": "سینمایی آخرین پرواز",
+      "sender_name": "FILM_SERYAL_KARAJ",
+      "category_id": 3,
+      "duration": 4615,
+      "visit_count": 187,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T18:44:36.798Z",
+          "value": 187
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فیلم آخرین پرواز",
+          "trendTitle": "فیلم آخرین پرواز",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
+          "trendKeywords": [
+            "فیلم",
+            "آخرین",
+            "پرواز"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.978Z"
+    },
+    "yxGDB8x": {
+      "video_code": "yxGDB8x",
+      "title": "فیلم/ پرواز خودروی پرنده بدون بال",
       "sender_name": "امیرسالم",
       "category_id": 3,
-      "duration": 2845,
-      "visit_count": 38,
+      "duration": 19,
+      "visit_count": 198,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T17:34:38.741Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-20T17:34:38.741Z",
-          "value": 38
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمد خلیفه",
-          "trendTitle": "محمد خلیفه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 20 Dec 2026 08:00:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "خلیفه"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-20T17:34:55.358Z"
-    },
-    "WwV6YzQ": {
-      "video_code": "WwV6YzQ",
-      "title": "سریال ترکی امام محمد غزالی - قسمت ۸ - دوبله فارسی",
-      "sender_name": "🍿فری تایم | freetime 🎬🎧",
-      "category_id": 3,
-      "duration": 3308,
-      "visit_count": 45,
-      "create_date": " ۴ هفته پیش",
-      "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T17:34:38.741Z",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:36.798Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
         {
-          "at": "2026-12-20T17:34:38.741Z",
-          "value": 45
+          "at": "2026-12-20T18:44:36.798Z",
+          "value": 198
         }
       ],
       "playMetricHistory": [],
@@ -249982,37 +249776,38 @@
       "favoriteMetricHistory": [],
       "globalTrendSearchMatches": [
         {
-          "query": "محمد خلیفه",
-          "trendTitle": "محمد خلیفه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 20 Dec 2026 08:00:00 -0800",
+          "query": "فیلم آخرین پرواز",
+          "trendTitle": "فیلم آخرین پرواز",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
           "trendKeywords": [
-            "محمد",
-            "خلیفه"
+            "فیلم",
+            "آخرین",
+            "پرواز"
           ],
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T17:34:55.359Z"
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.978Z"
     },
-    "zNYNXRC": {
-      "video_code": "zNYNXRC",
-      "title": "سریال ترکی ( امام محمد غزالی ۲۰۲۶ ) قسمت ۱ دوبله فارسی",
-      "sender_name": "کانال فیلم سریال انیمیشن",
+    "ry2OhTa": {
+      "video_code": "ry2OhTa",
+      "title": "فیلم سینمایی آخرین فرصت با دوبله فارسی هیجان انگیز اکشن ماجراجویی و جنگی",
+      "sender_name": "شهیده فروتن نیا",
       "category_id": 3,
-      "duration": 3908,
-      "visit_count": 32,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T17:34:45.134Z",
+      "duration": 5804,
+      "visit_count": 70,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:36.798Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
         {
-          "at": "2026-12-20T17:34:45.134Z",
-          "value": 32
+          "at": "2026-12-20T18:44:36.798Z",
+          "value": 70
         }
       ],
       "playMetricHistory": [],
@@ -250021,37 +249816,38 @@
       "favoriteMetricHistory": [],
       "globalTrendSearchMatches": [
         {
-          "query": "محمد خلیفه",
-          "trendTitle": "محمد خلیفه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 20 Dec 2026 08:00:00 -0800",
+          "query": "فیلم آخرین پرواز",
+          "trendTitle": "فیلم آخرین پرواز",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
           "trendKeywords": [
-            "محمد",
-            "خلیفه"
+            "فیلم",
+            "آخرین",
+            "پرواز"
           ],
-          "page": 4
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T17:34:55.360Z"
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.978Z"
     },
-    "7wt67BP": {
-      "video_code": "7wt67BP",
-      "title": "جوک خنده دار گاهی اوقات آدم با یک اشتباه نوزده نمیشه،صفر میشه 👌😞 سکانسی از پایتخت۷",
-      "sender_name": "رنگارنگ فالو_فالو  ifilo.net",
-      "category_id": 6,
-      "duration": 14,
-      "visit_count": 31,
+    "8FqDn5w": {
+      "video_code": "8FqDn5w",
+      "title": "فیلم/ پرواز خودروی پرنده بدون بال",
+      "sender_name": "امیر",
+      "category_id": 3,
+      "duration": 19,
+      "visit_count": 81,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T18:04:47.091Z",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:36.798Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
         {
-          "at": "2026-12-20T18:04:47.091Z",
-          "value": 31
+          "at": "2026-12-20T18:44:36.798Z",
+          "value": 81
         }
       ],
       "playMetricHistory": [],
@@ -250060,20 +249856,381 @@
       "favoriteMetricHistory": [],
       "globalTrendSearchMatches": [
         {
-          "query": "سریال پایتخت",
-          "trendTitle": "سریال پایتخت ۸",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 20 Dec 2026 08:20:00 -0800",
+          "query": "فیلم آخرین پرواز",
+          "trendTitle": "فیلم آخرین پرواز",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
           "trendKeywords": [
-            "سریال",
-            "پایتخت"
+            "فیلم",
+            "آخرین",
+            "پرواز"
           ],
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T18:05:12.432Z"
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.978Z"
+    },
+    "42okFkM": {
+      "video_code": "42okFkM",
+      "title": "`دانلود فیلم سینمایی آخرین آدم کش ها` 2026 The Last Assassinsبازیر نویس فارسی🔥🎬",
+      "sender_name": "The film max",
+      "category_id": 3,
+      "duration": 4974,
+      "visit_count": 139,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:36.798Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T18:44:36.798Z",
+          "value": 139
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فیلم آخرین پرواز",
+          "trendTitle": "فیلم آخرین پرواز",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
+          "trendKeywords": [
+            "فیلم",
+            "آخرین",
+            "پرواز"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.978Z"
+    },
+    "lO9qzmu": {
+      "video_code": "lO9qzmu",
+      "title": "فیلم آخرین آدمکش ها The Last Assassins زیرنویس فارسی",
+      "sender_name": "امیر",
+      "category_id": 3,
+      "duration": 4974,
+      "visit_count": 159,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:38.533Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T18:44:38.533Z",
+          "value": 159
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فیلم آخرین پرواز",
+          "trendTitle": "فیلم آخرین پرواز",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
+          "trendKeywords": [
+            "فیلم",
+            "آخرین",
+            "پرواز"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.978Z"
+    },
+    "KBXuams": {
+      "video_code": "KBXuams",
+      "title": "فیلم آخرین آدمکش ها The Last Assassins زیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 4974,
+      "visit_count": 77,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:38.533Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T18:44:38.533Z",
+          "value": 77
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فیلم آخرین پرواز",
+          "trendTitle": "فیلم آخرین پرواز",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
+          "trendKeywords": [
+            "فیلم",
+            "آخرین",
+            "پرواز"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.978Z"
+    },
+    "oBvT7mW": {
+      "video_code": "oBvT7mW",
+      "title": "فیلم سینمایی تنها بازمانده پرواز 119",
+      "sender_name": "فیلم و سریال",
+      "category_id": 3,
+      "duration": 4895,
+      "visit_count": 84,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:40.165Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T18:44:40.165Z",
+          "value": 84
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فیلم آخرین پرواز",
+          "trendTitle": "فیلم آخرین پرواز",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
+          "trendKeywords": [
+            "فیلم",
+            "آخرین",
+            "پرواز"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.979Z"
+    },
+    "ZTt5bGQ": {
+      "video_code": "ZTt5bGQ",
+      "title": "فیلم ترسناک آخرین خانه | زیرنویس فارسی | The last house",
+      "sender_name": "آتی گرام",
+      "category_id": 3,
+      "duration": 6574,
+      "visit_count": 63,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:45.279Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T18:44:45.279Z",
+          "value": 63
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فیلم آخرین پرواز",
+          "trendTitle": "فیلم آخرین پرواز",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
+          "trendKeywords": [
+            "فیلم",
+            "آخرین",
+            "پرواز"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.982Z"
+    },
+    "JaF3O1K": {
+      "video_code": "JaF3O1K",
+      "title": "فیلم ترسناک آخرین خانه 2026 دوبله فارسی بدون حذفیات | The Last House",
+      "sender_name": "FilmZino",
+      "category_id": 3,
+      "duration": 6730,
+      "visit_count": 107,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:45.279Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T18:44:45.279Z",
+          "value": 107
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فیلم آخرین پرواز",
+          "trendTitle": "فیلم آخرین پرواز",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
+          "trendKeywords": [
+            "فیلم",
+            "آخرین",
+            "پرواز"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.982Z"
+    },
+    "FdOR35h": {
+      "video_code": "FdOR35h",
+      "title": "فیلم/ آخرین وضعیت پرونده ساعدی نیا از زبان رئیس دادگستری قم",
+      "sender_name": "امیر",
+      "category_id": 1,
+      "duration": 9,
+      "visit_count": 77,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:46.494Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T18:44:46.494Z",
+          "value": 77
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فیلم آخرین پرواز",
+          "trendTitle": "فیلم آخرین پرواز",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
+          "trendKeywords": [
+            "فیلم",
+            "آخرین",
+            "پرواز"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.983Z"
+    },
+    "66xQi0u": {
+      "video_code": "66xQi0u",
+      "title": "فیلم ترسناک آخرین خانه دوبله فارسی - 2026 The Last House.mp4",
+      "sender_name": "AHIL",
+      "category_id": 3,
+      "duration": 6530,
+      "visit_count": 68,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:48.853Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T18:44:48.853Z",
+          "value": 68
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فیلم آخرین پرواز",
+          "trendTitle": "فیلم آخرین پرواز",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
+          "trendKeywords": [
+            "فیلم",
+            "آخرین",
+            "پرواز"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.984Z"
+    },
+    "x7vpEd8": {
+      "video_code": "x7vpEd8",
+      "title": "طوفان چامپی در تایوان برق صدها هزار خانوار را قطع کرد و صدها پرواز را لغو کرد + فیلم",
+      "sender_name": "امیر",
+      "category_id": 3,
+      "duration": 45,
+      "visit_count": 87,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T18:44:56.177Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T18:44:56.177Z",
+          "value": 87
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فیلم آخرین پرواز",
+          "trendTitle": "فیلم آخرین پرواز",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 10:10:00 -0800",
+          "trendKeywords": [
+            "فیلم",
+            "آخرین",
+            "پرواز"
+          ],
+          "page": 12
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T18:45:00.986Z"
     }
   },
-  "totalPagesFetched": 65034,
-  "totalVideosSeen": 821428
+  "totalPagesFetched": 65074,
+  "totalVideosSeen": 821838
 }
