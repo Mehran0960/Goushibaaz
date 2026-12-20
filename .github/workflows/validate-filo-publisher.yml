@@ -52,6 +52,10 @@ on:
       - "scripts/import_trend_intelligence.cjs"
       - "scripts/trend_intelligence/**"
       - "scripts/synchronized_scheduler.cjs"
+      - "scripts/test_synchronized_scheduler.cjs"
+      - "scripts/share_filo_links.cjs"
+      - "scripts/test_share_filo_links.cjs"
+      - ".github/workflows/share-filo-links.yml"
       - "scripts/quality_rank.cjs"
       - "scripts/test_quality_rank.cjs"
       - "scripts/media_format.cjs"
@@ -123,6 +127,9 @@ jobs:
           node --check scripts/test_archive_search.cjs
           node --check scripts/import_trend_intelligence.cjs
           node --check scripts/synchronized_scheduler.cjs
+          node --check scripts/test_synchronized_scheduler.cjs
+          node --check scripts/share_filo_links.cjs
+          node --check scripts/test_share_filo_links.cjs
           node --check scripts/quality_rank.cjs
           node --check scripts/test_quality_rank.cjs
           node --check scripts/trend_discovery.cjs
@@ -149,6 +156,8 @@ jobs:
           node scripts/test_trend_discovery.cjs
           node scripts/test_filo_upload_throttle.cjs
           node scripts/test_filo_external_ingest_due.cjs
+          node scripts/test_synchronized_scheduler.cjs
+          node scripts/test_share_filo_links.cjs
           node scripts/test_filo_upload_throttle.cjs
           node scripts/test_filo_external_ingest_due.cjs
       - name: Validate destination wiring and publishing-policy invariants
@@ -178,7 +187,11 @@ jobs:
           assert.ok(policy.platform_profiles && policy.platform_profiles.filo);
           console.log('CONTENT_POLICY_JSON_OK');
           NODE
-          check_contains .github/workflows/dispatch-short-publishers.yml '    - cron: "*/20 * * * *"'
+          check_contains .github/workflows/dispatch-short-publishers.yml '    - cron: "*/5 * * * *"'
+          check_contains scripts/synchronized_scheduler.cjs 'const MIN_DISPATCH_INTERVAL_MINUTES = 10;'
+          check_contains scripts/synchronized_scheduler.cjs 'const MAX_DISPATCH_INTERVAL_MINUTES = 15;'
+          check_contains .github/workflows/share-filo-links.yml '    - cron: "*/5 * * * *"'
+          check_contains scripts/share_filo_links.cjs 'const MIN_INTERVAL_MS = 30 * 60 * 1000;'
           check_contains scripts/synchronized_scheduler.cjs 'const MAX_DESTINATION_STARTS_PER_UTC_DAY = 1200;'
           check_contains scripts/synchronized_scheduler.cjs 'const FUTURE_PLATFORM_RESERVE = 3 + OPTIONAL_DESTINATION_RESERVE;'
           check_contains scripts/synchronized_scheduler.cjs 'const INTERVALS = [5, 8, 10, 15'
