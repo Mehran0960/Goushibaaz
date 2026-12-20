@@ -3,6 +3,7 @@
 const assert = require('node:assert/strict');
 const {
   intervalForPressure,
+  clampLegacyNextDueAt,
   MIN_DISPATCH_INTERVAL_MINUTES,
   MAX_DISPATCH_INTERVAL_MINUTES
 } = require('./synchronized_scheduler.cjs');
@@ -31,5 +32,23 @@ const highPressure = intervalForPressure({
 assert.equal(highPressure.selected, 15);
 assert.ok(highPressure.selected <= MAX_DISPATCH_INTERVAL_MINUTES);
 assert.ok(highPressure.projectedStartsAtSelected <= 1200);
+
+const legacyLastDispatch = now - 5 * 60 * 1000;
+const legacyState = {
+  lastDispatchAt: new Date(legacyLastDispatch).toISOString(),
+  nextDueAt: new Date(legacyLastDispatch + 30 * 60 * 1000).toISOString()
+};
+assert.equal(clampLegacyNextDueAt(legacyState, now), true);
+assert.equal(
+  legacyState.nextDueAt,
+  new Date(legacyLastDispatch + MAX_DISPATCH_INTERVAL_MINUTES * 60 * 1000).toISOString()
+);
+assert.equal(legacyState.lastDecision, 'clamped_legacy_next_due_to_new_interval_ceiling');
+
+const alreadyCappedState = {
+  lastDispatchAt: new Date(legacyLastDispatch).toISOString(),
+  nextDueAt: new Date(legacyLastDispatch + 10 * 60 * 1000).toISOString()
+};
+assert.equal(clampLegacyNextDueAt(alreadyCappedState, now), false);
 
 console.log('FILO_SYNCHRONIZED_SCHEDULER_CADENCE_TESTS_OK');
