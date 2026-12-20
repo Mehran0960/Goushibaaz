@@ -115,8 +115,8 @@ const ACCOUNT_REPUBLISH_QUOTA_COOLDOWN_MS = 24 * 60 * 60 * 1000;
 const ACCOUNT_QUOTA_403_PROBE_INTERVAL_MS = 12 * 60 * 60 * 1000;
 const MIN_PUBLISH_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
 // A five-minute poll can finish its discovery pass just before a due publication slot.
-// Wait up to four minutes for that imminent slot; longer waits defer to the next poll.
-const MAX_PACING_WAIT_MS = 4 * 60 * 1000;
+// Wait through the full polling window for that imminent slot; longer waits defer to the next poll.
+const MAX_PACING_WAIT_MS = 5 * 60 * 1000;
 const MAX_DETAIL_CHECKS = 90;
 // Up to four fresh, explicitly republish-enabled items may be probed for
 // missing detail counters. This is observation only, never publish authorization.
