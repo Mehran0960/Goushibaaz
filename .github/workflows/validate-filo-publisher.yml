@@ -364,7 +364,7 @@ jobs:
           check_contains scripts/filo_native_republish.cjs 'internalDailyCap: DEFAULT_MAX_DAILY_PUBLICATIONS'
           check_contains scripts/test_filo_native_republish.cjs 'licensed external uploads must count toward the shared rolling 24-hour account allowance'
           check_contains scripts/test_filo_external_ingest_due.cjs "The licensed lane shares the native account's 40-minute gap and 36-operation cap."
-          check_contains scripts/test_filo_external_ingest_due.cjs 'externalOver36.due, true'
+          check_contains scripts/test_filo_external_ingest_due.cjs 'externalAtCap.due, false'
           check_contains scripts/filo_publish_cc0.cjs 'buildTrendSearches(undefined, { limit: 4 })'
           check_contains scripts/rubika_publish_cc0.cjs 'rotateSearchBatch'
           check_contains scripts/quality_rank.cjs 'observed_trend_title_overlap'
