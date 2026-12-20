@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-20T13:24:29.673Z",
-  "trendsFetchedAt": "2026-12-20T13:24:03.563Z",
+  "updatedAt": "2026-12-20T13:45:26.912Z",
+  "trendsFetchedAt": "2026-12-20T13:44:24.688Z",
   "trends": [
     {
       "title": "تعطیلی سه شنبه",
@@ -11,51 +11,71 @@
         "سه",
         "شنبه"
       ],
-      "traffic": 2000,
+      "traffic": 5000,
       "publishedAt": "Sun, 20 Dec 2026 04:30:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
     },
     {
-      "title": "نیمسال تحصیلی",
+      "title": "صندوق بازنشستگی کشوری",
       "keywords": [
-        "نیمسال",
-        "تحصیلی"
+        "صندوق",
+        "بازنشستگی",
+        "کشوری"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "مجوز حرفه ای پرسپولیس",
+      "keywords": [
+        "مجوز",
+        "حرفه",
+        "ای",
+        "پرسپولیس"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "تقویم دی ۱۴۰۵",
+      "keywords": [
+        "تقویم",
+        "دی",
+        "۱۴۰۵"
       ],
       "traffic": 500,
-      "publishedAt": "Sun, 20 Dec 2026 02:40:00 -0800",
-      "ageHours": 2.7
+      "publishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "صفادشت",
       "keywords": [
         "صفادشت"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Sun, 20 Dec 2026 04:50:00 -0800",
+      "ageHours": 0.9
+    },
+    {
+      "title": "فارس",
+      "keywords": [
+        "فارس"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
       "ageHours": 0.6
     },
     {
-      "title": "لاهوتی",
+      "title": "لیلا پاشایی",
       "keywords": [
-        "لاهوتی"
+        "لیلا",
+        "پاشایی"
       ],
-      "traffic": 200,
-      "publishedAt": "Sun, 20 Dec 2026 04:00:00 -0800",
-      "ageHours": 1.4
-    },
-    {
-      "title": "بازی جی تی ای gta vi",
-      "keywords": [
-        "بازی",
-        "جی",
-        "تی",
-        "ای",
-        "gta",
-        "vi"
-      ],
-      "traffic": 200,
-      "publishedAt": "Sun, 20 Dec 2026 04:00:00 -0800",
-      "ageHours": 1.4
+      "traffic": 100,
+      "publishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "امید عالیشاه",
@@ -65,17 +85,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 20 Dec 2026 04:30:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "هادی ساعی",
-      "keywords": [
-        "هادی",
-        "ساعی"
-      ],
-      "traffic": 100,
-      "publishedAt": "Sun, 20 Dec 2026 04:00:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.2
     }
   ],
   "queries": {
@@ -979,101 +989,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-18T19:06:31.047Z"
     },
-    "بحران انرژی": {
-      "query": "بحران انرژی",
-      "normalized": "بحران انرژی",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 22,
-      "videosSeen": 338,
-      "createdAt": "2026-12-17T11:04:52.724Z",
-      "lastAttemptAt": "2026-12-17T12:25:39.385Z",
-      "lastError": null,
-      "trendTitle": "بحران انرژی",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 17 Dec 2026 02:30:00 -0800",
-      "trendKeywords": [
-        "بحران",
-        "انرژی"
-      ],
-      "lastTrendSeenAt": "2026-12-17T13:24:37.731Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-17T12:25:39.385Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-17T12:25:39.385Z"
-    },
-    "تهدید": {
-      "query": "تهدید",
-      "normalized": "تهدید",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 376,
-      "createdAt": "2026-12-17T11:04:52.724Z",
-      "lastAttemptAt": "2026-12-17T12:25:39.390Z",
-      "lastError": null,
-      "trendTitle": "تهدید",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 17 Dec 2026 02:40:00 -0800",
-      "trendKeywords": [
-        "تهدید"
-      ],
-      "lastTrendSeenAt": "2026-12-17T13:24:37.731Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-17T12:25:39.390Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-17T12:25:39.390Z"
-    },
-    "بحران انرژی در ایران مخالفت برخی نظامیان آمریکایی با جنگ و اخراج مهاجران ایرانی": {
-      "query": "بحران انرژی در ایران، مخالفت برخی نظامیان آمریکایی با جنگ و اخراج مهاجران ایرانی",
-      "normalized": "بحران انرژی در ایران مخالفت برخی نظامیان آمریکایی با جنگ و اخراج مهاجران ایرانی",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-17T11:24:41.233Z",
-      "lastAttemptAt": "2026-12-17T12:45:07.057Z",
-      "lastError": null,
-      "trendTitle": "بحران انرژی",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 17 Dec 2026 02:30:00 -0800",
-      "trendKeywords": [
-        "بحران",
-        "انرژی"
-      ],
-      "lastTrendSeenAt": "2026-12-17T13:24:37.731Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-17T12:45:07.057Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-17T12:45:07.057Z"
-    },
-    "وحشت جمهوری اسلامی از همبستگی دانشجویان در آستانه سالگرد خونبارترین کشتار خیابانی تاریخ معاصر": {
-      "query": "وحشت جمهوری اسلامی از همبستگی دانشجویان در آستانه سالگرد خونبارترین کشتار خیابانی تاریخ معاصر",
-      "normalized": "وحشت جمهوری اسلامی از همبستگی دانشجویان در آستانه سالگرد خونبارترین کشتار خیابانی تاریخ معاصر",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-17T11:24:41.233Z",
-      "lastAttemptAt": "2026-12-17T12:45:07.057Z",
-      "lastError": null,
-      "trendTitle": "بحران انرژی",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 17 Dec 2026 02:30:00 -0800",
-      "trendKeywords": [
-        "بحران",
-        "انرژی"
-      ],
-      "lastTrendSeenAt": "2026-12-17T13:24:37.731Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-17T12:45:07.057Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-17T12:45:07.057Z"
-    },
     "تراکتور مقابل نساجی مازندران": {
       "query": "تراکتور مقابل نساجی مازندران",
       "normalized": "تراکتور مقابل نساجی مازندران",
@@ -1408,27 +1323,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-19T18:36:36.570Z"
     },
-    "درخواست قانون گذاران آمریکایی برای مقابله با اسلام هراسی": {
-      "query": "درخواست قانون‌گذاران آمریکایی برای مقابله با اسلام‌هراسی",
-      "normalized": "درخواست قانون گذاران آمریکایی برای مقابله با اسلام هراسی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-17T12:24:53.148Z",
-      "lastAttemptAt": "2026-12-17T12:25:39.399Z",
-      "lastError": null,
-      "trendTitle": "تهدید",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 17 Dec 2026 02:40:00 -0800",
-      "trendKeywords": [
-        "تهدید"
-      ],
-      "lastTrendSeenAt": "2026-12-17T13:24:37.731Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-17T12:25:39.399Z"
-    },
     "گزارش زنده تراکتور 0 0 نساجی": {
       "query": "گزارش زنده؛ تراکتور 0-0 نساجی",
       "normalized": "گزارش زنده تراکتور 0 0 نساجی",
@@ -1454,29 +1348,6 @@
       "completedAt": "2026-12-17T13:45:59.265Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-17T13:45:59.265Z"
-    },
-    "سهراب به مدیران استقلال لیست داد": {
-      "query": "سهراب به مدیران استقلال لیست داد",
-      "normalized": "سهراب به مدیران استقلال لیست داد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-17T12:44:42.855Z",
-      "lastAttemptAt": "2026-12-17T12:45:07.057Z",
-      "lastError": null,
-      "trendTitle": "سردار ازمون استقلال",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Thu, 17 Dec 2026 03:20:00 -0800",
-      "trendKeywords": [
-        "سردار",
-        "ازمون",
-        "استقلال"
-      ],
-      "lastTrendSeenAt": "2026-12-17T13:24:37.731Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-17T12:45:07.057Z"
     },
     "احکام انضباطی جدید کنفدراسیون فوتبال آسیا باشگاه استقلال و مدافع تراکتور جریمه شدند": {
       "query": "احکام انضباطی جدید کنفدراسیون فوتبال آسیا؛ باشگاه استقلال و مدافع تراکتور جریمه شدند",
@@ -1524,27 +1395,6 @@
       "completedAt": "2026-12-18T02:25:51.696Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-18T02:25:51.696Z"
-    },
-    "تهدید ۲۵ مسجد و مدرسه اسلامی در انگلیس پلیس تدابیر امنیتی را تشدید کرد": {
-      "query": "تهدید ۲۵ مسجد و مدرسه اسلامی در انگلیس؛ پلیس تدابیر امنیتی را تشدید کرد",
-      "normalized": "تهدید ۲۵ مسجد و مدرسه اسلامی در انگلیس پلیس تدابیر امنیتی را تشدید کرد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-17T13:04:54.339Z",
-      "lastAttemptAt": "2026-12-17T13:05:30.755Z",
-      "lastError": null,
-      "trendTitle": "تهدید",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 17 Dec 2026 02:40:00 -0800",
-      "trendKeywords": [
-        "تهدید"
-      ],
-      "lastTrendSeenAt": "2026-12-17T13:24:37.731Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-17T13:05:30.755Z"
     },
     "وضعیت عجیب ورزشگاه خانگی شمس آذر در روز برفی قزوین هیات فوتبال کاور داشت ولی استفاده نکرد": {
       "query": "وضعیت عجیب ورزشگاه خانگی شمس‌آذر در روز برفی قزوین؛ هیات فوتبال کاور داشت ولی استفاده نکرد!",
@@ -13333,23 +13183,25 @@
       "normalized": "افزایش 3 میلیونی دریافتی کارمندان در آذر ماه بدون اعتبار جدید دولت",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-18T21:04:50.744Z",
-      "lastAttemptAt": "2026-12-19T12:25:18.437Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.740Z",
       "lastError": null,
-      "trendTitle": "بخشنامه",
+      "trendTitle": "صندوق بازنشستگی کشوری",
       "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
-        "بخشنامه"
+        "صندوق",
+        "بازنشستگی",
+        "کشوری"
       ],
-      "lastTrendSeenAt": "2026-12-19T12:24:50.657Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T12:25:18.437Z",
+      "completedAt": "2026-12-20T13:45:25.740Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T12:25:18.437Z"
+      "lastRefreshAt": "2026-12-20T13:45:25.740Z"
     },
     "جهانبخش پازوکی درگذشت ترانه سازی که تار و پود شعر و آهنگ را به هم بافت": {
       "query": "جهانبخش پازوکی درگذشت؛ ترانه‌سازی که تار و پود شعر و آهنگ را به هم بافت",
@@ -16242,7 +16094,7 @@
         "امید",
         "عالیشاه"
       ],
-      "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T13:05:26.396Z",
@@ -16288,7 +16140,7 @@
         "امید",
         "عالیشاه"
       ],
-      "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T13:05:26.397Z",
@@ -16462,23 +16314,25 @@
       "normalized": "بخشنامه افزایش ۳ میلیون تومانی حقوق کارکنان و بازنشستگان ابلاغ شد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-19T12:04:46.711Z",
-      "lastAttemptAt": "2026-12-19T13:25:46.789Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.740Z",
       "lastError": null,
-      "trendTitle": "بخشنامه",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sat, 19 Dec 2026 03:30:00 -0800",
+      "trendTitle": "صندوق بازنشستگی کشوری",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
-        "بخشنامه"
+        "صندوق",
+        "بازنشستگی",
+        "کشوری"
       ],
-      "lastTrendSeenAt": "2026-12-19T13:24:48.833Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T13:25:46.789Z",
+      "completedAt": "2026-12-20T13:45:25.740Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T13:25:46.789Z"
+      "lastRefreshAt": "2026-12-20T13:45:25.740Z"
     },
     "پیام تسلیت رهبر معظم انقلاب در پی ارتحال حضرت آیت الله سی د محسن خر ازی": {
       "query": "پیام تسلیت رهبر معظم انقلاب در پی ارتحال حضرت آیت‌الله سیّد محسن خرّازی",
@@ -17998,7 +17852,7 @@
         "تحصیلی"
       ],
       "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T12:25:28.367Z",
       "refreshOnly": false,
@@ -18229,26 +18083,26 @@
       "normalized": "مجوز حرفه ای پرسپولیس",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 22,
+      "pagesFetched": 7,
+      "videosSeen": 33,
       "createdAt": "2026-12-19T15:24:52.251Z",
-      "lastAttemptAt": "2026-12-19T16:45:30.227Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.741Z",
       "lastError": null,
       "trendTitle": "مجوز حرفه ای پرسپولیس",
       "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 19 Dec 2026 07:00:00 -0800",
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "مجوز",
         "حرفه",
         "ای",
         "پرسپولیس"
       ],
-      "lastTrendSeenAt": "2026-12-19T17:05:00.074Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T16:45:30.227Z",
+      "completedAt": "2026-12-20T13:45:25.741Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T16:45:30.227Z"
+      "lastRefreshAt": "2026-12-20T13:45:25.741Z"
     },
     "انتقال وجه": {
       "query": "انتقال وجه",
@@ -23698,7 +23552,7 @@
         "تحصیلی"
       ],
       "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T12:25:28.377Z",
       "refreshOnly": false,
@@ -23722,7 +23576,7 @@
         "تحصیلی"
       ],
       "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T12:25:28.377Z",
       "refreshOnly": false,
@@ -24060,7 +23914,7 @@
         "vi"
       ],
       "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T12:25:28.381Z"
     },
@@ -24086,7 +23940,7 @@
         "vi"
       ],
       "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T12:25:28.394Z"
     },
@@ -24112,7 +23966,7 @@
         "vi"
       ],
       "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T12:25:28.394Z"
     },
@@ -24133,7 +23987,7 @@
         "لاهوتی"
       ],
       "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T12:25:28.395Z"
     },
@@ -24154,7 +24008,7 @@
         "لاهوتی"
       ],
       "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T12:25:28.395Z"
     },
@@ -24175,7 +24029,7 @@
         "لاهوتی"
       ],
       "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T12:25:28.395Z"
     },
@@ -24197,7 +24051,7 @@
         "ساعی"
       ],
       "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T12:25:28.402Z"
     },
@@ -24219,7 +24073,7 @@
         "ساعی"
       ],
       "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T12:25:28.402Z"
     },
@@ -24241,7 +24095,7 @@
         "ساعی"
       ],
       "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T12:25:28.402Z"
     },
@@ -24278,14 +24132,14 @@
       "lastAttemptAt": "2026-12-20T13:05:26.406Z",
       "lastError": null,
       "trendTitle": "تعطیلی سه شنبه",
-      "trendTraffic": 2000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Sun, 20 Dec 2026 04:30:00 -0800",
       "trendKeywords": [
         "تعطیلی",
         "سه",
         "شنبه"
       ],
-      "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T13:05:26.406Z"
@@ -24309,7 +24163,7 @@
         "شنبه"
       ],
       "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T13:05:26.406Z"
     },
@@ -24324,15 +24178,15 @@
       "lastAttemptAt": "2026-12-20T13:05:26.406Z",
       "lastError": null,
       "trendTitle": "تعطیلی سه شنبه",
-      "trendTraffic": 1000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Sun, 20 Dec 2026 04:30:00 -0800",
       "trendKeywords": [
         "تعطیلی",
         "سه",
         "شنبه"
       ],
-      "lastTrendSeenAt": "2026-12-20T13:04:36.999Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T13:05:26.406Z"
     },
@@ -24353,7 +24207,7 @@
         "امید",
         "عالیشاه"
       ],
-      "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T13:05:26.406Z"
@@ -24369,14 +24223,14 @@
       "lastAttemptAt": "2026-12-20T13:24:28.324Z",
       "lastError": null,
       "trendTitle": "تعطیلی سه شنبه",
-      "trendTraffic": 2000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Sun, 20 Dec 2026 04:30:00 -0800",
       "trendKeywords": [
         "تعطیلی",
         "سه",
         "شنبه"
       ],
-      "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T13:24:28.324Z"
@@ -24392,12 +24246,12 @@
       "lastAttemptAt": "2026-12-20T13:24:28.326Z",
       "lastError": null,
       "trendTitle": "صفادشت",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 20 Dec 2026 04:50:00 -0800",
       "trendKeywords": [
         "صفادشت"
       ],
-      "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T13:24:28.326Z"
@@ -24413,12 +24267,12 @@
       "lastAttemptAt": "2026-12-20T13:24:28.326Z",
       "lastError": null,
       "trendTitle": "صفادشت",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 20 Dec 2026 04:50:00 -0800",
       "trendKeywords": [
         "صفادشت"
       ],
-      "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T13:24:28.326Z"
@@ -24434,15 +24288,284 @@
       "lastAttemptAt": "2026-12-20T13:24:28.326Z",
       "lastError": null,
       "trendTitle": "صفادشت",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 20 Dec 2026 04:50:00 -0800",
       "trendKeywords": [
         "صفادشت"
       ],
-      "lastTrendSeenAt": "2026-12-20T13:24:04.191Z",
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T13:24:28.326Z"
+    },
+    "صندوق بازنشستگی کشوری": {
+      "query": "صندوق بازنشستگی کشوری",
+      "normalized": "صندوق بازنشستگی کشوری",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 4,
+      "videosSeen": 31,
+      "createdAt": "2026-12-20T13:44:25.095Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.742Z",
+      "lastError": null,
+      "trendTitle": "صندوق بازنشستگی کشوری",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "صندوق",
+        "بازنشستگی",
+        "کشوری"
+      ],
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T13:45:25.742Z"
+    },
+    "زخم کاری afc به پرسپولیس مجوزی که نابود شد امتیازاتی که آب می رود": {
+      "query": "زخم کاری «AFC» به پرسپولیس؛ مجوزی که نابود شد، امتیازاتی که آب می‌رود!",
+      "normalized": "زخم کاری afc به پرسپولیس مجوزی که نابود شد امتیازاتی که آب می رود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T13:44:25.095Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.742Z",
+      "lastError": null,
+      "trendTitle": "مجوز حرفه ای پرسپولیس",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "مجوز",
+        "حرفه",
+        "ای",
+        "پرسپولیس"
+      ],
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T13:45:25.742Z"
+    },
+    "ببینید صفر تا صد ابطال مجوز حرفه ای پرسپولیس": {
+      "query": "ببینید| صفر تا صد ابطال مجوز حرفه‌ای پرسپولیس",
+      "normalized": "ببینید صفر تا صد ابطال مجوز حرفه ای پرسپولیس",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T13:44:25.095Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.742Z",
+      "lastError": null,
+      "trendTitle": "مجوز حرفه ای پرسپولیس",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "مجوز",
+        "حرفه",
+        "ای",
+        "پرسپولیس"
+      ],
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T13:45:25.742Z"
+    },
+    "تقویم دی ۱۴۰۵": {
+      "query": "تقویم دی ۱۴۰۵",
+      "normalized": "تقویم دی ۱۴۰۵",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 5,
+      "videosSeen": 58,
+      "createdAt": "2026-12-20T13:44:25.095Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.743Z",
+      "lastError": null,
+      "trendTitle": "تقویم دی ۱۴۰۵",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "تقویم",
+        "دی",
+        "۱۴۰۵"
+      ],
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T13:45:25.743Z"
+    },
+    "تقویم دی ۱۴۰۵ مناسبت ها و تعطیلی ها": {
+      "query": "تقویم دی ۱۴۰۵ + مناسبت ها و تعطیلی ها",
+      "normalized": "تقویم دی ۱۴۰۵ مناسبت ها و تعطیلی ها",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T13:44:25.095Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.743Z",
+      "lastError": null,
+      "trendTitle": "تقویم دی ۱۴۰۵",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "تقویم",
+        "دی",
+        "۱۴۰۵"
+      ],
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T13:45:25.743Z"
+    },
+    "روز پدر ۱۴۰۵ چندم و چند شنبه است تاریخ دقیق روز پدر و روز مرد": {
+      "query": "روز پدر ۱۴۰۵ چندم و چند شنبه است؟؛ تاریخ دقیق روز پدر و روز مرد",
+      "normalized": "روز پدر ۱۴۰۵ چندم و چند شنبه است تاریخ دقیق روز پدر و روز مرد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T13:44:25.095Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.743Z",
+      "lastError": null,
+      "trendTitle": "تقویم دی ۱۴۰۵",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "تقویم",
+        "دی",
+        "۱۴۰۵"
+      ],
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T13:45:25.743Z"
+    },
+    "فارس": {
+      "query": "فارس",
+      "normalized": "فارس",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 293,
+      "createdAt": "2026-12-20T13:44:25.095Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.750Z",
+      "lastError": null,
+      "trendTitle": "فارس",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "فارس"
+      ],
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T13:45:25.750Z"
+    },
+    "کاهش ۸ درصدی تلفات جاده ای شمال فارس طی امسال احداث ۴۸۰ کیلومتر راه روستایی": {
+      "query": "کاهش ۸ درصدی تلفات جاده‌ای شمال فارس طی امسال/ احداث ۴۸۰ کیلومتر راه روستایی",
+      "normalized": "کاهش ۸ درصدی تلفات جاده ای شمال فارس طی امسال احداث ۴۸۰ کیلومتر راه روستایی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T13:44:25.095Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.750Z",
+      "lastError": null,
+      "trendTitle": "فارس",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "فارس"
+      ],
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T13:45:25.750Z"
+    },
+    "استاندار فارس نقش رانندگان در جنگ تحمیلی دوم و سوم بسیار برجسته بود": {
+      "query": "استاندار فارس: نقش رانندگان در جنگ تحمیلی دوم و سوم بسیار برجسته بود",
+      "normalized": "استاندار فارس نقش رانندگان در جنگ تحمیلی دوم و سوم بسیار برجسته بود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T13:44:25.095Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.750Z",
+      "lastError": null,
+      "trendTitle": "فارس",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "trendKeywords": [
+        "فارس"
+      ],
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T13:45:25.750Z"
+    },
+    "لیلا پاشایی": {
+      "query": "لیلا پاشایی",
+      "normalized": "لیلا پاشایی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 261,
+      "createdAt": "2026-12-20T13:44:25.095Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.756Z",
+      "lastError": null,
+      "trendTitle": "لیلا پاشایی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "لیلا",
+        "پاشایی"
+      ],
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T13:45:25.756Z"
+    },
+    "سنندج لیلا پاشایی فعال حقوق زنان به ۲۵ ماه حبس محکوم شد شبکه حقوق بشر کردستان": {
+      "query": "سنندج؛ لیلا پاشایی، فعال حقوق زنان، به ۲۵ ماه حبس محکوم شد – شبکه حقوق بشر کردستان",
+      "normalized": "سنندج لیلا پاشایی فعال حقوق زنان به ۲۵ ماه حبس محکوم شد شبکه حقوق بشر کردستان",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T13:44:25.095Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.756Z",
+      "lastError": null,
+      "trendTitle": "لیلا پاشایی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "لیلا",
+        "پاشایی"
+      ],
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T13:45:25.756Z"
+    },
+    "سنندج لیلا پاشایی فعال حقوق زنان به ۲۵ ماه حبس تعزیری محکوم شد": {
+      "query": "سنندج؛ لیلا پاشایی، فعال حقوق زنان، به ۲۵ ماه حبس تعزیری محکوم شد",
+      "normalized": "سنندج لیلا پاشایی فعال حقوق زنان به ۲۵ ماه حبس تعزیری محکوم شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T13:44:25.095Z",
+      "lastAttemptAt": "2026-12-20T13:45:25.756Z",
+      "lastError": null,
+      "trendTitle": "لیلا پاشایی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+      "trendKeywords": [
+        "لیلا",
+        "پاشایی"
+      ],
+      "lastTrendSeenAt": "2026-12-20T13:44:25.095Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T13:45:25.756Z"
     }
   },
   "items": {
@@ -31401,48 +31524,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-07T07:36:19.635Z"
-    },
-    "KNpMGz6": {
-      "video_code": "KNpMGz6",
-      "title": "خبرگزاری_فارس_به_بازگشت_گلشیفته_فراهانی_مشکوک_شد.mp4",
-      "sender_name": "محمد",
-      "category_id": 1,
-      "duration": 213,
-      "visit_count": 23,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-10T11:06:47.052Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T07:36:09.353Z",
-          "value": 22
-        },
-        {
-          "at": "2026-12-10T11:06:47.052Z",
-          "value": 23
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "خبرگزاری مهر",
-          "trendTitle": "خبرگزاری مهر",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 6 Dec 2026 20:40:00 -0800",
-          "trendKeywords": [
-            "خبرگزاری",
-            "مهر"
-          ],
-          "page": 6
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-10T11:06:59.123Z"
     },
     "JKVrlpR": {
       "video_code": "JKVrlpR",
@@ -45648,43 +45729,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-08T07:37:11.363Z"
-    },
-    "Vwg3T8B": {
-      "video_code": "Vwg3T8B",
-      "title": "انیمه سوئیکودن افسانه ای ((Gensou Suikoden)) قسمت 3 زیرنویس فارس",
-      "sender_name": "アリア_ animechi",
-      "category_id": 21,
-      "duration": 1440,
-      "visit_count": 58,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T08:17:00.622Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T08:17:00.622Z",
-          "value": 58
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فارس",
-          "trendTitle": "فارس",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 7 Dec 2026 23:40:00 -0800",
-          "trendKeywords": [
-            "فارس"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T08:17:34.945Z"
     },
     "B3iUjD8": {
       "video_code": "B3iUjD8",
@@ -65593,53 +65637,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-08T20:16:08.526Z"
     },
-    "ndCgLOD": {
-      "video_code": "ndCgLOD",
-      "title": "لوله بازکنی خمینی شهر اصفهان 09363660478",
-      "sender_name": "غرفه",
-      "duration": 80,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T20:16:01.097Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T20:15:59.247Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فوتبال 360",
-          "trendTitle": "فوتبال 360",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Tue, 8 Dec 2026 11:50:00 -0800",
-          "trendKeywords": [
-            "فوتبال",
-            "360"
-          ],
-          "page": 13
-        },
-        {
-          "query": "۳۶۰",
-          "trendTitle": "۳۶۰",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 8 Dec 2026 11:50:00 -0800",
-          "trendKeywords": [
-            "۳۶۰"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T20:16:08.526Z"
-    },
     "bMrWH1F": {
       "video_code": "bMrWH1F",
       "title": "لوله بازکنی شاهین شهر اصفهان 09363660478",
@@ -65945,48 +65942,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-08T20:16:08.527Z"
-    },
-    "f896sw9": {
-      "video_code": "f896sw9",
-      "title": "کلیپ فوتبالی ، جابجا کردن مصدوم به شکل عجیب !",
-      "sender_name": "سینمایی،  طنز ، علمی",
-      "category_id": 11,
-      "duration": 10,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-17T20:25:42.148Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T20:38:18.793Z",
-          "value": 53
-        },
-        {
-          "at": "2026-12-17T20:25:42.148Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فوتبالی",
-          "trendTitle": "فوتبالی",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 8 Dec 2026 12:00:00 -0800",
-          "trendKeywords": [
-            "فوتبالی"
-          ],
-          "page": 6
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-17T20:26:00.646Z",
-      "commentMetricHistory": []
     },
     "4k2L2I6": {
       "video_code": "4k2L2I6",
@@ -107076,10 +107031,10 @@
       "sender_name": "naz_br",
       "category_id": 3,
       "duration": 22,
-      "visit_count": 73,
+      "visit_count": 75,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-10T22:16:19.395Z",
+      "lastMetricsFetchedAt": "2026-12-20T13:45:21.583Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -107088,6 +107043,10 @@
         {
           "at": "2026-12-10T22:16:19.395Z",
           "value": 73
+        },
+        {
+          "at": "2026-12-20T13:45:21.583Z",
+          "value": 75
         }
       ],
       "playMetricHistory": [],
@@ -107105,9 +107064,21 @@
             "پورسرخ"
           ],
           "page": 1
+        },
+        {
+          "query": "لیلا پاشایی",
+          "trendTitle": "لیلا پاشایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "لیلا",
+            "پاشایی"
+          ],
+          "page": 12
         }
       ],
-      "lastTrendMatchedAt": "2026-12-10T22:16:28.076Z"
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.754Z",
+      "commentMetricHistory": []
     },
     "LVz5pIo": {
       "video_code": "LVz5pIo",
@@ -128819,44 +128790,6 @@
       "lastTrendMatchedAt": "2026-12-15T16:58:01.470Z",
       "commentMetricHistory": []
     },
-    "BpIZeQf": {
-      "video_code": "BpIZeQf",
-      "title": "عاقبت پژو ۴۰۵ پر سر و صدا",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 25,
-      "duration": 19,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-12T12:49:46.848Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T12:49:46.848Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "پژو ۲۰۷",
-          "trendTitle": "پژو ۲۰۷",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Sat, 12 Dec 2026 04:20:00 -0800",
-          "trendKeywords": [
-            "پژو",
-            "۲۰۷"
-          ],
-          "page": 14
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T12:49:54.264Z"
-    },
     "nHJwlrI": {
       "video_code": "nHJwlrI",
       "title": "قراره دلربا دیالوگ آرتور و بگه واکنش آرتور به صدای خفن دلربا 😍🥺 / سیدرما / میکس /سریال / چینی",
@@ -129488,7 +129421,7 @@
       "visit_count": 822,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T13:45:45.341Z",
+      "lastMetricsFetchedAt": "2026-12-20T13:44:55.593Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -129500,6 +129433,10 @@
         },
         {
           "at": "2026-12-19T13:45:45.341Z",
+          "value": 822
+        },
+        {
+          "at": "2026-12-20T13:44:55.593Z",
           "value": 822
         }
       ],
@@ -129529,9 +129466,19 @@
             "فارس"
           ],
           "page": 1
+        },
+        {
+          "query": "فارس",
+          "trendTitle": "فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T13:46:04.633Z",
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.745Z",
       "commentMetricHistory": []
     },
     "9pRBmK4": {
@@ -149638,44 +149585,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-13T15:38:08.314Z"
     },
-    "jASbWaG": {
-      "video_code": "jASbWaG",
-      "title": "قوانین دخترا با طنز حسن ریوندی",
-      "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
-      "category_id": 6,
-      "duration": 59,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-13T15:37:57.358Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T15:37:57.358Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "حسن جوهرچی",
-          "trendTitle": "حسن جوهرچی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 13 Dec 2026 07:00:00 -0800",
-          "trendKeywords": [
-            "حسن",
-            "جوهرچی"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T15:38:08.319Z"
-    },
     "w5OjViE": {
       "video_code": "w5OjViE",
       "title": "ما نوکران زینبیم،شهید مدافع حرم حسن محمدی",
@@ -152513,10 +152422,10 @@
       "sender_name": "همچی _اینجاست ۴",
       "category_id": 3,
       "duration": 20,
-      "visit_count": 83,
+      "visit_count": 86,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T02:55:45.419Z",
+      "lastMetricsFetchedAt": "2026-12-20T13:45:12.369Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -152525,6 +152434,10 @@
         {
           "at": "2026-12-14T02:55:45.419Z",
           "value": 83
+        },
+        {
+          "at": "2026-12-20T13:45:12.369Z",
+          "value": 86
         }
       ],
       "playMetricHistory": [],
@@ -152541,9 +152454,21 @@
             "لیگا"
           ],
           "page": 1
+        },
+        {
+          "query": "لیلا پاشایی",
+          "trendTitle": "لیلا پاشایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "لیلا",
+            "پاشایی"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-14T02:56:00.659Z"
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.751Z",
+      "commentMetricHistory": []
     },
     "UIbdBw9": {
       "video_code": "UIbdBw9",
@@ -156204,43 +156129,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T04:40:03.010Z"
     },
-    "5zd0dVs": {
-      "video_code": "5zd0dVs",
-      "title": "انیمیشن شانس کارتون شانس",
-      "sender_name": "مصطفی سیفی",
-      "category_id": 21,
-      "duration": 135,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T04:39:59.936Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T04:39:59.936Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "شاس",
-          "trendTitle": "شاس",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 13 Dec 2026 19:40:00 -0800",
-          "trendKeywords": [
-            "شاس"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T04:40:03.011Z"
-    },
     "cgzVYdp": {
       "video_code": "cgzVYdp",
       "title": "کلیپ آهنگ شاد کودکانه",
@@ -156534,43 +156422,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T04:40:03.013Z"
     },
-    "4fxVbOK": {
-      "video_code": "4fxVbOK",
-      "title": "کوروش شاه شاهان ❤️",
-      "sender_name": "💚masoud💚",
-      "category_id": 1,
-      "duration": 28,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T04:40:02.059Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T04:40:02.059Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "شاس",
-          "trendTitle": "شاس",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 13 Dec 2026 19:40:00 -0800",
-          "trendKeywords": [
-            "شاس"
-          ],
-          "page": 15
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T04:40:03.013Z"
-    },
     "f42f4pi": {
       "video_code": "f42f4pi",
       "title": "لیدا اولیایی ماشین گران قیمت ارسلان قاسمی را به باد داد!",
@@ -156720,45 +156571,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-14T05:26:14.839Z"
-    },
-    "JzLMX9t": {
-      "video_code": "JzLMX9t",
-      "title": "آثار و برکات دعا ... سخنرانی کوتاه و شنیدنی آیت الله مجتهدی تهرانی",
-      "sender_name": "یا امام کاظم علیه السلام",
-      "category_id": 8,
-      "duration": 446,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T05:26:03.064Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T05:26:03.064Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "آیت الله اراکی",
-          "trendTitle": "آیت الله اراکی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 13 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "آیت",
-            "الله",
-            "اراکی"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T05:26:14.845Z"
     },
     "H49AfCK": {
       "video_code": "H49AfCK",
@@ -162186,43 +161998,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T06:07:04.064Z"
     },
-    "QGNTl7I": {
-      "video_code": "QGNTl7I",
-      "title": "سریال هوش مصنوعی عاشقانه اینستاگرام مد و سرنوشت قسمت 25",
-      "sender_name": "منتخب فیلو",
-      "category_id": 3,
-      "duration": 55,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T06:06:55.561Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T06:06:55.561Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اینستاگرام",
-          "trendTitle": "اینستاگرام",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Sun, 13 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "اینستاگرام"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T06:07:04.064Z"
-    },
     "8qXMfaF": {
       "video_code": "8qXMfaF",
       "title": "سریال هوش مصنوعی عاشقانه اینستاگرام مد و سرنوشت قسمت 27",
@@ -165965,44 +165740,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T07:36:32.695Z"
     },
-    "DgnTN7a": {
-      "video_code": "DgnTN7a",
-      "title": "سرود ولادت حضرت زینب (س) _ کاری از گروه سرود حب علی",
-      "sender_name": "کهکشان سرگرمی",
-      "category_id": 8,
-      "duration": 240,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T07:36:14.105Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T07:36:14.105Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "ساعات کاری",
-          "trendTitle": "ساعات کاری",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Sun, 13 Dec 2026 23:00:00 -0800",
-          "trendKeywords": [
-            "ساعات",
-            "کاری"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T07:36:32.695Z"
-    },
     "0kdccLN": {
       "video_code": "0kdccLN",
       "title": "فیلم سینمایی آنا پورانی ۲۰۲۳",
@@ -168765,43 +168502,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-14T14:52:13.859Z"
-    },
-    "MrrwTt7": {
-      "video_code": "MrrwTt7",
-      "title": "سریال لژیون Legion فصل ۱ قسمت ۶ زیرنویس فارسی",
-      "sender_name": "سینما گراف 🍿",
-      "category_id": 3,
-      "duration": 3049,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T15:56:25.585Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T15:56:25.585Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "لژیونر",
-          "trendTitle": "لژیونر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 06:30:00 -0800",
-          "trendKeywords": [
-            "لژیونر"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T15:56:40.203Z"
     },
     "D8ea1gR": {
       "video_code": "D8ea1gR",
@@ -186341,10 +186041,10 @@
       "sender_name": "Delgram",
       "category_id": 3,
       "duration": 2330,
-      "visit_count": 750,
-      "create_date": " ۴ هفته پیش",
-      "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-15T10:36:10.329Z",
+      "visit_count": 774,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:44:52.441Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -186353,6 +186053,10 @@
         {
           "at": "2026-12-15T10:36:10.329Z",
           "value": 750
+        },
+        {
+          "at": "2026-12-20T13:44:52.441Z",
+          "value": 774
         }
       ],
       "playMetricHistory": [],
@@ -186370,9 +186074,19 @@
             "لیر"
           ],
           "page": 10
+        },
+        {
+          "query": "فارس",
+          "trendTitle": "فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-15T10:36:16.506Z"
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.743Z"
     },
     "fivCMmA": {
       "video_code": "fivCMmA",
@@ -192813,49 +192527,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-15T17:38:28.155Z"
     },
-    "6u8Z5lV": {
-      "video_code": "6u8Z5lV",
-      "title": "کارتون مرد عنکبوتی-نبرد مرد عنکبوتی اسپایدرمن",
-      "sender_name": "⭐استودیو بحرانی|فیلم و انیمیشن⭐",
-      "category_id": 21,
-      "duration": 220,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-15T17:38:15.052Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T16:17:28.724Z",
-          "value": 53
-        },
-        {
-          "at": "2026-12-15T17:38:15.052Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مرد عنکبوتی",
-          "trendTitle": "مرد عنکبوتی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 15 Dec 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "مرد",
-            "عنکبوتی"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T17:38:28.155Z"
-    },
     "eheiUEy": {
       "video_code": "eheiUEy",
       "title": "دوبله فارسی انیمیشن مرد عنکبوتی آن سوی دنیای عنکبوتی | Spider-Man: Across the Spider-Verse 2023",
@@ -194108,45 +193779,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-15T16:17:41.991Z"
     },
-    "78PUIDK": {
-      "video_code": "78PUIDK",
-      "title": "کارتون مرد عنکبوتی کودکانه-فیلم مرد عنکبوتی 2026-فیلم مرد عنکبوتی-مرد عنکبوتی",
-      "sender_name": "⭐استودیو بحرانی|فیلم و انیمیشن⭐",
-      "category_id": 21,
-      "duration": 315,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-15T16:17:36.764Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T16:17:36.764Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مرد عنکبوتی",
-          "trendTitle": "مرد عنکبوتی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 15 Dec 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "مرد",
-            "عنکبوتی"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T16:17:41.991Z"
-    },
     "X697nsD": {
       "video_code": "X697nsD",
       "title": "مرد عنکبوتی طولانی و اسپایدرمن,,فیلم مرد عنکبوتی کامل,مرد عنکبوتی نبرد جوکر,,مرد عنکبوتی طولانی",
@@ -195179,47 +194811,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-15T16:58:01.468Z"
-    },
-    "7Ea2Qer": {
-      "video_code": "7Ea2Qer",
-      "title": "کلیپ طنز / خنده دار / با مزه / ویدیو طنز / هوش مصنوعی",
-      "sender_name": "مهدی ۱۲",
-      "category_id": 6,
-      "duration": 59,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-15T16:57:55.836Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T16:57:55.836Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "هوش مصنوعی ساخت ویدیو",
-          "trendTitle": "هوش مصنوعی ساخت ویدیو",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 15 Dec 2026 08:30:00 -0800",
-          "trendKeywords": [
-            "هوش",
-            "مصنوعی",
-            "ساخت",
-            "ویدیو"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T16:58:01.469Z"
     },
     "gVrnKWE": {
       "video_code": "gVrnKWE",
@@ -204247,45 +203838,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-16T05:39:17.554Z"
-    },
-    "dkFHDES": {
-      "video_code": "dkFHDES",
-      "title": "طنز| مهدی داب،سیاره مشتری",
-      "sender_name": "mr.funny",
-      "category_id": 6,
-      "duration": 14,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-16T05:39:08.695Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-16T05:39:08.695Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مهدی تارتار",
-          "trendTitle": "مهدی تارتار",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 15 Dec 2026 21:10:00 -0800",
-          "trendKeywords": [
-            "مهدی",
-            "تارتار"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-16T05:39:17.555Z"
     },
     "mBfZ0U9": {
       "video_code": "mBfZ0U9",
@@ -219198,16 +218750,12 @@
       "visit_count": 41,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T06:25:00.415Z",
+      "lastMetricsFetchedAt": "2026-12-20T13:44:52.441Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-16T20:45:14.127Z",
-          "value": 41
-        },
         {
           "at": "2026-12-16T22:21:31.420Z",
           "value": 41
@@ -219226,6 +218774,10 @@
         },
         {
           "at": "2026-12-20T06:25:00.415Z",
+          "value": 41
+        },
+        {
+          "at": "2026-12-20T13:44:52.441Z",
           "value": 41
         }
       ],
@@ -219275,9 +218827,19 @@
             "ایرنا"
           ],
           "page": 2
+        },
+        {
+          "query": "فارس",
+          "trendTitle": "فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T06:25:08.186Z"
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.744Z"
     },
     "x59pv1F": {
       "video_code": "x59pv1F",
@@ -230339,44 +229901,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-17T15:05:55.247Z"
     },
-    "61OMxS5": {
-      "video_code": "61OMxS5",
-      "title": "انیمیشن هوش مصنوعی کارتون کودکانه فوتبال",
-      "sender_name": "filmbbaazz",
-      "category_id": 21,
-      "duration": 73,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-17T15:05:46.368Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-17T15:05:46.368Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فوتبال",
-          "trendTitle": "فوتبال",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 17 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "فوتبال"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-17T15:05:55.247Z"
-    },
     "YFnv8lf": {
       "video_code": "YFnv8lf",
       "title": "جوکر 2 -پست خانم مسلی در فوتبال",
@@ -237195,49 +236719,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-18T16:26:12.154Z"
     },
-    "XTSsvA8": {
-      "video_code": "XTSsvA8",
-      "title": "فیلم زیبای خارجی مایکل جکسون دوبله شده به فارسی دانلود رایگان فیلم ایرانی جدید",
-      "sender_name": "دنیای فیلم و انیمیشن",
-      "category_id": 3,
-      "duration": 7658,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-18T16:25:54.671Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-18T15:24:29.367Z",
-          "value": 53
-        },
-        {
-          "at": "2026-12-18T16:25:54.671Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مایکل اولیسه",
-          "trendTitle": "مایکل اولیسه",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 18 Dec 2026 06:50:00 -0800",
-          "trendKeywords": [
-            "مایکل",
-            "اولیسه"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-18T16:26:12.154Z"
-    },
     "Ef2PGrv": {
       "video_code": "Ef2PGrv",
       "title": "فیلم ترسناک جستر قسمت اول دوبله فارسی با صدای یاسر حقایق امین",
@@ -237993,49 +237474,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-18T19:25:45.871Z"
-    },
-    "sqU8EoT": {
-      "video_code": "sqU8EoT",
-      "title": "ویدیو خام ماشین برای ادیت",
-      "sender_name": "پوریا",
-      "category_id": 3,
-      "duration": 66,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-18T19:25:20.235Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-18T18:07:10.944Z",
-          "value": 53
-        },
-        {
-          "at": "2026-12-18T19:25:20.235Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "نفت خام",
-          "trendTitle": "نفت خام",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 18 Dec 2026 09:40:00 -0800",
-          "trendKeywords": [
-            "نفت",
-            "خام"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-18T19:25:45.873Z"
     },
     "aea55Vx": {
       "video_code": "aea55Vx",
@@ -246829,45 +246267,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-19T15:45:40.779Z"
     },
-    "6S3aUAq": {
-      "video_code": "6S3aUAq",
-      "title": "احمد رکسا/دستگیری قاتل های جی تی ای وی",
-      "sender_name": "لیلا",
-      "category_id": 1,
-      "duration": 2002,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T17:05:21.808Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-19T17:05:21.808Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "احمد معظمی",
-          "trendTitle": "احمد معظمی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Sat, 19 Dec 2026 08:30:00 -0800",
-          "trendKeywords": [
-            "احمد",
-            "معظمی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-19T17:05:58.778Z"
-    },
     "EKuwy3w": {
       "video_code": "EKuwy3w",
       "title": "زیبا و دلنشین قاسم فاضلی آهنگی فوقالعاده",
@@ -248154,45 +247553,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-20T09:24:42.697Z"
     },
-    "bz4WAjb": {
-      "video_code": "bz4WAjb",
-      "title": "روز مرد مبارک::روز پدر مبارک",
-      "sender_name": "آرونا",
-      "category_id": 28,
-      "duration": 10,
-      "visit_count": 53,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-20T08:25:00.634Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-20T08:25:00.634Z",
-          "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "روز مرد",
-          "trendTitle": "روز مرد",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sat, 19 Dec 2026 21:30:00 -0800",
-          "trendKeywords": [
-            "روز",
-            "مرد"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-20T08:25:18.999Z"
-    },
     "YwcE2XR": {
       "video_code": "YwcE2XR",
       "title": "انیمیشن من هواپیما جنگنده تایفان عربستان",
@@ -248897,8 +248257,818 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-20T12:25:28.400Z"
+    },
+    "C43Avn4": {
+      "video_code": "C43Avn4",
+      "title": "سریال پرسی جکسون و المپ نشینان Percy Jackson and the Olympians فصل ۳ قسمت ۴ زیرنویس فارس",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 2765,
+      "visit_count": 38,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:44:52.441Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:44:52.441Z",
+          "value": 38
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فارس",
+          "trendTitle": "فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.744Z"
+    },
+    "YT8Rk9X": {
+      "video_code": "YT8Rk9X",
+      "title": "سریال پاکستانی نشتر قسمت ۳۱ زیر نویس فارس",
+      "sender_name": "Delgram",
+      "category_id": 3,
+      "duration": 2275,
+      "visit_count": 810,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:44:52.441Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:44:52.441Z",
+          "value": 810
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فارس",
+          "trendTitle": "فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.744Z"
+    },
+    "rAJQ4Ys": {
+      "video_code": "rAJQ4Ys",
+      "title": "قسمت ۸ سریال کره ای عشق در لباس مبدل با زیرنویس فارس",
+      "sender_name": "🍿فری تایم | freetime 🎬🎧",
+      "category_id": 3,
+      "duration": 3628,
+      "visit_count": 106,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:44:52.441Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:44:52.441Z",
+          "value": 106
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فارس",
+          "trendTitle": "فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.744Z"
+    },
+    "TB4Q23z": {
+      "video_code": "TB4Q23z",
+      "title": "سریال ترکی عشقت یک آتش است قسمت ۱۰ زیرنویس فارس",
+      "sender_name": "علی",
+      "category_id": 3,
+      "duration": 9324,
+      "visit_count": 244,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:44:52.441Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:44:52.441Z",
+          "value": 244
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فارس",
+          "trendTitle": "فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.744Z"
+    },
+    "42cGue6": {
+      "video_code": "42cGue6",
+      "title": "قسمت سه فصل دو سريال دكستر Dexter: Resurrection با زيرنويس فارسى",
+      "sender_name": "marjan",
+      "category_id": 3,
+      "duration": 3332,
+      "visit_count": 62,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:44:52.441Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:44:52.441Z",
+          "value": 62
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فارس",
+          "trendTitle": "فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.744Z"
+    },
+    "DdanXVX": {
+      "video_code": "DdanXVX",
+      "title": "قسمت ۷ سریال کره ای عشق در لباس مبدل با زیرنویس فارس",
+      "sender_name": "🍿فری تایم | freetime 🎬🎧",
+      "category_id": 3,
+      "duration": 3823,
+      "visit_count": 418,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:44:52.441Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:44:52.441Z",
+          "value": 418
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فارس",
+          "trendTitle": "فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.744Z"
+    },
+    "FKDi5DL": {
+      "video_code": "FKDi5DL",
+      "title": "قسمت ۳۰ سریال پاکستانی نشتر/ زیر نویس فارس",
+      "sender_name": "🍿فری تایم | freetime 🎬🎧",
+      "category_id": 3,
+      "duration": 2386,
+      "visit_count": 119,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:44:54.164Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:44:54.164Z",
+          "value": 119
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فارس",
+          "trendTitle": "فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.744Z"
+    },
+    "x9gdGvD": {
+      "video_code": "x9gdGvD",
+      "title": "قسمت دو فصل دو سريال دكستر Dexter: Resurrection با زيرنويس فارسى",
+      "sender_name": "marjan",
+      "category_id": 3,
+      "duration": 3494,
+      "visit_count": 57,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:44:55.593Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:44:55.593Z",
+          "value": 57
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فارس",
+          "trendTitle": "فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.745Z"
+    },
+    "vuSp44R": {
+      "video_code": "vuSp44R",
+      "title": "نورآباد استان فارس",
+      "sender_name": "محمدرضا اسدی",
+      "category_id": 22,
+      "duration": 23,
+      "visit_count": 90,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:44:55.593Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:44:55.593Z",
+          "value": 90
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فارس",
+          "trendTitle": "فارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:10:00 -0800",
+          "trendKeywords": [
+            "فارس"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.745Z"
+    },
+    "FXMAdz0": {
+      "video_code": "FXMAdz0",
+      "title": "آهنگ احساسی کسری زاهدی به نام عاشقترین لیلا",
+      "sender_name": "Elnaz ♡",
+      "category_id": 9,
+      "duration": 26,
+      "visit_count": 390,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:45:07.818Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:45:07.818Z",
+          "value": 390
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "لیلا پاشایی",
+          "trendTitle": "لیلا پاشایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "لیلا",
+            "پاشایی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.750Z"
+    },
+    "gmrsyAA": {
+      "video_code": "gmrsyAA",
+      "title": "فراگمان دوم قسمت ۲۵ سریال هنوز هفده سالشه آراس به لیلا گف تئومان دمیره",
+      "sender_name": "Mahdiyeh",
+      "category_id": 3,
+      "duration": 54,
+      "visit_count": 181,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:45:07.818Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:45:07.818Z",
+          "value": 181
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "لیلا پاشایی",
+          "trendTitle": "لیلا پاشایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "لیلا",
+            "پاشایی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.750Z"
+    },
+    "ET7QmWX": {
+      "video_code": "ET7QmWX",
+      "title": "میکس سریال| ترکی| عاشقانه|آراس و لیلا",
+      "sender_name": "🍿فری تایم | freetime 🎬🎧",
+      "category_id": 3,
+      "duration": 27,
+      "visit_count": 206,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:45:07.818Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:45:07.818Z",
+          "value": 206
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "لیلا پاشایی",
+          "trendTitle": "لیلا پاشایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "لیلا",
+            "پاشایی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.750Z"
+    },
+    "kXLq71D": {
+      "video_code": "kXLq71D",
+      "title": "آراس و لیلا در سریال هنوز هفده سالشه/جوری آراس اینجا لیلا رو خوشحال کرد",
+      "sender_name": "Mahdiyeh",
+      "category_id": 3,
+      "duration": 20,
+      "visit_count": 80,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:45:07.818Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:45:07.818Z",
+          "value": 80
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "لیلا پاشایی",
+          "trendTitle": "لیلا پاشایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "لیلا",
+            "پاشایی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.750Z"
+    },
+    "t27Pqk4": {
+      "video_code": "t27Pqk4",
+      "title": "کلیپ موزیک لیلا",
+      "sender_name": "لیلا",
+      "category_id": 9,
+      "duration": 54,
+      "visit_count": 50,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:45:07.818Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:45:07.818Z",
+          "value": 50
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "لیلا پاشایی",
+          "trendTitle": "لیلا پاشایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "لیلا",
+            "پاشایی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.750Z"
+    },
+    "wYhPsHs": {
+      "video_code": "wYhPsHs",
+      "title": "فراگمان اول قسمت ۲۵ سریال هنوز هفده سالشه/آراسو تو زندان زدن/لیلا همه چیو فهمیده",
+      "sender_name": "Mahdiyeh",
+      "category_id": 3,
+      "duration": 51,
+      "visit_count": 109,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:45:07.818Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:45:07.818Z",
+          "value": 109
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "لیلا پاشایی",
+          "trendTitle": "لیلا پاشایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "لیلا",
+            "پاشایی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.750Z"
+    },
+    "tPCrMwL": {
+      "video_code": "tPCrMwL",
+      "title": "کلیپ آهنگ مرتضی پاشایی به نام یکی هست تو قلبم + ریمیکس",
+      "sender_name": "کلیپ عاشقانه و کلیپ تولد",
+      "category_id": 9,
+      "duration": 200,
+      "visit_count": 94,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:45:07.818Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:45:07.818Z",
+          "value": 94
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "لیلا پاشایی",
+          "trendTitle": "لیلا پاشایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "لیلا",
+            "پاشایی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.750Z"
+    },
+    "YDjcgGw": {
+      "video_code": "YDjcgGw",
+      "title": "آهنگ جدید مرتضی پاشایی - قله قاف",
+      "sender_name": "منتخب فیلو¹✅",
+      "category_id": 9,
+      "duration": 230,
+      "visit_count": 79,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:45:07.818Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:45:07.818Z",
+          "value": 79
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "لیلا پاشایی",
+          "trendTitle": "لیلا پاشایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "لیلا",
+            "پاشایی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.751Z"
+    },
+    "fIVMbvk": {
+      "video_code": "fIVMbvk",
+      "title": "کلیپ بلوچی آهنگ بلوچی هو بی لیلا منی",
+      "sender_name": "مریم",
+      "category_id": 9,
+      "duration": 22,
+      "visit_count": 156,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:45:09.479Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:45:09.479Z",
+          "value": 156
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "لیلا پاشایی",
+          "trendTitle": "لیلا پاشایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "لیلا",
+            "پاشایی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.751Z"
+    },
+    "nJSX4Un": {
+      "video_code": "nJSX4Un",
+      "title": "کلیپ بلوچی آهنگ بلوچی بارگه درد ها بیا منی لیلا",
+      "sender_name": "مریم",
+      "category_id": 9,
+      "duration": 38,
+      "visit_count": 72,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:45:11.129Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:45:11.129Z",
+          "value": 72
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "لیلا پاشایی",
+          "trendTitle": "لیلا پاشایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "لیلا",
+            "پاشایی"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.751Z"
+    },
+    "Rc1t8Du": {
+      "video_code": "Rc1t8Du",
+      "title": "لیلا برخورداری: میگفتن آقای فخیم زاده رفته یه دختر عقب افتاده... سریال خواب و بیدار",
+      "sender_name": "کلیپ اینستا و فیلم کوتاه",
+      "category_id": 3,
+      "duration": 84,
+      "visit_count": 309,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:45:12.369Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:45:12.369Z",
+          "value": 309
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "لیلا پاشایی",
+          "trendTitle": "لیلا پاشایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "لیلا",
+            "پاشایی"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.751Z"
+    },
+    "VZlTS2v": {
+      "video_code": "VZlTS2v",
+      "title": "کلیپ بلوچی آهنگ بلوچی تو بی لیلا منی",
+      "sender_name": "مریم",
+      "category_id": 9,
+      "duration": 23,
+      "visit_count": 95,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-20T13:45:15.871Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T13:45:15.871Z",
+          "value": 95
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "لیلا پاشایی",
+          "trendTitle": "لیلا پاشایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
+          "trendKeywords": [
+            "لیلا",
+            "پاشایی"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T13:45:25.753Z"
     }
   },
-  "totalPagesFetched": 64429,
-  "totalVideosSeen": 814793
+  "totalPagesFetched": 64491,
+  "totalVideosSeen": 815447
 }
