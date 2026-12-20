@@ -264,7 +264,7 @@ assert.deepEqual(evaluateLastResortFallbackGate({
   previousRunId: '',
   previousFallbackAt: '',
   now: fallbackRunNow,
-  minimumGapMs: 40 * 60 * 1000
+  minimumGapMs: 35 * 60 * 1000
 }), { allowed: true, reason: 'one_empty_slot_fallback_available' });
 assert.equal(evaluateLastResortFallbackGate({
   enabled: true,
@@ -279,15 +279,15 @@ assert.equal(evaluateLastResortFallbackGate({
   previousRunId: 'workflow-100',
   previousFallbackAt: new Date(fallbackRunNow - 15 * 60 * 1000).toISOString(),
   now: fallbackRunNow,
-  minimumGapMs: 40 * 60 * 1000
-}).allowed, false, 'a new workflow run must not repeat the empty-slot exception inside the same 40-minute slot');
+  minimumGapMs: 35 * 60 * 1000
+}).allowed, false, 'a new workflow run must not repeat the empty-slot exception inside the same 35-minute minimum slot');
 assert.equal(evaluateLastResortFallbackGate({
   enabled: true,
   runId: 'workflow-102',
   previousRunId: 'workflow-100',
   previousFallbackAt: new Date(fallbackRunNow - 41 * 60 * 1000).toISOString(),
   now: fallbackRunNow,
-  minimumGapMs: 40 * 60 * 1000
+  minimumGapMs: 35 * 60 * 1000
 }).allowed, true, 'a later publication slot may independently use its own one-time fallback');
 assert.equal(evaluateLastResortFallbackGate({
   enabled: true,
@@ -295,7 +295,7 @@ assert.equal(evaluateLastResortFallbackGate({
   previousRunId: 'workflow-100',
   previousFallbackAt: new Date(fallbackRunNow + 5 * 60 * 1000).toISOString(),
   now: fallbackRunNow,
-  minimumGapMs: 40 * 60 * 1000
+  minimumGapMs: 35 * 60 * 1000
 }).allowed, false, 'future timestamps must fail closed rather than re-arm the exception');
 assert.equal(evaluateLastResortFallbackGate({
   enabled: false,
