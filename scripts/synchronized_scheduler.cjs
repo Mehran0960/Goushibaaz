@@ -16,6 +16,8 @@ const OPTIONAL_DESTINATION_RESERVE =
 const FUTURE_PLATFORM_RESERVE = 3 + OPTIONAL_DESTINATION_RESERVE;
 const MAX_DESTINATION_STARTS_PER_UTC_DAY = 1200;
 const INTERVALS = [5, 8, 10, 15, 20, 25, 30, 40, 50, 60, 90, 120, 180, 240, 360, 480, 720, 960, 1200, 1440];
+const MIN_DISPATCH_INTERVAL_MINUTES = 25;
+const MAX_DISPATCH_INTERVAL_MINUTES = 30;
 const API_VERSION = '2022-11-28';
 const TOKEN = process.env.GH_TOKEN;
 const CURRENT_REPO = process.env.GITHUB_REPOSITORY;
@@ -158,10 +160,15 @@ function intervalForPressure({ accountActive, recentRuns, remaining, outcomes, b
   else if (noCandidates > 0) floor = Math.max(floor, 10);
 
   // The daily cap includes all five destination slots in its forecast.
+  const effectiveFloor = Math.max(floor, MIN_DISPATCH_INTERVAL_MINUTES);
   const choices = INTERVALS.filter(n =>
-    n >= floor && budgetedPlatforms * Math.ceil(1440 / n) <= MAX_DESTINATION_STARTS_PER_UTC_DAY
+    n >= effectiveFloor &&
+    n <= MAX_DISPATCH_INTERVAL_MINUTES &&
+    budgetedPlatforms * Math.ceil(1440 / n) <= MAX_DESTINATION_STARTS_PER_UTC_DAY
   );
-  const selected = choices[0] || INTERVALS[INTERVALS.length - 1];
+  // Publication spacing has priority over the adaptive pressure estimate.
+  // If pressure would demand a longer pause, keep retrying within this capped window.
+  const selected = choices[0] || MAX_DISPATCH_INTERVAL_MINUTES;
   return {
     selected,
     floor,
@@ -242,7 +249,10 @@ async function readOnlyDiagnostics(now) {
       status: outcome && outcome.status || 'unknown',
       checkedAt: outcome && outcome.checkedAt || null
     })),
-    chosenIntervalMinutes: Math.max(cadence.selected, externalComplete ? 5 : 30),
+    chosenIntervalMinutes: Math.min(
+      MAX_DISPATCH_INTERVAL_MINUTES,
+      Math.max(cadence.selected, externalComplete ? MIN_DISPATCH_INTERVAL_MINUTES : 15)
+    ),
     dailyStartCap: MAX_DESTINATION_STARTS_PER_UTC_DAY,
     budgetedPlatformsIncludingFutureReserve: ACTIVE_PLATFORMS.length + FUTURE_PLATFORM_RESERVE,
     projectedDailyStartsAtSelectedInterval: cadence.projectedStartsAtSelected
@@ -291,7 +301,10 @@ async function main() {
     const resetSeconds = Number(runsResponse.headers.get('x-ratelimit-reset') || 0);
     const waitMs = retrySeconds > 0 ? retrySeconds * 1000 + 15000
       : resetSeconds * 1000 > now ? resetSeconds * 1000 - now + 30000 : 27 * 60000;
-    state.nextDueAt = iso(now + Math.max(7 * 60000, waitMs));
+    state.nextDueAt = iso(now + Math.min(
+      MAX_DISPATCH_INTERVAL_MINUTES * 60000,
+      Math.max(5 * 60000, waitMs)
+    ));
     state.lastDecision = 'github_run_status_api_blocked_' + runsResponse.status;
     await persist(state, true);
     log('SCHEDULER_GITHUB_API_BLOCKED', { status: runsResponse.status, remaining, nextDueAt: state.nextDueAt });
@@ -338,7 +351,10 @@ async function main() {
     budgetedPlatforms
   });
   let selectedInterval = cadence.selected;
-  if (!externalComplete) selectedInterval = Math.max(selectedInterval, 30);
+  if (!externalComplete) selectedInterval = Math.min(
+    MAX_DISPATCH_INTERVAL_MINUTES,
+    Math.max(selectedInterval, MIN_DISPATCH_INTERVAL_MINUTES)
+  );
 
   const planned = state.pendingDestinations.length
     ? ACTIVE_PLATFORMS.filter(p => state.pendingDestinations.includes(p.key))
@@ -404,8 +420,16 @@ async function main() {
   if (failed.length) process.exitCode = 1;
 }
 
-main().catch(async error => {
-  console.error('SCHEDULER_ERROR', String(error && error.message || error).slice(0, 400));
-  output('state_changed', 'false');
-  process.exitCode = 1;
-});
+if (require.main === module) {
+  main().catch(async error => {
+    console.error('SCHEDULER_ERROR', String(error && error.message || error).slice(0, 400));
+    output('state_changed', 'false');
+    process.exitCode = 1;
+  });
+}
+
+module.exports = {
+  intervalForPressure,
+  MIN_DISPATCH_INTERVAL_MINUTES,
+  MAX_DISPATCH_INTERVAL_MINUTES
+};
