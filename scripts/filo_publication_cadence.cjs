@@ -1,7 +1,8 @@
 'use strict';
 
-// 36 equally spaced slots across a rolling 24-hour window: one operation every 40 minutes.
-const DEFAULT_MIN_PUBLICATION_GAP_MS = 40 * 60 * 1000;
+// Keep a five-minute scheduling buffer before the 40-minute per-destination ceiling.
+// The independent rolling 24-hour cap remains the hard limit of 36 operations.
+const DEFAULT_MIN_PUBLICATION_GAP_MS = 35 * 60 * 1000;
 const DEFAULT_MAX_DAILY_PUBLICATIONS = 36;
 const OPERATION_STATUSES = new Set([
   'public_verified',
