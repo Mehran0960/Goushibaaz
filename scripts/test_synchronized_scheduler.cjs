@@ -7,8 +7,8 @@ const {
   MAX_DISPATCH_INTERVAL_MINUTES
 } = require('./synchronized_scheduler.cjs');
 
-assert.equal(MIN_DISPATCH_INTERVAL_MINUTES, 25);
-assert.equal(MAX_DISPATCH_INTERVAL_MINUTES, 30);
+assert.equal(MIN_DISPATCH_INTERVAL_MINUTES, 10);
+assert.equal(MAX_DISPATCH_INTERVAL_MINUTES, 15);
 
 const lowPressure = intervalForPressure({
   accountActive: 0,
@@ -17,7 +17,7 @@ const lowPressure = intervalForPressure({
   outcomes: [],
   budgetedPlatforms: 4
 });
-assert.equal(lowPressure.selected, 25);
+assert.equal(lowPressure.selected, 10);
 assert.ok(lowPressure.selected >= MIN_DISPATCH_INTERVAL_MINUTES);
 assert.ok(lowPressure.selected <= MAX_DISPATCH_INTERVAL_MINUTES);
 
@@ -28,7 +28,7 @@ const highPressure = intervalForPressure({
   outcomes: [],
   budgetedPlatforms: 4
 });
-assert.equal(highPressure.selected, 30);
+assert.equal(highPressure.selected, 15);
 assert.ok(highPressure.selected <= MAX_DISPATCH_INTERVAL_MINUTES);
 assert.ok(highPressure.projectedStartsAtSelected <= 1200);
 
