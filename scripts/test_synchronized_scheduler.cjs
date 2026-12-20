@@ -1,6 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
+const now = Date.parse('2026-12-20T05:10:00.000Z');
 const {
   intervalForPressure,
   clampLegacyNextDueAt,
