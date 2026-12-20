@@ -1829,7 +1829,7 @@ function evaluateLastResortFallbackGate({
   if (Number.isFinite(prior) && prior <= nowMs && nowMs - prior < minGap) {
     return {
       allowed: false,
-      reason: 'previous_empty_slot_fallback_still_within_40_minute_slot',
+      reason: 'previous_empty_slot_fallback_still_within_35_minute_minimum_slot',
       retryAfterAt: new Date(prior + minGap).toISOString()
     };
   }
@@ -6629,7 +6629,7 @@ async function main() {
 
       if (attemptResult && attemptResult.status === 'blocked_before_filo_submission') {
         // Treat a pre-submit audience-flag/body-format mismatch as a candidate-level
-        // skip. Never submit unsafe flags, but do not terminate the 40-minute cycle:
+        // skip. Never submit unsafe flags, but do not terminate the 35-minute minimum publication cycle:
         // continue immediately to the next eligible source while preserving cadence.
         check.publishAttempt = 'blocked_before_submission_candidate_skipped';
         check.gate = 'audience_flags_not_safely_applicable_to_request';
