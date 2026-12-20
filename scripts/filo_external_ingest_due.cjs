@@ -2,15 +2,20 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
-const { evaluatePublicationCadence } = require('./filo_publication_cadence.cjs');
+const {
+  evaluatePublicationCadence,
+  DEFAULT_MIN_PUBLICATION_GAP_MS,
+  DEFAULT_MAX_DAILY_PUBLICATIONS
+} = require('./filo_publication_cadence.cjs');
 const { activeExternalUploadCooldown } = require('./filo_upload_throttle.cjs');
 
 const NATIVE_REPORT_PATH = path.join('out', 'filo-native-republish.json');
+const NATIVE_STATE_PATH = path.join('state', 'filo-native-republished.json');
 const EXTERNAL_STATE_PATH = path.join('state', 'filo-published.json');
 const SCHEDULE_STATE_PATH = path.join('state', 'filo-external-ingest-schedule.json');
 const GLOBAL_DISCOVERY_SCHEDULE_STATE_PATH = path.join('state', 'filo-global-discovery-schedule.json');
 const EXTERNAL_SCAN_INTERVAL_MS = 5 * 60 * 1000;
-const EXTERNAL_MIN_PUBLICATION_GAP_MS = 5 * 60 * 1000;
+const EXTERNAL_MIN_PUBLICATION_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
 const GLOBAL_DISCOVERY_INTERVAL_MS = 15 * 60 * 1000;
 const ORIGINAL_FALLBACK_NATIVE_STATUSES = new Set([
   'no_candidate_passed_measured_velocity_gate',
@@ -38,6 +43,7 @@ function readJson(filePath, fallback = {}) {
 
 function evaluateExternalIngestDue({
   nativeReport,
+  nativeState = {},
   externalState = {},
   scheduleState = {},
   globalDiscoveryScheduleState = {},
@@ -76,12 +82,14 @@ function evaluateExternalIngestDue({
     };
   }
 
+  // Both publishing lanes target the same Filo account. They share the native
+  // 40-minute minimum gap and 36-operation rolling 24-hour ceiling.
   const cadence = evaluatePublicationCadence({
-    nativePosts: [],
-    externalPosts: externalState.posts,
+    nativePosts: Array.isArray(nativeState.posts) ? nativeState.posts : [],
+    externalPosts: Array.isArray(externalState.posts) ? externalState.posts : [],
     now: nowMs,
     minGapMs: EXTERNAL_MIN_PUBLICATION_GAP_MS,
-    maxDaily: null
+    maxDaily: DEFAULT_MAX_DAILY_PUBLICATIONS
   });
   const externalUploadCooldown = activeExternalUploadCooldown(externalState, nowMs);
   if (externalUploadCooldown) {
@@ -156,11 +164,13 @@ function evaluateExternalIngestDue({
 function main() {
   const now = new Date();
   const nativeReport = readJson(NATIVE_REPORT_PATH, null);
+  const nativeState = readJson(NATIVE_STATE_PATH, { posts: [] });
   const externalState = readJson(EXTERNAL_STATE_PATH, { posts: [] });
   const scheduleState = readJson(SCHEDULE_STATE_PATH, {});
   const globalDiscoveryScheduleState = readJson(GLOBAL_DISCOVERY_SCHEDULE_STATE_PATH, {});
   const decision = evaluateExternalIngestDue({
     nativeReport,
+    nativeState,
     externalState,
     scheduleState,
     globalDiscoveryScheduleState,
