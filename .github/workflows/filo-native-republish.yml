@@ -39,7 +39,7 @@ on:
       - "docs/CHANGELOG.md"
       - ".github/pull_request_template.md"
       - "README.md"
-  # GitHub's minimum scheduled polling interval; publishing still has an independent 40-minute / 36-per-rolling-day guard.
+  # GitHub's minimum scheduled polling interval; native and licensed uploads share one 40-minute / 36-per-rolling-day account guard.
   schedule:
     - cron: "*/5 * * * *"
   workflow_dispatch:
