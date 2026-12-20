@@ -53,13 +53,13 @@ function evaluateExternalIngestDue({
   enableOriginalFallback = false
 } = {}) {
   const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
-  // Licensed external uploads are independent of whether the native repost
-  // cycle ran, found a candidate, or reached its separate repost quota.
+  // Licensed-source discovery remains independent of native candidate selection.
+  // Actual submissions share the native account's cadence and rolling quota below.
   const nativeStatus = String(nativeReport && nativeReport.status || 'independent_external_cycle');
 
   // Authenticated catalog discovery is read-only and intentionally independent
-  // of the publication cooldown and rolling operation cap. Those controls only
-  // gate actual submissions below.
+  // of the publication cooldown and rolling operation cap. Those controls gate
+  // every actual submission to the shared Filo account below.
   const discoveryPriorAt = Date.parse(globalDiscoveryScheduleState.lastAttemptAt || '');
   let discovery = {
     discoveryDue: true,
