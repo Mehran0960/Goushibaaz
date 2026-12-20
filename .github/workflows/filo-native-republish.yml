@@ -287,7 +287,7 @@ jobs:
         run: bash scripts/persist_state_file.sh state/filo-published.json "Record read-only Filo external source discovery [skip ci]"
 
       # The licensed-upload lane has first access to the scheduled slot.
-      # Native reposts run afterwards and retain their independent 40-minute / 36-per-24h guard.
+      # Native reposts run afterwards and recheck the same account-wide 40-minute / 36-per-24h guard.
       - name: Discover Filo videos with native repost permission and publish one
         if: always() && steps.cadence.outputs.due == 'true'
         id: republish
