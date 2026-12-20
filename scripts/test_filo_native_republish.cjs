@@ -142,8 +142,8 @@ assert.equal(externalRecentGate.blocked, true);
 assert.ok(externalRecentGate.reasons.includes('minimum_gap_between_republish_operations'));
 assert.equal(
   externalRecentGate.nextEligibleAt,
-  new Date(cadenceNow + 20 * 60 * 1000).toISOString(),
-  'licensed posts must also enforce the shared account-wide publication gap'
+  new Date(cadenceNow + 15 * 60 * 1000).toISOString(),
+  'licensed posts must also enforce the shared account-wide 35-minute minimum publication gap'
 );
 assert.equal(
   getPublicationPacingGate({
