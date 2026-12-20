@@ -14,7 +14,7 @@ assert.equal(posts.length, 2);
 assert.equal(posts[0].videoCode, 'Jkl3456');
 assert.equal(selectNextPost(posts, { sentVideoCodes: { Jkl3456: true } }).videoCode, 'Abc1234');
 assert.match(buildMessage(posts[0]), /https:\/\/ifilo\.net\/v\/Jkl3456/);
-assert.equal(MIN_INTERVAL_MS, 21600000);
+assert.equal(MIN_INTERVAL_MS, 1800000);
 
 const summary = buildStepSummary([
   { platform: 'telegram', status: 'sent', videoCode: 'Jkl3456' },
