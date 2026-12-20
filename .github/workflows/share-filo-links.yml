@@ -6,8 +6,8 @@ on:
     paths:
       - ".github/workflows/share-filo-links.yml"
   schedule:
-    # Poll hourly; share_filo_links.cjs retains the strict per-channel six-hour cooldown.
-    - cron: "17 * * * *"
+    # Five-minute polling plus a 30-minute per-channel cooldown keeps actual spacing at or below 35 minutes.
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
