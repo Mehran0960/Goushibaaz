@@ -124,10 +124,26 @@ const externalOnlyOperations = Array.from({ length: 40 }, (_, index) => ({
   status: 'public_verified',
   submittedAt: new Date(cadenceNow - (index + 1) * 6 * 60 * 1000).toISOString()
 }));
+const externalOnlyGate = getPublicationPacingGate({ posts: [] }, cadenceNow, externalOnlyOperations);
+assert.equal(externalOnlyGate.blocked, true);
+assert.equal(externalOnlyGate.dailyLimitReached, true);
+assert.equal(externalOnlyGate.rolling24hOperations, 40);
 assert.equal(
-  getPublicationPacingGate({ posts: [] }, cadenceNow, externalOnlyOperations).blocked,
-  false,
-  'licensed external uploads must not consume the native 36-per-rolling-24-hour repost allowance'
+  dailyCount({ posts: [] }, cadenceNow, externalOnlyOperations),
+  40,
+  'licensed external uploads must count toward the shared rolling 24-hour account allowance'
+);
+const externalRecentOperation = [{
+  status: 'public_verified',
+  submittedAt: new Date(cadenceNow - 20 * 60 * 1000).toISOString()
+}];
+const externalRecentGate = getPublicationPacingGate({ posts: [] }, cadenceNow, externalRecentOperation);
+assert.equal(externalRecentGate.blocked, true);
+assert.ok(externalRecentGate.reasons.includes('minimum_gap_between_republish_operations'));
+assert.equal(
+  externalRecentGate.nextEligibleAt,
+  new Date(cadenceNow + 20 * 60 * 1000).toISOString(),
+  'licensed posts must also enforce the shared account-wide publication gap'
 );
 assert.equal(
   getPublicationPacingGate({
