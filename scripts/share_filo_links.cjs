@@ -6,7 +6,7 @@ const path = require('node:path');
 const ROOT = path.resolve(__dirname, '..');
 const LEDGER = path.join(ROOT, 'state', 'filo-native-republished.json');
 const STATE = path.join(ROOT, 'state', 'filo-social-link-share.json');
-const MIN_INTERVAL_MS = 6 * 60 * 60 * 1000;
+const MIN_INTERVAL_MS = 30 * 60 * 1000;
 const VIDEO_URL_RE = /^https:\/\/ifilo\.net\/v\/([A-Za-z0-9_-]{4,20})\/?$/;
 
 function eligiblePosts(ledger) {
