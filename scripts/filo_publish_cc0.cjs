@@ -10,7 +10,11 @@ const { appendFiloEndCard } = require('./filo_endcard.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
 const { discoverPexelsCandidates, PEXELS_LICENSE_URL } = require('./pexels_source.cjs');
 const { buildInternetArchiveSearchQuery } = require('./archive_search.cjs');
-const { evaluatePublicationCadence } = require('./filo_publication_cadence.cjs');
+const {
+  evaluatePublicationCadence,
+  DEFAULT_MIN_PUBLICATION_GAP_MS,
+  DEFAULT_MAX_DAILY_PUBLICATIONS
+} = require('./filo_publication_cadence.cjs');
 const {
   activeExternalUploadCooldown,
   detectExternalUploadCooldown
@@ -35,6 +39,7 @@ function writeGitHubOutput(name, value) {
   fs.appendFileSync(outputPath, String(name) + '=' + safeValue + '\n', 'utf8');
 }
 const STATE_PATH = path.join('state', 'filo-published.json');
+const NATIVE_STATE_PATH = path.join('state', 'filo-native-republished.json');
 const VIDEO_DIR = path.join(process.cwd(), 'work', 'filo-publish');
 const INPUT_FILE = path.join(VIDEO_DIR, 'source-video.bin');
 const OUTPUT_FILE = path.join(VIDEO_DIR, 'filo-video-fa.mp4');
@@ -52,7 +57,7 @@ const COVER_HEIGHT = Number(FILO_PROFILE.cover_height) || 1280;
 const WORK_HEIGHT = 1080;
 const WORK_WIDTH = Math.round(WORK_HEIGHT * TARGET_WIDTH / TARGET_HEIGHT);
 // Fail closed on reuse rights: item-level CC0 1.0, CC BY 4.0 or CC BY-SA 4.0 metadata is required; Pexels remains separately opt-in.
-const EXTERNAL_MIN_PUBLICATION_GAP_MS = 5 * 60 * 1000;
+const EXTERNAL_MIN_PUBLICATION_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
 const MIN_DURATION_SECONDS = 8;
 const MAX_DURATION_SECONDS = 180;
 const ACTIVE_SOURCE_STATUSES = new Set([
@@ -318,14 +323,16 @@ function publicationCadenceDecision(state, now = new Date()) {
       cooldownReason: externalUploadCooldown.reason
     };
   }
-  // Licensed-source uploads use their own ledger and five-minute minimum gap.
-  // They do not consume the native repost lane's 36-per-rolling-day allowance.
+  // Native reposts and licensed-source uploads target the same Filo account.
+  // Enforce one shared 40-minute gap and 36 operations per rolling 24 hours.
+  let nativeState = { posts: [] };
+  try { nativeState = JSON.parse(fs.readFileSync(NATIVE_STATE_PATH, 'utf8')); } catch {}
   return evaluatePublicationCadence({
-    nativePosts: [],
+    nativePosts: Array.isArray(nativeState.posts) ? nativeState.posts : [],
     externalPosts: Array.isArray(state.posts) ? state.posts : [],
     now: nowMs,
     minGapMs: EXTERNAL_MIN_PUBLICATION_GAP_MS,
-    maxDaily: null
+    maxDaily: DEFAULT_MAX_DAILY_PUBLICATIONS
   });
 }
 
@@ -1362,7 +1369,7 @@ async function main() {
       todayCount: cadence.todayCount,
       maxDaily: cadence.maxDaily,
       nextAllowedAt: cadence.nextAllowedAt || null,
-      note: 'Licensed external uploads use their own five-minute minimum gap and do not consume the native repost lane cap. Filo-side upload throttles and all rights/media/policy gates remain authoritative.'
+      note: 'Native and licensed external uploads share a 40-minute minimum gap and 36-operation rolling 24-hour cap. Filo-side upload throttles and all rights/media/policy gates remain authoritative.'
     }));
     return;
   }
