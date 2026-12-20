@@ -53,6 +53,19 @@ function freshState(now) {
   };
 }
 
+function clampLegacyNextDueAt(state, now) {
+  const dueAt = Date.parse(state && state.nextDueAt || '');
+  if (!Number.isFinite(dueAt)) return false;
+  const lastDispatchAt = Date.parse(state && state.lastDispatchAt || '');
+  const anchor = Number.isFinite(lastDispatchAt) ? lastDispatchAt : now;
+  const maximumDueAt = anchor + MAX_DISPATCH_INTERVAL_MINUTES * 60000;
+  if (dueAt <= maximumDueAt) return false;
+  state.nextDueAt = iso(maximumDueAt);
+  state.lastIntervalMinutes = MAX_DISPATCH_INTERVAL_MINUTES;
+  state.lastDecision = 'clamped_legacy_next_due_to_new_interval_ceiling';
+  return true;
+}
+
 function normalizeState(state, now) {
   if (!state || state.schema !== 3) {
     const priorDue = state && state.nextDueAt;
@@ -276,7 +289,8 @@ async function main() {
   try { state = JSON.parse(fs.readFileSync(STATE_PATH, 'utf8')); } catch { state = freshState(now); }
   const oldDay = state.utcDay;
   state = normalizeState(state, now);
-  let changed = oldDay !== state.utcDay || !fs.existsSync(STATE_PATH);
+  const legacyDueClamped = clampLegacyNextDueAt(state, now);
+  let changed = oldDay !== state.utcDay || !fs.existsSync(STATE_PATH) || legacyDueClamped;
 
   if (state.nextDueAt && Number.isFinite(Date.parse(state.nextDueAt)) && now < Date.parse(state.nextDueAt)) {
     log('SCHEDULER_NOT_DUE', { now: iso(now), nextDueAt: state.nextDueAt, daily: state.daily });
@@ -430,6 +444,7 @@ if (require.main === module) {
 
 module.exports = {
   intervalForPressure,
+  clampLegacyNextDueAt,
   MIN_DISPATCH_INTERVAL_MINUTES,
   MAX_DISPATCH_INTERVAL_MINUTES
 };
