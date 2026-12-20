@@ -1,9 +1,19 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-20T10:44:41.029Z",
-  "trendsFetchedAt": "2026-12-20T10:44:02.104Z",
+  "updatedAt": "2026-12-20T11:05:07.678Z",
+  "trendsFetchedAt": "2026-12-20T11:04:26.736Z",
   "trends": [
+    {
+      "title": "کارلو آنچلوتی",
+      "keywords": [
+        "کارلو",
+        "آنچلوتی"
+      ],
+      "traffic": 2000,
+      "publishedAt": "Sun, 20 Dec 2026 00:30:00 -0800",
+      "ageHours": 2.6
+    },
     {
       "title": "حمید بورد",
       "keywords": [
@@ -12,7 +22,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sat, 19 Dec 2026 23:30:00 -0800",
-      "ageHours": 3.2
+      "ageHours": 3.6
     },
     {
       "title": "مهریه",
@@ -21,50 +31,17 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sat, 19 Dec 2026 23:10:00 -0800",
-      "ageHours": 3.6
-    },
-    {
-      "title": "عراق",
-      "keywords": [
-        "عراق"
-      ],
-      "traffic": 2000,
-      "publishedAt": "Sat, 19 Dec 2026 22:10:00 -0800",
-      "ageHours": 4.6
-    },
-    {
-      "title": "کارلو آنچلوتی",
-      "keywords": [
-        "کارلو",
-        "آنچلوتی"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Sun, 20 Dec 2026 00:30:00 -0800",
-      "ageHours": 2.2
-    },
-    {
-      "title": "کالا برگ ۵۰۰ هزار تومانی",
-      "keywords": [
-        "کالا",
-        "برگ",
-        "۵۰۰",
-        "هزار",
-        "تومانی"
-      ],
-      "traffic": 500,
-      "publishedAt": "Sat, 19 Dec 2026 22:50:00 -0800",
       "ageHours": 3.9
     },
     {
-      "title": "سینمایی avengers doomsday",
+      "title": "نیمسال تحصیلی",
       "keywords": [
-        "سینمایی",
-        "avengers",
-        "doomsday"
+        "نیمسال",
+        "تحصیلی"
       ],
-      "traffic": 500,
-      "publishedAt": "Sat, 19 Dec 2026 22:20:00 -0800",
-      "ageHours": 4.4
+      "traffic": 200,
+      "publishedAt": "Sun, 20 Dec 2026 02:40:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "قیمت تتر",
@@ -74,7 +51,17 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 20 Dec 2026 00:30:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.6
+    },
+    {
+      "title": "علی پروین",
+      "keywords": [
+        "علی",
+        "پروین"
+      ],
+      "traffic": 100,
+      "publishedAt": "Sun, 20 Dec 2026 02:40:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "پاری سن ژرمن",
@@ -85,7 +72,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 20 Dec 2026 02:00:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     },
     {
       "title": "الاهلی عربستان",
@@ -95,7 +82,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 20 Dec 2026 00:10:00 -0800",
-      "ageHours": 2.6
+      "ageHours": 2.9
     }
   ],
   "queries": {
@@ -998,30 +985,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-18T05:45:12.750Z"
     },
-    "اخبار ورزشی": {
-      "query": "اخبار ورزشی",
-      "normalized": "اخبار ورزشی",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 31,
-      "videosSeen": 526,
-      "createdAt": "2026-12-17T05:44:38.672Z",
-      "lastAttemptAt": "2026-12-17T10:45:22.339Z",
-      "lastError": null,
-      "trendTitle": "اخبار ورزشی",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
-      "trendKeywords": [
-        "اخبار",
-        "ورزشی"
-      ],
-      "lastTrendSeenAt": "2026-12-17T10:44:45.731Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-17T10:45:22.339Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-17T10:45:22.339Z"
-    },
     "سوخت": {
       "query": "سوخت",
       "normalized": "سوخت",
@@ -1044,78 +1007,6 @@
       "completedAt": "2026-12-18T04:45:18.577Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-18T04:45:18.577Z"
-    },
-    "خسرو علیکردی": {
-      "query": "خسرو علیکردی",
-      "normalized": "خسرو علیکردی",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 31,
-      "videosSeen": 508,
-      "createdAt": "2026-12-17T06:24:45.735Z",
-      "lastAttemptAt": "2026-12-17T10:25:35.299Z",
-      "lastError": null,
-      "trendTitle": "خسرو علیکردی",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 20:50:00 -0800",
-      "trendKeywords": [
-        "خسرو",
-        "علیکردی"
-      ],
-      "lastTrendSeenAt": "2026-12-17T10:44:45.731Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-17T10:25:35.299Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-17T10:25:35.299Z"
-    },
-    "احضار سمیرا صفا همسر خسرو علیکردی به اداره اطلاعات مشهد در سالگرد فوت همسرم شمع روشن کنید": {
-      "query": "احضار سمیرا صفا، همسر خسرو علیکردی، به اداره اطلاعات مشهد؛ «در سالگرد فوت همسرم شمع روشن کنید",
-      "normalized": "احضار سمیرا صفا همسر خسرو علیکردی به اداره اطلاعات مشهد در سالگرد فوت همسرم شمع روشن کنید",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 0,
-      "createdAt": "2026-12-17T06:24:45.735Z",
-      "lastAttemptAt": "2026-12-17T10:25:35.299Z",
-      "lastError": null,
-      "trendTitle": "خسرو علیکردی",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 20:50:00 -0800",
-      "trendKeywords": [
-        "خسرو",
-        "علیکردی"
-      ],
-      "lastTrendSeenAt": "2026-12-17T10:44:45.731Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-17T10:25:35.299Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-17T10:25:35.299Z"
-    },
-    "احضار همسر خسرو علیکردی برای جلوگیری از برگزاری مراسم سالگرد": {
-      "query": "احضار همسر خسرو علیکردی برای جلوگیری از برگزاری مراسم سالگرد",
-      "normalized": "احضار همسر خسرو علیکردی برای جلوگیری از برگزاری مراسم سالگرد",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 0,
-      "createdAt": "2026-12-17T06:24:45.735Z",
-      "lastAttemptAt": "2026-12-17T10:25:35.299Z",
-      "lastError": null,
-      "trendTitle": "خسرو علیکردی",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 16 Dec 2026 20:50:00 -0800",
-      "trendKeywords": [
-        "خسرو",
-        "علیکردی"
-      ],
-      "lastTrendSeenAt": "2026-12-17T10:44:45.731Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-17T10:25:35.299Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-17T10:25:35.299Z"
     },
     "efootball": {
       "query": "efootball",
@@ -18276,13 +18167,13 @@
       "lastAttemptAt": "2026-12-20T10:25:23.758Z",
       "lastError": null,
       "trendTitle": "کارلو آنچلوتی",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sun, 20 Dec 2026 00:30:00 -0800",
       "trendKeywords": [
         "کارلو",
         "آنچلوتی"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:25:23.758Z",
@@ -18300,13 +18191,13 @@
       "lastAttemptAt": "2026-12-20T10:25:23.758Z",
       "lastError": null,
       "trendTitle": "کارلو آنچلوتی",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sun, 20 Dec 2026 00:30:00 -0800",
       "trendKeywords": [
         "کارلو",
         "آنچلوتی"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:25:23.758Z",
@@ -18905,25 +18796,24 @@
       "normalized": "اطلاعیه دانشگاه آزاد اسلامی در خصوص نحوه فعالیت کلاس های آموزشی تا پایان نیمسال جاری",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-19T14:41:14.248Z",
-      "lastAttemptAt": "2026-12-19T15:45:40.768Z",
+      "lastAttemptAt": "2026-12-20T11:05:06.441Z",
       "lastError": null,
-      "trendTitle": "امتحانات دانشگاه مجازی",
+      "trendTitle": "نیمسال تحصیلی",
       "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 19 Dec 2026 06:20:00 -0800",
+      "trendPublishedAt": "Sun, 20 Dec 2026 02:40:00 -0800",
       "trendKeywords": [
-        "امتحانات",
-        "دانشگاه",
-        "مجازی"
+        "نیمسال",
+        "تحصیلی"
       ],
-      "lastTrendSeenAt": "2026-12-19T15:44:47.920Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T15:45:40.768Z",
+      "completedAt": "2026-12-20T11:05:06.441Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T15:45:40.768Z"
+      "lastRefreshAt": "2026-12-20T11:05:06.441Z"
     },
     "دلایل مجازی شدن کل کلاس های دانشگاهی ایران در گفت وگو با علی افشاری": {
       "query": "دلایل مجازی شدن کل کلاس‌های دانشگاهی ایران در گفت‌وگو با علی افشاری",
@@ -20834,24 +20724,24 @@
       "normalized": "علی پروین",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 342,
+      "pagesFetched": 26,
+      "videosSeen": 442,
       "createdAt": "2026-12-19T18:35:21.977Z",
-      "lastAttemptAt": "2026-12-19T19:55:34.495Z",
+      "lastAttemptAt": "2026-12-20T11:05:06.445Z",
       "lastError": null,
       "trendTitle": "علی پروین",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 19 Dec 2026 10:00:00 -0800",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 20 Dec 2026 02:40:00 -0800",
       "trendKeywords": [
         "علی",
         "پروین"
       ],
-      "lastTrendSeenAt": "2026-12-19T19:54:55.275Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T19:55:34.495Z",
+      "completedAt": "2026-12-20T11:05:06.445Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T19:55:34.495Z"
+      "lastRefreshAt": "2026-12-20T11:05:06.445Z"
     },
     "استقلالی ها تولدم را تبریک گفتند علی پروین نه": {
       "query": "استقلالی‌ها تولدم را تبریک گفتند، علی پروین نه!",
@@ -23357,12 +23247,12 @@
       "query": "عراق",
       "normalized": "عراق",
       "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 27,
-      "videosSeen": 428,
+      "complete": true,
+      "pagesFetched": 32,
+      "videosSeen": 510,
       "createdAt": "2026-12-20T06:44:09.915Z",
-      "lastAttemptAt": "2026-12-20T10:44:39.710Z",
-      "lastError": "page.evaluate: TimeoutError: signal timed out",
+      "lastAttemptAt": "2026-12-20T11:05:06.456Z",
+      "lastError": null,
       "trendTitle": "عراق",
       "trendTraffic": 2000,
       "trendPublishedAt": "Sat, 19 Dec 2026 22:10:00 -0800",
@@ -23370,11 +23260,11 @@
         "عراق"
       ],
       "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": true,
-      "termination": "request_failed",
-      "completedAt": "2026-12-20T09:24:42.685Z",
-      "refreshOnly": true,
-      "lastRefreshAt": "2026-12-20T09:24:42.685Z"
+      "activeInLatestFeed": false,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-20T11:05:06.456Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-20T11:05:06.456Z"
     },
     "هزینه های سنگین هم پیمانی با آمریکا برای دولت عراق": {
       "query": "هزینه‌های سنگین «هم‌پیمانی» با آمریکا برای دولت عراق",
@@ -23393,7 +23283,7 @@
         "عراق"
       ],
       "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:04:36.463Z",
       "refreshOnly": false,
@@ -23416,7 +23306,7 @@
         "عراق"
       ],
       "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:04:36.463Z",
       "refreshOnly": false,
@@ -23511,7 +23401,7 @@
         "doomsday"
       ],
       "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:44:39.712Z",
       "refreshOnly": false,
@@ -23536,7 +23426,7 @@
         "doomsday"
       ],
       "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:44:39.712Z",
       "refreshOnly": false,
@@ -23607,7 +23497,7 @@
         "doomsday"
       ],
       "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T09:45:00.783Z",
       "refreshOnly": false,
@@ -23706,7 +23596,7 @@
         "تومانی"
       ],
       "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:25:23.758Z",
       "refreshOnly": false,
@@ -23760,7 +23650,7 @@
         "تومانی"
       ],
       "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:25:23.759Z",
       "refreshOnly": false,
@@ -23787,7 +23677,7 @@
         "تومانی"
       ],
       "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:44:39.712Z",
       "refreshOnly": false,
@@ -23797,12 +23687,12 @@
       "query": "حمید بورد",
       "normalized": "حمید بورد",
       "nextPage": 1,
-      "complete": false,
-      "pagesFetched": 24,
-      "videosSeen": 374,
+      "complete": true,
+      "pagesFetched": 29,
+      "videosSeen": 463,
       "createdAt": "2026-12-20T08:04:10.833Z",
-      "lastAttemptAt": "2026-12-20T10:44:39.714Z",
-      "lastError": "page.evaluate: TimeoutError: signal timed out",
+      "lastAttemptAt": "2026-12-20T11:05:06.447Z",
+      "lastError": null,
       "trendTitle": "حمید بورد",
       "trendTraffic": 2000,
       "trendPublishedAt": "Sat, 19 Dec 2026 23:30:00 -0800",
@@ -23810,12 +23700,12 @@
         "حمید",
         "بورد"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
-      "termination": "request_failed",
-      "completedAt": "2026-12-20T09:24:42.697Z",
-      "refreshOnly": true,
-      "lastRefreshAt": "2026-12-20T09:24:42.697Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-20T11:05:06.447Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-20T11:05:06.447Z"
     },
     "موافقان بورد در مجلس چه گفتند": {
       "query": "موافقان بورد در مجلس چه گفتند؟",
@@ -24101,7 +23991,7 @@
         "حمید",
         "بورد"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:04:36.463Z",
@@ -24147,7 +24037,7 @@
         "الاهلی",
         "عربستان"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:04:36.467Z",
@@ -24213,13 +24103,13 @@
       "lastAttemptAt": "2026-12-20T10:25:23.763Z",
       "lastError": null,
       "trendTitle": "کارلو آنچلوتی",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sun, 20 Dec 2026 00:30:00 -0800",
       "trendKeywords": [
         "کارلو",
         "آنچلوتی"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:25:23.763Z",
@@ -24242,7 +24132,7 @@
       "trendKeywords": [
         "مهریه"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:25:23.767Z",
@@ -24265,7 +24155,7 @@
       "trendKeywords": [
         "مهریه"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:25:23.767Z",
@@ -24288,7 +24178,7 @@
       "trendKeywords": [
         "مهریه"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:25:23.767Z",
@@ -24312,7 +24202,7 @@
         "قیمت",
         "تتر"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:25:23.771Z",
@@ -24336,7 +24226,7 @@
         "قیمت",
         "تتر"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:25:23.771Z",
@@ -24360,7 +24250,7 @@
         "قیمت",
         "تتر"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-20T10:25:23.771Z",
@@ -24473,7 +24363,7 @@
         "سن",
         "ژرمن"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T10:25:23.781Z"
@@ -24496,7 +24386,7 @@
         "سن",
         "ژرمن"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T10:25:23.781Z"
@@ -24519,7 +24409,7 @@
         "سن",
         "ژرمن"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T10:25:23.781Z"
@@ -24541,7 +24431,7 @@
         "الاهلی",
         "عربستان"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T10:25:23.781Z"
@@ -24563,7 +24453,7 @@
         "الاهلی",
         "عربستان"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T10:25:23.781Z"
@@ -24585,10 +24475,98 @@
         "حمید",
         "بورد"
       ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-20T10:44:39.714Z"
+    },
+    "نیمسال تحصیلی": {
+      "query": "نیمسال تحصیلی",
+      "normalized": "نیمسال تحصیلی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 272,
+      "createdAt": "2026-12-20T11:04:27.120Z",
+      "lastAttemptAt": "2026-12-20T11:05:06.454Z",
+      "lastError": null,
+      "trendTitle": "نیمسال تحصیلی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 20 Dec 2026 02:40:00 -0800",
+      "trendKeywords": [
+        "نیمسال",
+        "تحصیلی"
+      ],
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T11:05:06.454Z"
+    },
+    "جزییات تاریخ برگزاری امتحانات پایان ترم اول تحصیلی ۱۴۰۶ ۱۴۰۵ دانشگاه تهران": {
+      "query": "جزییات تاریخ برگزاری امتحانات پایان ترم اول تحصیلی ۱۴۰۶-۱۴۰۵ دانشگاه تهران",
+      "normalized": "جزییات تاریخ برگزاری امتحانات پایان ترم اول تحصیلی ۱۴۰۶ ۱۴۰۵ دانشگاه تهران",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T11:04:27.120Z",
+      "lastAttemptAt": "2026-12-20T11:05:06.454Z",
+      "lastError": null,
+      "trendTitle": "نیمسال تحصیلی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Sun, 20 Dec 2026 02:40:00 -0800",
+      "trendKeywords": [
+        "نیمسال",
+        "تحصیلی"
+      ],
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T11:05:06.454Z"
+    },
+    "شروع درخشان پرسپولیس بهتر از پروین و برانکو": {
+      "query": "شروع درخشان پرسپولیس بهتر از پروین و برانکو!",
+      "normalized": "شروع درخشان پرسپولیس بهتر از پروین و برانکو",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T11:04:27.120Z",
+      "lastAttemptAt": "2026-12-20T11:05:06.454Z",
+      "lastError": null,
+      "trendTitle": "علی پروین",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 20 Dec 2026 02:40:00 -0800",
+      "trendKeywords": [
+        "علی",
+        "پروین"
+      ],
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T11:05:06.454Z"
+    },
+    "تارتار پس از صدرنشینی پرسپولیس از تیمم دلخورم عذاب کشیدیم تا بازی را ببریم": {
+      "query": "تارتار پس از صدرنشینی پرسپولیس: از تیمم دلخورم، عذاب کشیدیم تا بازی را ببریم",
+      "normalized": "تارتار پس از صدرنشینی پرسپولیس از تیمم دلخورم عذاب کشیدیم تا بازی را ببریم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-20T11:04:27.120Z",
+      "lastAttemptAt": "2026-12-20T11:05:06.454Z",
+      "lastError": null,
+      "trendTitle": "علی پروین",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 20 Dec 2026 02:40:00 -0800",
+      "trendKeywords": [
+        "علی",
+        "پروین"
+      ],
+      "lastTrendSeenAt": "2026-12-20T11:04:27.120Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-20T11:05:06.454Z"
     }
   },
   "items": {
@@ -24598,19 +24576,15 @@
       "sender_name": "خدیجه",
       "category_id": 6,
       "duration": 1649,
-      "visit_count": 1141,
+      "visit_count": 1147,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T19:55:16.105Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:47.290Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-13T19:35:56.858Z",
-          "value": 967
-        },
         {
           "at": "2026-12-15T19:16:53.146Z",
           "value": 1024
@@ -24630,6 +24604,10 @@
         {
           "at": "2026-12-19T19:55:16.105Z",
           "value": 1141
+        },
+        {
+          "at": "2026-12-20T11:04:47.290Z",
+          "value": 1147
         }
       ],
       "playMetricHistory": [],
@@ -24690,7 +24668,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T19:55:34.491Z",
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.442Z",
       "shareMetricHistory": [],
       "favoriteMetricHistory": [],
       "commentMetricHistory": []
@@ -25399,7 +25377,7 @@
       "visit_count": 96,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T10:44:26.388Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:47.483Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -25420,6 +25398,10 @@
         {
           "at": "2026-12-20T10:44:26.388Z",
           "value": 96
+        },
+        {
+          "at": "2026-12-20T11:04:47.483Z",
+          "value": 96
         }
       ],
       "playMetricHistory": [],
@@ -25438,7 +25420,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T10:44:39.712Z",
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.445Z",
       "commentMetricHistory": []
     },
     "w87CXVb": {
@@ -25450,7 +25432,7 @@
       "visit_count": 86,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T10:44:26.388Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:47.483Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -25471,6 +25453,10 @@
         {
           "at": "2026-12-20T10:44:26.388Z",
           "value": 86
+        },
+        {
+          "at": "2026-12-20T11:04:47.483Z",
+          "value": 86
         }
       ],
       "playMetricHistory": [],
@@ -25489,7 +25475,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T10:44:39.713Z",
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.445Z",
       "commentMetricHistory": []
     },
     "zdYVcWL": {
@@ -25501,7 +25487,7 @@
       "visit_count": 245,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T10:44:26.388Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:47.483Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -25522,6 +25508,10 @@
         {
           "at": "2026-12-20T10:44:26.388Z",
           "value": 245
+        },
+        {
+          "at": "2026-12-20T11:04:47.483Z",
+          "value": 245
         }
       ],
       "playMetricHistory": [],
@@ -25540,7 +25530,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T10:44:39.713Z",
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.445Z",
       "commentMetricHistory": []
     },
     "l3lBbTB": {
@@ -25552,7 +25542,7 @@
       "visit_count": 42,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T10:44:26.388Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:47.483Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -25573,6 +25563,10 @@
         {
           "at": "2026-12-20T10:44:26.388Z",
           "value": 42
+        },
+        {
+          "at": "2026-12-20T11:04:47.483Z",
+          "value": 42
         }
       ],
       "playMetricHistory": [],
@@ -25591,58 +25585,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T10:44:39.713Z",
-      "commentMetricHistory": []
-    },
-    "p1zBQqp": {
-      "video_code": "p1zBQqp",
-      "title": "کلیپ زیبای الو الو خدا - کلیپ خدا - کلیپ خدا برای استوری - حمید صفت",
-      "sender_name": "درهمستان",
-      "category_id": 8,
-      "duration": 44,
-      "visit_count": 26,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T10:44:26.388Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T03:55:41.862Z",
-          "value": 20
-        },
-        {
-          "at": "2026-12-20T08:04:36.726Z",
-          "value": 26
-        },
-        {
-          "at": "2026-12-20T09:24:37.235Z",
-          "value": 26
-        },
-        {
-          "at": "2026-12-20T10:44:26.388Z",
-          "value": 26
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "حمید بورد",
-          "trendTitle": "حمید بورد",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 6 Dec 2026 18:30:00 -0800",
-          "trendKeywords": [
-            "حمید",
-            "بورد"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-20T10:44:39.713Z",
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.445Z",
       "commentMetricHistory": []
     },
     "8d4aD4I": {
@@ -25654,7 +25597,7 @@
       "visit_count": 89,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-20T09:24:40.336Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:48.845Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -25674,6 +25617,10 @@
         },
         {
           "at": "2026-12-20T09:24:40.336Z",
+          "value": 89
+        },
+        {
+          "at": "2026-12-20T11:04:48.845Z",
           "value": 89
         }
       ],
@@ -25704,7 +25651,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T09:24:42.695Z",
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.445Z",
       "commentMetricHistory": []
     },
     "RfV0cPG": {
@@ -25811,7 +25758,7 @@
       "visit_count": 83,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-20T09:24:40.336Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:50.354Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -25827,6 +25774,10 @@
         },
         {
           "at": "2026-12-20T09:24:40.336Z",
+          "value": 83
+        },
+        {
+          "at": "2026-12-20T11:04:50.354Z",
           "value": 83
         }
       ],
@@ -25846,7 +25797,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T09:24:42.695Z",
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.446Z",
       "category_id": 3,
       "commentMetricHistory": []
     },
@@ -25859,7 +25810,7 @@
       "visit_count": 76,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-20T09:24:40.336Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:50.354Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -25875,6 +25826,10 @@
         },
         {
           "at": "2026-12-20T09:24:40.336Z",
+          "value": 76
+        },
+        {
+          "at": "2026-12-20T11:04:50.354Z",
           "value": 76
         }
       ],
@@ -25894,7 +25849,7 @@
           "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T09:24:42.695Z",
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.446Z",
       "commentMetricHistory": []
     },
     "onQPmZf": {
@@ -131577,16 +131532,12 @@
       "visit_count": 56,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-20T09:24:33.724Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:56.749Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-19T00:06:04.109Z",
-          "value": 56
-        },
         {
           "at": "2026-12-19T01:26:01.246Z",
           "value": 56
@@ -131605,6 +131556,10 @@
         },
         {
           "at": "2026-12-20T09:24:33.724Z",
+          "value": 56
+        },
+        {
+          "at": "2026-12-20T11:04:56.749Z",
           "value": 56
         }
       ],
@@ -131681,7 +131636,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T09:24:42.683Z",
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.455Z",
       "commentMetricHistory": []
     },
     "QfqnOtc": {
@@ -134441,7 +134396,7 @@
       "visit_count": 58,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T10:44:26.388Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:47.483Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -134461,6 +134416,10 @@
         },
         {
           "at": "2026-12-20T10:44:26.388Z",
+          "value": 58
+        },
+        {
+          "at": "2026-12-20T11:04:47.483Z",
           "value": 58
         }
       ],
@@ -134490,7 +134449,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T10:44:39.713Z",
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.445Z",
       "commentMetricHistory": []
     },
     "t6FgFAu": {
@@ -134611,7 +134570,7 @@
       "visit_count": 50,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T10:44:26.388Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:47.483Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -134631,6 +134590,10 @@
         },
         {
           "at": "2026-12-20T10:44:26.388Z",
+          "value": 50
+        },
+        {
+          "at": "2026-12-20T11:04:47.483Z",
           "value": 50
         }
       ],
@@ -134660,7 +134623,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T10:44:39.713Z",
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.445Z",
       "commentMetricHistory": []
     },
     "6s3v86m": {
@@ -151454,16 +151417,12 @@
       "visit_count": 220,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T19:55:19.004Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:48.669Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-13T19:35:56.858Z",
-          "value": 215
-        },
         {
           "at": "2026-12-15T19:16:53.146Z",
           "value": 216
@@ -151482,6 +151441,10 @@
         },
         {
           "at": "2026-12-19T19:55:19.004Z",
+          "value": 220
+        },
+        {
+          "at": "2026-12-20T11:04:48.669Z",
           "value": 220
         }
       ],
@@ -151512,7 +151475,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T19:55:34.493Z",
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.443Z",
       "commentMetricHistory": []
     },
     "JxY43F5": {
@@ -198047,10 +198010,10 @@
       "sender_name": "محسن",
       "category_id": 21,
       "duration": 603,
-      "visit_count": 40,
+      "visit_count": 41,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T19:55:16.105Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:47.290Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -198075,6 +198038,10 @@
         {
           "at": "2026-12-19T19:55:16.105Z",
           "value": 40
+        },
+        {
+          "at": "2026-12-20T11:04:47.290Z",
+          "value": 41
         }
       ],
       "playMetricHistory": [],
@@ -198105,7 +198072,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T19:55:34.491Z"
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.442Z"
     },
     "Adqh2C6": {
       "video_code": "Adqh2C6",
@@ -198113,10 +198080,10 @@
       "sender_name": "خدیجه",
       "category_id": 17,
       "duration": 3931,
-      "visit_count": 213,
+      "visit_count": 215,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T19:55:19.004Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:48.669Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -198141,6 +198108,10 @@
         {
           "at": "2026-12-19T19:55:19.004Z",
           "value": 213
+        },
+        {
+          "at": "2026-12-20T11:04:48.669Z",
+          "value": 215
         }
       ],
       "playMetricHistory": [],
@@ -198171,7 +198142,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T19:55:34.493Z"
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.443Z"
     },
     "GgRYeKn": {
       "video_code": "GgRYeKn",
@@ -198182,7 +198153,7 @@
       "visit_count": 92,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T19:55:19.004Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:51.512Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -198206,6 +198177,10 @@
         },
         {
           "at": "2026-12-19T19:55:19.004Z",
+          "value": 92
+        },
+        {
+          "at": "2026-12-20T11:04:51.512Z",
           "value": 92
         }
       ],
@@ -198237,7 +198212,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T19:55:34.493Z"
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.444Z"
     },
     "dY50oHK": {
       "video_code": "dY50oHK",
@@ -198467,10 +198442,10 @@
       "sender_name": "film serial۰۰۱۳",
       "category_id": 9,
       "duration": 250,
-      "visit_count": 1624,
+      "visit_count": 1631,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T18:35:59.108Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:50.111Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -198487,6 +198462,10 @@
         {
           "at": "2026-12-19T18:35:59.108Z",
           "value": 1624
+        },
+        {
+          "at": "2026-12-20T11:04:50.111Z",
+          "value": 1631
         }
       ],
       "playMetricHistory": [],
@@ -198517,7 +198496,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T18:36:36.572Z"
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.443Z"
     },
     "FuKkNUl": {
       "video_code": "FuKkNUl",
@@ -229184,16 +229163,12 @@
       "visit_count": 44,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T10:44:26.388Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:47.483Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-17T14:45:36.105Z",
-          "value": 42
-        },
         {
           "at": "2026-12-18T14:45:12.433Z",
           "value": 42
@@ -229213,6 +229188,10 @@
         {
           "at": "2026-12-20T10:44:26.388Z",
           "value": 44
+        },
+        {
+          "at": "2026-12-20T11:04:47.483Z",
+          "value": 44
         }
       ],
       "playMetricHistory": [],
@@ -229243,7 +229222,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T10:44:39.713Z"
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.445Z"
     },
     "oN7iQA0": {
       "video_code": "oN7iQA0",
@@ -229254,16 +229233,12 @@
       "visit_count": 40,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T10:44:26.388Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:47.483Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-17T14:45:36.105Z",
-          "value": 37
-        },
         {
           "at": "2026-12-18T14:45:12.433Z",
           "value": 37
@@ -229283,6 +229258,10 @@
         {
           "at": "2026-12-20T10:44:26.388Z",
           "value": 40
+        },
+        {
+          "at": "2026-12-20T11:04:47.483Z",
+          "value": 40
         }
       ],
       "playMetricHistory": [],
@@ -229313,7 +229292,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T10:44:39.713Z"
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.445Z"
     },
     "hTyK2bT": {
       "video_code": "hTyK2bT",
@@ -238717,10 +238696,10 @@
       "sender_name": "هجران وطن",
       "category_id": 8,
       "duration": 240,
-      "visit_count": 95,
+      "visit_count": 100,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-18T19:46:01.782Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:56.749Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -238729,6 +238708,10 @@
         {
           "at": "2026-12-18T19:46:01.782Z",
           "value": 95
+        },
+        {
+          "at": "2026-12-20T11:04:56.749Z",
+          "value": 100
         }
       ],
       "playMetricHistory": [],
@@ -238746,9 +238729,19 @@
             "عراق"
           ],
           "page": 9
+        },
+        {
+          "query": "عراق",
+          "trendTitle": "عراق",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Sat, 19 Dec 2026 22:10:00 -0800",
+          "trendKeywords": [
+            "عراق"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-18T19:46:11.701Z"
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.455Z"
     },
     "g7YbTJN": {
       "video_code": "g7YbTJN",
@@ -246153,7 +246146,7 @@
       "visit_count": 204,
       "create_date": " ۴ هفته پیش",
       "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T09:24:30.963Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:55.461Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -246173,6 +246166,10 @@
         },
         {
           "at": "2026-12-20T09:24:30.963Z",
+          "value": 204
+        },
+        {
+          "at": "2026-12-20T11:04:55.461Z",
           "value": 204
         }
       ],
@@ -246203,7 +246200,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T09:24:42.682Z"
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.454Z"
     },
     "8PaTCFV": {
       "video_code": "8PaTCFV",
@@ -248126,7 +248123,7 @@
       "visit_count": 29,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T10:44:26.388Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:47.483Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -248142,6 +248139,10 @@
         },
         {
           "at": "2026-12-20T10:44:26.388Z",
+          "value": 29
+        },
+        {
+          "at": "2026-12-20T11:04:47.483Z",
           "value": 29
         }
       ],
@@ -248162,7 +248163,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T10:44:39.713Z"
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.445Z"
     },
     "MBQ1WAZ": {
       "video_code": "MBQ1WAZ",
@@ -248173,7 +248174,7 @@
       "visit_count": 113,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-20T10:44:30.705Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:48.845Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -248189,6 +248190,10 @@
         },
         {
           "at": "2026-12-20T10:44:30.705Z",
+          "value": 113
+        },
+        {
+          "at": "2026-12-20T11:04:48.845Z",
           "value": 113
         }
       ],
@@ -248209,7 +248214,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T10:44:39.714Z"
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.446Z"
     },
     "6OoaeiB": {
       "video_code": "6OoaeiB",
@@ -248629,7 +248634,7 @@
       "visit_count": 35,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T09:24:30.963Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:55.461Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -248637,6 +248642,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-20T09:24:30.963Z",
+          "value": 35
+        },
+        {
+          "at": "2026-12-20T11:04:55.461Z",
           "value": 35
         }
       ],
@@ -248656,7 +248665,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T09:24:42.681Z"
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.454Z"
     },
     "snOGAWU": {
       "video_code": "snOGAWU",
@@ -248664,10 +248673,10 @@
       "sender_name": "محمد هادی ریحانی",
       "category_id": 1,
       "duration": 66,
-      "visit_count": 26,
+      "visit_count": 27,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T09:24:30.963Z",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:55.461Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -248676,6 +248685,10 @@
         {
           "at": "2026-12-20T09:24:30.963Z",
           "value": 26
+        },
+        {
+          "at": "2026-12-20T11:04:55.461Z",
+          "value": 27
         }
       ],
       "playMetricHistory": [],
@@ -248694,7 +248707,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T09:24:42.682Z"
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.454Z"
     },
     "VPC34VX": {
       "video_code": "VPC34VX",
@@ -248774,46 +248787,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-20T10:25:23.767Z"
     },
-    "6FimLEE": {
-      "video_code": "6FimLEE",
-      "title": "خلاصه بازی پاری سن ژرمن 2 - لیون 0 (گزارش اختصاصی )",
-      "sender_name": "شیرزاد TV",
-      "category_id": 11,
-      "duration": 258,
-      "visit_count": 40,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-20T10:25:06.755Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-20T10:25:06.755Z",
-          "value": 40
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "پاری سن ژرمن",
-          "trendTitle": "پاری سن ژرمن",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 20 Dec 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "پاری",
-            "سن",
-            "ژرمن"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-20T10:25:23.771Z"
-    },
     "CBlMGvb": {
       "video_code": "CBlMGvb",
       "title": "فیلم/ خلاصه بازی پاری سن ژرمن ۴ - بارسلونا ۲",
@@ -248853,8 +248826,86 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-20T10:25:23.772Z"
+    },
+    "SZ3AfeK": {
+      "video_code": "SZ3AfeK",
+      "title": "اگر نامه علی الاصول نبود، الان خیلی از ما کنار آقای رسایی آب خنک می خوردیم",
+      "sender_name": "هجران وطن",
+      "category_id": 0,
+      "duration": 77,
+      "visit_count": 23,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:48.669Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T11:04:48.669Z",
+          "value": 23
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "علی پروین",
+          "trendTitle": "علی پروین",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 02:40:00 -0800",
+          "trendKeywords": [
+            "علی",
+            "پروین"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.443Z"
+    },
+    "7CJIEad": {
+      "video_code": "7CJIEad",
+      "title": "استاد علی اکبر رائفی پور سوگ اجتماعی و نقش حضرت ام البنین (سلام الله علیها)",
+      "sender_name": "دنیای فیلم",
+      "category_id": 1,
+      "duration": 3922,
+      "visit_count": 20,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-20T11:04:51.512Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-20T11:04:51.512Z",
+          "value": 20
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "علی پروین",
+          "trendTitle": "علی پروین",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 20 Dec 2026 02:40:00 -0800",
+          "trendKeywords": [
+            "علی",
+            "پروین"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-20T11:05:06.444Z"
     }
   },
-  "totalPagesFetched": 64230,
-  "totalVideosSeen": 812752
+  "totalPagesFetched": 64268,
+  "totalVideosSeen": 813295
 }
