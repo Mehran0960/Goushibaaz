@@ -10,7 +10,7 @@ const {
 
 const now = Date.parse('2026-11-17T10:00:00.000Z');
 assert.equal(EXTERNAL_SCAN_INTERVAL_MS, 5 * 60 * 1000);
-assert.equal(EXTERNAL_MIN_PUBLICATION_GAP_MS, 5 * 60 * 1000);
+assert.equal(EXTERNAL_MIN_PUBLICATION_GAP_MS, 40 * 60 * 1000);
 assert.equal(GLOBAL_DISCOVERY_INTERVAL_MS, 15 * 60 * 1000);
 
 // Licensed upload eligibility must not depend on the native repost report/state.
@@ -19,22 +19,32 @@ assert.equal(withoutNative.due, true);
 assert.equal(withoutNative.reason, 'independent_licensed_external_scan_is_due');
 assert.equal(withoutNative.discoveryDue, true);
 
-// Native repost cooldown, 40-minute gap and its 36/24h cap do not consume
-// the independent licensed-upload lane.
-const nativeQuotaActive = evaluateExternalIngestDue({
-  nativeReport: { status: 'filo_global_publish_gate_blocked' },
+// The licensed lane shares the native account's 40-minute gap and 36-operation cap.
+const nativeRecent = evaluateExternalIngestDue({
+  nativeState: {
+    posts: [{ status: 'public_verified', submittedAt: new Date(now - 30 * 60 * 1000).toISOString() }]
+  },
   externalState: { posts: [] },
   now
 });
-assert.equal(nativeQuotaActive.due, true);
-const nativeAtCap = evaluateExternalIngestDue({
-  nativeReport: { status: 'public_verified' },
-  externalState: { posts: [] },
-  now
-});
-assert.equal(nativeAtCap.due, true);
+assert.equal(nativeRecent.due, false);
+assert.equal(nativeRecent.reason, 'publication_cooldown');
+assert.equal(nativeRecent.nextAllowedAt, new Date(now + 10 * 60 * 1000).toISOString());
 
-// The licensed lane has its own five-minute spacing and no internal daily cap.
+const nativeAtCap = evaluateExternalIngestDue({
+  nativeState: {
+    posts: Array.from({ length: 36 }, (_, index) => ({
+      status: 'public_verified',
+      submittedAt: new Date(now - (index + 1) * 30 * 60 * 1000).toISOString()
+    }))
+  },
+  externalState: { posts: [] },
+  now
+});
+assert.equal(nativeAtCap.due, false);
+assert.equal(nativeAtCap.reason, 'daily_limit_reached');
+
+// A recent operation in either ledger blocks both publication lanes.
 const externalRecent = evaluateExternalIngestDue({
   externalState: {
     posts: [{ status: 'public_verified', submittedAt: new Date(now - 2 * 60 * 1000).toISOString() }]
@@ -43,30 +53,49 @@ const externalRecent = evaluateExternalIngestDue({
 });
 assert.equal(externalRecent.due, false);
 assert.equal(externalRecent.reason, 'publication_cooldown');
-assert.equal(externalRecent.nextAllowedAt, new Date(now + 3 * 60 * 1000).toISOString());
+assert.equal(externalRecent.nextAllowedAt, new Date(now + 38 * 60 * 1000).toISOString());
 
 const externalAtBoundary = evaluateExternalIngestDue({
   externalState: {
-    posts: [{ status: 'public_verified', submittedAt: new Date(now - 5 * 60 * 1000).toISOString() }]
+    posts: [{ status: 'public_verified', submittedAt: new Date(now - 40 * 60 * 1000).toISOString() }]
   },
   now
 });
 assert.equal(externalAtBoundary.due, true);
 
-// The independent upload lane has no artificial 36-per-day ceiling.
-const externalOver36 = evaluateExternalIngestDue({
+// Reaching 36 operations through the licensed ledger also blocks the next upload.
+const externalAtCap = evaluateExternalIngestDue({
   externalState: {
-    posts: Array.from({ length: 40 }, (_, index) => ({
+    posts: Array.from({ length: 36 }, (_, index) => ({
       status: 'public_verified',
-      submittedAt: new Date(now - (index + 1) * 6 * 60 * 1000).toISOString()
+      submittedAt: new Date(now - (index + 1) * 30 * 60 * 1000).toISOString()
     }))
   },
   now
 });
-assert.equal(externalOver36.due, true);
+assert.equal(externalAtCap.due, false);
+assert.equal(externalAtCap.reason, 'daily_limit_reached');
 
-// An explicit Filo upload throttle pauses only the licensed-upload path,
-// while read-only trend discovery remains available and native reposts stay separate.
+// A mixture of native and licensed posts shares the same rolling-window cap.
+const mixedAtCap = evaluateExternalIngestDue({
+  nativeState: {
+    posts: Array.from({ length: 20 }, (_, index) => ({
+      status: 'public_verified',
+      submittedAt: new Date(now - (index + 1) * 60 * 60 * 1000).toISOString()
+    }))
+  },
+  externalState: {
+    posts: Array.from({ length: 16 }, (_, index) => ({
+      status: 'submitted_pending_approval',
+      submittedAt: new Date(now - (index + 21) * 30 * 60 * 1000).toISOString()
+    }))
+  },
+  now
+});
+assert.equal(mixedAtCap.due, false);
+assert.equal(mixedAtCap.reason, 'daily_limit_reached');
+
+// An explicit Filo upload throttle pauses licensed uploads, while read-only trend discovery remains available.
 const activeUploadCooldown = evaluateExternalIngestDue({
   externalState: {
     posts: [],
@@ -96,9 +125,11 @@ const expiredUploadCooldown = evaluateExternalIngestDue({
 });
 assert.equal(expiredUploadCooldown.due, true);
 
-// A failed/old native cycle must not suppress the external lane.
+// Native report status alone is not a publication operation; absent native ledger
+// activity, the licensed lane remains eligible.
 const staleNativeReport = evaluateExternalIngestDue({
   nativeReport: { status: 'unknown_or_failed' },
+  nativeState: { posts: [] },
   externalState: { posts: [] },
   now
 });
@@ -106,6 +137,7 @@ assert.equal(staleNativeReport.due, true);
 
 // Discovery keeps its own 15-minute cadence and continues during upload cooldown.
 const discoveryTooSoon = evaluateExternalIngestDue({
+  nativeState: { posts: [] },
   externalState: {
     posts: [{ status: 'public_verified', submittedAt: new Date(now - 2 * 60 * 1000).toISOString() }]
   },
