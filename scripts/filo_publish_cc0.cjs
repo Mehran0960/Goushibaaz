@@ -324,7 +324,8 @@ function publicationCadenceDecision(state, now = new Date()) {
     };
   }
   // Native reposts and licensed-source uploads target the same Filo account.
-  // Enforce one shared 40-minute gap and 36 operations per rolling 24 hours.
+  // Enforce one shared 35-minute minimum with a five-minute scheduling buffer,
+  // plus the hard 36-operation rolling 24-hour account cap.
   let nativeState = { posts: [] };
   try { nativeState = JSON.parse(fs.readFileSync(NATIVE_STATE_PATH, 'utf8')); } catch {}
   return evaluatePublicationCadence({
@@ -1369,7 +1370,7 @@ async function main() {
       todayCount: cadence.todayCount,
       maxDaily: cadence.maxDaily,
       nextAllowedAt: cadence.nextAllowedAt || null,
-      note: 'Native and licensed external uploads share a 40-minute minimum gap and 36-operation rolling 24-hour cap. Filo-side upload throttles and all rights/media/policy gates remain authoritative.'
+      note: 'Native and licensed external uploads share a 35-minute minimum gap, a five-minute scheduling buffer under the 40-minute ceiling, and a 36-operation rolling 24-hour cap. Filo-side upload throttles and all rights/media/policy gates remain authoritative.'
     }));
     return;
   }
