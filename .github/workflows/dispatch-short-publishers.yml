@@ -2,8 +2,8 @@ name: Synchronized adaptive short-video publisher scheduler
 
 on:
   schedule:
-    # GitHub polls every five minutes; the persisted cadence decides whether all publishers start.
-    - cron: "*/20 * * * *"
+    # Poll every five minutes; actual synchronized starts remain 25-30 minutes apart.
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -38,7 +38,11 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
           EITAA_DESTINATION_CONFIGURED: ${{ secrets.EITAAYAR_API_TOKEN != '' && secrets.EITAAYAR_CHAT_ID != '' }}
           JETRA_DESTINATION_CONFIGURED: ${{ secrets.JETRA_BOT_TOKEN != '' && secrets.JETRA_CHAT_ID != '' }}
-        run: node scripts/synchronized_scheduler.cjs
+        run: |
+          node --check scripts/synchronized_scheduler.cjs
+          node --check scripts/test_synchronized_scheduler.cjs
+          node scripts/test_synchronized_scheduler.cjs
+          node scripts/synchronized_scheduler.cjs
 
       - name: Save scheduler state only when updated
         if: always() && steps.tick.outputs.state_changed == 'true'
