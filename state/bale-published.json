@@ -379,7 +379,12 @@
       "attemptedAt": "2026-12-19T02:36:09.497Z",
       "chatId": "6119465834",
       "messageId": "3476",
-      "publishedAt": "2026-12-19T02:36:13.026Z"
+      "publishedAt": "2026-12-19T02:36:13.026Z",
+      "deleteAttempts": 1,
+      "lastDeleteAttemptAt": "2026-12-21T01:42:09.143Z",
+      "retentionStatus": "deleted",
+      "deletedAt": "2026-12-21T01:42:09.143Z",
+      "retentionFailure": null
     },
     {
       "sourcePage": "https://commons.wikimedia.org/wiki/File:WP25_Times_Square_billboard.webm",
@@ -403,9 +408,9 @@
     "sha256": "dc966941ff20c2e5809ee1605059ddef9c34ce6acadc210884a5493d3202e11e"
   },
   "lastRetentionRun": {
-    "checkedAt": "2026-12-19T04:17:44.063Z",
-    "deleted": 0,
-    "outsideApiWindow": 1,
+    "checkedAt": "2026-12-21T01:42:09.143Z",
+    "deleted": 1,
+    "outsideApiWindow": 0,
     "failed": 0
   }
 }
