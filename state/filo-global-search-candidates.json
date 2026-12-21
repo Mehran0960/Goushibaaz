@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-21T11:34:37.091Z",
-  "trendsFetchedAt": "2026-12-21T11:34:00.441Z",
+  "updatedAt": "2026-12-21T11:55:02.052Z",
+  "trendsFetchedAt": "2026-12-21T11:54:09.629Z",
   "trends": [
     {
       "title": "پری امیرحمزه",
@@ -12,7 +12,16 @@
       ],
       "traffic": 2000,
       "publishedAt": "Mon, 21 Dec 2026 02:50:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
+    },
+    {
+      "title": "سیستانی",
+      "keywords": [
+        "سیستانی"
+      ],
+      "traffic": 500,
+      "publishedAt": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "سردار آزمون",
@@ -22,16 +31,27 @@
       ],
       "traffic": 500,
       "publishedAt": "Mon, 21 Dec 2026 02:00:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
-      "title": "معاریو",
+      "title": "ایرانسل",
       "keywords": [
-        "معاریو"
+        "ایرانسل"
       ],
-      "traffic": 500,
-      "publishedAt": "Mon, 21 Dec 2026 00:50:00 -0800",
-      "ageHours": 2.7
+      "traffic": 200,
+      "publishedAt": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "ageHours": 0.4
+    },
+    {
+      "title": "قیمت ارزهای دیجیتال",
+      "keywords": [
+        "قیمت",
+        "ارزهای",
+        "دیجیتال"
+      ],
+      "traffic": 200,
+      "publishedAt": "Mon, 21 Dec 2026 03:00:00 -0800",
+      "ageHours": 0.9
     },
     {
       "title": "نیروهای مسلح یمن",
@@ -42,41 +62,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 21 Dec 2026 02:00:00 -0800",
-      "ageHours": 1.6
-    },
-    {
-      "title": "اسکارلت جوهانسون",
-      "keywords": [
-        "اسکارلت",
-        "جوهانسون"
-      ],
-      "traffic": 200,
-      "publishedAt": "Mon, 21 Dec 2026 01:00:00 -0800",
-      "ageHours": 2.6
-    },
-    {
-      "title": "دوناروما",
-      "keywords": [
-        "دوناروما"
-      ],
-      "traffic": 200,
-      "publishedAt": "Mon, 21 Dec 2026 00:50:00 -0800",
-      "ageHours": 2.7
-    },
-    {
-      "title": "لیست نقل و انتقالات استقلال در نیم فصل دوم",
-      "keywords": [
-        "لیست",
-        "نقل",
-        "انتقالات",
-        "استقلال",
-        "نیم",
-        "فصل",
-        "دوم"
-      ],
-      "traffic": 200,
-      "publishedAt": "Mon, 21 Dec 2026 00:50:00 -0800",
-      "ageHours": 2.7
+      "ageHours": 1.9
     },
     {
       "title": "سهمیه بنزین کارت سوخت",
@@ -88,7 +74,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Mon, 21 Dec 2026 03:10:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     }
   ],
   "queries": {
@@ -634,31 +620,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-18T15:45:08.012Z"
     },
-    "فراز و خیبر به دنبال رتبه تک رقمی قطبی و چالش طلسم شکنی در خرم آباد": {
-      "query": "فراز و خیبر به دنبال رتبه تک‌رقمی؛ قطبی و چالش طلسم‌شکنی در خرم‌آباد",
-      "normalized": "فراز و خیبر به دنبال رتبه تک رقمی قطبی و چالش طلسم شکنی در خرم آباد",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-17T17:45:14.413Z",
-      "lastAttemptAt": "2026-12-18T11:45:34.705Z",
-      "lastError": null,
-      "trendTitle": "خیبر مقابل ملوان",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Fri, 18 Dec 2026 03:20:00 -0800",
-      "trendKeywords": [
-        "خیبر",
-        "مقابل",
-        "ملوان"
-      ],
-      "lastTrendSeenAt": "2026-12-18T11:44:51.830Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T11:45:34.705Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T11:45:34.705Z"
-    },
     "اکبر عبدی": {
       "query": "اکبر عبدی",
       "normalized": "اکبر عبدی",
@@ -830,60 +791,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-19T14:41:53.584Z"
     },
-    "نماز روز جمعه ماه رجب": {
-      "query": "نماز روز جمعه ماه رجب",
-      "normalized": "نماز روز جمعه ماه رجب",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-18T09:44:57.734Z",
-      "lastAttemptAt": "2026-12-18T11:05:46.574Z",
-      "lastError": null,
-      "trendTitle": "نماز روز جمعه ماه رجب",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 18 Dec 2026 01:20:00 -0800",
-      "trendKeywords": [
-        "نماز",
-        "روز",
-        "جمعه",
-        "ماه",
-        "رجب"
-      ],
-      "lastTrendSeenAt": "2026-12-18T11:44:51.830Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T11:05:46.574Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T11:05:46.574Z"
-    },
-    "عکس لیلةالرغائب در حرم امام رضا ع": {
-      "query": "عکس: لیلةالرغائب در حرم امام رضا(ع)",
-      "normalized": "عکس لیلةالرغائب در حرم امام رضا ع",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 6,
-      "createdAt": "2026-12-18T09:44:57.734Z",
-      "lastAttemptAt": "2026-12-18T11:05:46.574Z",
-      "lastError": null,
-      "trendTitle": "نماز روز جمعه ماه رجب",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 18 Dec 2026 01:20:00 -0800",
-      "trendKeywords": [
-        "نماز",
-        "روز",
-        "جمعه",
-        "ماه",
-        "رجب"
-      ],
-      "lastTrendSeenAt": "2026-12-18T11:44:51.830Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T11:05:46.574Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T11:05:46.574Z"
-    },
     "باشگاه رئال": {
       "query": "باشگاه رئال",
       "normalized": "باشگاه رئال",
@@ -931,78 +838,6 @@
       "completedAt": "2026-12-18T12:45:25.150Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-18T12:45:25.150Z"
-    },
-    "رابرت پتینسون": {
-      "query": "رابرت پتینسون",
-      "normalized": "رابرت پتینسون",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 20,
-      "videosSeen": 343,
-      "createdAt": "2026-12-18T10:24:43.749Z",
-      "lastAttemptAt": "2026-12-18T11:26:18.794Z",
-      "lastError": null,
-      "trendTitle": "رابرت پتینسون",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 18 Dec 2026 01:50:00 -0800",
-      "trendKeywords": [
-        "رابرت",
-        "پتینسون"
-      ],
-      "lastTrendSeenAt": "2026-12-18T11:44:51.830Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T11:26:18.794Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T11:26:18.794Z"
-    },
-    "دنی ویلنوو می گوید جیمز باند با بازی رابرت پتینسون بیشتر شبیه یک ستاره راک خواهد بود": {
-      "query": "دنی ویلنوو می‌گوید جیمز باند با بازی رابرت پتینسون بیشتر شبیه یک ستاره راک خواهد بود",
-      "normalized": "دنی ویلنوو می گوید جیمز باند با بازی رابرت پتینسون بیشتر شبیه یک ستاره راک خواهد بود",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-18T10:24:43.749Z",
-      "lastAttemptAt": "2026-12-18T11:26:18.794Z",
-      "lastError": null,
-      "trendTitle": "رابرت پتینسون",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 18 Dec 2026 01:50:00 -0800",
-      "trendKeywords": [
-        "رابرت",
-        "پتینسون"
-      ],
-      "lastTrendSeenAt": "2026-12-18T11:44:51.830Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T11:26:18.794Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T11:26:18.794Z"
-    },
-    "بازیگر جذاب جیمزباند در این عمارت لوکس زندگی می کند": {
-      "query": "بازیگر جذاب جیمزباند در این عمارت لوکس زندگی می‌کند",
-      "normalized": "بازیگر جذاب جیمزباند در این عمارت لوکس زندگی می کند",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-18T10:24:43.749Z",
-      "lastAttemptAt": "2026-12-18T11:26:18.794Z",
-      "lastError": null,
-      "trendTitle": "رابرت پتینسون",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 18 Dec 2026 01:50:00 -0800",
-      "trendKeywords": [
-        "رابرت",
-        "پتینسون"
-      ],
-      "lastTrendSeenAt": "2026-12-18T11:44:51.830Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T11:26:18.794Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T11:26:18.794Z"
     },
     "استقبال ویژه و متفاوت از بازی استقلال و فجرسپاسی عکس": {
       "query": "استقبال ویژه و متفاوت از بازی استقلال و فجرسپاسی (عکس)",
@@ -22280,7 +22115,7 @@
         "کارت",
         "سوخت"
       ],
-      "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T11:34:35.859Z",
@@ -23117,7 +22952,7 @@
         "معاریو"
       ],
       "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T10:34:51.337Z",
       "refreshOnly": false,
@@ -23140,7 +22975,7 @@
         "معاریو"
       ],
       "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T10:54:43.746Z",
       "refreshOnly": false,
@@ -23190,7 +23025,7 @@
         "دوم"
       ],
       "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T10:34:51.337Z",
       "refreshOnly": false,
@@ -23219,7 +23054,7 @@
         "دوم"
       ],
       "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T10:34:51.337Z",
       "refreshOnly": false,
@@ -23248,7 +23083,7 @@
         "دوم"
       ],
       "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T10:34:51.337Z",
       "refreshOnly": false,
@@ -23271,7 +23106,7 @@
         "دوناروما"
       ],
       "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T10:34:51.338Z",
       "refreshOnly": false,
@@ -23428,7 +23263,7 @@
         "جوهانسون"
       ],
       "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T11:14:35.507Z",
       "refreshOnly": false,
@@ -23452,7 +23287,7 @@
         "جوهانسون"
       ],
       "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T10:54:43.747Z",
       "refreshOnly": false,
@@ -23476,7 +23311,7 @@
         "جوهانسون"
       ],
       "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T10:54:43.747Z",
       "refreshOnly": false,
@@ -23725,12 +23560,12 @@
     "سردار آزمون": {
       "query": "سردار آزمون",
       "normalized": "سردار آزمون",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 287,
+      "pagesFetched": 21,
+      "videosSeen": 386,
       "createdAt": "2026-12-21T10:34:07.001Z",
-      "lastAttemptAt": "2026-12-21T10:34:51.348Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.306Z",
       "lastError": null,
       "trendTitle": "سردار آزمون",
       "trendTraffic": 500,
@@ -23739,20 +23574,22 @@
         "سردار",
         "آزمون"
       ],
-      "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-21T10:34:51.348Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-21T11:55:00.306Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-21T11:55:00.306Z"
     },
     "سهراب پول آماده است سردار می خواهد بیاید": {
       "query": "سهراب: پول آماده است، سردار می‌خواهد بیاید!",
       "normalized": "سهراب پول آماده است سردار می خواهد بیاید",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-21T10:34:07.001Z",
-      "lastAttemptAt": "2026-12-21T10:34:51.348Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.306Z",
       "lastError": null,
       "trendTitle": "سردار آزمون",
       "trendTraffic": 500,
@@ -23761,20 +23598,22 @@
         "سردار",
         "آزمون"
       ],
-      "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-21T10:34:51.348Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-21T11:55:00.306Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-21T11:55:00.306Z"
     },
     "تماس دوم سهراب با سردار چراغ سبز آزمون برای حضور در استقلال": {
       "query": "تماس دوم سهراب با سردار؛ چراغ سبز آزمون برای حضور در استقلال",
       "normalized": "تماس دوم سهراب با سردار چراغ سبز آزمون برای حضور در استقلال",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-21T10:34:07.001Z",
-      "lastAttemptAt": "2026-12-21T10:34:51.348Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.306Z",
       "lastError": null,
       "trendTitle": "سردار آزمون",
       "trendTraffic": 500,
@@ -23783,20 +23622,22 @@
         "سردار",
         "آزمون"
       ],
-      "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-21T10:34:51.348Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-21T11:55:00.306Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-21T11:55:00.306Z"
     },
     "نیروهای مسلح یمن": {
       "query": "نیروهای مسلح یمن",
       "normalized": "نیروهای مسلح یمن",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 236,
+      "pagesFetched": 21,
+      "videosSeen": 319,
       "createdAt": "2026-12-21T10:34:07.001Z",
-      "lastAttemptAt": "2026-12-21T10:34:51.358Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.309Z",
       "lastError": null,
       "trendTitle": "نیروهای مسلح یمن",
       "trendTraffic": 200,
@@ -23806,56 +23647,62 @@
         "مسلح",
         "یمن"
       ],
-      "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-21T10:34:51.358Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-21T11:55:00.309Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-21T11:55:00.309Z"
     },
     "تحلیل رسانه عبری ارتش یمن پاشنه آشیل سعودی را پیدا کرده است": {
       "query": "تحلیل رسانه عبری: ارتش یمن پاشنه آشیل سعودی را پیدا کرده است",
       "normalized": "تحلیل رسانه عبری ارتش یمن پاشنه آشیل سعودی را پیدا کرده است",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-21T10:34:07.001Z",
-      "lastAttemptAt": "2026-12-21T10:34:51.358Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.309Z",
       "lastError": null,
       "trendTitle": "نیروهای مسلح یمن",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 21 Dec 2026 02:00:00 -0800",
       "trendKeywords": [
         "نیروهای",
         "مسلح",
         "یمن"
       ],
-      "lastTrendSeenAt": "2026-12-21T10:34:07.001Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-21T10:34:51.358Z"
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-21T11:55:00.309Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-21T11:55:00.309Z"
     },
     "ائتلاف به رهبری عربستان سعودی یک موشک کروز و یک پهپاد حوثی ها را در مسیر ریاض منهدم کردیم": {
       "query": "ائتلاف به رهبری عربستان سعودی: یک موشک کروز و یک پهپاد حوثی‌ها را در مسیر ریاض منهدم کردیم",
       "normalized": "ائتلاف به رهبری عربستان سعودی یک موشک کروز و یک پهپاد حوثی ها را در مسیر ریاض منهدم کردیم",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-21T10:34:07.001Z",
-      "lastAttemptAt": "2026-12-21T10:34:51.358Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.309Z",
       "lastError": null,
       "trendTitle": "نیروهای مسلح یمن",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 21 Dec 2026 02:00:00 -0800",
       "trendKeywords": [
         "نیروهای",
         "مسلح",
         "یمن"
       ],
-      "lastTrendSeenAt": "2026-12-21T10:34:07.001Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-21T10:34:51.358Z"
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-21T11:55:00.309Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-21T11:55:00.309Z"
     },
     "از بازنگری در سیاست اسرائیل تا تعریف پیروزی بر ایران آیزنکوت در نخستین دیدار با ترامپ چه خواهد گفت": {
       "query": "از بازنگری در سیاست اسرائیل تا تعریف «پیروزی بر ایران»؛ آیزنکوت در نخستین دیدار با ترامپ چه خواهد گفت؟",
@@ -23874,7 +23721,7 @@
         "معاریو"
       ],
       "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-21T10:54:43.747Z"
     },
@@ -23895,7 +23742,7 @@
         "دوناروما"
       ],
       "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-21T10:54:43.747Z"
     },
@@ -23939,7 +23786,7 @@
         "یمن"
       ],
       "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-21T10:54:43.747Z"
     },
@@ -23962,7 +23809,7 @@
         "یمن"
       ],
       "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-21T10:54:43.747Z"
     },
@@ -23983,7 +23830,7 @@
         "دوناروما"
       ],
       "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:14:35.507Z"
     },
@@ -24004,7 +23851,7 @@
         "پری",
         "امیرحمزه"
       ],
-      "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:34:35.867Z"
@@ -24026,7 +23873,7 @@
         "پری",
         "امیرحمزه"
       ],
-      "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:34:35.867Z"
@@ -24048,7 +23895,7 @@
         "پری",
         "امیرحمزه"
       ],
-      "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:34:35.867Z"
@@ -24072,7 +23919,7 @@
         "کارت",
         "سوخت"
       ],
-      "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:34:35.868Z"
@@ -24096,10 +23943,203 @@
         "کارت",
         "سوخت"
       ],
-      "lastTrendSeenAt": "2026-12-21T11:34:00.654Z",
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:34:35.868Z"
+    },
+    "سیستانی": {
+      "query": "سیستانی",
+      "normalized": "سیستانی",
+      "nextPage": 15,
+      "complete": false,
+      "pagesFetched": 15,
+      "videosSeen": 257,
+      "createdAt": "2026-12-21T11:54:10.051Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.318Z",
+      "lastError": "page.evaluate: TimeoutError: signal timed out",
+      "trendTitle": "سیستانی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "trendKeywords": [
+        "سیستانی"
+      ],
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
+      "activeInLatestFeed": true,
+      "termination": "request_failed"
+    },
+    "پیام تسلیت آیت الله العظمی سیستانی در پی درگذشت آیت الله حائری": {
+      "query": "پیام تسلیت آیت‌الله العظمی سیستانی در پی درگذشت آیت‌الله حائری",
+      "normalized": "پیام تسلیت آیت الله العظمی سیستانی در پی درگذشت آیت الله حائری",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-21T11:54:10.051Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.318Z",
+      "lastError": null,
+      "trendTitle": "سیستانی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "trendKeywords": [
+        "سیستانی"
+      ],
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T11:55:00.318Z"
+    },
+    "آیت الله سیدکاظم حائری دار فانی را وداع گفت": {
+      "query": "آیت‌الله سیدکاظم حائری دار فانی را وداع گفت",
+      "normalized": "آیت الله سیدکاظم حائری دار فانی را وداع گفت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-21T11:54:10.051Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.318Z",
+      "lastError": null,
+      "trendTitle": "سیستانی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "trendKeywords": [
+        "سیستانی"
+      ],
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T11:55:00.318Z"
+    },
+    "ایرانسل": {
+      "query": "ایرانسل",
+      "normalized": "ایرانسل",
+      "nextPage": 10,
+      "complete": true,
+      "pagesFetched": 9,
+      "videosSeen": 153,
+      "createdAt": "2026-12-21T11:54:10.051Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.323Z",
+      "lastError": null,
+      "trendTitle": "ایرانسل",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "trendKeywords": [
+        "ایرانسل"
+      ],
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T11:55:00.323Z"
+    },
+    "جزئیات بسته هدیه ایرانسل به مناسبت روز پدر اعلام شد": {
+      "query": "جزئیات بسته‌ هدیه‌ ایرانسل به مناسبت روز پدر اعلام شد",
+      "normalized": "جزئیات بسته هدیه ایرانسل به مناسبت روز پدر اعلام شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-21T11:54:10.051Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.323Z",
+      "lastError": null,
+      "trendTitle": "ایرانسل",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "trendKeywords": [
+        "ایرانسل"
+      ],
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T11:55:00.323Z"
+    },
+    "مکالمه بی نهایت و اینترنت در طولانی ترین شب سال": {
+      "query": "​​​​​​​🔻 مکالمه بی‌نهایت و اینترنت در طولانی‌ترین شب سال",
+      "normalized": "مکالمه بی نهایت و اینترنت در طولانی ترین شب سال",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-21T11:54:10.051Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.323Z",
+      "lastError": null,
+      "trendTitle": "ایرانسل",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "trendKeywords": [
+        "ایرانسل"
+      ],
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T11:55:00.323Z"
+    },
+    "قیمت ارزهای دیجیتال": {
+      "query": "قیمت ارزهای دیجیتال",
+      "normalized": "قیمت ارزهای دیجیتال",
+      "nextPage": 6,
+      "complete": false,
+      "pagesFetched": 6,
+      "videosSeen": 95,
+      "createdAt": "2026-12-21T11:54:10.051Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.325Z",
+      "lastError": "page.evaluate: TimeoutError: signal timed out",
+      "trendTitle": "قیمت ارزهای دیجیتال",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 21 Dec 2026 03:00:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "ارزهای",
+        "دیجیتال"
+      ],
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
+      "activeInLatestFeed": true,
+      "termination": "request_failed"
+    },
+    "بازار رمزارزها قرمزپوش شد بیت کوین به ۴۵ هزار و ۷۳۹ دلار رسید": {
+      "query": "بازار رمزارزها قرمزپوش شد؛ بیت‌کوین به ۴۵ هزار و ۷۳۹ دلار رسید",
+      "normalized": "بازار رمزارزها قرمزپوش شد بیت کوین به ۴۵ هزار و ۷۳۹ دلار رسید",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-21T11:54:10.051Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.325Z",
+      "lastError": null,
+      "trendTitle": "قیمت ارزهای دیجیتال",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 21 Dec 2026 03:00:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "ارزهای",
+        "دیجیتال"
+      ],
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T11:55:00.325Z"
+    },
+    "قیمت بیت کوین امروز دوشنبه ۳۰ آذر ۱۴۰۵": {
+      "query": "قیمت ‌بیت کوین، امروز دوشنبه ۳۰ آذر ۱۴۰۵",
+      "normalized": "قیمت بیت کوین امروز دوشنبه ۳۰ آذر ۱۴۰۵",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-21T11:54:10.051Z",
+      "lastAttemptAt": "2026-12-21T11:55:00.325Z",
+      "lastError": null,
+      "trendTitle": "قیمت ارزهای دیجیتال",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 21 Dec 2026 03:00:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "ارزهای",
+        "دیجیتال"
+      ],
+      "lastTrendSeenAt": "2026-12-21T11:54:10.051Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T11:55:00.325Z"
     }
   },
   "items": {
@@ -37348,94 +37388,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-07T17:26:36.808Z"
-    },
-    "GTuiOo9": {
-      "video_code": "GTuiOo9",
-      "title": "تعجب نیروهای انصارالله از یافتن صدها بطری م شروب در مقرهای م زدوران مسلمان سعودی در یمن!",
-      "sender_name": "Мохаммад",
-      "category_id": 1,
-      "duration": 37,
-      "visit_count": 23,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-21T10:34:34.349Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T16:16:20.704Z",
-          "value": 15
-        },
-        {
-          "at": "2026-12-21T10:34:34.349Z",
-          "value": 23
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "نیروهای مسلح یمن",
-          "trendTitle": "نیروهای مسلح یمن",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 7 Dec 2026 07:40:00 -0800",
-          "trendKeywords": [
-            "نیروهای",
-            "مسلح",
-            "یمن"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-21T10:34:51.349Z",
-      "commentMetricHistory": []
-    },
-    "KdH5tZT": {
-      "video_code": "KdH5tZT",
-      "title": "استاد رائفی پور: ضرورت تقدیر از نیروهای مسلح",
-      "sender_name": "Мохаммад",
-      "category_id": 1,
-      "duration": 34,
-      "visit_count": 20,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-21T10:34:34.349Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T16:16:20.704Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-21T10:34:34.349Z",
-          "value": 20
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "نیروهای مسلح یمن",
-          "trendTitle": "نیروهای مسلح یمن",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 7 Dec 2026 07:40:00 -0800",
-          "trendKeywords": [
-            "نیروهای",
-            "مسلح",
-            "یمن"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-21T10:34:51.349Z",
-      "commentMetricHistory": []
     },
     "qRRbb8f": {
       "video_code": "qRRbb8f",
@@ -251144,8 +251096,86 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-21T11:34:35.864Z"
+    },
+    "0QzwYT3": {
+      "video_code": "0QzwYT3",
+      "title": "فعال سازی آهنگ پیشواز آقای مار - کد اهنگ پیشواز پیغامگیر آقای مار ایرانسل همراه اول (قلبای",
+      "sender_name": "دلی",
+      "category_id": 9,
+      "duration": 43,
+      "visit_count": 67,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-21T11:54:38.652Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-21T11:54:38.652Z",
+          "value": 67
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "ایرانسل",
+          "trendTitle": "ایرانسل",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 21 Dec 2026 03:30:00 -0800",
+          "trendKeywords": [
+            "ایرانسل"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-21T11:55:00.318Z"
+    },
+    "sLV0zLW": {
+      "video_code": "sLV0zLW",
+      "title": "یک راه ساده برای کسب درآمد از بازار ارزهای دیجیتال",
+      "sender_name": "سادگانه  💯",
+      "category_id": 2,
+      "duration": 260,
+      "visit_count": 41,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-21T11:54:44.503Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-21T11:54:44.503Z",
+          "value": 41
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت ارزهای دیجیتال",
+          "trendTitle": "قیمت ارزهای دیجیتال",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 21 Dec 2026 03:00:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "ارزهای",
+            "دیجیتال"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-21T11:55:00.323Z"
     }
   },
-  "totalPagesFetched": 66560,
-  "totalVideosSeen": 836602
+  "totalPagesFetched": 66616,
+  "totalVideosSeen": 837289
 }
