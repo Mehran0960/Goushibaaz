@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-21T16:14:44.331Z",
-  "trendsFetchedAt": "2026-12-21T16:14:03.213Z",
+  "updatedAt": "2026-12-21T16:34:47.933Z",
+  "trendsFetchedAt": "2026-12-21T16:34:10.798Z",
   "trends": [
+    {
+      "title": "کشتیگیر",
+      "keywords": [
+        "کشتیگیر"
+      ],
+      "traffic": 200,
+      "publishedAt": "Mon, 21 Dec 2026 07:50:00 -0800",
+      "ageHours": 0.7
+    },
     {
       "title": "سپاه",
       "keywords": [
@@ -11,7 +20,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 21 Dec 2026 07:30:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     },
     {
       "title": "محمدجواد حسیننژاد",
@@ -21,7 +30,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 21 Dec 2026 07:20:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
     },
     {
       "title": "الریاض مقابل الهلال",
@@ -32,7 +41,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 21 Dec 2026 06:50:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.7
     },
     {
       "title": "آیا سه میلیون به بازنشستگان تامین اجتماعی تعلق میگیرد",
@@ -48,7 +57,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 21 Dec 2026 06:50:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.7
     },
     {
       "title": "فال حافظ یلدا",
@@ -59,7 +68,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 21 Dec 2026 06:30:00 -0800",
-      "ageHours": 1.7
+      "ageHours": 2.1
     },
     {
       "title": "ردمی",
@@ -68,7 +77,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 21 Dec 2026 06:30:00 -0800",
-      "ageHours": 1.7
+      "ageHours": 2.1
     },
     {
       "title": "کراساوور",
@@ -77,16 +86,18 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 21 Dec 2026 06:10:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
-      "title": "کشتیگیر",
+      "title": "باشگاه فوتبال استقلال",
       "keywords": [
-        "کشتیگیر"
+        "باشگاه",
+        "فوتبال",
+        "استقلال"
       ],
-      "traffic": 100,
-      "publishedAt": "Mon, 21 Dec 2026 07:50:00 -0800",
-      "ageHours": 0.4
+      "traffic": 200,
+      "publishedAt": "Mon, 21 Dec 2026 06:10:00 -0800",
+      "ageHours": 2.4
     },
     {
       "title": "ترانه شب یلدا",
@@ -97,18 +108,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Mon, 21 Dec 2026 07:40:00 -0800",
-      "ageHours": 0.6
-    },
-    {
-      "title": "باشگاه فوتبال استقلال",
-      "keywords": [
-        "باشگاه",
-        "فوتبال",
-        "استقلال"
-      ],
-      "traffic": 100,
-      "publishedAt": "Mon, 21 Dec 2026 06:10:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 0.9
     }
   ],
   "queries": {
@@ -210,33 +210,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-21T14:55:11.884Z"
     },
-    "باشگاه والیبال فولاد سیرجان ایرانیان": {
-      "query": "باشگاه والیبال فولاد سیرجان ایرانیان",
-      "normalized": "باشگاه والیبال فولاد سیرجان ایرانیان",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 9,
-      "videosSeen": 8,
-      "createdAt": "2026-12-16T07:15:56.106Z",
-      "lastAttemptAt": "2026-12-18T16:05:44.267Z",
-      "lastError": null,
-      "trendTitle": "باشگاه والیبال فولاد سیرجان ایرانیان",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Fri, 18 Dec 2026 06:10:00 -0800",
-      "trendKeywords": [
-        "باشگاه",
-        "والیبال",
-        "فولاد",
-        "سیرجان",
-        "ایرانیان"
-      ],
-      "lastTrendSeenAt": "2026-12-18T16:25:28.009Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T16:05:44.267Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T16:05:44.267Z"
-    },
     "تصویری خارج از عرف یا خطای دید ساترا سریال تلویزیون را هم توقیف می کند": {
       "query": "تصویری خارج از عرف یا خطای دید؟ ساترا سریال تلویزیون را هم توقیف می‌کند؟",
       "normalized": "تصویری خارج از عرف یا خطای دید ساترا سریال تلویزیون را هم توقیف می کند",
@@ -285,30 +258,6 @@
       "completedAt": "2026-12-19T18:05:36.298Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-19T18:05:36.298Z"
-    },
-    "زنوزی تراکتور": {
-      "query": "زنوزی تراکتور",
-      "normalized": "زنوزی تراکتور",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 32,
-      "videosSeen": 506,
-      "createdAt": "2026-12-16T19:34:51.403Z",
-      "lastAttemptAt": "2026-12-18T16:26:12.150Z",
-      "lastError": null,
-      "trendTitle": "زنوزی تراکتور",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 18 Dec 2026 06:40:00 -0800",
-      "trendKeywords": [
-        "زنوزی",
-        "تراکتور"
-      ],
-      "lastTrendSeenAt": "2026-12-18T16:25:28.009Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T16:26:12.150Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T16:26:12.150Z"
     },
     "امین حیایی": {
       "query": "امین حیایی",
@@ -902,30 +851,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-18T16:26:12.153Z"
     },
-    "زنوزی همچنان به واگذاری تراکتور اصرار دارد": {
-      "query": "زنوزی همچنان به واگذاری تراکتور اصرار دارد",
-      "normalized": "زنوزی همچنان به واگذاری تراکتور اصرار دارد",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-18T15:05:25.665Z",
-      "lastAttemptAt": "2026-12-18T16:26:12.153Z",
-      "lastError": null,
-      "trendTitle": "زنوزی تراکتور",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 18 Dec 2026 06:40:00 -0800",
-      "trendKeywords": [
-        "زنوزی",
-        "تراکتور"
-      ],
-      "lastTrendSeenAt": "2026-12-18T16:25:28.009Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T16:26:12.153Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T16:26:12.153Z"
-    },
     "پرسپولیس خوشبخت شد استقلال خوشبخت تر": {
       "query": "پرسپولیس خوشبخت شد، استقلال خوشبخت‌تر!",
       "normalized": "پرسپولیس خوشبخت شد استقلال خوشبخت تر",
@@ -1324,28 +1249,6 @@
       "completedAt": "2026-12-18T17:46:37.979Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-18T17:46:37.979Z"
-    },
-    "دبیر هیات فوتبال آذربایجان شرقی چرا زنوزی را دلسرد می کنید": {
-      "query": "دبیر هیات فوتبال آذربایجان شرقی: چرا زنوزی را دلسرد می‌کنید؟",
-      "normalized": "دبیر هیات فوتبال آذربایجان شرقی چرا زنوزی را دلسرد می کنید",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-18T16:25:28.009Z",
-      "lastAttemptAt": "2026-12-18T16:26:12.157Z",
-      "lastError": null,
-      "trendTitle": "زنوزی تراکتور",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 18 Dec 2026 06:40:00 -0800",
-      "trendKeywords": [
-        "زنوزی",
-        "تراکتور"
-      ],
-      "lastTrendSeenAt": "2026-12-18T16:25:28.009Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-18T16:26:12.157Z"
     },
     "مشاهدة مباراة العین والسد فی السوبر الإماراتی القطری 2026 بث مباشر مجانا الموعد والقنوات الناقلة": {
       "query": "مشاهدة مباراة العين والسد في السوبر الإماراتي القطري 2026 بث مباشر مجاناً..الموعد والقنوات الناقلة",
@@ -6309,10 +6212,10 @@
       "normalized": "بخشنامه افزایش ۳ میلیون تومانی حقوق کارکنان و بازنشستگان ابلاغ شد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 8,
+      "pagesFetched": 9,
       "videosSeen": 0,
       "createdAt": "2026-12-19T12:04:46.711Z",
-      "lastAttemptAt": "2026-12-21T15:14:43.676Z",
+      "lastAttemptAt": "2026-12-21T16:34:45.852Z",
       "lastError": null,
       "trendTitle": "آیا سه میلیون به بازنشستگان تامین اجتماعی تعلق میگیرد",
       "trendTraffic": 200,
@@ -6327,12 +6230,12 @@
         "تعلق",
         "میگیرد"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-21T15:14:43.676Z",
+      "completedAt": "2026-12-21T16:34:45.852Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-21T15:14:43.676Z"
+      "lastRefreshAt": "2026-12-21T16:34:45.852Z"
     },
     "پیام تسلیت رهبر معظم انقلاب در پی ارتحال حضرت آیت الله سی د محسن خر ازی": {
       "query": "پیام تسلیت رهبر معظم انقلاب در پی ارتحال حضرت آیت‌الله سیّد محسن خرّازی",
@@ -22851,14 +22754,14 @@
       "lastAttemptAt": "2026-12-21T15:54:52.613Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال استقلال",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 21 Dec 2026 06:10:00 -0800",
       "trendKeywords": [
         "باشگاه",
         "فوتبال",
         "استقلال"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T15:54:52.613Z",
@@ -22881,7 +22784,7 @@
       "trendKeywords": [
         "کراساوور"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T15:54:52.613Z",
@@ -23063,12 +22966,12 @@
     "ردمی": {
       "query": "ردمی",
       "normalized": "ردمی",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 22,
-      "videosSeen": 368,
+      "pagesFetched": 27,
+      "videosSeen": 454,
       "createdAt": "2026-12-21T14:54:09.292Z",
-      "lastAttemptAt": "2026-12-21T15:14:43.685Z",
+      "lastAttemptAt": "2026-12-21T16:34:45.858Z",
       "lastError": null,
       "trendTitle": "ردمی",
       "trendTraffic": 200,
@@ -23076,10 +22979,12 @@
       "trendKeywords": [
         "ردمی"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-21T15:14:43.685Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-21T16:34:45.858Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-21T16:34:45.858Z"
     },
     "شیائومی احتمالا نام گذاری آیفون های پرو مکس را به گوشی های ردمی هم می آورد": {
       "query": "شیائومی احتمالاً نام‌گذاری آیفون‌های پرو مکس را به گوشی‌های ردمی هم می‌آورد",
@@ -23097,7 +23002,7 @@
       "trendKeywords": [
         "ردمی"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T16:14:42.879Z",
@@ -23120,7 +23025,7 @@
       "trendKeywords": [
         "ردمی"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T16:14:42.880Z",
@@ -23164,7 +23069,7 @@
       "trendKeywords": [
         "کراساوور"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T16:14:42.880Z",
@@ -23174,12 +23079,12 @@
     "الریاض مقابل الهلال": {
       "query": "الریاض مقابل الهلال",
       "normalized": "الریاض مقابل الهلال",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 6,
-      "videosSeen": 70,
+      "pagesFetched": 11,
+      "videosSeen": 139,
       "createdAt": "2026-12-21T15:14:08.520Z",
-      "lastAttemptAt": "2026-12-21T15:14:43.688Z",
+      "lastAttemptAt": "2026-12-21T16:34:45.861Z",
       "lastError": null,
       "trendTitle": "الریاض مقابل الهلال",
       "trendTraffic": 200,
@@ -23189,20 +23094,22 @@
         "مقابل",
         "الهلال"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-21T15:14:43.688Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-21T16:34:45.861Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-21T16:34:45.861Z"
     },
     "الهلال یستهدف لقب بطل الشتاء والاتحاد فی اختبار صعب أمام الشباب": {
       "query": "الهلال يستهدف لقب بطل الشتاء.. والاتحاد في اختبار صعب أمام الشباب",
       "normalized": "الهلال یستهدف لقب بطل الشتاء والاتحاد فی اختبار صعب أمام الشباب",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-21T15:14:08.520Z",
-      "lastAttemptAt": "2026-12-21T15:14:43.688Z",
+      "lastAttemptAt": "2026-12-21T16:34:45.861Z",
       "lastError": null,
       "trendTitle": "الریاض مقابل الهلال",
       "trendTraffic": 200,
@@ -23212,20 +23119,22 @@
         "مقابل",
         "الهلال"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-21T15:14:43.688Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-21T16:34:45.861Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-21T16:34:45.861Z"
     },
     "فرمان من إنزاجی باستبعاد 3 أجانب قبل لقاء الریاض": {
       "query": "فرمان من إنزاجي باستبعاد 3 أجانب قبل لقاء الرياض",
       "normalized": "فرمان من إنزاجی باستبعاد 3 أجانب قبل لقاء الریاض",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-21T15:14:08.520Z",
-      "lastAttemptAt": "2026-12-21T15:14:43.688Z",
+      "lastAttemptAt": "2026-12-21T16:34:45.861Z",
       "lastError": null,
       "trendTitle": "الریاض مقابل الهلال",
       "trendTraffic": 200,
@@ -23235,10 +23144,12 @@
         "مقابل",
         "الهلال"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-21T15:14:43.688Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-21T16:34:45.861Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-21T16:34:45.861Z"
     },
     "پرداخت بیمه تامین اجتماعی": {
       "query": "پرداخت بیمه تامین اجتماعی",
@@ -23267,12 +23178,12 @@
     "بک x3 پرو گران تر از بازار آزاد قیمت گذاری شد": {
       "query": "بک X3 پرو گران‌تر از بازار آزاد قیمت‌گذاری شد",
       "normalized": "بک x3 پرو گران تر از بازار آزاد قیمت گذاری شد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-21T15:14:08.520Z",
-      "lastAttemptAt": "2026-12-21T15:14:43.689Z",
+      "lastAttemptAt": "2026-12-21T16:34:45.861Z",
       "lastError": null,
       "trendTitle": "کراساوور",
       "trendTraffic": 200,
@@ -23280,10 +23191,12 @@
       "trendKeywords": [
         "کراساوور"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-21T15:14:43.689Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-21T16:34:45.861Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-21T16:34:45.861Z"
     },
     "فوزیه مجد": {
       "query": "فوزیه مجد",
@@ -23369,7 +23282,7 @@
         "حافظ",
         "یلدا"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T15:34:50.966Z"
@@ -23392,7 +23305,7 @@
         "حافظ",
         "یلدا"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T15:34:50.966Z"
@@ -23415,7 +23328,7 @@
         "حافظ",
         "یلدا"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T15:34:50.966Z"
@@ -23482,7 +23395,7 @@
       "trendKeywords": [
         "سپاه"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.596Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.022Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T15:54:52.621Z"
@@ -23503,7 +23416,7 @@
       "trendKeywords": [
         "سپاه"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.596Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T15:54:52.621Z"
@@ -23524,7 +23437,7 @@
       "trendKeywords": [
         "سپاه"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.596Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T15:54:52.621Z"
@@ -23546,7 +23459,7 @@
         "محمدجواد",
         "حسیننژاد"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.596Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T15:54:52.625Z"
@@ -23568,7 +23481,7 @@
         "محمدجواد",
         "حسیننژاد"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T15:54:52.625Z"
@@ -23590,7 +23503,7 @@
         "محمدجواد",
         "حسیننژاد"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T15:54:52.625Z"
@@ -23641,7 +23554,7 @@
         "تعلق",
         "میگیرد"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T15:54:52.625Z"
@@ -23669,7 +23582,7 @@
         "تعلق",
         "میگیرد"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T15:54:52.625Z"
@@ -23693,7 +23606,7 @@
         "استقلال"
       ],
       "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-21T15:54:52.625Z"
     },
@@ -23708,14 +23621,14 @@
       "lastAttemptAt": "2026-12-21T15:54:52.625Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال استقلال",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 21 Dec 2026 06:10:00 -0800",
       "trendKeywords": [
         "باشگاه",
         "فوتبال",
         "استقلال"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T15:54:52.625Z"
@@ -23731,12 +23644,12 @@
       "lastAttemptAt": "2026-12-21T16:14:42.882Z",
       "lastError": null,
       "trendTitle": "کشتیگیر",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 21 Dec 2026 07:50:00 -0800",
       "trendKeywords": [
         "کشتیگیر"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.022Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T16:14:42.882Z"
@@ -23752,12 +23665,12 @@
       "lastAttemptAt": "2026-12-21T16:14:42.882Z",
       "lastError": null,
       "trendTitle": "کشتیگیر",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 21 Dec 2026 07:50:00 -0800",
       "trendKeywords": [
         "کشتیگیر"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.022Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T16:14:42.882Z"
@@ -23773,12 +23686,12 @@
       "lastAttemptAt": "2026-12-21T16:14:42.882Z",
       "lastError": null,
       "trendTitle": "کشتیگیر",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 21 Dec 2026 07:50:00 -0800",
       "trendKeywords": [
         "کشتیگیر"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.022Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T16:14:42.882Z"
@@ -23801,10 +23714,33 @@
         "شب",
         "یلدا"
       ],
-      "lastTrendSeenAt": "2026-12-21T16:14:03.597Z",
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T16:14:42.893Z"
+    },
+    "نافرمانی مدنی در زمین فوتبال بازتاب اقدام هوادار استقلال در رسانه های فرانسه": {
+      "query": "نافرمانی مدنی در زمین فوتبال؛ بازتاب اقدام هوادار استقلال در رسانه‌های فرانسه",
+      "normalized": "نافرمانی مدنی در زمین فوتبال بازتاب اقدام هوادار استقلال در رسانه های فرانسه",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-21T16:34:11.023Z",
+      "lastAttemptAt": "2026-12-21T16:34:45.861Z",
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال استقلال",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 21 Dec 2026 06:10:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "استقلال"
+      ],
+      "lastTrendSeenAt": "2026-12-21T16:34:11.023Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T16:34:45.861Z"
     }
   },
   "items": {
@@ -35645,19 +35581,15 @@
       "sender_name": "clip",
       "category_id": 11,
       "duration": 26,
-      "visit_count": 73,
+      "visit_count": 74,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-21T15:14:33.638Z",
+      "lastMetricsFetchedAt": "2026-12-21T16:34:32.733Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-17T14:05:12.722Z",
-          "value": 67
-        },
         {
           "at": "2026-12-19T13:45:39.439Z",
           "value": 69
@@ -35677,6 +35609,10 @@
         {
           "at": "2026-12-21T15:14:33.638Z",
           "value": 73
+        },
+        {
+          "at": "2026-12-21T16:34:32.733Z",
+          "value": 74
         }
       ],
       "playMetricHistory": [],
@@ -35715,7 +35651,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-21T15:14:43.681Z",
+      "lastTrendMatchedAt": "2026-12-21T16:34:45.854Z",
       "commentMetricHistory": []
     },
     "ML0iDoV": {
@@ -250879,7 +250815,7 @@
       "visit_count": 80,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-21T15:14:33.638Z",
+      "lastMetricsFetchedAt": "2026-12-21T16:34:32.733Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -250891,6 +250827,10 @@
         },
         {
           "at": "2026-12-21T15:14:33.638Z",
+          "value": 80
+        },
+        {
+          "at": "2026-12-21T16:34:32.733Z",
           "value": 80
         }
       ],
@@ -250910,7 +250850,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-21T15:14:43.680Z"
+      "lastTrendMatchedAt": "2026-12-21T16:34:45.853Z"
     },
     "XSHqren": {
       "video_code": "XSHqren",
@@ -250921,7 +250861,7 @@
       "visit_count": 140,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-21T15:14:37.682Z",
+      "lastMetricsFetchedAt": "2026-12-21T16:34:45.849Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -250933,6 +250873,10 @@
         },
         {
           "at": "2026-12-21T15:14:37.682Z",
+          "value": 140
+        },
+        {
+          "at": "2026-12-21T16:34:45.849Z",
           "value": 140
         }
       ],
@@ -250952,7 +250896,7 @@
           "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-21T15:14:43.684Z"
+      "lastTrendMatchedAt": "2026-12-21T16:34:45.858Z"
     },
     "w4Lqbde": {
       "video_code": "w4Lqbde",
@@ -250963,7 +250907,7 @@
       "visit_count": 41,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-21T15:14:37.682Z",
+      "lastMetricsFetchedAt": "2026-12-21T16:34:45.849Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -250975,6 +250919,10 @@
         },
         {
           "at": "2026-12-21T15:14:37.682Z",
+          "value": 41
+        },
+        {
+          "at": "2026-12-21T16:34:45.849Z",
           "value": 41
         }
       ],
@@ -250994,7 +250942,7 @@
           "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-21T15:14:43.684Z"
+      "lastTrendMatchedAt": "2026-12-21T16:34:45.858Z"
     },
     "F7wPv2b": {
       "video_code": "F7wPv2b",
@@ -251305,6 +251253,6 @@
       "lastTrendMatchedAt": "2026-12-21T16:14:42.889Z"
     }
   },
-  "totalPagesFetched": 67070,
-  "totalVideosSeen": 842049
+  "totalPagesFetched": 67086,
+  "totalVideosSeen": 842204
 }
