@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-21T12:14:52.639Z",
-  "trendsFetchedAt": "2026-12-21T12:14:11.114Z",
+  "updatedAt": "2026-12-21T12:34:50.124Z",
+  "trendsFetchedAt": "2026-12-21T12:34:02.605Z",
   "trends": [
     {
       "title": "پری امیرحمزه",
@@ -10,9 +10,18 @@
         "پری",
         "امیرحمزه"
       ],
-      "traffic": 2000,
+      "traffic": 5000,
       "publishedAt": "Mon, 21 Dec 2026 02:50:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.7
+    },
+    {
+      "title": "مدافع",
+      "keywords": [
+        "مدافع"
+      ],
+      "traffic": 2000,
+      "publishedAt": "Mon, 21 Dec 2026 03:50:00 -0800",
+      "ageHours": 0.7
     },
     {
       "title": "سیستانی",
@@ -21,17 +30,17 @@
       ],
       "traffic": 500,
       "publishedAt": "Mon, 21 Dec 2026 03:30:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     },
     {
-      "title": "سردار آزمون",
+      "title": "هادی کاظمی",
       "keywords": [
-        "سردار",
-        "آزمون"
+        "هادی",
+        "کاظمی"
       ],
-      "traffic": 500,
-      "publishedAt": "Mon, 21 Dec 2026 02:00:00 -0800",
-      "ageHours": 2.2
+      "traffic": 200,
+      "publishedAt": "Mon, 21 Dec 2026 04:00:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "ایرانسل",
@@ -40,7 +49,19 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 21 Dec 2026 03:30:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
+    },
+    {
+      "title": "سهمیه بنزین کارت سوخت",
+      "keywords": [
+        "سهمیه",
+        "بنزین",
+        "کارت",
+        "سوخت"
+      ],
+      "traffic": 200,
+      "publishedAt": "Mon, 21 Dec 2026 03:10:00 -0800",
+      "ageHours": 1.4
     },
     {
       "title": "قیمت ارزهای دیجیتال",
@@ -51,18 +72,17 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 21 Dec 2026 03:00:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
-      "title": "نیروهای مسلح یمن",
+      "title": "شهاب حسینی",
       "keywords": [
-        "نیروهای",
-        "مسلح",
-        "یمن"
+        "شهاب",
+        "حسینی"
       ],
-      "traffic": 200,
-      "publishedAt": "Mon, 21 Dec 2026 02:00:00 -0800",
-      "ageHours": 2.2
+      "traffic": 100,
+      "publishedAt": "Mon, 21 Dec 2026 04:10:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "آرسن ونگر",
@@ -72,19 +92,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Mon, 21 Dec 2026 03:50:00 -0800",
-      "ageHours": 0.4
-    },
-    {
-      "title": "سهمیه بنزین کارت سوخت",
-      "keywords": [
-        "سهمیه",
-        "بنزین",
-        "کارت",
-        "سوخت"
-      ],
-      "traffic": 100,
-      "publishedAt": "Mon, 21 Dec 2026 03:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 0.7
     }
   ],
   "queries": {
@@ -849,31 +857,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-18T12:45:25.150Z"
     },
-    "پرافتخارترین نام استقلال در پوستر تیم رقیب": {
-      "query": "پرافتخارترین نام استقلال در پوستر تیم رقیب!",
-      "normalized": "پرافتخارترین نام استقلال در پوستر تیم رقیب",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-18T10:44:53.804Z",
-      "lastAttemptAt": "2026-12-18T12:05:57.411Z",
-      "lastError": null,
-      "trendTitle": "ساعت بازی استقلال",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Fri, 18 Dec 2026 03:10:00 -0800",
-      "trendKeywords": [
-        "ساعت",
-        "بازی",
-        "استقلال"
-      ],
-      "lastTrendSeenAt": "2026-12-18T12:25:02.471Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-18T12:05:57.411Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-18T12:05:57.411Z"
-    },
     "زیرکوه": {
       "query": "زیرکوه",
       "normalized": "زیرکوه",
@@ -1087,29 +1070,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-18T12:45:25.154Z"
     },
-    "ساعت بازی استقلال": {
-      "query": "ساعت بازی استقلال",
-      "normalized": "ساعت بازی استقلال",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 266,
-      "createdAt": "2026-12-18T11:44:51.830Z",
-      "lastAttemptAt": "2026-12-18T11:45:34.721Z",
-      "lastError": null,
-      "trendTitle": "ساعت بازی استقلال",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Fri, 18 Dec 2026 03:10:00 -0800",
-      "trendKeywords": [
-        "ساعت",
-        "بازی",
-        "استقلال"
-      ],
-      "lastTrendSeenAt": "2026-12-18T12:25:02.471Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-18T11:45:34.721Z"
-    },
     "تصویری قدیمی از دو چهره محبوب سینما اکبر عبدی و مرتضی ضرابی پشت دوربین دزد عروسک ها": {
       "query": "تصویری قدیمی از دو چهره محبوب سینما؛ اکبر عبدی و مرتضی ضرابی پشت دوربین «دزد عروسک‌ها»",
       "normalized": "تصویری قدیمی از دو چهره محبوب سینما اکبر عبدی و مرتضی ضرابی پشت دوربین دزد عروسک ها",
@@ -1207,29 +1167,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-18T13:05:33.849Z"
     },
-    "ترکیب چادرملو با نیم نگاه به استقلال": {
-      "query": "ترکیب چادرملو با نیم‌نگاه به استقلال",
-      "normalized": "ترکیب چادرملو با نیم نگاه به استقلال",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-18T11:44:51.830Z",
-      "lastAttemptAt": "2026-12-18T11:45:34.729Z",
-      "lastError": null,
-      "trendTitle": "چادرملو مقابل پیکان",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Fri, 18 Dec 2026 03:20:00 -0800",
-      "trendKeywords": [
-        "چادرملو",
-        "مقابل",
-        "پیکان"
-      ],
-      "lastTrendSeenAt": "2026-12-18T12:25:02.471Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-18T11:45:34.729Z"
-    },
     "چادرملو در سودای جبران سنگین ترین شکست تاریخ پیکان به جاده پیروزی بر می گردد": {
       "query": "چادرملو در سودای جبران سنگین‌ترین شکست تاریخ؛ پیکان به جاده پیروزی بر می‌گردد؟",
       "normalized": "چادرملو در سودای جبران سنگین ترین شکست تاریخ پیکان به جاده پیروزی بر می گردد",
@@ -1254,52 +1191,6 @@
       "completedAt": "2026-12-18T13:05:33.849Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-18T13:05:33.849Z"
-    },
-    "قطبی شما بهترین بازیکن آسیا را دارید": {
-      "query": "قطبی: شما بهترین بازیکن آسیا را دارید!",
-      "normalized": "قطبی شما بهترین بازیکن آسیا را دارید",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-18T12:05:28.564Z",
-      "lastAttemptAt": "2026-12-18T12:05:57.412Z",
-      "lastError": null,
-      "trendTitle": "خیبر مقابل ملوان",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Fri, 18 Dec 2026 03:20:00 -0800",
-      "trendKeywords": [
-        "خیبر",
-        "مقابل",
-        "ملوان"
-      ],
-      "lastTrendSeenAt": "2026-12-18T12:25:02.471Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-18T12:05:57.412Z"
-    },
-    "کمالوند افشین قطبی تغییراتی در ملوان ایجاد کرده است": {
-      "query": "کمالوند: افشین قطبی تغییراتی در ملوان ایجاد کرده است",
-      "normalized": "کمالوند افشین قطبی تغییراتی در ملوان ایجاد کرده است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-18T12:05:28.564Z",
-      "lastAttemptAt": "2026-12-18T12:05:57.412Z",
-      "lastError": null,
-      "trendTitle": "خیبر مقابل ملوان",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Fri, 18 Dec 2026 03:20:00 -0800",
-      "trendKeywords": [
-        "خیبر",
-        "مقابل",
-        "ملوان"
-      ],
-      "lastTrendSeenAt": "2026-12-18T12:25:02.471Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-18T12:05:57.413Z"
     },
     "فیسلیفت": {
       "query": "فیسلیفت",
@@ -1373,29 +1264,6 @@
       "completedAt": "2026-12-20T20:06:12.011Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-20T20:06:12.011Z"
-    },
-    "اعلام ترکیب استقلال برای دیدار با فجرسپاسی": {
-      "query": "اعلام ترکیب استقلال برای دیدار با فجرسپاسی",
-      "normalized": "اعلام ترکیب استقلال برای دیدار با فجرسپاسی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-18T12:25:02.471Z",
-      "lastAttemptAt": "2026-12-18T12:25:40.851Z",
-      "lastError": null,
-      "trendTitle": "ساعت بازی استقلال",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Fri, 18 Dec 2026 03:10:00 -0800",
-      "trendKeywords": [
-        "ساعت",
-        "بازی",
-        "استقلال"
-      ],
-      "lastTrendSeenAt": "2026-12-18T12:25:02.471Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-18T12:25:40.851Z"
     },
     "استقلال خوزستان مقابل فولاد": {
       "query": "استقلال خوزستان مقابل فولاد",
@@ -22069,7 +21937,7 @@
       "lastAttemptAt": "2026-12-21T11:34:35.859Z",
       "lastError": null,
       "trendTitle": "سهمیه بنزین کارت سوخت",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 21 Dec 2026 03:10:00 -0800",
       "trendKeywords": [
         "سهمیه",
@@ -22077,7 +21945,7 @@
         "کارت",
         "سوخت"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T11:34:35.859Z",
@@ -23537,7 +23405,7 @@
         "آزمون"
       ],
       "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T11:55:00.306Z",
       "refreshOnly": false,
@@ -23561,7 +23429,7 @@
         "آزمون"
       ],
       "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T11:55:00.306Z",
       "refreshOnly": false,
@@ -23610,7 +23478,7 @@
         "یمن"
       ],
       "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T11:55:00.309Z",
       "refreshOnly": false,
@@ -23635,7 +23503,7 @@
         "یمن"
       ],
       "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T11:55:00.309Z",
       "refreshOnly": false,
@@ -23660,7 +23528,7 @@
         "یمن"
       ],
       "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-21T11:55:00.309Z",
       "refreshOnly": false,
@@ -23807,13 +23675,13 @@
       "lastAttemptAt": "2026-12-21T11:34:35.867Z",
       "lastError": null,
       "trendTitle": "پری امیرحمزه",
-      "trendTraffic": 2000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Mon, 21 Dec 2026 02:50:00 -0800",
       "trendKeywords": [
         "پری",
         "امیرحمزه"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:34:35.867Z"
@@ -23829,13 +23697,13 @@
       "lastAttemptAt": "2026-12-21T11:34:35.867Z",
       "lastError": null,
       "trendTitle": "پری امیرحمزه",
-      "trendTraffic": 2000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Mon, 21 Dec 2026 02:50:00 -0800",
       "trendKeywords": [
         "پری",
         "امیرحمزه"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:34:35.867Z"
@@ -23851,13 +23719,13 @@
       "lastAttemptAt": "2026-12-21T11:34:35.867Z",
       "lastError": null,
       "trendTitle": "پری امیرحمزه",
-      "trendTraffic": 2000,
+      "trendTraffic": 5000,
       "trendPublishedAt": "Mon, 21 Dec 2026 02:50:00 -0800",
       "trendKeywords": [
         "پری",
         "امیرحمزه"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:34:35.867Z"
@@ -23873,7 +23741,7 @@
       "lastAttemptAt": "2026-12-21T11:34:35.868Z",
       "lastError": null,
       "trendTitle": "سهمیه بنزین کارت سوخت",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 21 Dec 2026 03:10:00 -0800",
       "trendKeywords": [
         "سهمیه",
@@ -23881,7 +23749,7 @@
         "کارت",
         "سوخت"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:34:35.868Z"
@@ -23897,7 +23765,7 @@
       "lastAttemptAt": "2026-12-21T11:34:35.868Z",
       "lastError": null,
       "trendTitle": "سهمیه بنزین کارت سوخت",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 21 Dec 2026 03:10:00 -0800",
       "trendKeywords": [
         "سهمیه",
@@ -23905,7 +23773,7 @@
         "کارت",
         "سوخت"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:34:35.868Z"
@@ -23926,7 +23794,7 @@
       "trendKeywords": [
         "سیستانی"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T12:14:50.517Z"
@@ -23947,7 +23815,7 @@
       "trendKeywords": [
         "سیستانی"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:55:00.318Z"
@@ -23968,7 +23836,7 @@
       "trendKeywords": [
         "سیستانی"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:55:00.318Z"
@@ -23989,7 +23857,7 @@
       "trendKeywords": [
         "ایرانسل"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:55:00.323Z"
@@ -24010,7 +23878,7 @@
       "trendKeywords": [
         "ایرانسل"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:55:00.323Z"
@@ -24031,7 +23899,7 @@
       "trendKeywords": [
         "ایرانسل"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:55:00.323Z"
@@ -24054,7 +23922,7 @@
         "ارزهای",
         "دیجیتال"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T12:14:50.524Z"
@@ -24077,7 +23945,7 @@
         "ارزهای",
         "دیجیتال"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:55:00.325Z"
@@ -24100,7 +23968,7 @@
         "ارزهای",
         "دیجیتال"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T11:55:00.325Z"
@@ -24123,7 +23991,7 @@
         "آزمون"
       ],
       "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-21T12:14:50.524Z"
     },
@@ -24144,7 +24012,7 @@
         "آرسن",
         "ونگر"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T12:14:50.528Z"
@@ -24166,7 +24034,7 @@
         "آرسن",
         "ونگر"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T12:14:50.528Z"
@@ -24188,10 +24056,205 @@
         "آرسن",
         "ونگر"
       ],
-      "lastTrendSeenAt": "2026-12-21T12:14:11.586Z",
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-21T12:14:50.528Z"
+    },
+    "مدافع": {
+      "query": "مدافع",
+      "normalized": "مدافع",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 275,
+      "createdAt": "2026-12-21T12:34:03.000Z",
+      "lastAttemptAt": "2026-12-21T12:34:48.715Z",
+      "lastError": null,
+      "trendTitle": "مدافع",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Mon, 21 Dec 2026 03:50:00 -0800",
+      "trendKeywords": [
+        "مدافع"
+      ],
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T12:34:48.715Z"
+    },
+    "فوری اولین خرید زمستانی پرسپولیس": {
+      "query": "فوری: اولین خرید زمستانی پرسپولیس!",
+      "normalized": "فوری اولین خرید زمستانی پرسپولیس",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-21T12:34:03.000Z",
+      "lastAttemptAt": "2026-12-21T12:34:48.715Z",
+      "lastError": null,
+      "trendTitle": "مدافع",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Mon, 21 Dec 2026 03:50:00 -0800",
+      "trendKeywords": [
+        "مدافع"
+      ],
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T12:34:48.715Z"
+    },
+    "شرط پرسپولیسی شدن مدافع اکوادری چیست": {
+      "query": "شرط پرسپولیسی شدن مدافع اکوادری چیست؟",
+      "normalized": "شرط پرسپولیسی شدن مدافع اکوادری چیست",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-21T12:34:03.000Z",
+      "lastAttemptAt": "2026-12-21T12:34:48.715Z",
+      "lastError": null,
+      "trendTitle": "مدافع",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Mon, 21 Dec 2026 03:50:00 -0800",
+      "trendKeywords": [
+        "مدافع"
+      ],
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T12:34:48.715Z"
+    },
+    "هادی کاظمی": {
+      "query": "هادی کاظمی",
+      "normalized": "هادی کاظمی",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 286,
+      "createdAt": "2026-12-21T12:34:03.000Z",
+      "lastAttemptAt": "2026-12-21T12:34:48.720Z",
+      "lastError": null,
+      "trendTitle": "هادی کاظمی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 21 Dec 2026 04:00:00 -0800",
+      "trendKeywords": [
+        "هادی",
+        "کاظمی"
+      ],
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T12:34:48.720Z"
+    },
+    "مسافرکشی هادی کاظمی بعد از سریال برره بازیگری که می خواست جای مرا در سریال بگیرد ببینید": {
+      "query": "مسافرکشی هادی کاظمی بعد از سریال برره! | بازیگری که می‌خواست جای مرا در سریال بگیرد | ببینید",
+      "normalized": "مسافرکشی هادی کاظمی بعد از سریال برره بازیگری که می خواست جای مرا در سریال بگیرد ببینید",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-21T12:34:03.000Z",
+      "lastAttemptAt": "2026-12-21T12:34:48.720Z",
+      "lastError": null,
+      "trendTitle": "هادی کاظمی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 21 Dec 2026 04:00:00 -0800",
+      "trendKeywords": [
+        "هادی",
+        "کاظمی"
+      ],
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T12:34:48.720Z"
+    },
+    "هادی کاظمی بعد از برره مسافرکشی می کردم": {
+      "query": "هادی کاظمی: بعد از «برره» مسافرکشی می‌کردم",
+      "normalized": "هادی کاظمی بعد از برره مسافرکشی می کردم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-21T12:34:03.000Z",
+      "lastAttemptAt": "2026-12-21T12:34:48.720Z",
+      "lastError": null,
+      "trendTitle": "هادی کاظمی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 21 Dec 2026 04:00:00 -0800",
+      "trendKeywords": [
+        "هادی",
+        "کاظمی"
+      ],
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T12:34:48.720Z"
+    },
+    "شهاب حسینی": {
+      "query": "شهاب حسینی",
+      "normalized": "شهاب حسینی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 256,
+      "createdAt": "2026-12-21T12:34:03.000Z",
+      "lastAttemptAt": "2026-12-21T12:34:48.724Z",
+      "lastError": null,
+      "trendTitle": "شهاب حسینی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 21 Dec 2026 04:10:00 -0800",
+      "trendKeywords": [
+        "شهاب",
+        "حسینی"
+      ],
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T12:34:48.724Z"
+    },
+    "من شهاب حسینی را بازیگر کردم ناگفته های آقای مجری در تلویزیون ببینید": {
+      "query": "من شهاب حسینی را بازیگر کردم |‌ ناگفته‌های آقای مجری در تلویزیون | ببینید",
+      "normalized": "من شهاب حسینی را بازیگر کردم ناگفته های آقای مجری در تلویزیون ببینید",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-21T12:34:03.000Z",
+      "lastAttemptAt": "2026-12-21T12:34:48.724Z",
+      "lastError": null,
+      "trendTitle": "شهاب حسینی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 21 Dec 2026 04:10:00 -0800",
+      "trendKeywords": [
+        "شهاب",
+        "حسینی"
+      ],
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T12:34:48.724Z"
+    },
+    "ماجرای عجیب شهاب حسینی و یک سرقت واقعیت یا بازی": {
+      "query": "ماجرای عجیب شهاب حسینی و یک سرقت؛ واقعیت یا بازی؟",
+      "normalized": "ماجرای عجیب شهاب حسینی و یک سرقت واقعیت یا بازی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-21T12:34:03.000Z",
+      "lastAttemptAt": "2026-12-21T12:34:48.724Z",
+      "lastError": null,
+      "trendTitle": "شهاب حسینی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 21 Dec 2026 04:10:00 -0800",
+      "trendKeywords": [
+        "شهاب",
+        "حسینی"
+      ],
+      "lastTrendSeenAt": "2026-12-21T12:34:03.000Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-21T12:34:48.724Z"
     }
   },
   "items": {
@@ -32058,10 +32121,10 @@
       "sender_name": "محمد",
       "category_id": 3,
       "duration": 18,
-      "visit_count": 403,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-07T12:56:09.848Z",
+      "visit_count": 415,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-21T12:34:23.762Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -32070,6 +32133,10 @@
         {
           "at": "2026-12-07T12:56:09.848Z",
           "value": 403
+        },
+        {
+          "at": "2026-12-21T12:34:23.762Z",
+          "value": 415
         }
       ],
       "playMetricHistory": [],
@@ -32086,9 +32153,21 @@
             "کاظمی"
           ],
           "page": 1
+        },
+        {
+          "query": "هادی کاظمی",
+          "trendTitle": "هادی کاظمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 21 Dec 2026 04:00:00 -0800",
+          "trendKeywords": [
+            "هادی",
+            "کاظمی"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-07T12:56:28.064Z"
+      "lastTrendMatchedAt": "2026-12-21T12:34:48.715Z",
+      "commentMetricHistory": []
     },
     "ncXDtYa": {
       "video_code": "ncXDtYa",
@@ -32096,10 +32175,10 @@
       "sender_name": "محمد",
       "category_id": 3,
       "duration": 18,
-      "visit_count": 141,
+      "visit_count": 142,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T12:25:19.887Z",
+      "lastMetricsFetchedAt": "2026-12-21T12:34:23.762Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -32112,6 +32191,10 @@
         {
           "at": "2026-12-20T12:25:19.887Z",
           "value": 141
+        },
+        {
+          "at": "2026-12-21T12:34:23.762Z",
+          "value": 142
         }
       ],
       "playMetricHistory": [],
@@ -32139,9 +32222,20 @@
             "ساعی"
           ],
           "page": 8
+        },
+        {
+          "query": "هادی کاظمی",
+          "trendTitle": "هادی کاظمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 21 Dec 2026 04:00:00 -0800",
+          "trendKeywords": [
+            "هادی",
+            "کاظمی"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T12:25:28.399Z",
+      "lastTrendMatchedAt": "2026-12-21T12:34:48.715Z",
       "commentMetricHistory": []
     },
     "mlfhrxD": {
@@ -51144,44 +51238,6 @@
         {
           "at": "2026-12-08T14:16:18.851Z",
           "value": 15
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "1405091713413999639271970.mp4",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 8 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T14:16:35.050Z"
-    },
-    "sbUStlW": {
-      "video_code": "sbUStlW",
-      "title": "🎟ماتریس همواره در کنارما و در تعقیب و گریز ماست ❤️.mp4",
-      "sender_name": "AZKURDAN",
-      "category_id": 3,
-      "duration": 7,
-      "visit_count": 13,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:16:18.851Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T14:16:18.851Z",
-          "value": 13
         }
       ],
       "playMetricHistory": [],
@@ -124449,19 +124505,15 @@
       "sender_name": "فقط برای خنده (only for laugh)",
       "category_id": 6,
       "duration": 129,
-      "visit_count": 112,
+      "visit_count": 114,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T15:44:59.748Z",
+      "lastMetricsFetchedAt": "2026-12-21T12:34:23.762Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-17T09:25:13.847Z",
-          "value": 101
-        },
         {
           "at": "2026-12-17T10:45:08.749Z",
           "value": 101
@@ -124481,6 +124533,10 @@
         {
           "at": "2026-12-20T15:44:59.748Z",
           "value": 112
+        },
+        {
+          "at": "2026-12-21T12:34:23.762Z",
+          "value": 114
         }
       ],
       "playMetricHistory": [],
@@ -124541,9 +124597,20 @@
             "شهرابی"
           ],
           "page": 6
+        },
+        {
+          "query": "هادی کاظمی",
+          "trendTitle": "هادی کاظمی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Mon, 21 Dec 2026 04:00:00 -0800",
+          "trendKeywords": [
+            "هادی",
+            "کاظمی"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-20T15:45:17.446Z",
+      "lastTrendMatchedAt": "2026-12-21T12:34:48.715Z",
       "commentMetricHistory": []
     },
     "R1WVoWS": {
@@ -251230,8 +251297,47 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-21T12:14:50.517Z"
+    },
+    "xaKtgVu": {
+      "video_code": "xaKtgVu",
+      "title": "تیزر فیلم سینمایی «بی دار» با بازی شهاب حسینی",
+      "sender_name": "Reza.mim68",
+      "category_id": 3,
+      "duration": 65,
+      "visit_count": 85,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-21T12:34:31.637Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-21T12:34:31.637Z",
+          "value": 85
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "شهاب حسینی",
+          "trendTitle": "شهاب حسینی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 21 Dec 2026 04:10:00 -0800",
+          "trendKeywords": [
+            "شهاب",
+            "حسینی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-21T12:34:48.720Z"
     }
   },
-  "totalPagesFetched": 66643,
-  "totalVideosSeen": 837606
+  "totalPagesFetched": 66704,
+  "totalVideosSeen": 838423
 }
