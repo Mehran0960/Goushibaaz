@@ -1,17 +1,48 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-22T11:25:22.737Z",
-  "trendsFetchedAt": "2026-12-22T11:24:32.166Z",
+  "updatedAt": "2026-12-22T11:44:47.436Z",
+  "trendsFetchedAt": "2026-12-22T11:44:00.981Z",
   "trends": [
     {
       "title": "خبر",
       "keywords": [
         "خبر"
       ],
-      "traffic": 500,
+      "traffic": 2000,
       "publishedAt": "Tue, 22 Dec 2026 03:00:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
+    },
+    {
+      "title": "قیمت خودرو",
+      "keywords": [
+        "قیمت",
+        "خودرو"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Tue, 22 Dec 2026 03:10:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "سید کاظم حائری",
+      "keywords": [
+        "سید",
+        "کاظم",
+        "حائری"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Tue, 22 Dec 2026 02:50:00 -0800",
+      "ageHours": 0.9
+    },
+    {
+      "title": "قاسم عبدالصمدی",
+      "keywords": [
+        "قاسم",
+        "عبدالصمدی"
+      ],
+      "traffic": 200,
+      "publishedAt": "Tue, 22 Dec 2026 03:10:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "رامین رضاییان",
@@ -21,7 +52,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 22 Dec 2026 02:20:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     },
     {
       "title": "الناز شاکردوست",
@@ -31,7 +62,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 22 Dec 2026 02:10:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
       "title": "قیمت نفت",
@@ -41,7 +72,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 22 Dec 2026 02:10:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
       "title": "خبرگزاری مهر",
@@ -51,19 +82,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 22 Dec 2026 02:00:00 -0800",
-      "ageHours": 1.4
-    },
-    {
-      "title": "شاخص آلودگی هوا تهران",
-      "keywords": [
-        "شاخص",
-        "آلودگی",
-        "هوا",
-        "تهران"
-      ],
-      "traffic": 200,
-      "publishedAt": "Tue, 22 Dec 2026 00:10:00 -0800",
-      "ageHours": 3.2
+      "ageHours": 1.7
     },
     {
       "title": "قیمت ارزهای دیجیتال",
@@ -74,18 +93,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 22 Dec 2026 03:00:00 -0800",
-      "ageHours": 0.4
-    },
-    {
-      "title": "آلودگی هوای تهران",
-      "keywords": [
-        "آلودگی",
-        "هوای",
-        "تهران"
-      ],
-      "traffic": 100,
-      "publishedAt": "Tue, 22 Dec 2026 00:20:00 -0800",
-      "ageHours": 3.1
+      "ageHours": 0.7
     }
   ],
   "queries": {
@@ -12484,25 +12492,27 @@
     "سید کاظم حائری": {
       "query": "سید کاظم حائری",
       "normalized": "سید کاظم حائری",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 26,
+      "pagesFetched": 7,
+      "videosSeen": 52,
       "createdAt": "2026-12-20T20:04:07.429Z",
-      "lastAttemptAt": "2026-12-20T20:06:12.034Z",
+      "lastAttemptAt": "2026-12-22T11:44:46.310Z",
       "lastError": null,
       "trendTitle": "سید کاظم حائری",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sun, 20 Dec 2026 11:20:00 -0800",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 22 Dec 2026 02:50:00 -0800",
       "trendKeywords": [
         "سید",
         "کاظم",
         "حائری"
       ],
-      "lastTrendSeenAt": "2026-12-20T21:04:02.128Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-20T20:06:12.034Z"
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-22T11:44:46.310Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-22T11:44:46.309Z"
     },
     "مرجع تقلید شیعه دار فانی را وداع گفت": {
       "query": "مرجع تقلید شیعه دار فانی را وداع گفت",
@@ -17314,7 +17324,7 @@
         "ارزهای",
         "دیجیتال"
       ],
-      "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T11:25:21.261Z",
@@ -22387,23 +22397,23 @@
       "normalized": "ارتش کویت پدافند هوایی در حال مقابله با حملات موشکی و پهپادی است",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-22T01:44:07.129Z",
-      "lastAttemptAt": "2026-12-22T02:45:18.865Z",
+      "lastAttemptAt": "2026-12-22T11:44:46.310Z",
       "lastError": null,
-      "trendTitle": "شهرخبر",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Mon, 21 Dec 2026 18:50:00 -0800",
+      "trendTitle": "خبر",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Tue, 22 Dec 2026 03:00:00 -0800",
       "trendKeywords": [
-        "شهرخبر"
+        "خبر"
       ],
-      "lastTrendSeenAt": "2026-12-22T03:44:10.024Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-22T02:45:18.865Z",
+      "completedAt": "2026-12-22T11:44:46.310Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-22T02:45:18.865Z"
+      "lastRefreshAt": "2026-12-22T11:44:46.310Z"
     },
     "every word xabi alonso said on scathing gary neville comments and chelsea loss to aston villa": {
       "query": "Every word Xabi Alonso said on scathing Gary Neville comments and Chelsea loss to Aston Villa",
@@ -24419,7 +24429,7 @@
         "دیجیتال"
       ],
       "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T11:25:21.262Z",
       "refreshOnly": false,
@@ -24443,7 +24453,7 @@
         "ارزهای",
         "دیجیتال"
       ],
-      "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T11:25:21.262Z",
@@ -25036,7 +25046,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T11:25:21.264Z",
       "refreshOnly": false,
@@ -25061,7 +25071,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T11:25:21.264Z",
       "refreshOnly": false,
@@ -25155,7 +25165,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T10:24:57.808Z",
       "refreshOnly": false,
@@ -25265,7 +25275,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T10:46:02.567Z",
       "refreshOnly": false,
@@ -25291,7 +25301,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T10:46:02.567Z",
       "refreshOnly": false,
@@ -25317,7 +25327,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T10:46:02.567Z",
       "refreshOnly": false,
@@ -25386,7 +25396,7 @@
         "قیمت",
         "نفت"
       ],
-      "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T10:46:02.573Z"
@@ -25409,7 +25419,7 @@
         "نفت"
       ],
       "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-22T10:46:02.573Z"
     },
@@ -25430,7 +25440,7 @@
         "قیمت",
         "نفت"
       ],
-      "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T10:46:02.573Z"
@@ -25452,7 +25462,7 @@
         "رامین",
         "رضاییان"
       ],
-      "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T10:46:02.578Z"
@@ -25474,7 +25484,7 @@
         "رامین",
         "رضاییان"
       ],
-      "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T10:46:02.578Z"
@@ -25496,7 +25506,7 @@
         "رامین",
         "رضاییان"
       ],
-      "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T10:46:02.578Z"
@@ -25518,7 +25528,7 @@
         "الناز",
         "شاکردوست"
       ],
-      "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T10:46:02.581Z"
@@ -25584,7 +25594,7 @@
         "الناز",
         "شاکردوست"
       ],
-      "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T11:04:28.227Z"
@@ -25606,7 +25616,7 @@
         "الناز",
         "شاکردوست"
       ],
-      "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T11:04:28.227Z"
@@ -25622,12 +25632,12 @@
       "lastAttemptAt": "2026-12-22T11:25:21.273Z",
       "lastError": null,
       "trendTitle": "خبر",
-      "trendTraffic": 500,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Tue, 22 Dec 2026 03:00:00 -0800",
       "trendKeywords": [
         "خبر"
       ],
-      "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T11:25:21.273Z"
@@ -25649,7 +25659,7 @@
         "خبر"
       ],
       "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-22T11:25:21.273Z"
     },
@@ -25670,7 +25680,7 @@
         "خبر"
       ],
       "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-22T11:25:21.273Z"
     },
@@ -25691,7 +25701,7 @@
         "خبرگزاری",
         "مهر"
       ],
-      "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T11:25:21.279Z"
@@ -25713,7 +25723,7 @@
         "خبرگزاری",
         "مهر"
       ],
-      "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T11:25:21.279Z"
@@ -25735,10 +25745,254 @@
         "خبرگزاری",
         "مهر"
       ],
-      "lastTrendSeenAt": "2026-12-22T11:24:32.465Z",
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T11:25:21.279Z"
+    },
+    "حمله موشکی سپاه به پایگاه آمریکا در کویت ترورها در عراق و تهران و وعده رضایی به انتقام دردناک": {
+      "query": "حمله موشکی سپاه به پایگاه آمریکا در کویت؛ «ترورها» در عراق و تهران و وعده رضایی به «انتقام دردناک»",
+      "normalized": "حمله موشکی سپاه به پایگاه آمریکا در کویت ترورها در عراق و تهران و وعده رضایی به انتقام دردناک",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T11:44:01.482Z",
+      "lastAttemptAt": "2026-12-22T11:44:46.310Z",
+      "lastError": null,
+      "trendTitle": "خبر",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Tue, 22 Dec 2026 03:00:00 -0800",
+      "trendKeywords": [
+        "خبر"
+      ],
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T11:44:46.310Z"
+    },
+    "قیمت خودرو": {
+      "query": "قیمت خودرو",
+      "normalized": "قیمت خودرو",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 267,
+      "createdAt": "2026-12-22T11:44:01.482Z",
+      "lastAttemptAt": "2026-12-22T11:44:46.314Z",
+      "lastError": null,
+      "trendTitle": "قیمت خودرو",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 22 Dec 2026 03:10:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "خودرو"
+      ],
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T11:44:46.314Z"
+    },
+    "قیمت کارخانه ای محصولات ایران خودرو ویژه دی ۱۴۰۵ اعلام شد جدول": {
+      "query": "قیمت کارخانه‌ای محصولات ایران خودرو ویژه دی ۱۴۰۵ اعلام شد + جدول",
+      "normalized": "قیمت کارخانه ای محصولات ایران خودرو ویژه دی ۱۴۰۵ اعلام شد جدول",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T11:44:01.482Z",
+      "lastAttemptAt": "2026-12-22T11:44:46.315Z",
+      "lastError": null,
+      "trendTitle": "قیمت خودرو",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 22 Dec 2026 03:10:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "خودرو"
+      ],
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T11:44:46.315Z"
+    },
+    "بازار خودرو در شب یلدا قرمز شد جدول قیمت": {
+      "query": "بازار خودرو در شب یلدا قرمز شد + جدول قیمت",
+      "normalized": "بازار خودرو در شب یلدا قرمز شد جدول قیمت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T11:44:01.482Z",
+      "lastAttemptAt": "2026-12-22T11:44:46.315Z",
+      "lastError": null,
+      "trendTitle": "قیمت خودرو",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 22 Dec 2026 03:10:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "خودرو"
+      ],
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T11:44:46.315Z"
+    },
+    "گزارش تصویری مراسم تشییع پیکر آیت الله حائری در قم": {
+      "query": "گزارش تصویری: مراسم تشییع پیکر آیت الله حائری در قم",
+      "normalized": "گزارش تصویری مراسم تشییع پیکر آیت الله حائری در قم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T11:44:01.482Z",
+      "lastAttemptAt": "2026-12-22T11:44:46.315Z",
+      "lastError": null,
+      "trendTitle": "سید کاظم حائری",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 22 Dec 2026 02:50:00 -0800",
+      "trendKeywords": [
+        "سید",
+        "کاظم",
+        "حائری"
+      ],
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T11:44:46.315Z"
+    },
+    "عکس تشییع پیکر آیت الله سید کاظم حسینی حائری در قم": {
+      "query": "عکس/ تشییع پیکر آیت الله سید کاظم حسینی حائری در قم",
+      "normalized": "عکس تشییع پیکر آیت الله سید کاظم حسینی حائری در قم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T11:44:01.482Z",
+      "lastAttemptAt": "2026-12-22T11:44:46.315Z",
+      "lastError": null,
+      "trendTitle": "سید کاظم حائری",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 22 Dec 2026 02:50:00 -0800",
+      "trendKeywords": [
+        "سید",
+        "کاظم",
+        "حائری"
+      ],
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T11:44:46.315Z"
+    },
+    "قاسم عبدالصمدی": {
+      "query": "قاسم عبدالصمدی",
+      "normalized": "قاسم عبدالصمدی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 280,
+      "createdAt": "2026-12-22T11:44:01.482Z",
+      "lastAttemptAt": "2026-12-22T11:44:46.321Z",
+      "lastError": null,
+      "trendTitle": "قاسم عبدالصمدی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 22 Dec 2026 03:10:00 -0800",
+      "trendKeywords": [
+        "قاسم",
+        "عبدالصمدی"
+      ],
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T11:44:46.321Z"
+    },
+    "عذرخواهی فیروز کریمی از تدارکات پرسپولیس": {
+      "query": "عذرخواهی فیروز کریمی از تدارکات پرسپولیس!",
+      "normalized": "عذرخواهی فیروز کریمی از تدارکات پرسپولیس",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T11:44:01.482Z",
+      "lastAttemptAt": "2026-12-22T11:44:46.321Z",
+      "lastError": null,
+      "trendTitle": "قاسم عبدالصمدی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 22 Dec 2026 03:10:00 -0800",
+      "trendKeywords": [
+        "قاسم",
+        "عبدالصمدی"
+      ],
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T11:44:46.321Z"
+    },
+    "تقدیر ویژه مدیر پرسپولیس از قاسم عبدالصمدی در مراسم": {
+      "query": "تقدیر ویژه مدیر پرسپولیس از قاسم عبدالصمدی در مراسم",
+      "normalized": "تقدیر ویژه مدیر پرسپولیس از قاسم عبدالصمدی در مراسم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T11:44:01.482Z",
+      "lastAttemptAt": "2026-12-22T11:44:46.321Z",
+      "lastError": null,
+      "trendTitle": "قاسم عبدالصمدی",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 22 Dec 2026 03:10:00 -0800",
+      "trendKeywords": [
+        "قاسم",
+        "عبدالصمدی"
+      ],
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T11:44:46.321Z"
+    },
+    "نفت برنت از ۹۰ دلار عبور کرد": {
+      "query": "نفت برنت از ۹۰ دلار عبور کرد",
+      "normalized": "نفت برنت از ۹۰ دلار عبور کرد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T11:44:01.482Z",
+      "lastAttemptAt": "2026-12-22T11:44:46.321Z",
+      "lastError": null,
+      "trendTitle": "قیمت نفت",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 22 Dec 2026 02:10:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "نفت"
+      ],
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T11:44:46.321Z"
+    },
+    "بررسی الگوی تاریخی بیت کوین پس از ریزش های ۶۰ درصدی": {
+      "query": "بررسی الگوی تاریخی بیت‌کوین پس از ریزش‌های ۶۰ درصدی",
+      "normalized": "بررسی الگوی تاریخی بیت کوین پس از ریزش های ۶۰ درصدی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T11:44:01.482Z",
+      "lastAttemptAt": "2026-12-22T11:44:46.321Z",
+      "lastError": null,
+      "trendTitle": "قیمت ارزهای دیجیتال",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Tue, 22 Dec 2026 03:00:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "ارزهای",
+        "دیجیتال"
+      ],
+      "lastTrendSeenAt": "2026-12-22T11:44:01.482Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T11:44:46.321Z"
     }
   },
   "items": {
@@ -237024,10 +237278,10 @@
       "sender_name": "گوشی باز",
       "category_id": 9,
       "duration": 10,
-      "visit_count": 339,
+      "visit_count": 342,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T17:05:37.367Z",
+      "lastMetricsFetchedAt": "2026-12-22T11:44:29.561Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -237036,6 +237290,10 @@
         {
           "at": "2026-12-19T17:05:37.367Z",
           "value": 339
+        },
+        {
+          "at": "2026-12-22T11:44:29.561Z",
+          "value": 342
         }
       ],
       "playMetricHistory": [],
@@ -237053,9 +237311,20 @@
             "قاسم"
           ],
           "page": 1
+        },
+        {
+          "query": "قاسم عبدالصمدی",
+          "trendTitle": "قاسم عبدالصمدی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 03:10:00 -0800",
+          "trendKeywords": [
+            "قاسم",
+            "عبدالصمدی"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T17:05:58.789Z"
+      "lastTrendMatchedAt": "2026-12-22T11:44:46.315Z"
     },
     "HbHy461": {
       "video_code": "HbHy461",
@@ -237063,10 +237332,10 @@
       "sender_name": "سلام خوش آمدی",
       "category_id": 9,
       "duration": 10,
-      "visit_count": 269,
+      "visit_count": 272,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T17:05:37.367Z",
+      "lastMetricsFetchedAt": "2026-12-22T11:44:29.561Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -237075,6 +237344,10 @@
         {
           "at": "2026-12-19T17:05:37.367Z",
           "value": 269
+        },
+        {
+          "at": "2026-12-22T11:44:29.561Z",
+          "value": 272
         }
       ],
       "playMetricHistory": [],
@@ -237092,9 +237365,20 @@
             "قاسم"
           ],
           "page": 1
+        },
+        {
+          "query": "قاسم عبدالصمدی",
+          "trendTitle": "قاسم عبدالصمدی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 03:10:00 -0800",
+          "trendKeywords": [
+            "قاسم",
+            "عبدالصمدی"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T17:05:58.790Z"
+      "lastTrendMatchedAt": "2026-12-22T11:44:46.315Z"
     },
     "rXOuMAE": {
       "video_code": "rXOuMAE",
@@ -237105,7 +237389,7 @@
       "visit_count": 62,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T17:05:40.013Z",
+      "lastMetricsFetchedAt": "2026-12-22T11:44:30.806Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -237113,6 +237397,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-19T17:05:40.013Z",
+          "value": 62
+        },
+        {
+          "at": "2026-12-22T11:44:30.806Z",
           "value": 62
         }
       ],
@@ -237131,48 +237419,20 @@
             "قاسم"
           ],
           "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-19T17:05:58.792Z"
-    },
-    "sa61sMJ": {
-      "video_code": "sa61sMJ",
-      "title": "روایت پیمان قاسم خانی از رانندگی وحشتناک همایون شجریان.mp4",
-      "sender_name": "محمد",
-      "category_id": 9,
-      "duration": 87,
-      "visit_count": 98,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T17:05:44.266Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
+        },
         {
-          "at": "2026-12-19T17:05:44.266Z",
-          "value": 98
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "عیسی قاسم",
-          "trendTitle": "عیسی قاسم",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 19 Dec 2026 08:30:00 -0800",
+          "query": "قاسم عبدالصمدی",
+          "trendTitle": "قاسم عبدالصمدی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 03:10:00 -0800",
           "trendKeywords": [
-            "عیسی",
-            "قاسم"
+            "قاسم",
+            "عبدالصمدی"
           ],
-          "page": 7
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T17:05:58.793Z"
+      "lastTrendMatchedAt": "2026-12-22T11:44:46.315Z"
     },
     "nrP8pFr": {
       "video_code": "nrP8pFr",
@@ -237180,10 +237440,10 @@
       "sender_name": "حمیدرکنی",
       "category_id": 9,
       "duration": 63,
-      "visit_count": 71,
+      "visit_count": 79,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T17:05:49.406Z",
+      "lastMetricsFetchedAt": "2026-12-22T11:44:38.622Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -237192,6 +237452,10 @@
         {
           "at": "2026-12-19T17:05:49.406Z",
           "value": 71
+        },
+        {
+          "at": "2026-12-22T11:44:38.622Z",
+          "value": 79
         }
       ],
       "playMetricHistory": [],
@@ -237209,9 +237473,20 @@
             "قاسم"
           ],
           "page": 12
+        },
+        {
+          "query": "قاسم عبدالصمدی",
+          "trendTitle": "قاسم عبدالصمدی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 03:10:00 -0800",
+          "trendKeywords": [
+            "قاسم",
+            "عبدالصمدی"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T17:05:58.795Z"
+      "lastTrendMatchedAt": "2026-12-22T11:44:46.318Z"
     },
     "sYpRo6w": {
       "video_code": "sYpRo6w",
@@ -255991,8 +256266,47 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-22T11:25:21.274Z"
+    },
+    "LlqFjpe": {
+      "video_code": "LlqFjpe",
+      "title": "فیلم در حوالی باران /کوچ/حاج قاسم",
+      "sender_name": "𝓵𝓮𝓷𝓪",
+      "category_id": 3,
+      "duration": 34,
+      "visit_count": 43,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T11:44:29.561Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T11:44:29.561Z",
+          "value": 43
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قاسم عبدالصمدی",
+          "trendTitle": "قاسم عبدالصمدی",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 03:10:00 -0800",
+          "trendKeywords": [
+            "قاسم",
+            "عبدالصمدی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T11:44:46.315Z"
     }
   },
-  "totalPagesFetched": 69055,
-  "totalVideosSeen": 863789
+  "totalPagesFetched": 69110,
+  "totalVideosSeen": 864362
 }
