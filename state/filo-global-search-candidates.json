@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-22T16:24:43.876Z",
-  "trendsFetchedAt": "2026-12-22T16:24:01.619Z",
+  "updatedAt": "2026-12-22T16:45:53.500Z",
+  "trendsFetchedAt": "2026-12-22T16:45:12.275Z",
   "trends": [
     {
       "title": "کالابرگ",
@@ -11,7 +11,7 @@
       ],
       "traffic": 5000,
       "publishedAt": "Tue, 22 Dec 2026 06:30:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.3
     },
     {
       "title": "باشگاه فوتبال الوصل",
@@ -22,7 +22,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Tue, 22 Dec 2026 06:00:00 -0800",
-      "ageHours": 2.4
+      "ageHours": 2.8
     },
     {
       "title": "آلخاندرو بالده",
@@ -32,7 +32,17 @@
       ],
       "traffic": 500,
       "publishedAt": "Tue, 22 Dec 2026 05:50:00 -0800",
-      "ageHours": 2.6
+      "ageHours": 2.9
+    },
+    {
+      "title": "قیمت نقره",
+      "keywords": [
+        "قیمت",
+        "نقره"
+      ],
+      "traffic": 200,
+      "publishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "وام",
@@ -41,7 +51,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 22 Dec 2026 07:50:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "محمد قربانی",
@@ -51,29 +61,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 22 Dec 2026 07:40:00 -0800",
-      "ageHours": 0.7
-    },
-    {
-      "title": "angry birds movie 3",
-      "keywords": [
-        "angry",
-        "birds",
-        "movie"
-      ],
-      "traffic": 200,
-      "publishedAt": "Tue, 22 Dec 2026 06:10:00 -0800",
-      "ageHours": 2.2
-    },
-    {
-      "title": "مبینا نعمت زاده",
-      "keywords": [
-        "مبینا",
-        "نعمت",
-        "زاده"
-      ],
-      "traffic": 200,
-      "publishedAt": "Tue, 22 Dec 2026 04:30:00 -0800",
-      "ageHours": 3.9
+      "ageHours": 1.1
     },
     {
       "title": "باشگاه فوتبال پاری سن-ژرمن",
@@ -84,9 +72,20 @@
         "سن",
         "ژرمن"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Tue, 22 Dec 2026 07:20:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
+    },
+    {
+      "title": "angry birds movie 3",
+      "keywords": [
+        "angry",
+        "birds",
+        "movie"
+      ],
+      "traffic": 200,
+      "publishedAt": "Tue, 22 Dec 2026 06:10:00 -0800",
+      "ageHours": 2.6
     },
     {
       "title": "احکام اعتکاف",
@@ -96,7 +95,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 22 Dec 2026 06:30:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.3
     }
   ],
   "queries": {
@@ -291,7 +290,7 @@
         "کالابرگ"
       ],
       "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T16:24:42.645Z",
       "refreshOnly": false,
@@ -834,32 +833,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-20T11:45:15.742Z"
     },
-    "مجوز حرفه ای پرسپولیس باطل شد": {
-      "query": "مجوز حرفه‌ای پرسپولیس باطل شد",
-      "normalized": "مجوز حرفه ای پرسپولیس باطل شد",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-19T14:04:40.602Z",
-      "lastAttemptAt": "2026-12-19T16:45:30.224Z",
-      "lastError": null,
-      "trendTitle": "مجوز حرفه ای پرسپولیس",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 19 Dec 2026 07:00:00 -0800",
-      "trendKeywords": [
-        "مجوز",
-        "حرفه",
-        "ای",
-        "پرسپولیس"
-      ],
-      "lastTrendSeenAt": "2026-12-19T16:44:58.483Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T16:45:30.224Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T16:45:30.224Z"
-    },
     "فوری مجوز حرفه ای پرسپولیس لغو شد": {
       "query": "فوری: مجوز حرفه‌ای پرسپولیس لغو شد",
       "normalized": "فوری مجوز حرفه ای پرسپولیس لغو شد",
@@ -910,56 +883,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-20T12:25:28.367Z"
     },
-    "بغداد": {
-      "query": "بغداد",
-      "normalized": "بغداد",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 384,
-      "createdAt": "2026-12-19T15:04:48.128Z",
-      "lastAttemptAt": "2026-12-19T16:26:01.338Z",
-      "lastError": null,
-      "trendTitle": "بغداد",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "بغداد"
-      ],
-      "lastTrendSeenAt": "2026-12-19T16:44:58.483Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T16:26:01.338Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T16:26:01.338Z"
-    },
-    "ردمی نوت ۱۸ پرو مکس": {
-      "query": "ردمی نوت ۱۸ پرو مکس",
-      "normalized": "ردمی نوت ۱۸ پرو مکس",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 2,
-      "createdAt": "2026-12-19T15:04:48.128Z",
-      "lastAttemptAt": "2026-12-19T16:26:01.339Z",
-      "lastError": null,
-      "trendTitle": "ردمی نوت ۱۸ پرو مکس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "ردمی",
-        "نوت",
-        "۱۸",
-        "پرو",
-        "مکس"
-      ],
-      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T16:26:01.339Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T16:26:01.339Z"
-    },
     "ردمی نوت ۱۸ پرو مکس باتری غول پیکر ۱۰ ۰۸۰ میلی آمپرساعتی دارد": {
       "query": "ردمی نوت ۱۸ پرو مکس باتری غول‌پیکر ۱۰٬۰۸۰ میلی‌آمپرساعتی دارد!",
       "normalized": "ردمی نوت ۱۸ پرو مکس باتری غول پیکر ۱۰ ۰۸۰ میلی آمپرساعتی دارد",
@@ -988,33 +911,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-20T12:25:28.367Z"
     },
-    "ردمی نوت 18 پرو مکس با باتری غول آسای ۱۰ ۰۸۰ میلی آمپرساعتی می آید دیجی کالا مگ": {
-      "query": "ردمی نوت 18 پرو مکس با باتری غول‌آسای ۱۰٬۰۸۰ میلی‌آمپرساعتی می‌آید • دیجی‌کالا مگ",
-      "normalized": "ردمی نوت 18 پرو مکس با باتری غول آسای ۱۰ ۰۸۰ میلی آمپرساعتی می آید دیجی کالا مگ",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-19T15:04:48.128Z",
-      "lastAttemptAt": "2026-12-19T16:26:01.339Z",
-      "lastError": null,
-      "trendTitle": "ردمی نوت ۱۸ پرو مکس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "ردمی",
-        "نوت",
-        "۱۸",
-        "پرو",
-        "مکس"
-      ],
-      "lastTrendSeenAt": "2026-12-19T16:24:55.263Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T16:26:01.339Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T16:26:01.339Z"
-    },
     "مجوز حرفه ای پرسپولیس": {
       "query": "مجوز حرفه ای پرسپولیس",
       "normalized": "مجوز حرفه ای پرسپولیس",
@@ -1040,78 +936,6 @@
       "completedAt": "2026-12-20T15:05:03.382Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-20T15:05:03.382Z"
-    },
-    "انتقال وجه": {
-      "query": "انتقال وجه",
-      "normalized": "انتقال وجه",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 360,
-      "createdAt": "2026-12-19T15:24:52.251Z",
-      "lastAttemptAt": "2026-12-19T16:45:30.233Z",
-      "lastError": null,
-      "trendTitle": "انتقال وجه",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "انتقال",
-        "وجه"
-      ],
-      "lastTrendSeenAt": "2026-12-19T16:44:58.483Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T16:45:30.233Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T16:45:30.233Z"
-    },
-    "دستورالعمل جدید برای انتقال پول بیش از ۳۰۰ میلیون تومان هدف بانک مرکزی چیست": {
-      "query": "دستورالعمل جدید برای انتقال پول بیش از ۳۰۰ میلیون تومان/ هدف بانک مرکزی چیست؟",
-      "normalized": "دستورالعمل جدید برای انتقال پول بیش از ۳۰۰ میلیون تومان هدف بانک مرکزی چیست",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-19T15:24:52.251Z",
-      "lastAttemptAt": "2026-12-19T16:45:30.233Z",
-      "lastError": null,
-      "trendTitle": "انتقال وجه",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "انتقال",
-        "وجه"
-      ],
-      "lastTrendSeenAt": "2026-12-19T16:44:58.483Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T16:45:30.233Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T16:45:30.233Z"
-    },
-    "الزام درج بابت در انجام تراکنش های بانکی از 27 آذر 1405": {
-      "query": "الزام درج «بابت» در انجام تراکنش‌های بانکی از 27 آذر 1405",
-      "normalized": "الزام درج بابت در انجام تراکنش های بانکی از 27 آذر 1405",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-19T15:24:52.251Z",
-      "lastAttemptAt": "2026-12-19T16:45:30.233Z",
-      "lastError": null,
-      "trendTitle": "انتقال وجه",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "انتقال",
-        "وجه"
-      ],
-      "lastTrendSeenAt": "2026-12-19T16:44:58.483Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T16:45:30.233Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T16:45:30.233Z"
     },
     "محمد حسین صادقی": {
       "query": "محمد حسین صادقی",
@@ -1184,48 +1008,6 @@
       "completedAt": "2026-12-19T17:25:54.735Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-19T17:25:54.735Z"
-    },
-    "الخارجیة الأمریکیة ندعم حل القضایا العالقة بین بغداد وأربیل عبر الحوار ووفق الدستور": {
-      "query": "الخارجية الأمريكية: ندعم حل القضايا العالقة بين بغداد وأربيل عبر الحوار ووفق الدستور",
-      "normalized": "الخارجیة الأمریکیة ندعم حل القضایا العالقة بین بغداد وأربیل عبر الحوار ووفق الدستور",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-19T16:24:55.263Z",
-      "lastAttemptAt": "2026-12-19T16:26:01.339Z",
-      "lastError": null,
-      "trendTitle": "بغداد",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "بغداد"
-      ],
-      "lastTrendSeenAt": "2026-12-19T16:44:58.483Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T16:26:01.339Z"
-    },
-    "النفط والمنافذ والرواتب الجیل الجدید یسلم الزیدی مبادرة شاملة للحل بین بغداد وأربیل": {
-      "query": "النفط والمنافذ والرواتب.. \"الجيل الجديد\" يسلم الزيدي مبادرة شاملة للحل بين بغداد وأربيل",
-      "normalized": "النفط والمنافذ والرواتب الجیل الجدید یسلم الزیدی مبادرة شاملة للحل بین بغداد وأربیل",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-19T16:24:55.263Z",
-      "lastAttemptAt": "2026-12-19T16:26:01.339Z",
-      "lastError": null,
-      "trendTitle": "بغداد",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "بغداد"
-      ],
-      "lastTrendSeenAt": "2026-12-19T16:44:58.483Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T16:26:01.339Z"
     },
     "بیانیه": {
       "query": "بیانیه",
@@ -1423,104 +1205,6 @@
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T16:26:01.358Z"
-    },
-    "تارتار صادقانه از بازیکنان پرسپولیس دلخورم عذاب کشیدیم تا بردیم": {
-      "query": "تارتار: صادقانه از بازیکنان پرسپولیس دلخورم؛ عذاب کشیدیم تا بردیم",
-      "normalized": "تارتار صادقانه از بازیکنان پرسپولیس دلخورم عذاب کشیدیم تا بردیم",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-19T16:24:55.263Z",
-      "lastAttemptAt": "2026-12-19T16:26:01.358Z",
-      "lastError": null,
-      "trendTitle": "محمد حسین صادقی",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sat, 19 Dec 2026 06:50:00 -0800",
-      "trendKeywords": [
-        "محمد",
-        "حسین",
-        "صادقی"
-      ],
-      "lastTrendSeenAt": "2026-12-19T16:44:58.483Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T16:26:01.358Z"
-    },
-    "جایگاههای گلگهر سیرجان درمقابل پرسپولیس": {
-      "query": "جایگاههای گلگهر سیرجان درمقابل پرسپولیس",
-      "normalized": "جایگاههای گلگهر سیرجان درمقابل پرسپولیس",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-19T16:44:58.483Z",
-      "lastAttemptAt": "2026-12-19T16:45:30.233Z",
-      "lastError": null,
-      "trendTitle": "جایگاههای گلگهر سیرجان درمقابل پرسپولیس",
-      "trendTraffic": 50000,
-      "trendPublishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "جایگاههای",
-        "گلگهر",
-        "سیرجان",
-        "درمقابل",
-        "پرسپولیس"
-      ],
-      "lastTrendSeenAt": "2026-12-19T16:44:58.483Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T16:45:30.233Z"
-    },
-    "مجوز صعود به صدر سه امتیاز طلایی پرسپولیس در سیرجان": {
-      "query": "مجوز صعود به صدر؛ سه امتیاز طلایی پرسپولیس در سیرجان",
-      "normalized": "مجوز صعود به صدر سه امتیاز طلایی پرسپولیس در سیرجان",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-19T16:44:58.483Z",
-      "lastAttemptAt": "2026-12-19T16:45:30.233Z",
-      "lastError": null,
-      "trendTitle": "جایگاههای گلگهر سیرجان درمقابل پرسپولیس",
-      "trendTraffic": 50000,
-      "trendPublishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "جایگاههای",
-        "گلگهر",
-        "سیرجان",
-        "درمقابل",
-        "پرسپولیس"
-      ],
-      "lastTrendSeenAt": "2026-12-19T16:44:58.483Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T16:45:30.233Z"
-    },
-    "خلاصه بازی گل گهر مقابل پرسپولیس": {
-      "query": "خلاصه بازی گل‌گهر مقابل پرسپولیس",
-      "normalized": "خلاصه بازی گل گهر مقابل پرسپولیس",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 6,
-      "videosSeen": 61,
-      "createdAt": "2026-12-19T16:44:58.483Z",
-      "lastAttemptAt": "2026-12-19T16:45:30.240Z",
-      "lastError": null,
-      "trendTitle": "جایگاههای گلگهر سیرجان درمقابل پرسپولیس",
-      "trendTraffic": 50000,
-      "trendPublishedAt": "Sat, 19 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "جایگاههای",
-        "گلگهر",
-        "سیرجان",
-        "درمقابل",
-        "پرسپولیس"
-      ],
-      "lastTrendSeenAt": "2026-12-19T16:44:58.483Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T16:45:30.240Z"
     },
     "احمد معظمی": {
       "query": "احمد معظمی",
@@ -5277,7 +4961,7 @@
       "trendKeywords": [
         "کالابرگ"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T16:24:42.645Z",
@@ -12341,7 +12025,7 @@
         "محمد",
         "قربانی"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T16:05:32.747Z",
@@ -24325,7 +24009,7 @@
         "زاده"
       ],
       "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T15:25:15.172Z",
       "refreshOnly": false,
@@ -24350,7 +24034,7 @@
         "زاده"
       ],
       "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T15:25:15.172Z",
       "refreshOnly": false,
@@ -24375,7 +24059,7 @@
         "زاده"
       ],
       "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T15:25:15.172Z",
       "refreshOnly": false,
@@ -24399,7 +24083,7 @@
         "فوتبال",
         "الوصل"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T16:05:32.762Z",
@@ -24424,7 +24108,7 @@
         "فوتبال",
         "الوصل"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T15:45:16.755Z",
@@ -24449,7 +24133,7 @@
         "فوتبال",
         "الوصل"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T16:05:32.762Z",
@@ -24473,7 +24157,7 @@
         "آلخاندرو",
         "بالده"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T16:05:32.762Z",
@@ -24497,7 +24181,7 @@
         "آلخاندرو",
         "بالده"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T16:05:32.762Z",
@@ -24521,7 +24205,7 @@
         "آلخاندرو",
         "بالده"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T16:05:32.762Z",
@@ -24621,7 +24305,7 @@
         "birds",
         "movie"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T16:05:32.752Z",
@@ -24646,7 +24330,7 @@
         "birds",
         "movie"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T16:05:32.756Z",
@@ -24672,7 +24356,7 @@
         "movie"
       ],
       "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T16:05:32.756Z",
       "refreshOnly": false,
@@ -24681,12 +24365,12 @@
     "کالابرگ": {
       "query": "کالابرگ",
       "normalized": "کالابرگ",
-      "nextPage": 18,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 23,
-      "videosSeen": 374,
+      "pagesFetched": 28,
+      "videosSeen": 469,
       "createdAt": "2026-12-22T15:04:12.847Z",
-      "lastAttemptAt": "2026-12-22T15:25:15.182Z",
+      "lastAttemptAt": "2026-12-22T16:45:51.861Z",
       "lastError": null,
       "trendTitle": "کالابرگ",
       "trendTraffic": 5000,
@@ -24694,20 +24378,22 @@
       "trendKeywords": [
         "کالابرگ"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T15:25:15.182Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-22T16:45:51.861Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-22T16:45:51.861Z"
     },
     "احکام اعتکاف": {
       "query": "احکام اعتکاف",
       "normalized": "احکام اعتکاف",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 22,
-      "videosSeen": 367,
+      "pagesFetched": 27,
+      "videosSeen": 452,
       "createdAt": "2026-12-22T15:04:12.847Z",
-      "lastAttemptAt": "2026-12-22T15:25:15.192Z",
+      "lastAttemptAt": "2026-12-22T16:45:51.863Z",
       "lastError": null,
       "trendTitle": "احکام اعتکاف",
       "trendTraffic": 100,
@@ -24716,10 +24402,12 @@
         "احکام",
         "اعتکاف"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T15:25:15.192Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-22T16:45:51.863Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-22T16:45:51.863Z"
     },
     "حکم شرعی اعتکاف در سفر شرایطی که مسافر می تواند معتکف شود": {
       "query": "حکم شرعی اعتکاف در سفر؛ شرایطی که مسافر می‌تواند معتکف شود",
@@ -24738,7 +24426,7 @@
         "احکام",
         "اعتکاف"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T16:24:42.645Z",
@@ -24824,7 +24512,7 @@
       "lastAttemptAt": "2026-12-22T15:45:16.762Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال پاری سن-ژرمن",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 22 Dec 2026 07:20:00 -0800",
       "trendKeywords": [
         "باشگاه",
@@ -24833,7 +24521,7 @@
         "سن",
         "ژرمن"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T15:45:16.762Z"
@@ -24849,7 +24537,7 @@
       "lastAttemptAt": "2026-12-22T15:45:16.762Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال پاری سن-ژرمن",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 22 Dec 2026 07:20:00 -0800",
       "trendKeywords": [
         "باشگاه",
@@ -24858,7 +24546,7 @@
         "سن",
         "ژرمن"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T15:45:16.762Z"
@@ -24874,7 +24562,7 @@
       "lastAttemptAt": "2026-12-22T15:45:16.762Z",
       "lastError": null,
       "trendTitle": "باشگاه فوتبال پاری سن-ژرمن",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 22 Dec 2026 07:20:00 -0800",
       "trendKeywords": [
         "باشگاه",
@@ -24883,7 +24571,7 @@
         "سن",
         "ژرمن"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T15:45:16.762Z"
@@ -24905,7 +24593,7 @@
         "احکام",
         "اعتکاف"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T15:45:16.762Z"
@@ -24927,7 +24615,7 @@
         "محمد",
         "قربانی"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T16:05:32.784Z"
@@ -24949,7 +24637,7 @@
         "محمد",
         "قربانی"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T16:05:32.784Z"
@@ -24970,7 +24658,7 @@
       "trendKeywords": [
         "وام"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T16:24:42.654Z"
@@ -24991,7 +24679,7 @@
       "trendKeywords": [
         "وام"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T16:24:42.654Z"
@@ -25012,10 +24700,120 @@
       "trendKeywords": [
         "وام"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T16:24:42.654Z"
+    },
+    "گلایه خانوارها از قابل برداشت نبودن اعتبار کالابرگ": {
+      "query": "گلایه خانوارها از قابل برداشت نبودن اعتبار کالابرگ",
+      "normalized": "گلایه خانوارها از قابل برداشت نبودن اعتبار کالابرگ",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T16:45:12.556Z",
+      "lastAttemptAt": "2026-12-22T16:45:51.863Z",
+      "lastError": null,
+      "trendTitle": "کالابرگ",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Tue, 22 Dec 2026 06:30:00 -0800",
+      "trendKeywords": [
+        "کالابرگ"
+      ],
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T16:45:51.863Z"
+    },
+    "قیمت نقره": {
+      "query": "قیمت نقره",
+      "normalized": "قیمت نقره",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 207,
+      "createdAt": "2026-12-22T16:45:12.556Z",
+      "lastAttemptAt": "2026-12-22T16:45:51.870Z",
+      "lastError": null,
+      "trendTitle": "قیمت نقره",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "نقره"
+      ],
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T16:45:51.870Z"
+    },
+    "قیمت نقره امروز ۱ دی ۱۴۰۵ نقره ارزان شد": {
+      "query": "قیمت نقره امروز ۱ دی ۱۴۰۵ – نقره ارزان شد",
+      "normalized": "قیمت نقره امروز ۱ دی ۱۴۰۵ نقره ارزان شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T16:45:12.556Z",
+      "lastAttemptAt": "2026-12-22T16:45:51.870Z",
+      "lastError": null,
+      "trendTitle": "قیمت نقره",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "نقره"
+      ],
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T16:45:51.870Z"
+    },
+    "قیمت نقره امروز ۱ دی ۱۴۰۵ جدول قیمت نقره ۹۹۹ و ۹۲۵": {
+      "query": "قیمت نقره امروز ۱ دی ۱۴۰۵ + جدول قیمت نقره ۹۹۹ و ۹۲۵",
+      "normalized": "قیمت نقره امروز ۱ دی ۱۴۰۵ جدول قیمت نقره ۹۹۹ و ۹۲۵",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T16:45:12.556Z",
+      "lastAttemptAt": "2026-12-22T16:45:51.870Z",
+      "lastError": null,
+      "trendTitle": "قیمت نقره",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "نقره"
+      ],
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T16:45:51.870Z"
+    },
+    "jason sudeikis new video game adaptation debuts to major rotten tomatoes franchise record": {
+      "query": "Jason Sudeikis’ New Video Game Adaptation Debuts To Major Rotten Tomatoes Franchise Record",
+      "normalized": "jason sudeikis new video game adaptation debuts to major rotten tomatoes franchise record",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T16:45:12.556Z",
+      "lastAttemptAt": "2026-12-22T16:45:51.870Z",
+      "lastError": null,
+      "trendTitle": "angry birds movie 3",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 22 Dec 2026 06:10:00 -0800",
+      "trendKeywords": [
+        "angry",
+        "birds",
+        "movie"
+      ],
+      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T16:45:51.870Z"
     }
   },
   "items": {
@@ -26526,44 +26324,6 @@
             "بورد"
           ],
           "page": 9
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-07T03:55:59.237Z"
-    },
-    "yXAYfef": {
-      "video_code": "yXAYfef",
-      "title": "کلیپ طنز سید حمید پرهیزگار این قسمت بازرس بهداشت کیست لایک و بازدید یادت نره ♥️",
-      "sender_name": "M.r mobin",
-      "category_id": 6,
-      "duration": 75,
-      "visit_count": 78,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-07T03:55:52.789Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T03:55:52.789Z",
-          "value": 78
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "حمید بورد",
-          "trendTitle": "حمید بورد",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 6 Dec 2026 18:30:00 -0800",
-          "trendKeywords": [
-            "حمید",
-            "بورد"
-          ],
-          "page": 10
         }
       ],
       "lastTrendMatchedAt": "2026-12-07T03:55:59.237Z"
@@ -43027,10 +42787,10 @@
       "sender_name": "خدیجه",
       "category_id": 29,
       "duration": 1464,
-      "visit_count": 698,
+      "visit_count": 778,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-12T13:45:42.210Z",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -43051,6 +42811,10 @@
         {
           "at": "2026-12-12T13:45:42.210Z",
           "value": 698
+        },
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 778
         }
       ],
       "playMetricHistory": [],
@@ -43100,9 +42864,21 @@
             "گوشی"
           ],
           "page": 1
+        },
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T13:46:02.068Z"
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z",
+      "commentMetricHistory": []
     },
     "ZZiq3mD": {
       "video_code": "ZZiq3mD",
@@ -49917,44 +49693,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-19T13:46:04.618Z",
       "commentMetricHistory": []
-    },
-    "N3eDjF3": {
-      "video_code": "N3eDjF3",
-      "title": "از اعتیاد تا سوء استفاده برای اخازی از دختر ۱۸ ساله❌.mp4",
-      "sender_name": "AHIL",
-      "category_id": 2,
-      "duration": 1403,
-      "visit_count": 14,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:16:17.649Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T14:16:17.649Z",
-          "value": 14
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "1405091713413999639271970.mp4",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 8 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T14:16:35.049Z"
     },
     "cznZ9fa": {
       "video_code": "cznZ9fa",
@@ -57648,44 +57386,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-12T00:05:49.810Z"
     },
-    "ohttSLJ": {
-      "video_code": "ohttSLJ",
-      "title": "سریال روح پاک قسمت ۳۱",
-      "sender_name": "حمید فرید",
-      "category_id": 3,
-      "duration": 2553,
-      "visit_count": 14,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T18:36:59.520Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T18:36:59.520Z",
-          "value": 14
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 8 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 6
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T18:37:23.202Z"
-    },
     "HlPTSW5": {
       "video_code": "HlPTSW5",
       "title": "سکانسی از سریال طنز پاورچین",
@@ -58949,44 +58649,6 @@
         {
           "at": "2026-12-08T18:37:11.706Z",
           "value": 28
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 8 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T18:37:23.204Z"
-    },
-    "1fNi6Mo": {
-      "video_code": "1fNi6Mo",
-      "title": "سریال خارجی یاگاقسمت ۸پایانی بازیرنویس فارسی",
-      "sender_name": "امیرسالم",
-      "category_id": 3,
-      "duration": 1879,
-      "visit_count": 14,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T18:37:11.706Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T18:37:11.706Z",
-          "value": 14
         }
       ],
       "playMetricHistory": [],
@@ -74331,10 +73993,10 @@
       "sender_name": "خدیجه",
       "category_id": 29,
       "duration": 1464,
-      "visit_count": 434,
+      "visit_count": 475,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-12T13:45:42.210Z",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -74351,6 +74013,10 @@
         {
           "at": "2026-12-12T13:45:42.210Z",
           "value": 434
+        },
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 475
         }
       ],
       "playMetricHistory": [],
@@ -74389,9 +74055,21 @@
             "گوشی"
           ],
           "page": 1
+        },
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T13:46:02.068Z"
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z",
+      "commentMetricHistory": []
     },
     "pCB8t8E": {
       "video_code": "pCB8t8E",
@@ -79318,19 +78996,15 @@
       "title": "امیر موافق/قسمت جدید/بازی ششم از لیگ یو استارز؛رعال سوسیس دار vs اکیپ چند نفره",
       "sender_name": "خدیجه",
       "duration": 2686,
-      "visit_count": 337,
+      "visit_count": 357,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T02:45:47.383Z",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-18T19:45:46.179Z",
-          "value": 336
-        },
         {
           "at": "2026-12-18T21:05:20.951Z",
           "value": 336
@@ -79350,6 +79024,10 @@
         {
           "at": "2026-12-19T02:45:47.383Z",
           "value": 337
+        },
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 357
         }
       ],
       "playMetricHistory": [],
@@ -79410,9 +79088,20 @@
             "عراق"
           ],
           "page": 1
+        },
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T02:45:57.027Z",
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z",
       "category_id": 11,
       "commentMetricHistory": []
     },
@@ -107476,97 +107165,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T09:43:00.434Z"
     },
-    "LCTJ79f": {
-      "video_code": "LCTJ79f",
-      "title": "فرصت دوباره برای جاماندگان افزایش اعتبار کالابرگ",
-      "sender_name": "امیرسالم",
-      "category_id": 1,
-      "duration": 112,
-      "visit_count": 76,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-21T10:15:04.072Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T17:26:30.790Z",
-          "value": 66
-        },
-        {
-          "at": "2026-12-17T16:45:19.357Z",
-          "value": 73
-        },
-        {
-          "at": "2026-12-21T06:14:35.583Z",
-          "value": 76
-        },
-        {
-          "at": "2026-12-21T07:34:36.685Z",
-          "value": 76
-        },
-        {
-          "at": "2026-12-21T08:54:50.347Z",
-          "value": 76
-        },
-        {
-          "at": "2026-12-21T10:15:04.072Z",
-          "value": 76
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "کالابرگ",
-          "trendTitle": "کالابرگ",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 10 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "کالابرگ"
-          ],
-          "page": 2
-        },
-        {
-          "query": "افزایش حقوق",
-          "trendTitle": "افزایش حقوق",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 13 Dec 2026 08:30:00 -0800",
-          "trendKeywords": [
-            "افزایش",
-            "حقوق"
-          ],
-          "page": 13
-        },
-        {
-          "query": "اعتبار کالابرگ",
-          "trendTitle": "اعتبار کالابرگ",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 17 Dec 2026 08:10:00 -0800",
-          "trendKeywords": [
-            "اعتبار",
-            "کالابرگ"
-          ],
-          "page": 1
-        },
-        {
-          "query": "اعتراض کالابرگ",
-          "trendTitle": "اعتراض به کالابرگ",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 20 Dec 2026 21:40:00 -0800",
-          "trendKeywords": [
-            "اعتراض",
-            "کالابرگ"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-21T10:15:09.618Z",
-      "commentMetricHistory": []
-    },
     "hRw57Lp": {
       "video_code": "hRw57Lp",
       "title": "تصفیه هوا شیائومی Mi Air Purifier 4 lite",
@@ -120372,10 +119970,10 @@
       "sender_name": "خدیجه",
       "category_id": 11,
       "duration": 3559,
-      "visit_count": 170,
+      "visit_count": 181,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-16T14:37:05.801Z",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -120396,6 +119994,10 @@
         {
           "at": "2026-12-16T14:37:05.801Z",
           "value": 170
+        },
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 181
         }
       ],
       "playMetricHistory": [],
@@ -120423,9 +120025,20 @@
             "جایزه"
           ],
           "page": 1
+        },
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T14:37:34.248Z",
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z",
       "commentMetricHistory": []
     },
     "SSIWqeb": {
@@ -176421,84 +176034,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-15T10:36:16.505Z"
     },
-    "tNr2GDA": {
-      "video_code": "tNr2GDA",
-      "title": "سریال پاکستانی فرزندان خاک قسمت ۱۶ زیر نویس فارسی ۲۰۲۶",
-      "sender_name": "جعبه ای اسرار",
-      "category_id": 3,
-      "duration": 2056,
-      "visit_count": 28,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-15T10:36:08.739Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T10:36:08.739Z",
-          "value": 28
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "قیمت لیر",
-          "trendTitle": "قیمت لیر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 15 Dec 2026 02:10:00 -0800",
-          "trendKeywords": [
-            "قیمت",
-            "لیر"
-          ],
-          "page": 9
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T10:36:16.505Z"
-    },
-    "8j6rpLB": {
-      "video_code": "8j6rpLB",
-      "title": "سریال پاکستانی فرزندان خاک قسمت ۱۷ زیر نویس فارسی ۲۰۲۶",
-      "sender_name": "جعبه ای اسرار",
-      "category_id": 3,
-      "duration": 2243,
-      "visit_count": 28,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-15T10:36:08.739Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T10:36:08.739Z",
-          "value": 28
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "قیمت لیر",
-          "trendTitle": "قیمت لیر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 15 Dec 2026 02:10:00 -0800",
-          "trendKeywords": [
-            "قیمت",
-            "لیر"
-          ],
-          "page": 9
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T10:36:16.505Z"
-    },
     "b2naq5w": {
       "video_code": "b2naq5w",
       "title": "سریال هندی داستان ناگفته قسمت ۱۱۵ زیر نویس فارسی",
@@ -186505,49 +186040,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-15T18:19:09.542Z"
     },
-    "XwW4ziu": {
-      "video_code": "XwW4ziu",
-      "title": "سریال هیجان انگیز مردگان متحرک شهر مردگان فصل سوم دوبله فارسی قسمت 05",
-      "sender_name": "دانلود روزانه فیلو✅",
-      "category_id": 3,
-      "duration": 2639,
-      "visit_count": 28,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-15T18:18:46.066Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T17:17:00.222Z",
-          "value": 28
-        },
-        {
-          "at": "2026-12-15T18:18:46.066Z",
-          "value": 28
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مردگان متحرک",
-          "trendTitle": "مردگان متحرک",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 15 Dec 2026 08:30:00 -0800",
-          "trendKeywords": [
-            "مردگان",
-            "متحرک"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T18:19:09.542Z"
-    },
     "m1wuPRG": {
       "video_code": "m1wuPRG",
       "title": "سریال گـــــوزل قسمت 320 | دوبله فارسی | خانوادگی ، اجتماعی",
@@ -192056,44 +191548,6 @@
         {
           "at": "2026-12-16T04:58:35.975Z",
           "value": 115
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "حمایت",
-          "trendTitle": "حمایت",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 15 Dec 2026 20:40:00 -0800",
-          "trendKeywords": [
-            "حمایت"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-16T04:59:10.729Z"
-    },
-    "GLjcC09": {
-      "video_code": "GLjcC09",
-      "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم کده حمایت کنید (314)",
-      "sender_name": "فیلم کده",
-      "category_id": 21,
-      "duration": 14,
-      "visit_count": 28,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T04:58:35.975Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-16T04:58:35.975Z",
-          "value": 28
         }
       ],
       "playMetricHistory": [],
@@ -197647,53 +197101,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-16T12:16:34.571Z"
     },
-    "5NV76o5": {
-      "video_code": "5NV76o5",
-      "title": "سریال پاکستانی نشتر قسمت ۳۷ با زیرنویس فارسی |درام عاشقانه انتقامی",
-      "sender_name": "🎀🍷 Negin 🍷🎀",
-      "category_id": 3,
-      "duration": 2365,
-      "visit_count": 28,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T12:16:13.132Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-16T09:36:05.053Z",
-          "value": 28
-        },
-        {
-          "at": "2026-12-16T10:55:55.582Z",
-          "value": 28
-        },
-        {
-          "at": "2026-12-16T12:16:13.132Z",
-          "value": 28
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "قیمت درهم",
-          "trendTitle": "قیمت درهم",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 16 Dec 2026 01:10:00 -0800",
-          "trendKeywords": [
-            "قیمت",
-            "درهم"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-16T12:16:34.571Z"
-    },
     "sPiVbKs": {
       "video_code": "sPiVbKs",
       "title": "سریال پاکستانی دعا و اذان قسمت ۲ با زیرنویس فارسی درام",
@@ -203020,10 +202427,10 @@
       "sender_name": "خدیجه",
       "category_id": 6,
       "duration": 1800,
-      "visit_count": 673,
+      "visit_count": 724,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T14:37:05.801Z",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -203036,6 +202443,10 @@
         {
           "at": "2026-12-16T14:37:05.801Z",
           "value": 673
+        },
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 724
         }
       ],
       "playMetricHistory": [],
@@ -203052,9 +202463,20 @@
             "جایزه"
           ],
           "page": 1
+        },
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T14:37:34.247Z"
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.863Z"
     },
     "z5euqzV": {
       "video_code": "z5euqzV",
@@ -203104,10 +202526,10 @@
       "sender_name": "خدیجه",
       "category_id": 11,
       "duration": 3559,
-      "visit_count": 647,
+      "visit_count": 668,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-16T14:37:05.801Z",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -203120,6 +202542,10 @@
         {
           "at": "2026-12-16T14:37:05.801Z",
           "value": 647
+        },
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 668
         }
       ],
       "playMetricHistory": [],
@@ -203136,9 +202562,20 @@
             "جایزه"
           ],
           "page": 1
+        },
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T14:37:34.248Z"
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z"
     },
     "cdnB3X8": {
       "video_code": "cdnB3X8",
@@ -216686,68 +216123,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-18T16:05:44.268Z"
     },
-    "YHceBRF": {
-      "video_code": "YHceBRF",
-      "title": "خواستگاری خنده دار بهرام افشاری از دختر رضا نیکخواه",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 6,
-      "duration": 64,
-      "visit_count": 28,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T16:05:18.765Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-17T14:45:36.105Z",
-          "value": 28
-        },
-        {
-          "at": "2026-12-18T13:25:59.344Z",
-          "value": 28
-        },
-        {
-          "at": "2026-12-18T14:45:12.433Z",
-          "value": 28
-        },
-        {
-          "at": "2026-12-18T16:05:18.765Z",
-          "value": 28
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "رضا بابک",
-          "trendTitle": "رضا بابک",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 17 Dec 2026 06:20:00 -0800",
-          "trendKeywords": [
-            "رضا",
-            "بابک"
-          ],
-          "page": 1
-        },
-        {
-          "query": "بهاره افشاری",
-          "trendTitle": "بهاره افشاری",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 18 Dec 2026 04:50:00 -0800",
-          "trendKeywords": [
-            "بهاره",
-            "افشاری"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-18T16:05:44.269Z"
-    },
     "gVrfumh": {
       "video_code": "gVrfumh",
       "title": "فیلم/ حرم امام رضا(ع) مهیای جشن میلاد حضرت مادر",
@@ -220344,49 +219719,6 @@
         {
           "at": "2026-12-18T02:45:13.783Z",
           "value": 365
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بازی امشب",
-          "trendTitle": "بازی امشب",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 17 Dec 2026 12:00:00 -0800",
-          "trendKeywords": [
-            "بازی",
-            "امشب"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-18T02:45:18.934Z"
-    },
-    "tmJbK2r": {
-      "video_code": "tmJbK2r",
-      "title": "معرفی بازی پیکو پول",
-      "sender_name": "امین",
-      "category_id": 17,
-      "duration": 53,
-      "visit_count": 28,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T02:45:13.783Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-18T01:25:10.112Z",
-          "value": 28
-        },
-        {
-          "at": "2026-12-18T02:45:13.783Z",
-          "value": 28
         }
       ],
       "playMetricHistory": [],
@@ -229950,44 +229282,6 @@
         {
           "at": "2026-12-19T09:07:20.855Z",
           "value": 1016
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "تلماسه ۳",
-          "trendTitle": "تلماسه ۳",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 19 Dec 2026 00:30:00 -0800",
-          "trendKeywords": [
-            "تلماسه"
-          ],
-          "page": 6
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-19T09:07:31.978Z"
-    },
-    "UlazNdc": {
-      "video_code": "UlazNdc",
-      "title": "سریال ترکی تاوان خانواده قسمت ۴۳ دوبله فارسی",
-      "sender_name": "امیرسالم",
-      "category_id": 3,
-      "duration": 2626,
-      "visit_count": 28,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:07:20.855Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-19T09:07:20.855Z",
-          "value": 28
         }
       ],
       "playMetricHistory": [],
@@ -255482,7 +254776,7 @@
       "visit_count": 23,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-22T15:25:01.333Z",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:32.533Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -255494,6 +254788,10 @@
         },
         {
           "at": "2026-12-22T15:25:01.333Z",
+          "value": 23
+        },
+        {
+          "at": "2026-12-22T16:45:32.533Z",
           "value": 23
         }
       ],
@@ -255514,7 +254812,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T15:25:15.183Z"
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.861Z"
     },
     "dtn8jVI": {
       "video_code": "dtn8jVI",
@@ -256305,8 +255603,514 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-22T16:24:42.646Z"
+    },
+    "pdyiQ1d": {
+      "video_code": "pdyiQ1d",
+      "title": "کام تا لام/قسمت جدید/فرار از زندان/افتادیم زندان و کلی نقشه کشیدیم تا از اونجا فرار کنیم",
+      "sender_name": "خدیجه",
+      "category_id": 6,
+      "duration": 2062,
+      "visit_count": 2083,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 2083
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.863Z"
+    },
+    "EyVIrbD": {
+      "video_code": "EyVIrbD",
+      "title": "سریال داستانی پشت لبخند قسمت۳۹ / نقشه شوم",
+      "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
+      "category_id": 3,
+      "duration": 30,
+      "visit_count": 191,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 191
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.863Z"
+    },
+    "1impgkZ": {
+      "video_code": "1impgkZ",
+      "title": "سیسترلی/قسمت جدید/دزدکی رفتیم خونه یکی ازفامیلامون؛ولی هیچی طبق نقشه پیش نرفت",
+      "sender_name": "خدیجه",
+      "duration": 406,
+      "visit_count": 111,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 111
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z"
+    },
+    "vHcHbxO": {
+      "video_code": "vHcHbxO",
+      "title": "نقشه گنج قسمت ۳",
+      "sender_name": "Th eYL",
+      "category_id": 2,
+      "duration": 1260,
+      "visit_count": 12,
+      "create_date": "پریروز",
+      "styled_create_date": "پریروز",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 12
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z"
+    },
+    "MgshTea": {
+      "video_code": "MgshTea",
+      "title": "فراگمان اول قسمت ۷۴ سریال شهر دور/ناره میفهمه آلیا حامله است/جیهان تو آتیش گیر میکنه",
+      "sender_name": "Mahdiyeh",
+      "category_id": 3,
+      "duration": 57,
+      "visit_count": 63,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 63
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z"
+    },
+    "DCmmrRr": {
+      "video_code": "DCmmrRr",
+      "title": "هنر نقطه گذاری یخی؛ قسمت دوم مجموعه آتش و یخ",
+      "sender_name": "حکیمو | Hakimo",
+      "category_id": 17,
+      "duration": 66,
+      "visit_count": 60,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 60
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z"
+    },
+    "zvH1Cqi": {
+      "video_code": "zvH1Cqi",
+      "title": "کارتون ماجراهای داک | فصل ۱ قسمت 16 | اسکروج و نقشه گنج تازه | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1350,
+      "visit_count": 54,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 54
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z"
+    },
+    "NcD0snN": {
+      "video_code": "NcD0snN",
+      "title": "کارتون ماجراهای داک | فصل ۱ قسمت 11 | اردک ها و نقشه گنج هیجانی | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1352,
+      "visit_count": 41,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 41
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z"
+    },
+    "Zlb6GEe": {
+      "video_code": "Zlb6GEe",
+      "title": "ساحل شو/قسمت جدید/شعر یادت نره اما سخت تر با یوتیوبرها*",
+      "sender_name": "خدیجه",
+      "category_id": 6,
+      "duration": 1602,
+      "visit_count": 316,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 316
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z"
+    },
+    "XaFL1BS": {
+      "video_code": "XaFL1BS",
+      "title": "کام تا لام/قسمت جدید/فرار از زندان/افتادیم زندان و کلی نقشه کشیدیم تا از اونجا فرار کنیم»",
+      "sender_name": "🍿فری تایم | freetime 🎬🎧",
+      "category_id": 1,
+      "duration": 2062,
+      "visit_count": 39,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 39
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z"
+    },
+    "Z4CTMSd": {
+      "video_code": "Z4CTMSd",
+      "title": "سریال داستانی ای کاش منم پسر بودم قسمت۳۸ عشق دو نفره",
+      "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
+      "category_id": 3,
+      "duration": 457,
+      "visit_count": 18,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:33.491Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T16:45:33.491Z",
+          "value": 18
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z"
+    },
+    "EVpNPHD": {
+      "video_code": "EVpNPHD",
+      "title": "سریال داستان پشت لبخند قسمت۲۲ / نقشه شوم",
+      "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
+      "category_id": 3,
+      "duration": 31,
+      "visit_count": 111,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:34.887Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T16:45:34.887Z",
+          "value": 111
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z"
+    },
+    "MkApYKg": {
+      "video_code": "MkApYKg",
+      "title": "قسمت اول سریال کره ای نقشه شیطان:مرگ دوباره با زیرنویس فارسی",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 4159,
+      "visit_count": 213,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-22T16:45:34.887Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T16:45:34.887Z",
+          "value": 213
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت نقره",
+          "trendTitle": "قیمت نقره",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "نقره"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T16:45:51.864Z"
     }
   },
-  "totalPagesFetched": 69588,
-  "totalVideosSeen": 869931
+  "totalPagesFetched": 69622,
+  "totalVideosSeen": 870318
 }
