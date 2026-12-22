@@ -1,18 +1,38 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-22T05:44:41.992Z",
-  "trendsFetchedAt": "2026-12-22T05:44:04.076Z",
+  "updatedAt": "2026-12-22T06:05:13.604Z",
+  "trendsFetchedAt": "2026-12-22T06:04:28.162Z",
   "trends": [
     {
-      "title": "بانک صادرات",
+      "title": "تقویم ۱۴۰۵",
       "keywords": [
-        "بانک",
-        "صادرات"
+        "تقویم",
+        "۱۴۰۵"
       ],
       "traffic": 1000,
-      "publishedAt": "Mon, 21 Dec 2026 21:00:00 -0800",
+      "publishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+      "ageHours": 0.4
+    },
+    {
+      "title": "بانک رفاه",
+      "keywords": [
+        "بانک",
+        "رفاه"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Mon, 21 Dec 2026 21:20:00 -0800",
       "ageHours": 0.7
+    },
+    {
+      "title": "طرح ترافیک امروز",
+      "keywords": [
+        "طرح",
+        "ترافیک"
+      ],
+      "traffic": 500,
+      "publishedAt": "Mon, 21 Dec 2026 21:10:00 -0800",
+      "ageHours": 0.9
     },
     {
       "title": "لیونل مسی",
@@ -22,27 +42,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Mon, 21 Dec 2026 21:00:00 -0800",
-      "ageHours": 0.7
-    },
-    {
-      "title": "اخبار",
-      "keywords": [
-        "اخبار"
-      ],
-      "traffic": 500,
-      "publishedAt": "Mon, 21 Dec 2026 20:00:00 -0800",
-      "ageHours": 1.7
-    },
-    {
-      "title": "تقویم دی ۱۴۰۵",
-      "keywords": [
-        "تقویم",
-        "دی",
-        "۱۴۰۵"
-      ],
-      "traffic": 500,
-      "publishedAt": "Mon, 21 Dec 2026 19:50:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 1.1
     },
     {
       "title": "شعب کشیک بانک ملت",
@@ -54,7 +54,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 21 Dec 2026 21:00:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     },
     {
       "title": "فوتسال",
@@ -63,26 +63,17 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 21 Dec 2026 20:30:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
-      "title": "مسکن",
+      "title": "تقویم دی",
       "keywords": [
-        "مسکن"
-      ],
-      "traffic": 200,
-      "publishedAt": "Mon, 21 Dec 2026 19:50:00 -0800",
-      "ageHours": 1.9
-    },
-    {
-      "title": "مارک کاسادو",
-      "keywords": [
-        "مارک",
-        "کاسادو"
+        "تقویم",
+        "دی"
       ],
       "traffic": 100,
-      "publishedAt": "Mon, 21 Dec 2026 20:10:00 -0800",
-      "ageHours": 1.6
+      "publishedAt": "Mon, 21 Dec 2026 21:30:00 -0800",
+      "ageHours": 0.6
     }
   ],
   "queries": {
@@ -653,32 +644,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-21T17:15:16.557Z"
     },
-    "یک هشتم نهایی کوپادل ری رئال به بارسلون می رود": {
-      "query": "یک هشتم‌نهایی کوپادل‌ری: رئال به بارسلون می‌رود",
-      "normalized": "یک هشتم نهایی کوپادل ری رئال به بارسلون می رود",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-18T17:45:15.289Z",
-      "lastAttemptAt": "2026-12-19T05:05:33.865Z",
-      "lastError": null,
-      "trendTitle": "باشگاه فوتبال رئال مادرید",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Fri, 18 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "باشگاه",
-        "فوتبال",
-        "رئال",
-        "مادرید"
-      ],
-      "lastTrendSeenAt": "2026-12-19T05:44:46.834Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T05:05:33.865Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T05:05:33.865Z"
-    },
     "مصدق": {
       "query": "مصدق",
       "normalized": "مصدق",
@@ -1031,48 +996,6 @@
       "completedAt": "2026-12-19T07:25:12.044Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-19T07:25:12.044Z"
-    },
-    "امروز تعطیل است": {
-      "query": "امروز تعطیل است",
-      "normalized": "امروز تعطیل است",
-      "nextPage": 18,
-      "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 293,
-      "createdAt": "2026-12-19T05:44:46.834Z",
-      "lastAttemptAt": "2026-12-19T05:45:33.254Z",
-      "lastError": null,
-      "trendTitle": "امروز تعطیل است",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Fri, 18 Dec 2026 21:10:00 -0800",
-      "trendKeywords": [
-        "تعطیل"
-      ],
-      "lastTrendSeenAt": "2026-12-19T05:44:46.834Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T05:45:33.254Z"
-    },
-    "تعطیل": {
-      "query": "تعطیل",
-      "normalized": "تعطیل",
-      "nextPage": 18,
-      "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 301,
-      "createdAt": "2026-12-19T05:44:46.834Z",
-      "lastAttemptAt": "2026-12-19T05:45:33.270Z",
-      "lastError": null,
-      "trendTitle": "امروز تعطیل است",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Fri, 18 Dec 2026 21:10:00 -0800",
-      "trendKeywords": [
-        "تعطیل"
-      ],
-      "lastTrendSeenAt": "2026-12-19T05:44:46.834Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T05:45:33.270Z"
     },
     "شنبه ۲۸ آذر تعطیل شد": {
       "query": "شنبه ۲۸ آذر تعطیل شد؟",
@@ -11012,7 +10935,7 @@
         "۱۴۰۵"
       ],
       "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T05:25:26.708Z",
       "refreshOnly": false,
@@ -17529,7 +17452,7 @@
         "بانک",
         "ملت"
       ],
-      "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T05:44:40.655Z",
@@ -24161,15 +24084,14 @@
       "createdAt": "2026-12-22T04:19:13.567Z",
       "lastAttemptAt": "2026-12-22T05:25:26.708Z",
       "lastError": null,
-      "trendTitle": "تقویم دی ۱۴۰۵",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Mon, 21 Dec 2026 19:50:00 -0800",
+      "trendTitle": "تقویم ۱۴۰۵",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
       "trendKeywords": [
         "تقویم",
-        "دی",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
+      "lastTrendSeenAt": "2026-12-22T06:04:28.731Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T05:25:26.708Z",
@@ -24186,15 +24108,14 @@
       "createdAt": "2026-12-22T04:19:13.567Z",
       "lastAttemptAt": "2026-12-22T05:25:26.708Z",
       "lastError": null,
-      "trendTitle": "تقویم دی ۱۴۰۵",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Mon, 21 Dec 2026 19:50:00 -0800",
+      "trendTitle": "تقویم ۱۴۰۵",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
       "trendKeywords": [
         "تقویم",
-        "دی",
         "۱۴۰۵"
       ],
-      "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
+      "lastTrendSeenAt": "2026-12-22T06:04:28.731Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T05:25:26.708Z",
@@ -24218,7 +24139,7 @@
         "مسکن"
       ],
       "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T05:25:26.712Z",
       "refreshOnly": false,
@@ -24241,7 +24162,7 @@
         "مسکن"
       ],
       "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T05:25:26.712Z",
       "refreshOnly": false,
@@ -24264,7 +24185,7 @@
         "مسکن"
       ],
       "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T05:25:26.712Z",
       "refreshOnly": false,
@@ -24597,7 +24518,7 @@
         "اخبار"
       ],
       "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-22T04:45:26.545Z"
     },
@@ -24618,7 +24539,7 @@
         "اخبار"
       ],
       "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-22T04:45:26.545Z"
     },
@@ -24639,7 +24560,7 @@
         "اخبار"
       ],
       "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-22T04:45:26.545Z"
     },
@@ -24769,7 +24690,7 @@
       "trendKeywords": [
         "فوتسال"
       ],
-      "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:04:50.252Z"
@@ -24790,7 +24711,7 @@
       "trendKeywords": [
         "فوتسال"
       ],
-      "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:04:50.252Z"
@@ -24811,7 +24732,7 @@
       "trendKeywords": [
         "فوتسال"
       ],
-      "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:04:50.253Z"
@@ -24934,14 +24855,14 @@
       "createdAt": "2026-12-22T05:24:31.974Z",
       "lastAttemptAt": "2026-12-22T05:25:26.721Z",
       "lastError": null,
-      "trendTitle": "بانک صادرات",
+      "trendTitle": "بانک رفاه",
       "trendTraffic": 1000,
-      "trendPublishedAt": "Mon, 21 Dec 2026 21:00:00 -0800",
+      "trendPublishedAt": "Mon, 21 Dec 2026 21:20:00 -0800",
       "trendKeywords": [
         "بانک",
-        "صادرات"
+        "رفاه"
       ],
-      "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:25:26.721Z"
@@ -24956,14 +24877,14 @@
       "createdAt": "2026-12-22T05:24:31.974Z",
       "lastAttemptAt": "2026-12-22T05:25:26.721Z",
       "lastError": null,
-      "trendTitle": "بانک صادرات",
+      "trendTitle": "بانک رفاه",
       "trendTraffic": 1000,
-      "trendPublishedAt": "Mon, 21 Dec 2026 21:00:00 -0800",
+      "trendPublishedAt": "Mon, 21 Dec 2026 21:20:00 -0800",
       "trendKeywords": [
         "بانک",
-        "صادرات"
+        "رفاه"
       ],
-      "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:25:26.721Z"
@@ -24985,7 +24906,7 @@
         "لیونل",
         "مسی"
       ],
-      "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:25:26.727Z"
@@ -25007,7 +24928,7 @@
         "لیونل",
         "مسی"
       ],
-      "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:25:26.727Z"
@@ -25029,7 +24950,7 @@
         "لیونل",
         "مسی"
       ],
-      "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:25:26.727Z"
@@ -25086,15 +25007,15 @@
       "createdAt": "2026-12-22T05:24:31.974Z",
       "lastAttemptAt": "2026-12-22T05:25:26.727Z",
       "lastError": null,
-      "trendTitle": "اخبار روز",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 21 Dec 2026 19:30:00 -0800",
+      "trendTitle": "طرح ترافیک امروز",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Mon, 21 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
-        "اخبار",
-        "روز"
+        "طرح",
+        "ترافیک"
       ],
-      "lastTrendSeenAt": "2026-12-22T05:24:31.974Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:25:26.727Z"
     },
@@ -25116,7 +25037,7 @@
         "کاسادو"
       ],
       "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:25:26.733Z"
     },
@@ -25138,7 +25059,7 @@
         "کاسادو"
       ],
       "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:25:26.733Z"
     },
@@ -25160,7 +25081,7 @@
         "کاسادو"
       ],
       "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:25:26.733Z"
     },
@@ -25182,7 +25103,7 @@
         "صادرات"
       ],
       "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:44:40.665Z"
     },
@@ -25205,7 +25126,7 @@
         "بانک",
         "ملت"
       ],
-      "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:44:40.665Z"
@@ -25229,10 +25150,164 @@
         "بانک",
         "ملت"
       ],
-      "lastTrendSeenAt": "2026-12-22T05:44:04.601Z",
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:44:40.665Z"
+    },
+    "تقویم ۱۴۰۵": {
+      "query": "تقویم ۱۴۰۵",
+      "normalized": "تقویم ۱۴۰۵",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 258,
+      "createdAt": "2026-12-22T06:04:28.731Z",
+      "lastAttemptAt": "2026-12-22T06:05:12.282Z",
+      "lastError": null,
+      "trendTitle": "تقویم ۱۴۰۵",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+      "trendKeywords": [
+        "تقویم",
+        "۱۴۰۵"
+      ],
+      "lastTrendSeenAt": "2026-12-22T06:04:28.731Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T06:05:12.282Z"
+    },
+    "بانک رفاه": {
+      "query": "بانک رفاه",
+      "normalized": "بانک رفاه",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 262,
+      "createdAt": "2026-12-22T06:04:28.731Z",
+      "lastAttemptAt": "2026-12-22T06:05:12.288Z",
+      "lastError": null,
+      "trendTitle": "بانک رفاه",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Mon, 21 Dec 2026 21:20:00 -0800",
+      "trendKeywords": [
+        "بانک",
+        "رفاه"
+      ],
+      "lastTrendSeenAt": "2026-12-22T06:04:28.731Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T06:05:12.288Z"
+    },
+    "طرح ترافیک امروز": {
+      "query": "طرح ترافیک امروز",
+      "normalized": "طرح ترافیک امروز",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 5,
+      "videosSeen": 41,
+      "createdAt": "2026-12-22T06:04:28.732Z",
+      "lastAttemptAt": "2026-12-22T06:05:12.289Z",
+      "lastError": null,
+      "trendTitle": "طرح ترافیک امروز",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Mon, 21 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "طرح",
+        "ترافیک"
+      ],
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T06:05:12.289Z"
+    },
+    "طرح ترافیک": {
+      "query": "طرح ترافیک",
+      "normalized": "طرح ترافیک",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 254,
+      "createdAt": "2026-12-22T06:04:28.732Z",
+      "lastAttemptAt": "2026-12-22T06:05:12.296Z",
+      "lastError": null,
+      "trendTitle": "طرح ترافیک امروز",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Mon, 21 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "طرح",
+        "ترافیک"
+      ],
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T06:05:12.296Z"
+    },
+    "تقویم دی": {
+      "query": "تقویم دی",
+      "normalized": "تقویم دی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 234,
+      "createdAt": "2026-12-22T06:04:28.732Z",
+      "lastAttemptAt": "2026-12-22T06:05:12.301Z",
+      "lastError": null,
+      "trendTitle": "تقویم دی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 21 Dec 2026 21:30:00 -0800",
+      "trendKeywords": [
+        "تقویم",
+        "دی"
+      ],
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T06:05:12.301Z"
+    },
+    "برگزاری جشن روز پدر در شعب رستوران کافه ارکیده با برنامه های ویژه خانوادگی": {
+      "query": "برگزاری جشن روز پدر در شعب رستوران‌کافه ارکیده با برنامه‌های ویژه خانوادگی",
+      "normalized": "برگزاری جشن روز پدر در شعب رستوران کافه ارکیده با برنامه های ویژه خانوادگی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T06:04:28.732Z",
+      "lastAttemptAt": "2026-12-22T06:05:12.301Z",
+      "lastError": null,
+      "trendTitle": "تقویم دی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 21 Dec 2026 21:30:00 -0800",
+      "trendKeywords": [
+        "تقویم",
+        "دی"
+      ],
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T06:05:12.301Z"
+    },
+    "تعطیلی ۴روزه قطعی شد جزئیات": {
+      "query": "تعطیلی ۴روزه قطعی شد + جزئیات",
+      "normalized": "تعطیلی ۴روزه قطعی شد جزئیات",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-22T06:04:28.732Z",
+      "lastAttemptAt": "2026-12-22T06:05:12.301Z",
+      "lastError": null,
+      "trendTitle": "تقویم دی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 21 Dec 2026 21:30:00 -0800",
+      "trendKeywords": [
+        "تقویم",
+        "دی"
+      ],
+      "lastTrendSeenAt": "2026-12-22T06:04:28.732Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-22T06:05:12.301Z"
     }
   },
   "items": {
@@ -34376,44 +34451,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-07T13:36:29.492Z"
     },
-    "P55CxlE": {
-      "video_code": "P55CxlE",
-      "title": "تولدت_مبارک/مهرماهی جان /پاییز زیبا / متولد پاییزتولدت_مبارک/مهرماهی جان /پاییز زیبا / متولد پاییز",
-      "sender_name": "PinkDream",
-      "category_id": 28,
-      "duration": 24,
-      "visit_count": 58,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-07T13:36:28.205Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T13:36:28.205Z",
-          "value": 58
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "جان کری",
-          "trendTitle": "جان کری",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 7 Dec 2026 05:10:00 -0800",
-          "trendKeywords": [
-            "جان",
-            "کری"
-          ],
-          "page": 16
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-07T13:36:29.492Z"
-    },
     "2ALSbp4": {
       "video_code": "2ALSbp4",
       "title": "انیمه فتح کامل دنیایی دیگر در کنار الهه ای که هیچ پیروانی ندارد قسمت 8",
@@ -37510,43 +37547,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-07T14:36:43.523Z"
     },
-    "9QZZZCC": {
-      "video_code": "9QZZZCC",
-      "title": "متجاورزی که بعد از ارتکاب جرمش بدن قربانی را .... کف دریا رها کرد",
-      "sender_name": "AHIL",
-      "category_id": 1,
-      "duration": 2165,
-      "visit_count": 58,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-07T14:36:41.963Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T14:36:41.963Z",
-          "value": 58
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سها",
-          "trendTitle": "سها",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 7 Dec 2026 06:10:00 -0800",
-          "trendKeywords": [
-            "سها"
-          ],
-          "page": 15
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-07T14:36:43.523Z"
-    },
     "nFSBRaz": {
       "video_code": "nFSBRaz",
       "title": "آهنگ جدید رضا شیری - قلبم دق میکنه",
@@ -39558,10 +39558,10 @@
       "sender_name": "🌺 ثـــریا 🌺",
       "category_id": 8,
       "duration": 370,
-      "visit_count": 70,
+      "visit_count": 77,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-07T17:47:27.786Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:56.324Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -39570,6 +39570,10 @@
         {
           "at": "2026-12-07T17:47:27.786Z",
           "value": 70
+        },
+        {
+          "at": "2026-12-22T06:04:56.324Z",
+          "value": 77
         }
       ],
       "playMetricHistory": [],
@@ -39586,9 +39590,21 @@
             "منتظری"
           ],
           "page": 2
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-07T17:47:50.465Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.279Z",
+      "commentMetricHistory": []
     },
     "c20Acf5": {
       "video_code": "c20Acf5",
@@ -103635,43 +103651,6 @@
       "lastTrendMatchedAt": "2026-12-20T13:45:25.754Z",
       "commentMetricHistory": []
     },
-    "LVz5pIo": {
-      "video_code": "LVz5pIo",
-      "title": "دوره اوت لوک 2019 - تقویم های اضافی را ایجاد و به اشتراک بگذارید...",
-      "sender_name": "ویدیو کده",
-      "category_id": 2,
-      "duration": 192,
-      "visit_count": 87,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T00:25:38.487Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T00:25:38.487Z",
-          "value": 87
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "تقویم",
-          "trendTitle": "تقویم",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Thu, 10 Dec 2026 09:50:00 -0800",
-          "trendKeywords": [
-            "تقویم"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T00:25:47.029Z"
-    },
     "jWi372x": {
       "video_code": "jWi372x",
       "title": "(ویژه طنز) |پاتختی اصفهان😂🤣🔥",
@@ -141215,7 +141194,7 @@
       "visit_count": 186,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-22T05:44:28.632Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:54.863Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -141231,6 +141210,10 @@
         },
         {
           "at": "2026-12-22T05:44:28.632Z",
+          "value": 186
+        },
+        {
+          "at": "2026-12-22T06:04:54.863Z",
           "value": 186
         }
       ],
@@ -141270,9 +141253,20 @@
             "صادرات"
           ],
           "page": 4
+        },
+        {
+          "query": "بانک رفاه",
+          "trendTitle": "بانک رفاه",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:20:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "رفاه"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T05:44:40.658Z",
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.284Z",
       "commentMetricHistory": []
     },
     "QmdpoZT": {
@@ -145545,10 +145539,10 @@
       "sender_name": "فیلم باز",
       "category_id": 21,
       "duration": 751,
-      "visit_count": 63,
+      "visit_count": 69,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:17.211Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:49.163Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -145573,6 +145567,10 @@
         {
           "at": "2026-12-19T09:45:17.211Z",
           "value": 63
+        },
+        {
+          "at": "2026-12-22T06:04:49.163Z",
+          "value": 69
         }
       ],
       "playMetricHistory": [],
@@ -145588,9 +145586,20 @@
             "1405"
           ],
           "page": 1
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.916Z",
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.276Z",
       "commentMetricHistory": []
     },
     "XCdCLQB": {
@@ -145598,10 +145607,10 @@
       "title": "بیست و دوم فروردین 1405",
       "sender_name": "skh",
       "duration": 11,
-      "visit_count": 753,
+      "visit_count": 760,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:18.499Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:55.276Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -145622,6 +145631,10 @@
         {
           "at": "2026-12-19T09:45:18.499Z",
           "value": 753
+        },
+        {
+          "at": "2026-12-22T06:04:55.276Z",
+          "value": 760
         }
       ],
       "playMetricHistory": [],
@@ -145637,9 +145650,20 @@
             "1405"
           ],
           "page": 2
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.919Z",
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.279Z",
       "category_id": 28,
       "commentMetricHistory": []
     },
@@ -150547,10 +150571,10 @@
       "sender_name": "❤ کافه سرگرمی❤",
       "category_id": 9,
       "duration": 11,
-      "visit_count": 61,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:17.211Z",
+      "visit_count": 65,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:49.163Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -150571,6 +150595,10 @@
         {
           "at": "2026-12-19T09:45:17.211Z",
           "value": 61
+        },
+        {
+          "at": "2026-12-22T06:04:49.163Z",
+          "value": 65
         }
       ],
       "playMetricHistory": [],
@@ -150596,9 +150624,20 @@
             "1405"
           ],
           "page": 1
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.917Z",
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.276Z",
       "commentMetricHistory": []
     },
     "1UiIVqP": {
@@ -208128,7 +208167,7 @@
       "visit_count": 90,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-22T05:44:29.566Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:56.761Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -208140,6 +208179,10 @@
         },
         {
           "at": "2026-12-22T05:44:29.566Z",
+          "value": 90
+        },
+        {
+          "at": "2026-12-22T06:04:56.761Z",
           "value": 90
         }
       ],
@@ -208169,9 +208212,20 @@
             "صادرات"
           ],
           "page": 5
+        },
+        {
+          "query": "بانک رفاه",
+          "trendTitle": "بانک رفاه",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:20:00 -0800",
+          "trendKeywords": [
+            "بانک",
+            "رفاه"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T05:44:40.659Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.285Z"
     },
     "Yhlrt2K": {
       "video_code": "Yhlrt2K",
@@ -230255,10 +230309,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 809,
+      "visit_count": 815,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:17.211Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:49.163Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230275,6 +230329,10 @@
         {
           "at": "2026-12-19T09:45:17.211Z",
           "value": 809
+        },
+        {
+          "at": "2026-12-22T06:04:49.163Z",
+          "value": 815
         }
       ],
       "playMetricHistory": [],
@@ -230291,9 +230349,20 @@
             "1405"
           ],
           "page": 1
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.917Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.277Z"
     },
     "wg1NhBc": {
       "video_code": "wg1NhBc",
@@ -230301,10 +230370,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 1005,
+      "visit_count": 1013,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:17.211Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:49.163Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230321,6 +230390,10 @@
         {
           "at": "2026-12-19T09:45:17.211Z",
           "value": 1005
+        },
+        {
+          "at": "2026-12-22T06:04:49.163Z",
+          "value": 1013
         }
       ],
       "playMetricHistory": [],
@@ -230337,9 +230410,20 @@
             "1405"
           ],
           "page": 1
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.917Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.277Z"
     },
     "YSjEIP1": {
       "video_code": "YSjEIP1",
@@ -230347,10 +230431,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 803,
+      "visit_count": 813,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:17.211Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:50.461Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230367,6 +230451,10 @@
         {
           "at": "2026-12-19T09:45:17.211Z",
           "value": 803
+        },
+        {
+          "at": "2026-12-22T06:04:50.461Z",
+          "value": 813
         }
       ],
       "playMetricHistory": [],
@@ -230383,9 +230471,20 @@
             "1405"
           ],
           "page": 1
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.918Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.277Z"
     },
     "9Tqaufi": {
       "video_code": "9Tqaufi",
@@ -230393,10 +230492,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 1353,
+      "visit_count": 1361,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:17.211Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:50.461Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230413,6 +230512,10 @@
         {
           "at": "2026-12-19T09:45:17.211Z",
           "value": 1353
+        },
+        {
+          "at": "2026-12-22T06:04:50.461Z",
+          "value": 1361
         }
       ],
       "playMetricHistory": [],
@@ -230429,9 +230532,20 @@
             "1405"
           ],
           "page": 6
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.918Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.277Z"
     },
     "oOJqCAv": {
       "video_code": "oOJqCAv",
@@ -230485,10 +230599,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 1450,
+      "visit_count": 1458,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:17.211Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:50.461Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230505,6 +230619,10 @@
         {
           "at": "2026-12-19T09:45:17.211Z",
           "value": 1450
+        },
+        {
+          "at": "2026-12-22T06:04:50.461Z",
+          "value": 1458
         }
       ],
       "playMetricHistory": [],
@@ -230521,9 +230639,20 @@
             "1405"
           ],
           "page": 6
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.918Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.277Z"
     },
     "aT40sED": {
       "video_code": "aT40sED",
@@ -230531,10 +230660,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 212,
+      "visit_count": 215,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:22.816Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:54.296Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230551,6 +230680,10 @@
         {
           "at": "2026-12-19T09:45:22.816Z",
           "value": 212
+        },
+        {
+          "at": "2026-12-22T06:04:54.296Z",
+          "value": 215
         }
       ],
       "playMetricHistory": [],
@@ -230567,9 +230700,20 @@
             "1405"
           ],
           "page": 2
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.921Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.278Z"
     },
     "7wKFe0a": {
       "video_code": "7wKFe0a",
@@ -230577,10 +230721,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 885,
+      "visit_count": 888,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:18.499Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:54.296Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230597,6 +230741,10 @@
         {
           "at": "2026-12-19T09:45:18.499Z",
           "value": 885
+        },
+        {
+          "at": "2026-12-22T06:04:54.296Z",
+          "value": 888
         }
       ],
       "playMetricHistory": [],
@@ -230613,9 +230761,20 @@
             "1405"
           ],
           "page": 2
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.918Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.278Z"
     },
     "quDMpUu": {
       "video_code": "quDMpUu",
@@ -230623,10 +230782,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 802,
+      "visit_count": 809,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:18.499Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:49.163Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230643,6 +230802,10 @@
         {
           "at": "2026-12-19T09:45:18.499Z",
           "value": 802
+        },
+        {
+          "at": "2026-12-22T06:04:49.163Z",
+          "value": 809
         }
       ],
       "playMetricHistory": [],
@@ -230659,9 +230822,20 @@
             "1405"
           ],
           "page": 2
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.918Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.277Z"
     },
     "y5SvBoI": {
       "video_code": "y5SvBoI",
@@ -230669,10 +230843,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 891,
+      "visit_count": 895,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:18.499Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:50.461Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230689,6 +230863,10 @@
         {
           "at": "2026-12-19T09:45:18.499Z",
           "value": 891
+        },
+        {
+          "at": "2026-12-22T06:04:50.461Z",
+          "value": 895
         }
       ],
       "playMetricHistory": [],
@@ -230705,9 +230883,20 @@
             "1405"
           ],
           "page": 2
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.918Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.277Z"
     },
     "sXIdlW6": {
       "video_code": "sXIdlW6",
@@ -230715,10 +230904,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 904,
+      "visit_count": 911,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:18.499Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:50.461Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230735,6 +230924,10 @@
         {
           "at": "2026-12-19T09:45:18.499Z",
           "value": 904
+        },
+        {
+          "at": "2026-12-22T06:04:50.461Z",
+          "value": 911
         }
       ],
       "playMetricHistory": [],
@@ -230751,9 +230944,20 @@
             "1405"
           ],
           "page": 2
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.918Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.277Z"
     },
     "GYJAPvu": {
       "video_code": "GYJAPvu",
@@ -230761,10 +230965,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 873,
+      "visit_count": 878,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:18.499Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:54.296Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230781,6 +230985,10 @@
         {
           "at": "2026-12-19T09:45:18.499Z",
           "value": 873
+        },
+        {
+          "at": "2026-12-22T06:04:54.296Z",
+          "value": 878
         }
       ],
       "playMetricHistory": [],
@@ -230797,9 +231005,20 @@
             "1405"
           ],
           "page": 2
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.918Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.278Z"
     },
     "XB0jq1A": {
       "video_code": "XB0jq1A",
@@ -230853,10 +231072,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 894,
+      "visit_count": 904,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:18.499Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:55.276Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230869,6 +231088,10 @@
         {
           "at": "2026-12-19T09:45:18.499Z",
           "value": 894
+        },
+        {
+          "at": "2026-12-22T06:04:55.276Z",
+          "value": 904
         }
       ],
       "playMetricHistory": [],
@@ -230885,9 +231108,20 @@
             "1405"
           ],
           "page": 2
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.919Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.278Z"
     },
     "YaDwRa6": {
       "video_code": "YaDwRa6",
@@ -230895,10 +231129,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 837,
+      "visit_count": 842,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:18.795Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:55.276Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230907,6 +231141,10 @@
         {
           "at": "2026-12-19T07:05:18.795Z",
           "value": 837
+        },
+        {
+          "at": "2026-12-22T06:04:55.276Z",
+          "value": 842
         }
       ],
       "playMetricHistory": [],
@@ -230923,9 +231161,20 @@
             "1405"
           ],
           "page": 3
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.278Z"
     },
     "Q8azgJM": {
       "video_code": "Q8azgJM",
@@ -230933,10 +231182,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 739,
+      "visit_count": 749,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:18.795Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:55.276Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230945,6 +231194,10 @@
         {
           "at": "2026-12-19T07:05:18.795Z",
           "value": 739
+        },
+        {
+          "at": "2026-12-22T06:04:55.276Z",
+          "value": 749
         }
       ],
       "playMetricHistory": [],
@@ -230961,9 +231214,20 @@
             "1405"
           ],
           "page": 3
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.279Z"
     },
     "gBDZ2Bw": {
       "video_code": "gBDZ2Bw",
@@ -230971,10 +231235,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 860,
+      "visit_count": 867,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:20.022Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:53.011Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -230991,6 +231255,10 @@
         {
           "at": "2026-12-19T09:45:20.022Z",
           "value": 860
+        },
+        {
+          "at": "2026-12-22T06:04:53.011Z",
+          "value": 867
         }
       ],
       "playMetricHistory": [],
@@ -231007,9 +231275,20 @@
             "1405"
           ],
           "page": 3
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.919Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.278Z"
     },
     "IDLSQvl": {
       "video_code": "IDLSQvl",
@@ -231057,100 +231336,16 @@
       ],
       "lastTrendMatchedAt": "2026-12-19T09:45:28.919Z"
     },
-    "jmsmb8y": {
-      "video_code": "jmsmb8y",
-      "title": "فروردین ماه 1405 39",
-      "sender_name": "سمیرا خدرلو",
-      "category_id": 28,
-      "duration": 11,
-      "visit_count": 150,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:22.816Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-19T07:05:18.795Z",
-          "value": 149
-        },
-        {
-          "at": "2026-12-19T08:25:15.723Z",
-          "value": 150
-        },
-        {
-          "at": "2026-12-19T09:45:22.816Z",
-          "value": 150
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "1405",
-          "trendTitle": "1405",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Fri, 18 Dec 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "1405"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.920Z"
-    },
-    "pu7AnWU": {
-      "video_code": "pu7AnWU",
-      "title": "فروردین ماه 1405 40",
-      "sender_name": "سمیرا خدرلو",
-      "category_id": 28,
-      "duration": 11,
-      "visit_count": 89,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:18.795Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-19T07:05:18.795Z",
-          "value": 89
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "1405",
-          "trendTitle": "1405",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Fri, 18 Dec 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "1405"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
-    },
     "35o9tmV": {
       "video_code": "35o9tmV",
       "title": "هفتم فروردین 1405",
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 845,
+      "visit_count": 853,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:23.898Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:55.276Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231159,6 +231354,10 @@
         {
           "at": "2026-12-19T07:05:23.898Z",
           "value": 845
+        },
+        {
+          "at": "2026-12-22T06:04:55.276Z",
+          "value": 853
         }
       ],
       "playMetricHistory": [],
@@ -231175,9 +231374,20 @@
             "1405"
           ],
           "page": 6
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.279Z"
     },
     "OtfK3OZ": {
       "video_code": "OtfK3OZ",
@@ -231185,10 +231395,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 803,
+      "visit_count": 805,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:22.816Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:53.011Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231205,6 +231415,10 @@
         {
           "at": "2026-12-19T09:45:22.816Z",
           "value": 803
+        },
+        {
+          "at": "2026-12-22T06:04:53.011Z",
+          "value": 805
         }
       ],
       "playMetricHistory": [],
@@ -231221,9 +231435,20 @@
             "1405"
           ],
           "page": 3
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.920Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.278Z"
     },
     "QAOwe1b": {
       "video_code": "QAOwe1b",
@@ -231231,10 +231456,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 689,
+      "visit_count": 692,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:23.898Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:50.461Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231243,6 +231468,10 @@
         {
           "at": "2026-12-19T07:05:23.898Z",
           "value": 689
+        },
+        {
+          "at": "2026-12-22T06:04:50.461Z",
+          "value": 692
         }
       ],
       "playMetricHistory": [],
@@ -231259,9 +231488,20 @@
             "1405"
           ],
           "page": 6
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.277Z"
     },
     "pJHVGqZ": {
       "video_code": "pJHVGqZ",
@@ -231269,10 +231509,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 1047,
+      "visit_count": 1052,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:23.898Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:50.461Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231281,6 +231521,10 @@
         {
           "at": "2026-12-19T07:05:23.898Z",
           "value": 1047
+        },
+        {
+          "at": "2026-12-22T06:04:50.461Z",
+          "value": 1052
         }
       ],
       "playMetricHistory": [],
@@ -231297,9 +231541,20 @@
             "1405"
           ],
           "page": 6
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.277Z"
     },
     "uRYvo07": {
       "video_code": "uRYvo07",
@@ -231307,10 +231562,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 923,
+      "visit_count": 948,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:18.499Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:55.276Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231323,6 +231578,10 @@
         {
           "at": "2026-12-19T09:45:18.499Z",
           "value": 923
+        },
+        {
+          "at": "2026-12-22T06:04:55.276Z",
+          "value": 948
         }
       ],
       "playMetricHistory": [],
@@ -231339,9 +231598,20 @@
             "1405"
           ],
           "page": 6
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.919Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.278Z"
     },
     "cvKQ1l3": {
       "video_code": "cvKQ1l3",
@@ -231349,10 +231619,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 860,
+      "visit_count": 866,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:23.898Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:55.276Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231361,6 +231631,10 @@
         {
           "at": "2026-12-19T07:05:23.898Z",
           "value": 860
+        },
+        {
+          "at": "2026-12-22T06:04:55.276Z",
+          "value": 866
         }
       ],
       "playMetricHistory": [],
@@ -231377,9 +231651,20 @@
             "1405"
           ],
           "page": 6
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.278Z"
     },
     "lF1sN5E": {
       "video_code": "lF1sN5E",
@@ -231387,10 +231672,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 957,
+      "visit_count": 966,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:23.898Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:55.276Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231399,6 +231684,10 @@
         {
           "at": "2026-12-19T07:05:23.898Z",
           "value": 957
+        },
+        {
+          "at": "2026-12-22T06:04:55.276Z",
+          "value": 966
         }
       ],
       "playMetricHistory": [],
@@ -231415,9 +231704,20 @@
             "1405"
           ],
           "page": 6
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.278Z"
     },
     "o0cmeZr": {
       "video_code": "o0cmeZr",
@@ -231425,10 +231725,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 843,
+      "visit_count": 848,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:23.898Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:55.276Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231437,6 +231737,10 @@
         {
           "at": "2026-12-19T07:05:23.898Z",
           "value": 843
+        },
+        {
+          "at": "2026-12-22T06:04:55.276Z",
+          "value": 848
         }
       ],
       "playMetricHistory": [],
@@ -231453,9 +231757,20 @@
             "1405"
           ],
           "page": 6
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.688Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.279Z"
     },
     "kIbdwim": {
       "video_code": "kIbdwim",
@@ -231463,10 +231778,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 465,
+      "visit_count": 467,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:21.581Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:55.276Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231483,6 +231798,10 @@
         {
           "at": "2026-12-19T09:45:21.581Z",
           "value": 465
+        },
+        {
+          "at": "2026-12-22T06:04:55.276Z",
+          "value": 467
         }
       ],
       "playMetricHistory": [],
@@ -231499,9 +231818,20 @@
             "1405"
           ],
           "page": 6
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.919Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.279Z"
     },
     "MfbDmx9": {
       "video_code": "MfbDmx9",
@@ -231509,10 +231839,10 @@
       "sender_name": "حسن مرادی",
       "category_id": 8,
       "duration": 2280,
-      "visit_count": 70,
+      "visit_count": 75,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T07:05:22.569Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:56.324Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231521,6 +231851,10 @@
         {
           "at": "2026-12-19T07:05:22.569Z",
           "value": 70
+        },
+        {
+          "at": "2026-12-22T06:04:56.324Z",
+          "value": 75
         }
       ],
       "playMetricHistory": [],
@@ -231537,9 +231871,20 @@
             "1405"
           ],
           "page": 5
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T07:05:33.689Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.279Z"
     },
     "C2T74zG": {
       "video_code": "C2T74zG",
@@ -231547,10 +231892,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 744,
+      "visit_count": 750,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:21.581Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:55.276Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231567,6 +231912,10 @@
         {
           "at": "2026-12-19T09:45:21.581Z",
           "value": 744
+        },
+        {
+          "at": "2026-12-22T06:04:55.276Z",
+          "value": 750
         }
       ],
       "playMetricHistory": [],
@@ -231583,9 +231932,20 @@
             "1405"
           ],
           "page": 6
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.919Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.279Z"
     },
     "jdXM9xt": {
       "video_code": "jdXM9xt",
@@ -231593,10 +231953,10 @@
       "sender_name": "skh",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 693,
+      "visit_count": 695,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:21.581Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:55.276Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -231613,6 +231973,10 @@
         {
           "at": "2026-12-19T09:45:21.581Z",
           "value": 693
+        },
+        {
+          "at": "2026-12-22T06:04:55.276Z",
+          "value": 695
         }
       ],
       "playMetricHistory": [],
@@ -231629,9 +231993,20 @@
             "1405"
           ],
           "page": 6
+        },
+        {
+          "query": "تقویم ۱۴۰۵",
+          "trendTitle": "تقویم ۱۴۰۵",
+          "trendTraffic": 1000,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "۱۴۰۵"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.920Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.279Z"
     },
     "E0rmDzl": {
       "video_code": "E0rmDzl",
@@ -248470,7 +248845,7 @@
       "visit_count": 861,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-21T12:54:27.130Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:54.800Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -248482,6 +248857,10 @@
         },
         {
           "at": "2026-12-21T12:54:27.130Z",
+          "value": 861
+        },
+        {
+          "at": "2026-12-22T06:04:54.800Z",
           "value": 861
         }
       ],
@@ -248500,9 +248879,20 @@
             "امیرحمزه"
           ],
           "page": 2
+        },
+        {
+          "query": "طرح ترافیک",
+          "trendTitle": "طرح ترافیک امروز",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:10:00 -0800",
+          "trendKeywords": [
+            "طرح",
+            "ترافیک"
+          ],
+          "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-21T12:54:33.879Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.292Z"
     },
     "29OSolG": {
       "video_code": "29OSolG",
@@ -254556,24 +254946,24 @@
       ],
       "lastTrendMatchedAt": "2026-12-22T05:25:26.714Z"
     },
-    "YAZtw83": {
-      "video_code": "YAZtw83",
-      "title": "تبریک روز مادر_روز مادر مبارک♥️",
-      "sender_name": "فیلو 🐘ویدیو📽️",
-      "category_id": 28,
-      "duration": 15,
-      "visit_count": 40,
+    "LmEA57e": {
+      "video_code": "LmEA57e",
+      "title": "آموزش قلاب بافی طرح ساده برای همه چی",
+      "sender_name": "ساعت بافتنی",
+      "category_id": 7,
+      "duration": 44,
+      "visit_count": 261,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-22T05:25:01.418Z",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:49.140Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
         {
-          "at": "2026-12-22T05:25:01.418Z",
-          "value": 40
+          "at": "2026-12-22T06:04:49.140Z",
+          "value": 261
         }
       ],
       "playMetricHistory": [],
@@ -254582,20 +254972,215 @@
       "favoriteMetricHistory": [],
       "globalTrendSearchMatches": [
         {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 21 Dec 2026 19:30:00 -0800",
+          "query": "طرح ترافیک",
+          "trendTitle": "طرح ترافیک امروز",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:10:00 -0800",
           "trendKeywords": [
-            "اخبار",
-            "روز"
+            "طرح",
+            "ترافیک"
           ],
-          "page": 5
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T05:25:26.715Z"
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.289Z"
+    },
+    "26m9Hqz": {
+      "video_code": "26m9Hqz",
+      "title": "آموزش قلاب بافی طرح زیبا",
+      "sender_name": "ساعت بافتنی",
+      "category_id": 7,
+      "duration": 43,
+      "visit_count": 233,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:49.140Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T06:04:49.140Z",
+          "value": 233
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "طرح ترافیک",
+          "trendTitle": "طرح ترافیک امروز",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:10:00 -0800",
+          "trendKeywords": [
+            "طرح",
+            "ترافیک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.289Z"
+    },
+    "ZBQFGFM": {
+      "video_code": "ZBQFGFM",
+      "title": "جزیره هیولاها، قسمت ۱۱۹۸ انیمه `وان پیس` (One Piece)، نسخه اولیه (طرح اولیه)",
+      "sender_name": "انیمیشن جدید",
+      "category_id": 21,
+      "duration": 47,
+      "visit_count": 62,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:49.140Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T06:04:49.140Z",
+          "value": 62
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "طرح ترافیک",
+          "trendTitle": "طرح ترافیک امروز",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:10:00 -0800",
+          "trendKeywords": [
+            "طرح",
+            "ترافیک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.289Z"
+    },
+    "iSEpIZf": {
+      "video_code": "iSEpIZf",
+      "title": "کاربرگ طرح فرشته مخصوص روز مادر",
+      "sender_name": "خدیجه",
+      "category_id": 28,
+      "duration": 16,
+      "visit_count": 104,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:50.240Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T06:04:50.240Z",
+          "value": 104
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "طرح ترافیک",
+          "trendTitle": "طرح ترافیک امروز",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:10:00 -0800",
+          "trendKeywords": [
+            "طرح",
+            "ترافیک"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.290Z"
+    },
+    "QmHK6xA": {
+      "video_code": "QmHK6xA",
+      "title": "مهر مدل تشویقی طرح هزاران آفرین بر پیشرفت تو",
+      "sender_name": "آفِرچین | شکار تخفیف های واقعی",
+      "category_id": 7,
+      "duration": 12,
+      "visit_count": 90,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:51.563Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T06:04:51.563Z",
+          "value": 90
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "طرح ترافیک",
+          "trendTitle": "طرح ترافیک امروز",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:10:00 -0800",
+          "trendKeywords": [
+            "طرح",
+            "ترافیک"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.290Z"
+    },
+    "2q41HLE": {
+      "video_code": "2q41HLE",
+      "title": "اوج شکوه و زیبایی در تصویر و آهنگ /تقدیم نگاه زیبای شما",
+      "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
+      "category_id": 9,
+      "duration": 36,
+      "visit_count": 142,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-22T06:04:55.062Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-22T06:04:55.062Z",
+          "value": 142
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "تقویم دی",
+          "trendTitle": "تقویم دی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Mon, 21 Dec 2026 21:30:00 -0800",
+          "trendKeywords": [
+            "تقویم",
+            "دی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-22T06:05:12.296Z"
     }
   },
-  "totalPagesFetched": 68429,
-  "totalVideosSeen": 856445
+  "totalPagesFetched": 68503,
+  "totalVideosSeen": 857494
 }
