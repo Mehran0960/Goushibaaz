@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-22T18:31:04.933Z",
-  "trendsFetchedAt": "2026-12-22T18:31:04.541Z",
+  "updatedAt": "2026-12-22T18:51:52.367Z",
+  "trendsFetchedAt": "2026-12-22T18:51:23.752Z",
   "trends": [
     {
       "title": "پدافند",
@@ -11,7 +11,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Tue, 22 Dec 2026 08:30:00 -0800",
-      "ageHours": 2
+      "ageHours": 2.4
     },
     {
       "title": "وام",
@@ -20,7 +20,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Tue, 22 Dec 2026 07:50:00 -0800",
-      "ageHours": 2.7
+      "ageHours": 3
     },
     {
       "title": "محمد قربانی",
@@ -30,7 +30,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Tue, 22 Dec 2026 07:40:00 -0800",
-      "ageHours": 2.9
+      "ageHours": 3.2
     },
     {
       "title": "اکبر عبدی",
@@ -40,7 +40,16 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 22 Dec 2026 09:50:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1
+    },
+    {
+      "title": "اعتبار",
+      "keywords": [
+        "اعتبار"
+      ],
+      "traffic": 200,
+      "publishedAt": "Tue, 22 Dec 2026 09:20:00 -0800",
+      "ageHours": 1.5
     },
     {
       "title": "منیر الحدادی",
@@ -50,7 +59,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 22 Dec 2026 08:40:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.2
     },
     {
       "title": "قیمت نقره",
@@ -60,7 +69,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.5
     },
     {
       "title": "فیلم روز پدر",
@@ -71,15 +80,6 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 22 Dec 2026 09:40:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "اعتبار",
-      "keywords": [
-        "اعتبار"
-      ],
-      "traffic": 100,
-      "publishedAt": "Tue, 22 Dec 2026 09:20:00 -0800",
       "ageHours": 1.2
     },
     {
@@ -89,7 +89,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 22 Dec 2026 08:50:00 -0800",
-      "ageHours": 1.7
+      "ageHours": 2
     }
   ],
   "queries": {
@@ -217,32 +217,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-19T19:55:34.491Z"
     },
-    "پخش زنده شبکه ورزش": {
-      "query": "پخش زنده شبکه ورزش",
-      "normalized": "پخش زنده شبکه ورزش",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 19,
-      "videosSeen": 336,
-      "createdAt": "2026-12-17T12:24:53.148Z",
-      "lastAttemptAt": "2026-12-19T18:36:36.570Z",
-      "lastError": null,
-      "trendTitle": "پخش زنده شبکه ورزش",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 19 Dec 2026 10:10:00 -0800",
-      "trendKeywords": [
-        "پخش",
-        "زنده",
-        "شبکه",
-        "ورزش"
-      ],
-      "lastTrendSeenAt": "2026-12-19T18:35:21.977Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-19T18:36:36.570Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-19T18:36:36.570Z"
-    },
     "آموزش ثبت اعتراض جاماندگان کالابرگ در سامانه حمایت مهلت ۲۵ تا ۳۰ آذر دیجی کالا مگ": {
       "query": "آموزش ثبت اعتراض جاماندگان کالابرگ در سامانه حمایت (مهلت ۲۵ تا ۳۰ آذر) • دیجی‌کالا مگ",
       "normalized": "آموزش ثبت اعتراض جاماندگان کالابرگ در سامانه حمایت مهلت ۲۵ تا ۳۰ آذر دیجی کالا مگ",
@@ -283,7 +257,7 @@
         "اکبر",
         "عبدی"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.151Z",
@@ -1125,31 +1099,6 @@
       "termination": "empty_page",
       "completedAt": "2026-12-19T18:36:36.570Z"
     },
-    "premier league news today haaland leeds newcastle spurs": {
-      "query": "Premier League News Today: Haaland, Leeds, Newcastle & Spurs",
-      "normalized": "premier league news today haaland leeds newcastle spurs",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-19T18:35:21.977Z",
-      "lastAttemptAt": "2026-12-19T18:36:36.570Z",
-      "lastError": null,
-      "trendTitle": "man city vs hull city standings",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 19 Dec 2026 09:50:00 -0800",
-      "trendKeywords": [
-        "man",
-        "city",
-        "vs",
-        "hull",
-        "standings"
-      ],
-      "lastTrendSeenAt": "2026-12-19T18:35:21.977Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T18:36:36.570Z"
-    },
     "علی پروین": {
       "query": "علی پروین",
       "normalized": "علی پروین",
@@ -1327,48 +1276,6 @@
         "میلان"
       ],
       "lastTrendSeenAt": "2026-12-19T19:14:49.475Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T18:36:36.587Z"
-    },
-    "آموریم اتمام حجت کرد سر کیسه را شل کنید": {
-      "query": "آموریم اتمام حجت کرد: سر کیسه را شل کنید",
-      "normalized": "آموریم اتمام حجت کرد سر کیسه را شل کنید",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-19T18:35:21.977Z",
-      "lastAttemptAt": "2026-12-19T18:36:36.587Z",
-      "lastError": null,
-      "trendTitle": "میلان",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 19 Dec 2026 09:50:00 -0800",
-      "trendKeywords": [
-        "میلان"
-      ],
-      "lastTrendSeenAt": "2026-12-19T18:35:21.977Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-19T18:36:36.587Z"
-    },
-    "آموریم درباره میلان ۲۰۲۷ می خواهیم تیم قدرتمندی بسازیم": {
-      "query": "آموریم درباره میلان ۲۰۲۷: می‌خواهیم تیم قدرتمندی بسازیم",
-      "normalized": "آموریم درباره میلان ۲۰۲۷ می خواهیم تیم قدرتمندی بسازیم",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-19T18:35:21.977Z",
-      "lastAttemptAt": "2026-12-19T18:36:36.587Z",
-      "lastError": null,
-      "trendTitle": "میلان",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 19 Dec 2026 09:50:00 -0800",
-      "trendKeywords": [
-        "میلان"
-      ],
-      "lastTrendSeenAt": "2026-12-19T18:35:21.977Z",
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-19T18:36:36.587Z"
@@ -11085,7 +10992,7 @@
         "محمد",
         "قربانی"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.151Z",
@@ -11450,7 +11357,7 @@
         "اکبر",
         "عبدی"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.151Z",
@@ -14486,7 +14393,7 @@
       "trendKeywords": [
         "ردمی"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.153Z",
@@ -23683,7 +23590,7 @@
         "محمد",
         "قربانی"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.159Z",
@@ -23707,7 +23614,7 @@
         "محمد",
         "قربانی"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.159Z",
@@ -23719,10 +23626,10 @@
       "normalized": "وام",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 386,
+      "pagesFetched": 26,
+      "videosSeen": 478,
       "createdAt": "2026-12-22T16:24:01.964Z",
-      "lastAttemptAt": "2026-12-22T17:44:50.110Z",
+      "lastAttemptAt": "2026-12-22T18:51:50.753Z",
       "lastError": null,
       "trendTitle": "وام",
       "trendTraffic": 500,
@@ -23730,22 +23637,22 @@
       "trendKeywords": [
         "وام"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-22T17:44:50.110Z",
+      "completedAt": "2026-12-22T18:51:50.753Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-22T17:44:50.110Z"
+      "lastRefreshAt": "2026-12-22T18:51:50.753Z"
     },
     "دریافتی جدید بازنشستگان 32 هزار نفر مشمول بودند": {
       "query": "دریافتی جدید بازنشستگان/ 32 هزار نفر مشمول بودند",
       "normalized": "دریافتی جدید بازنشستگان 32 هزار نفر مشمول بودند",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-22T16:24:01.964Z",
-      "lastAttemptAt": "2026-12-22T17:44:50.110Z",
+      "lastAttemptAt": "2026-12-22T18:51:50.753Z",
       "lastError": null,
       "trendTitle": "وام",
       "trendTraffic": 500,
@@ -23753,12 +23660,12 @@
       "trendKeywords": [
         "وام"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-22T17:44:50.110Z",
+      "completedAt": "2026-12-22T18:51:50.753Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-22T17:44:50.110Z"
+      "lastRefreshAt": "2026-12-22T18:51:50.753Z"
     },
     "۷۵ میلیون تومان واریز شد خبر خوش روز پدر برای ۳۲ هزار بازنشسته": {
       "query": "۷۵ میلیون تومان واریز شد؛ خبر خوش روز پدر برای ۳۲ هزار بازنشسته!",
@@ -23819,7 +23726,7 @@
         "قیمت",
         "نقره"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.161Z",
@@ -23843,7 +23750,7 @@
         "قیمت",
         "نقره"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.161Z",
@@ -23867,7 +23774,7 @@
         "قیمت",
         "نقره"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.161Z",
@@ -23963,7 +23870,7 @@
       "trendKeywords": [
         "پدافند"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.163Z",
@@ -23986,7 +23893,7 @@
       "trendKeywords": [
         "پدافند"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.163Z",
@@ -24009,7 +23916,7 @@
       "trendKeywords": [
         "پدافند"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.163Z",
@@ -24033,7 +23940,7 @@
         "منیر",
         "الحدادی"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.164Z",
@@ -24057,7 +23964,7 @@
         "منیر",
         "الحدادی"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.164Z",
@@ -24081,7 +23988,7 @@
         "منیر",
         "الحدادی"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.164Z",
@@ -24172,7 +24079,7 @@
       "trendKeywords": [
         "وام"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.164Z",
@@ -24217,7 +24124,7 @@
       "trendKeywords": [
         "ردمی"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T18:28:17.164Z",
@@ -24277,75 +24184,81 @@
     "اعتبار": {
       "query": "اعتبار",
       "normalized": "اعتبار",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 283,
+      "pagesFetched": 21,
+      "videosSeen": 373,
       "createdAt": "2026-12-22T17:44:07.267Z",
-      "lastAttemptAt": "2026-12-22T17:44:50.117Z",
+      "lastAttemptAt": "2026-12-22T18:51:50.756Z",
       "lastError": null,
       "trendTitle": "اعتبار",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 22 Dec 2026 09:20:00 -0800",
       "trendKeywords": [
         "اعتبار"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T17:44:50.117Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-22T18:51:50.756Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-22T18:51:50.756Z"
     },
     "جشنواره ۵۰ میلیارد تومانی بانک ملت آغاز شد هر هفته ۱۰ برنده یک میلیاردی": {
       "query": "جشنواره ۵۰ میلیارد تومانی بانک ملت آغاز شد؛ هر هفته ۱۰ برنده یک میلیاردی",
       "normalized": "جشنواره ۵۰ میلیارد تومانی بانک ملت آغاز شد هر هفته ۱۰ برنده یک میلیاردی",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-22T17:44:07.267Z",
-      "lastAttemptAt": "2026-12-22T17:44:50.117Z",
+      "lastAttemptAt": "2026-12-22T18:51:50.756Z",
       "lastError": null,
       "trendTitle": "اعتبار",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 22 Dec 2026 09:20:00 -0800",
       "trendKeywords": [
         "اعتبار"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T17:44:50.117Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-22T18:51:50.756Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-22T18:51:50.756Z"
     },
     "40 جایزه 40 میلیون تومانی با یک دعوت و نصب دیما": {
       "query": "40 جایزه 40 میلیون تومانی با یک دعوت و نصب دیما",
       "normalized": "40 جایزه 40 میلیون تومانی با یک دعوت و نصب دیما",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-22T17:44:07.267Z",
-      "lastAttemptAt": "2026-12-22T17:44:50.117Z",
+      "lastAttemptAt": "2026-12-22T18:51:50.756Z",
       "lastError": null,
       "trendTitle": "اعتبار",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 22 Dec 2026 09:20:00 -0800",
       "trendKeywords": [
         "اعتبار"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T17:44:50.117Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-22T18:51:50.756Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-22T18:51:50.756Z"
     },
     "سری ردمی نوت 18 شیائومی با باتری 10080 میلی آمپرساعتی و نمایشگر 3500 نیتی معرفی شد": {
       "query": "سری ردمی نوت 18 شیائومی با باتری 10080 میلی‌آمپرساعتی و نمایشگر 3500 نیتی معرفی شد",
       "normalized": "سری ردمی نوت 18 شیائومی با باتری 10080 میلی آمپرساعتی و نمایشگر 3500 نیتی معرفی شد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-22T17:44:07.267Z",
-      "lastAttemptAt": "2026-12-22T17:44:50.117Z",
+      "lastAttemptAt": "2026-12-22T18:51:50.756Z",
       "lastError": null,
       "trendTitle": "ردمی",
       "trendTraffic": 100,
@@ -24353,10 +24266,12 @@
       "trendKeywords": [
         "ردمی"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T17:44:50.117Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-22T18:51:50.756Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-22T18:51:50.756Z"
     },
     "ایراندوست یاد هنرمندان مردمی باید در کنار یاد شهدا زنده نگه داشت": {
       "query": "ایراندوست: یاد هنرمندان مردمی باید در کنار یاد شهدا زنده نگه داشت",
@@ -24375,7 +24290,7 @@
         "اکبر",
         "عبدی"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T18:28:17.164Z"
@@ -24398,7 +24313,7 @@
         "روز",
         "پدر"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T18:28:17.172Z"
@@ -24421,7 +24336,7 @@
         "روز",
         "پدر"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T18:28:17.172Z"
@@ -24444,7 +24359,7 @@
         "روز",
         "پدر"
       ],
-      "lastTrendSeenAt": "2026-12-22T18:31:04.931Z",
+      "lastTrendSeenAt": "2026-12-22T18:51:23.922Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-22T18:28:17.172Z"
@@ -254251,7 +254166,7 @@
       "visit_count": 144,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-22T17:44:32.659Z",
+      "lastMetricsFetchedAt": "2026-12-22T18:51:44.289Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -254263,6 +254178,10 @@
         },
         {
           "at": "2026-12-22T17:44:32.659Z",
+          "value": 144
+        },
+        {
+          "at": "2026-12-22T18:51:44.289Z",
           "value": 144
         }
       ],
@@ -254282,7 +254201,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T17:44:50.107Z"
+      "lastTrendMatchedAt": "2026-12-22T18:51:50.750Z"
     },
     "pdyiQ1d": {
       "video_code": "pdyiQ1d",
@@ -256078,6 +255997,6 @@
       "lastTrendMatchedAt": "2026-12-22T18:28:17.169Z"
     }
   },
-  "totalPagesFetched": 69792,
-  "totalVideosSeen": 872199
+  "totalPagesFetched": 69806,
+  "totalVideosSeen": 872381
 }
