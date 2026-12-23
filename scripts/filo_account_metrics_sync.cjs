@@ -45,9 +45,22 @@ function normalizeVideo(video) {
     title: String(video.title || '').slice(0, 180),
     statusId: Number(video.status_id ?? video.statusId ?? 0),
     statusTitle: String(video.status_title || video.statusTitle || ''),
-    visitCount: safeNumber(video.visit_count),
-    playCount: safeNumber(video.play_count),
-    favoriteCount: safeNumber(video.favorite_count),
+    visitCount: safeNumber(video.visit_count ?? video.visitCount ?? video.view_count ?? video.viewCount),
+    playCount: safeNumber(video.play_count ?? video.playCount ?? video.plays),
+    favoriteCount: safeNumber(
+      video.favorite_count ?? video.favoriteCount ?? video.favorites_count ??
+      video.favoritesCount ?? video.like_count ?? video.likeCount ??
+      video.likes_count ?? video.likesCount
+    ),
+    shareCount: safeNumber(
+      video.share_count ?? video.shareCount ?? video.shares_count ??
+      video.sharesCount ?? video.forward_count ?? video.forwardCount ??
+      video.forwards
+    ),
+    commentCount: safeNumber(
+      video.comment_count ?? video.commentCount ?? video.comments_count ??
+      video.commentsCount
+    ),
     createdAt: String(video.create_date || video.create_time || ''),
     durationSeconds: safeNumber(video.duration),
     republishCount: safeNumber(video.republish_count),
@@ -90,6 +103,16 @@ function buildAccountPerformanceProfile(snapshots, now = new Date()) {
   const latest = ordered[0];
   const groups = new Map();
   let measuredVideos = 0;
+  let measuredShareVideos = 0;
+  let measuredCommentVideos = 0;
+
+  const counterDelta = (currentValue, previousValue) =>
+    typeof currentValue === 'number' && Number.isFinite(currentValue) &&
+    typeof previousValue === 'number' && Number.isFinite(previousValue)
+      ? currentValue - previousValue : null;
+  const perThousand = (delta, denominator) =>
+    delta !== null && delta >= 0 && denominator !== null && denominator > 0
+      ? delta / denominator * 1000 : null;
 
   if (latest) {
     for (const video of latest.videos) {
@@ -97,57 +120,91 @@ function buildAccountPerformanceProfile(snapshots, now = new Date()) {
       const match = selectComparableSnapshot(video, ordered.slice(1), latest.capturedAt);
       if (!match) continue;
 
-      const deltaVisits = video.visitCount !== null && match.previous.visitCount !== null
-        ? video.visitCount - match.previous.visitCount : null;
-      const deltaPlays = video.playCount !== null && match.previous.playCount !== null
-        ? video.playCount - match.previous.playCount : null;
-      const deltaFavorites = video.favoriteCount !== null && match.previous.favoriteCount !== null
-        ? video.favoriteCount - match.previous.favoriteCount : null;
+      const deltaVisits = counterDelta(video.visitCount, match.previous.visitCount);
+      const deltaPlays = counterDelta(video.playCount, match.previous.playCount);
+      const deltaFavorites = counterDelta(video.favoriteCount, match.previous.favoriteCount);
+      const deltaShares = counterDelta(video.shareCount, match.previous.shareCount);
+      const deltaComments = counterDelta(video.commentCount, match.previous.commentCount);
 
+      // Preserve the established reach/play/favorite safeguards. Optional share
+      // and comment counters may decrease after moderation; ignore only that
+      // optional signal instead of discarding otherwise valid reach evidence.
       if ([deltaVisits, deltaPlays, deltaFavorites].some(value => value !== null && value < 0)) continue;
       if (deltaVisits === null && deltaPlays === null) continue;
 
       const topic = candidateExternalTopicKey({ title: video.title });
+      const sharesPerThousandViews = perThousand(deltaShares, deltaVisits);
+      const commentsPerThousandViews = perThousand(deltaComments, deltaVisits);
       const sample = {
         viewsPerHour: deltaVisits === null ? null : deltaVisits / match.elapsedHours,
         playsPerHour: deltaPlays === null ? null : deltaPlays / match.elapsedHours,
-        favoritesPerThousandViews: deltaFavorites === null || !deltaVisits
-          ? null : deltaFavorites / Math.max(1, deltaVisits) * 1000,
+        favoritesPerThousandViews: perThousand(deltaFavorites, deltaVisits),
+        sharesPerThousandViews,
+        commentsPerThousandViews,
       };
       (groups.get(topic) || groups.set(topic, []).get(topic)).push(sample);
       measuredVideos += 1;
+      if (sharesPerThousandViews !== null) measuredShareVideos += 1;
+      if (commentsPerThousandViews !== null) measuredCommentVideos += 1;
     }
   }
 
   const topicMetrics = {};
   const raw = {};
   for (const [topic, samples] of groups.entries()) {
-    const views = samples.map(item => item.viewsPerHour).filter(Number.isFinite);
-    const plays = samples.map(item => item.playsPerHour).filter(Number.isFinite);
-    const favorites = samples.map(item => item.favoritesPerThousandViews).filter(Number.isFinite);
+    const values = key => samples.map(item => item[key]).filter(Number.isFinite);
+    const views = values('viewsPerHour');
+    const plays = values('playsPerHour');
+    const favorites = values('favoritesPerThousandViews');
+    const shares = values('sharesPerThousandViews');
+    const comments = values('commentsPerThousandViews');
     raw[topic] = {
       sampleCount: samples.length,
       medianViewsPerHour: median(views),
       medianPlaysPerHour: median(plays),
       medianFavoritesPerThousandViews: median(favorites),
+      medianSharesPerThousandViews: median(shares),
+      medianCommentsPerThousandViews: median(comments),
+      favoriteSampleCount: favorites.length,
+      shareSampleCount: shares.length,
+      commentSampleCount: comments.length,
     };
   }
 
-  const maxViews = Math.max(0, ...Object.values(raw).map(item => item.medianViewsPerHour || 0));
-  const maxPlays = Math.max(0, ...Object.values(raw).map(item => item.medianPlaysPerHour || 0));
-  const maxFavorites = Math.max(0, ...Object.values(raw).map(item => item.medianFavoritesPerThousandViews || 0));
+  const maxFor = key => Math.max(0, ...Object.values(raw).map(item => item[key] || 0));
+  const maxima = {
+    views: maxFor('medianViewsPerHour'),
+    plays: maxFor('medianPlaysPerHour'),
+    shares: maxFor('medianSharesPerThousandViews'),
+    favorites: maxFor('medianFavoritesPerThousandViews'),
+    comments: maxFor('medianCommentsPerThousandViews'),
+  };
+  const dimensions = [
+    ['medianViewsPerHour', maxima.views, 0.40],
+    ['medianPlaysPerHour', maxima.plays, 0.30],
+    ['medianSharesPerThousandViews', maxima.shares, 0.15],
+    ['medianFavoritesPerThousandViews', maxima.favorites, 0.10],
+    ['medianCommentsPerThousandViews', maxima.comments, 0.05],
+  ];
 
   for (const [topic, metrics] of Object.entries(raw)) {
-    const viewScore = maxViews > 0 ? (metrics.medianViewsPerHour || 0) / maxViews : 0;
-    const playScore = maxPlays > 0 ? (metrics.medianPlaysPerHour || 0) / maxPlays : 0;
-    const favoriteScore = maxFavorites > 0
-      ? (metrics.medianFavoritesPerThousandViews || 0) / maxFavorites : 0;
-    const score = Math.round(10 * (0.55 * viewScore + 0.30 * playScore + 0.15 * favoriteScore) * 100) / 100;
+    // Normalize only signals actually available for this topic. If Filo does
+    // not expose a counter, that dimension is omitted rather than treated as 0.
+    const available = dimensions.filter(([key, maximum]) =>
+      maximum > 0 && Number.isFinite(metrics[key])
+    );
+    const availableWeight = available.reduce((sum, [, , weight]) => sum + weight, 0);
+    const weighted = available.reduce((sum, [key, maximum, weight]) =>
+      sum + (metrics[key] / maximum) * weight, 0);
+    const score = availableWeight > 0 ? Math.round((weighted / availableWeight) * 1000) / 100 : 0;
     topicMetrics[topic] = {
       sampleCount: metrics.sampleCount,
       score,
       confidence: metrics.sampleCount >= 8 ? 'high' : metrics.sampleCount >= 3 ? 'medium' : 'low',
       eligibleForRanking: metrics.sampleCount >= 3,
+      favoriteSampleCount: metrics.favoriteSampleCount,
+      shareSampleCount: metrics.shareSampleCount,
+      commentSampleCount: metrics.commentSampleCount,
     };
   }
 
@@ -157,12 +214,14 @@ function buildAccountPerformanceProfile(snapshots, now = new Date()) {
   );
 
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
     generatedAt: now.toISOString(),
-    source: 'authenticated Filo creator analytics; encrypted raw snapshots; aggregate topic scores only',
+    source: 'authenticated Filo creator analytics; encrypted raw snapshots; aggregate topic reach and engagement scores only',
     summary: {
       snapshotsUsed: ordered.length,
       measuredVideos,
+      measuredShareVideos,
+      measuredCommentVideos,
       topicCount: Object.keys(topicMetrics).length,
       rankingEligibleTopics: Object.values(topicMetrics).filter(item => item.eligibleForRanking).length,
       commentReportAvailable,
@@ -173,14 +232,15 @@ function buildAccountPerformanceProfile(snapshots, now = new Date()) {
       onlyPublishedVideos: true,
       sameVideoCodeComparisonsOnly: true,
       comparisonWindowHours: [MIN_SAMPLE_HOURS, MAX_SAMPLE_HOURS],
-      negativeCounterDeltasExcluded: true,
-      perVideoCommentCountsUnavailable: true,
+      negativePrimaryCounterDeltasExcluded: true,
+      negativeOptionalEngagementDeltasIgnoredIndividually: true,
+      unavailableOptionalCountersDoNotBlockProfile: true,
+      perVideoCommentCountsOnlyWhenReturnedByFilo: true,
       noVideoTitlesOrIdsInProfile: true,
       rawAccountMetricsEncryptedInCloudflareD1: true,
     },
   };
 }
-
 async function getOidcToken() {
   const requestUrl = process.env.ACTIONS_ID_TOKEN_REQUEST_URL;
   const requestToken = process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN;
@@ -374,6 +434,8 @@ async function main() {
       encryptedRoundTripVerified: true,
       snapshotsUsed: profile.summary.snapshotsUsed,
       measuredVideos: profile.summary.measuredVideos,
+      measuredShareVideos: profile.summary.measuredShareVideos,
+      measuredCommentVideos: profile.summary.measuredCommentVideos,
       topicCount: profile.summary.topicCount,
       rankingEligibleTopics: profile.summary.rankingEligibleTopics,
       commentReportAvailable: profile.summary.commentReportAvailable,
@@ -388,6 +450,8 @@ async function main() {
         '- Authenticated read-only extraction: **passed**\n' +
         '- Published videos sampled: **' + videos.length + '**\n' +
         '- Videos with comparable historical metrics: **' + profile.summary.measuredVideos + '**\n' +
+        '- Videos with usable per-video share-rate samples: **' + profile.summary.measuredShareVideos + '**\n' +
+        '- Videos with usable per-video comment-rate samples: **' + profile.summary.measuredCommentVideos + '**\n' +
         '- Topics eligible for ranking (minimum three measured videos): **' + profile.summary.rankingEligibleTopics + '**\n' +
         '- Account-level comment report: **' + (profile.summary.commentReportAvailable ? 'available' : 'unavailable') + '**\n' +
         '- Raw account metrics stored encrypted in Cloudflare D1; only aggregate topic scores are written to the repository.\n' +
