@@ -1855,4 +1855,23 @@ assert.equal(feedCandidateEligible(valid,mixedRejectionLedger),false,
   'any non-metadata rejection for the same source must block the metadata-only retry exception');
 assert.equal(feedCandidateEligible(valid,{posts:[{sourceCode:valid.video_code,status:'public_verified'}]}),false,
   'a public-verified source must not be republished again');
+
+const sakuraKeywordDump = {
+  title:'🌸🌟🌸ANIME SAKURA زن جذاب ژاپن انیمه دختر عاشق جدید ساز بازی زیبا موزیک موسیقی عشق بامزه هنر زندگی',
+  description:'ANIME SAKURA زن ژاپن انیمه عاشق زیبا جذاب عشق موزیک دختر موسیقی بامزه هنر ساز زندگی جدید بازی'
+};
+const sakuraMetadata = createRepostMetadata(sakuraKeywordDump, 'SakuraTest1');
+assert.equal(sakuraMetadata.title, 'ساکورا دختر انیمه‌ای ساز می‌نوازد',
+  'keyword-stacked Sakura metadata must become a readable, factual Persian headline');
+assert.ok(sakuraMetadata.title.length >= 20 && sakuraMetadata.title.length <= 80);
+assert.ok(!/(?:ANIME|زن|ژاپن|عاشق|جدید|زیبا|موزیک|بامزه|هنر|زندگی)/iu.test(sakuraMetadata.title),
+  'the final title must not retain the original keyword salad');
+assert.match(sakuraMetadata.description, /ساکورا در این کلیپ ساز می‌نوازد/u);
+assert.match(sakuraMetadata.description, /#انیمه #موسیقی #نوازندگی/u,
+  'only directly relevant topic hashtags should appear in the description');
+assert.ok(sakuraMetadata.description.includes('خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن'),
+  'the standard Filo CTA remains present after editorial caption generation');
+assert.ok(!/ANIME SAKURA زن ژاپن انیمه عاشق زیبا جذاب/u.test(sakuraMetadata.description),
+  'a metadata dump must not leak into the final description');
+
 console.log('FILO_NATIVE_REPUBLISH_TESTS_PASSED');
