@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-23T12:35:36.834Z",
-  "trendsFetchedAt": "2026-12-23T12:34:29.056Z",
+  "updatedAt": "2026-12-23T12:55:13.963Z",
+  "trendsFetchedAt": "2026-12-23T12:54:33.117Z",
   "trends": [
     {
       "title": "شبکه سه",
@@ -12,7 +12,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Wed, 23 Dec 2026 03:50:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     },
     {
       "title": "شبکه 3",
@@ -21,7 +21,19 @@
       ],
       "traffic": 2000,
       "publishedAt": "Wed, 23 Dec 2026 03:50:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
+    },
+    {
+      "title": "پخش زنده شبکه سه",
+      "keywords": [
+        "پخش",
+        "زنده",
+        "شبکه",
+        "سه"
+      ],
+      "traffic": 2000,
+      "publishedAt": "Wed, 23 Dec 2026 03:40:00 -0800",
+      "ageHours": 1.2
     },
     {
       "title": "آنتن",
@@ -30,15 +42,16 @@
       ],
       "traffic": 1000,
       "publishedAt": "Wed, 23 Dec 2026 04:10:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
-      "title": "ورزش",
+      "title": "ماهان بهشتی",
       "keywords": [
-        "ورزش"
+        "ماهان",
+        "بهشتی"
       ],
       "traffic": 500,
-      "publishedAt": "Wed, 23 Dec 2026 04:10:00 -0800",
+      "publishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
       "ageHours": 0.4
     },
     {
@@ -50,7 +63,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Wed, 23 Dec 2026 04:00:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "آنتن زنده",
@@ -60,7 +73,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Wed, 23 Dec 2026 04:00:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "بازی تراکتور",
@@ -70,7 +83,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 23 Dec 2026 04:00:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "تلویزیون",
@@ -79,16 +92,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 23 Dec 2026 03:50:00 -0800",
-      "ageHours": 0.7
-    },
-    {
-      "title": "یاسین",
-      "keywords": [
-        "یاسین"
-      ],
-      "traffic": 200,
-      "publishedAt": "Wed, 23 Dec 2026 03:40:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.1
     }
   ],
   "queries": {
@@ -515,30 +519,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-21T19:54:57.192Z"
     },
-    "تردید آنچلوتی در ادامه همکاری با برزیل اختلاف نظر بزرگ": {
-      "query": "تردید آنچلوتی در ادامه همکاری با برزیل؛ اختلاف نظر بزرگ",
-      "normalized": "تردید آنچلوتی در ادامه همکاری با برزیل اختلاف نظر بزرگ",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 0,
-      "createdAt": "2026-12-19T13:45:08.739Z",
-      "lastAttemptAt": "2026-12-20T11:45:15.742Z",
-      "lastError": null,
-      "trendTitle": "کارلو آنچلوتی",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sun, 20 Dec 2026 00:30:00 -0800",
-      "trendKeywords": [
-        "کارلو",
-        "آنچلوتی"
-      ],
-      "lastTrendSeenAt": "2026-12-20T12:44:04.295Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T11:45:15.742Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T11:45:15.742Z"
-    },
     "اطلاعیه دانشگاه آزاد اسلامی در خصوص نحوه فعالیت کلاس های آموزشی تا پایان نیمسال جاری": {
       "query": "اطلاعیه دانشگاه آزاد اسلامی در خصوص نحوه فعالیت‌ کلاس‌های آموزشی تا پایان نیمسال جاری",
       "normalized": "اطلاعیه دانشگاه آزاد اسلامی در خصوص نحوه فعالیت کلاس های آموزشی تا پایان نیمسال جاری",
@@ -733,30 +713,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-22T07:44:38.853Z"
     },
-    "کارلو آنچلوتی": {
-      "query": "کارلو آنچلوتی",
-      "normalized": "کارلو آنچلوتی",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 369,
-      "createdAt": "2026-12-20T09:04:32.286Z",
-      "lastAttemptAt": "2026-12-20T11:45:15.745Z",
-      "lastError": null,
-      "trendTitle": "کارلو آنچلوتی",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sun, 20 Dec 2026 00:30:00 -0800",
-      "trendKeywords": [
-        "کارلو",
-        "آنچلوتی"
-      ],
-      "lastTrendSeenAt": "2026-12-20T12:44:04.295Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T11:45:15.745Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T11:45:15.745Z"
-    },
     "قیمت تتر": {
       "query": "قیمت تتر",
       "normalized": "قیمت تتر",
@@ -780,81 +736,6 @@
       "completedAt": "2026-12-22T07:25:26.032Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-22T07:25:26.032Z"
-    },
-    "پاری سن ژرمن": {
-      "query": "پاری سن ژرمن",
-      "normalized": "پاری سن ژرمن",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 381,
-      "createdAt": "2026-12-20T10:24:33.912Z",
-      "lastAttemptAt": "2026-12-20T11:45:15.749Z",
-      "lastError": null,
-      "trendTitle": "پاری سن ژرمن",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 20 Dec 2026 02:00:00 -0800",
-      "trendKeywords": [
-        "پاری",
-        "سن",
-        "ژرمن"
-      ],
-      "lastTrendSeenAt": "2026-12-20T12:44:04.295Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T11:45:15.749Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T11:45:15.749Z"
-    },
-    "فوتبال سنت پیر میلیزاک پاری سن ژرمن": {
-      "query": "فوتبال سنت پیر میلیزاک - پاری سن ژرمن",
-      "normalized": "فوتبال سنت پیر میلیزاک پاری سن ژرمن",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T10:24:33.912Z",
-      "lastAttemptAt": "2026-12-20T11:45:15.749Z",
-      "lastError": null,
-      "trendTitle": "پاری سن ژرمن",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 20 Dec 2026 02:00:00 -0800",
-      "trendKeywords": [
-        "پاری",
-        "سن",
-        "ژرمن"
-      ],
-      "lastTrendSeenAt": "2026-12-20T12:44:04.295Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T11:45:15.749Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T11:45:15.749Z"
-    },
-    "انریکه سال فوق العاده ای داشتیم حالا وقت استراحت است": {
-      "query": "انریکه: سال فوق‌العاده‌ای داشتیم، حالا وقت استراحت است",
-      "normalized": "انریکه سال فوق العاده ای داشتیم حالا وقت استراحت است",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T10:24:33.912Z",
-      "lastAttemptAt": "2026-12-20T11:45:15.749Z",
-      "lastError": null,
-      "trendTitle": "پاری سن ژرمن",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 20 Dec 2026 02:00:00 -0800",
-      "trendKeywords": [
-        "پاری",
-        "سن",
-        "ژرمن"
-      ],
-      "lastTrendSeenAt": "2026-12-20T12:44:04.295Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T11:45:15.749Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T11:45:15.749Z"
     },
     "نیمسال تحصیلی": {
       "query": "نیمسال تحصیلی",
@@ -1298,28 +1179,6 @@
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T12:25:28.402Z"
-    },
-    "احتمال جدایی کارلو آنچلوتی از برزیل قوت گرفت": {
-      "query": "احتمال جدایی کارلو آنچلوتی از برزیل قوت گرفت",
-      "normalized": "احتمال جدایی کارلو آنچلوتی از برزیل قوت گرفت",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T12:44:04.295Z",
-      "lastAttemptAt": "2026-12-20T12:44:32.231Z",
-      "lastError": null,
-      "trendTitle": "کارلو آنچلوتی",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sun, 20 Dec 2026 00:30:00 -0800",
-      "trendKeywords": [
-        "کارلو",
-        "آنچلوتی"
-      ],
-      "lastTrendSeenAt": "2026-12-20T12:44:04.295Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-20T12:44:32.231Z"
     },
     "تعطیلی سه شنبه": {
       "query": "تعطیلی سه شنبه",
@@ -20259,7 +20118,7 @@
       "trendKeywords": [
         "شبکه"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T12:15:36.846Z",
@@ -25126,7 +24985,7 @@
       "trendKeywords": [
         "شبکه"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.863Z"
@@ -25147,7 +25006,7 @@
       "trendKeywords": [
         "شبکه"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.876Z"
@@ -25169,7 +25028,7 @@
         "شبکه",
         "سه"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.885Z"
@@ -25184,14 +25043,16 @@
       "createdAt": "2026-12-23T12:14:31.443Z",
       "lastAttemptAt": "2026-12-23T12:15:36.885Z",
       "lastError": null,
-      "trendTitle": "شبکه سه",
+      "trendTitle": "پخش زنده شبکه سه",
       "trendTraffic": 2000,
-      "trendPublishedAt": "Wed, 23 Dec 2026 03:50:00 -0800",
+      "trendPublishedAt": "Wed, 23 Dec 2026 03:40:00 -0800",
       "trendKeywords": [
+        "پخش",
+        "زنده",
         "شبکه",
         "سه"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.885Z"
@@ -25206,14 +25067,16 @@
       "createdAt": "2026-12-23T12:14:31.443Z",
       "lastAttemptAt": "2026-12-23T12:15:36.885Z",
       "lastError": null,
-      "trendTitle": "شبکه سه",
+      "trendTitle": "پخش زنده شبکه سه",
       "trendTraffic": 2000,
-      "trendPublishedAt": "Wed, 23 Dec 2026 03:50:00 -0800",
+      "trendPublishedAt": "Wed, 23 Dec 2026 03:40:00 -0800",
       "trendKeywords": [
+        "پخش",
+        "زنده",
         "شبکه",
         "سه"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.885Z"
@@ -25305,7 +25168,7 @@
       "trendKeywords": [
         "تلویزیون"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.893Z"
@@ -25327,7 +25190,7 @@
         "تلویزیون"
       ],
       "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.893Z"
     },
@@ -25348,7 +25211,7 @@
         "تلویزیون"
       ],
       "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.893Z"
     },
@@ -25369,7 +25232,7 @@
         "یاسین"
       ],
       "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.902Z"
     },
@@ -25390,7 +25253,7 @@
         "یاسین"
       ],
       "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.902Z"
     },
@@ -25411,7 +25274,7 @@
         "یاسین"
       ],
       "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.902Z"
     },
@@ -25431,7 +25294,7 @@
       "trendKeywords": [
         "آنتن"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.386Z"
@@ -25452,7 +25315,7 @@
       "trendKeywords": [
         "آنتن"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.386Z"
@@ -25473,7 +25336,7 @@
       "trendKeywords": [
         "آنتن"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.386Z"
@@ -25495,7 +25358,7 @@
         "ورزش"
       ],
       "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.392Z"
     },
@@ -25516,7 +25379,7 @@
         "ورزش"
       ],
       "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.392Z"
     },
@@ -25537,7 +25400,7 @@
         "ورزش"
       ],
       "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.392Z"
     },
@@ -25559,7 +25422,7 @@
         "خلیج",
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.397Z"
@@ -25582,7 +25445,7 @@
         "خلیج",
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.397Z"
@@ -25605,7 +25468,7 @@
         "خلیج",
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.397Z"
@@ -25627,7 +25490,7 @@
         "آنتن",
         "زنده"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.403Z"
@@ -25649,7 +25512,7 @@
         "آنتن",
         "زنده"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.403Z"
@@ -25671,7 +25534,7 @@
         "آنتن",
         "زنده"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.403Z"
@@ -25693,7 +25556,7 @@
         "بازی",
         "تراکتور"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.408Z"
@@ -25715,7 +25578,7 @@
         "بازی",
         "تراکتور"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.408Z"
@@ -25737,10 +25600,186 @@
         "بازی",
         "تراکتور"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.408Z"
+    },
+    "پیشتازی شبکه سه و رادیو ایران در جلب مخاطب": {
+      "query": "پیشتازی شبکه سه و رادیو ایران در جلب مخاطب",
+      "normalized": "پیشتازی شبکه سه و رادیو ایران در جلب مخاطب",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T12:54:33.513Z",
+      "lastAttemptAt": "2026-12-23T12:55:12.711Z",
+      "lastError": null,
+      "trendTitle": "شبکه سه",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Wed, 23 Dec 2026 03:50:00 -0800",
+      "trendKeywords": [
+        "شبکه",
+        "سه"
+      ],
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T12:55:12.711Z"
+    },
+    "از فوتبال برتر تا برنامه های شبکه پویا در پیام های مردمی": {
+      "query": "از «فوتبال برتر» تا برنامه‌های شبکه پویا در پیام‌های مردمی",
+      "normalized": "از فوتبال برتر تا برنامه های شبکه پویا در پیام های مردمی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T12:54:33.513Z",
+      "lastAttemptAt": "2026-12-23T12:55:12.711Z",
+      "lastError": null,
+      "trendTitle": "شبکه سه",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Wed, 23 Dec 2026 03:50:00 -0800",
+      "trendKeywords": [
+        "شبکه",
+        "سه"
+      ],
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T12:55:12.711Z"
+    },
+    "پخش زنده شبکه سه": {
+      "query": "پخش زنده شبکه سه",
+      "normalized": "پخش زنده شبکه سه",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 216,
+      "createdAt": "2026-12-23T12:54:33.513Z",
+      "lastAttemptAt": "2026-12-23T12:55:12.718Z",
+      "lastError": null,
+      "trendTitle": "پخش زنده شبکه سه",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Wed, 23 Dec 2026 03:40:00 -0800",
+      "trendKeywords": [
+        "پخش",
+        "زنده",
+        "شبکه",
+        "سه"
+      ],
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T12:55:12.718Z"
+    },
+    "ماهان بهشتی": {
+      "query": "ماهان بهشتی",
+      "normalized": "ماهان بهشتی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 246,
+      "createdAt": "2026-12-23T12:54:33.513Z",
+      "lastAttemptAt": "2026-12-23T12:55:12.726Z",
+      "lastError": null,
+      "trendTitle": "ماهان بهشتی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+      "trendKeywords": [
+        "ماهان",
+        "بهشتی"
+      ],
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T12:55:12.726Z"
+    },
+    "عادل فردوسی پور در لایو 360 خبر داد حسین نژاد به ایران نمی آید": {
+      "query": "عادل فردوسی‌پور در «لایو 360» خبر داد؛ حسین‌نژاد به ایران نمی‌آید!",
+      "normalized": "عادل فردوسی پور در لایو 360 خبر داد حسین نژاد به ایران نمی آید",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T12:54:33.513Z",
+      "lastAttemptAt": "2026-12-23T12:55:12.726Z",
+      "lastError": null,
+      "trendTitle": "ماهان بهشتی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+      "trendKeywords": [
+        "ماهان",
+        "بهشتی"
+      ],
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T12:55:12.726Z"
+    },
+    "مثلث جذاب ایرانی در قلب اروپا": {
+      "query": "مثلث جذاب ایرانی در قلب اروپا!",
+      "normalized": "مثلث جذاب ایرانی در قلب اروپا",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T12:54:33.513Z",
+      "lastAttemptAt": "2026-12-23T12:55:12.726Z",
+      "lastError": null,
+      "trendTitle": "ماهان بهشتی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+      "trendKeywords": [
+        "ماهان",
+        "بهشتی"
+      ],
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T12:55:12.726Z"
+    },
+    "تلویزیون های oled سامسونگ در سال ۲۰۲۷ بزرگ تر و درخشان تر می شوند": {
+      "query": "تلویزیون‌های OLED سامسونگ در سال ۲۰۲۷ بزرگ‌تر و درخشان‌تر می‌شوند",
+      "normalized": "تلویزیون های oled سامسونگ در سال ۲۰۲۷ بزرگ تر و درخشان تر می شوند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T12:54:33.513Z",
+      "lastAttemptAt": "2026-12-23T12:55:12.726Z",
+      "lastError": null,
+      "trendTitle": "تلویزیون",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 23 Dec 2026 03:50:00 -0800",
+      "trendKeywords": [
+        "تلویزیون"
+      ],
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T12:55:12.726Z"
+    },
+    "سال 2027 می توانید از مانیتورهای lg سوال بپرسید و پاسخ دقیق دریافت کنید": {
+      "query": "سال 2027 می‌توانید از مانیتورهای LG سوال بپرسید و پاسخ دقیق دریافت کنید!",
+      "normalized": "سال 2027 می توانید از مانیتورهای lg سوال بپرسید و پاسخ دقیق دریافت کنید",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T12:54:33.513Z",
+      "lastAttemptAt": "2026-12-23T12:55:12.726Z",
+      "lastError": null,
+      "trendTitle": "تلویزیون",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 23 Dec 2026 03:50:00 -0800",
+      "trendKeywords": [
+        "تلویزیون"
+      ],
+      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T12:55:12.726Z"
     }
   },
   "items": {
@@ -68809,19 +68848,15 @@
       "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
       "category_id": 3,
       "duration": 118,
-      "visit_count": 60,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T04:18:04.522Z",
+      "visit_count": 64,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T12:54:54.929Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-15T21:55:40.200Z",
-          "value": 60
-        },
         {
           "at": "2026-12-15T23:15:49.118Z",
           "value": 60
@@ -68841,6 +68876,10 @@
         {
           "at": "2026-12-16T04:18:04.522Z",
           "value": 60
+        },
+        {
+          "at": "2026-12-23T12:54:54.929Z",
+          "value": 64
         }
       ],
       "playMetricHistory": [],
@@ -68867,9 +68906,20 @@
             "بهشتی"
           ],
           "page": 1
+        },
+        {
+          "query": "ماهان بهشتی",
+          "trendTitle": "ماهان بهشتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "ماهان",
+            "بهشتی"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T04:18:18.398Z",
+      "lastTrendMatchedAt": "2026-12-23T12:55:12.719Z",
       "commentMetricHistory": []
     },
     "Zd4au2C": {
@@ -149570,64 +149620,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-15T05:36:21.269Z"
     },
-    "dsIc9ki": {
-      "video_code": "dsIc9ki",
-      "title": "فیلم سینمایی زتا | Agent Zeta 2026 دوبله فارسی",
-      "sender_name": "𝟚𝟜𝟟",
-      "category_id": 3,
-      "duration": 6890,
-      "visit_count": 80,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-21T08:54:41.852Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-20T06:24:52.161Z",
-          "value": 80
-        },
-        {
-          "at": "2026-12-20T07:44:58.492Z",
-          "value": 80
-        },
-        {
-          "at": "2026-12-21T05:14:27.012Z",
-          "value": 80
-        },
-        {
-          "at": "2026-12-21T06:34:31.707Z",
-          "value": 80
-        },
-        {
-          "at": "2026-12-21T07:53:50.483Z",
-          "value": 80
-        },
-        {
-          "at": "2026-12-21T08:54:41.852Z",
-          "value": 80
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "beta",
-          "trendTitle": "beta",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 14 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "beta"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-21T08:54:57.227Z"
-    },
     "1WgwvXc": {
       "video_code": "1WgwvXc",
       "title": "سیما خضرآبادی، بازیگر «وضعیت سفید»: دوبار ازدواج کردم، ازدواج اولم اشتباه بود",
@@ -165293,19 +165285,15 @@
       "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
       "category_id": 3,
       "duration": 98,
-      "visit_count": 63,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T04:18:04.522Z",
+      "visit_count": 68,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T12:54:54.929Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-15T21:55:40.200Z",
-          "value": 63
-        },
         {
           "at": "2026-12-15T23:15:49.118Z",
           "value": 63
@@ -165325,6 +165313,10 @@
         {
           "at": "2026-12-16T04:18:04.522Z",
           "value": 63
+        },
+        {
+          "at": "2026-12-23T12:54:54.929Z",
+          "value": 68
         }
       ],
       "playMetricHistory": [],
@@ -165342,9 +165334,20 @@
             "بهشتی"
           ],
           "page": 1
+        },
+        {
+          "query": "ماهان بهشتی",
+          "trendTitle": "ماهان بهشتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "ماهان",
+            "بهشتی"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T04:18:18.398Z"
+      "lastTrendMatchedAt": "2026-12-23T12:55:12.719Z"
     },
     "jiHFJMo": {
       "video_code": "jiHFJMo",
@@ -165352,19 +165355,15 @@
       "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
       "category_id": 3,
       "duration": 72,
-      "visit_count": 65,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T04:18:04.522Z",
+      "visit_count": 67,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T12:54:54.929Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-15T21:55:40.200Z",
-          "value": 65
-        },
         {
           "at": "2026-12-15T23:15:49.118Z",
           "value": 65
@@ -165384,6 +165383,10 @@
         {
           "at": "2026-12-16T04:18:04.522Z",
           "value": 65
+        },
+        {
+          "at": "2026-12-23T12:54:54.929Z",
+          "value": 67
         }
       ],
       "playMetricHistory": [],
@@ -165401,9 +165404,20 @@
             "بهشتی"
           ],
           "page": 1
+        },
+        {
+          "query": "ماهان بهشتی",
+          "trendTitle": "ماهان بهشتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "ماهان",
+            "بهشتی"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T04:18:18.398Z"
+      "lastTrendMatchedAt": "2026-12-23T12:55:12.719Z"
     },
     "8SWNFXM": {
       "video_code": "8SWNFXM",
@@ -165411,19 +165425,15 @@
       "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
       "category_id": 3,
       "duration": 109,
-      "visit_count": 68,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T04:18:04.522Z",
+      "visit_count": 71,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T12:54:54.929Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-15T21:55:40.200Z",
-          "value": 68
-        },
         {
           "at": "2026-12-15T23:15:49.118Z",
           "value": 68
@@ -165443,6 +165453,10 @@
         {
           "at": "2026-12-16T04:18:04.522Z",
           "value": 68
+        },
+        {
+          "at": "2026-12-23T12:54:54.929Z",
+          "value": 71
         }
       ],
       "playMetricHistory": [],
@@ -165460,9 +165474,20 @@
             "بهشتی"
           ],
           "page": 1
+        },
+        {
+          "query": "ماهان بهشتی",
+          "trendTitle": "ماهان بهشتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "ماهان",
+            "بهشتی"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T04:18:18.398Z"
+      "lastTrendMatchedAt": "2026-12-23T12:55:12.719Z"
     },
     "A7SiXo4": {
       "video_code": "A7SiXo4",
@@ -165470,19 +165495,15 @@
       "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
       "category_id": 3,
       "duration": 88,
-      "visit_count": 76,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T04:18:04.522Z",
+      "visit_count": 79,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T12:54:54.929Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-15T21:55:40.200Z",
-          "value": 75
-        },
         {
           "at": "2026-12-15T23:15:49.118Z",
           "value": 75
@@ -165502,6 +165523,10 @@
         {
           "at": "2026-12-16T04:18:04.522Z",
           "value": 76
+        },
+        {
+          "at": "2026-12-23T12:54:54.929Z",
+          "value": 79
         }
       ],
       "playMetricHistory": [],
@@ -165519,9 +165544,20 @@
             "بهشتی"
           ],
           "page": 1
+        },
+        {
+          "query": "ماهان بهشتی",
+          "trendTitle": "ماهان بهشتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "ماهان",
+            "بهشتی"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T04:18:18.398Z"
+      "lastTrendMatchedAt": "2026-12-23T12:55:12.720Z"
     },
     "RKFaI9v": {
       "video_code": "RKFaI9v",
@@ -165529,19 +165565,15 @@
       "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
       "category_id": 3,
       "duration": 87,
-      "visit_count": 58,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T04:18:04.522Z",
+      "visit_count": 62,
+      "create_date": " ۴ هفته پیش",
+      "styled_create_date": " ۴ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T12:54:54.929Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-15T21:55:40.200Z",
-          "value": 58
-        },
         {
           "at": "2026-12-15T23:15:49.118Z",
           "value": 58
@@ -165561,6 +165593,10 @@
         {
           "at": "2026-12-16T04:18:04.522Z",
           "value": 58
+        },
+        {
+          "at": "2026-12-23T12:54:54.929Z",
+          "value": 62
         }
       ],
       "playMetricHistory": [],
@@ -165578,9 +165614,20 @@
             "بهشتی"
           ],
           "page": 1
+        },
+        {
+          "query": "ماهان بهشتی",
+          "trendTitle": "ماهان بهشتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "ماهان",
+            "بهشتی"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T04:18:18.398Z"
+      "lastTrendMatchedAt": "2026-12-23T12:55:12.719Z"
     },
     "vNcSpSq": {
       "video_code": "vNcSpSq",
@@ -165588,19 +165635,15 @@
       "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
       "category_id": 3,
       "duration": 89,
-      "visit_count": 92,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T04:18:04.522Z",
+      "visit_count": 93,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-23T12:54:54.929Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-15T21:55:40.200Z",
-          "value": 92
-        },
         {
           "at": "2026-12-15T23:15:49.118Z",
           "value": 92
@@ -165620,6 +165663,10 @@
         {
           "at": "2026-12-16T04:18:04.522Z",
           "value": 92
+        },
+        {
+          "at": "2026-12-23T12:54:54.929Z",
+          "value": 93
         }
       ],
       "playMetricHistory": [],
@@ -165637,9 +165684,20 @@
             "بهشتی"
           ],
           "page": 1
+        },
+        {
+          "query": "ماهان بهشتی",
+          "trendTitle": "ماهان بهشتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "ماهان",
+            "بهشتی"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-16T04:18:18.398Z"
+      "lastTrendMatchedAt": "2026-12-23T12:55:12.720Z"
     },
     "y1h5qSj": {
       "video_code": "y1h5qSj",
@@ -172545,45 +172603,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-16T09:36:26.624Z"
     },
-    "3baZoLX": {
-      "video_code": "3baZoLX",
-      "title": "سریال پاکستانی نشتر قسمت ۲۷ ،درام عاشقانه",
-      "sender_name": "PinkDream",
-      "category_id": 3,
-      "duration": 2287,
-      "visit_count": 80,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-16T09:36:13.649Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-16T09:36:13.649Z",
-          "value": 80
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "قیمت درهم",
-          "trendTitle": "قیمت درهم",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 16 Dec 2026 01:10:00 -0800",
-          "trendKeywords": [
-            "قیمت",
-            "درهم"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-16T09:36:26.625Z"
-    },
     "aInoT3m": {
       "video_code": "aInoT3m",
       "title": "قسمت ۵ / سریال کره ای« لعاب عشق» / درام عاشقانه",
@@ -176811,48 +176830,6 @@
             "دی"
           ],
           "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-16T14:56:28.305Z"
-    },
-    "WJW7GTo": {
-      "video_code": "WJW7GTo",
-      "title": "فیلم سینمایی هندی کی دی: شیطان | KD: The Devil 2026 دوبله فارسی",
-      "sender_name": "𝟚𝟜𝟟",
-      "category_id": 3,
-      "duration": 7158,
-      "visit_count": 80,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-16T14:55:55.572Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-16T13:36:39.142Z",
-          "value": 80
-        },
-        {
-          "at": "2026-12-16T14:55:55.572Z",
-          "value": 80
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دی",
-          "trendTitle": "۱ دی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 16 Dec 2026 05:20:00 -0800",
-          "trendKeywords": [
-            "دی"
-          ],
-          "page": 5
         }
       ],
       "lastTrendMatchedAt": "2026-12-16T14:56:28.305Z"
@@ -189835,57 +189812,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-21T18:14:52.321Z"
-    },
-    "bIf8wUe": {
-      "video_code": "bIf8wUe",
-      "title": "اهنگ جدید مسیح و آرش ای پی به نام دریا",
-      "sender_name": "موزیک دل 💖",
-      "category_id": 9,
-      "duration": 187,
-      "visit_count": 80,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-18T01:25:12.090Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-17T20:05:46.700Z",
-          "value": 79
-        },
-        {
-          "at": "2026-12-17T22:45:26.779Z",
-          "value": 80
-        },
-        {
-          "at": "2026-12-18T00:05:10.458Z",
-          "value": 80
-        },
-        {
-          "at": "2026-12-18T01:25:12.090Z",
-          "value": 80
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "آرش افشین",
-          "trendTitle": "آرش افشین",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 17 Dec 2026 11:30:00 -0800",
-          "trendKeywords": [
-            "آرش",
-            "افشین"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-18T01:25:26.243Z"
     },
     "aUiIFr8": {
       "video_code": "aUiIFr8",
@@ -203703,49 +203629,6 @@
         {
           "at": "2026-12-20T15:04:57.298Z",
           "value": 206
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "لیلا پاشایی",
-          "trendTitle": "لیلا پاشایی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 20 Dec 2026 05:20:00 -0800",
-          "trendKeywords": [
-            "لیلا",
-            "پاشایی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-20T15:05:03.387Z"
-    },
-    "kXLq71D": {
-      "video_code": "kXLq71D",
-      "title": "آراس و لیلا در سریال هنوز هفده سالشه/جوری آراس اینجا لیلا رو خوشحال کرد",
-      "sender_name": "Mahdiyeh",
-      "category_id": 3,
-      "duration": 20,
-      "visit_count": 80,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-20T15:04:57.298Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-20T13:45:07.818Z",
-          "value": 80
-        },
-        {
-          "at": "2026-12-20T15:04:57.298Z",
-          "value": 80
         }
       ],
       "playMetricHistory": [],
@@ -258359,8 +258242,202 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-23T12:35:35.404Z"
+    },
+    "synlioE": {
+      "video_code": "synlioE",
+      "title": "میلادوان اس تی گیم/قسمت جدید/بازی های چرت ماهان!پولامو ریختم دور",
+      "sender_name": "خدیجه",
+      "duration": 1690,
+      "visit_count": 202,
+      "create_date": "3  روز پیش",
+      "styled_create_date": "3  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T12:54:53.696Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T12:54:53.696Z",
+          "value": 202
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "ماهان بهشتی",
+          "trendTitle": "ماهان بهشتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "ماهان",
+            "بهشتی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T12:55:12.718Z"
+    },
+    "1dL01CV": {
+      "video_code": "1dL01CV",
+      "title": "ماهان اسکای/mahan_sky",
+      "sender_name": "ماهان اسکای/mahan_sky",
+      "category_id": 21,
+      "duration": 21,
+      "visit_count": 58,
+      "create_date": "3  روز پیش",
+      "styled_create_date": "3  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T12:54:53.696Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T12:54:53.696Z",
+          "value": 58
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "ماهان بهشتی",
+          "trendTitle": "ماهان بهشتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "ماهان",
+            "بهشتی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T12:55:12.718Z"
+    },
+    "i7UMDTp": {
+      "video_code": "i7UMDTp",
+      "title": "کمی از صدای بهشتی گنده بک آرمیا 🤤😍🔥",
+      "sender_name": "𐙚 ˚ᴋɪᴍsʏ",
+      "category_id": 9,
+      "duration": 16,
+      "visit_count": 105,
+      "create_date": "3  روز پیش",
+      "styled_create_date": "3  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T12:54:53.696Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T12:54:53.696Z",
+          "value": 105
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "ماهان بهشتی",
+          "trendTitle": "ماهان بهشتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "ماهان",
+            "بهشتی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T12:55:12.718Z"
+    },
+    "cr9dsPe": {
+      "video_code": "cr9dsPe",
+      "title": "دیدگاه اهل تسنن در مورد صحابه و عدالت و بهشتی و معصوم بودن همه آنها",
+      "sender_name": "امیرالمومنین علی علیه السلام",
+      "category_id": 6,
+      "duration": 876,
+      "visit_count": 46,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T12:54:54.929Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T12:54:54.929Z",
+          "value": 46
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "ماهان بهشتی",
+          "trendTitle": "ماهان بهشتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "ماهان",
+            "بهشتی"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T12:55:12.719Z"
+    },
+    "kOjvjZq": {
+      "video_code": "kOjvjZq",
+      "title": "اهنگ از کینگ ماهان بنام`سن بالا دوست دارم`",
+      "sender_name": "یاسر",
+      "category_id": 9,
+      "duration": 176,
+      "visit_count": 146,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-23T12:54:56.437Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T12:54:56.437Z",
+          "value": 146
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "ماهان بهشتی",
+          "trendTitle": "ماهان بهشتی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
+          "trendKeywords": [
+            "ماهان",
+            "بهشتی"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T12:55:12.720Z"
     }
   },
-  "totalPagesFetched": 71566,
-  "totalVideosSeen": 891299
+  "totalPagesFetched": 71610,
+  "totalVideosSeen": 891761
 }
