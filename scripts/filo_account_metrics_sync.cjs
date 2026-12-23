@@ -179,12 +179,14 @@ function buildAccountPerformanceProfile(snapshots, now = new Date()) {
     favorites: maxFor('medianFavoritesPerThousandViews'),
     comments: maxFor('medianCommentsPerThousandViews'),
   };
+  // Play count is the primary success signal for this channel. Keep its
+  // weight strictly above views; engagement counters remain supporting signals.
   const dimensions = [
-    ['medianViewsPerHour', maxima.views, 0.40],
-    ['medianPlaysPerHour', maxima.plays, 0.30],
+    ['medianPlaysPerHour', maxima.plays, 0.50],
+    ['medianViewsPerHour', maxima.views, 0.25],
     ['medianSharesPerThousandViews', maxima.shares, 0.15],
-    ['medianFavoritesPerThousandViews', maxima.favorites, 0.10],
-    ['medianCommentsPerThousandViews', maxima.comments, 0.05],
+    ['medianFavoritesPerThousandViews', maxima.favorites, 0.07],
+    ['medianCommentsPerThousandViews', maxima.comments, 0.03],
   ];
 
   for (const [topic, metrics] of Object.entries(raw)) {
@@ -237,6 +239,14 @@ function buildAccountPerformanceProfile(snapshots, now = new Date()) {
       negativeOptionalEngagementDeltasIgnoredIndividually: true,
       unavailableOptionalCountersDoNotBlockProfile: true,
       perVideoCommentCountsOnlyWhenReturnedByFilo: true,
+      performanceWeights: {
+        plays: 0.50,
+        views: 0.25,
+        shares: 0.15,
+        favorites: 0.07,
+        comments: 0.03,
+      },
+      primaryPerformanceMetric: 'plays_per_hour',
       noVideoTitlesOrIdsInProfile: true,
       rawAccountMetricsEncryptedInCloudflareD1: true,
     },
