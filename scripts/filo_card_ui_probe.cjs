@@ -109,7 +109,7 @@ function summarizePlaylistListResponse(payload, httpStatus = null) {
   }));
 
   return {
-    httpStatus: Number.isFinite(Number(httpStatus)) ? Number(httpStatus) : null,
+    httpStatus: httpStatus === null || httpStatus === undefined || !Number.isFinite(Number(httpStatus)) ? null : Number(httpStatus),
     topLevelType: Array.isArray(payload) ? 'array' : (payload === null ? 'null' : typeof payload),
     topLevelKeys: payload && !Array.isArray(payload) && typeof payload === 'object'
       ? Object.keys(payload).slice(0, 40) : [],
