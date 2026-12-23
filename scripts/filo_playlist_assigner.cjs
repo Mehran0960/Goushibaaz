@@ -21,6 +21,7 @@ const PLAYLIST_RULES = [
   { name: 'تعقیب و گریز', terms: ['تعقیب و گریز', 'تعقیب', 'گریز', 'فرار از پلیس', 'تعقیب خودرو', 'پلیس دنبال', 'car chase', 'chase scene'] },
   { name: 'کنترل نامحسوس', terms: ['کنترل نامحسوس', 'پلیس راهور', 'دوربین ثبت تخلف', 'جریمه رانندگی', 'تخلف رانندگی', 'توقیف خودرو', 'undercover police'] },
   { name: 'دوربین مخفی', terms: ['دوربین مخفی', 'شوخی مخفی', 'سرکار گذاشتن', 'واکنش مردم به شوخی', 'hidden camera', 'hidden-camera', 'prank'] },
+  { name: 'طنز و سرگرمی', terms: ['طنز', 'کمدی', 'خنده', 'بامزه', 'سرگرمی', 'شوخی', 'لطیفه', 'استندآپ', 'دابسمش', 'طنزآمیز', 'funny', 'comedy', 'humor', 'humour', 'entertainment'] },
   { name: 'ترسناک', terms: ['ترسناک', 'وحشتناک', 'وحشت', 'جن و روح', 'ماورایی', 'زامبی', 'هالووین ترسناک', 'horror', 'scary', 'ghost'] },
   { name: 'کشتی - کشتی', terms: ['کشتی گیر', 'کشتی\u200cگیر', 'کشتی گیری', 'کشتی\u200cگیری', 'کشتی قهرمانی', 'کشتی آزاد', 'کشتی فرنگی', 'wrestling', 'wwe'] },
   { name: 'ورزشی', terms: ['فوتبال', 'والیبال', 'بسکتبال', 'تنیس', 'ورزش', 'ورزشی', 'مسابقه ورزشی', 'گل زیبای', 'گلزنی', 'فوتبالی', 'پرسپولیس', 'استقلال', 'تیم ملی', 'المپیک', 'mma', 'ufc', 'sport', 'football', 'volleyball', 'basketball'] },
@@ -150,9 +151,10 @@ function mergeCandidate(state, incoming, nowMs = Date.now()) {
   const createdAtRaw = String(incoming.createdAtRaw || '').trim().slice(0, 100);
   const parsedSubmittedAt = Date.parse(submittedAt);
   const relativeMs = parseRelativeCreateDate(createdAtRaw, nowMs);
+  const fallbackOrder = Number.isFinite(Number(incoming.sourceOrder)) ? Number(incoming.sourceOrder) : 0;
   const priorityMs = Number.isFinite(parsedSubmittedAt) ? parsedSubmittedAt
     : Number.isFinite(Number(incoming.priorityMs)) ? Number(incoming.priorityMs)
-      : relativeMs !== null ? relativeMs : nowMs;
+      : relativeMs !== null ? relativeMs : nowMs - fallbackOrder * 1000;
   const existing = state.videos.find(item => item && item.code === code);
   if (existing) {
     if (!existing.title && title) existing.title = title;
@@ -527,7 +529,14 @@ async function main() {
   };
 
   try {
-    await requirePublisherIdle();
+    const activePublisherRuns = await assertPublisherIdle();
+    if (activePublisherRuns.length) {
+      console.log('FILO_PLAYLIST_ASSIGNMENT ' + JSON.stringify({
+        result: 'skipped_publisher_active',
+        activePublisherRuns
+      }));
+      return;
+    }
     const loginResult = await login(page);
     if (!loginResult || !loginResult.authenticated) throw new Error('filo_login_not_verified');
 
