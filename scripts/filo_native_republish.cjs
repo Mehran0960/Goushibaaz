@@ -599,6 +599,26 @@ function markMetadataPolicyRetry(ledger, code, now = Date.now()) {
   return true;
 }
 
+function isNonPersianAudioAnime(item) {
+  const text = [
+    item && item.title,
+    item && item.video_title,
+    item && item.name,
+    item && item.description,
+    item && item.category_name,
+    item && item.category_title,
+    item && item.category,
+    item && item.feed_tag_label
+  ].filter(Boolean).join(' ').replace(/\\s+/g, ' ').trim().normalize('NFKC');
+  const animeMarker = /(?:انیمه|(?:^|[^a-z])anime(?:[^a-z]|$))/iu;
+  if (!animeMarker.test(text)) return false;
+
+  // A subtitle is not a Persian-speaking/dubbed soundtrack. Require an explicit
+  // Persian voice/dubbing marker; unknown audio language fails closed for anime.
+  const persianVoiceMarker = /(?:دوبله[\\s‌ٔ]*فارسی|فارسی[\\s‌ٔ]*دوبله|صداگذاری[\\s‌ٔ]*فارسی|گویندگی[\\s‌ٔ]*فارسی|با[\\s‌ٔ]*صدای[\\s‌ٔ]*فارسی|نسخه[\\s‌ٔ]*(?:دوبله[\\s‌ٔ]*)?فارسی|persian[\\s-]*dub(?:bed)?|farsi[\\s-]*dub(?:bed)?|persian[\\s-]*audio|farsi[\\s-]*audio)/iu;
+  return !persianVoiceMarker.test(text);
+}
+
 function editorialCandidatePrefilterReason(item) {
   const text = [
     item && item.title,
@@ -609,6 +629,7 @@ function editorialCandidatePrefilterReason(item) {
     item && item.feed_tag_label
   ].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
   if (!text) return 'editorial_metadata_missing';
+  if (isNonPersianAudioAnime(item)) return 'non_persian_audio_anime';
 
   if (classifyAudienceFit(item).label === 'crime_or_incident_news' ||
       /(?:اعتراف\s+(?:به\s+)?قتل|قتل|جنایت|آدم[\s‌-]*ربایی|سوءقصد|تیراندازی|کشته\s*شد|جسد|اعدام|قتل\s*عام|تصادف\s*مرگبار|حادثه\s*مرگبار|murder|homicide|dead\s*body|execution)/iu.test(text)) {
@@ -2772,6 +2793,7 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
 
 function detailGate(root, video) {
   if (!root || !video) return { eligible: false, reason: 'republish_detail_missing' };
+  if (isNonPersianAudioAnime(video)) return { eligible: false, reason: 'non_persian_audio_anime' };
   if (!isFlag(root.is_republish)) return { eligible: false, reason: 'filo_republish_route_not_allowed' };
   if (isFlag(root.stop_upload)) return { eligible: false, reason: 'filo_upload_temporarily_stopped' };
   if (root.limited_minutes === true || root.limited_minutes === 1 || root.limited_minutes === '1') {
@@ -6946,6 +6968,7 @@ module.exports = {
   isWithinFiloTrendBackfillWindow,
   buildNativeCandidateReserve,
   editorialCandidatePrefilterReason,
+  isNonPersianAudioAnime,
   feedCandidateEligible,
   isMetadataValidationRejectionReason,
   hasRetryableMetadataRejection,
