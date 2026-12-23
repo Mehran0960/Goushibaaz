@@ -609,6 +609,11 @@ async function main() {
 
   try {
     state = loadState();
+    if (!state.ledgerSeeded) {
+      const ledger = readJson(LEDGER_PATH, null);
+      if (!ledger) throw new Error('filo_native_ledger_missing');
+      seedFromLedger(state, ledger);
+    }
     report.queuedBefore = state.videos.filter(item => ['pending', 'retry'].includes(item.status)).length;
     report.queuedAfter = report.queuedBefore;
     const activePublisherRuns = await assertPublisherIdle();
@@ -651,12 +656,6 @@ async function main() {
     });
 
     const beforeCount = state.videos.length;
-    if (!state.ledgerSeeded) {
-      const ledger = readJson(LEDGER_PATH, null);
-      if (!ledger) throw new Error('filo_native_ledger_missing');
-      seedFromLedger(state, ledger);
-    }
-
     let discovery;
     if (!state.inventoryComplete) {
       discovery = await discoverAccountInventory(page.request, state);
