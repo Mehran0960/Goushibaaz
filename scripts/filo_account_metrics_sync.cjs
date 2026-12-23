@@ -434,6 +434,8 @@ async function main() {
       encryptedRoundTripVerified: true,
       snapshotsUsed: profile.summary.snapshotsUsed,
       measuredVideos: profile.summary.measuredVideos,
+      measuredShareVideos: profile.summary.measuredShareVideos,
+      measuredCommentVideos: profile.summary.measuredCommentVideos,
       topicCount: profile.summary.topicCount,
       rankingEligibleTopics: profile.summary.rankingEligibleTopics,
       commentReportAvailable: profile.summary.commentReportAvailable,
@@ -448,6 +450,8 @@ async function main() {
         '- Authenticated read-only extraction: **passed**\n' +
         '- Published videos sampled: **' + videos.length + '**\n' +
         '- Videos with comparable historical metrics: **' + profile.summary.measuredVideos + '**\n' +
+        '- Videos with usable per-video share-rate samples: **' + profile.summary.measuredShareVideos + '**\n' +
+        '- Videos with usable per-video comment-rate samples: **' + profile.summary.measuredCommentVideos + '**\n' +
         '- Topics eligible for ranking (minimum three measured videos): **' + profile.summary.rankingEligibleTopics + '**\n' +
         '- Account-level comment report: **' + (profile.summary.commentReportAvailable ? 'available' : 'unavailable') + '**\n' +
         '- Raw account metrics stored encrypted in Cloudflare D1; only aggregate topic scores are written to the repository.\n' +
