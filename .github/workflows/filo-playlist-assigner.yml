@@ -7,6 +7,13 @@ on:
       - "scripts/test_filo_playlist_assigner.cjs"
       - ".github/workflows/filo-playlist-assigner.yml"
       - "docs/FILO-PLAYLIST-ASSIGNMENT.md"
+  # Kick off the backfill immediately when the operational assigner changes on main.
+  # State-only commits do not match these paths, so progress persistence cannot self-trigger.
+  push:
+    branches: [main]
+    paths:
+      - "scripts/filo_playlist_assigner.cjs"
+      - ".github/workflows/filo-playlist-assigner.yml"
   workflow_run:
     workflows: ["Filo native authorized republisher"]
     types: [completed]
