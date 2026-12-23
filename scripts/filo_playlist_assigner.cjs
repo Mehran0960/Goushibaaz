@@ -12,7 +12,7 @@ const LEDGER_PATH = path.join(__dirname, '..', 'state', 'filo-native-republished
 const ROW_COUNT = 24;
 const MAX_ACCOUNT_PAGES = 400;
 const FALLBACK_PLAYLIST = 'متفرقه';
-const ASSIGNMENTS_PER_RUN = 1;
+const ASSIGNMENTS_PER_RUN = 20;
 // Native publisher jobs have a 60-minute timeout. A queued run with no jobs for 2h is stale,
 // but every in-progress run (and every queued run with an invalid/future timestamp) remains blocking.
 const STALE_QUEUED_PUBLISHER_RUN_MS = 2 * 60 * 60 * 1000;
@@ -415,6 +415,10 @@ async function assertPublisherIdle() {
   return active;
 }
 
+function isPublisherActiveError(error) {
+  return String(error && error.message || '') === 'publisher_active';
+}
+
 async function requirePublisherIdle() {
   const active = await assertPublisherIdle();
   if (active.length) {
@@ -633,7 +637,20 @@ async function main() {
       }
 
       candidate.attempts = Number(candidate.attempts || 0) + 1;
-      const outcome = await applyToOneVideo(page.request, candidate, playlistIndex, requirePublisherIdle);
+      let outcome;
+      try {
+        outcome = await applyToOneVideo(page.request, candidate, playlistIndex, requirePublisherIdle);
+      } catch (guardError) {
+        // A publisher may start while the current edit model is being read. The second
+        // guard runs immediately before the PUT; stop cleanly without a retry penalty.
+        if (isPublisherActiveError(guardError)) {
+          candidate.attempts = Math.max(0, Number(candidate.attempts || 0) - 1);
+          report.result = 'skipped_publisher_active_before_write';
+          report.activePublisherRuns = guardError.activeRuns || [];
+          break;
+        }
+        throw guardError;
+      }
       if (outcome.status === 'assigned') {
         setCandidateResult(candidate, 'assigned', outcome);
         report.assignedThisRun += 1;
@@ -660,7 +677,7 @@ async function main() {
 
     report.result = report.result === 'skipped_publisher_active_before_write'
       ? report.result
-      : completed ? 'processed_one_video' : 'no_pending_video';
+      : completed ? 'processed_videos' : 'no_pending_video';
     report.queuedAfter = state.videos.filter(item =>
       item.status === 'pending' ||
       (item.status === 'retry' && (!item.nextAttemptAt || Date.parse(item.nextAttemptAt) <= Date.now()))
@@ -710,5 +727,7 @@ module.exports = {
   selectNextCandidate,
   metadataWithoutPlaylist,
   isBlockingPublisherRun,
+  isPublisherActiveError,
+  ASSIGNMENTS_PER_RUN,
   STALE_QUEUED_PUBLISHER_RUN_MS
 };
