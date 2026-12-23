@@ -50,10 +50,9 @@ const mockedFetch = async (url, options = {}) => {
   return {
     ok: true,
     status: 200,
-    json: async () => ({ workflow_runs: [
-      { id: 1, status: 'queued', created_at: '2026-12-23T17:00:00.000Z' },
-      { id: 2, status: 'in_progress', created_at: '2026-12-23T20:39:00.000Z' }
-    ] })
+    json: async () => ({ workflow_runs: url.includes('status=queued')
+      ? [{ id: 1, status: 'queued', created_at: '2026-12-23T17:00:00.000Z' }]
+      : [{ id: 2, status: 'in_progress', created_at: '2026-12-23T20:39:00.000Z' }] })
   };
 };
 const active = await getActivePublisherRuns({
