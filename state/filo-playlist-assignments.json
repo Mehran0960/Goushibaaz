@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-23T20:53:21.790Z",
+  "updatedAt": "2026-12-23T20:53:55.486Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29295,40 +29295,23 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-23T20:53:21.790Z",
-    "result": "processed_videos",
-    "inventoryComplete": true,
-    "accountPagesScanned": 1,
-    "accountRowsSeen": 24,
+    "at": "2026-12-23T20:53:55.486Z",
+    "result": "skipped_publisher_active",
+    "inventoryComplete": false,
+    "accountPagesScanned": 0,
+    "accountRowsSeen": 0,
     "discoveredCandidates": 0,
-    "queuedBefore": 1261,
+    "queuedBefore": 1241,
     "queuedAfter": 1241,
-    "assignedThisRun": 20,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "publicationWindow": {
-      "pause": false,
-      "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-23T21:07:16.555Z",
-      "remainingMs": 905743,
-      "cadence": {
-        "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
-        "maxDaily": 36,
-        "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-23T20:26:41.715Z",
-        "nextAllowedAt": "2026-12-23T21:07:16.555Z",
-        "remainingMs": 905743
+    "activePublisherRuns": [
+      {
+        "id": 51435721044,
+        "status": "in_progress",
+        "createdAt": "2026-12-23T20:53:41Z"
       }
-    },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "12prj57",
-      "title": "اهنگ از فرشید جهانگیری بنام اشوبگر",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    }
+    ]
   }
 }
