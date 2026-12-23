@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-23T12:55:13.963Z",
-  "trendsFetchedAt": "2026-12-23T12:54:33.117Z",
+  "updatedAt": "2026-12-23T13:14:04.854Z",
+  "trendsFetchedAt": "2026-12-23T13:14:02.887Z",
   "trends": [
     {
       "title": "شبکه سه",
@@ -12,7 +12,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Wed, 23 Dec 2026 03:50:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     },
     {
       "title": "شبکه 3",
@@ -21,19 +21,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Wed, 23 Dec 2026 03:50:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "پخش زنده شبکه سه",
-      "keywords": [
-        "پخش",
-        "زنده",
-        "شبکه",
-        "سه"
-      ],
-      "traffic": 2000,
-      "publishedAt": "Wed, 23 Dec 2026 03:40:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.4
     },
     {
       "title": "آنتن",
@@ -42,17 +30,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Wed, 23 Dec 2026 04:10:00 -0800",
-      "ageHours": 0.7
-    },
-    {
-      "title": "ماهان بهشتی",
-      "keywords": [
-        "ماهان",
-        "بهشتی"
-      ],
-      "traffic": 500,
-      "publishedAt": "Wed, 23 Dec 2026 04:30:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 1.1
     },
     {
       "title": "لیگ خلیج فارس",
@@ -61,9 +39,29 @@
         "خلیج",
         "فارس"
       ],
-      "traffic": 500,
+      "traffic": 1000,
       "publishedAt": "Wed, 23 Dec 2026 04:00:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
+    },
+    {
+      "title": "باشگاه فوتبال الوصل",
+      "keywords": [
+        "باشگاه",
+        "فوتبال",
+        "الوصل"
+      ],
+      "traffic": 500,
+      "publishedAt": "Wed, 23 Dec 2026 04:40:00 -0800",
+      "ageHours": 0.6
+    },
+    {
+      "title": "ورزش",
+      "keywords": [
+        "ورزش"
+      ],
+      "traffic": 500,
+      "publishedAt": "Wed, 23 Dec 2026 04:10:00 -0800",
+      "ageHours": 1.1
     },
     {
       "title": "آنتن زنده",
@@ -73,7 +71,19 @@
       ],
       "traffic": 500,
       "publishedAt": "Wed, 23 Dec 2026 04:00:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
+    },
+    {
+      "title": "ورزش سه نتایج زنده",
+      "keywords": [
+        "ورزش",
+        "سه",
+        "نتایج",
+        "زنده"
+      ],
+      "traffic": 200,
+      "publishedAt": "Wed, 23 Dec 2026 04:40:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "بازی تراکتور",
@@ -83,16 +93,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 23 Dec 2026 04:00:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "تلویزیون",
-      "keywords": [
-        "تلویزیون"
-      ],
-      "traffic": 200,
-      "publishedAt": "Wed, 23 Dec 2026 03:50:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.2
     }
   ],
   "queries": {
@@ -569,30 +570,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-20T15:05:03.382Z"
     },
-    "علی پروین": {
-      "query": "علی پروین",
-      "normalized": "علی پروین",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 31,
-      "videosSeen": 529,
-      "createdAt": "2026-12-19T18:35:21.977Z",
-      "lastAttemptAt": "2026-12-20T12:25:28.373Z",
-      "lastError": null,
-      "trendTitle": "علی پروین",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sun, 20 Dec 2026 02:40:00 -0800",
-      "trendKeywords": [
-        "علی",
-        "پروین"
-      ],
-      "lastTrendSeenAt": "2026-12-20T13:04:37.000Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T12:25:28.373Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T12:25:28.373Z"
-    },
     "در پنج دقیقه رافینیا تاریخ بارسلونا را بازنویسی کرد": {
       "query": "در پنج دقیقه، رافینیا تاریخ بارسلونا را بازنویسی کرد",
       "normalized": "در پنج دقیقه رافینیا تاریخ بارسلونا را بازنویسی کرد",
@@ -784,132 +761,6 @@
       "completedAt": "2026-12-20T12:25:28.377Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-20T12:25:28.377Z"
-    },
-    "حسن روشن علی پروین در فوتبال برای من یک بت بود": {
-      "query": "حسن روشن: علی پروین در فوتبال برای من یک بت بود!",
-      "normalized": "حسن روشن علی پروین در فوتبال برای من یک بت بود",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T11:24:04.722Z",
-      "lastAttemptAt": "2026-12-20T12:25:28.377Z",
-      "lastError": null,
-      "trendTitle": "علی پروین",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sun, 20 Dec 2026 02:40:00 -0800",
-      "trendKeywords": [
-        "علی",
-        "پروین"
-      ],
-      "lastTrendSeenAt": "2026-12-20T13:04:37.000Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T12:25:28.377Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T12:25:28.377Z"
-    },
-    "اتهام تکراری به کیروش در حضور علی پروین شما هم به واژه خیانت خیانت کرده اید": {
-      "query": "اتهام تکراری به کیروش در حضور علی پروین/ شما هم به واژه خیانت، خیانت کرده‌اید!",
-      "normalized": "اتهام تکراری به کیروش در حضور علی پروین شما هم به واژه خیانت خیانت کرده اید",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T11:24:04.722Z",
-      "lastAttemptAt": "2026-12-20T12:25:28.377Z",
-      "lastError": null,
-      "trendTitle": "علی پروین",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sun, 20 Dec 2026 02:40:00 -0800",
-      "trendKeywords": [
-        "علی",
-        "پروین"
-      ],
-      "lastTrendSeenAt": "2026-12-20T13:04:37.000Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T12:25:28.377Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T12:25:28.377Z"
-    },
-    "ثبت نام سایپا کوییک": {
-      "query": "ثبت نام سایپا کوییک",
-      "normalized": "ثبت نام سایپا کوییک",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 26,
-      "createdAt": "2026-12-20T11:44:41.731Z",
-      "lastAttemptAt": "2026-12-20T13:05:26.397Z",
-      "lastError": null,
-      "trendTitle": "ثبت نام سایپا کوییک",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Sun, 20 Dec 2026 02:20:00 -0800",
-      "trendKeywords": [
-        "ثبت",
-        "نام",
-        "سایپا",
-        "کوییک"
-      ],
-      "lastTrendSeenAt": "2026-12-20T13:04:36.999Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T13:05:26.397Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T13:05:26.397Z"
-    },
-    "شروع ثبت نام جدید کوییک s سایپا از امروز 29 آذر": {
-      "query": "شروع ثبت نام جدید کوییک S سایپا از امروز 29 آذر",
-      "normalized": "شروع ثبت نام جدید کوییک s سایپا از امروز 29 آذر",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T11:44:41.731Z",
-      "lastAttemptAt": "2026-12-20T13:05:26.397Z",
-      "lastError": null,
-      "trendTitle": "ثبت نام سایپا کوییک",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Sun, 20 Dec 2026 02:20:00 -0800",
-      "trendKeywords": [
-        "ثبت",
-        "نام",
-        "سایپا",
-        "کوییک"
-      ],
-      "lastTrendSeenAt": "2026-12-20T13:04:36.999Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T13:05:26.397Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T13:05:26.397Z"
-    },
-    "ثبت نام سایپا آغاز شد فروش فوق العاده کوییک s با اختلاف ۴۴۳ میلیونی دیجی کالا مگ": {
-      "query": "ثبت‌نام سایپا آغاز شد؛ فروش فوق‌العاده کوییک S با اختلاف ۴۴۳ میلیونی • دیجی‌کالا مگ",
-      "normalized": "ثبت نام سایپا آغاز شد فروش فوق العاده کوییک s با اختلاف ۴۴۳ میلیونی دیجی کالا مگ",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T11:44:41.731Z",
-      "lastAttemptAt": "2026-12-20T13:05:26.397Z",
-      "lastError": null,
-      "trendTitle": "ثبت نام سایپا کوییک",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Sun, 20 Dec 2026 02:20:00 -0800",
-      "trendKeywords": [
-        "ثبت",
-        "نام",
-        "سایپا",
-        "کوییک"
-      ],
-      "lastTrendSeenAt": "2026-12-20T13:04:36.999Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T13:05:26.397Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T13:05:26.397Z"
     },
     "شیائومی ردمی نوت ۱۸ پرو مکس": {
       "query": "شیائومی ردمی نوت ۱۸ پرو مکس",
@@ -18811,25 +18662,25 @@
       "query": "باشگاه فوتبال الوصل",
       "normalized": "باشگاه فوتبال الوصل",
       "nextPage": 1,
-      "complete": true,
+      "complete": false,
       "pagesFetched": 14,
       "videosSeen": 220,
       "createdAt": "2026-12-22T14:24:08.001Z",
-      "lastAttemptAt": "2026-12-22T16:05:32.762Z",
+      "lastAttemptAt": null,
       "lastError": null,
       "trendTitle": "باشگاه فوتبال الوصل",
       "trendTraffic": 500,
-      "trendPublishedAt": "Tue, 22 Dec 2026 06:00:00 -0800",
+      "trendPublishedAt": "Wed, 23 Dec 2026 04:40:00 -0800",
       "trendKeywords": [
         "باشگاه",
         "فوتبال",
         "الوصل"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T16:05:32.762Z",
-      "refreshOnly": false,
+      "refreshOnly": true,
       "lastRefreshAt": "2026-12-22T16:05:32.762Z"
     },
     "ضرر اقتصادی در انتظار طارمی و آزمون": {
@@ -18861,25 +18712,25 @@
       "query": "«هیچ شانسی وجود ندارد»؛ واکنش مدیر باشگاه الوصل درباره بازگشت طارمی به پرسپولیس",
       "normalized": "هیچ شانسی وجود ندارد واکنش مدیر باشگاه الوصل درباره بازگشت طارمی به پرسپولیس",
       "nextPage": 1,
-      "complete": true,
+      "complete": false,
       "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-22T14:24:08.001Z",
-      "lastAttemptAt": "2026-12-22T16:05:32.762Z",
+      "lastAttemptAt": null,
       "lastError": null,
       "trendTitle": "باشگاه فوتبال الوصل",
       "trendTraffic": 500,
-      "trendPublishedAt": "Tue, 22 Dec 2026 06:00:00 -0800",
+      "trendPublishedAt": "Wed, 23 Dec 2026 04:40:00 -0800",
       "trendKeywords": [
         "باشگاه",
         "فوتبال",
         "الوصل"
       ],
-      "lastTrendSeenAt": "2026-12-22T16:45:12.556Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T16:05:32.762Z",
-      "refreshOnly": false,
+      "refreshOnly": true,
       "lastRefreshAt": "2026-12-22T16:05:32.762Z"
     },
     "آلخاندرو بالده": {
@@ -20118,7 +19969,7 @@
       "trendKeywords": [
         "شبکه"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T12:15:36.846Z",
@@ -24985,7 +24836,7 @@
       "trendKeywords": [
         "شبکه"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.863Z"
@@ -25006,7 +24857,7 @@
       "trendKeywords": [
         "شبکه"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.876Z"
@@ -25028,7 +24879,7 @@
         "شبکه",
         "سه"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.885Z"
@@ -25053,7 +24904,7 @@
         "سه"
       ],
       "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.885Z"
     },
@@ -25077,7 +24928,7 @@
         "سه"
       ],
       "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.885Z"
     },
@@ -25169,7 +25020,7 @@
         "تلویزیون"
       ],
       "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:15:36.893Z"
     },
@@ -25294,7 +25145,7 @@
       "trendKeywords": [
         "آنتن"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.386Z"
@@ -25315,7 +25166,7 @@
       "trendKeywords": [
         "آنتن"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.386Z"
@@ -25336,7 +25187,7 @@
       "trendKeywords": [
         "آنتن"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.386Z"
@@ -25357,8 +25208,8 @@
       "trendKeywords": [
         "ورزش"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:34:29.411Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.392Z"
     },
@@ -25415,14 +25266,14 @@
       "lastAttemptAt": "2026-12-23T12:35:35.397Z",
       "lastError": null,
       "trendTitle": "لیگ خلیج فارس",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Wed, 23 Dec 2026 04:00:00 -0800",
       "trendKeywords": [
         "لیگ",
         "خلیج",
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.397Z"
@@ -25438,14 +25289,14 @@
       "lastAttemptAt": "2026-12-23T12:35:35.397Z",
       "lastError": null,
       "trendTitle": "لیگ خلیج فارس",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Wed, 23 Dec 2026 04:00:00 -0800",
       "trendKeywords": [
         "لیگ",
         "خلیج",
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.397Z"
@@ -25461,14 +25312,14 @@
       "lastAttemptAt": "2026-12-23T12:35:35.397Z",
       "lastError": null,
       "trendTitle": "لیگ خلیج فارس",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Wed, 23 Dec 2026 04:00:00 -0800",
       "trendKeywords": [
         "لیگ",
         "خلیج",
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.397Z"
@@ -25490,7 +25341,7 @@
         "آنتن",
         "زنده"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.403Z"
@@ -25512,7 +25363,7 @@
         "آنتن",
         "زنده"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.403Z"
@@ -25534,7 +25385,7 @@
         "آنتن",
         "زنده"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.403Z"
@@ -25556,7 +25407,7 @@
         "بازی",
         "تراکتور"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.408Z"
@@ -25579,7 +25430,7 @@
         "تراکتور"
       ],
       "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.408Z"
     },
@@ -25601,7 +25452,7 @@
         "تراکتور"
       ],
       "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:35:35.408Z"
     },
@@ -25622,7 +25473,7 @@
         "شبکه",
         "سه"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:55:12.711Z"
@@ -25644,7 +25495,7 @@
         "شبکه",
         "سه"
       ],
-      "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:55:12.711Z"
@@ -25669,7 +25520,7 @@
         "سه"
       ],
       "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:55:12.718Z"
     },
@@ -25691,7 +25542,7 @@
         "بهشتی"
       ],
       "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:55:12.726Z"
     },
@@ -25713,7 +25564,7 @@
         "بهشتی"
       ],
       "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:55:12.726Z"
     },
@@ -25735,7 +25586,7 @@
         "بهشتی"
       ],
       "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:55:12.726Z"
     },
@@ -25756,7 +25607,7 @@
         "تلویزیون"
       ],
       "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:55:12.726Z"
     },
@@ -25777,9 +25628,130 @@
         "تلویزیون"
       ],
       "lastTrendSeenAt": "2026-12-23T12:54:33.513Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T12:55:12.726Z"
+    },
+    "رویای غیرممکن پرسپولیسی ها در زمستان به فکر مهدی طارمی نباشید": {
+      "query": "رویای غیرممکن پرسپولیسی‌ها در زمستان؛ «به فکر مهدی طارمی نباشید!»",
+      "normalized": "رویای غیرممکن پرسپولیسی ها در زمستان به فکر مهدی طارمی نباشید",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T13:14:03.346Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال الوصل",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Wed, 23 Dec 2026 04:40:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "الوصل"
+      ],
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
+      "activeInLatestFeed": true
+    },
+    "میرجلیلی قهرمانان واقعی شهدا هستند فیلم": {
+      "query": "میرجلیلی: قهرمانان واقعی شهدا هستند + فیلم",
+      "normalized": "میرجلیلی قهرمانان واقعی شهدا هستند فیلم",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T13:14:03.346Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "ورزش",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Wed, 23 Dec 2026 04:10:00 -0800",
+      "trendKeywords": [
+        "ورزش"
+      ],
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
+      "activeInLatestFeed": true
+    },
+    "دورهمی خانواده شهدای ورزش به مناسبت روز پدر": {
+      "query": "دورهمی خانواده شهدای ورزش به مناسبت روز پدر",
+      "normalized": "دورهمی خانواده شهدای ورزش به مناسبت روز پدر",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T13:14:03.346Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "ورزش",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Wed, 23 Dec 2026 04:10:00 -0800",
+      "trendKeywords": [
+        "ورزش"
+      ],
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
+      "activeInLatestFeed": true
+    },
+    "ورزش سه نتایج زنده": {
+      "query": "ورزش سه نتایج زنده",
+      "normalized": "ورزش سه نتایج زنده",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T13:14:03.346Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "ورزش سه نتایج زنده",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 23 Dec 2026 04:40:00 -0800",
+      "trendKeywords": [
+        "ورزش",
+        "سه",
+        "نتایج",
+        "زنده"
+      ],
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
+      "activeInLatestFeed": true
+    },
+    "رونمایی از نیمکت عجیب و خالی تراکتور": {
+      "query": "رونمایی از نیمکت عجیب و خالی تراکتور",
+      "normalized": "رونمایی از نیمکت عجیب و خالی تراکتور",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T13:14:03.346Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "بازی تراکتور",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 23 Dec 2026 04:00:00 -0800",
+      "trendKeywords": [
+        "بازی",
+        "تراکتور"
+      ],
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
+      "activeInLatestFeed": true
+    },
+    "تراکتور در خانه آلومینیوم نباز در نباز": {
+      "query": "تراکتور در خانه آلومینیوم؛ نباز در نباز",
+      "normalized": "تراکتور در خانه آلومینیوم نباز در نباز",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T13:14:03.346Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "بازی تراکتور",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Wed, 23 Dec 2026 04:00:00 -0800",
+      "trendKeywords": [
+        "بازی",
+        "تراکتور"
+      ],
+      "lastTrendSeenAt": "2026-12-23T13:14:03.346Z",
+      "activeInLatestFeed": true
     }
   },
   "items": {
