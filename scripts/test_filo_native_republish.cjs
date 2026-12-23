@@ -1905,4 +1905,17 @@ assert.ok(sakuraMetadata.description.includes('خوشت اومد؟ لایک کن
 assert.ok(!/ANIME SAKURA زن ژاپن انیمه عاشق زیبا جذاب/u.test(sakuraMetadata.description),
   'a metadata dump must not leak into the final description');
 
+const hindiMusicMetadata = createRepostMetadata({
+  title: 'آهنگ قشنگ هندی عالی صددرصد',
+  description: ''
+}, 'HindiMusic01');
+assert.equal(hindiMusicMetadata.title, 'ترانه‌ای زیبا به سبک هندی',
+  'stacked generic praise must become a concise, source-grounded music headline');
+assert.ok(hindiMusicMetadata.title.length >= 20 && hindiMusicMetadata.title.length <= 80,
+  'the rewrite must respect Filo’s observed title-length floor');
+assert.ok(hindiMusicMetadata.description.includes('ترانه‌ای زیبا به سبک هندی'),
+  'the fallback description must use the cleaned title instead of repeating hype wording');
+assert.ok(!/قشنگ هندی عالی صددرصد/u.test(hindiMusicMetadata.description),
+  'unsupported praise must not leak into the final description');
+
 console.log('FILO_NATIVE_REPUBLISH_TESTS_PASSED');
