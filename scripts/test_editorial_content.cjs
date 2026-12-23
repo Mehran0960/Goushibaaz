@@ -1,7 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const { looksRelevant, persianTitle, persianFiloTitle, buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction, FILO_STANDARD_CTA } = require('./editorial_content.cjs');
+const { looksRelevant, persianTitle, persianFiloTitle, buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction, hasStackedGenericPraise, FILO_STANDARD_CTA } = require('./editorial_content.cjs');
 
 assert.equal(looksRelevant('Cat Jumpscare', 'A cat suddenly jumps in front of the camera'), true);
 assert.equal(looksRelevant('Unexpected football trick shot', ''), true);
