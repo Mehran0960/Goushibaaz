@@ -33,6 +33,8 @@ const {
   candidateRetryGateForPublishError,
   parseFiloPublishRequestBody,
   parseMultipartPublishBody,
+  rewriteMultipartPublishField,
+  MAX_CONFIRMED_FILO_REJECTIONS_PER_CYCLE,
   getPublishBodyParam,
   setPublishBodyParam,
   setAndVerifyFiloCheckbox,
@@ -119,6 +121,35 @@ const {
   buildFiloRejectionAuditRecord
 } = require('./filo_native_republish.cjs');
 
+assert.equal(MAX_CONFIRMED_FILO_REJECTIONS_PER_CYCLE, 1,
+  'one workflow cycle must never make more than one confirmed publish attempt to Filo');
+
+const multipartBoundary = 'goushibaaz-test-boundary-42';
+const multipartImage = 'data:image/png;base64,' + 'A'.repeat(2048);
+const binaryFixture = Buffer.from([0, 1, 2, 127, 128, 254, 255]);
+const multipartFixture = Buffer.concat([
+  Buffer.from('--' + multipartBoundary + '\r\nContent-Disposition: form-data; name="title"\r\n\r\nعنوان\r\n'),
+  Buffer.from('--' + multipartBoundary + '\r\nContent-Disposition: form-data; name="selectedFrame"\r\n\r\nold-frame\r\n'),
+  Buffer.from('--' + multipartBoundary + '\r\nContent-Disposition: form-data; name="media"; filename="source.bin"\r\nContent-Type: application/octet-stream\r\n\r\n'),
+  binaryFixture,
+  Buffer.from('\r\n--' + multipartBoundary + '--\r\n')
+]);
+const multipartRewrite = rewriteMultipartPublishField(multipartFixture, multipartBoundary, 'selectedFrame', multipartImage);
+assert.equal(multipartRewrite.ok, true);
+assert.equal(multipartRewrite.replacedExisting, true);
+assert.equal(multipartRewrite.body.includes(binaryFixture), true,
+  'multipart thumbnail replacement must preserve unrelated binary media bytes');
+assert.equal(parseMultipartPublishBody(multipartRewrite.body.toString('utf8'), multipartBoundary).get('selectedFrame'), multipartImage);
+assert.equal((multipartRewrite.body.toString('latin1').match(/name="selectedFrame"/g) || []).length, 1,
+  'only one authoritative selectedFrame field may reach Filo');
+const multipartWithoutCover = Buffer.from('--' + multipartBoundary + '\r\nContent-Disposition: form-data; name="title"\r\n\r\nعنوان\r\n' +
+  '--' + multipartBoundary + '--\r\n');
+const multipartAdded = rewriteMultipartPublishField(multipartWithoutCover, multipartBoundary, 'selectedFrame', multipartImage);
+assert.equal(multipartAdded.ok, true);
+assert.equal(multipartAdded.replacedExisting, false);
+assert.equal(parseMultipartPublishBody(multipartAdded.body.toString('utf8'), multipartBoundary).get('selectedFrame'), multipartImage,
+  'when the form omitted selectedFrame, the cover part must be added');
+
 const cadenceNow = Date.parse('2026-12-16T12:00:00.000Z');
 const externalOnlyOperations = Array.from({ length: 40 }, (_, index) => ({
   status: 'public_verified',
@@ -142,8 +173,8 @@ assert.equal(externalRecentGate.blocked, true);
 assert.ok(externalRecentGate.reasons.includes('minimum_gap_between_republish_operations'));
 assert.equal(
   externalRecentGate.nextEligibleAt,
-  new Date(cadenceNow + 15 * 60 * 1000).toISOString(),
-  'licensed posts must also enforce the shared account-wide 35-minute minimum publication gap'
+  new Date(cadenceNow + 20 * 60 * 1000).toISOString(),
+  'licensed posts must also enforce the shared account-wide 40-minute minimum publication gap'
 );
 assert.equal(
   getPublicationPacingGate({
@@ -264,7 +295,7 @@ assert.deepEqual(evaluateLastResortFallbackGate({
   previousRunId: '',
   previousFallbackAt: '',
   now: fallbackRunNow,
-  minimumGapMs: 35 * 60 * 1000
+  minimumGapMs: 40 * 60 * 1000
 }), { allowed: true, reason: 'one_empty_slot_fallback_available' });
 assert.equal(evaluateLastResortFallbackGate({
   enabled: true,
@@ -279,15 +310,15 @@ assert.equal(evaluateLastResortFallbackGate({
   previousRunId: 'workflow-100',
   previousFallbackAt: new Date(fallbackRunNow - 15 * 60 * 1000).toISOString(),
   now: fallbackRunNow,
-  minimumGapMs: 35 * 60 * 1000
-}).allowed, false, 'a new workflow run must not repeat the empty-slot exception inside the same 35-minute minimum slot');
+  minimumGapMs: 40 * 60 * 1000
+}).allowed, false, 'a new workflow run must not repeat the empty-slot exception inside the same 40-minute minimum slot');
 assert.equal(evaluateLastResortFallbackGate({
   enabled: true,
   runId: 'workflow-102',
   previousRunId: 'workflow-100',
   previousFallbackAt: new Date(fallbackRunNow - 41 * 60 * 1000).toISOString(),
   now: fallbackRunNow,
-  minimumGapMs: 35 * 60 * 1000
+  minimumGapMs: 40 * 60 * 1000
 }).allowed, true, 'a later publication slot may independently use its own one-time fallback');
 assert.equal(evaluateLastResortFallbackGate({
   enabled: true,
@@ -295,7 +326,7 @@ assert.equal(evaluateLastResortFallbackGate({
   previousRunId: 'workflow-100',
   previousFallbackAt: new Date(fallbackRunNow + 5 * 60 * 1000).toISOString(),
   now: fallbackRunNow,
-  minimumGapMs: 35 * 60 * 1000
+  minimumGapMs: 40 * 60 * 1000
 }).allowed, false, 'future timestamps must fail closed rather than re-arm the exception');
 assert.equal(evaluateLastResortFallbackGate({
   enabled: false,

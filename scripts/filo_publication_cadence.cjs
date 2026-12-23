@@ -1,8 +1,8 @@
 'use strict';
 
-// Keep a five-minute scheduling buffer before the 40-minute per-destination ceiling.
+// Enforce one shared 40-minute minimum across all actual Filo submissions.
 // The independent rolling 24-hour cap remains the hard limit of 36 operations.
-const DEFAULT_MIN_PUBLICATION_GAP_MS = 35 * 60 * 1000;
+const DEFAULT_MIN_PUBLICATION_GAP_MS = 40 * 60 * 1000;
 const DEFAULT_MAX_DAILY_PUBLICATIONS = 36;
 const OPERATION_STATUSES = new Set([
   'public_verified',

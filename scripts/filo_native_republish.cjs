@@ -118,6 +118,8 @@ const MIN_PUBLISH_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
 // Wait through the full polling window for that imminent slot; longer waits defer to the next poll.
 const MAX_PACING_WAIT_MS = 5 * 60 * 1000;
 const MAX_DETAIL_CHECKS = 90;
+// One actual Filo submission per slot; even an explicit rejection consumes an operation.
+const MAX_CONFIRMED_FILO_REJECTIONS_PER_CYCLE = 1;
 // Up to four fresh, explicitly republish-enabled items may be probed for
 // missing detail counters. This is observation only, never publish authorization.
 const MAX_PERMISSION_HINT_METRIC_PROBES = 4;
@@ -3698,6 +3700,50 @@ function parseMultipartPublishBody(body, boundary) {
   return params;
 }
 
+function rewriteMultipartPublishField(bodyValue, boundary, fieldName, value) {
+  const body = Buffer.isBuffer(bodyValue) ? Buffer.from(bodyValue) : Buffer.from(String(bodyValue ?? ''), 'utf8');
+  const token = String(boundary || '').trim();
+  const name = String(fieldName || '').trim();
+  if (!token || !name || /[\r\n]/.test(token + name)) return { ok: false, reason: 'multipart_boundary_or_field_invalid' };
+  const marker = Buffer.from('--' + token, 'ascii');
+  const closingMarker = Buffer.from('--' + token + '--', 'ascii');
+  const firstMarkerAt = body.indexOf(marker);
+  const closingAt = body.lastIndexOf(closingMarker);
+  if (firstMarkerAt < 0 || closingAt <= firstMarkerAt) return { ok: false, reason: 'multipart_boundary_missing_or_malformed' };
+  const separator = Buffer.from('\r\n\r\n', 'ascii');
+  const replacementValue = Buffer.from(String(value), 'utf8');
+  const parts = [body.subarray(0, firstMarkerAt)];
+  let cursor = firstMarkerAt;
+  let found = 0;
+  let replaced = false;
+  while (cursor < closingAt) {
+    const markerAt = body.indexOf(marker, cursor);
+    if (markerAt < 0 || markerAt >= closingAt) return { ok: false, reason: 'multipart_part_boundary_missing' };
+    const nextMarkerAt = body.indexOf(marker, markerAt + marker.length);
+    if (nextMarkerAt < 0 || nextMarkerAt > closingAt) return { ok: false, reason: 'multipart_next_boundary_missing' };
+    const part = body.subarray(markerAt, nextMarkerAt);
+    const headerEnd = part.indexOf(separator);
+    if (headerEnd < 0) return { ok: false, reason: 'multipart_part_headers_malformed' };
+    const headers = part.subarray(0, headerEnd).toString('latin1');
+    const disposition = headers.match(/content-disposition:[^\r\n]*\bname="([^"]+)"/i);
+    const isTarget = disposition && normalizePublishFieldName(disposition[1]) === normalizePublishFieldName(name);
+    if (isTarget) {
+      found++;
+      if (!replaced) { parts.push(part.subarray(0, headerEnd + separator.length), replacementValue, Buffer.from('\r\n', 'ascii')); replaced = true; }
+    } else { parts.push(part); }
+    cursor = nextMarkerAt;
+  }
+  if (!replaced) {
+    parts.push(Buffer.from('--' + token + '\r\nContent-Disposition: form-data; name="' + name + '"\r\n\r\n', 'ascii'), replacementValue, Buffer.from('\r\n', 'ascii'));
+  }
+  parts.push(body.subarray(closingAt));
+  const rewritten = Buffer.concat(parts);
+  const verified = parseMultipartPublishBody(rewritten.toString('utf8'), token);
+  if (verified.get(name) !== String(value)) return { ok: false, reason: 'multipart_field_verification_failed' };
+  return { ok: true, body: rewritten, replacedExisting: found > 0, removedDuplicates: Math.max(0, found - 1) };
+}
+
+
 function parseFiloPublishRequestBody(body, contentType = '') {
   const raw = String(body || '');
   const type = String(contentType || '').toLowerCase();
@@ -3758,7 +3804,7 @@ function setPublishBodyParam(parsed, key, value) {
   const normalizedKey = normalizePublishFieldName(key);
   const existingKey = [...parsed.params.keys()].find(name => normalizePublishFieldName(name) === normalizedKey);
   if (parsed.format === 'multipart') {
-    // Do not rebuild multipart bodies; accept them only when the safe value is already present.
+    // Multipart audience flags must already be correct in the UI form; preserve the request bytes.
     return getPublishBodyParam(parsed.params, key) === expected;
   }
   if (parsed.format === 'json') {
@@ -5169,6 +5215,23 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     const coverDimensions = imageDimensionsFromDataUrl(selectedFrame);
     const coverAspectRatio = coverDimensions ? coverDimensions.width / coverDimensions.height : 0;
     const coverAspectOk = Boolean(coverDimensions && Math.abs(coverAspectRatio - (16 / 9)) <= 0.02);
+    const selectedFrameEncodedLength = selectedFrame ? new URLSearchParams({ selectedFrame }).toString().length : 0;
+    const frameOk = Boolean(selectedFrame && selectedFrame.startsWith('data:image/') && coverDimensions && selectedFrame.length > 1000 && selectedFrameEncodedLength <= 800000);
+    let outgoingBody = null;
+    let thumbnailFieldApplied = false;
+    let thumbnailFieldFailure = null;
+    if (frameOk && parsedBody.format === 'multipart') {
+      const originalBody = request.postDataBuffer() || Buffer.from(request.postData() || '', 'utf8');
+      const rewritten = rewriteMultipartPublishField(originalBody, parsedBody.boundary, 'selectedFrame', selectedFrame);
+      if (rewritten.ok) { outgoingBody = rewritten.body; thumbnailFieldApplied = true; }
+      else thumbnailFieldFailure = rewritten.reason;
+    } else if (frameOk && ['json', 'urlencoded'].includes(parsedBody.format)) {
+      outgoingBody = serializeFiloPublishRequestBody(parsedBody);
+      thumbnailFieldApplied = outgoingBody !== null;
+      if (!thumbnailFieldApplied) thumbnailFieldFailure = 'publish_body_serialization_failed';
+    } else {
+      thumbnailFieldFailure = frameOk ? 'publish_body_format_unsupported' : 'thumbnail_image_invalid_or_too_large';
+    }
     const republishFrom = readParam('republishFrom', 'republish_from', 'sourceCode', 'source_code', 'from_code');
     const videoCode = readParam('videoCode', 'video_code', 'newVideoCode', 'new_video_code');
     const isMadeByMe = readParam('isMadeByMe', 'is_made_by_me');
@@ -5191,7 +5254,6 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
       !editorialTitleQualityReason(outgoingTitle) &&
       !hasIncompleteEditorialTitle(outgoingTitle) &&
       outgoingDescription.length <= 1100 && !metadataRisk && !hasExternalLink;
-    const frameOk = selectedFrame.startsWith('data:image/') && selectedFrame.length > 1000;
     const guardFailures = buildNativePublishGuardFailures({
       sourceCode:code,republishFrom,videoCode,isMadeByMe,canRepublish,hasComment,over18,madeForKids,canMakeMoney,dontPublish,metadataOk
     });
@@ -5208,6 +5270,8 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
         actionableGuardFailures.push('pre_submit_flag_not_applied:' + field);
       }
     }
+    if (!frameOk) actionableGuardFailures.push('thumbnail_frame_missing_or_invalid');
+    if (!thumbnailFieldApplied) actionableGuardFailures.push('thumbnail_field_not_attached_to_request');
     const requestOk = actionableGuardFailures.length === 0;
 
     publishPayload = {
@@ -5216,9 +5280,13 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
       title: outgoingTitle.slice(0, 180),
       category: readParam('category', 'categoryId', 'category_id') || '',
       selectedFramePresent: frameOk,
-      coverStatus: !frameOk ? 'cover_omitted_optional'
+      coverStatus: !frameOk ? 'cover_missing_or_invalid'
+        : !thumbnailFieldApplied ? 'cover_not_attached_to_request'
         : coverAspectOk ? 'cover_ready_16_9' : 'video_frame_fallback_non_16_9',
       selectedFrameLength: selectedFrame.length,
+      selectedFrameEncodedLength,
+      thumbnailFieldApplied,
+      thumbnailFieldFailure,
       selectedFrameType: selectedFrame.slice(0, 40),
       coverSourceDimensions: coverComposition.sourceDimensions || null,
       coverDimensions,
@@ -5232,7 +5300,8 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
       requestBodyFormat: parsedBody.format,
       requestContentType: parsedBody.contentType || null,
       requestBodyKeys: parsedBody.keys.slice(0, 40),
-      requestBodyLength: parsedBody.raw.length,
+      requestBodyLength: outgoingBody === null ? parsedBody.raw.length
+        : Buffer.isBuffer(outgoingBody) ? outgoingBody.length : Buffer.byteLength(String(outgoingBody)),
       coverComposition: {
         ok: Boolean(coverComposition.ok),
         strategy: coverComposition.strategy || null,
@@ -5265,16 +5334,16 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
       await route.abort('blockedbyclient').catch(() => {});
       return;
     }
-    if (parsedBody.format === 'multipart' || parsedBody.format === 'unknown' || parsedBody.format === 'invalid_json') {
-      await route.continue();
+    if (!thumbnailFieldApplied || outgoingBody === null) {
+      thumbnailGuardBlocked = true;
+      resolveThumbnailGuardBlock();
+      await route.abort('blockedbyclient').catch(() => {});
       return;
     }
-    const serializedBody = serializeFiloPublishRequestBody(parsedBody);
-    if (serializedBody === null) {
-      await route.continue();
-      return;
-    }
-    await route.continue({ postData: serializedBody });
+    const outgoingLength = Buffer.isBuffer(outgoingBody) ? outgoingBody.length : Buffer.byteLength(String(outgoingBody));
+    const outgoingHeaders = { ...requestHeaders, 'content-length': String(outgoingLength) };
+    delete outgoingHeaders['transfer-encoding'];
+    await route.continue({ postData: outgoingBody, headers: outgoingHeaders });
   });
 
   const publishButton = page.getByRole('button', { name: /انتشار ویدیو|انتشار ویدئو/ }).first();
@@ -6411,7 +6480,6 @@ async function main() {
     let result = null;
     const checked = [];
     const filoRejections = [];
-    const MAX_CONFIRMED_FILO_REJECTIONS_PER_CYCLE = 3;
     for (const entry of candidatesForDetailCheck.slice(0, MAX_DETAIL_CHECKS)) {
       const code = entry.item.video_code;
       const cachedAccessRejection = getCachedDetailAccessRejection(state,code,Date.parse(report.createdAt));
@@ -6675,7 +6743,7 @@ async function main() {
 
       if (attemptResult && attemptResult.status === 'blocked_before_filo_submission') {
         // Treat a pre-submit audience-flag/body-format mismatch as a candidate-level
-        // skip. Never submit unsafe flags, but do not terminate the 35-minute minimum publication cycle:
+        // skip. Never submit unsafe flags, but do not terminate the 40-minute minimum publication cycle:
         // continue immediately to the next eligible source while preserving cadence.
         check.publishAttempt = 'blocked_before_submission_candidate_skipped';
         check.gate = 'audience_flags_not_safely_applicable_to_request';
@@ -6907,6 +6975,8 @@ module.exports = {
   editorialTitleQualityReason,
   parseFiloPublishRequestBody,
   parseMultipartPublishBody,
+  rewriteMultipartPublishField,
+  MAX_CONFIRMED_FILO_REJECTIONS_PER_CYCLE,
   getPublishBodyParam,
   setPublishBodyParam,
   setAndVerifyFiloCheckbox,

@@ -31,16 +31,16 @@ assert.deepEqual(
 const immediatelyBlocked = evaluatePublicationCadence({ nativePosts, externalPosts, now });
 assert.equal(immediatelyBlocked.allowed, false);
 assert.equal(immediatelyBlocked.status, 'publication_cooldown');
-assert.equal(immediatelyBlocked.minGapMs, 35 * 60 * 1000);
-assert.equal(immediatelyBlocked.nextAllowedAt, '2026-11-17T10:25:00.000Z',
-  'native and external paths share one 35-minute minimum with a five-minute scheduling buffer');
+assert.equal(immediatelyBlocked.minGapMs, 40 * 60 * 1000);
+assert.equal(immediatelyBlocked.nextAllowedAt, '2026-11-17T10:30:00.000Z',
+  'native and licensed external submissions share a strict 40-minute minimum gap');
 
 const exactBoundary = evaluatePublicationCadence({
   nativePosts: [{ status: 'public_verified', submittedAt: new Date(now - DEFAULT_MIN_PUBLICATION_GAP_MS).toISOString() }],
   externalPosts: [],
   now
 });
-assert.equal(exactBoundary.allowed, true, 'a new slot opens exactly 35 minutes after the previous operation');
+assert.equal(exactBoundary.allowed, true, 'a new slot opens exactly 40 minutes after the previous operation');
 
 const dailyCap = evaluatePublicationCadence({
   nativePosts: Array.from({ length: 3 }, (_, index) => ({
