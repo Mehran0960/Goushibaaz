@@ -17,15 +17,15 @@ const GENERIC_PRAISE_WORDS = new Set([
 
 function hasStackedGenericPraise(value) {
   const normalized = normalizeFiloTitleText(value).toLocaleLowerCase('fa-IR');
-  const words = normalized.match(/[\\p{L}\\p{N}]+/gu) || [];
+  const words = normalized.match(/[\p{L}\p{N}]+/gu) || [];
   const praiseCount = words.filter(word => GENERIC_PRAISE_WORDS.has(word)).length;
-  const unsupportedHype = /(?:صددرصد|صد\\s*در\\s*صد|100\\s*(?:درصد|٪|%))/iu.test(normalized);
+  const unsupportedHype = /(?:صددرصد|صد\s*در\s*صد|100\s*(?:درصد|٪|%))/iu.test(normalized);
   return praiseCount >= 2 || unsupportedHype;
 }
 
 function regionalMusicDescriptor(value) {
   const normalized = normalizeFiloTitleText(value);
-  if (!/(?:آهنگ|اهنگ|موزیک|موسیقی|ترانه|\\bsong\\b|\\bmusic\\b)/iu.test(normalized)) return null;
+  if (!/(?:آهنگ|اهنگ|موزیک|موسیقی|ترانه|\bsong\b|\bmusic\b)/iu.test(normalized)) return null;
   if (/(?:هندی|هندوستان|هندوستانی|هند)/u.test(normalized)) return 'هندی';
   return null;
 }
@@ -36,7 +36,7 @@ function isSpecificRegionalMusicTitle(value) {
 
 function regionalMusicRewriteTitle(value) {
   const descriptor = regionalMusicDescriptor(value);
-  if (descriptor === 'هندی') return 'ترانه‌ای زیبا به سبک هندی';
+  if (descriptor === 'هندی') return 'ترانه زیبا به سبک هندی';
   return '';
 }
 
