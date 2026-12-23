@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-23T20:42:52.792Z",
+  "updatedAt": "2026-12-23T20:43:50.095Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29295,22 +29295,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-23T20:42:52.792Z",
-    "result": "processed_videos",
+    "at": "2026-12-23T20:43:50.095Z",
+    "result": "skipped_publisher_active_before_write",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 1341,
+    "queuedBefore": 1321,
     "queuedAfter": 1321,
-    "assignedThisRun": 20,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-23T21:07:16.555Z",
-      "remainingMs": 1528361,
+      "remainingMs": 1431615,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29319,16 +29319,16 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-23T20:26:41.715Z",
         "nextAllowedAt": "2026-12-23T21:07:16.555Z",
-        "remainingMs": 1528361
+        "remainingMs": 1431615
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "XdWTnij",
-      "title": "طنز فاطی، تفاوت مدرسه رفتن قدیم و جدید، خود فاطی، کلیپ خنده دار",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    }
+    "activePublisherRuns": [
+      {
+        "id": 51433816400,
+        "status": "queued",
+        "createdAt": "2026-12-23T20:43:40Z"
+      }
+    ]
   }
 }
