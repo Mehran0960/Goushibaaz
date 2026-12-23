@@ -13,6 +13,9 @@ const ROW_COUNT = 24;
 const MAX_ACCOUNT_PAGES = 400;
 const FALLBACK_PLAYLIST = 'متفرقه';
 const ASSIGNMENTS_PER_RUN = 1;
+// Native publisher jobs have a 60-minute timeout. A queued run with no jobs for 2h is stale,
+// but every in-progress run (and every queued run with an invalid/future timestamp) remains blocking.
+const STALE_QUEUED_PUBLISHER_RUN_MS = 2 * 60 * 60 * 1000;
 
 const PLAYLIST_RULES = [
   { name: 'نوستالژی', terms: ['نوستالژی', 'نوستالژیک', 'قدیمی های خاطره انگیز', 'خاطرات کودکی', 'یادش بخیر', 'دهه شصت', 'دهه هفتاد', 'دهه هشتاد', 'کودکی ما', 'nostalgia', 'retro'] },
@@ -366,14 +369,27 @@ function metadataWithoutPlaylist(model) {
   return metadata;
 }
 
+function isBlockingPublisherRun(run, nowMs = Date.now(), staleQueuedRunMs = STALE_QUEUED_PUBLISHER_RUN_MS) {
+  if (!run || typeof run !== 'object') return false;
+  if (run.status === 'in_progress') return true;
+  if (run.status !== 'queued') return false;
+  const createdAt = Date.parse(run.created_at || '');
+  if (!Number.isFinite(createdAt)) return true;
+  const ageMs = Number(nowMs) - createdAt;
+  if (!Number.isFinite(ageMs) || ageMs < 0) return true;
+  return ageMs <= Math.max(60_000, Number(staleQueuedRunMs) || STALE_QUEUED_PUBLISHER_RUN_MS);
+}
+
 async function assertPublisherIdle() {
   const token = String(process.env.GITHUB_TOKEN || '').trim();
   const repository = String(process.env.GITHUB_REPOSITORY || '').trim();
   if (!token || !repository) throw new Error('github_activity_guard_credentials_missing');
   const active = [];
+  const staleQueued = [];
+  const checkedAt = Date.now();
   for (const status of ['queued', 'in_progress']) {
     const url = 'https://api.github.com/repos/' + repository +
-      '/actions/workflows/filo-native-republish.yml/runs?status=' + status + '&per_page=5';
+      '/actions/workflows/filo-native-republish.yml/runs?status=' + status + '&per_page=100';
     const response = await fetch(url, {
       headers: {
         Authorization: 'Bearer ' + token,
@@ -385,11 +401,17 @@ async function assertPublisherIdle() {
     if (!response.ok) throw new Error('github_publisher_activity_http_' + response.status());
     const body = await response.json();
     for (const run of body.workflow_runs || []) {
-      if (run && (run.status === 'queued' || run.status === 'in_progress')) {
-        active.push({ id: run.id, status: run.status, createdAt: run.created_at || null });
-      }
+      if (!run || !['queued', 'in_progress'].includes(run.status)) continue;
+      const entry = { id: run.id, status: run.status, createdAt: run.created_at || null };
+      if (isBlockingPublisherRun(run, checkedAt)) active.push(entry);
+      else if (run.status === 'queued') staleQueued.push(entry);
     }
   }
+  console.log('FILO_PLAYLIST_PUBLISHER_GUARD ' + JSON.stringify({
+    checkedAt: new Date(checkedAt).toISOString(),
+    activePublisherRuns: active,
+    ignoredStaleQueuedRuns: staleQueued
+  }));
   return active;
 }
 
@@ -433,7 +455,7 @@ function setCandidateResult(candidate, status, details = {}) {
   if (details.attempts !== undefined) candidate.attempts = details.attempts;
 }
 
-async function applyToOneVideo(request, candidate, playlistIndex) {
+async function applyToOneVideo(request, candidate, playlistIndex, beforeWrite = null) {
   const current = await readEditModel(request, candidate.code);
   const video = current.video;
   if (Number(video.status_id) !== 1) {
@@ -459,6 +481,8 @@ async function applyToOneVideo(request, candidate, playlistIndex) {
 
   const before = current.model;
   const updated = { ...before, playlist_id: Number(target.id), jost_save_cards: false };
+  // Recheck immediately after the read and just before the only playlist write.
+  if (typeof beforeWrite === 'function') await beforeWrite();
   await writeEditModel(request, updated);
 
   try {
@@ -609,7 +633,7 @@ async function main() {
       }
 
       candidate.attempts = Number(candidate.attempts || 0) + 1;
-      const outcome = await applyToOneVideo(page.request, candidate, playlistIndex);
+      const outcome = await applyToOneVideo(page.request, candidate, playlistIndex, requirePublisherIdle);
       if (outcome.status === 'assigned') {
         setCandidateResult(candidate, 'assigned', outcome);
         report.assignedThisRun += 1;
@@ -684,5 +708,7 @@ module.exports = {
   mergeCandidate,
   createInitialState,
   selectNextCandidate,
-  metadataWithoutPlaylist
+  metadataWithoutPlaylist,
+  isBlockingPublisherRun,
+  STALE_QUEUED_PUBLISHER_RUN_MS
 };
