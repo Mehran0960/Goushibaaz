@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-23T10:34:48.201Z",
-  "trendsFetchedAt": "2026-12-23T10:34:03.266Z",
+  "updatedAt": "2026-12-23T10:55:24.056Z",
+  "trendsFetchedAt": "2026-12-23T10:54:36.488Z",
   "trends": [
+    {
+      "title": "پهپاد",
+      "keywords": [
+        "پهپاد"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Wed, 23 Dec 2026 02:10:00 -0800",
+      "ageHours": 0.7
+    },
     {
       "title": "اسامی شهدای امروز عراق",
       "keywords": [
@@ -13,16 +22,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Tue, 22 Dec 2026 22:30:00 -0800",
-      "ageHours": 4.1
-    },
-    {
-      "title": "پهپاد",
-      "keywords": [
-        "پهپاد"
-      ],
-      "traffic": 500,
-      "publishedAt": "Wed, 23 Dec 2026 02:10:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 4.4
     },
     {
       "title": "سلمان فارسی سریال",
@@ -33,16 +33,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Wed, 23 Dec 2026 02:00:00 -0800",
-      "ageHours": 0.6
-    },
-    {
-      "title": "معیشت",
-      "keywords": [
-        "معیشت"
-      ],
-      "traffic": 500,
-      "publishedAt": "Wed, 23 Dec 2026 02:00:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "قیمت لیر",
@@ -52,19 +43,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Tue, 22 Dec 2026 23:40:00 -0800",
-      "ageHours": 2.9
-    },
-    {
-      "title": "شاخص آلودگی هوای تهران",
-      "keywords": [
-        "شاخص",
-        "آلودگی",
-        "هوای",
-        "تهران"
-      ],
-      "traffic": 500,
-      "publishedAt": "Tue, 22 Dec 2026 23:30:00 -0800",
-      "ageHours": 3.1
+      "ageHours": 3.2
     },
     {
       "title": "ولاسکو",
@@ -73,7 +52,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Tue, 22 Dec 2026 22:40:00 -0800",
-      "ageHours": 3.9
+      "ageHours": 4.2
     },
     {
       "title": "اردشیر لارودی",
@@ -83,7 +62,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 23 Dec 2026 01:30:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     },
     {
       "title": "شیائومی ردمی نوت ۱۸ پرو مکس",
@@ -97,7 +76,28 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 23 Dec 2026 00:40:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.2
+    },
+    {
+      "title": "پیامک تبریک روز پدر",
+      "keywords": [
+        "پیامک",
+        "تبریک",
+        "روز",
+        "پدر"
+      ],
+      "traffic": 200,
+      "publishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+      "ageHours": 3.9
+    },
+    {
+      "title": "معیشت",
+      "keywords": [
+        "معیشت"
+      ],
+      "traffic": 100,
+      "publishedAt": "Wed, 23 Dec 2026 02:00:00 -0800",
+      "ageHours": 0.9
     }
   ],
   "queries": {
@@ -721,150 +721,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-20T16:25:49.266Z"
     },
-    "عراق": {
-      "query": "عراق",
-      "normalized": "عراق",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 32,
-      "videosSeen": 510,
-      "createdAt": "2026-12-20T06:44:09.915Z",
-      "lastAttemptAt": "2026-12-20T11:05:06.456Z",
-      "lastError": null,
-      "trendTitle": "عراق",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sat, 19 Dec 2026 22:10:00 -0800",
-      "trendKeywords": [
-        "عراق"
-      ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T11:05:06.456Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T11:05:06.456Z"
-    },
-    "هزینه های سنگین هم پیمانی با آمریکا برای دولت عراق": {
-      "query": "هزینه‌های سنگین «هم‌پیمانی» با آمریکا برای دولت عراق",
-      "normalized": "هزینه های سنگین هم پیمانی با آمریکا برای دولت عراق",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T06:44:09.916Z",
-      "lastAttemptAt": "2026-12-20T10:04:36.463Z",
-      "lastError": null,
-      "trendTitle": "عراق",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sat, 19 Dec 2026 22:10:00 -0800",
-      "trendKeywords": [
-        "عراق"
-      ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T10:04:36.463Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T10:04:36.463Z"
-    },
-    "آیا الزیدی می تواند اقلیم کردستان و گروه های مسلح عراق را مهار کند": {
-      "query": "آیا الزیدی می‌تواند اقلیم کردستان و گروه‌های مسلح عراق را مهار کند؟",
-      "normalized": "آیا الزیدی می تواند اقلیم کردستان و گروه های مسلح عراق را مهار کند",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T06:44:09.916Z",
-      "lastAttemptAt": "2026-12-20T10:04:36.463Z",
-      "lastError": null,
-      "trendTitle": "عراق",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sat, 19 Dec 2026 22:10:00 -0800",
-      "trendKeywords": [
-        "عراق"
-      ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T10:04:36.463Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T10:04:36.463Z"
-    },
-    "سینمایی avengers doomsday": {
-      "query": "سینمایی avengers doomsday",
-      "normalized": "سینمایی avengers doomsday",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 190,
-      "createdAt": "2026-12-20T06:44:09.916Z",
-      "lastAttemptAt": "2026-12-20T10:44:39.712Z",
-      "lastError": null,
-      "trendTitle": "سینمایی avengers doomsday",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 19 Dec 2026 22:20:00 -0800",
-      "trendKeywords": [
-        "سینمایی",
-        "avengers",
-        "doomsday"
-      ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T10:44:39.712Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T10:44:39.712Z"
-    },
-    "فیلم avengers doomsday رکورد بزرگ ترین روز افتتاحیه تاریخ سینما را شکست": {
-      "query": "فیلم Avengers: Doomsday رکورد بزرگ‌ترین روز افتتاحیه تاریخ سینما را شکست",
-      "normalized": "فیلم avengers doomsday رکورد بزرگ ترین روز افتتاحیه تاریخ سینما را شکست",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T06:44:09.916Z",
-      "lastAttemptAt": "2026-12-20T10:44:39.712Z",
-      "lastError": null,
-      "trendTitle": "سینمایی avengers doomsday",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 19 Dec 2026 22:20:00 -0800",
-      "trendKeywords": [
-        "سینمایی",
-        "avengers",
-        "doomsday"
-      ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T10:44:39.712Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T10:44:39.712Z"
-    },
-    "نقدها و نمرات انتقام جویان روز نابودی منتشر شد بدترین فیلم اونجرز تاریخ دیجی کالا مگ": {
-      "query": "نقدها و نمرات «انتقام‌جویان: روز نابودی» منتشر شد؛ بدترین فیلم اونجرز تاریخ! • دیجی‌کالا مگ",
-      "normalized": "نقدها و نمرات انتقام جویان روز نابودی منتشر شد بدترین فیلم اونجرز تاریخ دیجی کالا مگ",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T07:04:30.230Z",
-      "lastAttemptAt": "2026-12-20T09:45:00.783Z",
-      "lastError": null,
-      "trendTitle": "سینمایی avengers doomsday",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 19 Dec 2026 22:20:00 -0800",
-      "trendKeywords": [
-        "سینمایی",
-        "avengers",
-        "doomsday"
-      ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T09:45:00.783Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T09:45:00.783Z"
-    },
     "اعتبار افزایشی 500 هزار تومانی کالابرگ مشمولان امروز شارژ می شود": {
       "query": "اعتبار افزایشی 500 هزار تومانی کالابرگ مشمولان امروز شارژ می‌شود",
       "normalized": "اعتبار افزایشی 500 هزار تومانی کالابرگ مشمولان امروز شارژ می شود",
@@ -887,33 +743,6 @@
       "completedAt": "2026-12-22T17:44:50.106Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-22T17:44:50.106Z"
-    },
-    "کالا برگ ۵۰۰ هزار تومانی": {
-      "query": "کالا برگ ۵۰۰ هزار تومانی",
-      "normalized": "کالا برگ ۵۰۰ هزار تومانی",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 7,
-      "videosSeen": 6,
-      "createdAt": "2026-12-20T07:44:36.739Z",
-      "lastAttemptAt": "2026-12-20T10:25:23.759Z",
-      "lastError": null,
-      "trendTitle": "کالا برگ ۵۰۰ هزار تومانی",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 19 Dec 2026 22:50:00 -0800",
-      "trendKeywords": [
-        "کالا",
-        "برگ",
-        "۵۰۰",
-        "هزار",
-        "تومانی"
-      ],
-      "lastTrendSeenAt": "2026-12-20T10:44:02.570Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T10:25:23.759Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T10:25:23.759Z"
     },
     "کالابرگ خانوارهای دارای کد ملی ۷ تا ۹ زودتر شارژ می شود": {
       "query": "کالابرگ خانوارهای دارای کد ملی ۷ تا ۹ زودتر شارژ می شود",
@@ -1674,7 +1503,7 @@
         "پرو",
         "مکس"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T10:15:13.255Z",
@@ -1702,7 +1531,7 @@
         "پرو",
         "مکس"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T10:15:13.257Z",
@@ -20668,7 +20497,7 @@
         "پرو",
         "مکس"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T10:15:13.257Z",
@@ -23788,7 +23617,7 @@
         "معیشت"
       ],
       "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T10:34:46.918Z",
       "refreshOnly": false,
@@ -23948,10 +23777,10 @@
       "normalized": "اسامی شهدای امروز عراق",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 7,
-      "videosSeen": 3,
+      "pagesFetched": 9,
+      "videosSeen": 4,
       "createdAt": "2026-12-23T06:54:44.846Z",
-      "lastAttemptAt": "2026-12-23T09:35:09.777Z",
+      "lastAttemptAt": "2026-12-23T10:55:22.480Z",
       "lastError": null,
       "trendTitle": "اسامی شهدای امروز عراق",
       "trendTraffic": 1000,
@@ -23961,22 +23790,22 @@
         "شهدای",
         "عراق"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T09:35:09.777Z",
+      "completedAt": "2026-12-23T10:55:22.480Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T09:35:09.777Z"
+      "lastRefreshAt": "2026-12-23T10:55:22.480Z"
     },
     "اسامی شهدای عراق": {
       "query": "اسامی شهدای عراق",
       "normalized": "اسامی شهدای عراق",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 10,
-      "videosSeen": 86,
+      "pagesFetched": 13,
+      "videosSeen": 115,
       "createdAt": "2026-12-23T06:54:44.846Z",
-      "lastAttemptAt": "2026-12-23T09:35:09.779Z",
+      "lastAttemptAt": "2026-12-23T10:55:22.484Z",
       "lastError": null,
       "trendTitle": "اسامی شهدای امروز عراق",
       "trendTraffic": 1000,
@@ -23986,12 +23815,12 @@
         "شهدای",
         "عراق"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T09:35:09.779Z",
+      "completedAt": "2026-12-23T10:55:22.484Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T09:35:09.779Z"
+      "lastRefreshAt": "2026-12-23T10:55:22.484Z"
     },
     "بیانیه مهم سپاه در پی شهادت 4 زائر ایرانی پاسخ سختی در انتظار آمریکاست": {
       "query": "بیانیه مهم سپاه در پی شهادت 4 زائر ایرانی؛پاسخ سختی در انتظار آمریکاست",
@@ -24349,7 +24178,7 @@
       "trendKeywords": [
         "ولاسکو"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T10:15:13.260Z",
@@ -24372,7 +24201,7 @@
       "trendKeywords": [
         "ولاسکو"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T10:15:13.260Z",
@@ -24395,7 +24224,7 @@
       "trendKeywords": [
         "ولاسکو"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T10:15:13.260Z",
@@ -24442,7 +24271,7 @@
         "معیشت"
       ],
       "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T10:34:46.918Z",
       "refreshOnly": false,
@@ -24478,10 +24307,10 @@
       "normalized": "قیمت لیر",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 317,
+      "pagesFetched": 26,
+      "videosSeen": 402,
       "createdAt": "2026-12-23T08:14:53.091Z",
-      "lastAttemptAt": "2026-12-23T09:35:09.782Z",
+      "lastAttemptAt": "2026-12-23T10:55:22.488Z",
       "lastError": null,
       "trendTitle": "قیمت لیر",
       "trendTraffic": 500,
@@ -24490,12 +24319,12 @@
         "قیمت",
         "لیر"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T09:35:09.782Z",
+      "completedAt": "2026-12-23T10:55:22.488Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T09:35:09.782Z"
+      "lastRefreshAt": "2026-12-23T10:55:22.488Z"
     },
     "قیمت لیر ترکیه به تومان چطور ساخته می شود نقش تورم و نرخ بهره ترکیه": {
       "query": "قیمت لیر ترکیه به تومان چطور ساخته می‌شود؟ نقش تورم و نرخ بهره ترکیه",
@@ -24526,10 +24355,10 @@
       "normalized": "قیمت لیر ترکیه امروز سه شنبه ۱ دی ۱۴۰۵ کاهش قیمت لیر",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-23T08:14:53.091Z",
-      "lastAttemptAt": "2026-12-23T09:35:09.782Z",
+      "lastAttemptAt": "2026-12-23T10:55:22.488Z",
       "lastError": null,
       "trendTitle": "قیمت لیر",
       "trendTraffic": 500,
@@ -24538,12 +24367,12 @@
         "قیمت",
         "لیر"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T09:35:09.782Z",
+      "completedAt": "2026-12-23T10:55:22.488Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T09:35:09.782Z"
+      "lastRefreshAt": "2026-12-23T10:55:22.488Z"
     },
     "سازمان عفو بین الملل از طالبان خواست تا به اخراج ساکنان شیعه در کابل پایان دهند": {
       "query": "سازمان عفو ​​بین‌الملل از طالبان خواست تا به اخراج ساکنان شیعه در کابل پایان دهند",
@@ -24689,7 +24518,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T09:54:45.765Z",
       "refreshOnly": false,
@@ -24736,7 +24565,7 @@
         "شهدای",
         "عراق"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T10:15:13.260Z",
@@ -24763,7 +24592,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T09:35:09.783Z"
     },
@@ -24828,7 +24657,7 @@
         "اردشیر",
         "لارودی"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T09:54:45.772Z"
@@ -24850,7 +24679,7 @@
         "اردشیر",
         "لارودی"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T09:54:45.772Z"
@@ -24872,7 +24701,7 @@
         "اردشیر",
         "لارودی"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T09:54:45.772Z"
@@ -24897,7 +24726,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T10:15:13.260Z"
     },
@@ -24912,12 +24741,12 @@
       "lastAttemptAt": "2026-12-23T10:34:46.925Z",
       "lastError": null,
       "trendTitle": "پهپاد",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Wed, 23 Dec 2026 02:10:00 -0800",
       "trendKeywords": [
         "پهپاد"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T10:34:46.925Z"
@@ -24933,12 +24762,12 @@
       "lastAttemptAt": "2026-12-23T10:34:46.926Z",
       "lastError": null,
       "trendTitle": "پهپاد",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Wed, 23 Dec 2026 02:10:00 -0800",
       "trendKeywords": [
         "پهپاد"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T10:34:46.926Z"
@@ -24954,12 +24783,12 @@
       "lastAttemptAt": "2026-12-23T10:34:46.926Z",
       "lastError": null,
       "trendTitle": "پهپاد",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Wed, 23 Dec 2026 02:10:00 -0800",
       "trendKeywords": [
         "پهپاد"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T10:34:46.926Z"
@@ -24982,7 +24811,7 @@
         "فارسی",
         "سریال"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T10:34:46.931Z"
@@ -25005,7 +24834,7 @@
         "فارسی",
         "سریال"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T10:34:46.931Z"
@@ -25028,7 +24857,7 @@
         "فارسی",
         "سریال"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T10:34:46.931Z"
@@ -25044,12 +24873,12 @@
       "lastAttemptAt": "2026-12-23T10:34:46.935Z",
       "lastError": null,
       "trendTitle": "معیشت",
-      "trendTraffic": 500,
+      "trendTraffic": 100,
       "trendPublishedAt": "Wed, 23 Dec 2026 02:00:00 -0800",
       "trendKeywords": [
         "معیشت"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T10:34:46.935Z"
@@ -25071,10 +24900,124 @@
         "قیمت",
         "لیر"
       ],
-      "lastTrendSeenAt": "2026-12-23T10:34:03.907Z",
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T10:34:46.935Z"
+    },
+    "پیامک تبریک روز پدر": {
+      "query": "پیامک تبریک روز پدر",
+      "normalized": "پیامک تبریک روز پدر",
+      "nextPage": 18,
+      "complete": true,
+      "pagesFetched": 17,
+      "videosSeen": 253,
+      "createdAt": "2026-12-23T10:54:37.045Z",
+      "lastAttemptAt": "2026-12-23T10:55:22.497Z",
+      "lastError": null,
+      "trendTitle": "پیامک تبریک روز پدر",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+      "trendKeywords": [
+        "پیامک",
+        "تبریک",
+        "روز",
+        "پدر"
+      ],
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T10:55:22.497Z"
+    },
+    "خاموشی صنایع": {
+      "query": "خاموشی صنایع",
+      "normalized": "خاموشی صنایع",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 276,
+      "createdAt": "2026-12-23T10:54:37.045Z",
+      "lastAttemptAt": "2026-12-23T10:55:22.504Z",
+      "lastError": null,
+      "trendTitle": "پیامک تبریک روز پدر",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+      "trendKeywords": [
+        "پیامک",
+        "تبریک",
+        "روز",
+        "پدر"
+      ],
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T10:55:22.504Z"
+    },
+    "نمایشگاه محصولات روستایی": {
+      "query": "نمایشگاه محصولات روستایی",
+      "normalized": "نمایشگاه محصولات روستایی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 12,
+      "createdAt": "2026-12-23T10:54:37.045Z",
+      "lastAttemptAt": "2026-12-23T10:55:22.505Z",
+      "lastError": null,
+      "trendTitle": "پیامک تبریک روز پدر",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+      "trendKeywords": [
+        "پیامک",
+        "تبریک",
+        "روز",
+        "پدر"
+      ],
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T10:55:22.505Z"
+    },
+    "اقدامات مهم دولت برای حمایت از معیشت مردم": {
+      "query": "اقدامات مهم دولت برای حمایت از معیشت مردم",
+      "normalized": "اقدامات مهم دولت برای حمایت از معیشت مردم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T10:54:37.045Z",
+      "lastAttemptAt": "2026-12-23T10:55:22.505Z",
+      "lastError": null,
+      "trendTitle": "معیشت",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 23 Dec 2026 02:00:00 -0800",
+      "trendKeywords": [
+        "معیشت"
+      ],
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T10:55:22.505Z"
+    },
+    "تن نحیف کالابرگ": {
+      "query": "تن ِنحیف‌کالابرگ",
+      "normalized": "تن نحیف کالابرگ",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T10:54:37.045Z",
+      "lastAttemptAt": "2026-12-23T10:55:22.505Z",
+      "lastError": null,
+      "trendTitle": "معیشت",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 23 Dec 2026 02:00:00 -0800",
+      "trendKeywords": [
+        "معیشت"
+      ],
+      "lastTrendSeenAt": "2026-12-23T10:54:37.045Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T10:55:22.505Z"
     }
   },
   "items": {
@@ -45680,97 +45623,6 @@
       "lastTrendMatchedAt": "2026-12-15T03:56:05.711Z",
       "commentMetricHistory": []
     },
-    "YTXIeFo": {
-      "video_code": "YTXIeFo",
-      "title": "طنز افشین - مسئول سوخت رسانی جهنم",
-      "sender_name": "فقط برای خنده (only for laugh)",
-      "category_id": 6,
-      "duration": 22,
-      "visit_count": 54,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-21T18:14:32.129Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-18T00:05:09.314Z",
-          "value": 51
-        },
-        {
-          "at": "2026-12-18T01:25:07.636Z",
-          "value": 51
-        },
-        {
-          "at": "2026-12-18T03:25:04.639Z",
-          "value": 51
-        },
-        {
-          "at": "2026-12-18T04:45:12.747Z",
-          "value": 51
-        },
-        {
-          "at": "2026-12-21T16:54:48.991Z",
-          "value": 54
-        },
-        {
-          "at": "2026-12-21T18:14:32.129Z",
-          "value": 54
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "جایگاه سوخت",
-          "trendTitle": "جایگاه سوخت",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 8 Dec 2026 05:00:00 -0800",
-          "trendKeywords": [
-            "جایگاه",
-            "سوخت"
-          ],
-          "page": 1
-        },
-        {
-          "query": "سوخت",
-          "trendTitle": "سوخت",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 16 Dec 2026 21:20:00 -0800",
-          "trendKeywords": [
-            "سوخت"
-          ],
-          "page": 1
-        },
-        {
-          "query": "آرش افشین",
-          "trendTitle": "آرش افشین",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 17 Dec 2026 11:30:00 -0800",
-          "trendKeywords": [
-            "آرش",
-            "افشین"
-          ],
-          "page": 1
-        },
-        {
-          "query": "افشین قطبی",
-          "trendTitle": "افشین قطبی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 21 Dec 2026 08:30:00 -0800",
-          "trendKeywords": [
-            "افشین",
-            "قطبی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-21T18:14:52.319Z",
-      "commentMetricHistory": []
-    },
     "U1nM3Xd": {
       "video_code": "U1nM3Xd",
       "title": "قسمت سوم،رفتن به کما، داستان قهرمانی بنام دیاکو که در اتش سوخت ولی سه نفر رو قهرمانانه نجات داد",
@@ -47457,63 +47309,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-17T10:45:22.348Z",
-      "commentMetricHistory": []
-    },
-    "mCmC872": {
-      "video_code": "mCmC872",
-      "title": "فیلم ترسناک صدا 2025 The Sound دوبله فارسی.mp4",
-      "sender_name": "AZKURDAN",
-      "category_id": 3,
-      "duration": 6121,
-      "visit_count": 54,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:16.755Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T14:16:22.152Z",
-          "value": 30
-        },
-        {
-          "at": "2026-12-19T08:41:24.292Z",
-          "value": 54
-        },
-        {
-          "at": "2026-12-19T09:45:16.755Z",
-          "value": 54
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "1405091713413999639271970.mp4",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 8 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 5
-        },
-        {
-          "query": "found",
-          "trendTitle": "found",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 18 Dec 2026 23:40:00 -0800",
-          "trendKeywords": [
-            "found"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.921Z",
       "commentMetricHistory": []
     },
     "M5Jonp4": {
@@ -54104,82 +53899,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-08T18:37:23.202Z"
     },
-    "5CYMLbO": {
-      "video_code": "5CYMLbO",
-      "title": "سریال خارجی یاگاقسمت ۷بازیرنویس فارسی",
-      "sender_name": "امیرسالم",
-      "category_id": 3,
-      "duration": 1708,
-      "visit_count": 18,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T18:37:01.856Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T18:37:01.856Z",
-          "value": 18
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 8 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T18:37:23.202Z"
-    },
-    "05OVNiO": {
-      "video_code": "05OVNiO",
-      "title": "سریال روانکاو فصل 2 قسمت 12",
-      "sender_name": "پاتوق",
-      "category_id": 3,
-      "duration": 2485,
-      "visit_count": 18,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T18:37:01.856Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T18:37:01.856Z",
-          "value": 18
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 8 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T18:37:23.202Z"
-    },
     "FlGmOKQ": {
       "video_code": "FlGmOKQ",
       "title": "قسمت ۲۳ سریال پاکستانی راه فراموش با زیرنویس فارسی",
@@ -54500,44 +54219,6 @@
             "مدیرکل"
           ],
           "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T18:37:23.203Z"
-    },
-    "stm3g8M": {
-      "video_code": "stm3g8M",
-      "title": "سریال هوش مصنوعی بازگشت فرمانروای خاکستری قسمت",
-      "sender_name": "فیلو فیلو",
-      "category_id": 3,
-      "duration": 229,
-      "visit_count": 18,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T18:37:06.542Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T18:37:06.542Z",
-          "value": 18
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 8 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 9
         }
       ],
       "lastTrendMatchedAt": "2026-12-08T18:37:23.203Z"
@@ -55179,44 +54860,6 @@
             "مدیرکل"
           ],
           "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T18:37:23.205Z"
-    },
-    "wIfJTYK": {
-      "video_code": "wIfJTYK",
-      "title": "کلیپ سریال پاکستانی نشتر بازیرنویس فارسی قسمت ۳۶",
-      "sender_name": "arman",
-      "category_id": 3,
-      "duration": 2253,
-      "visit_count": 18,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T18:37:18.985Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T18:37:18.985Z",
-          "value": 18
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 8 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 14
         }
       ],
       "lastTrendMatchedAt": "2026-12-08T18:37:23.205Z"
@@ -56283,43 +55926,6 @@
         {
           "at": "2026-12-08T19:57:56.594Z",
           "value": 679
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "51",
-          "trendTitle": "51",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 8 Dec 2026 11:20:00 -0800",
-          "trendKeywords": [
-            "51"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T19:58:19.701Z"
-    },
-    "q4CvwR3": {
-      "video_code": "q4CvwR3",
-      "title": "فانل اسپرسوساز گتر مدل 51",
-      "sender_name": "آفِرچین | شکار تخفیف های واقعی",
-      "category_id": 25,
-      "duration": 12,
-      "visit_count": 18,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T19:57:56.594Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T19:57:56.594Z",
-          "value": 18
         }
       ],
       "playMetricHistory": [],
@@ -59496,43 +59102,6 @@
         {
           "at": "2026-12-09T06:17:07.502Z",
           "value": 19
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "ریاض",
-          "trendTitle": "ریاض",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 8 Dec 2026 21:40:00 -0800",
-          "trendKeywords": [
-            "ریاض"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T06:17:20.445Z"
-    },
-    "kTBa4Yr": {
-      "video_code": "kTBa4Yr",
-      "title": "جوابش چند میشه؟/ریاضی/پاسخ/پرسش",
-      "sender_name": "parsa games gaming",
-      "category_id": 7,
-      "duration": 10,
-      "visit_count": 18,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T06:17:07.502Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T06:17:07.502Z",
-          "value": 18
         }
       ],
       "playMetricHistory": [],
@@ -68779,86 +68348,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-09T17:38:30.425Z"
     },
-    "m13NoNc": {
-      "video_code": "m13NoNc",
-      "title": "کلیپ تبریک تولد دختر آذر ماهی / دختر آذر ماهی جان تولدت مبارک عزیزم",
-      "sender_name": "کلیپ عاشقانه و کلیپ تولد",
-      "category_id": 28,
-      "duration": 56,
-      "visit_count": 36,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T01:56:16.923Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T17:37:51.135Z",
-          "value": 28
-        },
-        {
-          "at": "2026-12-10T19:16:06.070Z",
-          "value": 29
-        },
-        {
-          "at": "2026-12-15T20:36:09.324Z",
-          "value": 36
-        },
-        {
-          "at": "2026-12-15T21:55:39.569Z",
-          "value": 36
-        },
-        {
-          "at": "2026-12-16T00:35:59.968Z",
-          "value": 36
-        },
-        {
-          "at": "2026-12-16T01:56:16.923Z",
-          "value": 36
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "آنر",
-          "trendTitle": "آنر",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 09:10:00 -0800",
-          "trendKeywords": [
-            "آنر"
-          ],
-          "page": 2
-        },
-        {
-          "query": "تقویم آذر",
-          "trendTitle": "تقویم آذر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 10 Dec 2026 09:30:00 -0800",
-          "trendKeywords": [
-            "تقویم",
-            "آذر"
-          ],
-          "page": 4
-        },
-        {
-          "query": "جان استونز",
-          "trendTitle": "جان استونز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 15 Dec 2026 12:00:00 -0800",
-          "trendKeywords": [
-            "جان",
-            "استونز"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-16T01:56:32.094Z",
-      "commentMetricHistory": []
-    },
     "3AnlR0m": {
       "video_code": "3AnlR0m",
       "title": "سریال کره ای عشق در لباس مبدل قسمت آخر (۱۲) زیر نویس فارسی",
@@ -68946,43 +68435,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-10T07:46:55.065Z"
-    },
-    "cYFPuxN": {
-      "video_code": "cYFPuxN",
-      "title": "سریال دکستر : گناه اصلی قسمت ۱۰ (آخر) با زیرنویس فارسی",
-      "sender_name": "پرشین فیلم",
-      "category_id": 3,
-      "duration": 2878,
-      "visit_count": 18,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T17:37:57.497Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T17:37:57.497Z",
-          "value": 18
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "آنر",
-          "trendTitle": "آنر",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 09:10:00 -0800",
-          "trendKeywords": [
-            "آنر"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T17:38:30.427Z"
     },
     "AzXPOVW": {
       "video_code": "AzXPOVW",
@@ -69957,43 +69409,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-10T17:56:38.962Z"
-    },
-    "gNqN5Ot": {
-      "video_code": "gNqN5Ot",
-      "title": "انیمه هفت گناه کبیره چهار شوالیه آخر زمانی قسمت اول",
-      "sender_name": "عباس",
-      "category_id": 21,
-      "duration": 1366,
-      "visit_count": 18,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T17:38:15.711Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T17:38:15.711Z",
-          "value": 18
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "آنر",
-          "trendTitle": "آنر",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 09:10:00 -0800",
-          "trendKeywords": [
-            "آنر"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T17:38:30.431Z"
     },
     "hpCAmMG": {
       "video_code": "hpCAmMG",
@@ -74511,43 +73926,6 @@
       "lastTrendMatchedAt": "2026-12-18T01:25:26.250Z",
       "commentMetricHistory": []
     },
-    "7NtQ8DL": {
-      "video_code": "7NtQ8DL",
-      "title": "خلاصه بازی چادرملو اردکان 2 - مس شهربابک 2",
-      "sender_name": "شیرزاد TV",
-      "category_id": 11,
-      "duration": 334,
-      "visit_count": 18,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-10T01:29:43.620Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T01:29:43.620Z",
-          "value": 18
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بازی",
-          "trendTitle": "بازی های امروز",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 9 Dec 2026 13:50:00 -0800",
-          "trendKeywords": [
-            "بازی"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-10T01:29:53.847Z"
-    },
     "2C65MiB": {
       "video_code": "2C65MiB",
       "title": "سریال بازی تاج و تخت فصل ۱ قسمت ۱",
@@ -76779,80 +76157,6 @@
         {
           "at": "2026-12-10T01:29:51.595Z",
           "value": 31
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بازی",
-          "trendTitle": "بازی های امروز",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 9 Dec 2026 13:50:00 -0800",
-          "trendKeywords": [
-            "بازی"
-          ],
-          "page": 14
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-10T01:29:53.850Z"
-    },
-    "uBh2T2o": {
-      "video_code": "uBh2T2o",
-      "title": "🌸🌟🌸ANIME SAKURA زن جذاب ژاپن انیمه دختر عاشق ساز بازی زیبا موزیک موسیقی عشق بامزه هنر جدید زندگی",
-      "sender_name": "🌸🌟🌸 ANIME SAKURA ALL STARS 🌸🌟🌸",
-      "category_id": 9,
-      "duration": 10,
-      "visit_count": 18,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-10T01:29:51.595Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T01:29:51.595Z",
-          "value": 18
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بازی",
-          "trendTitle": "بازی های امروز",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 9 Dec 2026 13:50:00 -0800",
-          "trendKeywords": [
-            "بازی"
-          ],
-          "page": 14
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-10T01:29:53.850Z"
-    },
-    "j210aMD": {
-      "video_code": "j210aMD",
-      "title": "🌸🌟🌸ANIME SAKURA زن جذاب ژاپن انیمه دختر عاشق ساز بازی زیبا موزیک موسیقی عشق بامزه هنر جدید زندگی",
-      "sender_name": "🌸🌟🌸 ANIME SAKURA ALL STARS 🌸🌟🌸",
-      "category_id": 9,
-      "duration": 10,
-      "visit_count": 18,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-10T01:29:51.595Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T01:29:51.595Z",
-          "value": 18
         }
       ],
       "playMetricHistory": [],
@@ -96790,44 +96094,6 @@
       "lastTrendMatchedAt": "2026-12-22T04:20:26.132Z",
       "commentMetricHistory": []
     },
-    "XmIN238": {
-      "video_code": "XmIN238",
-      "title": "روز زن نزدیکه ها حواستون باشه خلاصه 🤣",
-      "sender_name": "کهکشان سرگرمی",
-      "category_id": 28,
-      "duration": 59,
-      "visit_count": 36,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T05:26:28.760Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T05:26:28.760Z",
-          "value": 36
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 15
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T05:26:33.004Z"
-    },
     "22N6f29": {
       "video_code": "22N6f29",
       "title": "ولاد و نیکی - اولین روز مدرسه",
@@ -113695,44 +112961,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-12T15:26:39.287Z"
     },
-    "IYGYpz6": {
-      "video_code": "IYGYpz6",
-      "title": "آیا خطاب به غیر خدا در نماز جایز است؟",
-      "sender_name": "محمد سیروس",
-      "category_id": 8,
-      "duration": 110,
-      "visit_count": 36,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T15:26:23.999Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T15:26:23.999Z",
-          "value": 36
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "آیا تعطیل",
-          "trendTitle": "آیا فردا تعطیل است",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 06:20:00 -0800",
-          "trendKeywords": [
-            "آیا",
-            "تعطیل"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T15:26:39.287Z"
-    },
     "UeKvL88": {
       "video_code": "UeKvL88",
       "title": "طنز خنده دار وقتی گچکارا کارو تعطیل می کنند",
@@ -115811,44 +115039,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-18T01:25:26.253Z",
       "commentMetricHistory": []
-    },
-    "wqRHMTa": {
-      "video_code": "wqRHMTa",
-      "title": "آموزش ساخت اسلایم جدیداسلایم بازی اسلایم کودکانه کالرفول سرگرمی اسلایم پمپی کودک اسلایم طولانی",
-      "sender_name": "فیلم باز",
-      "category_id": 6,
-      "duration": 1139,
-      "visit_count": 36,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T20:36:25.066Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T20:36:25.066Z",
-          "value": 36
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بازی injustice",
-          "trendTitle": "بازی injustice 3",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 12:00:00 -0800",
-          "trendKeywords": [
-            "بازی",
-            "injustice"
-          ],
-          "page": 15
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T20:36:26.210Z"
     },
     "inZThBw": {
       "video_code": "inZThBw",
@@ -150288,45 +149478,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-15T04:36:07.174Z"
     },
-    "Ooe0DRX": {
-      "video_code": "Ooe0DRX",
-      "title": "آهنگ گناهی ندارم محسن یگانه",
-      "sender_name": "کلیپ موسیقی",
-      "category_id": 9,
-      "duration": 53,
-      "visit_count": 36,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-15T03:16:08.608Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T03:16:08.608Z",
-          "value": 36
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محسن رضایی",
-          "trendTitle": "محسن رضایی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 18:50:00 -0800",
-          "trendKeywords": [
-            "محسن",
-            "رضایی"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T03:16:19.627Z"
-    },
     "gfK3FGh": {
       "video_code": "gfK3FGh",
       "title": "حرکات ریتمیک و زیبای محسن فرجی با آهنگ زیبای شادمهر",
@@ -156168,49 +155319,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-15T11:56:14.361Z"
     },
-    "LmtZj1W": {
-      "video_code": "LmtZj1W",
-      "title": "سریال پاکستانی نشتر قسمت ۲۷ زیر نویس فارسی 2026",
-      "sender_name": "جعبه ای اسرار",
-      "category_id": 3,
-      "duration": 2287,
-      "visit_count": 36,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-15T11:56:00.783Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T10:36:07.675Z",
-          "value": 36
-        },
-        {
-          "at": "2026-12-15T11:56:00.783Z",
-          "value": 36
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "قیمت لیر",
-          "trendTitle": "قیمت لیر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 15 Dec 2026 02:10:00 -0800",
-          "trendKeywords": [
-            "قیمت",
-            "لیر"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T11:56:14.361Z"
-    },
     "LWyR55f": {
       "video_code": "LWyR55f",
       "title": "سریال هندی داستان ناگفته قسمت ۱۰۸ زیر نویس فارسی",
@@ -157717,45 +156825,6 @@
         {
           "at": "2026-12-15T10:36:11.350Z",
           "value": 38
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "قیمت لیر",
-          "trendTitle": "قیمت لیر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 15 Dec 2026 02:10:00 -0800",
-          "trendKeywords": [
-            "قیمت",
-            "لیر"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T10:36:16.507Z"
-    },
-    "VhP3Y4j": {
-      "video_code": "VhP3Y4j",
-      "title": "مینی سریال چینی مقدر شده ققنوس باشی قسمت ۲۱ زیر نویس فارسی ۲۰۲۶",
-      "sender_name": "جعبه ای اسرار",
-      "category_id": 3,
-      "duration": 1136,
-      "visit_count": 36,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-15T10:36:11.350Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T10:36:11.350Z",
-          "value": 36
         }
       ],
       "playMetricHistory": [],
@@ -170124,44 +169193,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-16T04:59:10.730Z"
     },
-    "v0EEbNF": {
-      "video_code": "v0EEbNF",
-      "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم باز از ما حمایت کنید (490)",
-      "sender_name": "فیلو باز",
-      "category_id": 21,
-      "duration": 8,
-      "visit_count": 36,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T04:58:37.099Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-16T04:58:37.099Z",
-          "value": 36
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "حمایت",
-          "trendTitle": "حمایت",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 15 Dec 2026 20:40:00 -0800",
-          "trendKeywords": [
-            "حمایت"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-16T04:59:10.730Z"
-    },
     "ovE6hEp": {
       "video_code": "ovE6hEp",
       "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم باز از ما حمایت کنید (433)",
@@ -174781,53 +173812,6 @@
         {
           "at": "2026-12-16T12:16:13.132Z",
           "value": 82
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "قیمت درهم",
-          "trendTitle": "قیمت درهم",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 16 Dec 2026 01:10:00 -0800",
-          "trendKeywords": [
-            "قیمت",
-            "درهم"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-16T12:16:34.572Z"
-    },
-    "9mE2yGT": {
-      "video_code": "9mE2yGT",
-      "title": "سریال پاکستانی راز عشق دیگر قسمت ۱ | زیرنویس فارسی | درام",
-      "sender_name": "🎀🍷 Negin 🍷🎀",
-      "category_id": 3,
-      "duration": 2200,
-      "visit_count": 36,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T12:16:13.132Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-16T09:36:05.053Z",
-          "value": 36
-        },
-        {
-          "at": "2026-12-16T10:55:55.582Z",
-          "value": 36
-        },
-        {
-          "at": "2026-12-16T12:16:13.132Z",
-          "value": 36
         }
       ],
       "playMetricHistory": [],
@@ -196221,48 +195205,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-18T14:25:19.824Z"
     },
-    "liWOKtN": {
-      "video_code": "liWOKtN",
-      "title": "فیلم دستگیری در حین سرقت Caught Stealing 2025 زیرنویس چسبیده",
-      "sender_name": "فیلو باز",
-      "category_id": 3,
-      "duration": 6076,
-      "visit_count": 36,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T14:25:01.372Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-18T13:05:16.423Z",
-          "value": 36
-        },
-        {
-          "at": "2026-12-18T14:25:01.372Z",
-          "value": 36
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دستگیری",
-          "trendTitle": "دستگیری",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 18 Dec 2026 04:30:00 -0800",
-          "trendKeywords": [
-            "دستگیری"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-18T14:25:19.824Z"
-    },
     "VhllFVi": {
       "video_code": "VhllFVi",
       "title": "طنز خنده دار دستگیری مجرم",
@@ -196596,49 +195538,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-18T16:26:12.154Z"
-    },
-    "WnTPHxC": {
-      "video_code": "WnTPHxC",
-      "title": "مداحی کربلایی احسان لطفی :📜ای غرور آفرین؛خوشگل و مه جبین❤️",
-      "sender_name": "AMIR",
-      "category_id": 8,
-      "duration": 127,
-      "visit_count": 36,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T18:06:53.222Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-18T16:45:26.788Z",
-          "value": 36
-        },
-        {
-          "at": "2026-12-18T18:06:53.222Z",
-          "value": 36
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "احسان محروقی",
-          "trendTitle": "احسان محروقی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 18 Dec 2026 08:10:00 -0800",
-          "trendKeywords": [
-            "احسان",
-            "محروقی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-18T18:07:38.629Z"
     },
     "39MR8lr": {
       "video_code": "39MR8lr",
@@ -201594,44 +200493,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-22T05:04:50.257Z"
-    },
-    "IvtLCzI": {
-      "video_code": "IvtLCzI",
-      "title": "سریال پرسی جکسون و المپ نشینان Percy Jackson and the Olympians فصل ۳ قسمت ۳ زیرنویس فارسی",
-      "sender_name": "امیرسالم",
-      "category_id": 3,
-      "duration": 2799,
-      "visit_count": 36,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:07:18.186Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-19T09:07:18.186Z",
-          "value": 36
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "تلماسه ۳",
-          "trendTitle": "تلماسه ۳",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 19 Dec 2026 00:30:00 -0800",
-          "trendKeywords": [
-            "تلماسه"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-19T09:07:31.976Z"
     },
     "bHK3dKF": {
       "video_code": "bHK3dKF",
@@ -209295,49 +208156,6 @@
             "خلیفه"
           ],
           "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-20T17:34:55.359Z"
-    },
-    "gIoZLFS": {
-      "video_code": "gIoZLFS",
-      "title": "سریال خلیفه قسمت 113 (دوبله فارسی)",
-      "sender_name": "کنترل فرآیند پاسارگاد ✅",
-      "category_id": 3,
-      "duration": 2709,
-      "visit_count": 54,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T17:34:38.741Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-20T16:25:27.443Z",
-          "value": 54
-        },
-        {
-          "at": "2026-12-20T17:34:38.741Z",
-          "value": 54
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمد خلیفه",
-          "trendTitle": "محمد خلیفه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 20 Dec 2026 08:00:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "خلیفه"
-          ],
-          "page": 2
         }
       ],
       "lastTrendMatchedAt": "2026-12-20T17:34:55.359Z"
@@ -225103,10 +223921,10 @@
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "category_id": 28,
       "duration": 10,
-      "visit_count": 115,
-      "create_date": "8 ساعت پیش",
-      "styled_create_date": "8 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-22T22:34:22.175Z",
+      "visit_count": 520,
+      "create_date": "20 ساعت پیش",
+      "styled_create_date": "20 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -225127,6 +223945,10 @@
         {
           "at": "2026-12-22T22:34:22.175Z",
           "value": 115
+        },
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 520
         }
       ],
       "playMetricHistory": [],
@@ -225145,9 +223967,22 @@
             "پدر"
           ],
           "page": 1
+        },
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T22:34:42.929Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "j6EGpzj": {
       "video_code": "j6EGpzj",
@@ -226040,10 +224875,10 @@
       "sender_name": "امیر",
       "category_id": 28,
       "duration": 117,
-      "visit_count": 1,
-      "create_date": "3 ساعت پیش",
-      "styled_create_date": "3 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-22T22:34:23.470Z",
+      "visit_count": 18,
+      "create_date": "15 ساعت پیش",
+      "styled_create_date": "15 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.352Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -226060,6 +224895,10 @@
         {
           "at": "2026-12-22T22:34:23.470Z",
           "value": 1
+        },
+        {
+          "at": "2026-12-23T10:55:04.352Z",
+          "value": 18
         }
       ],
       "playMetricHistory": [],
@@ -226078,9 +224917,22 @@
             "پدر"
           ],
           "page": 1
+        },
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T22:34:42.930Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
     },
     "WYFtUNY": {
       "video_code": "WYFtUNY",
@@ -226950,45 +225802,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-22T22:15:08.111Z"
     },
-    "soLJRal": {
-      "video_code": "soLJRal",
-      "title": "✅فرشته زمینی مادرم😍 پیشاپیش مادرجانم روزت مبارک.",
-      "sender_name": "🌺ثریا 🌺",
-      "category_id": 28,
-      "duration": 26,
-      "visit_count": 54,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-22T22:14:43.391Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-22T22:14:43.391Z",
-          "value": 54
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "روزت مبارک",
-          "trendTitle": "روزت مبارک",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 22 Dec 2026 10:00:00 -0800",
-          "trendKeywords": [
-            "روزت",
-            "مبارک"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-22T22:15:08.112Z"
-    },
     "DVmbmLV": {
       "video_code": "DVmbmLV",
       "title": "کلیپ تبریک روز مادر / مادر عزیزم روزت مبارک",
@@ -227205,10 +226018,10 @@
       "sender_name": "❤ کافه سرگرمی❤",
       "category_id": 28,
       "duration": 11,
-      "visit_count": 33,
-      "create_date": "1 ساعت پیش",
-      "styled_create_date": "1 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-22T22:34:22.175Z",
+      "visit_count": 79,
+      "create_date": "13 ساعت پیش",
+      "styled_create_date": "13 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -227217,6 +226030,10 @@
         {
           "at": "2026-12-22T22:34:22.175Z",
           "value": 33
+        },
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 79
         }
       ],
       "playMetricHistory": [],
@@ -227235,9 +226052,22 @@
             "پدر"
           ],
           "page": 1
+        },
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T22:34:42.929Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "JIowigm": {
       "video_code": "JIowigm",
@@ -227245,10 +226075,10 @@
       "sender_name": "❤ کافه سرگرمی❤",
       "category_id": 6,
       "duration": 14,
-      "visit_count": 74,
-      "create_date": "9 ساعت پیش",
-      "styled_create_date": "9 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T06:55:06.040Z",
+      "visit_count": 90,
+      "create_date": "13 ساعت پیش",
+      "styled_create_date": "13 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -227265,6 +226095,10 @@
         {
           "at": "2026-12-23T06:55:06.040Z",
           "value": 74
+        },
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 90
         }
       ],
       "playMetricHistory": [],
@@ -227294,9 +226128,22 @@
             "۱۴۰۵"
           ],
           "page": 1
+        },
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T06:55:18.212Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "NdI0sAq": {
       "video_code": "NdI0sAq",
@@ -227384,10 +226231,10 @@
       "sender_name": "دنیای فیلم",
       "category_id": 28,
       "duration": 19,
-      "visit_count": 20,
-      "create_date": "1 ساعت پیش",
-      "styled_create_date": "1 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-22T22:34:22.175Z",
+      "visit_count": 62,
+      "create_date": "13 ساعت پیش",
+      "styled_create_date": "13 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -227396,6 +226243,10 @@
         {
           "at": "2026-12-22T22:34:22.175Z",
           "value": 20
+        },
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 62
         }
       ],
       "playMetricHistory": [],
@@ -227414,9 +226265,22 @@
             "پدر"
           ],
           "page": 1
+        },
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T22:34:42.929Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "th9EHjf": {
       "video_code": "th9EHjf",
@@ -227454,46 +226318,6 @@
             "پدر"
           ],
           "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-22T22:34:42.929Z"
-    },
-    "R4poqIH": {
-      "video_code": "R4poqIH",
-      "title": "تبریک روز پدر و روز مرد",
-      "sender_name": "گوشی باز",
-      "category_id": 28,
-      "duration": 11,
-      "visit_count": 1,
-      "create_date": "8 دقیقه پیش ",
-      "styled_create_date": "8 دقیقه پیش ",
-      "lastMetricsFetchedAt": "2026-12-22T22:34:23.470Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-22T22:34:23.470Z",
-          "value": 1
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فیلم روز پدر",
-          "trendTitle": "فیلم روز پدر",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 22 Dec 2026 09:40:00 -0800",
-          "trendKeywords": [
-            "فیلم",
-            "روز",
-            "پدر"
-          ],
-          "page": 2
         }
       ],
       "lastTrendMatchedAt": "2026-12-22T22:34:42.929Z"
@@ -244107,45 +242931,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-23T06:35:18.577Z"
     },
-    "w9q4tDl": {
-      "video_code": "w9q4tDl",
-      "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم باز از ما حمایت کنید (610)",
-      "sender_name": "فیلو باز",
-      "category_id": 21,
-      "duration": 14,
-      "visit_count": 36,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T06:35:02.985Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-23T06:35:02.985Z",
-          "value": 36
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بانک باز",
-          "trendTitle": "امروز بانک ها باز است",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 22 Dec 2026 22:00:00 -0800",
-          "trendKeywords": [
-            "بانک",
-            "باز"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T06:35:18.577Z"
-    },
     "5nwbSjE": {
       "video_code": "5nwbSjE",
       "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم باز از ما حمایت کنید (670)",
@@ -249654,10 +248439,10 @@
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "category_id": 8,
       "duration": 8335,
-      "visit_count": 359,
+      "visit_count": 382,
       "create_date": "پریروز",
       "styled_create_date": "پریروز",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -249670,6 +248455,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 359
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 382
         }
       ],
       "playMetricHistory": [],
@@ -249689,17 +248478,17 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.484Z"
     },
     "apsNIDb": {
       "video_code": "apsNIDb",
       "title": "قسمت ۵۳۶ عروس_زیر نویس فارسی",
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "duration": 6048,
-      "visit_count": 588,
+      "visit_count": 589,
       "create_date": "5  روز پیش",
       "styled_create_date": "5  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -249712,6 +248501,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 588
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 589
         }
       ],
       "playMetricHistory": [],
@@ -249731,7 +248524,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.484Z"
     },
     "zAVuh35": {
       "video_code": "zAVuh35",
@@ -249739,10 +248532,10 @@
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "category_id": 3,
       "duration": 8082,
-      "visit_count": 649,
+      "visit_count": 653,
       "create_date": "4  روز پیش",
       "styled_create_date": "4  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -249755,6 +248548,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 649
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 653
         }
       ],
       "playMetricHistory": [],
@@ -249774,7 +248571,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.484Z"
     },
     "rTKmqrK": {
       "video_code": "rTKmqrK",
@@ -249782,10 +248579,10 @@
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "category_id": 3,
       "duration": 8400,
-      "visit_count": 958,
+      "visit_count": 971,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -249798,6 +248595,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 958
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 971
         }
       ],
       "playMetricHistory": [],
@@ -249817,7 +248618,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.484Z"
     },
     "ZS9YnTq": {
       "video_code": "ZS9YnTq",
@@ -249825,10 +248626,10 @@
       "sender_name": "جعبه ای اسرار",
       "category_id": 3,
       "duration": 2212,
-      "visit_count": 135,
+      "visit_count": 138,
       "create_date": "3  روز پیش",
       "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -249841,6 +248642,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 135
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 138
         }
       ],
       "playMetricHistory": [],
@@ -249860,17 +248665,17 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.484Z"
     },
     "uUNnxeK": {
       "video_code": "uUNnxeK",
       "title": "قسمت ۱۷ سریال چینی لیائو جای با زیر نویس فارسی",
       "sender_name": "خدیجه",
       "duration": 2504,
-      "visit_count": 70,
-      "create_date": "20 ساعت پیش",
-      "styled_create_date": "20 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "visit_count": 71,
+      "create_date": "21 ساعت پیش",
+      "styled_create_date": "21 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -249883,6 +248688,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 70
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 71
         }
       ],
       "playMetricHistory": [],
@@ -249902,7 +248711,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.484Z"
     },
     "daOX2Nj": {
       "video_code": "daOX2Nj",
@@ -249910,10 +248719,10 @@
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "category_id": 3,
       "duration": 8249,
-      "visit_count": 2961,
-      "create_date": "4  روز پیش",
-      "styled_create_date": "4  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "visit_count": 2975,
+      "create_date": "5  روز پیش",
+      "styled_create_date": "5  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -249926,6 +248735,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 2961
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 2975
         }
       ],
       "playMetricHistory": [],
@@ -249945,7 +248758,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.484Z"
     },
     "eSGg8Nu": {
       "video_code": "eSGg8Nu",
@@ -249956,7 +248769,7 @@
       "visit_count": 186,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -249969,6 +248782,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 186
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 186
         }
       ],
       "playMetricHistory": [],
@@ -249988,7 +248805,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.484Z"
     },
     "DRf2XHI": {
       "video_code": "DRf2XHI",
@@ -249996,10 +248813,10 @@
       "sender_name": "علی",
       "category_id": 3,
       "duration": 8249,
-      "visit_count": 1802,
-      "create_date": "4  روز پیش",
-      "styled_create_date": "4  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "visit_count": 1817,
+      "create_date": "5  روز پیش",
+      "styled_create_date": "5  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -250012,6 +248829,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 1802
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 1817
         }
       ],
       "playMetricHistory": [],
@@ -250031,7 +248852,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.484Z"
     },
     "TsNVSFY": {
       "video_code": "TsNVSFY",
@@ -250039,10 +248860,10 @@
       "sender_name": "Kon`nichiwa, anime no sekai",
       "category_id": 21,
       "duration": 1420,
-      "visit_count": 146,
+      "visit_count": 147,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250055,6 +248876,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 146
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 147
         }
       ],
       "playMetricHistory": [],
@@ -250074,7 +248899,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.485Z"
     },
     "q7twnvy": {
       "video_code": "q7twnvy",
@@ -250082,10 +248907,10 @@
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "category_id": 3,
       "duration": 2549,
-      "visit_count": 471,
+      "visit_count": 479,
       "create_date": "3  روز پیش",
       "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250098,6 +248923,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 471
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 479
         }
       ],
       "playMetricHistory": [],
@@ -250117,7 +248946,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.484Z"
     },
     "nbN0FQA": {
       "video_code": "nbN0FQA",
@@ -250125,10 +248954,10 @@
       "sender_name": "خدیجه",
       "category_id": 30,
       "duration": 682,
-      "visit_count": 35,
-      "create_date": "4 ساعت پیش",
-      "styled_create_date": "4 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "visit_count": 46,
+      "create_date": "5 ساعت پیش",
+      "styled_create_date": "5 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250141,6 +248970,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 35
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 46
         }
       ],
       "playMetricHistory": [],
@@ -250160,7 +248993,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.484Z"
     },
     "8Aqge1n": {
       "video_code": "8Aqge1n",
@@ -250168,10 +249001,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2142,
-      "visit_count": 495,
+      "visit_count": 497,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250184,6 +249017,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 495
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 497
         }
       ],
       "playMetricHistory": [],
@@ -250203,7 +249040,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.485Z"
     },
     "WNgvDqH": {
       "video_code": "WNgvDqH",
@@ -250211,10 +249048,10 @@
       "sender_name": "کنترل فرآیند پاسارگاد ✅",
       "category_id": 3,
       "duration": 1257,
-      "visit_count": 198,
+      "visit_count": 200,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250227,6 +249064,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 198
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 200
         }
       ],
       "playMetricHistory": [],
@@ -250246,7 +249087,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.485Z"
     },
     "qtbu5XV": {
       "video_code": "qtbu5XV",
@@ -250254,10 +249095,10 @@
       "sender_name": "کنترل فرآیند پاسارگاد ✅",
       "category_id": 3,
       "duration": 1349,
-      "visit_count": 189,
+      "visit_count": 191,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250270,6 +249111,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 189
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 191
         }
       ],
       "playMetricHistory": [],
@@ -250289,7 +249134,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.485Z"
     },
     "Ml4hfG2": {
       "video_code": "Ml4hfG2",
@@ -250297,10 +249142,10 @@
       "sender_name": "کنترل فرآیند پاسارگاد ✅",
       "category_id": 3,
       "duration": 1356,
-      "visit_count": 149,
+      "visit_count": 153,
       "create_date": "3  روز پیش",
       "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250313,6 +249158,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 149
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 153
         }
       ],
       "playMetricHistory": [],
@@ -250332,7 +249181,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.485Z"
     },
     "y7dxF6x": {
       "video_code": "y7dxF6x",
@@ -250340,10 +249189,10 @@
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "category_id": 3,
       "duration": 2565,
-      "visit_count": 107,
+      "visit_count": 113,
       "create_date": "3  روز پیش",
       "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250356,6 +249205,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 107
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 113
         }
       ],
       "playMetricHistory": [],
@@ -250375,7 +249228,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.484Z"
     },
     "AqhIySG": {
       "video_code": "AqhIySG",
@@ -250386,7 +249239,7 @@
       "visit_count": 94,
       "create_date": "2  روز پیش",
       "styled_create_date": "2  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250398,6 +249251,10 @@
         },
         {
           "at": "2026-12-23T09:34:58.135Z",
+          "value": 94
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
           "value": 94
         }
       ],
@@ -250418,7 +249275,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.485Z"
     },
     "jjLLpLZ": {
       "video_code": "jjLLpLZ",
@@ -250429,7 +249286,7 @@
       "visit_count": 205,
       "create_date": "3  روز پیش",
       "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250441,6 +249298,10 @@
         },
         {
           "at": "2026-12-23T09:34:59.460Z",
+          "value": 205
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
           "value": 205
         }
       ],
@@ -250461,7 +249322,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.485Z"
     },
     "i2A9uMa": {
       "video_code": "i2A9uMa",
@@ -250471,7 +249332,7 @@
       "visit_count": 85,
       "create_date": "پریروز",
       "styled_create_date": "پریروز",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -250483,6 +249344,10 @@
         },
         {
           "at": "2026-12-23T09:34:58.135Z",
+          "value": 85
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
           "value": 85
         }
       ],
@@ -250503,7 +249368,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.485Z"
     },
     "5AzEwnO": {
       "video_code": "5AzEwnO",
@@ -250511,10 +249376,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2410,
-      "visit_count": 11,
-      "create_date": "14 ساعت پیش",
-      "styled_create_date": "14 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "visit_count": 12,
+      "create_date": "16 ساعت پیش",
+      "styled_create_date": "16 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250527,6 +249392,10 @@
         {
           "at": "2026-12-23T09:34:59.460Z",
           "value": 11
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
+          "value": 12
         }
       ],
       "playMetricHistory": [],
@@ -250546,7 +249415,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.485Z"
     },
     "yhzYRLx": {
       "video_code": "yhzYRLx",
@@ -250554,10 +249423,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2430,
-      "visit_count": 163,
+      "visit_count": 167,
       "create_date": "2  روز پیش",
       "styled_create_date": "2  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250570,6 +249439,10 @@
         {
           "at": "2026-12-23T09:34:59.460Z",
           "value": 163
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
+          "value": 167
         }
       ],
       "playMetricHistory": [],
@@ -250589,7 +249462,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.485Z"
     },
     "bfjmCb2": {
       "video_code": "bfjmCb2",
@@ -250597,10 +249470,10 @@
       "sender_name": "خدیجه",
       "category_id": 3,
       "duration": 2440,
-      "visit_count": 10,
-      "create_date": "14 ساعت پیش",
-      "styled_create_date": "14 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "visit_count": 11,
+      "create_date": "16 ساعت پیش",
+      "styled_create_date": "16 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250613,6 +249486,10 @@
         {
           "at": "2026-12-23T09:34:59.460Z",
           "value": 10
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
+          "value": 11
         }
       ],
       "playMetricHistory": [],
@@ -250632,7 +249509,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.485Z"
     },
     "fvq7B7d": {
       "video_code": "fvq7B7d",
@@ -250640,10 +249517,10 @@
       "sender_name": "کنترل فرآیند پاسارگاد ✅",
       "category_id": 3,
       "duration": 1259,
-      "visit_count": 220,
+      "visit_count": 223,
       "create_date": "3  روز پیش",
       "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250656,6 +249533,10 @@
         {
           "at": "2026-12-23T09:34:59.460Z",
           "value": 220
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
+          "value": 223
         }
       ],
       "playMetricHistory": [],
@@ -250675,7 +249556,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "ivWiHhT": {
       "video_code": "ivWiHhT",
@@ -250683,10 +249564,10 @@
       "sender_name": "کنترل فرآیند پاسارگاد ✅",
       "category_id": 3,
       "duration": 1268,
-      "visit_count": 85,
+      "visit_count": 90,
       "create_date": "3  روز پیش",
       "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250699,6 +249580,10 @@
         {
           "at": "2026-12-23T09:34:59.460Z",
           "value": 85
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
+          "value": 90
         }
       ],
       "playMetricHistory": [],
@@ -250718,7 +249603,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "wOQfNYJ": {
       "video_code": "wOQfNYJ",
@@ -250729,7 +249614,7 @@
       "visit_count": 87,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250741,6 +249626,10 @@
         },
         {
           "at": "2026-12-23T09:34:59.460Z",
+          "value": 87
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
           "value": 87
         }
       ],
@@ -250761,7 +249650,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "BZNnHsE": {
       "video_code": "BZNnHsE",
@@ -250769,10 +249658,10 @@
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "category_id": 3,
       "duration": 8225,
-      "visit_count": 54,
+      "visit_count": 56,
       "create_date": "3  روز پیش",
       "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -250785,6 +249674,10 @@
         {
           "at": "2026-12-23T09:34:59.460Z",
           "value": 54
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
+          "value": 56
         }
       ],
       "playMetricHistory": [],
@@ -250804,7 +249697,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "lC4h8Mi": {
       "video_code": "lC4h8Mi",
@@ -250813,9 +249706,9 @@
       "category_id": 3,
       "duration": 2511,
       "visit_count": 7,
-      "create_date": "14 ساعت پیش",
-      "styled_create_date": "14 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "create_date": "16 ساعت پیش",
+      "styled_create_date": "16 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250828,6 +249721,10 @@
         {
           "at": "2026-12-23T09:34:59.460Z",
           "value": 7
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
+          "value": 7
         }
       ],
       "playMetricHistory": [],
@@ -250847,7 +249744,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "SVPrwuF": {
       "video_code": "SVPrwuF",
@@ -250856,9 +249753,9 @@
       "category_id": 3,
       "duration": 2378,
       "visit_count": 17,
-      "create_date": "14 ساعت پیش",
-      "styled_create_date": "14 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "create_date": "15 ساعت پیش",
+      "styled_create_date": "15 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250870,6 +249767,10 @@
         },
         {
           "at": "2026-12-23T09:34:59.460Z",
+          "value": 17
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
           "value": 17
         }
       ],
@@ -250890,7 +249791,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "q1HeFWQ": {
       "video_code": "q1HeFWQ",
@@ -250901,7 +249802,7 @@
       "visit_count": 28,
       "create_date": "4  روز پیش",
       "styled_create_date": "4  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -250913,6 +249814,10 @@
         },
         {
           "at": "2026-12-23T09:34:59.460Z",
+          "value": 28
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
           "value": 28
         }
       ],
@@ -250933,7 +249838,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "2RjJVdN": {
       "video_code": "2RjJVdN",
@@ -250941,10 +249846,10 @@
       "sender_name": "کافه فیلم واموزش 🫠",
       "category_id": 3,
       "duration": 2045,
-      "visit_count": 72,
+      "visit_count": 74,
       "create_date": "3  روز پیش",
       "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:00.056Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -250957,6 +249862,10 @@
         {
           "at": "2026-12-23T09:34:59.460Z",
           "value": 72
+        },
+        {
+          "at": "2026-12-23T10:55:00.056Z",
+          "value": 74
         }
       ],
       "playMetricHistory": [],
@@ -250976,7 +249885,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.485Z"
     },
     "VTuPObd": {
       "video_code": "VTuPObd",
@@ -250987,7 +249896,7 @@
       "visit_count": 46,
       "create_date": "3  روز پیش",
       "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:58.135Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251000,6 +249909,10 @@
         {
           "at": "2026-12-23T09:34:58.135Z",
           "value": 46
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
+          "value": 46
         }
       ],
       "playMetricHistory": [],
@@ -251019,7 +249932,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.779Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "csvRHfG": {
       "video_code": "csvRHfG",
@@ -251030,7 +249943,7 @@
       "visit_count": 185,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251042,6 +249955,10 @@
         },
         {
           "at": "2026-12-23T09:34:59.460Z",
+          "value": 185
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
           "value": 185
         }
       ],
@@ -251062,7 +249979,7 @@
           "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "6IwIc70": {
       "video_code": "6IwIc70",
@@ -251070,10 +249987,10 @@
       "sender_name": "جعبه ای اسرار",
       "category_id": 3,
       "duration": 2345,
-      "visit_count": 17,
+      "visit_count": 19,
       "create_date": "3  روز پیش",
       "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251086,6 +250003,10 @@
         {
           "at": "2026-12-23T09:34:59.460Z",
           "value": 17
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
+          "value": 19
         }
       ],
       "playMetricHistory": [],
@@ -251105,7 +250026,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "N07r9rk": {
       "video_code": "N07r9rk",
@@ -251116,7 +250037,7 @@
       "visit_count": 34,
       "create_date": "5  روز پیش",
       "styled_create_date": "5  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251128,6 +250049,10 @@
         },
         {
           "at": "2026-12-23T09:34:59.460Z",
+          "value": 34
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
           "value": 34
         }
       ],
@@ -251148,7 +250073,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.485Z"
     },
     "jYDyIC6": {
       "video_code": "jYDyIC6",
@@ -251157,9 +250082,9 @@
       "category_id": 3,
       "duration": 5898,
       "visit_count": 33,
-      "create_date": "2  روز پیش",
-      "styled_create_date": "2  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "create_date": "3  روز پیش",
+      "styled_create_date": "3  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251171,6 +250096,10 @@
         },
         {
           "at": "2026-12-23T09:34:59.460Z",
+          "value": 33
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
           "value": 33
         }
       ],
@@ -251191,7 +250120,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "3EyAdyq": {
       "video_code": "3EyAdyq",
@@ -251199,10 +250128,10 @@
       "sender_name": "کنترل فرآیند پاسارگاد ✅",
       "category_id": 3,
       "duration": 1454,
-      "visit_count": 405,
+      "visit_count": 407,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251215,6 +250144,10 @@
         {
           "at": "2026-12-23T09:34:59.460Z",
           "value": 405
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
+          "value": 407
         }
       ],
       "playMetricHistory": [],
@@ -251234,7 +250167,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "EJRzKBo": {
       "video_code": "EJRzKBo",
@@ -251242,10 +250175,10 @@
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "category_id": 3,
       "duration": 1993,
-      "visit_count": 637,
+      "visit_count": 639,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251258,6 +250191,10 @@
         {
           "at": "2026-12-23T09:34:59.460Z",
           "value": 637
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
+          "value": 639
         }
       ],
       "playMetricHistory": [],
@@ -251277,7 +250214,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "qEzGrww": {
       "video_code": "qEzGrww",
@@ -251288,7 +250225,7 @@
       "visit_count": 22,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251300,6 +250237,10 @@
         },
         {
           "at": "2026-12-23T09:34:59.460Z",
+          "value": 22
+        },
+        {
+          "at": "2026-12-23T10:55:01.476Z",
           "value": 22
         }
       ],
@@ -251320,7 +250261,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "gwyWEIj": {
       "video_code": "gwyWEIj",
@@ -251373,7 +250314,7 @@
       "visit_count": 16,
       "create_date": "4  روز پیش",
       "styled_create_date": "4  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:00.815Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:03.073Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251385,6 +250326,10 @@
         },
         {
           "at": "2026-12-23T09:35:00.815Z",
+          "value": 16
+        },
+        {
+          "at": "2026-12-23T10:55:03.073Z",
           "value": 16
         }
       ],
@@ -251405,7 +250350,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "U3BtpxT": {
       "video_code": "U3BtpxT",
@@ -251416,7 +250361,7 @@
       "visit_count": 43,
       "create_date": "5  روز پیش",
       "styled_create_date": "5  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:00.815Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:03.073Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -251429,6 +250374,10 @@
         {
           "at": "2026-12-23T09:35:00.815Z",
           "value": 43
+        },
+        {
+          "at": "2026-12-23T10:55:03.073Z",
+          "value": 43
         }
       ],
       "playMetricHistory": [],
@@ -251448,7 +250397,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "egEg7Fe": {
       "video_code": "egEg7Fe",
@@ -251459,7 +250408,7 @@
       "visit_count": 21,
       "create_date": "5  روز پیش",
       "styled_create_date": "5  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:00.815Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:03.073Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251471,6 +250420,10 @@
         },
         {
           "at": "2026-12-23T09:35:00.815Z",
+          "value": 21
+        },
+        {
+          "at": "2026-12-23T10:55:03.073Z",
           "value": 21
         }
       ],
@@ -251491,7 +250444,7 @@
           "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "wLTTixm": {
       "video_code": "wLTTixm",
@@ -251502,7 +250455,7 @@
       "visit_count": 13,
       "create_date": "4  روز پیش",
       "styled_create_date": "4  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:00.815Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:03.073Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251514,6 +250467,10 @@
         },
         {
           "at": "2026-12-23T09:35:00.815Z",
+          "value": 13
+        },
+        {
+          "at": "2026-12-23T10:55:03.073Z",
           "value": 13
         }
       ],
@@ -251534,7 +250491,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
     },
     "wAsEsxy": {
       "video_code": "wAsEsxy",
@@ -251584,7 +250541,7 @@
       "visit_count": 88,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251596,6 +250553,10 @@
         },
         {
           "at": "2026-12-23T09:35:02.354Z",
+          "value": 88
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
           "value": 88
         }
       ],
@@ -251616,7 +250577,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "GEGy2Vx": {
       "video_code": "GEGy2Vx",
@@ -251625,9 +250586,9 @@
       "category_id": 21,
       "duration": 1396,
       "visit_count": 12,
-      "create_date": "23 ساعت پیش",
-      "styled_create_date": "23 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251639,6 +250600,10 @@
         },
         {
           "at": "2026-12-23T09:35:02.354Z",
+          "value": 12
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
           "value": 12
         }
       ],
@@ -251659,7 +250624,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "8VAwi4U": {
       "video_code": "8VAwi4U",
@@ -251668,9 +250633,9 @@
       "category_id": 21,
       "duration": 1426,
       "visit_count": 17,
-      "create_date": "23 ساعت پیش",
-      "styled_create_date": "23 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251682,6 +250647,10 @@
         },
         {
           "at": "2026-12-23T09:35:02.354Z",
+          "value": 17
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
           "value": 17
         }
       ],
@@ -251702,7 +250671,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "bCOWkCP": {
       "video_code": "bCOWkCP",
@@ -251711,9 +250680,9 @@
       "category_id": 21,
       "duration": 1418,
       "visit_count": 16,
-      "create_date": "22 ساعت پیش",
-      "styled_create_date": "22 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "create_date": "23 ساعت پیش",
+      "styled_create_date": "23 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251725,6 +250694,10 @@
         },
         {
           "at": "2026-12-23T09:35:02.354Z",
+          "value": 16
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
           "value": 16
         }
       ],
@@ -251745,7 +250718,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "sdFTN9z": {
       "video_code": "sdFTN9z",
@@ -251754,9 +250727,9 @@
       "category_id": 21,
       "duration": 1422,
       "visit_count": 22,
-      "create_date": "22 ساعت پیش",
-      "styled_create_date": "22 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "create_date": "23 ساعت پیش",
+      "styled_create_date": "23 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251768,6 +250741,10 @@
         },
         {
           "at": "2026-12-23T09:35:02.354Z",
+          "value": 22
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
           "value": 22
         }
       ],
@@ -251788,7 +250765,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "zlCJ8wx": {
       "video_code": "zlCJ8wx",
@@ -251797,9 +250774,9 @@
       "category_id": 21,
       "duration": 1421,
       "visit_count": 14,
-      "create_date": "23 ساعت پیش",
-      "styled_create_date": "23 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251811,6 +250788,10 @@
         },
         {
           "at": "2026-12-23T09:35:02.354Z",
+          "value": 14
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
           "value": 14
         }
       ],
@@ -251831,7 +250812,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "E3PtXXn": {
       "video_code": "E3PtXXn",
@@ -251840,9 +250821,9 @@
       "category_id": 21,
       "duration": 1416,
       "visit_count": 14,
-      "create_date": "22 ساعت پیش",
-      "styled_create_date": "22 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251854,6 +250835,10 @@
         },
         {
           "at": "2026-12-23T09:35:02.354Z",
+          "value": 14
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
           "value": 14
         }
       ],
@@ -251874,7 +250859,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "JIuUuup": {
       "video_code": "JIuUuup",
@@ -251883,9 +250868,9 @@
       "category_id": 21,
       "duration": 1430,
       "visit_count": 16,
-      "create_date": "22 ساعت پیش",
-      "styled_create_date": "22 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251897,6 +250882,10 @@
         },
         {
           "at": "2026-12-23T09:35:02.354Z",
+          "value": 16
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
           "value": 16
         }
       ],
@@ -251917,7 +250906,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "weIf6pr": {
       "video_code": "weIf6pr",
@@ -251967,7 +250956,7 @@
       "visit_count": 105,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251979,6 +250968,10 @@
         },
         {
           "at": "2026-12-23T09:35:02.354Z",
+          "value": 105
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
           "value": 105
         }
       ],
@@ -251999,7 +250992,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "c7xlDnZ": {
       "video_code": "c7xlDnZ",
@@ -252010,7 +251003,7 @@
       "visit_count": 20,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -252022,6 +251015,10 @@
         },
         {
           "at": "2026-12-23T09:35:02.354Z",
+          "value": 20
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
           "value": 20
         }
       ],
@@ -252042,7 +251039,7 @@
           "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "dY1cuvZ": {
       "video_code": "dY1cuvZ",
@@ -252050,10 +251047,10 @@
       "sender_name": "کنترل فرآیند پاسارگاد ✅",
       "category_id": 3,
       "duration": 1324,
-      "visit_count": 570,
+      "visit_count": 572,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -252066,6 +251063,10 @@
         {
           "at": "2026-12-23T09:35:02.354Z",
           "value": 570
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
+          "value": 572
         }
       ],
       "playMetricHistory": [],
@@ -252085,7 +251086,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "o5CPzF7": {
       "video_code": "o5CPzF7",
@@ -252094,9 +251095,9 @@
       "category_id": 21,
       "duration": 1442,
       "visit_count": 14,
-      "create_date": "23 ساعت پیش",
-      "styled_create_date": "23 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -252108,6 +251109,10 @@
         },
         {
           "at": "2026-12-23T09:35:02.354Z",
+          "value": 14
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
           "value": 14
         }
       ],
@@ -252128,7 +251133,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "tIQyH0G": {
       "video_code": "tIQyH0G",
@@ -252136,10 +251141,10 @@
       "sender_name": "khandeetalk",
       "category_id": 6,
       "duration": 8536,
-      "visit_count": 541,
+      "visit_count": 545,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -252152,6 +251157,10 @@
         {
           "at": "2026-12-23T09:35:02.354Z",
           "value": 541
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
+          "value": 545
         }
       ],
       "playMetricHistory": [],
@@ -252171,7 +251180,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "jvwK448": {
       "video_code": "jvwK448",
@@ -252179,10 +251188,10 @@
       "sender_name": "جعبه ای اسرار",
       "category_id": 3,
       "duration": 2747,
-      "visit_count": 556,
+      "visit_count": 558,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -252195,6 +251204,10 @@
         {
           "at": "2026-12-23T09:35:02.354Z",
           "value": 556
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
+          "value": 558
         }
       ],
       "playMetricHistory": [],
@@ -252214,7 +251227,7 @@
           "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "fC7YmWo": {
       "video_code": "fC7YmWo",
@@ -252223,9 +251236,9 @@
       "category_id": 3,
       "duration": 2446,
       "visit_count": 3,
-      "create_date": "16 ساعت پیش",
-      "styled_create_date": "16 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "create_date": "17 ساعت پیش",
+      "styled_create_date": "17 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -252237,6 +251250,10 @@
         },
         {
           "at": "2026-12-23T09:35:02.354Z",
+          "value": 3
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
           "value": 3
         }
       ],
@@ -252257,7 +251274,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "WNg8kGN": {
       "video_code": "WNg8kGN",
@@ -252268,7 +251285,7 @@
       "visit_count": 7,
       "create_date": "2  روز پیش",
       "styled_create_date": "2  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -252280,6 +251297,10 @@
         },
         {
           "at": "2026-12-23T09:35:02.354Z",
+          "value": 7
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
           "value": 7
         }
       ],
@@ -252300,7 +251321,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "e0oqphF": {
       "video_code": "e0oqphF",
@@ -252308,10 +251329,10 @@
       "sender_name": "جعبه ای اسرار",
       "category_id": 3,
       "duration": 2450,
-      "visit_count": 15,
-      "create_date": "16 ساعت پیش",
-      "styled_create_date": "16 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "visit_count": 16,
+      "create_date": "17 ساعت پیش",
+      "styled_create_date": "17 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -252324,6 +251345,10 @@
         {
           "at": "2026-12-23T09:35:02.354Z",
           "value": 15
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
+          "value": 16
         }
       ],
       "playMetricHistory": [],
@@ -252343,7 +251368,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "zzXibSs": {
       "video_code": "zzXibSs",
@@ -252393,7 +251418,7 @@
       "visit_count": 27,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:03.585Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:06.152Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -252405,6 +251430,10 @@
         },
         {
           "at": "2026-12-23T09:35:03.585Z",
+          "value": 27
+        },
+        {
+          "at": "2026-12-23T10:55:06.152Z",
           "value": 27
         }
       ],
@@ -252425,7 +251454,7 @@
           "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "IDJDOi3": {
       "video_code": "IDJDOi3",
@@ -252436,7 +251465,7 @@
       "visit_count": 24,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:03.585Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:06.152Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -252448,6 +251477,10 @@
         },
         {
           "at": "2026-12-23T09:35:03.585Z",
+          "value": 24
+        },
+        {
+          "at": "2026-12-23T10:55:06.152Z",
           "value": 24
         }
       ],
@@ -252468,7 +251501,7 @@
           "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "JnucQk0": {
       "video_code": "JnucQk0",
@@ -252479,7 +251512,7 @@
       "visit_count": 19,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:03.585Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:06.152Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -252491,6 +251524,10 @@
         },
         {
           "at": "2026-12-23T09:35:03.585Z",
+          "value": 19
+        },
+        {
+          "at": "2026-12-23T10:55:06.152Z",
           "value": 19
         }
       ],
@@ -252511,7 +251548,7 @@
           "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "8d1sexw": {
       "video_code": "8d1sexw",
@@ -252522,7 +251559,7 @@
       "visit_count": 17,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:03.585Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:06.152Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -252535,6 +251572,10 @@
         {
           "at": "2026-12-23T09:35:03.585Z",
           "value": 17
+        },
+        {
+          "at": "2026-12-23T10:55:06.152Z",
+          "value": 17
         }
       ],
       "playMetricHistory": [],
@@ -252554,7 +251595,7 @@
           "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "UvvT30u": {
       "video_code": "UvvT30u",
@@ -252565,7 +251606,7 @@
       "visit_count": 21,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:03.585Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:06.152Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -252578,6 +251619,10 @@
         {
           "at": "2026-12-23T09:35:03.585Z",
           "value": 21
+        },
+        {
+          "at": "2026-12-23T10:55:06.152Z",
+          "value": 21
         }
       ],
       "playMetricHistory": [],
@@ -252597,7 +251642,7 @@
           "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "8nGoaJh": {
       "video_code": "8nGoaJh",
@@ -252605,53 +251650,10 @@
       "sender_name": "persian tube",
       "category_id": 3,
       "duration": 3413,
-      "visit_count": 20,
-      "create_date": "6  روز پیش",
-      "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:03.585Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-23T08:15:27.386Z",
-          "value": 20
-        },
-        {
-          "at": "2026-12-23T09:35:03.585Z",
-          "value": 20
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "قیمت لیر",
-          "trendTitle": "قیمت لیر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 22 Dec 2026 23:40:00 -0800",
-          "trendKeywords": [
-            "قیمت",
-            "لیر"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
-    },
-    "043N5N6": {
-      "video_code": "043N5N6",
-      "title": "سریال ارباب حلقه ها: حلقه های قدرت | فصل 3 | قسمت 3 | زیر نویس فارسی",
-      "sender_name": "persian tube",
-      "category_id": 3,
-      "duration": 3489,
       "visit_count": 21,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:03.585Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:06.152Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -252663,6 +251665,10 @@
         },
         {
           "at": "2026-12-23T09:35:03.585Z",
+          "value": 20
+        },
+        {
+          "at": "2026-12-23T10:55:06.152Z",
           "value": 21
         }
       ],
@@ -252683,7 +251689,54 @@
           "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
+    },
+    "043N5N6": {
+      "video_code": "043N5N6",
+      "title": "سریال ارباب حلقه ها: حلقه های قدرت | فصل 3 | قسمت 3 | زیر نویس فارسی",
+      "sender_name": "persian tube",
+      "category_id": 3,
+      "duration": 3489,
+      "visit_count": 21,
+      "create_date": "6  روز پیش",
+      "styled_create_date": "6  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:06.152Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T08:15:27.386Z",
+          "value": 20
+        },
+        {
+          "at": "2026-12-23T09:35:03.585Z",
+          "value": 21
+        },
+        {
+          "at": "2026-12-23T10:55:06.152Z",
+          "value": 21
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت لیر",
+          "trendTitle": "قیمت لیر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:40:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "لیر"
+          ],
+          "page": 5
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "MiyRz1q": {
       "video_code": "MiyRz1q",
@@ -252694,7 +251747,7 @@
       "visit_count": 18,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:03.585Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:06.152Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -252706,6 +251759,10 @@
         },
         {
           "at": "2026-12-23T09:35:03.585Z",
+          "value": 18
+        },
+        {
+          "at": "2026-12-23T10:55:06.152Z",
           "value": 18
         }
       ],
@@ -252726,7 +251783,7 @@
           "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "SOlknKs": {
       "video_code": "SOlknKs",
@@ -252737,7 +251794,7 @@
       "visit_count": 25,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:03.585Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:06.152Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -252749,6 +251806,10 @@
         },
         {
           "at": "2026-12-23T09:35:03.585Z",
+          "value": 25
+        },
+        {
+          "at": "2026-12-23T10:55:06.152Z",
           "value": 25
         }
       ],
@@ -252769,7 +251830,7 @@
           "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "soIfFD6": {
       "video_code": "soIfFD6",
@@ -252780,7 +251841,7 @@
       "visit_count": 24,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:03.585Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:06.152Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -252793,6 +251854,10 @@
         {
           "at": "2026-12-23T09:35:03.585Z",
           "value": 24
+        },
+        {
+          "at": "2026-12-23T10:55:06.152Z",
+          "value": 24
         }
       ],
       "playMetricHistory": [],
@@ -252812,7 +251877,7 @@
           "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "xiNZHBM": {
       "video_code": "xiNZHBM",
@@ -252823,7 +251888,7 @@
       "visit_count": 17,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:03.585Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:06.152Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -252835,6 +251900,10 @@
         },
         {
           "at": "2026-12-23T09:35:03.585Z",
+          "value": 17
+        },
+        {
+          "at": "2026-12-23T10:55:06.152Z",
           "value": 17
         }
       ],
@@ -252855,7 +251924,7 @@
           "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "e8ft4Xh": {
       "video_code": "e8ft4Xh",
@@ -252866,7 +251935,7 @@
       "visit_count": 42,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:03.585Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:06.152Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -252878,6 +251947,10 @@
         },
         {
           "at": "2026-12-23T09:35:03.585Z",
+          "value": 42
+        },
+        {
+          "at": "2026-12-23T10:55:06.152Z",
           "value": 42
         }
       ],
@@ -252898,7 +251971,7 @@
           "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "xS4A0GL": {
       "video_code": "xS4A0GL",
@@ -252909,7 +251982,7 @@
       "visit_count": 18,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:03.585Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:06.152Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -252921,6 +251994,10 @@
         },
         {
           "at": "2026-12-23T09:35:03.585Z",
+          "value": 18
+        },
+        {
+          "at": "2026-12-23T10:55:06.152Z",
           "value": 18
         }
       ],
@@ -252941,7 +252018,7 @@
           "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
     },
     "hWVcW7C": {
       "video_code": "hWVcW7C",
@@ -252952,7 +252029,7 @@
       "visit_count": 25,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:03.585Z",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:06.152Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -252964,6 +252041,10 @@
         },
         {
           "at": "2026-12-23T09:35:03.585Z",
+          "value": 25
+        },
+        {
+          "at": "2026-12-23T10:55:06.152Z",
           "value": 25
         }
       ],
@@ -252984,7 +252065,7 @@
           "page": 6
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.782Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "jdfjHH8": {
       "video_code": "jdfjHH8",
@@ -255638,45 +254719,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-23T08:15:39.623Z"
     },
-    "XWt8FzD": {
-      "video_code": "XWt8FzD",
-      "title": "سریال پاکستانی محبت قسمت ۱۷ زیر نویس فارسی 2026",
-      "sender_name": "جعبه ای اسرار",
-      "category_id": 3,
-      "duration": 2303,
-      "visit_count": 54,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T08:15:36.147Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-23T08:15:36.147Z",
-          "value": 54
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "قیمت لیر",
-          "trendTitle": "قیمت لیر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 22 Dec 2026 23:40:00 -0800",
-          "trendKeywords": [
-            "قیمت",
-            "لیر"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T08:15:39.623Z"
-    },
     "O0lHPWJ": {
       "video_code": "O0lHPWJ",
       "title": "سریال پاکستانی فرزندان خاک قسمت 22 زیر نویس فارسی 2026",
@@ -256152,9 +255194,9 @@
       "category_id": 1,
       "duration": 92,
       "visit_count": 1,
-      "create_date": "1 ساعت پیش",
-      "styled_create_date": "1 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:57.407Z",
+      "create_date": "3 ساعت پیش",
+      "styled_create_date": "3 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:54:58.470Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -256162,6 +255204,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-23T09:34:57.407Z",
+          "value": 1
+        },
+        {
+          "at": "2026-12-23T10:54:58.470Z",
           "value": 1
         }
       ],
@@ -256183,7 +255229,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.777Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.481Z"
     },
     "ylkDN37": {
       "video_code": "ylkDN37",
@@ -256192,9 +255238,9 @@
       "category_id": 21,
       "duration": 1428,
       "visit_count": 15,
-      "create_date": "23 ساعت پیش",
-      "styled_create_date": "23 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:35:02.354Z",
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -256202,6 +255248,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-23T09:35:02.354Z",
+          "value": 15
+        },
+        {
+          "at": "2026-12-23T10:55:04.638Z",
           "value": 15
         }
       ],
@@ -256222,7 +255272,7 @@
           "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.781Z"
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
     },
     "pnhqdRh": {
       "video_code": "pnhqdRh",
@@ -256907,8 +255957,1232 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-23T10:34:46.931Z"
+    },
+    "O86KXAV": {
+      "video_code": "O86KXAV",
+      "title": "سریال ترکی آسیه قسمت ۱۰ زیر نویس فارسی 2026",
+      "sender_name": "جعبه ای اسرار",
+      "category_id": 3,
+      "duration": 5995,
+      "visit_count": 13,
+      "create_date": "پریروز",
+      "styled_create_date": "پریروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:01.476Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:01.476Z",
+          "value": 13
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت لیر",
+          "trendTitle": "قیمت لیر",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:40:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "لیر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.486Z"
+    },
+    "nL7rvci": {
+      "video_code": "nL7rvci",
+      "title": "کارتون سه زیر فصل ۱ قسمت ۸ | قسمت هیجان انگیز | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1428,
+      "visit_count": 14,
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:04.638Z",
+          "value": 14
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت لیر",
+          "trendTitle": "قیمت لیر",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:40:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "لیر"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
+    },
+    "jLSDV9O": {
+      "video_code": "jLSDV9O",
+      "title": "سریال زیر زمین قسمت 23",
+      "sender_name": "Niyaz",
+      "category_id": 3,
+      "duration": 7978,
+      "visit_count": 96,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.638Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:04.638Z",
+          "value": 96
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "قیمت لیر",
+          "trendTitle": "قیمت لیر",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:40:00 -0800",
+          "trendKeywords": [
+            "قیمت",
+            "لیر"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
+    },
+    "OXTxFaX": {
+      "video_code": "OXTxFaX",
+      "title": "استوری تبریک روز پدر از طرف دختر/کلیپ تبریک روز پدر ۱۴۰۵/پدر عزیزم روزت مبارک",
+      "sender_name": "Nazanin khodaei",
+      "category_id": 28,
+      "duration": 55,
+      "visit_count": 288,
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 288
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
+    },
+    "GF7NGeP": {
+      "video_code": "GF7NGeP",
+      "title": "تبریک روز پدر و روز مرد به معلم جدید و فوق العاده لاکچری | معلم عزیزم روزت مبارک",
+      "sender_name": "Peony",
+      "category_id": 28,
+      "duration": 31,
+      "visit_count": 154,
+      "create_date": "20 ساعت پیش",
+      "styled_create_date": "20 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 154
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
+    },
+    "RhAzmNE": {
+      "video_code": "RhAzmNE",
+      "title": "استوری تبریک روز پدر و روز مرد به همسر",
+      "sender_name": "خدیجه",
+      "category_id": 28,
+      "duration": 10,
+      "visit_count": 233,
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 233
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
+    },
+    "MqM0uOl": {
+      "video_code": "MqM0uOl",
+      "title": "تبریک روز پدر / کاردستی تبریک ایده جدید روز پدر موزیک ویدیو",
+      "sender_name": "🏆فیلو_فیلو۲۹🏆",
+      "category_id": 9,
+      "duration": 78,
+      "visit_count": 13,
+      "create_date": "4  روز پیش",
+      "styled_create_date": "4  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 13
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
+    },
+    "68PjSv8": {
+      "video_code": "68PjSv8",
+      "title": "تبریک روز پدر به پدرزن جدید و فوق العاده لاکچری | پدر خانوم عزیزم روزت مبارک",
+      "sender_name": "Peony",
+      "category_id": 28,
+      "duration": 31,
+      "visit_count": 206,
+      "create_date": "20 ساعت پیش",
+      "styled_create_date": "20 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 206
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
+    },
+    "h8DQ5SZ": {
+      "video_code": "h8DQ5SZ",
+      "title": "تبریک روز پدر به پدرشوهر جدید و فوق العاده لاکچری | پدر شوهر عزیزم روزت مبارک",
+      "sender_name": "Peony",
+      "category_id": 28,
+      "duration": 31,
+      "visit_count": 290,
+      "create_date": "20 ساعت پیش",
+      "styled_create_date": "20 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 290
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.488Z"
+    },
+    "g959yJm": {
+      "video_code": "g959yJm",
+      "title": "تبریک روز مرد رسمی، جدید و فوق العاده لاکچری | عزیزم روز مرد و روز پدر مبارک",
+      "sender_name": "Peony",
+      "category_id": 28,
+      "duration": 31,
+      "visit_count": 148,
+      "create_date": "23 ساعت پیش",
+      "styled_create_date": "23 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 148
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "wbphJtu": {
+      "video_code": "wbphJtu",
+      "title": "تبریک روز پدر به پدربزرگ جدید و فوق العاده لاکچری | پدربزرگ عزیزم روزت مبارک",
+      "sender_name": "Peony",
+      "category_id": 28,
+      "duration": 31,
+      "visit_count": 269,
+      "create_date": "21 ساعت پیش",
+      "styled_create_date": "21 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 269
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "sdQvqHP": {
+      "video_code": "sdQvqHP",
+      "title": "روز پدر رو به تمام پدران تبریک میگم😍😍",
+      "sender_name": "امین",
+      "category_id": 28,
+      "duration": 8,
+      "visit_count": 23,
+      "create_date": "پریروز",
+      "styled_create_date": "پریروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 23
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "SH7jlfX": {
+      "video_code": "SH7jlfX",
+      "title": "تبریک روز مرد به شوهر خواهر عزیزم / روز مرد و پدر مبارک",
+      "sender_name": "🍿فری تایم | freetime 🎬🎧",
+      "category_id": 28,
+      "duration": 11,
+      "visit_count": 7,
+      "create_date": "12 ساعت پیش",
+      "styled_create_date": "12 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 7
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "RMWzCrz": {
+      "video_code": "RMWzCrz",
+      "title": "پدران آسمانی/ روز پدر مبارک / استوری احساسی تبریک روز پدر آسمانی",
+      "sender_name": "🍿فری تایم | freetime 🎬🎧",
+      "category_id": 28,
+      "duration": 19,
+      "visit_count": 8,
+      "create_date": "20 ساعت پیش",
+      "styled_create_date": "20 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 8
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "cFsHR2u": {
+      "video_code": "cFsHR2u",
+      "title": "تبریک روز مرد به پسر ازطرف پدر جدید و فوق العاده لاکچری | پسرم نفس بابا روزت مبارک",
+      "sender_name": "Peony",
+      "category_id": 28,
+      "duration": 31,
+      "visit_count": 85,
+      "create_date": "23 ساعت پیش",
+      "styled_create_date": "23 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 85
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "PStkgkK": {
+      "video_code": "PStkgkK",
+      "title": "تبریک روز پدر جدید و فوق العاده لاکچری | باباجونم روزت مبارک",
+      "sender_name": "Peony",
+      "category_id": 28,
+      "duration": 31,
+      "visit_count": 33,
+      "create_date": "23 ساعت پیش",
+      "styled_create_date": "23 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 33
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "j54K8py": {
+      "video_code": "j54K8py",
+      "title": "تبریک میلاد امام علی علیه السلام روز پدر مرد مبارک",
+      "sender_name": "رضا",
+      "category_id": 28,
+      "duration": 33,
+      "visit_count": 12,
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 12
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "ZKvKYbM": {
+      "video_code": "ZKvKYbM",
+      "title": "تبریک روز پدر به پدر شوهر عزیزم",
+      "sender_name": "🍿فری تایم | freetime 🎬🎧",
+      "category_id": 28,
+      "duration": 11,
+      "visit_count": 7,
+      "create_date": "12 ساعت پیش",
+      "styled_create_date": "12 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 7
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "kmyoIBs": {
+      "video_code": "kmyoIBs",
+      "title": "تبریک روز پدر پدرم روزت مبارک استوری تبریک پدران آسمانی کلیپ_دلتنگی",
+      "sender_name": "🏆فیلو_فیلو۲۹🏆",
+      "category_id": 28,
+      "duration": 14,
+      "visit_count": 26,
+      "create_date": "4  روز پیش",
+      "styled_create_date": "4  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:02.898Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:02.898Z",
+          "value": 26
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "Xc4O2cX": {
+      "video_code": "Xc4O2cX",
+      "title": "کلیپ تبریک روز پدر",
+      "sender_name": "لیلا",
+      "category_id": 28,
+      "duration": 18,
+      "visit_count": 49,
+      "create_date": "7 ساعت پیش",
+      "styled_create_date": "7 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.352Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:04.352Z",
+          "value": 49
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "8OHkT55": {
+      "video_code": "8OHkT55",
+      "title": "کلیپ تبریک روز پدر ❤️❤️",
+      "sender_name": "دنیای فیلم",
+      "category_id": 28,
+      "duration": 19,
+      "visit_count": 13,
+      "create_date": "2 ساعت پیش",
+      "styled_create_date": "2 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.352Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:04.352Z",
+          "value": 13
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "X7YAor5": {
+      "video_code": "X7YAor5",
+      "title": "تبریک روز مرد و پدر به پدر زن عزیزم",
+      "sender_name": "🍿فری تایم | freetime 🎬🎧",
+      "category_id": 28,
+      "duration": 12,
+      "visit_count": 3,
+      "create_date": "12 ساعت پیش",
+      "styled_create_date": "12 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.352Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:04.352Z",
+          "value": 3
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "rdczXVP": {
+      "video_code": "rdczXVP",
+      "title": "تبریک روز مرد به شوهر خواهر عزیزم / روز مرد و پدر مبارک",
+      "sender_name": "امیرسالم",
+      "category_id": 28,
+      "duration": 11,
+      "visit_count": 2,
+      "create_date": "3 ساعت پیش",
+      "styled_create_date": "3 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.352Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:04.352Z",
+          "value": 2
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "Ykw0ykL": {
+      "video_code": "Ykw0ykL",
+      "title": "کلیپ تبریک ولادت حضرت علی -مولودی ولادت امام علی- تبریک روز پدر و میلاد امام علی",
+      "sender_name": "کهکشان سرگرمی",
+      "category_id": 8,
+      "duration": 75,
+      "visit_count": 15,
+      "create_date": "10 ساعت پیش",
+      "styled_create_date": "10 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.352Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:04.352Z",
+          "value": 15
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "rHG9S4S": {
+      "video_code": "rHG9S4S",
+      "title": "تبریک میلاد امام علی علیه السلام روز پدر مبارک روز مرد",
+      "sender_name": "رضا",
+      "category_id": 28,
+      "duration": 106,
+      "visit_count": 4,
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.352Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:04.352Z",
+          "value": 4
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "X1Dqxtg": {
+      "video_code": "X1Dqxtg",
+      "title": "کلیپ تبریک روز پدر | پدرم روزت مبارک",
+      "sender_name": "امیرسالم",
+      "category_id": 28,
+      "duration": 18,
+      "visit_count": 7,
+      "create_date": "1 ساعت پیش",
+      "styled_create_date": "1 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.352Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:04.352Z",
+          "value": 7
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "x9hfDF4": {
+      "video_code": "x9hfDF4",
+      "title": "ولادت حضرت علی (ع)، نماد عدالت و جوانمردی، و روز بزرگداشت مقام پدر را تبریک می گویم",
+      "sender_name": "کهکشان سرگرمی",
+      "category_id": 8,
+      "duration": 253,
+      "visit_count": 3,
+      "create_date": "10 ساعت پیش",
+      "styled_create_date": "10 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.352Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:04.352Z",
+          "value": 3
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "54daEnV": {
+      "video_code": "54daEnV",
+      "title": "استوری تبریک میلاد امام علی ع روز پدر و مرد مبارک",
+      "sender_name": "رضا",
+      "category_id": 28,
+      "duration": 121,
+      "visit_count": 8,
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.352Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:04.352Z",
+          "value": 8
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "FkRTpGy": {
+      "video_code": "FkRTpGy",
+      "title": "استوری کلیپ تبریک میلاد امام علی علیه السلام روز پدر مرد مولودی اینستاگرام واتساپ",
+      "sender_name": "رضا",
+      "category_id": 28,
+      "duration": 69,
+      "visit_count": 13,
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.352Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:04.352Z",
+          "value": 13
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
+    },
+    "i9eRpOw": {
+      "video_code": "i9eRpOw",
+      "title": "استوری کلیپ تبریک میلاد امام علی علیه السلام روز پدر مرد مولودی اینستاگرام واتساپ مبارک",
+      "sender_name": "رضا",
+      "category_id": 28,
+      "duration": 63,
+      "visit_count": 11,
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T10:55:04.352Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T10:55:04.352Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "پیامک تبریک روز پدر",
+          "trendTitle": "پیامک تبریک روز پدر",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+          "trendKeywords": [
+            "پیامک",
+            "تبریک",
+            "روز",
+            "پدر"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T10:55:22.489Z"
     }
   },
-  "totalPagesFetched": 71166,
-  "totalVideosSeen": 886324
+  "totalPagesFetched": 71217,
+  "totalVideosSeen": 886980
 }
