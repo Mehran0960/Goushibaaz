@@ -16,3 +16,8 @@ This feature is deliberately separate from the native Filo publisher.
 - A failed or ambiguous playlist update is recorded for retry/manual review; it does not stop or change publication.
 - Only \`PUT /api/v1/video/edit\` is used for the playlist field. Video upload, publish, and delete operations are not part of this tool.
 - Existing metadata and video cards are compared before/after; a failed verification triggers rollback to the original form model.
+
+## Stale publisher queue recovery
+
+- The activity guard reads up to 100 queued/in-progress native publisher runs. Every in-progress run blocks playlist writes. A queued run blocks while it is younger than two hours; queued runs older than two hours are logged and ignored because the native publisher's job timeout is 60 minutes and historical GitHub queue records can remain stuck indefinitely without any job.
+- Missing or future queued timestamps fail closed. The guard is checked before each video and again after reading its edit model immediately before the playlist-only PUT. Publisher concurrency remains separate and takes precedence; at most one video is still processed per playlist run.
