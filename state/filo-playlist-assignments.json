@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-23T21:38:10.091Z",
+  "updatedAt": "2026-12-23T21:42:52.017Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29314,22 +29314,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-23T21:38:10.091Z",
+    "at": "2026-12-23T21:42:52.017Z",
     "result": "skipped_publisher_active_before_write",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 1036,
+    "queuedBefore": 1025,
     "queuedAfter": 1025,
-    "assignedThisRun": 11,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-23T21:47:44.362Z",
-      "remainingMs": 620223,
+      "remainingMs": 312807,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29338,22 +29338,15 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-23T21:07:44.362Z",
         "nextAllowedAt": "2026-12-23T21:47:44.362Z",
-        "remainingMs": 620223
+        "remainingMs": 312807
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "dYpMtU2",
-      "title": "آشپزی در طبیعت چالش،و سرگرمی کلیپ اشپزی",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
     "activePublisherRuns": [
       {
-        "id": 51444089282,
-        "status": "queued",
-        "createdAt": "2026-12-23T21:38:04Z"
+        "id": 51444887577,
+        "status": "in_progress",
+        "createdAt": "2026-12-23T21:42:21Z"
       }
     ]
   }
