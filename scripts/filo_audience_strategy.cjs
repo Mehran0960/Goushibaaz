@@ -6,11 +6,7 @@ const EXPLORATION_SLOTS = 3;
 const CORE_TOPIC_SHARE = 0.30;
 const MIN_TOPIC_SAMPLES = 3;
 const MAX_PROFILE_AGE_MS = 36 * 60 * 60 * 1000;
-const COUNTED_PUBLICATION_STATUSES = new Set([
-  'public_verified',
-  'submitted_pending_approval',
-  'submitted_unconfirmed'
-]);
+const COUNTED_PUBLICATION_STATUSES = new Set(['public_verified']);
 
 function finiteNonNegative(value) {
   return typeof value === 'number' && Number.isFinite(value) && value >= 0;
