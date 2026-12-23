@@ -14,7 +14,7 @@ const EXTERNAL_LEDGER_PATH = path.join(__dirname, '..', 'state', 'filo-published
 const ROW_COUNT = 24;
 const MAX_ACCOUNT_PAGES = 400;
 const FALLBACK_PLAYLIST = 'متفرقه';
-const ASSIGNMENTS_PER_RUN = 20;
+const ASSIGNMENTS_PER_RUN = 40;
 const PUBLICATION_DUE_LEAD_MS = 60 * 1000;
 // Native publisher jobs have a 60-minute timeout. A queued run with no jobs for 2h is stale,
 // but every in-progress run (and every queued run with an invalid/future timestamp) remains blocking.

@@ -21,7 +21,7 @@ const {
 
 assert.equal(normalizeText('كليپ يوتيوب ۱۲۳'), 'کلیپ یوتیوب 123');
 assert.equal(STALE_QUEUED_PUBLISHER_RUN_MS, 2 * 60 * 60 * 1000);
-assert.equal(ASSIGNMENTS_PER_RUN, 20, 'batch backfill is accelerated but bounded per run');
+assert.equal(ASSIGNMENTS_PER_RUN, 40, 'backfill processes a larger but still bounded batch per run');
 assert.equal(PUBLICATION_DUE_LEAD_MS, 60 * 1000);
 assert.equal(isPublisherActiveError(new Error('publisher_active')), true);
 assert.equal(isPublisherActiveError(new Error('network_timeout')), false);

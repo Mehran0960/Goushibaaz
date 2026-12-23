@@ -7,7 +7,7 @@ This feature is deliberately separate from the native Filo publisher.
 - Uses the authenticated account's live playlist list and video edit model.
 - Seeds the backfill queue from the native publisher's public-verified ledger, then performs a complete paginated account inventory scan.
 - On later runs, refreshes the newest account page so newly published videos enter the same queue. A successful or failed native publisher completion triggers a fresh assignment run, so future public videos are added automatically without a full-account rescan.
-- Processes up to 20 videos per run and stores progress in the playlist assignment state file. Each successful batch automatically dispatches the next batch while work remains.
+- Processes up to 40 videos per run and stores progress in the playlist assignment state file. Each successful batch automatically dispatches the next batch while work remains.
 - Uses \`متفرقه\` only when no strong topic rule matches.
 
 ## Publishing isolation
@@ -21,4 +21,4 @@ This feature is deliberately separate from the native Filo publisher.
 ## Stale publisher queue recovery
 
 - The activity guard reads up to 100 queued/in-progress native publisher runs. Every in-progress run blocks playlist writes. A queued run blocks while it is younger than two hours; queued runs older than two hours are logged and ignored because the native publisher's job timeout is 60 minutes and historical GitHub queue records can remain stuck indefinitely without any job.
-- Missing or future queued timestamps fail closed. The guard is checked before each video and again after reading its edit model immediately before the playlist-only PUT. Publisher concurrency remains separate and takes precedence; up to 20 videos are processed in one run. Completed batches self-chain while work remains; the chain pauses at the next publication window and resumes after the deadline, or after the publisher workflow completes.
+- Missing or future queued timestamps fail closed. The guard is checked before each video and again after reading its edit model immediately before the playlist-only PUT. Publisher concurrency remains separate and takes precedence; up to 40 videos are processed in one run. Completed batches self-chain while work remains; the chain pauses at the next publication window and resumes after the deadline, or after the publisher workflow completes.
