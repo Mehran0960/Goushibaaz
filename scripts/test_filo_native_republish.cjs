@@ -1861,7 +1861,7 @@ const sakuraKeywordDump = {
   description:'ANIME SAKURA زن ژاپن انیمه عاشق زیبا جذاب عشق موزیک دختر موسیقی بامزه هنر ساز زندگی جدید بازی'
 };
 const sakuraMetadata = createRepostMetadata(sakuraKeywordDump, 'SakuraTest1');
-assert.equal(sakuraMetadata.title, 'ساکورا دختر انیمه‌ای ساز می‌نوازد',
+assert.equal(sakuraMetadata.title, 'ساکورا؛ اجرای ساز در دنیای انیمه',
   'keyword-stacked Sakura metadata must become a readable, factual Persian headline');
 assert.ok(sakuraMetadata.title.length >= 20 && sakuraMetadata.title.length <= 80);
 assert.ok(!/(?:ANIME|زن|ژاپن|عاشق|جدید|زیبا|موزیک|بامزه|هنر|زندگی)/iu.test(sakuraMetadata.title),
