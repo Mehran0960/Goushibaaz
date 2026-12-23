@@ -1,0 +1,76 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const {
+  normalizeText,
+  classifyPlaylist,
+  parseRelativeCreateDate,
+  extractPlaylists,
+  hasMorePages,
+  mergeCandidate,
+  createInitialState,
+  selectNextCandidate
+} = require('./filo_playlist_assigner.cjs');
+
+assert.equal(normalizeText('كليپ يوتيوب ۱۲۳'), 'کلیپ یوتیوب 123');
+assert.equal(classifyPlaylist('آهنگ شادمهر عقیلی و اجرای موسیقی'), 'موسیقی');
+assert.equal(classifyPlaylist('ساکورا؛ اجرای ساز در دنیای انیمه'), 'موسیقی');
+assert.equal(classifyPlaylist('سفر به دنیای نوستالژیک انیمیشن تابالوگا'), 'نوستالژی');
+assert.equal(classifyPlaylist('دوربین مخفی و واکنش مردم'), 'دوربین مخفی');
+assert.equal(classifyPlaylist('طنز جالب مراسم ازدواج'), 'طنز و سرگرمی');
+assert.equal(classifyPlaylist('Freellow قسمت جدید چالش بازی سرگرمی مسابقه'), 'بازی بازی');
+assert.equal(classifyPlaylist('سرت سلامت پدرم روز پدر مبارک باد'), 'مناسبتی');
+assert.equal(classifyPlaylist('سریال زیبای حرمسرای شاه قسمت اول ورژن هوش مصنوعی'), 'فیلم و سریال');
+assert.equal(classifyPlaylist('آموزش زمستونی؛ شیرینی آدم برفی درست کن'), 'آموزشی');
+assert.equal(classifyPlaylist('کلیپ تبریک روز پدر'), 'مناسبتی');
+assert.equal(classifyPlaylist('کنترل نامحسوس پلیس راهور'), 'کنترل نامحسوس');
+assert.equal(classifyPlaylist('تعقیب و گریز خودرو در خیابان'), 'تعقیب و گریز');
+assert.equal(classifyPlaylist('مسابقه کشتی آزاد'), 'کشتی - کشتی');
+assert.equal(classifyPlaylist('گل زیبای فوتبال'), 'ورزشی');
+assert.equal(classifyPlaylist('گربه بامزه و بازیگوش'), 'حیوانات');
+assert.equal(classifyPlaylist('ترفند کاربردی برای خانه'), 'ترفندهای کاربردی');
+assert.equal(classifyPlaylist('هوش مصنوعی و رباتیک'), 'علم و فناوری');
+assert.equal(classifyPlaylist('قسمت جدید سریال ایرانی'), 'فیلم و سریال');
+assert.equal(classifyPlaylist('کتاب صوتی؛ داستان کوتاه'), 'کتاب صوتی');
+assert.equal(classifyPlaylist('مدیریت مالی و پس انداز'), 'مالی - مالی');
+assert.equal(classifyPlaylist('قیمت دلار و تورم اقتصادی'), 'اقتصادی');
+assert.equal(classifyPlaylist('خبر فوری امروز'), 'اخبار');
+assert.equal(classifyPlaylist('دعای روز جمعه'), 'مذهبی');
+assert.equal(classifyPlaylist('انتخابات و سیاست'), 'سیاسی');
+assert.equal(classifyPlaylist('یک موضوع بی ارتباط و مبهم'), 'متفرقه');
+
+const playlists = extractPlaylists([
+  { i: 1733168091823348, t: 'موسیقی', c: 1727630006791571 },
+  { i: 1735234440704120, t: 'متفرقه', c: 1727630006791571 }
+]);
+assert.deepEqual(playlists, [
+  { id: '1733168091823348', name: 'موسیقی' },
+  { id: '1735234440704120', name: 'متفرقه' }
+]);
+assert.equal(hasMorePages({ has_more_load: 1 }), true);
+assert.equal(hasMorePages({ has_more_load: '0' }), false);
+
+const now = Date.parse('2026-12-23T12:00:00.000Z');
+assert.equal(parseRelativeCreateDate('نیم ساعت پیش', now), now - 30 * 60 * 1000);
+assert.equal(parseRelativeCreateDate('دیروز', now), now - 24 * 60 * 60 * 1000);
+
+const state = createInitialState(new Date(now).toISOString());
+assert.equal(mergeCandidate(state, {
+  code: 'AbCdE12',
+  title: 'ویدئوی آزمایشی',
+  submittedAt: '2026-12-22T11:00:00.000Z',
+  source: 'native-ledger'
+}), true);
+assert.equal(mergeCandidate(state, {
+  code: 'AbCdE12',
+  description: 'توضیحات تکمیلی',
+  source: 'filo-account'
+}), false);
+assert.equal(state.videos.length, 1);
+assert.equal(state.videos[0].description, 'توضیحات تکمیلی');
+assert.deepEqual(state.videos[0].sources, ['native-ledger', 'filo-account']);
+assert.equal(selectNextCandidate(state, now).code, 'AbCdE12');
+state.videos[0].status = 'assigned';
+assert.equal(selectNextCandidate(state, now), null);
+
+console.log('FILO_PLAYLIST_ASSIGNER_TESTS_PASSED');
