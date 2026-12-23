@@ -10,7 +10,7 @@ const {
 
 const now = Date.parse('2026-11-17T10:00:00.000Z');
 assert.equal(EXTERNAL_SCAN_INTERVAL_MS, 5 * 60 * 1000);
-assert.equal(EXTERNAL_MIN_PUBLICATION_GAP_MS, 35 * 60 * 1000);
+assert.equal(EXTERNAL_MIN_PUBLICATION_GAP_MS, 40 * 60 * 1000);
 assert.equal(GLOBAL_DISCOVERY_INTERVAL_MS, 15 * 60 * 1000);
 
 // Licensed upload eligibility must not depend on the native repost report/state.
@@ -19,7 +19,7 @@ assert.equal(withoutNative.due, true);
 assert.equal(withoutNative.reason, 'independent_licensed_external_scan_is_due');
 assert.equal(withoutNative.discoveryDue, true);
 
-// The licensed lane shares the native account's 35-minute minimum and 36-operation cap.
+// The licensed lane shares the native account's 40-minute minimum and 36-operation cap.
 const nativeRecent = evaluateExternalIngestDue({
   nativeState: {
     posts: [{ status: 'public_verified', submittedAt: new Date(now - 30 * 60 * 1000).toISOString() }]
@@ -29,7 +29,7 @@ const nativeRecent = evaluateExternalIngestDue({
 });
 assert.equal(nativeRecent.due, false);
 assert.equal(nativeRecent.reason, 'publication_cooldown');
-assert.equal(nativeRecent.nextAllowedAt, new Date(now + 5 * 60 * 1000).toISOString());
+assert.equal(nativeRecent.nextAllowedAt, new Date(now + 10 * 60 * 1000).toISOString());
 
 const nativeAtCap = evaluateExternalIngestDue({
   nativeState: {
@@ -53,11 +53,11 @@ const externalRecent = evaluateExternalIngestDue({
 });
 assert.equal(externalRecent.due, false);
 assert.equal(externalRecent.reason, 'publication_cooldown');
-assert.equal(externalRecent.nextAllowedAt, new Date(now + 33 * 60 * 1000).toISOString());
+assert.equal(externalRecent.nextAllowedAt, new Date(now + 38 * 60 * 1000).toISOString());
 
 const externalAtBoundary = evaluateExternalIngestDue({
   externalState: {
-    posts: [{ status: 'public_verified', submittedAt: new Date(now - 35 * 60 * 1000).toISOString() }]
+    posts: [{ status: 'public_verified', submittedAt: new Date(now - 40 * 60 * 1000).toISOString() }]
   },
   now
 });

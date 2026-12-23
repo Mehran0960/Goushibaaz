@@ -82,9 +82,8 @@ function evaluateExternalIngestDue({
     };
   }
 
-  // Both publishing lanes target the same Filo account. They share the native
-  // 35-minute minimum gap leaves a five-minute polling buffer under the 40-minute ceiling;
-  // the hard rolling 24-hour allowance remains 36 account-wide operations.
+  // Both publishing lanes target the same Filo account. Every actual submission
+  // shares a strict 40-minute minimum and the hard rolling 24-hour cap of 36 operations.
   const cadence = evaluatePublicationCadence({
     nativePosts: Array.isArray(nativeState.posts) ? nativeState.posts : [],
     externalPosts: Array.isArray(externalState.posts) ? externalState.posts : [],

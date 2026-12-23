@@ -305,7 +305,7 @@ jobs:
           console.log('FILO_EXTERNAL_FIRST_ORDER_CHECK_OK');
           NODE
           check_contains scripts/filo_publish_cc0.cjs 'buildTrendSearches(undefined, { limit: 4 })'
-          check_contains scripts/filo_publication_cadence.cjs 'DEFAULT_MIN_PUBLICATION_GAP_MS = 35 * 60 * 1000'
+          check_contains scripts/filo_publication_cadence.cjs 'DEFAULT_MIN_PUBLICATION_GAP_MS = 40 * 60 * 1000'
           check_contains scripts/filo_external_ingest_due.cjs 'EXTERNAL_SCAN_INTERVAL_MS = 5 * 60 * 1000'
           check_contains scripts/filo_external_ingest_due.cjs 'EXTERNAL_MIN_PUBLICATION_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS'
           check_contains scripts/filo_external_ingest_due.cjs 'GLOBAL_DISCOVERY_INTERVAL_MS = 15 * 60 * 1000'
@@ -363,7 +363,7 @@ jobs:
           check_contains scripts/filo_native_republish.cjs 'const MIN_PUBLISH_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS'
           check_contains scripts/filo_native_republish.cjs 'internalDailyCap: DEFAULT_MAX_DAILY_PUBLICATIONS'
           check_contains scripts/test_filo_native_republish.cjs 'licensed external uploads must count toward the shared rolling 24-hour account allowance'
-          check_contains scripts/test_filo_external_ingest_due.cjs "The licensed lane shares the native account's 35-minute minimum and 36-operation cap."
+          check_contains scripts/test_filo_external_ingest_due.cjs "The licensed lane shares the native account's 40-minute minimum and 36-operation cap."
           check_contains scripts/test_filo_external_ingest_due.cjs 'externalAtCap.due, false'
           check_contains scripts/filo_publish_cc0.cjs 'buildTrendSearches(undefined, { limit: 4 })'
           check_contains scripts/rubika_publish_cc0.cjs 'rotateSearchBatch'
