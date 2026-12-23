@@ -609,13 +609,13 @@ function isNonPersianAudioAnime(item) {
     item && item.category_title,
     item && item.category,
     item && item.feed_tag_label
-  ].filter(Boolean).join(' ').replace(/\\s+/g, ' ').trim().normalize('NFKC');
+  ].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim().normalize('NFKC');
   const animeMarker = /(?:انیمه|(?:^|[^a-z])anime(?:[^a-z]|$))/iu;
   if (!animeMarker.test(text)) return false;
 
   // A subtitle is not a Persian-speaking/dubbed soundtrack. Require an explicit
   // Persian voice/dubbing marker; unknown audio language fails closed for anime.
-  const persianVoiceMarker = /(?:دوبله[\\s‌ٔ]*فارسی|فارسی[\\s‌ٔ]*دوبله|صداگذاری[\\s‌ٔ]*فارسی|گویندگی[\\s‌ٔ]*فارسی|با[\\s‌ٔ]*صدای[\\s‌ٔ]*فارسی|نسخه[\\s‌ٔ]*(?:دوبله[\\s‌ٔ]*)?فارسی|persian[\\s-]*dub(?:bed)?|farsi[\\s-]*dub(?:bed)?|persian[\\s-]*audio|farsi[\\s-]*audio)/iu;
+  const persianVoiceMarker = /(?:دوبله[\s‌ٔ]*فارسی|فارسی[\s‌ٔ]*دوبله|صداگذاری[\s‌ٔ]*فارسی|گویندگی[\s‌ٔ]*فارسی|با[\s‌ٔ]*صدای[\s‌ٔ]*فارسی|نسخه[\s‌ٔ]*(?:دوبله[\s‌ٔ]*)?فارسی|persian[\\s-]*dub(?:bed)?|farsi[\\s-]*dub(?:bed)?|persian[\\s-]*audio|farsi[\\s-]*audio)/iu;
   return !persianVoiceMarker.test(text);
 }
 
