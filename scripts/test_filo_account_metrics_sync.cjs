@@ -146,6 +146,27 @@ assert.equal(musicTopic.shareSampleCount, 3);
 assert.equal(musicTopic.commentSampleCount, 3);
 assert.equal(musicTopic.favoriteSampleCount, 3);
 assert.ok(musicTopic.score > 0 && musicTopic.score <= 10);
+assert.deepEqual(profile.safeguards.performanceWeights, {
+  plays: 0.50,
+  views: 0.25,
+  shares: 0.15,
+  favorites: 0.07,
+  comments: 0.03,
+});
+assert.equal(profile.safeguards.primaryPerformanceMetric, 'plays_per_hour');
+assert.ok(
+  profile.safeguards.performanceWeights.plays > profile.safeguards.performanceWeights.views,
+  'play count must carry more weight than views'
+);
+assert.ok(
+  profile.safeguards.performanceWeights.plays >
+    Math.max(
+      profile.safeguards.performanceWeights.shares,
+      profile.safeguards.performanceWeights.favorites,
+      profile.safeguards.performanceWeights.comments
+    ),
+  'play count must remain the highest-weight performance signal'
+);
 const expectedShareMedian = 50;
 const expectedCommentMedian = 1000 / 30;
 const rawMusicRates = [
