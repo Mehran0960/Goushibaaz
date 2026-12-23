@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-23T23:28:17.397Z",
+  "updatedAt": "2026-12-23T23:29:24.590Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26226,13 +26226,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "manual_review",
+      "attempts": 2,
       "nextAttemptAt": null,
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    allow_download: true,\n    can_republish: true,\n    category_id: '28',\n    description: '#دعا ی روز پنجم ماه مبارک #رمضان',\n...\n    made_for_kids: false,\n+   only_in_filo: 0,\n-   only_in_filo: 1,\n    over18: false,\n    status_id: '1',\n    subtitle_file_name: '',\n    title: 'دع",
+      "processedAt": "2026-12-23T23:29:24.590Z"
     },
     {
       "code": "xelzk90",
@@ -26435,13 +26435,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "آموزشی",
+      "playlistId": "1732908105412314",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-23T23:29:16.580Z"
     },
     {
       "code": "oZ913jo",
@@ -26454,13 +26454,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-23T23:29:14.309Z"
     },
     {
       "code": "m6IkmR6",
@@ -26473,13 +26473,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-23T23:29:12.004Z"
     },
     {
       "code": "UJFxXSh",
@@ -26492,13 +26492,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-23T23:29:18.777Z"
     },
     {
       "code": "uL8vVZb",
@@ -26511,13 +26511,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-23T23:29:21.064Z"
     },
     {
       "code": "IeJBmr9",
@@ -29371,22 +29371,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-23T23:28:17.397Z",
-    "result": "processed_videos",
+    "at": "2026-12-23T23:29:24.590Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 240,
-    "queuedAfter": 200,
-    "assignedThisRun": 39,
-    "alreadyCorrectThisRun": 1,
+    "queuedBefore": 200,
+    "queuedAfter": 194,
+    "assignedThisRun": 5,
+    "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-23T23:49:14.945Z",
-      "remainingMs": 1372957,
+      "remainingMs": 1224431,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29395,16 +29395,17 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-23T23:09:14.945Z",
         "nextAllowedAt": "2026-12-23T23:49:14.945Z",
-        "remainingMs": 1372957
+        "remainingMs": 1224431
       }
     },
     "playlistCount": 30,
     "lastVideo": {
-      "code": "IeJBmr9",
-      "title": "شخصیت ... شخصیت ...",
+      "code": "uL8vVZb",
+      "title": "وجدان آسوده. ..",
       "playlist": "متفرقه",
       "status": "assigned",
       "reason": null
-    }
+    },
+    "error": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    allow_download: true,\n    can_republish: true,\n    category_id: '28',\n    description: '#دعا ی روز پنجم ماه مبارک #رمضان',\n...\n    made_for_kids: false,\n+   only_in_filo: 0,\n-   only_in_filo: 1,\n    over18: false,\n    status_id: '1',\n    subtitle_file_name: '',\n    title: 'دع"
   }
 }
