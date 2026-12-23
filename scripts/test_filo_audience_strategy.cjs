@@ -25,8 +25,9 @@ const freshProfile = {
 const coreProfile = buildCoreTopicProfile(freshProfile, now);
 assert.equal(coreProfile.enabled, true);
 assert.equal(coreProfile.metric, 'median_plays_per_hour');
-assert.deepEqual(coreProfile.coreTopics, ['comedy', 'tech', 'sport']);
-assert.equal(coreProfile.coreTopicCount, 3);
+assert.deepEqual(coreProfile.coreTopics, ['comedy', 'tech']);
+assert.equal(coreProfile.coreTopicCount, 2,
+  'topics without positive measured Play growth must remain in the exploration lane');
 
 const ranked = [
   { item: { video_code: 'CORE001' }, externalTopicKey: 'comedy', rankingScore: 90 },
