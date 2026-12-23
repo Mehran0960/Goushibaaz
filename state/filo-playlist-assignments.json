@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-23T23:50:36.964Z",
+  "updatedAt": "2026-12-23T23:57:26.580Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26245,13 +26245,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "manual_review",
+      "attempts": 2,
       "nextAttemptAt": null,
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    allow_download: true,\n    can_republish: true,\n    category_id: '28',\n    description: '#دعا ی روز چهارم ماه مبارک #رمضان',\n...\n    made_for_kids: false,\n+   only_in_filo: 0,\n-   only_in_filo: 1,\n    over18: false,\n    status_id: '1',\n    subtitle_file_name: '',\n    title: 'د",
+      "processedAt": "2026-12-23T23:57:26.579Z"
     },
     {
       "code": "DWHqizh",
@@ -26302,13 +26302,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-23T23:57:20.093Z"
     },
     {
       "code": "wR7IrVn",
@@ -26321,13 +26321,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-23T23:57:22.902Z"
     },
     {
       "code": "IUdiCaN",
@@ -29390,22 +29390,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-23T23:50:36.964Z",
+    "at": "2026-12-23T23:57:26.580Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 1,
-    "queuedBefore": 195,
-    "queuedAfter": 190,
-    "assignedThisRun": 3,
-    "alreadyCorrectThisRun": 2,
+    "discoveredCandidates": 0,
+    "queuedBefore": 190,
+    "queuedAfter": 187,
+    "assignedThisRun": 2,
+    "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T00:29:39.645Z",
-      "remainingMs": 2371529,
+      "remainingMs": 1962025,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29414,17 +29414,17 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-23T23:49:39.645Z",
         "nextAllowedAt": "2026-12-24T00:29:39.645Z",
-        "remainingMs": 2371529
+        "remainingMs": 1962025
       }
     },
     "playlistCount": 30,
     "lastVideo": {
-      "code": "IUdiCaN",
-      "title": "راننده تاکسی اینترنتی",
-      "playlist": "مالی - مالی",
+      "code": "wR7IrVn",
+      "title": "وعده بهشت   ---   وعده بهشت",
+      "playlist": "متفرقه",
       "status": "assigned",
       "reason": null
     },
-    "error": "filo_edit_write_rejected"
+    "error": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    allow_download: true,\n    can_republish: true,\n    category_id: '28',\n    description: '#دعا ی روز چهارم ماه مبارک #رمضان',\n...\n    made_for_kids: false,\n+   only_in_filo: 0,\n-   only_in_filo: 1,\n    over18: false,\n    status_id: '1',\n    subtitle_file_name: '',\n    title: 'د"
   }
 }
