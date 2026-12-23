@@ -11,11 +11,16 @@ const {
   createInitialState,
   selectNextCandidate,
   isBlockingPublisherRun,
+  isPublisherActiveError,
+  ASSIGNMENTS_PER_RUN,
   STALE_QUEUED_PUBLISHER_RUN_MS
 } = require('./filo_playlist_assigner.cjs');
 
 assert.equal(normalizeText('كليپ يوتيوب ۱۲۳'), 'کلیپ یوتیوب 123');
 assert.equal(STALE_QUEUED_PUBLISHER_RUN_MS, 2 * 60 * 60 * 1000);
+assert.equal(ASSIGNMENTS_PER_RUN, 20, 'batch backfill is accelerated but bounded per run');
+assert.equal(isPublisherActiveError(new Error('publisher_active')), true);
+assert.equal(isPublisherActiveError(new Error('network_timeout')), false);
 const publisherCheckAt = Date.parse('2026-12-23T20:00:00.000Z');
 assert.equal(isBlockingPublisherRun({ status: 'queued', created_at: '2026-12-23T19:59:00.000Z' }, publisherCheckAt), true,
   'a newly queued native publisher must block playlist writes');
