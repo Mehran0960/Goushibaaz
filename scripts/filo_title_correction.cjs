@@ -55,9 +55,10 @@ function readPlaylistState() {
 
 async function parseJsonResponse(response, label) {
   const raw = await response.text();
+  const status = typeof response.status === 'function' ? response.status() : Number(response.status);
   let body;
-  try { body = JSON.parse(raw); } catch { throw new Error(label + '_invalid_json_http_' + response.status()); }
-  if (!response.ok) throw new Error(label + '_http_' + response.status());
+  try { body = JSON.parse(raw); } catch { throw new Error(label + '_invalid_json_http_' + status); }
+  if (!response.ok) throw new Error(label + '_http_' + status);
   return body;
 }
 
