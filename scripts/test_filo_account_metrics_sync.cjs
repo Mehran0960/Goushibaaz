@@ -142,16 +142,18 @@ assert.equal(profile.summary.commentReportAvailable, true);
 const musicTopic = Object.values(profile.topics).find(topic => topic.eligibleForRanking);
 assert.ok(musicTopic);
 assert.equal(musicTopic.sampleCount, 3);
+assert.ok(musicTopic.medianPlaysPerHour > 0,
+  'the aggregate profile must expose median measured plays per hour for topic selection');
 assert.equal(musicTopic.shareSampleCount, 3);
 assert.equal(musicTopic.commentSampleCount, 3);
 assert.equal(musicTopic.favoriteSampleCount, 3);
 assert.ok(musicTopic.score > 0 && musicTopic.score <= 10);
 assert.deepEqual(profile.safeguards.performanceWeights, {
-  plays: 0.50,
-  views: 0.25,
-  shares: 0.15,
-  favorites: 0.07,
-  comments: 0.03,
+  plays: 0.70,
+  views: 0.15,
+  shares: 0.08,
+  favorites: 0.05,
+  comments: 0.02,
 });
 assert.equal(profile.safeguards.primaryPerformanceMetric, 'plays_per_hour');
 assert.ok(
