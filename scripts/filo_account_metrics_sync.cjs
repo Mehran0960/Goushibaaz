@@ -182,11 +182,11 @@ function buildAccountPerformanceProfile(snapshots, now = new Date()) {
   // Play count is the primary success signal for this channel. Keep its
   // weight strictly above views; engagement counters remain supporting signals.
   const dimensions = [
-    ['medianPlaysPerHour', maxima.plays, 0.50],
-    ['medianViewsPerHour', maxima.views, 0.25],
-    ['medianSharesPerThousandViews', maxima.shares, 0.15],
-    ['medianFavoritesPerThousandViews', maxima.favorites, 0.07],
-    ['medianCommentsPerThousandViews', maxima.comments, 0.03],
+    ['medianPlaysPerHour', maxima.plays, 0.70],
+    ['medianViewsPerHour', maxima.views, 0.15],
+    ['medianSharesPerThousandViews', maxima.shares, 0.08],
+    ['medianFavoritesPerThousandViews', maxima.favorites, 0.05],
+    ['medianCommentsPerThousandViews', maxima.comments, 0.02],
   ];
 
   for (const [topic, metrics] of Object.entries(raw)) {
@@ -201,6 +201,7 @@ function buildAccountPerformanceProfile(snapshots, now = new Date()) {
     const score = availableWeight > 0 ? Math.round((weighted / availableWeight) * 1000) / 100 : 0;
     topicMetrics[topic] = {
       sampleCount: metrics.sampleCount,
+      medianPlaysPerHour: metrics.medianPlaysPerHour,
       score,
       confidence: metrics.sampleCount >= 8 ? 'high' : metrics.sampleCount >= 3 ? 'medium' : 'low',
       eligibleForRanking: metrics.sampleCount >= 3,
@@ -240,11 +241,11 @@ function buildAccountPerformanceProfile(snapshots, now = new Date()) {
       unavailableOptionalCountersDoNotBlockProfile: true,
       perVideoCommentCountsOnlyWhenReturnedByFilo: true,
       performanceWeights: {
-        plays: 0.50,
-        views: 0.25,
-        shares: 0.15,
-        favorites: 0.07,
-        comments: 0.03,
+        plays: 0.70,
+        views: 0.15,
+        shares: 0.08,
+        favorites: 0.05,
+        comments: 0.02,
       },
       primaryPerformanceMetric: 'plays_per_hour',
       noVideoTitlesOrIdsInProfile: true,

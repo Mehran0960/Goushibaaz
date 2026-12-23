@@ -16,6 +16,8 @@ const {
   getCombinedPublicationOperationTimes
 } = require('./filo_publication_cadence.cjs');
 
+const { orderCandidatesForAudienceStrategy } = require('./filo_audience_strategy.cjs');
+
 const BASE = 'https://ifilo.net';
 const STATE_PATH = path.join('state', 'filo-native-republished.json');
 const REPORT_PATH = path.join('out', 'filo-native-republish.json');
@@ -6152,15 +6154,30 @@ async function main() {
       ...noMetricsFallbackQueue,
       ...recentFreshnessFallbackQueue
     ];
-    const candidatesForDetailCheck = (NATIVE_LAST_RESORT_FALLBACK
+    const unstratifiedCandidateQueue = NATIVE_LAST_RESORT_FALLBACK
       ? lastResortNativeQueue
-      : standardCandidateQueue
-    ).filter((entry, index, all) => {
-      const code = String(entry && entry.item && entry.item.video_code || '');
-      return code && all.findIndex(other =>
-        String(other && other.item && other.item.video_code || '') === code
-      ) === index;
-    }).slice(0, MAX_DETAIL_CHECKS);
+      : standardCandidateQueue;
+    let audienceProfile = null;
+    try {
+      const profilePath = path.join(__dirname, '..', 'state', 'filo-account-performance-profile.json');
+      if (fs.existsSync(profilePath)) {
+        audienceProfile = JSON.parse(fs.readFileSync(profilePath, 'utf8'));
+      }
+    } catch {
+      // A missing or malformed audience profile must never block the native publisher.
+      audienceProfile = null;
+    }
+    const audienceStrategy = orderCandidatesForAudienceStrategy(
+      unstratifiedCandidateQueue, state, audienceProfile, cycleAt
+    );
+    report.discovery.audienceStrategy = audienceStrategy.summary;
+    const candidatesForDetailCheck = audienceStrategy.candidates
+      .filter((entry, index, all) => {
+        const code = String(entry && entry.item && entry.item.video_code || '');
+        return code && all.findIndex(other =>
+          String(other && other.item && other.item.video_code || '') === code
+        ) === index;
+      }).slice(0, MAX_DETAIL_CHECKS);
     report.discovery.persistedReserveFallbackCandidates = persistedDetailQueue.length;
     report.discovery.permissionHintMetricProbeCandidates = permissionHintMetricProbeQueue.length;
     report.discovery.noMetricsFallbackCandidates = noMetricsFallbackQueue.length;
@@ -6735,6 +6752,9 @@ async function main() {
         momentum: effectiveEntry.momentum,
         rankingMetric: effectiveEntry.rankingMetric,
         selectionMode: effectiveEntry.selectionMode,
+        topicSelectionLane: entry.topicSelectionLane || effectiveEntry.topicSelectionLane || null,
+        topicSelectionTopic: entry.topicSelectionTopic || effectiveEntry.topicSelectionTopic || null,
+        audienceStrategyVersion: entry.audienceStrategyVersion || effectiveEntry.audienceStrategyVersion || null,
         audienceFit: effectiveEntry.audienceFit,
         ageHours: effectiveEntry.ageHours,
         detail
@@ -6856,6 +6876,9 @@ async function main() {
       plays: candidateMetricValue(selected.detail.video, ['play_count', 'plays', 'playCount']),
       rankingMetric: selected.rankingMetric,
       selectionMode: selected.selectionMode,
+      audienceStrategyVersion: selected.audienceStrategyVersion || null,
+      topicSelectionLane: selected.topicSelectionLane || null,
+      topicSelectionTopic: selected.topicSelectionTopic || null,
       audienceFit: selected.audienceFit,
       feedTag: selected.feed_tag || null,
       feedTagLabel: selected.feed_tag_label || null,
@@ -6896,6 +6919,9 @@ async function main() {
         feedTagLabel: selected.feed_tag_label || null,
         externalTopicKey: selected.externalTopicKey,
         externalTopicTrendScore: selected.externalTopicTrendScore,
+        audienceStrategyVersion: selected.audienceStrategyVersion || null,
+        topicSelectionLane: selected.topicSelectionLane || null,
+        topicSelectionTopic: selected.topicSelectionTopic || null,
         newVideoCode: result.newVideoCode || null,
         publicUrl: result.publicUrl || null,
         emergencyAudienceRepairRequired: result.publishPayload &&
