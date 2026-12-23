@@ -227,6 +227,7 @@ function buildAccountPerformanceProfile(snapshots, now = new Date()) {
       commentReportAvailable,
     },
     topics: topicMetrics,
+    uploaderPage: summarizeFiloUploaderProbe(latest && latest.uploaderPageProbe),
     safeguards: {
       minimumVideosPerTopicForRanking: 3,
       onlyPublishedVideos: true,
@@ -333,6 +334,199 @@ async function fetchAllPublishedVideos(page, statusMap = {}) {
   return videos;
 }
 
+async function inspectFiloUploaderPage(context, now = new Date()) {
+  const page = await context.newPage();
+  const apiObservations = new Map();
+  page.setDefaultTimeout(10000);
+
+  page.on('response', response => {
+    let url;
+    try { url = new URL(response.url()); } catch { return; }
+    if (url.origin !== BASE || !url.pathname.startsWith('/api/v1/')) return;
+    const method = response.request().method();
+    const key = method + ' ' + url.pathname;
+    if (apiObservations.has(key) || apiObservations.size >= 30) return;
+
+    const observation = (async () => {
+      const headers = response.headers();
+      const contentType = String(headers['content-type'] || '').split(';')[0].trim();
+      let topLevelKeys = [];
+      let itemKeys = [];
+      let collectionCount = null;
+
+      if (/json/i.test(contentType)) {
+        const payload = await response.json().catch(() => null);
+        if (payload && typeof payload === 'object') {
+          topLevelKeys = Object.keys(payload).slice(0, 40);
+          const containers = [payload, payload.data, payload.result]
+            .filter(value => value && typeof value === 'object');
+          for (const container of containers) {
+            if (Array.isArray(container)) {
+              collectionCount = container.length;
+              if (container[0] && typeof container[0] === 'object') {
+                itemKeys = Object.keys(container[0]).slice(0, 40);
+              }
+              break;
+            }
+            for (const keyName of ['items', 'list', 'rows', 'videos', 'channels']) {
+              if (Array.isArray(container[keyName])) {
+                collectionCount = container[keyName].length;
+                if (container[keyName][0] && typeof container[keyName][0] === 'object') {
+                  itemKeys = Object.keys(container[keyName][0]).slice(0, 40);
+                }
+                break;
+              }
+            }
+            if (collectionCount !== null) break;
+          }
+        }
+      }
+
+      return {
+        method,
+        path: url.pathname,
+        status: response.status(),
+        contentType,
+        topLevelKeys,
+        collectionCount,
+        itemKeys,
+      };
+    })().catch(() => ({
+      method,
+      path: url.pathname,
+      status: response.status(),
+      contentType,
+      topLevelKeys: [],
+      collectionCount: null,
+      itemKeys: [],
+    }));
+    apiObservations.set(key, observation);
+  });
+
+  try {
+    let pageResponse = null;
+    let navigationError = null;
+    try {
+      pageResponse = await page.goto(BASE + '/channel/uploader', {
+        waitUntil: 'domcontentloaded',
+        timeout: 20000,
+      });
+      await page.waitForTimeout(1200);
+    } catch (error) {
+      navigationError = String(error && error.message || error).slice(0, 180);
+    }
+
+    const dom = await page.evaluate(() => {
+      const clean = value => String(value || '').replace(/\s+/g, ' ').trim();
+      const links = Array.from(document.querySelectorAll('a[href]')).map(anchor => {
+        try {
+          const url = new URL(anchor.href, location.href);
+          if (url.origin !== location.origin) return null;
+          const path = url.pathname;
+          let type = null;
+          if (/^\/v\//i.test(path)) type = 'video';
+          else if (/^\/channel\//i.test(path) && path !== '/channel/uploader') type = 'channel';
+          else if (/^\/(?:user|u|profile)\//i.test(path)) type = 'profile';
+          if (!type) return null;
+          return {
+            type,
+            path,
+            label: clean(anchor.innerText || anchor.getAttribute('aria-label') || anchor.getAttribute('title')).slice(0, 140)
+          };
+        } catch {
+          return null;
+        }
+      }).filter(Boolean).slice(0, 100);
+
+      return {
+        headingCount: document.querySelectorAll('h1,h2,h3').length,
+        visibleTextSample: clean(document.body && document.body.innerText).slice(0, 1600),
+        links,
+      };
+    });
+
+    const apiObservationsSettled = await Promise.allSettled(Array.from(apiObservations.values()));
+    const observedEndpoints = apiObservationsSettled
+      .filter(item => item.status === 'fulfilled')
+      .map(item => item.value)
+      .sort((a, b) => a.path.localeCompare(b.path) || a.method.localeCompare(b.method));
+
+    let finalPath = null;
+    try { finalPath = new URL(page.url()).pathname; } catch {}
+    const httpStatus = pageResponse && typeof pageResponse.status === 'function'
+      ? pageResponse.status() : null;
+
+    return {
+      status: navigationError ? 'navigation_error' : (httpStatus === 200 ? 'loaded' : 'http_' + String(httpStatus || 'unknown')),
+      capturedAt: now.toISOString(),
+      httpStatus,
+      finalPath,
+      headingCount: Number(dom.headingCount) || 0,
+      visibleTextSample: String(dom.visibleTextSample || '').slice(0, 1600),
+      links: Array.isArray(dom.links) ? dom.links : [],
+      apiEndpoints: observedEndpoints,
+      navigationError,
+    };
+  } catch (error) {
+    return {
+      status: 'probe_error',
+      capturedAt: now.toISOString(),
+      httpStatus: null,
+      finalPath: null,
+      headingCount: 0,
+      visibleTextSample: '',
+      links: [],
+      apiEndpoints: [],
+      navigationError: String(error && error.message || error).slice(0, 180),
+    };
+  } finally {
+    await page.close().catch(() => {});
+  }
+}
+
+function summarizeFiloUploaderProbe(probe) {
+  if (!probe || typeof probe !== 'object' || Array.isArray(probe)) {
+    return {
+      status: 'not_observed',
+      capturedAt: null,
+      httpStatus: null,
+      finalPath: null,
+      headingCount: 0,
+      linkCounts: { total: 0, channel: 0, video: 0, profile: 0 },
+      apiEndpoints: [],
+    };
+  }
+  const links = Array.isArray(probe.links) ? probe.links : [];
+  const count = type => links.filter(link => link && link.type === type).length;
+  const endpoints = Array.isArray(probe.apiEndpoints) ? probe.apiEndpoints : [];
+  return {
+    status: String(probe.status || 'unknown').slice(0, 40),
+    capturedAt: String(probe.capturedAt || '').slice(0, 40) || null,
+    httpStatus: Number.isFinite(Number(probe.httpStatus)) ? Number(probe.httpStatus) : null,
+    finalPath: String(probe.finalPath || '').startsWith('/') ? String(probe.finalPath).slice(0, 120) : null,
+    headingCount: Number(probe.headingCount) || 0,
+    linkCounts: {
+      total: links.length,
+      channel: count('channel'),
+      video: count('video'),
+      profile: count('profile'),
+    },
+    apiEndpoints: endpoints.slice(0, 30).map(endpoint => ({
+      method: String(endpoint && endpoint.method || '').slice(0, 8),
+      path: String(endpoint && endpoint.path || '').startsWith('/api/v1/')
+        ? String(endpoint.path).slice(0, 180) : null,
+      status: Number.isFinite(Number(endpoint && endpoint.status)) ? Number(endpoint.status) : null,
+      contentType: String(endpoint && endpoint.contentType || '').slice(0, 60),
+      topLevelKeys: Array.isArray(endpoint && endpoint.topLevelKeys)
+        ? endpoint.topLevelKeys.slice(0, 40).map(value => String(value).slice(0, 60)) : [],
+      collectionCount: Number.isFinite(Number(endpoint && endpoint.collectionCount))
+        ? Number(endpoint.collectionCount) : null,
+      itemKeys: Array.isArray(endpoint && endpoint.itemKeys)
+        ? endpoint.itemKeys.slice(0, 40).map(value => String(value).slice(0, 60)) : [],
+    })),
+  };
+}
+
 async function readPreviousSnapshots(index, token) {
   const ids = Array.isArray(index && index.transactionIds) ? index.transactionIds.slice(0, MAX_HISTORY_SNAPSHOTS) : [];
   const snapshots = [];
@@ -373,6 +567,10 @@ async function main() {
     ]);
     if (!videos.length) throw new Error('filo_public_video_metrics_empty');
 
+    // Optional read-only page inspection: failures are reported but never block account
+    // metrics collection, the account-performance profile, or the independent publisher.
+    const uploaderPageProbe = await inspectFiloUploaderPage(context);
+
     const token = await getOidcToken();
     const index = fs.existsSync(INDEX_PATH)
       ? JSON.parse(fs.readFileSync(INDEX_PATH, 'utf8'))
@@ -397,6 +595,7 @@ async function main() {
       capturedAt,
       videos,
       reports,
+      uploaderPageProbe,
     };
 
     if (JSON.stringify(snapshot).length > 480000) throw new Error('metrics_snapshot_size_safety_limit');
@@ -436,6 +635,10 @@ async function main() {
       measuredVideos: profile.summary.measuredVideos,
       measuredShareVideos: profile.summary.measuredShareVideos,
       measuredCommentVideos: profile.summary.measuredCommentVideos,
+      uploaderPageStatus: profile.uploaderPage.status,
+      uploaderPageChannelLinks: profile.uploaderPage.linkCounts.channel,
+      uploaderPageVideoLinks: profile.uploaderPage.linkCounts.video,
+      uploaderPageApiEndpointCount: profile.uploaderPage.apiEndpoints.length,
       topicCount: profile.summary.topicCount,
       rankingEligibleTopics: profile.summary.rankingEligibleTopics,
       commentReportAvailable: profile.summary.commentReportAvailable,
@@ -452,6 +655,7 @@ async function main() {
         '- Videos with comparable historical metrics: **' + profile.summary.measuredVideos + '**\n' +
         '- Videos with usable per-video share-rate samples: **' + profile.summary.measuredShareVideos + '**\n' +
         '- Videos with usable per-video comment-rate samples: **' + profile.summary.measuredCommentVideos + '**\n' +
+        '- Uploader page probe: **' + profile.uploaderPage.status + '**; channel links: **' + profile.uploaderPage.linkCounts.channel + '**; video links: **' + profile.uploaderPage.linkCounts.video + '**; observed API routes: **' + profile.uploaderPage.apiEndpoints.length + '**\n' +
         '- Topics eligible for ranking (minimum three measured videos): **' + profile.summary.rankingEligibleTopics + '**\n' +
         '- Account-level comment report: **' + (profile.summary.commentReportAvailable ? 'available' : 'unavailable') + '**\n' +
         '- Raw account metrics stored encrypted in Cloudflare D1; only aggregate topic scores are written to the repository.\n' +
@@ -476,4 +680,5 @@ module.exports = {
   buildAccountPerformanceProfile,
   extractVideoItems,
   isPublishedStatus,
+  summarizeFiloUploaderProbe,
 };
