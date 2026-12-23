@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-23T20:33:30.125Z",
+  "updatedAt": "2026-12-23T20:34:03.671Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29295,40 +29295,23 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-23T20:33:30.125Z",
-    "result": "processed_videos",
-    "inventoryComplete": true,
-    "accountPagesScanned": 1,
-    "accountRowsSeen": 24,
+    "at": "2026-12-23T20:34:03.671Z",
+    "result": "skipped_publisher_active",
+    "inventoryComplete": false,
+    "accountPagesScanned": 0,
+    "accountRowsSeen": 0,
     "discoveredCandidates": 0,
-    "queuedBefore": 1421,
+    "queuedBefore": 1401,
     "queuedAfter": 1401,
-    "assignedThisRun": 19,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
-    "skippedThisRun": 1,
-    "publicationWindow": {
-      "pause": false,
-      "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-23T21:07:16.555Z",
-      "remainingMs": 2103546,
-      "cadence": {
-        "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
-        "maxDaily": 36,
-        "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-23T20:26:41.715Z",
-        "nextAllowedAt": "2026-12-23T21:07:16.555Z",
-        "remainingMs": 2103546
+    "skippedThisRun": 0,
+    "activePublisherRuns": [
+      {
+        "id": 51431906001,
+        "status": "in_progress",
+        "createdAt": "2026-12-23T20:33:40Z"
       }
-    },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "lqg4z14",
-      "title": "آهنگ جدید ارسلان سالارخان به نام «شب یلدا»",
-      "playlist": "مناسبتی",
-      "status": "assigned",
-      "reason": null
-    }
+    ]
   }
 }
