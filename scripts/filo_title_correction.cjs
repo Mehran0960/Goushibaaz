@@ -1,0 +1,303 @@
+'use strict';
+
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+const { chromium } = require('playwright');
+const { login } = require('./filo_native_republish.cjs');
+const { buildFormModel, normalizeMetadata } = require('./filo_card_apply_pilot.cjs');
+
+const BASE = 'https://ifilo.net';
+const VAULT = 'https://filo-card-rollback-vault.m-hoseyni-6966.workers.dev';
+const PLAYLIST_STATE = path.join(__dirname, '..', 'state', 'filo-playlist-assignments.json');
+
+const TITLE_CORRECTION = Object.freeze({
+  repository: 'Mehran0960/Goushibaaz',
+  videoCode: 'GzVK0hM',
+  expectedOldTitle: 'آهنگ قشنگ هندی عالی صددرصد',
+  newTitle: 'ترانه زیبا به سبک هندی',
+  expectedPlaylist: 'موسیقی'
+});
+
+function assertAuthorizedTarget(repository, ref) {
+  if (repository !== TITLE_CORRECTION.repository) throw new Error('title_correction_repository_not_allowlisted');
+  if (ref !== 'refs/heads/main') throw new Error('title_correction_must_run_on_main');
+  if (TITLE_CORRECTION.newTitle.length < 20 || TITLE_CORRECTION.newTitle.length > 80) {
+    throw new Error('title_correction_title_length_invalid');
+  }
+}
+
+function planTitleCorrection(currentTitle) {
+  const title = String(currentTitle || '').trim();
+  if (title === TITLE_CORRECTION.newTitle) return 'already_correct';
+  if (title !== TITLE_CORRECTION.expectedOldTitle) {
+    throw new Error('title_correction_expected_title_mismatch');
+  }
+  return 'update';
+}
+
+function metadataWithoutTitle(model) {
+  const metadata = normalizeMetadata(model);
+  delete metadata.title;
+  return metadata;
+}
+
+function readPlaylistState() {
+  const state = JSON.parse(fs.readFileSync(PLAYLIST_STATE, 'utf8'));
+  const entry = Array.isArray(state.videos)
+    ? state.videos.find(item => item && item.code === TITLE_CORRECTION.videoCode)
+    : null;
+  if (!entry || entry.status !== 'assigned' || entry.playlistName !== TITLE_CORRECTION.expectedPlaylist) {
+    throw new Error('title_correction_video_not_confirmed_in_playlist_backfill');
+  }
+  return entry;
+}
+
+async function parseJsonResponse(response, label) {
+  const raw = await response.text();
+  let body;
+  try { body = JSON.parse(raw); } catch { throw new Error(label + '_invalid_json_http_' + response.status()); }
+  if (!response.ok) throw new Error(label + '_http_' + response.status());
+  return body;
+}
+
+async function assertPublishersIdle(repository, token) {
+  if (!token) throw new Error('title_correction_github_token_missing');
+  const headers = {
+    Authorization: 'Bearer ' + token,
+    Accept: 'application/vnd.github+json',
+    'X-GitHub-Api-Version': '2022-11-28'
+  };
+  for (const workflow of ['filo-native-republish.yml', 'publish-approved-video-to-filo.yml']) {
+    for (const status of ['queued', 'in_progress']) {
+      const url = 'https://api.github.com/repos/' + repository +
+        '/actions/workflows/' + workflow + '/runs?status=' + status + '&per_page=100';
+      const response = await fetch(url, { headers, signal: AbortSignal.timeout(12000) });
+      if (!response.ok) throw new Error('title_correction_publisher_guard_http_' + response.status);
+      const body = await response.json();
+      const now = Date.now();
+      for (const run of body.workflow_runs || []) {
+        if (!run || !['queued', 'in_progress'].includes(run.status)) continue;
+        if (run.status === 'in_progress') {
+          throw new Error('title_correction_publisher_active_' + workflow + '_' + run.id);
+        }
+        const createdAt = Date.parse(run.created_at || '');
+        if (!Number.isFinite(createdAt) || createdAt > now || now - createdAt <= 2 * 60 * 60 * 1000) {
+          throw new Error('title_correction_publisher_queued_' + workflow + '_' + run.id);
+        }
+      }
+    }
+  }
+}
+
+async function getOidcToken() {
+  const requestUrl = process.env.ACTIONS_ID_TOKEN_REQUEST_URL;
+  const requestToken = process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN;
+  if (!requestUrl || !requestToken) throw new Error('title_correction_oidc_environment_missing');
+  const url = new URL(requestUrl);
+  url.searchParams.set('audience', 'filo-card-rollback-vault');
+  const response = await fetch(url, {
+    headers: { Authorization: 'bearer ' + requestToken },
+    signal: AbortSignal.timeout(12000)
+  });
+  const body = await parseJsonResponse(response, 'title_correction_oidc');
+  if (!body.value) throw new Error('title_correction_oidc_token_missing');
+  return body.value;
+}
+
+async function vaultBackup(token, repository, videoCode, transactionId, snapshot) {
+  const headers = {
+    Authorization: 'Bearer ' + token,
+    'Content-Type': 'application/json'
+  };
+  const create = await fetch(VAULT + '/v1/backups', {
+    method: 'POST',
+    headers,
+    body: JSON.stringify({ repository, videoCode, transactionId, snapshot }),
+    signal: AbortSignal.timeout(20000)
+  });
+  const createBody = await parseJsonResponse(create, 'title_correction_vault_backup');
+  if (create.status !== 201) throw new Error('title_correction_vault_backup_status_' + create.status);
+
+  const query = new URLSearchParams({ repository, videoCode });
+  const read = await fetch(VAULT + '/v1/backups/' + transactionId + '?' + query, {
+    headers: { Authorization: 'Bearer ' + token },
+    signal: AbortSignal.timeout(20000)
+  });
+  const readBody = await parseJsonResponse(read, 'title_correction_vault_read');
+  assert.deepStrictEqual(readBody.snapshot, snapshot, 'title_correction_vault_round_trip_mismatch');
+  return createBody;
+}
+
+async function readEditModel(request) {
+  const response = await request.post(BASE + '/api/v1/video/edit', {
+    data: { c: TITLE_CORRECTION.videoCode, id: '' },
+    headers: { Accept: 'application/json' },
+    timeout: 20000
+  });
+  const body = await parseJsonResponse(response, 'title_correction_edit_read');
+  if (!body.video || typeof body.video !== 'object') throw new Error('title_correction_video_missing');
+  const actualCode = String(body.video.video_code || body.video.videoCode || '');
+  if (actualCode !== TITLE_CORRECTION.videoCode) throw new Error('title_correction_video_identity_mismatch');
+  return { body, video: body.video, model: buildFormModel(body.video, body.isRepublish) };
+}
+
+async function putEditModel(request, payload) {
+  const response = await request.put(BASE + '/api/v1/video/edit', {
+    data: payload,
+    headers: { Accept: 'application/json' },
+    timeout: 25000
+  });
+  const body = await parseJsonResponse(response, 'title_correction_edit_write');
+  if (body.s !== true && body.s !== 1) throw new Error('title_correction_edit_write_rejected');
+  return body;
+}
+
+function assertTitleOnlyChange(before, after, expectedTitle) {
+  assert.equal(String(after.video.title || '').trim(), expectedTitle, 'title_correction_title_not_persisted');
+  assert.deepStrictEqual(
+    metadataWithoutTitle(after.model),
+    metadataWithoutTitle(before.model),
+    'title_correction_other_metadata_changed'
+  );
+  assert.deepStrictEqual(after.model.cards, before.model.cards, 'title_correction_cards_changed');
+}
+
+function assertOriginalRestored(before, after) {
+  assert.equal(String(after.video.title || '').trim(), String(before.video.title || '').trim());
+  assert.deepStrictEqual(metadataWithoutTitle(after.model), metadataWithoutTitle(before.model));
+  assert.deepStrictEqual(after.model.cards, before.model.cards);
+}
+
+async function main() {
+  const repository = process.env.GITHUB_REPOSITORY || '';
+  assertAuthorizedTarget(repository, process.env.GITHUB_REF || '');
+  if (!process.env.FILO_USER || !process.env.FILO_PASS) throw new Error('title_correction_filo_credentials_missing');
+  readPlaylistState();
+
+  await assertPublishersIdle(repository, process.env.GITHUB_TOKEN);
+
+  const browser = await chromium.launch({ headless: true });
+  const context = await browser.newContext({
+    locale: 'fa-IR',
+    viewport: { width: 1365, height: 1000 }
+  });
+  const page = await context.newPage();
+  page.setDefaultTimeout(15000);
+
+  try {
+    const loginResult = await login(page);
+    if (!loginResult || !loginResult.authenticated) throw new Error('title_correction_filo_login_not_verified');
+
+    await page.route('**/api/**', async route => {
+      const request = route.request();
+      const method = String(request.method() || 'GET').toUpperCase();
+      const endpoint = new URL(request.url()).pathname;
+      const readPost = method === 'POST' && endpoint === '/api/v1/video/edit';
+      if (['GET', 'HEAD', 'OPTIONS'].includes(method) || readPost) await route.continue();
+      else await route.abort('blockedbyclient');
+    });
+
+    const editPage = await page.goto(BASE + '/video/edit?c=' + encodeURIComponent(TITLE_CORRECTION.videoCode), {
+      waitUntil: 'domcontentloaded',
+      timeout: 30000
+    });
+    if (!editPage || editPage.status() >= 400) throw new Error('title_correction_edit_page_unavailable');
+
+    const titleField = page.locator('input[name="title"]');
+    await titleField.waitFor({ state: 'visible', timeout: 20000 });
+
+    const current = await readEditModel(page.request);
+    if (current.body.isLockEdit === true) throw new Error('title_correction_video_edit_locked');
+    if (Number(current.video.status_id) !== 1) throw new Error('title_correction_video_not_public');
+    if (String(await titleField.inputValue()).trim() !== String(current.video.title || '').trim()) {
+      throw new Error('title_correction_visible_form_mismatch');
+    }
+
+    const plan = planTitleCorrection(current.video.title);
+    if (plan === 'already_correct') {
+      console.log(JSON.stringify({
+        result: 'already_correct',
+        videoCode: TITLE_CORRECTION.videoCode,
+        title: TITLE_CORRECTION.newTitle,
+        changed: false
+      }));
+      return;
+    }
+
+    const snapshot = current.model;
+    const token = await getOidcToken();
+    const transactionId = 'goushibaaz-title-' + process.env.GITHUB_RUN_ID + '-' + process.env.GITHUB_RUN_ATTEMPT;
+    await vaultBackup(token, repository, TITLE_CORRECTION.videoCode, transactionId, snapshot);
+
+    // Recheck the publisher immediately before the single video-edit write.
+    await assertPublishersIdle(repository, process.env.GITHUB_TOKEN);
+
+    const updated = { ...snapshot, title: TITLE_CORRECTION.newTitle, jost_save_cards: false };
+    let writeError = null;
+    try {
+      await putEditModel(page.request, updated);
+    } catch (error) {
+      writeError = error;
+    }
+
+    let verified = null;
+    let verificationError = writeError;
+    try {
+      verified = await readEditModel(page.request);
+      assertTitleOnlyChange(snapshot, verified, TITLE_CORRECTION.newTitle);
+      verificationError = null;
+    } catch (error) {
+      verificationError = error;
+    }
+
+    if (verificationError) {
+      if (verified) {
+        const unchanged = String(verified.video.title || '').trim() === String(snapshot.title || '').trim() &&
+          JSON.stringify(metadataWithoutTitle(verified.model)) === JSON.stringify(metadataWithoutTitle(snapshot)) &&
+          JSON.stringify(verified.model.cards) === JSON.stringify(snapshot.cards);
+        if (unchanged && writeError) throw writeError;
+      }
+      try {
+        await putEditModel(page.request, { ...snapshot, jost_save_cards: false });
+        const restored = await readEditModel(page.request);
+        assertOriginalRestored(snapshot, restored);
+      } catch (rollbackError) {
+        throw new Error('CRITICAL_TITLE_CORRECTION_ROLLBACK_FAILED:' + String(rollbackError.message || rollbackError).slice(0, 250));
+      }
+      throw new Error('title_correction_verification_failed_original_restored:' +
+        String(verificationError.message || verificationError).slice(0, 250));
+    }
+
+    console.log(JSON.stringify({
+      result: 'saved_and_verified',
+      videoCode: TITLE_CORRECTION.videoCode,
+      previousTitle: TITLE_CORRECTION.expectedOldTitle,
+      title: TITLE_CORRECTION.newTitle,
+      transactionId,
+      encryptedBackupRetained: true,
+      titleOnlyChange: true,
+      playlistAssignmentPreserved: true,
+      published: false,
+      deleted: false
+    }));
+  } finally {
+    await browser.close().catch(() => {});
+  }
+}
+
+if (require.main === module) {
+  main().catch(error => {
+    console.error('FILO_TITLE_CORRECTION_FATAL', String(error && error.message || error).slice(0, 600));
+    process.exitCode = 1;
+  });
+}
+
+module.exports = {
+  TITLE_CORRECTION,
+  assertAuthorizedTarget,
+  planTitleCorrection,
+  metadataWithoutTitle,
+  assertTitleOnlyChange,
+  assertOriginalRestored
+};

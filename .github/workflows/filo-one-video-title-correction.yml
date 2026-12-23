@@ -1,0 +1,88 @@
+name: Filo one-video title correction
+
+on:
+  pull_request:
+    paths:
+      - "scripts/filo_title_correction.cjs"
+      - "scripts/test_filo_title_correction.cjs"
+      - ".github/workflows/filo-one-video-title-correction.yml"
+  issues:
+    types: [opened]
+
+permissions:
+  contents: read
+  issues: write
+  actions: read
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Install the Playwright module used by the shared Filo helpers
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright >/dev/null
+      - name: Validate the isolated title-correction transaction
+        run: |
+          node --check scripts/filo_title_correction.cjs
+          node --check scripts/test_filo_title_correction.cjs
+          node scripts/test_filo_title_correction.cjs
+
+  apply:
+    if: >-
+      github.event_name == 'issues' &&
+      github.event.issue.user.login == 'Mehran0960' &&
+      github.event.issue.title == 'run-filo-title-correction:GzVK0hM' &&
+      github.event.issue.body == 'run-filo-title-correction'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      issues: write
+      actions: read
+      id-token: write
+    steps:
+      - name: Check out the allowlisted main revision
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright >/dev/null
+          npx playwright install --with-deps chromium >/dev/null
+      - name: Test the exact one-video correction before using credentials
+        run: |
+          node --check scripts/filo_title_correction.cjs
+          node scripts/test_filo_title_correction.cjs
+      - name: Apply title-only edit with encrypted rollback and verification
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REF: ${{ github.ref }}
+        run: |
+          test -n "$FILO_USER" && test -n "$FILO_PASS"
+          test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
+          node scripts/filo_title_correction.cjs
+      - name: Confirm and close the one-off command issue
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body "The single-video title correction was verified. Only the title was changed; the existing playlist assignment and other metadata were preserved."
+          gh issue close "$ISSUE_NUMBER"
