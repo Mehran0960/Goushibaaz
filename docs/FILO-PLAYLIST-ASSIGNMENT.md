@@ -7,7 +7,7 @@ This feature is deliberately separate from the native Filo publisher.
 - Uses the authenticated account's live playlist list and video edit model.
 - Seeds the backfill queue from the native publisher's public-verified ledger, then performs a complete paginated account inventory scan.
 - On later runs, refreshes the newest account page so newly published videos enter the same queue. A successful or failed native publisher completion triggers a fresh assignment run, so future public videos are added automatically without a full-account rescan.
-- Processes up to 20 videos per run and automatically self-dispatches the next batch, persists progress, and automatically dispatches the next batch while work remains in \`state/filo-playlist-assignments.json\`.
+- Processes up to 20 videos per run and stores progress in the playlist assignment state file. Each successful batch automatically dispatches the next batch while work remains.
 - Uses \`متفرقه\` only when no strong topic rule matches.
 
 ## Publishing isolation
