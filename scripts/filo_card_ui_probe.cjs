@@ -493,6 +493,12 @@ async function main() {
         responseKeys: event.responseKeys || [],
         videoModel: event.videoModel || null,
       }));
+    report.playlistDiagnostics = apiDiagnostics
+      .filter(event => event.path === '/api/v1/playlist/get-my-list')
+      .map(event => ({
+        status: event.status,
+        playlistList: event.playlistList || summarizePlaylistListResponse(null, event.status),
+      }));
     report.cardJavascript = await inspectCardJavascriptBundles(page);
     const titleInput = editPageEvidence.inputs.find(input => input.tag === 'input' && input.name === 'title' && input.visible);
     if (!titleInput || !titleInput.value.trim()) {
