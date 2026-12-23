@@ -18,6 +18,9 @@ assert.equal(classifyPlaylist('ساکورا؛ اجرای ساز در دنیای 
 assert.equal(classifyPlaylist('سفر به دنیای نوستالژیک انیمیشن تابالوگا'), 'نوستالژی');
 assert.equal(classifyPlaylist('دوربین مخفی و واکنش مردم'), 'دوربین مخفی');
 assert.equal(classifyPlaylist('طنز جالب مراسم ازدواج'), 'طنز و سرگرمی');
+assert.equal(classifyPlaylist('Freellow قسمت جدید چالش بازی سرگرمی مسابقه'), 'بازی بازی');
+assert.equal(classifyPlaylist('سرت سلامت پدرم روز پدر مبارک باد'), 'مناسبتی');
+assert.equal(classifyPlaylist('سریال زیبای حرمسرای شاه قسمت اول ورژن هوش مصنوعی'), 'فیلم و سریال');
 assert.equal(classifyPlaylist('آموزش زمستونی؛ شیرینی آدم برفی درست کن'), 'آموزشی');
 assert.equal(classifyPlaylist('کلیپ تبریک روز پدر'), 'مناسبتی');
 assert.equal(classifyPlaylist('کنترل نامحسوس پلیس راهور'), 'کنترل نامحسوس');
