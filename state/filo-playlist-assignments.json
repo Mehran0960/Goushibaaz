@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-23T23:37:41.031Z",
+  "updatedAt": "2026-12-23T23:50:36.964Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26207,13 +26207,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-23T23:50:32.610Z"
     },
     {
       "code": "0waRGW7",
@@ -26264,13 +26264,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "ورزشی",
+      "playlistId": "1730225626473283",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-23T23:50:29.681Z"
     },
     {
       "code": "Fx9PV0O",
@@ -26283,13 +26283,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-23T23:50:31.872Z"
     },
     {
       "code": "mTkJarT",
@@ -26340,13 +26340,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "مالی - مالی",
+      "playlistId": "1733398116096036",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-23T23:50:34.887Z"
     },
     {
       "code": "mHZWTvK",
@@ -26359,13 +26359,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "nextAttemptAt": null,
+      "status": "retry",
+      "attempts": 2,
+      "nextAttemptAt": "2026-12-24T05:50:36.963Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "filo_edit_write_rejected",
+      "processedAt": "2026-12-23T23:50:36.963Z"
     },
     {
       "code": "24GZqX2",
@@ -29368,37 +29368,63 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-23T23:10:15.084Z"
+    },
+    {
+      "code": "6Gxs9vv",
+      "title": "نسخه اصلی داستان مشهور خرگوش و لاک پشت",
+      "description": "",
+      "submittedAt": "",
+      "createdAtRaw": "لحظاتی پیش",
+      "priorityMs": 1798069826239,
+      "sourceOrder": 0,
+      "sources": [
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "حیوانات",
+      "playlistId": "1729702540570702",
+      "lastError": null,
+      "processedAt": "2026-12-23T23:50:28.812Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-23T23:37:41.031Z",
+    "at": "2026-12-23T23:50:36.964Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 0,
-    "queuedBefore": 194,
-    "queuedAfter": 194,
-    "assignedThisRun": 0,
-    "alreadyCorrectThisRun": 0,
+    "discoveredCandidates": 1,
+    "queuedBefore": 195,
+    "queuedAfter": 190,
+    "assignedThisRun": 3,
+    "alreadyCorrectThisRun": 2,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-23T23:49:14.945Z",
-      "remainingMs": 715797,
+      "nextAllowedAt": "2026-12-24T00:29:39.645Z",
+      "remainingMs": 2371529,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
         "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-23T23:09:14.945Z",
-        "nextAllowedAt": "2026-12-23T23:49:14.945Z",
-        "remainingMs": 715797
+        "lastOperationAt": "2026-12-23T23:49:39.645Z",
+        "nextAllowedAt": "2026-12-24T00:29:39.645Z",
+        "remainingMs": 2371529
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "IUdiCaN",
+      "title": "راننده تاکسی اینترنتی",
+      "playlist": "مالی - مالی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected"
   }
 }
