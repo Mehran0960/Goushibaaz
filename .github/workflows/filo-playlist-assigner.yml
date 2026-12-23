@@ -5,6 +5,8 @@ on:
     paths:
       - "scripts/filo_playlist_assigner.cjs"
       - "scripts/test_filo_playlist_assigner.cjs"
+      - "scripts/dispatch_filo_playlist_batch.cjs"
+      - "scripts/test_dispatch_filo_playlist_batch.cjs"
       - ".github/workflows/filo-playlist-assigner.yml"
       - "docs/FILO-PLAYLIST-ASSIGNMENT.md"
   # Kick off the backfill immediately when the operational assigner changes on main.
@@ -46,22 +48,23 @@ jobs:
         with:
           node-version: 22
           package-manager-cache: false
-      - name: Validate syntax and category rules
+      - name: Validate publication-aware scheduling and batch chaining
         run: |
           node --check scripts/filo_playlist_assigner.cjs
+          node --check scripts/dispatch_filo_playlist_batch.cjs
           node scripts/test_filo_playlist_assigner.cjs
+          node scripts/test_dispatch_filo_playlist_batch.cjs
 
   assign:
     if: >-
       github.event_name != 'pull_request' &&
       (github.event_name != 'workflow_run' ||
-       (github.event.workflow_run.conclusion == 'success' &&
-        github.event.workflow_run.event != 'pull_request'))
+       github.event.workflow_run.event != 'pull_request')
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 20
     permissions:
       contents: write
-      actions: read
+      actions: write
     steps:
       - uses: actions/checkout@v7
         with:
@@ -85,7 +88,7 @@ jobs:
           npm init -y >/dev/null
           npm install --no-save playwright >/dev/null
           npx playwright install chromium >/dev/null
-      - name: Verify the native publisher is idle, then assign up to 20 videos
+      - name: Respect the publication window, then assign up to 20 videos
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
@@ -119,3 +122,9 @@ jobs:
           done
           echo "::error::Could not persist playlist progress after three attempts."
           exit 1
+      - name: Continue the playlist backfill or resume after the publication window
+        if: success()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node scripts/dispatch_filo_playlist_batch.cjs

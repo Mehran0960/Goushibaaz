@@ -4,15 +4,18 @@ const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
 const { buildFormModel, normalizeMetadata } = require('./filo_card_apply_pilot.cjs');
+const { evaluatePublicationCadence } = require('./filo_publication_cadence.cjs');
 
 const BASE = 'https://ifilo.net';
 const CODE_PATTERN = /^[A-Za-z0-9_-]{5,40}$/;
 const STATE_PATH = path.join(__dirname, '..', 'state', 'filo-playlist-assignments.json');
 const LEDGER_PATH = path.join(__dirname, '..', 'state', 'filo-native-republished.json');
+const EXTERNAL_LEDGER_PATH = path.join(__dirname, '..', 'state', 'filo-published.json');
 const ROW_COUNT = 24;
 const MAX_ACCOUNT_PAGES = 400;
 const FALLBACK_PLAYLIST = 'متفرقه';
 const ASSIGNMENTS_PER_RUN = 20;
+const PUBLICATION_DUE_LEAD_MS = 60 * 1000;
 // Native publisher jobs have a 60-minute timeout. A queued run with no jobs for 2h is stale,
 // but every in-progress run (and every queued run with an invalid/future timestamp) remains blocking.
 const STALE_QUEUED_PUBLISHER_RUN_MS = 2 * 60 * 60 * 1000;
@@ -110,6 +113,33 @@ function readJson(filePath, fallback) {
     if (error && error.code === 'ENOENT') return fallback;
     throw error;
   }
+}
+
+function evaluatePlaylistPublicationWindow({ nativePosts = [], externalPosts = [], now = Date.now(), leadMs = PUBLICATION_DUE_LEAD_MS } = {}) {
+  const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
+  const cadence = evaluatePublicationCadence({ nativePosts, externalPosts, now: nowMs });
+  const nextAllowedMs = Date.parse(cadence.nextAllowedAt || '');
+  const remainingMs = Number.isFinite(nextAllowedMs) ? nextAllowedMs - nowMs : null;
+  const missingNextWindow = !cadence.allowed && !Number.isFinite(nextAllowedMs);
+  const pause = missingNextWindow || (!cadence.allowed && remainingMs <= Math.max(0, Number(leadMs) || 0));
+  return {
+    pause,
+    reason: missingNextWindow ? 'publication_schedule_unknown'
+      : pause ? 'publication_due_approaching'
+        : cadence.allowed ? 'publication_window_open' : 'publication_not_due_yet',
+    nextAllowedAt: cadence.nextAllowedAt,
+    remainingMs,
+    cadence
+  };
+}
+
+function getPublicationWindowState({ now = Date.now(), leadMs = PUBLICATION_DUE_LEAD_MS } = {}) {
+  const nativeState = readJson(LEDGER_PATH, { posts: [] });
+  const externalState = readJson(EXTERNAL_LEDGER_PATH, { posts: [] });
+  if (!nativeState || !Array.isArray(nativeState.posts) || !externalState || !Array.isArray(externalState.posts)) {
+    throw new Error('publication_cadence_state_invalid');
+  }
+  return evaluatePlaylistPublicationWindow({ nativePosts: nativeState.posts, externalPosts: externalState.posts, now, leadMs });
 }
 
 function writeJsonAtomic(filePath, value) {
@@ -429,6 +459,27 @@ async function requirePublisherIdle() {
   return active;
 }
 
+function isPublicationDueError(error) {
+  return String(error && error.message || '') === 'publication_due_window';
+}
+
+async function requirePlaylistWriteWindow() {
+  await requirePublisherIdle();
+  const window = getPublicationWindowState();
+  console.log('FILO_PLAYLIST_PUBLICATION_GUARD ' + JSON.stringify({
+    checkedAt: new Date().toISOString(), pause: window.pause, reason: window.reason,
+    nextAllowedAt: window.nextAllowedAt, remainingMs: window.remainingMs,
+    rolling24hCount: window.cadence.todayCount, maxDaily: window.cadence.maxDaily,
+    lastOperationAt: window.cadence.lastOperationAt
+  }));
+  if (window.pause) {
+    const error = new Error('publication_due_window');
+    error.publicationWindow = window;
+    throw error;
+  }
+  return window;
+}
+
 function selectNextCandidate(state, nowMs = Date.now()) {
   return state.videos
     .filter(video => video && (
@@ -557,12 +608,32 @@ async function main() {
   };
 
   try {
+    state = loadState();
+    if (!state.ledgerSeeded) {
+      const ledger = readJson(LEDGER_PATH, null);
+      if (!ledger) throw new Error('filo_native_ledger_missing');
+      seedFromLedger(state, ledger);
+    }
+    report.queuedBefore = state.videos.filter(item => ['pending', 'retry'].includes(item.status)).length;
+    report.queuedAfter = report.queuedBefore;
     const activePublisherRuns = await assertPublisherIdle();
     if (activePublisherRuns.length) {
-      console.log('FILO_PLAYLIST_ASSIGNMENT ' + JSON.stringify({
-        result: 'skipped_publisher_active',
-        activePublisherRuns
-      }));
+      report.result = 'skipped_publisher_active';
+      report.activePublisherRuns = activePublisherRuns;
+      recordRun(state, report);
+      writeJsonAtomic(STATE_PATH, state);
+      console.log('FILO_PLAYLIST_ASSIGNMENT ' + JSON.stringify(report));
+      return;
+    }
+    const initialPublicationWindow = getPublicationWindowState();
+    report.publicationWindow = initialPublicationWindow;
+    if (initialPublicationWindow.pause) {
+      report.result = 'paused_publication_due';
+      report.resumeAt = initialPublicationWindow.nextAllowedAt;
+      report.publicationPauseReason = initialPublicationWindow.reason;
+      recordRun(state, report);
+      writeJsonAtomic(STATE_PATH, state);
+      console.log('FILO_PLAYLIST_ASSIGNMENT ' + JSON.stringify(report));
       return;
     }
     const loginResult = await login(page);
@@ -584,14 +655,7 @@ async function main() {
       }
     });
 
-    state = loadState();
     const beforeCount = state.videos.length;
-    if (!state.ledgerSeeded) {
-      const ledger = readJson(LEDGER_PATH, null);
-      if (!ledger) throw new Error('filo_native_ledger_missing');
-      seedFromLedger(state, ledger);
-    }
-
     let discovery;
     if (!state.inventoryComplete) {
       discovery = await discoverAccountInventory(page.request, state);
@@ -626,11 +690,18 @@ async function main() {
       candidate = selectNextCandidate(state);
       if (!candidate) break;
       try {
-        await requirePublisherIdle();
+        await requirePlaylistWriteWindow();
       } catch (guardError) {
-        if (guardError.message === 'publisher_active') {
+        if (isPublisherActiveError(guardError)) {
           report.result = 'skipped_publisher_active_before_write';
           report.activePublisherRuns = guardError.activeRuns || [];
+          break;
+        }
+        if (isPublicationDueError(guardError)) {
+          report.result = 'paused_publication_due';
+          report.resumeAt = guardError.publicationWindow && guardError.publicationWindow.nextAllowedAt || null;
+          report.publicationWindow = guardError.publicationWindow || null;
+          report.publicationPauseReason = 'publication_due_approaching';
           break;
         }
         throw guardError;
@@ -639,14 +710,21 @@ async function main() {
       candidate.attempts = Number(candidate.attempts || 0) + 1;
       let outcome;
       try {
-        outcome = await applyToOneVideo(page.request, candidate, playlistIndex, requirePublisherIdle);
+        outcome = await applyToOneVideo(page.request, candidate, playlistIndex, requirePlaylistWriteWindow);
       } catch (guardError) {
         // A publisher may start while the current edit model is being read. The second
         // guard runs immediately before the PUT; stop cleanly without a retry penalty.
-        if (isPublisherActiveError(guardError)) {
+        if (isPublisherActiveError(guardError) || isPublicationDueError(guardError)) {
           candidate.attempts = Math.max(0, Number(candidate.attempts || 0) - 1);
-          report.result = 'skipped_publisher_active_before_write';
-          report.activePublisherRuns = guardError.activeRuns || [];
+          if (isPublisherActiveError(guardError)) {
+            report.result = 'skipped_publisher_active_before_write';
+            report.activePublisherRuns = guardError.activeRuns || [];
+          } else {
+            report.result = 'paused_publication_due';
+            report.resumeAt = guardError.publicationWindow && guardError.publicationWindow.nextAllowedAt || null;
+            report.publicationWindow = guardError.publicationWindow || null;
+            report.publicationPauseReason = 'publication_due_approaching';
+          }
           break;
         }
         throw guardError;
@@ -675,7 +753,7 @@ async function main() {
       };
     }
 
-    report.result = report.result === 'skipped_publisher_active_before_write'
+    report.result = ['skipped_publisher_active_before_write', 'paused_publication_due'].includes(report.result)
       ? report.result
       : completed ? 'processed_videos' : 'no_pending_video';
     report.queuedAfter = state.videos.filter(item =>
@@ -728,6 +806,10 @@ module.exports = {
   metadataWithoutPlaylist,
   isBlockingPublisherRun,
   isPublisherActiveError,
+  isPublicationDueError,
+  evaluatePlaylistPublicationWindow,
+  getPublicationWindowState,
   ASSIGNMENTS_PER_RUN,
+  PUBLICATION_DUE_LEAD_MS,
   STALE_QUEUED_PUBLISHER_RUN_MS
 };
