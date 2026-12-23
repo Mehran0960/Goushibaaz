@@ -9,10 +9,27 @@ const {
   hasMorePages,
   mergeCandidate,
   createInitialState,
-  selectNextCandidate
+  selectNextCandidate,
+  isBlockingPublisherRun,
+  STALE_QUEUED_PUBLISHER_RUN_MS
 } = require('./filo_playlist_assigner.cjs');
 
 assert.equal(normalizeText('كليپ يوتيوب ۱۲۳'), 'کلیپ یوتیوب 123');
+assert.equal(STALE_QUEUED_PUBLISHER_RUN_MS, 2 * 60 * 60 * 1000);
+const publisherCheckAt = Date.parse('2026-12-23T20:00:00.000Z');
+assert.equal(isBlockingPublisherRun({ status: 'queued', created_at: '2026-12-23T19:59:00.000Z' }, publisherCheckAt), true,
+  'a newly queued native publisher must block playlist writes');
+assert.equal(isBlockingPublisherRun({ status: 'queued', created_at: '2026-12-23T17:59:00.000Z' }, publisherCheckAt), false,
+  'a queued run older than two hours must not freeze playlist assignment forever');
+assert.equal(isBlockingPublisherRun({ status: 'queued', created_at: '2026-12-07T19:14:01.000Z' }, publisherCheckAt), false,
+  'the observed stale December 7 queued run is ignored');
+assert.equal(isBlockingPublisherRun({ status: 'queued' }, publisherCheckAt), true,
+  'queued runs with missing timestamps fail closed');
+assert.equal(isBlockingPublisherRun({ status: 'queued', created_at: '2026-12-23T21:00:00.000Z' }, publisherCheckAt), true,
+  'future timestamps fail closed');
+assert.equal(isBlockingPublisherRun({ status: 'in_progress', created_at: '2026-12-01T00:00:00.000Z' }, publisherCheckAt), true,
+  'in-progress publisher jobs always block playlist writes');
+assert.equal(isBlockingPublisherRun({ status: 'completed', created_at: '2026-12-23T19:59:00.000Z' }, publisherCheckAt), false);
 assert.equal(classifyPlaylist('آهنگ شادمهر عقیلی و اجرای موسیقی'), 'موسیقی');
 assert.equal(classifyPlaylist('ساکورا؛ اجرای ساز در دنیای انیمه'), 'موسیقی');
 assert.equal(classifyPlaylist('سفر به دنیای نوستالژیک انیمیشن تابالوگا'), 'نوستالژی');
