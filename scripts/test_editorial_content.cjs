@@ -11,7 +11,7 @@ assert.equal(persianTitle('Cat Jumpscare', ''), 'پرش یا واکنش ناگه
 assert.equal(persianFiloTitle('Commons challenge', ''), '', 'generic source labels must not become publication captions');
 assert.equal(persianFiloTitle('Redcurrant jam recipe 19', ''), 'مربای انگورفرنگی قرمز');
 const stackedHindiMusicTitle = 'آهنگ قشنگ هندی عالی صددرصد';
-const cleanedHindiMusicTitle = 'ترانه‌ای زیبا به سبک هندی';
+const cleanedHindiMusicTitle = 'ترانه زیبا به سبک هندی';
 assert.equal(hasStackedGenericPraise(stackedHindiMusicTitle), true);
 assert.equal(hasStackedGenericPraise('موزیک زیبای هندی'), false,
   'one descriptive adjective is allowed; stacked praise is not');
