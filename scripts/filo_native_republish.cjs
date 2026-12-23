@@ -7,7 +7,7 @@ const { chromium } = require('playwright');
 const { buildTrendWeights, categoryFor } = require('./quality_rank.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
 const { validateFiloPublishFlags } = require('./filo_publish_flags.cjs');
-const { buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction } = require('./editorial_content.cjs');
+const { buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction, hasStackedGenericPraise, isSpecificRegionalMusicTitle, regionalMusicRewriteTitle } = require('./editorial_content.cjs');
 const {
   DEFAULT_MIN_PUBLICATION_GAP_MS,
   DEFAULT_MAX_DAILY_PUBLICATIONS,
@@ -2939,7 +2939,7 @@ function editorialTitleQualityReason(value) {
     'جذاب','عاشقانه','احساسی','رمانتیک','باورنکردنی','باور','نکردنی','فوق','العاده',
     'زیبا','قشنگ','بسیار','خیلی','دیدنی','جالب','بامزه','خنده','دار','طنز','عالی','خاص','دلنشین','هیجان',
     'انگیز','سرگرم','کننده','چشم','نواز','محشر','دوست','داشتنی','داشتین','داشتید','باحال','خوب',
-    'آموزش','آشپزی','ترفند','ایده','خلاقیت','نمونه','شماره','جدید','ویدئو','ویدیو','کلیپ','فیلم',
+    'آموزش','آشپزی','ترفند','ایده','خلاقیت','نمونه','شماره','جدید','ویدئو','ویدیو','کلیپ','فیلم','صددرصد','صد','درصد','سبک','ترانه‌ای',
     'کمدی','قسمت','پارت','موسیقی','آهنگ','راهنمای','روش','طرز','تهیه','پخت','ساخت','درست','کردن',
     'غذای','خوراک','خوشمزه','کاربردی'
   ]);
@@ -3153,7 +3153,11 @@ function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCo
   ];
 
   const drafts = [];
-  if (!keywordTagList) {
+  const regionalMusicRewrite = hasStackedGenericPraise(sourceTitleText) &&
+    isSpecificRegionalMusicTitle(sourceTitleText)
+    ? regionalMusicRewriteTitle(sourceTitleText) : '';
+  if (regionalMusicRewrite) drafts.push(regionalMusicRewrite);
+  if (!keywordTagList && !regionalMusicRewrite) {
     for (const [pattern, rewrite] of rules) {
       const match = cleaned.match(pattern);
       if (match) { drafts.push(...rewrite(match)); break; }
@@ -3161,7 +3165,8 @@ function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCo
   }
   const descriptionCandidate = descriptionBasedTitleCandidate(sourceDescription, sourceTitle);
   if (descriptionCandidate) drafts.push(descriptionCandidate);
-  if (!keywordTagList && cleaned && !editorialTitleQualityReason(cleaned) && !policyTextRiskReason({ title: cleaned })) {
+  if (!keywordTagList && !regionalMusicRewrite && cleaned && !hasStackedGenericPraise(cleaned) &&
+      !editorialTitleQualityReason(cleaned) && !policyTextRiskReason({ title: cleaned })) {
     drafts.push(cleaned);
   }
 
@@ -3294,7 +3299,9 @@ function cleanRepostDescription(sourceDescription, sourceTitle, repostTitle) {
   // A concise factual fallback avoids Filo's "description too short" rejection.
   // It is grounded only in the already-authorized source title and preserves any
   // remaining factual source description; it does not invent scene details.
-  const topic = cleanRepostCaptionTitle(sourceTitle);
+  const topic = cleanRepostCaptionTitle(
+    hasStackedGenericPraise(sourceTitle) && repostTitle ? repostTitle : sourceTitle
+  );
   const groundedFallback = topic && !policyTextRiskReason({ title: topic })
     ? 'این ویدئو دربارهٔ «' + topic + '» است.' : '';
   const finalDescription = editorialReplacement ||

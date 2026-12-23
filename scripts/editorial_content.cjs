@@ -11,6 +11,35 @@ function sourceText(fileTitle, description) {
   return [fileTitle, description].filter(Boolean).join(' ').toLocaleLowerCase('fa');
 }
 
+const GENERIC_PRAISE_WORDS = new Set([
+  'زیبا', 'قشنگ', 'عالی', 'جذاب', 'خاص', 'دیدنی', 'محشر', 'دلنشین', 'باحال', 'خفن', 'خوشگل'
+]);
+
+function hasStackedGenericPraise(value) {
+  const normalized = normalizeFiloTitleText(value).toLocaleLowerCase('fa-IR');
+  const words = normalized.match(/[\p{L}\p{N}]+/gu) || [];
+  const praiseCount = words.filter(word => GENERIC_PRAISE_WORDS.has(word)).length;
+  const unsupportedHype = /(?:صددرصد|صد\s*در\s*صد|100\s*(?:درصد|٪|%))/iu.test(normalized);
+  return praiseCount >= 2 || unsupportedHype;
+}
+
+function regionalMusicDescriptor(value) {
+  const normalized = normalizeFiloTitleText(value);
+  if (!/(?:آهنگ|اهنگ|موزیک|موسیقی|ترانه|\bsong\b|\bmusic\b)/iu.test(normalized)) return null;
+  if (/(?:هندی|هندوستان|هندوستانی|هند)/u.test(normalized)) return 'هندی';
+  return null;
+}
+
+function isSpecificRegionalMusicTitle(value) {
+  return Boolean(regionalMusicDescriptor(value));
+}
+
+function regionalMusicRewriteTitle(value) {
+  const descriptor = regionalMusicDescriptor(value);
+  if (descriptor === 'هندی') return 'ترانه زیبا به سبک هندی';
+  return '';
+}
+
 function looksRelevant(fileTitle, description = '') {
   return Boolean(sourceText(fileTitle, description).trim());
 }
@@ -142,6 +171,10 @@ function persianTitle(fileTitle, description = '') {
 function persianFiloTitleBase(fileTitle, description = '') {
   const title = normalizedSourceTitle(fileTitle);
   const text = sourceText(title, description);
+
+  if (hasStackedGenericPraise(title) && isSpecificRegionalMusicTitle(title)) {
+    return regionalMusicRewriteTitle(title);
+  }
 
   // Prefer an actual subject or named franchise to a generic entertainment hook.
   if (/\bspongebob(?:\s+squarepants)?\b|باب[\s‌-]*اسفنجی/u.test(text)) {
@@ -306,9 +339,12 @@ function filoTitleIsUsable(value) {
   if (normalized.length < 20) return false;
   if (/^(?:video|footage|clip|untitled|file|part|episode|کلیپ|ویدئو|ویدیو|فیلم|قسمت|پارت|طنز|خنده|لحظه|بدون عنوان)(?:[\s_-]*\d+)?$/iu.test(normalized)) return false;
   if (/(?:خوشت\s*اومد|دوست\s*داشت(?:ی|ید|ین)|لایک|فالو|دنبال\s*کن|عضو\s*شو|subscribe|follow\s*us)/iu.test(normalized)) return false;
-  // A publishable headline needs two distinct subject-bearing terms; category,
-  // praise, music/video labels and engagement bait do not count as a subject.
-  return new Set(meaningfulFiloTitleTokens(normalized)).size >= 2;
+  if (hasStackedGenericPraise(normalized)) return false;
+  // A publishable headline needs two distinct subject-bearing terms. A regional
+  // music headline is a narrow exception: the music subject plus one explicit
+  // regional/language descriptor is sufficiently specific without filler words.
+  return new Set(meaningfulFiloTitleTokens(normalized)).size >= 2 ||
+    isSpecificRegionalMusicTitle(normalized);
 }
 
 /**
@@ -344,7 +380,7 @@ const FILO_TITLE_QUALITY_WORDS = new Set([
   'شاد', 'احساسی', 'عاشقانه', 'رمانتیک', 'دوست', 'داشتنی', 'داشتین', 'داشتید',
   'بسیار', 'خیلی', 'محتوا', 'محتوای', 'هوش', 'مصنوعی', 'داستان', 'حیوانات', 'طنز', 'جذابیت',
   'باورنکردنی', 'فوق', 'العاده', 'بهترین', 'محشر', 'دلنشین',
-  'تصویر', 'تصاویر', 'روایت', 'لحظه'
+  'تصویر', 'تصاویر', 'روایت', 'لحظه', 'صددرصد', 'صد', 'درصد', 'سبک', 'ترانه‌ای'
 ]);
 
 function meaningfulFiloTitleTokens(value) {
@@ -388,7 +424,11 @@ function filoTitleTokenMatches(candidateToken, evidenceToken) {
 
 function fallbackTitleIsSourceSupported(candidate, sourceTitle, sourceContext) {
   const candidateTokens = meaningfulFiloTitleTokens(candidate);
-  const evidenceTokens = meaningfulFiloTitleTokens(String(sourceTitle || '') + ' ' + String(sourceContext || ''));
+  const evidenceText = String(sourceTitle || '') + ' ' + String(sourceContext || '');
+  const evidenceTokens = meaningfulFiloTitleTokens(evidenceText);
+  const candidateRegion = regionalMusicDescriptor(candidate);
+  const evidenceRegion = regionalMusicDescriptor(evidenceText);
+  if (candidateRegion && candidateRegion === evidenceRegion) return true;
   if (candidateTokens.length < 2 || evidenceTokens.length < 2) return false;
   const matched = candidateTokens.filter(token =>
     evidenceTokens.some(evidence => filoTitleTokenMatches(token, evidence))
@@ -403,7 +443,8 @@ function sourceTitleNeedsRewrite(value) {
   const meaningful = meaningfulFiloTitleTokens(title);
   const repeated = meaningful.length > new Set(meaningful).size;
   const separators = (title.match(/[،,؛;|]/gu) || []).length;
-  return title.length > 52 ||
+  return hasStackedGenericPraise(title) ||
+    title.length > 52 ||
     words.length > 6 ||
     repeated ||
     separators >= 2 ||
@@ -510,4 +551,4 @@ function appendFiloCallToAction(description, maxChars = 1100) {
   return [fallbackBody, FILO_STANDARD_CTA].filter(Boolean).join('\n\n');
 }
 
-module.exports = { looksRelevant, persianTitle, persianFiloTitle, fitShortTitle, buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction, FILO_STANDARD_CTA };
+module.exports = { looksRelevant, persianTitle, persianFiloTitle, fitShortTitle, buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction, hasStackedGenericPraise, isSpecificRegionalMusicTitle, regionalMusicRewriteTitle, FILO_STANDARD_CTA };

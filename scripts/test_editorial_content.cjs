@@ -1,7 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const { looksRelevant, persianTitle, persianFiloTitle, buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction, FILO_STANDARD_CTA } = require('./editorial_content.cjs');
+const { looksRelevant, persianTitle, persianFiloTitle, buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction, hasStackedGenericPraise, FILO_STANDARD_CTA } = require('./editorial_content.cjs');
 
 assert.equal(looksRelevant('Cat Jumpscare', 'A cat suddenly jumps in front of the camera'), true);
 assert.equal(looksRelevant('Unexpected football trick shot', ''), true);
@@ -10,6 +10,15 @@ assert.equal(persianTitle('Cat Jumpscare', ''), 'پرش یا واکنش ناگه
   'the shared Telegram/Bale/Rubika title policy must remain unchanged');
 assert.equal(persianFiloTitle('Commons challenge', ''), '', 'generic source labels must not become publication captions');
 assert.equal(persianFiloTitle('Redcurrant jam recipe 19', ''), 'مربای انگورفرنگی قرمز');
+const stackedHindiMusicTitle = 'آهنگ قشنگ هندی عالی صددرصد';
+const cleanedHindiMusicTitle = 'ترانه زیبا به سبک هندی';
+assert.equal(hasStackedGenericPraise(stackedHindiMusicTitle), true);
+assert.equal(hasStackedGenericPraise('موزیک زیبای هندی'), false,
+  'one descriptive adjective is allowed; stacked praise is not');
+assert.equal(persianFiloTitle(stackedHindiMusicTitle, ''), cleanedHindiMusicTitle);
+assert.equal(validateFiloTitleForSubmit(cleanedHindiMusicTitle).ok, true);
+assert.equal(validateFiloTitleForSubmit(stackedHindiMusicTitle).ok, false);
+assert.equal(buildFiloSourceTitle(stackedHindiMusicTitle, 'hindi-track-01', '', cleanedHindiMusicTitle), cleanedHindiMusicTitle);
 assert.equal(looksRelevant('دوربین مخفی ایرانی', 'یک موقعیت طنز'), true);
 assert.equal(looksRelevant('Iranian political protest', 'A street demonstration'), true,
   'editorial title rules must not become a topic allowlist');
