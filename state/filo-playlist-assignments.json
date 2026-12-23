@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-23T22:53:11.823Z",
+  "updatedAt": "2026-12-23T22:54:21.471Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29352,22 +29352,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-23T22:53:11.823Z",
-    "result": "processed_videos",
+    "at": "2026-12-23T22:54:21.471Z",
+    "result": "skipped_publisher_active_before_write",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 569,
+    "queuedBefore": 529,
     "queuedAfter": 529,
-    "assignedThisRun": 40,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-23T23:08:45.933Z",
-      "remainingMs": 1065045,
+      "remainingMs": 884417,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29376,16 +29376,16 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-23T22:28:45.933Z",
         "nextAllowedAt": "2026-12-23T23:08:45.933Z",
-        "remainingMs": 1065045
+        "remainingMs": 884417
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "qhEqwBA",
-      "title": "ترانه بلوچی «دست اسی»",
-      "playlist": "موسیقی",
-      "status": "assigned",
-      "reason": null
-    }
+    "activePublisherRuns": [
+      {
+        "id": 51457799194,
+        "status": "in_progress",
+        "createdAt": "2026-12-23T22:53:40Z"
+      }
+    ]
   }
 }
