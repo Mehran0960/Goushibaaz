@@ -1,6 +1,8 @@
 'use strict';
 
 const assert = require('node:assert/strict');
+
+async function main() {
 const {
   planNextBatch,
   waitUntilResumeAt,
@@ -66,3 +68,6 @@ assert.deepEqual(active, [
 assert.equal(calls.length, 2);
 
 console.log('FILO_PLAYLIST_BATCH_CHAIN_TESTS_PASSED');
+}
+
+main().catch(error => { console.error(error); process.exitCode = 1; });
