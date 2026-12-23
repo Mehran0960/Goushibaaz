@@ -78,7 +78,7 @@ jobs:
           npm init -y >/dev/null
           npm install --no-save playwright >/dev/null
           npx playwright install chromium >/dev/null
-      - name: Verify the native publisher is idle, then assign at most one video
+      - name: Verify the native publisher is idle, then assign up to 20 videos
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
