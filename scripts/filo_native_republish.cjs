@@ -122,8 +122,8 @@ const MAX_DETAIL_CHECKS = 90;
 // missing detail counters. This is observation only, never publish authorization.
 const MAX_PERMISSION_HINT_METRIC_PROBES = 4;
 const MIN_DURATION_SECONDS = 10;
-const CAPTION_POLICY_VERSION = 8;
-const TITLE_REWRITE_POLICY_VERSION = 20;
+const CAPTION_POLICY_VERSION = 9;
+const TITLE_REWRITE_POLICY_VERSION = 21;
 const FILO_TITLE_MIN_CHARS = 20;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -3124,6 +3124,8 @@ function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCo
   try { cleaned = primaryEditorialTitleSegment(cleanRepostCaptionTitle(sourceTitle)); } catch { cleaned = ''; }
 
   const rules = [
+    // Replace keyword-stacked Sakura/anime/music metadata with a readable, source-grounded Persian headline.
+    [/(?=.*(?:\\banime\\b|انیمه))(?=.*(?:\\bsakura\\b|ساکورا))(?=.*(?:ساز|نوازند|موزیک|موسیقی|آهنگ)).*/iu, () => ['ساکورا دختر انیمه‌ای ساز می‌نوازد']],
     [/^ناستیا\s+استیسی\s+ناستیا[\s،,]+ناستیا\s+و\s+بابایی[\s،,]+برنامه\s+کودک\s+ناستیا[\s،,]+چالش$/u,()=>['ناستیا و استیسی چالش با بابایی']],
     [/^(?:فراگمان|فراغمان|تیزر|تریلر|پیش.?نمایش)\s+(?:اول\s+)?قسمت\s+([0-9۰-۹]+|اول|دوم|سوم|چهارم|پنجم|ششم|هفتم|هشتم|نهم|دهم|یازدهم|دوازدهم)\s+سریال\s+(ترکی\s+)?(.+)$/u,m=>['سریال '+(m[2]||'')+m[3]+' قسمت '+m[1]]],
     [/^(.+?)\s*[:،]\s*(?:انیمیشن|کارتون|سریال)\s+(?:قسمت|پارت)\s*(.+)$/u,m=>[m[1]+' قسمت '+m[2]]],
@@ -3219,6 +3221,26 @@ function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCo
 
 }
 
+function isKeywordStackedMetadata(value) {
+  const raw = String(value || '');
+  const text = normalizeCaptionEditorialText(raw)
+    .replace(/https?:\/\/\S+|www\.\S+/giu, ' ')
+    .replace(/#[^\s#]+|@[\p{L}\p{N}_.-]+/gu, ' ')
+    .replace(/\p{Extended_Pictographic}|[\uFE0E\uFE0F]/gu, ' ')
+    .replace(/[،,؛:|/]+/gu, ' ')
+    .replace(/\s+/gu, ' ')
+    .trim();
+  const words = text.split(/\s+/u).filter(Boolean);
+  if (words.length < 8 || /[.!؟؛\n\r]/u.test(raw)) return false;
+  const filler = new Set([
+    'جدید','تازه','زیبا','قشنگ','جذاب','بامزه','عالی','خاص','عاشق','عشق',
+    'موزیک','موسیقی','هنر','زندگی','زن','دختر','ژاپن','انیمه','ساز','بازی',
+    'new','beautiful','pretty','love','girl','woman','japan','music','song','art','life'
+  ]);
+  const fillerCount = words.filter(word => filler.has(word.toLocaleLowerCase('fa-IR'))).length;
+  return fillerCount >= 4 && fillerCount / words.length >= 0.3;
+}
+
 function cleanRepostDescription(sourceDescription, sourceTitle, repostTitle) {
   const sourceParts = normalizeCaptionEditorialText(sourceDescription)
     .split(/(?<=[.!؟])\s+|[\n\r]+/u)
@@ -3244,15 +3266,39 @@ function cleanRepostDescription(sourceDescription, sourceTitle, repostTitle) {
     .replace(/\s+([،؛:,.!?؟])/gu, '$1')
     .replace(/\s+/g, ' ')
     .trim();
+
+  const metadataText = String(sourceTitle || '') + ' ' + String(sourceDescription || '');
+  const isSakuraAnimeMusic = /(?=.*(?:\banime\b|انیمه))(?=.*(?:\bsakura\b|ساکورا))(?=.*(?:ساز|نوازند|موزیک|موسیقی|آهنگ))/iu.test(metadataText);
+  const titleIsKeywordStacked = isKeywordStackedMetadata(sourceTitle);
+  const descriptionIsKeywordStacked = isKeywordStackedMetadata(sourceDescription);
+  const topicText = String(repostTitle || sourceTitle || '');
+  const hashtags = [];
+  if (/(?:انیمه|ساکورا|کارتون|انیمیشن)/iu.test(topicText)) hashtags.push('#انیمه');
+  if (/(?:موسیقی|موزیک|آهنگ|ساز|نوازند)/iu.test(topicText)) hashtags.push('#موسیقی');
+  if (/(?:نوازند|ساز)/iu.test(topicText)) hashtags.push('#نوازندگی');
+  const hashtagLine = [...new Set(hashtags)].slice(0, 3).join(' ');
+
+  let editorialReplacement = '';
+  if (isSakuraAnimeMusic && (titleIsKeywordStacked || descriptionIsKeywordStacked || description.length < FILO_DESCRIPTION_MIN_CHARS)) {
+    editorialReplacement = 'ساکورا در این کلیپ ساز می‌نوازد و اجرای موسیقی را در فضای انیمه به تصویر می‌کشد.';
+  } else if ((descriptionIsKeywordStacked || (!description && titleIsKeywordStacked)) && repostTitle) {
+    const headline = cleanRepostCaptionTitle(repostTitle);
+    if (headline && !policyTextRiskReason({ title: headline })) {
+      editorialReplacement = 'در این کلیپ «' + headline + '» را می‌بینید. به جزئیات صحنه دقت کنید و بگویید کدام بخش بیشتر توجهتان را جلب کرد.';
+    }
+  }
+  if (editorialReplacement && hashtagLine) editorialReplacement += '\n' + hashtagLine;
+
   // A concise factual fallback avoids Filo's "description too short" rejection.
   // It is grounded only in the already-authorized source title and preserves any
   // remaining factual source description; it does not invent scene details.
   const topic = cleanRepostCaptionTitle(sourceTitle);
   const groundedFallback = topic && !policyTextRiskReason({ title: topic })
-    ? `این ویدئو دربارهٔ «${topic}» است.` : '';
-  const finalDescription = description.length >= FILO_DESCRIPTION_MIN_CHARS
-    ? description
-    : [groundedFallback, description].filter(Boolean).join(' ');
+    ? 'این ویدئو دربارهٔ «' + topic + '» است.' : '';
+  const finalDescription = editorialReplacement ||
+    (description.length >= FILO_DESCRIPTION_MIN_CHARS
+      ? description
+      : [groundedFallback, description].filter(Boolean).join(' '));
   return appendFiloCallToAction(trimAtWord(finalDescription || topic || 'توضیحات تکمیلی در متن اصلی موجود نیست.', 900), 1100);
 }
 
