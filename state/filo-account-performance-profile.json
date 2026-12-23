@@ -1,159 +1,301 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-23T14:06:38.605Z",
-  "source": "authenticated Filo creator analytics; encrypted raw snapshots; aggregate topic scores only",
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-23T23:18:54.698Z",
+  "source": "authenticated Filo creator analytics; encrypted raw snapshots; aggregate topic reach and engagement scores only",
   "summary": {
     "snapshotsUsed": 13,
-    "measuredVideos": 1444,
+    "measuredVideos": 1466,
+    "measuredShareVideos": 0,
+    "measuredCommentVideos": 0,
     "topicCount": 24,
     "rankingEligibleTopics": 22,
     "commentReportAvailable": true
   },
   "topics": {
-    "persian_comedy": {
-      "sampleCount": 205,
+    "economy_finance": {
+      "sampleCount": 35,
+      "medianPlaysPerHour": 0,
       "score": 0,
       "confidence": "high",
-      "eligibleForRanking": true
-    },
-    "general_entertainment": {
-      "sampleCount": 559,
-      "score": 0,
-      "confidence": "high",
-      "eligibleForRanking": true
-    },
-    "technology_demo": {
-      "sampleCount": 30,
-      "score": 3.67,
-      "confidence": "high",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 12,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "music_audio": {
-      "sampleCount": 286,
+      "sampleCount": 288,
+      "medianPlaysPerHour": 0,
       "score": 0,
       "confidence": "high",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 112,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
+    },
+    "persian_comedy": {
+      "sampleCount": 209,
+      "medianPlaysPerHour": 0,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 72,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "film_media_art": {
-      "sampleCount": 98,
-      "score": 3.67,
+      "sampleCount": 102,
+      "medianPlaysPerHour": 0,
+      "score": 0,
       "confidence": "high",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 45,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
+    },
+    "general_entertainment": {
+      "sampleCount": 563,
+      "medianPlaysPerHour": 0,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 158,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
+    },
+    "travel_culture": {
+      "sampleCount": 16,
+      "medianPlaysPerHour": 0,
+      "score": 5,
+      "confidence": "high",
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 10,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
+    },
+    "food_cooking": {
+      "sampleCount": 37,
+      "medianPlaysPerHour": 0,
+      "score": 0,
+      "confidence": "high",
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 8,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
+    },
+    "health_medicine": {
+      "sampleCount": 5,
+      "medianPlaysPerHour": 0,
+      "score": 10,
+      "confidence": "medium",
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 3,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
+    },
+    "technology_demo": {
+      "sampleCount": 31,
+      "medianPlaysPerHour": 0,
+      "score": 5,
+      "confidence": "high",
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 16,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
+    },
+    "pets_animals": {
+      "sampleCount": 47,
+      "medianPlaysPerHour": 0,
+      "score": 5,
+      "confidence": "high",
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 24,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "surprise_reveal": {
       "sampleCount": 12,
-      "score": 3.67,
+      "medianPlaysPerHour": 0,
+      "score": 0,
       "confidence": "high",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 4,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "science_tech": {
       "sampleCount": 5,
+      "medianPlaysPerHour": 0,
       "score": 0,
       "confidence": "medium",
-      "eligibleForRanking": true
-    },
-    "pets_animals": {
-      "sampleCount": 46,
-      "score": 0,
-      "confidence": "high",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 2,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "education_books": {
       "sampleCount": 32,
+      "medianPlaysPerHour": 0,
       "score": 0,
       "confidence": "high",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 10,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "news_current_affairs": {
       "sampleCount": 23,
+      "medianPlaysPerHour": 0,
       "score": 0,
       "confidence": "high",
-      "eligibleForRanking": true
-    },
-    "travel_culture": {
-      "sampleCount": 14,
-      "score": 0,
-      "confidence": "high",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 3,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "religion_philosophy": {
       "sampleCount": 15,
+      "medianPlaysPerHour": 0,
       "score": 0,
       "confidence": "high",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 5,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "sports_skill": {
       "sampleCount": 6,
+      "medianPlaysPerHour": 0,
       "score": 0,
       "confidence": "medium",
-      "eligibleForRanking": true
-    },
-    "economy_finance": {
-      "sampleCount": 33,
-      "score": 0,
-      "confidence": "high",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 1,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "performance_magic": {
       "sampleCount": 6,
-      "score": 3.67,
+      "medianPlaysPerHour": 0,
+      "score": 7.5,
       "confidence": "medium",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 5,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "society_law": {
       "sampleCount": 10,
-      "score": 3.67,
+      "medianPlaysPerHour": 0,
+      "score": 2.5,
       "confidence": "high",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 5,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "heartwarming": {
       "sampleCount": 2,
-      "score": 1.83,
+      "medianPlaysPerHour": 0,
+      "score": 2.5,
       "confidence": "low",
-      "eligibleForRanking": false
-    },
-    "health_medicine": {
-      "sampleCount": 4,
-      "score": 1.83,
-      "confidence": "medium",
-      "eligibleForRanking": true
+      "eligibleForRanking": false,
+      "favoriteSampleCount": 1,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "transport_energy": {
       "sampleCount": 6,
-      "score": 5.5,
+      "medianPlaysPerHour": 0,
+      "score": 2.5,
       "confidence": "medium",
-      "eligibleForRanking": true
-    },
-    "food_cooking": {
-      "sampleCount": 36,
-      "score": 0,
-      "confidence": "high",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 3,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "satisfying_craft": {
       "sampleCount": 8,
+      "medianPlaysPerHour": 0,
       "score": 0,
       "confidence": "high",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 0,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "nature_wildlife": {
       "sampleCount": 4,
+      "medianPlaysPerHour": 0,
       "score": 0,
       "confidence": "medium",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 0,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "diy_creativity": {
       "sampleCount": 3,
+      "medianPlaysPerHour": 0,
       "score": 0,
       "confidence": "medium",
-      "eligibleForRanking": true
+      "eligibleForRanking": true,
+      "favoriteSampleCount": 0,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     },
     "life_hacks": {
       "sampleCount": 1,
+      "medianPlaysPerHour": 0,
       "score": 0,
       "confidence": "low",
-      "eligibleForRanking": false
+      "eligibleForRanking": false,
+      "favoriteSampleCount": 0,
+      "shareSampleCount": 0,
+      "commentSampleCount": 0
     }
+  },
+  "uploaderPage": {
+    "status": "loaded",
+    "capturedAt": "2026-12-23T23:18:43.508Z",
+    "httpStatus": 200,
+    "finalPath": "/channel/uploader",
+    "headingCount": 47,
+    "linkCounts": {
+      "total": 3,
+      "channel": 0,
+      "video": 0,
+      "profile": 3
+    },
+    "apiEndpoints": [
+      {
+        "method": "POST",
+        "path": "/api/v1/bind/master",
+        "status": 200,
+        "contentType": "application/json",
+        "topLevelKeys": [
+          "u",
+          "c",
+          "cfs",
+          "sl",
+          "il",
+          "ial",
+          "fi",
+          "dt",
+          "aa",
+          "iad",
+          "d",
+          "tc",
+          "uucc",
+          "uc",
+          "hm",
+          "ACTIVE_DIRECT",
+          "ii",
+          "google_data_login_uri",
+          "google_client_id"
+        ],
+        "collectionCount": 0,
+        "itemKeys": []
+      }
+    ]
   },
   "safeguards": {
     "minimumVideosPerTopicForRanking": 3,
@@ -163,8 +305,18 @@
       6,
       72
     ],
-    "negativeCounterDeltasExcluded": true,
-    "perVideoCommentCountsUnavailable": true,
+    "negativePrimaryCounterDeltasExcluded": true,
+    "negativeOptionalEngagementDeltasIgnoredIndividually": true,
+    "unavailableOptionalCountersDoNotBlockProfile": true,
+    "perVideoCommentCountsOnlyWhenReturnedByFilo": true,
+    "performanceWeights": {
+      "plays": 0.7,
+      "views": 0.15,
+      "shares": 0.08,
+      "favorites": 0.05,
+      "comments": 0.02
+    },
+    "primaryPerformanceMetric": "plays_per_hour",
     "noVideoTitlesOrIdsInProfile": true,
     "rawAccountMetricsEncryptedInCloudflareD1": true
   }
