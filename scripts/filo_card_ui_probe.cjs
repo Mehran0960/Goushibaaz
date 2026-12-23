@@ -43,6 +43,84 @@ function extractSchemaSnippets(source, tokens, maxHits = 18) {
   return snippets;
 }
 
+function extractPlaylistApiRoutes(source, maxHits = 30) {
+  const text = String(source || '');
+  const routes = [];
+  const seen = new Set();
+  const pattern = /\/api\/v\d+\/playlist(?:\/[A-Za-z0-9_-]+)*/g;
+  for (const match of text.matchAll(pattern)) {
+    const route = match[0];
+    if (seen.has(route)) continue;
+    seen.add(route);
+    const left = Math.max(0, match.index - 420);
+    const right = Math.min(text.length, match.index + route.length + 760);
+    routes.push({
+      path: route,
+      snippet: text.slice(left, right).replace(/\\s+/g, ' ').slice(0, 1300),
+    });
+    if (routes.length >= Math.max(1, Number(maxHits) || 30)) break;
+  }
+  return routes;
+}
+
+function summarizePlaylistListResponse(payload, httpStatus = null) {
+  const collectionKeys = [
+    'items', 'list', 'rows', 'playlists', 'playlist_list',
+    'playlistList', 'my_list', 'myList',
+  ];
+  const containers = [payload, payload && payload.data, payload && payload.result]
+    .filter(value => value && typeof value === 'object');
+  let items = [];
+  for (const container of containers) {
+    if (Array.isArray(container)) {
+      items = container;
+      break;
+    }
+    for (const key of collectionKeys) {
+      if (Array.isArray(container[key])) {
+        items = container[key];
+        break;
+      }
+    }
+    if (items.length) break;
+  }
+
+  const pick = (record, aliases) => {
+    for (const key of aliases) {
+      const value = record && record[key];
+      if (typeof value === 'string' || typeof value === 'number' || typeof value === 'boolean') {
+        return value;
+      }
+    }
+    return null;
+  };
+  const playlists = items.slice(0, 60).map(record => ({
+    id: pick(record, ['id', 'i', 'playlist_id', 'playlistId', 'list_id', 'listId', 'code']),
+    name: pick(record, [
+      'name', 'title', 't', 'playlist_name', 'playlistName',
+      'list_name', 'listName', 'name_fa', 'title_fa',
+    ]),
+    videoCount: pick(record, [
+      'video_count', 'videoCount', 'count', 'total_count', 'totalCount', 'c',
+    ]),
+    isPublic: pick(record, ['is_public', 'isPublic', 'public']),
+    status: pick(record, ['status', 'status_id', 'statusId']),
+    keys: Object.keys(record && typeof record === 'object' ? record : {}).slice(0, 40),
+  }));
+
+  return {
+    httpStatus: httpStatus === null || httpStatus === undefined || !Number.isFinite(Number(httpStatus)) ? null : Number(httpStatus),
+    topLevelType: Array.isArray(payload) ? 'array' : (payload === null ? 'null' : typeof payload),
+    topLevelKeys: payload && !Array.isArray(payload) && typeof payload === 'object'
+      ? Object.keys(payload).slice(0, 40) : [],
+    itemCount: items.length,
+    firstItemKeys: items[0] && typeof items[0] === 'object'
+      ? Object.keys(items[0]).slice(0, 40) : [],
+    playlists,
+    readOnly: true,
+  };
+}
+
 function summarizeEditVideoModel(video) {
   if (!video || typeof video !== 'object' || Array.isArray(video)) return null;
   const cards = Array.isArray(video.cards) ? video.cards.slice(0, 5) : [];
@@ -105,6 +183,7 @@ async function inspectCardJavascriptBundles(page) {
   )).slice(0, 60));
 
   const matches = [];
+  const playlistApiRoutes = [];
   const patterns = [
     'openAddSuggestVideo', 'addCardFollowBtn', 'add-video-box',
     'chose-video', 'suggest-set-card', 'setTimesuggestVido',
@@ -115,6 +194,10 @@ async function inspectCardJavascriptBundles(page) {
       const response = await page.request.get(url, { timeout: 10000 });
       if (!response.ok()) continue;
       const source = await response.text();
+      const routeEvidence = extractPlaylistApiRoutes(source, 24);
+      if (routeEvidence.length) {
+        playlistApiRoutes.push({ asset: new URL(url).pathname, routes: routeEvidence });
+      }
       const hits = [];
       for (const token of patterns) {
         let start = 0;
@@ -179,6 +262,7 @@ async function inspectCardJavascriptBundles(page) {
   return {
     scriptUrlsSeen: sources.length,
     matchedAssets: matches.slice(0, 12),
+    playlistApiRoutes: playlistApiRoutes.slice(0, 20),
     vueHandlers,
     readOnly: true,
   };
@@ -337,7 +421,10 @@ async function main() {
               event.videoModel = summarizeEditVideoModel(video);
             }
             event.itemCount = items.length;
-            event.itemsPreview = items.slice(0, 24).map(item => ({
+            if (parsed.pathname === '/api/v1/playlist/get-my-list') {
+              event.playlistList = summarizePlaylistListResponse(payload, response.status());
+            } else {
+              event.itemsPreview = items.slice(0, 24).map(item => ({
               videoCode: String(item.video_code || item.videoCode || '').slice(0, 60),
               title: String(item.title || '').slice(0, 180),
               statusId: item.status_id ?? null,
@@ -345,7 +432,8 @@ async function main() {
               playCount: item.play_count ?? null,
               visitCount: item.visit_count ?? null,
               createDate: String(item.create_date || item.create_time || '').slice(0, 60),
-            }));
+              }));
+            }
             event.hasMore = data && typeof data === 'object' && !Array.isArray(data)
               ? data.has_more_load ?? null : null;
           }
@@ -601,4 +689,10 @@ if (require.main === module) {
   });
 }
 
-module.exports = { selectLatestPublishedVideoCode, extractSchemaSnippets, summarizeEditVideoModel };
+module.exports = {
+  selectLatestPublishedVideoCode,
+  extractSchemaSnippets,
+  summarizeEditVideoModel,
+  extractPlaylistApiRoutes,
+  summarizePlaylistListResponse,
+};

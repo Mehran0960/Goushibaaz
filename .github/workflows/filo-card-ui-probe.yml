@@ -54,6 +54,7 @@ jobs:
           node scripts/test_filo_card_video_pilot.cjs
 
       - name: Inspect one already-published Goushibaaz video only
+        if: ${{ github.event_name == 'workflow_dispatch' }}
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
