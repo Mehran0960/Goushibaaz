@@ -6,6 +6,7 @@ const {
   isWithinFiloLookback,
   isWithinFiloTrendBackfillWindow,
   editorialCandidatePrefilterReason,
+  isNonPersianAudioAnime,
   buildNativeCandidateReserve,
   buildLastResortNativeFallbackQueue,
   emergencyAudienceRepairFields,
@@ -1806,6 +1807,29 @@ assert.equal(feedCandidateEligible({ ...valid, video_code:'MovieComplete01', tit
 assert.equal(feedCandidateEligible({ ...valid, video_code:'PromoJunk01', title:'ویدئوی آموزش خرید با کد تخفیف ویژه فروشگاه' }, { posts:[] }), false,
   'promotional clips must not enter the automatic entertainment queue');
 assert.equal(editorialCandidatePrefilterReason({ title:'اعتراف دختر به قتل در تهران' }), 'crime_or_tragedy_reporting');
+assert.equal(isNonPersianAudioAnime({
+  title:'انیمه قوی ترین جادوگر جهان Sekai Saikyou no Majo قسمت 12 آخر'
+}), true, 'anime without a confirmed Persian voice track must be excluded');
+assert.equal(isNonPersianAudioAnime({
+  title:'انیمه قوی ترین جادوگر جهان قسمت 8 زیرنویس فارسی'
+}), true, 'Persian subtitles do not qualify as Persian spoken audio');
+assert.equal(isNonPersianAudioAnime({
+  title:'انیمه دراگون بال سوپر قسمت 4 دوبله فارسی'
+}), false, 'explicit Persian dubbing remains eligible for the language preference gate');
+assert.equal(isNonPersianAudioAnime({
+  title:'Anime episode 7 with Farsi dubbed audio'
+}), false, 'explicit Farsi dubbing remains eligible');
+assert.equal(isNonPersianAudioAnime({
+  title:'انیمیشن باب اسفنجی قسمت جدید'
+}), false, 'ordinary animation is not treated as Japanese-language anime');
+assert.equal(editorialCandidatePrefilterReason({
+  title:'انیمه قوی ترین جادوگر جهان Sekai Saikyou no Majo قسمت 12 آخر'
+}), 'non_persian_audio_anime');
+assert.equal(feedCandidateEligible({
+  ...valid, video_code:'AnimeOriginal01',
+  title:'انیمه قوی ترین جادوگر جهان Sekai Saikyou no Majo قسمت 12 آخر'
+}, { posts:[] }), false,
+  'non-Persian anime must be removed before ranking or candidate detail checks');
 assert.equal(feedCandidateEligible({ ...valid, video_code:'TinyTitle', title:'کم', description:'', sender_name:'' }, { posts:[] }), true,
   'a very short or missing source title must not block discovery; title fallback happens later');
 assert.equal(feedCandidateEligible({ ...valid, can_republish: 0 }, { posts: [] }), true,
@@ -1820,6 +1844,30 @@ assert.equal(feedCandidateEligible({ ...valid, duration: 9 }, { posts: [] }), tr
 assert.equal(feedCandidateEligible({ ...valid, duration: 10 }, { posts: [] }), true);
 assert.equal(feedCandidateEligible({ ...valid, duration: 240 }, { posts: [] }), true);
 
+const nonPersianAnimeDetail = detailGate(
+  { is_republish: 1 },
+  {
+    title:'انیمه قوی ترین جادوگر جهان Sekai Saikyou no Majo قسمت 12 آخر',
+    description:'',
+    can_republish:1, over18:0, made_for_kids:0, active:1, status_id:1,
+    file_deleted:0, only_in_filo:0, has_audio:1, can_make_money:1, duration:1420
+  }
+);
+assert.deepEqual(nonPersianAnimeDetail, {
+  eligible:false, reason:'non_persian_audio_anime'
+}, 'the authoritative detail gate must also block bypasses from saved/fallback queues');
+const persianDubAnimeDetail = detailGate(
+  { is_republish: 1 },
+  {
+    title:'انیمه دراگون بال سوپر قسمت 4 دوبله فارسی',
+    description:'',
+    can_republish:1, over18:0, made_for_kids:0, active:1, status_id:1,
+    file_deleted:0, only_in_filo:0, has_audio:1, can_make_money:1, duration:1420
+  }
+);
+assert.deepEqual(persianDubAnimeDetail, {
+  eligible:true, reason:'filo_native_republish_permitted'
+}, 'Persian-dubbed anime must pass this language-specific gate');
 const metadataRejectedLedger = {posts:[{
   sourceCode:valid.video_code,
   status:'rejected_by_filo',
