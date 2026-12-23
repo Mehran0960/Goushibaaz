@@ -24,6 +24,9 @@ function planNextBatch(state, publicationWindow = null, nowMs = Date.now()) {
 
   if (lastRun.result === 'processed_videos') {
     if (publicationWindow && publicationWindow.pause) {
+      if (!Number.isFinite(Date.parse(publicationWindow.nextAllowedAt || ''))) {
+        return { dispatch: false, reason: 'publication_schedule_unknown' };
+      }
       return {
         dispatch: true,
         reason: 'publication_due_approaching',
