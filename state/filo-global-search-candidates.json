@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-23T19:34:54.918Z",
-  "trendsFetchedAt": "2026-12-23T19:34:08.026Z",
+  "updatedAt": "2026-12-23T19:55:14.307Z",
+  "trendsFetchedAt": "2026-12-23T19:54:11.037Z",
   "trends": [
     {
       "title": "جنارو گتوزو",
@@ -12,7 +12,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Wed, 23 Dec 2026 10:40:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
     },
     {
       "title": "میلی",
@@ -21,7 +21,16 @@
       ],
       "traffic": 1000,
       "publishedAt": "Wed, 23 Dec 2026 09:10:00 -0800",
-      "ageHours": 2.4
+      "ageHours": 2.7
+    },
+    {
+      "title": "آموزش",
+      "keywords": [
+        "آموزش"
+      ],
+      "traffic": 500,
+      "publishedAt": "Wed, 23 Dec 2026 11:10:00 -0800",
+      "ageHours": 0.7
     },
     {
       "title": "مبینا نعمت زاده",
@@ -32,7 +41,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 23 Dec 2026 10:20:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
       "title": "بیفوما",
@@ -41,7 +50,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 23 Dec 2026 10:00:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "گالاتاسرای",
@@ -50,7 +59,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 23 Dec 2026 09:20:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.6
     },
     {
       "title": "ایوان تونی",
@@ -60,28 +69,16 @@
       ],
       "traffic": 200,
       "publishedAt": "Wed, 23 Dec 2026 09:20:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.6
     },
     {
-      "title": "پخش زنده بازی النصر",
+      "title": "دهک",
       "keywords": [
-        "پخش",
-        "زنده",
-        "بازی",
-        "النصر"
-      ],
-      "traffic": 200,
-      "publishedAt": "Wed, 23 Dec 2026 08:50:00 -0800",
-      "ageHours": 2.7
-    },
-    {
-      "title": "آموزش",
-      "keywords": [
-        "آموزش"
+        "دهک"
       ],
       "traffic": 100,
-      "publishedAt": "Wed, 23 Dec 2026 11:10:00 -0800",
-      "ageHours": 0.4
+      "publishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+      "ageHours": 0.9
     },
     {
       "title": "مکعب",
@@ -90,7 +87,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Wed, 23 Dec 2026 10:10:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.7
     },
     {
       "title": "کامران نجف زاده",
@@ -101,7 +98,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Wed, 23 Dec 2026 10:00:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     }
   ],
   "queries": {
@@ -840,30 +837,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-23T17:55:10.477Z"
     },
-    "بازی النصر": {
-      "query": "بازی النصر",
-      "normalized": "بازی النصر",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 26,
-      "videosSeen": 468,
-      "createdAt": "2026-12-20T16:51:24.940Z",
-      "lastAttemptAt": "2026-12-20T19:24:48.816Z",
-      "lastError": null,
-      "trendTitle": "بازی النصر",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sun, 20 Dec 2026 08:20:00 -0800",
-      "trendKeywords": [
-        "بازی",
-        "النصر"
-      ],
-      "lastTrendSeenAt": "2026-12-20T19:44:07.858Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T19:24:48.816Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T19:24:48.816Z"
-    },
     "واکنش جدید محسن تنابنده به شایعات درباره پایتخت": {
       "query": "واکنش جدید محسن تنابنده به «شایعات» درباره «پایتخت»",
       "normalized": "واکنش جدید محسن تنابنده به شایعات درباره پایتخت",
@@ -912,80 +885,6 @@
       "completedAt": "2026-12-21T03:34:31.945Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-21T03:34:31.945Z"
-    },
-    "نوید جهانبخش درگذشت": {
-      "query": "نوید جهانبخش درگذشت",
-      "normalized": "نوید جهانبخش درگذشت",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T18:04:05.775Z",
-      "lastAttemptAt": "2026-12-20T19:24:48.823Z",
-      "lastError": null,
-      "trendTitle": "نوید جهانبخش درگذشت",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sun, 20 Dec 2026 09:10:00 -0800",
-      "trendKeywords": [
-        "نوید",
-        "جهانبخش",
-        "درگذشت"
-      ],
-      "lastTrendSeenAt": "2026-12-20T19:44:07.859Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T19:24:48.823Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T19:24:48.823Z"
-    },
-    "هنرمند و نویسنده جوان ایرانی درگذشت": {
-      "query": "هنرمند و نویسنده جوان ایرانی درگذشت",
-      "normalized": "هنرمند و نویسنده جوان ایرانی درگذشت",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T18:04:05.775Z",
-      "lastAttemptAt": "2026-12-20T19:24:48.823Z",
-      "lastError": null,
-      "trendTitle": "نوید جهانبخش درگذشت",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sun, 20 Dec 2026 09:10:00 -0800",
-      "trendKeywords": [
-        "نوید",
-        "جهانبخش",
-        "درگذشت"
-      ],
-      "lastTrendSeenAt": "2026-12-20T19:44:07.859Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T19:24:48.823Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T19:24:48.823Z"
-    },
-    "النصر فینالیست شد رونالدو پاس گل داد": {
-      "query": "النصر فینالیست شد؛ رونالدو پاس گل داد",
-      "normalized": "النصر فینالیست شد رونالدو پاس گل داد",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T18:24:26.452Z",
-      "lastAttemptAt": "2026-12-20T19:45:06.365Z",
-      "lastError": null,
-      "trendTitle": "بازی النصر",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sun, 20 Dec 2026 08:20:00 -0800",
-      "trendKeywords": [
-        "بازی",
-        "النصر"
-      ],
-      "lastTrendSeenAt": "2026-12-20T19:44:07.859Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-20T19:45:06.365Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-20T19:45:06.365Z"
     },
     "مارکوس رشفورد": {
       "query": "مارکوس رشفورد",
@@ -1234,48 +1133,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-20T20:45:01.200Z"
     },
-    "موعد مباراة النصر والأهلی فی نهائی کأس السوبر السعودی والقنوات الناقلة": {
-      "query": "موعد مباراة النصر والأهلي في نهائي كأس السوبر السعودي والقنوات الناقلة",
-      "normalized": "موعد مباراة النصر والأهلی فی نهائی کأس السوبر السعودی والقنوات الناقلة",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T19:44:07.858Z",
-      "lastAttemptAt": "2026-12-20T19:45:06.370Z",
-      "lastError": null,
-      "trendTitle": "النصر",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sun, 20 Dec 2026 08:20:00 -0800",
-      "trendKeywords": [
-        "النصر"
-      ],
-      "lastTrendSeenAt": "2026-12-20T19:44:07.858Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-20T19:45:06.370Z"
-    },
-    "مدرب الخلود یکشف أسباب السقوط أمام النصر فی السوبر السعودی": {
-      "query": "مدرب الخلود يكشف أسباب السقوط أمام النصر في السوبر السعودي",
-      "normalized": "مدرب الخلود یکشف أسباب السقوط أمام النصر فی السوبر السعودی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T19:44:07.858Z",
-      "lastAttemptAt": "2026-12-20T19:45:06.370Z",
-      "lastError": null,
-      "trendTitle": "النصر",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sun, 20 Dec 2026 08:20:00 -0800",
-      "trendKeywords": [
-        "النصر"
-      ],
-      "lastTrendSeenAt": "2026-12-20T19:44:07.858Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-20T19:45:06.370Z"
-    },
     "deportivo vs real madrid": {
       "query": "deportivo vs real madrid",
       "normalized": "deportivo vs real madrid",
@@ -1296,54 +1153,6 @@
         "madrid"
       ],
       "lastTrendSeenAt": "2026-12-20T20:44:10.069Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-20T19:45:06.370Z"
-    },
-    "deportivo real madrid en directo última hora de laliga ea sports en vivo hoy": {
-      "query": "Deportivo - Real Madrid en directo | Última hora de LALIGA EA Sports en vivo hoy",
-      "normalized": "deportivo real madrid en directo última hora de laliga ea sports en vivo hoy",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T19:44:07.858Z",
-      "lastAttemptAt": "2026-12-20T19:45:06.370Z",
-      "lastError": null,
-      "trendTitle": "deportivo vs real madrid",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sun, 20 Dec 2026 11:10:00 -0800",
-      "trendKeywords": [
-        "deportivo",
-        "vs",
-        "real",
-        "madrid"
-      ],
-      "lastTrendSeenAt": "2026-12-20T19:44:07.858Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-20T19:45:06.370Z"
-    },
-    "mourinho vuelve al plan a": {
-      "query": "Mourinho vuelve al plan A",
-      "normalized": "mourinho vuelve al plan a",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-20T19:44:07.858Z",
-      "lastAttemptAt": "2026-12-20T19:45:06.370Z",
-      "lastError": null,
-      "trendTitle": "deportivo vs real madrid",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sun, 20 Dec 2026 11:10:00 -0800",
-      "trendKeywords": [
-        "deportivo",
-        "vs",
-        "real",
-        "madrid"
-      ],
-      "lastTrendSeenAt": "2026-12-20T19:44:07.858Z",
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-20T19:45:06.370Z"
@@ -1552,7 +1361,7 @@
       "trendKeywords": [
         "میلی"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T18:54:47.803Z",
@@ -16045,7 +15854,7 @@
         "نعمت",
         "زاده"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T18:54:47.808Z",
@@ -16070,7 +15879,7 @@
         "نعمت",
         "زاده"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T18:54:47.808Z",
@@ -16095,7 +15904,7 @@
         "نعمت",
         "زاده"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T18:54:47.808Z",
@@ -19018,7 +18827,7 @@
         "جنارو",
         "گتوزو"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T19:14:51.484Z",
@@ -20827,10 +20636,10 @@
       "normalized": "بیفوما با باشگاه در ارتباطم به زودی برمی گردم و جشن قهرمانی می گیریم",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
+      "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-23T07:14:16.054Z",
-      "lastAttemptAt": "2026-12-23T18:35:24.051Z",
+      "lastAttemptAt": "2026-12-23T19:55:12.177Z",
       "lastError": null,
       "trendTitle": "بیفوما",
       "trendTraffic": 200,
@@ -20838,12 +20647,12 @@
       "trendKeywords": [
         "بیفوما"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T18:35:24.051Z",
+      "completedAt": "2026-12-23T19:55:12.177Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T18:35:24.051Z"
+      "lastRefreshAt": "2026-12-23T19:55:12.177Z"
     },
     "واکنش مهاجم کنگویی پرسپولیس درباره عدم بازگشت به ایران": {
       "query": "واکنش مهاجم کنگویی پرسپولیس درباره عدم بازگشت به ایران",
@@ -25235,7 +25044,7 @@
         "النصر"
       ],
       "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T18:35:24.059Z",
       "refreshOnly": false,
@@ -25492,7 +25301,7 @@
       "trendKeywords": [
         "میلی"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T18:54:47.808Z",
@@ -25584,7 +25393,7 @@
         "ایوان",
         "تونی"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T19:14:51.488Z",
@@ -25608,7 +25417,7 @@
         "ایوان",
         "تونی"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T19:14:51.488Z",
@@ -25632,7 +25441,7 @@
         "ایوان",
         "تونی"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T19:14:51.488Z",
@@ -25642,12 +25451,12 @@
     "گالاتاسرای": {
       "query": "گالاتاسرای",
       "normalized": "گالاتاسرای",
-      "nextPage": 11,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 15,
-      "videosSeen": 244,
+      "pagesFetched": 20,
+      "videosSeen": 340,
       "createdAt": "2026-12-23T17:54:11.058Z",
-      "lastAttemptAt": "2026-12-23T18:35:24.064Z",
+      "lastAttemptAt": "2026-12-23T19:55:12.185Z",
       "lastError": null,
       "trendTitle": "گالاتاسرای",
       "trendTraffic": 200,
@@ -25655,10 +25464,12 @@
       "trendKeywords": [
         "گالاتاسرای"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T18:35:24.064Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-23T19:55:12.185Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-23T19:55:12.185Z"
     },
     "پایان انتظار ایکارڈی پس از ۶ ماه تیم پیدا کرد": {
       "query": "پایان انتظار: ایکارڈی پس از ۶ ماه تیم پیدا کرد",
@@ -25676,7 +25487,7 @@
       "trendKeywords": [
         "گالاتاسرای"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T19:14:51.488Z",
@@ -25699,7 +25510,7 @@
       "trendKeywords": [
         "گالاتاسرای"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-23T19:14:51.488Z",
@@ -25870,12 +25681,12 @@
     "توقف کاروان ریاست جمهوری به خاطر اسطوره آرژانتین": {
       "query": "توقف کاروان ریاست‌جمهوری به‌خاطر اسطوره آرژانتین!",
       "normalized": "توقف کاروان ریاست جمهوری به خاطر اسطوره آرژانتین",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-23T18:34:11.784Z",
-      "lastAttemptAt": "2026-12-23T18:35:24.076Z",
+      "lastAttemptAt": "2026-12-23T19:55:12.185Z",
       "lastError": null,
       "trendTitle": "میلی",
       "trendTraffic": 1000,
@@ -25883,20 +25694,22 @@
       "trendKeywords": [
         "میلی"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T18:35:24.076Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-23T19:55:12.185Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-23T19:55:12.185Z"
     },
     "بیفوما": {
       "query": "بیفوما",
       "normalized": "بیفوما",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 58,
+      "pagesFetched": 9,
+      "videosSeen": 118,
       "createdAt": "2026-12-23T18:34:11.784Z",
-      "lastAttemptAt": "2026-12-23T18:35:24.078Z",
+      "lastAttemptAt": "2026-12-23T19:55:12.188Z",
       "lastError": null,
       "trendTitle": "بیفوما",
       "trendTraffic": 200,
@@ -25904,20 +25717,22 @@
       "trendKeywords": [
         "بیفوما"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T18:35:24.078Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-23T19:55:12.188Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-23T19:55:12.188Z"
     },
     "تنها راه بازگشت بیفوما به پرسپولیس": {
       "query": "تنها راه بازگشت بیفوما به پرسپولیس",
       "normalized": "تنها راه بازگشت بیفوما به پرسپولیس",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-23T18:34:11.784Z",
-      "lastAttemptAt": "2026-12-23T18:35:24.078Z",
+      "lastAttemptAt": "2026-12-23T19:55:12.188Z",
       "lastError": null,
       "trendTitle": "بیفوما",
       "trendTraffic": 200,
@@ -25925,20 +25740,22 @@
       "trendKeywords": [
         "بیفوما"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T18:35:24.078Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-23T19:55:12.188Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-23T19:55:12.188Z"
     },
     "مکعب": {
       "query": "مکعب",
       "normalized": "مکعب",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 257,
+      "pagesFetched": 21,
+      "videosSeen": 337,
       "createdAt": "2026-12-23T18:34:11.784Z",
-      "lastAttemptAt": "2026-12-23T18:35:24.085Z",
+      "lastAttemptAt": "2026-12-23T19:55:12.192Z",
       "lastError": null,
       "trendTitle": "مکعب",
       "trendTraffic": 100,
@@ -25946,20 +25763,22 @@
       "trendKeywords": [
         "مکعب"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T18:35:24.085Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-23T19:55:12.192Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-23T19:55:12.192Z"
     },
     "کامران نجف زاده": {
       "query": "کامران نجف زاده",
       "normalized": "کامران نجف زاده",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 6,
-      "videosSeen": 80,
+      "pagesFetched": 11,
+      "videosSeen": 160,
       "createdAt": "2026-12-23T18:34:11.784Z",
-      "lastAttemptAt": "2026-12-23T18:35:24.087Z",
+      "lastAttemptAt": "2026-12-23T19:55:12.196Z",
       "lastError": null,
       "trendTitle": "کامران نجف زاده",
       "trendTraffic": 100,
@@ -25969,20 +25788,22 @@
         "نجف",
         "زاده"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T18:35:24.087Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-23T19:55:12.196Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-23T19:55:12.196Z"
     },
     "برمودا در روز آخر ضبط از پدران سینما تا خاطره ماندگار مارمولک": {
       "query": "برمودا در روز آخر ضبط؛ از پدران سینما تا خاطره ماندگار «مارمولک»",
       "normalized": "برمودا در روز آخر ضبط از پدران سینما تا خاطره ماندگار مارمولک",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-23T18:34:11.784Z",
-      "lastAttemptAt": "2026-12-23T18:35:24.087Z",
+      "lastAttemptAt": "2026-12-23T19:55:12.196Z",
       "lastError": null,
       "trendTitle": "کامران نجف زاده",
       "trendTraffic": 100,
@@ -25992,20 +25813,22 @@
         "نجف",
         "زاده"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T18:35:24.087Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-23T19:55:12.196Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-23T19:55:12.196Z"
     },
     "تدارک گسترده نسیم برای شب های پیاپی یلدایی": {
       "query": "تدارک گسترده نسیم برای شب‌های پیاپی یلدایی",
       "normalized": "تدارک گسترده نسیم برای شب های پیاپی یلدایی",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-23T18:34:11.784Z",
-      "lastAttemptAt": "2026-12-23T18:35:24.087Z",
+      "lastAttemptAt": "2026-12-23T19:55:12.196Z",
       "lastError": null,
       "trendTitle": "کامران نجف زاده",
       "trendTraffic": 100,
@@ -26015,10 +25838,12 @@
         "نجف",
         "زاده"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T18:35:24.087Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-23T19:55:12.196Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-23T19:55:12.196Z"
     },
     "جدول پخش زنده بازی های سه شنبه 1 دی": {
       "query": "جدول پخش زنده بازی‌های سه‌شنبه 1 دی",
@@ -26040,7 +25865,7 @@
         "النصر"
       ],
       "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T18:54:47.808Z"
     },
@@ -26064,7 +25889,7 @@
         "النصر"
       ],
       "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T18:54:47.808Z"
     },
@@ -26085,7 +25910,7 @@
         "جنارو",
         "گتوزو"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T19:14:51.489Z"
@@ -26129,7 +25954,7 @@
         "جنارو",
         "گتوزو"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T19:34:53.250Z"
@@ -26145,12 +25970,12 @@
       "lastAttemptAt": "2026-12-23T19:34:53.258Z",
       "lastError": null,
       "trendTitle": "آموزش",
-      "trendTraffic": 100,
+      "trendTraffic": 500,
       "trendPublishedAt": "Wed, 23 Dec 2026 11:10:00 -0800",
       "trendKeywords": [
         "آموزش"
       ],
-      "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-23T19:34:53.258Z"
@@ -26172,7 +25997,7 @@
         "آموزش"
       ],
       "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T19:34:53.259Z"
     },
@@ -26193,9 +26018,114 @@
         "آموزش"
       ],
       "lastTrendSeenAt": "2026-12-23T19:34:08.213Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T19:34:53.259Z"
+    },
+    "اماکن ورزشی روز سه شنبه تعطیل شد": {
+      "query": "اماکن ورزشی روز سه‌شنبه تعطیل شد",
+      "normalized": "اماکن ورزشی روز سه شنبه تعطیل شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T19:54:11.205Z",
+      "lastAttemptAt": "2026-12-23T19:55:12.196Z",
+      "lastError": null,
+      "trendTitle": "آموزش",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Wed, 23 Dec 2026 11:10:00 -0800",
+      "trendKeywords": [
+        "آموزش"
+      ],
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T19:55:12.196Z"
+    },
+    "بورس امروز تعطیل است آخرین وضعیت معاملات بورس تهران و فرابورس در اول دی ۱۴۰۵": {
+      "query": "بورس امروز تعطیل است؟ / آخرین وضعیت معاملات بورس تهران و فرابورس در اول دی ۱۴۰۵",
+      "normalized": "بورس امروز تعطیل است آخرین وضعیت معاملات بورس تهران و فرابورس در اول دی ۱۴۰۵",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T19:54:11.205Z",
+      "lastAttemptAt": "2026-12-23T19:55:12.196Z",
+      "lastError": null,
+      "trendTitle": "آموزش",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Wed, 23 Dec 2026 11:10:00 -0800",
+      "trendKeywords": [
+        "آموزش"
+      ],
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T19:55:12.196Z"
+    },
+    "دهک": {
+      "query": "دهک",
+      "normalized": "دهک",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 260,
+      "createdAt": "2026-12-23T19:54:11.205Z",
+      "lastAttemptAt": "2026-12-23T19:55:12.205Z",
+      "lastError": null,
+      "trendTitle": "دهک",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+      "trendKeywords": [
+        "دهک"
+      ],
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T19:55:12.205Z"
+    },
+    "یارانه نقدی آذرماه دهک های چهارم تا نهم واریز شد": {
+      "query": "یارانه نقدی آذرماه دهک‌های چهارم تا نهم واریز شد",
+      "normalized": "یارانه نقدی آذرماه دهک های چهارم تا نهم واریز شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T19:54:11.205Z",
+      "lastAttemptAt": "2026-12-23T19:55:12.205Z",
+      "lastError": null,
+      "trendTitle": "دهک",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+      "trendKeywords": [
+        "دهک"
+      ],
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T19:55:12.205Z"
+    },
+    "یارانه آذر ۱۴۰۵ واریز شد ۱۰۰ هزار تومان هر نفر به کیف پول ایران رفت نحوه استعلام و برداشت": {
+      "query": "یارانه آذر ۱۴۰۵ واریز شد/ ۱۰۰ هزار تومان هر نفر به کیف پول ایران رفت + نحوه استعلام و برداشت",
+      "normalized": "یارانه آذر ۱۴۰۵ واریز شد ۱۰۰ هزار تومان هر نفر به کیف پول ایران رفت نحوه استعلام و برداشت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-23T19:54:11.205Z",
+      "lastAttemptAt": "2026-12-23T19:55:12.205Z",
+      "lastError": null,
+      "trendTitle": "دهک",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+      "trendKeywords": [
+        "دهک"
+      ],
+      "lastTrendSeenAt": "2026-12-23T19:54:11.205Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-23T19:55:12.205Z"
     }
   },
   "items": {
@@ -26870,64 +26800,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-23T13:35:26.711Z",
-      "commentMetricHistory": []
-    },
-    "RfV0cPG": {
-      "video_code": "RfV0cPG",
-      "title": "خاطره شنیدنی پیمان معادی از زنده یاد حمید علیدوستی",
-      "sender_name": "زهره شاه حیدری",
-      "category_id": 9,
-      "duration": 84,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-20T08:04:48.148Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T03:55:46.151Z",
-          "value": 89
-        },
-        {
-          "at": "2026-12-12T15:06:29.284Z",
-          "value": 90
-        },
-        {
-          "at": "2026-12-20T08:04:48.148Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "حمید بورد",
-          "trendTitle": "حمید بورد",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 6 Dec 2026 18:30:00 -0800",
-          "trendKeywords": [
-            "حمید",
-            "بورد"
-          ],
-          "page": 4
-        },
-        {
-          "query": "نتایج زنده",
-          "trendTitle": "نتایج زنده",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 06:30:00 -0800",
-          "trendKeywords": [
-            "نتایج",
-            "زنده"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-20T08:04:55.083Z",
       "commentMetricHistory": []
     },
     "vgkqHhE": {
@@ -29037,43 +28909,6 @@
         {
           "at": "2026-12-07T07:15:53.863Z",
           "value": 44
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بازیگر",
-          "trendTitle": "بازیگر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 6 Dec 2026 20:40:00 -0800",
-          "trendKeywords": [
-            "بازیگر"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-07T07:16:13.129Z"
-    },
-    "eQsCqR3": {
-      "video_code": "eQsCqR3",
-      "title": "ماجرای بازیگر شدن مریم_امیرجلالی 😯❤️👆🏼 خندوانه",
-      "sender_name": "رنگارنگ فالو_فالو  ifilo.net",
-      "category_id": 6,
-      "duration": 120,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-07T07:15:53.863Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T07:15:53.863Z",
-          "value": 42
         }
       ],
       "playMetricHistory": [],
@@ -31233,43 +31068,6 @@
             "امنیت"
           ],
           "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-07T12:56:28.053Z"
-    },
-    "uZT8b1T": {
-      "video_code": "uZT8b1T",
-      "title": "سحر هوک/قسمت جدید/نصف شب افتاد دنبالمون؛امنیت نداشتیم؛فرارمون غیر ممکن بود",
-      "sender_name": "AHIL",
-      "category_id": 3,
-      "duration": 893,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-07T12:56:05.597Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T12:56:05.597Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "امنیت",
-          "trendTitle": "امنیت",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 7 Dec 2026 04:30:00 -0800",
-          "trendKeywords": [
-            "امنیت"
-          ],
-          "page": 2
         }
       ],
       "lastTrendMatchedAt": "2026-12-07T12:56:28.053Z"
@@ -34131,44 +33929,6 @@
       "lastTrendMatchedAt": "2026-12-22T16:05:32.779Z",
       "commentMetricHistory": []
     },
-    "YLWbGjZ": {
-      "video_code": "YLWbGjZ",
-      "title": "آهنگ جدید رضا بهرام - مرا صید کرد",
-      "sender_name": "منتخب فیلو¹✅",
-      "category_id": 9,
-      "duration": 230,
-      "visit_count": 63,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-07T14:16:39.711Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T14:16:39.711Z",
-          "value": 63
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "رضا درویش",
-          "trendTitle": "رضا درویش",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 7 Dec 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "رضا",
-            "درویش"
-          ],
-          "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-07T14:16:46.368Z"
-    },
     "2eO8ZwK": {
       "video_code": "2eO8ZwK",
       "title": "سیسترلی/محمد رضا را پرنک کردم",
@@ -34819,43 +34579,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-07T14:36:43.521Z"
-    },
-    "cZn7Mt9": {
-      "video_code": "cZn7Mt9",
-      "title": "دانلود آهنگ شبیه شاه مغروی که عشقش را رها کرده",
-      "sender_name": "امیرسالم",
-      "category_id": 9,
-      "duration": 53,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-07T14:36:38.321Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T14:36:38.321Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سها",
-          "trendTitle": "سها",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 7 Dec 2026 06:10:00 -0800",
-          "trendKeywords": [
-            "سها"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-07T14:36:43.522Z"
     },
     "nFSBRaz": {
       "video_code": "nFSBRaz",
@@ -36844,44 +36567,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-07T17:47:50.470Z"
     },
-    "mX3TGZI": {
-      "video_code": "mX3TGZI",
-      "title": "طنز وحید صادقپور _ بریم برای دامادی به نوع امروزی🤣😂👌",
-      "sender_name": "شکرخند",
-      "category_id": 6,
-      "duration": 118,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-07T17:47:39.862Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T17:47:39.862Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "وحید منتظری",
-          "trendTitle": "وحید منتظری",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Mon, 7 Dec 2026 08:00:00 -0800",
-          "trendKeywords": [
-            "وحید",
-            "منتظری"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-07T17:47:50.471Z"
-    },
     "90t67rC": {
       "video_code": "90t67rC",
       "title": "طنز وحید صادقپور _ حرف های نایاب در سفره خونه😁🤣👌",
@@ -37410,43 +37095,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-12T20:36:26.209Z"
-    },
-    "rfD2eed": {
-      "video_code": "rfD2eed",
-      "title": "الله ولی الذین امنوا یخرجوهم من النور",
-      "sender_name": "E.z",
-      "category_id": 8,
-      "duration": 90,
-      "visit_count": 21,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-07T20:56:49.861Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T20:56:49.861Z",
-          "value": 21
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "العین",
-          "trendTitle": "العین",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Mon, 7 Dec 2026 11:50:00 -0800",
-          "trendKeywords": [
-            "العین"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-07T20:57:15.078Z"
     },
     "LLv4sUz": {
       "video_code": "LLv4sUz",
@@ -40635,43 +40283,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-11T12:06:24.800Z"
-    },
-    "gSwalYQ": {
-      "video_code": "gSwalYQ",
-      "title": "تیم من در بازی DLS 2026",
-      "sender_name": "aligamer345",
-      "category_id": 17,
-      "duration": 37,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T07:36:52.921Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T07:36:52.921Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "تیم",
-          "trendTitle": "تیم",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 7 Dec 2026 23:10:00 -0800",
-          "trendKeywords": [
-            "تیم"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T07:37:11.349Z"
     },
     "TQtMSy1": {
       "video_code": "TQtMSy1",
@@ -46988,44 +46599,6 @@
         {
           "at": "2026-12-08T14:16:27.180Z",
           "value": 86
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "1405091713413999639271970.mp4",
-          "trendTitle": "محمدباقر قالیباف",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 8 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "محمدباقر",
-            "قالیباف"
-          ],
-          "page": 9
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T14:16:35.058Z"
-    },
-    "zQdKffM": {
-      "video_code": "zQdKffM",
-      "title": "چه رخ تازه و متفاوتی بهم زدید خانم الناز حبیبی!.mp4",
-      "sender_name": "محمد",
-      "category_id": 9,
-      "duration": 17,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T14:16:27.180Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T14:16:27.180Z",
-          "value": 42
         }
       ],
       "playMetricHistory": [],
@@ -54031,44 +53604,6 @@
       "lastTrendMatchedAt": "2026-12-19T09:07:31.976Z",
       "commentMetricHistory": []
     },
-    "UQ1A86C": {
-      "video_code": "UQ1A86C",
-      "title": "سریال ترکی غنچه های زخمی قسمت202",
-      "sender_name": "عبدالله قنبری نژاد بهبهان",
-      "category_id": 3,
-      "duration": 2464,
-      "visit_count": 21,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T18:37:21.046Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T18:37:21.046Z",
-          "value": 21
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال مدیرکل",
-          "trendTitle": "سریال مدیرکل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 8 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "مدیرکل"
-          ],
-          "page": 15
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T18:37:23.206Z"
-    },
     "qACMS9Z": {
       "video_code": "qACMS9Z",
       "title": "سریال پاکستانی زخم قسمت ۱۲ با زیرنویس فارسی ~",
@@ -55585,43 +55120,6 @@
         {
           "at": "2026-12-08T19:58:09.664Z",
           "value": 106
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "51",
-          "trendTitle": "51",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 8 Dec 2026 11:20:00 -0800",
-          "trendKeywords": [
-            "51"
-          ],
-          "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T19:58:19.707Z"
-    },
-    "XA3JSmU": {
-      "video_code": "XA3JSmU",
-      "title": "انیمه وان پیس | One Piece فصل 1 قسمت 457 دوبله فارسی",
-      "sender_name": "anime gust",
-      "category_id": 21,
-      "duration": 1380,
-      "visit_count": 84,
-      "create_date": " ۴ هفته پیش",
-      "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-08T19:58:09.664Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T19:58:09.664Z",
-          "value": 84
         }
       ],
       "playMetricHistory": [],
@@ -57746,43 +57244,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-09T06:17:20.446Z"
-    },
-    "1Pnb3EW": {
-      "video_code": "1Pnb3EW",
-      "title": "✅ ریاضی دهم - فصل ۱- دنباله درجه ۲",
-      "sender_name": "میلاد ذاکری",
-      "category_id": 7,
-      "duration": 713,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-09T06:17:12.503Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T06:17:12.503Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "ریاض",
-          "trendTitle": "ریاض",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 8 Dec 2026 21:40:00 -0800",
-          "trendKeywords": [
-            "ریاض"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T06:17:20.447Z"
     },
     "A47Fo38": {
       "video_code": "A47Fo38",
@@ -66567,43 +66028,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T07:36:32.708Z"
     },
-    "8CU7Zrv": {
-      "video_code": "8CU7Zrv",
-      "title": "سریال عشق در لباس مبدل قسمت ۱۲ ( قسمت آخر )",
-      "sender_name": "فاطمه",
-      "category_id": 3,
-      "duration": 3775,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T17:38:05.227Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T17:38:05.227Z",
-          "value": 42
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "آنر",
-          "trendTitle": "آنر",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 09:10:00 -0800",
-          "trendKeywords": [
-            "آنر"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T17:38:30.429Z"
-    },
     "Cl2Ysu8": {
       "video_code": "Cl2Ysu8",
       "title": "۹ آذر روز مادر مبارک/ مادر عزیزم روزت مبارک",
@@ -68070,44 +67494,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-19T09:07:31.981Z",
       "commentMetricHistory": []
-    },
-    "nHiYNk8": {
-      "video_code": "nHiYNk8",
-      "title": "مدیر مدرسه با اخلاق و مرام",
-      "sender_name": "محمد",
-      "category_id": 7,
-      "duration": 63,
-      "visit_count": 21,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-09T17:57:05.908Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T17:57:05.908Z",
-          "value": 21
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مدیر کل",
-          "trendTitle": "مدیر کل",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 09:40:00 -0800",
-          "trendKeywords": [
-            "مدیر",
-            "کل"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T17:57:57.091Z"
     },
     "88ZM7Tq": {
       "video_code": "88ZM7Tq",
@@ -75202,43 +74588,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-12T12:49:54.266Z"
-    },
-    "icdtBGb": {
-      "video_code": "icdtBGb",
-      "title": "کمپ با خوبای یوتیوب در اوپال 🏕/ویدیو جدید بیگزموگ",
-      "sender_name": "nardin",
-      "category_id": 0,
-      "duration": 4449,
-      "visit_count": 21,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-10T04:46:04.306Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T04:46:04.306Z",
-          "value": 21
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "پپه",
-          "trendTitle": "پپه",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 9 Dec 2026 13:50:00 -0800",
-          "trendKeywords": [
-            "پپه"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-10T04:46:16.962Z"
     },
     "eeXhQDk": {
       "video_code": "eeXhQDk",
@@ -90043,75 +89392,6 @@
       "lastTrendMatchedAt": "2026-12-17T22:45:29.214Z",
       "commentMetricHistory": []
     },
-    "2iPW31Q": {
-      "video_code": "2iPW31Q",
-      "title": "فیلم/ رئیس مجلس: گرانی های مداوم اقلام اساسی، بار سنگینی بر دوش مردم است",
-      "sender_name": "امیر",
-      "category_id": 1,
-      "duration": 28,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-21T11:14:30.006Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T14:46:02.717Z",
-          "value": 67
-        },
-        {
-          "at": "2026-12-14T05:25:57.872Z",
-          "value": 71
-        },
-        {
-          "at": "2026-12-21T06:54:31.024Z",
-          "value": 90
-        },
-        {
-          "at": "2026-12-21T08:14:46.157Z",
-          "value": 90
-        },
-        {
-          "at": "2026-12-21T09:34:38.919Z",
-          "value": 90
-        },
-        {
-          "at": "2026-12-21T11:14:30.006Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مجلس",
-          "trendTitle": "مجلس",
-          "trendTraffic": 10000,
-          "trendPublishedAt": "Thu, 10 Dec 2026 19:30:00 -0800",
-          "trendKeywords": [
-            "مجلس"
-          ],
-          "page": 4
-        },
-        {
-          "query": "مصوبه مجلس",
-          "trendTitle": "مصوبه مجلس",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 20 Dec 2026 22:20:00 -0800",
-          "trendKeywords": [
-            "مصوبه",
-            "مجلس"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-21T11:14:35.500Z",
-      "commentMetricHistory": []
-    },
     "R6iQge1": {
       "video_code": "R6iQge1",
       "title": "گروه موسیقی 6797_0912004 برای ختم نی دف دف مداح خواننده سنتی اجرای موسیقی غمیگین در خور مجلس ترحیم",
@@ -90861,44 +90141,6 @@
         {
           "at": "2026-12-11T05:26:21.184Z",
           "value": 26
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T05:26:33.002Z"
-    },
-    "H405c1k": {
-      "video_code": "H405c1k",
-      "title": "استوری تبریک روز زن برای همسر عزیزم",
-      "sender_name": "خدیجه",
-      "category_id": 28,
-      "duration": 10,
-      "visit_count": 21,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T05:26:21.184Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T05:26:21.184Z",
-          "value": 21
         }
       ],
       "playMetricHistory": [],
@@ -96300,90 +95542,6 @@
       "lastTrendMatchedAt": "2026-12-21T19:34:53.413Z",
       "commentMetricHistory": []
     },
-    "crM7W9E": {
-      "video_code": "crM7W9E",
-      "title": "علی آر زد/قسمت جدید/فکر نمیکردم علی از سوپرایزم خوشحال بشه",
-      "sender_name": "خدیجه",
-      "category_id": 3,
-      "duration": 3562,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-21T19:14:58.709Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T15:26:09.373Z",
-          "value": 84
-        },
-        {
-          "at": "2026-12-13T08:56:05.670Z",
-          "value": 85
-        },
-        {
-          "at": "2026-12-20T19:45:02.875Z",
-          "value": 90
-        },
-        {
-          "at": "2026-12-21T19:14:58.709Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "علی سوادکوهی",
-          "trendTitle": "علی سوادکوهی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 11 Dec 2026 07:00:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "سوادکوهی"
-          ],
-          "page": 10
-        },
-        {
-          "query": "علی البلیهی",
-          "trendTitle": "علی البلیهی",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Sun, 13 Dec 2026 00:30:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "البلیهی"
-          ],
-          "page": 6
-        },
-        {
-          "query": "علی شادمان",
-          "trendTitle": "علی شادمان",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sun, 20 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "شادمان"
-          ],
-          "page": 13
-        },
-        {
-          "query": "علی زارعی",
-          "trendTitle": "علی زارعی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 21 Dec 2026 10:40:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "زارعی"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-21T19:15:09.333Z",
-      "commentMetricHistory": []
-    },
     "enn6BMJ": {
       "video_code": "enn6BMJ",
       "title": "آهنگ غمگین رپی علی سورنا",
@@ -96733,108 +95891,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-13T08:56:20.413Z"
-    },
-    "WUGwEhg": {
-      "video_code": "WUGwEhg",
-      "title": "علی ایکس شات/یک روح در خانه فرانکلین وجود دارد",
-      "sender_name": "لیلا",
-      "category_id": 3,
-      "duration": 1025,
-      "visit_count": 89,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-21T19:34:41.150Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T15:26:11.639Z",
-          "value": 83
-        },
-        {
-          "at": "2026-12-13T08:56:11.737Z",
-          "value": 86
-        },
-        {
-          "at": "2026-12-14T04:40:00.950Z",
-          "value": 87
-        },
-        {
-          "at": "2026-12-20T19:45:05.495Z",
-          "value": 89
-        },
-        {
-          "at": "2026-12-21T19:14:58.709Z",
-          "value": 89
-        },
-        {
-          "at": "2026-12-21T19:34:41.150Z",
-          "value": 89
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "علی سوادکوهی",
-          "trendTitle": "علی سوادکوهی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 11 Dec 2026 07:00:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "سوادکوهی"
-          ],
-          "page": 12
-        },
-        {
-          "query": "علی البلیهی",
-          "trendTitle": "علی البلیهی",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Sun, 13 Dec 2026 00:30:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "البلیهی"
-          ],
-          "page": 11
-        },
-        {
-          "query": "شاس",
-          "trendTitle": "شاس",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 13 Dec 2026 19:40:00 -0800",
-          "trendKeywords": [
-            "شاس"
-          ],
-          "page": 14
-        },
-        {
-          "query": "علی شادمان",
-          "trendTitle": "علی شادمان",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sun, 20 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "شادمان"
-          ],
-          "page": 15
-        },
-        {
-          "query": "علی زارعی",
-          "trendTitle": "علی زارعی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 21 Dec 2026 10:40:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "زارعی"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-21T19:34:53.414Z",
-      "commentMetricHistory": []
     },
     "TaCF3jY": {
       "video_code": "TaCF3jY",
@@ -97809,44 +96865,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-11T16:28:41.626Z"
     },
-    "5GeOpcK": {
-      "video_code": "5GeOpcK",
-      "title": "قسمت ۵۷ سریال پاکستانی نقاب با زیرنویس فارسی",
-      "sender_name": "خدیجه",
-      "category_id": 3,
-      "duration": 2345,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T16:28:35.612Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T16:28:35.612Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سوخو-۵۷",
-          "trendTitle": "سوخو-۵۷",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 07:10:00 -0800",
-          "trendKeywords": [
-            "سوخو",
-            "۵۷"
-          ],
-          "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T16:28:41.630Z"
-    },
     "4DaqF8j": {
       "video_code": "4DaqF8j",
       "title": "کلیپ هوش مصنوعی / موسیقی/ آهنگ / اینستاگرام / تلگرام /موزیک ویدیو / ریمیکس 257",
@@ -98405,98 +97423,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-15T05:36:21.271Z",
-      "commentMetricHistory": []
-    },
-    "Qu4YA5g": {
-      "video_code": "Qu4YA5g",
-      "title": "مانی و سپیده/علی و آوا رو آشتی دادیم",
-      "sender_name": "فیلم باز",
-      "category_id": 29,
-      "duration": 812,
-      "visit_count": 84,
-      "create_date": " ۴ هفته پیش",
-      "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-21T19:34:36.567Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T21:06:31.111Z",
-          "value": 67
-        },
-        {
-          "at": "2026-12-13T08:56:01.444Z",
-          "value": 72
-        },
-        {
-          "at": "2026-12-13T19:36:24.772Z",
-          "value": 73
-        },
-        {
-          "at": "2026-12-20T19:44:56.720Z",
-          "value": 84
-        },
-        {
-          "at": "2026-12-21T19:14:47.064Z",
-          "value": 84
-        },
-        {
-          "at": "2026-12-21T19:34:36.567Z",
-          "value": 84
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "علی نعمتی",
-          "trendTitle": "علی نعمتی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Fri, 11 Dec 2026 09:40:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "نعمتی"
-          ],
-          "page": 4
-        },
-        {
-          "query": "علی البلیهی",
-          "trendTitle": "علی البلیهی",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Sun, 13 Dec 2026 00:30:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "البلیهی"
-          ],
-          "page": 3
-        },
-        {
-          "query": "علی شادمان",
-          "trendTitle": "علی شادمان",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sun, 13 Dec 2026 10:50:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "شادمان"
-          ],
-          "page": 8
-        },
-        {
-          "query": "علی زارعی",
-          "trendTitle": "علی زارعی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 21 Dec 2026 10:40:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "زارعی"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-21T19:34:53.411Z",
       "commentMetricHistory": []
     },
     "XooHdEa": {
@@ -103550,43 +102476,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-12T11:28:52.238Z"
     },
-    "Xipo3c2": {
-      "video_code": "Xipo3c2",
-      "title": "ترم اول وکالت vs ترم اخر وکالت / میکی کلافه",
-      "sender_name": "محمد ایکس مستر 70",
-      "category_id": 6,
-      "duration": 10,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-12T12:08:53.415Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T12:08:53.415Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "وکالت",
-          "trendTitle": "وکالت",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sat, 12 Dec 2026 03:30:00 -0800",
-          "trendKeywords": [
-            "وکالت"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T12:09:01.691Z"
-    },
     "mf4rreQ": {
       "video_code": "mf4rreQ",
       "title": "انیمه شاهزاده تنیس ۲: جام جهانی زیر ۱۷ سال — مسابقه انتخاب اعضای نهایی قسمت 6",
@@ -106480,44 +105369,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-23T13:35:26.710Z",
       "commentMetricHistory": []
-    },
-    "9Ok72pz": {
-      "video_code": "9Ok72pz",
-      "title": "7 روز تو قطب شمال زنده موندم!مستر بیست با دوبله فارسی!",
-      "sender_name": "فیلم کده",
-      "category_id": 3,
-      "duration": 2204,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T15:06:21.377Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T15:06:21.377Z",
-          "value": 42
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "نتایج زنده",
-          "trendTitle": "نتایج زنده",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 06:30:00 -0800",
-          "trendKeywords": [
-            "نتایج",
-            "زنده"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-12T15:07:03.098Z"
     },
     "xJEQY7J": {
       "video_code": "xJEQY7J",
@@ -110228,64 +109079,6 @@
       "lastTrendMatchedAt": "2026-12-18T02:45:18.935Z",
       "commentMetricHistory": []
     },
-    "dqzuXGI": {
-      "video_code": "dqzuXGI",
-      "title": "اسباب بازی ها/ بازی کودکانه/ بازی پلیس//کارتون بازی",
-      "sender_name": "فیلو باز",
-      "category_id": 21,
-      "duration": 457,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T02:45:15.139Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:16.987Z",
-          "value": 38
-        },
-        {
-          "at": "2026-12-18T01:25:11.423Z",
-          "value": 42
-        },
-        {
-          "at": "2026-12-18T02:45:15.139Z",
-          "value": 42
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بازی injustice",
-          "trendTitle": "بازی injustice 3",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 12:00:00 -0800",
-          "trendKeywords": [
-            "بازی",
-            "injustice"
-          ],
-          "page": 2
-        },
-        {
-          "query": "بازی امشب",
-          "trendTitle": "بازی امشب",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 17 Dec 2026 12:00:00 -0800",
-          "trendKeywords": [
-            "بازی",
-            "امشب"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-18T02:45:18.935Z",
-      "commentMetricHistory": []
-    },
     "eJBgbZe": {
       "video_code": "eJBgbZe",
       "title": "بازی کودکانه ،اسباب بازی ها ،کارتون ها پلیس آمبولانس بازی",
@@ -113880,44 +112673,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T18:08:15.566Z"
     },
-    "dvggmjc": {
-      "video_code": "dvggmjc",
-      "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم باز از ما حمایت کنید (458)",
-      "sender_name": "فیلو باز",
-      "category_id": 21,
-      "duration": 36,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T05:18:54.214Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T05:18:54.214Z",
-          "value": 42
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بانک باز",
-          "trendTitle": "امروز بانک ها باز است",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 20:40:00 -0800",
-          "trendKeywords": [
-            "بانک",
-            "باز"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T05:19:01.781Z"
-    },
     "ivtV6K9": {
       "video_code": "ivtV6K9",
       "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم باز از ما حمایت کنید (461)",
@@ -113974,44 +112729,6 @@
         {
           "at": "2026-12-13T05:18:55.279Z",
           "value": 138
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بانک باز",
-          "trendTitle": "امروز بانک ها باز است",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 20:40:00 -0800",
-          "trendKeywords": [
-            "بانک",
-            "باز"
-          ],
-          "page": 9
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T05:19:01.782Z"
-    },
-    "XVEy34d": {
-      "video_code": "XVEy34d",
-      "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم باز از ما حمایت کنید (441)",
-      "sender_name": "فیلم باز",
-      "category_id": 21,
-      "duration": 14,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T05:18:55.279Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T05:18:55.279Z",
-          "value": 42
         }
       ],
       "playMetricHistory": [],
@@ -114956,43 +113673,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-13T06:39:47.776Z"
-    },
-    "btl7fmp": {
-      "video_code": "btl7fmp",
-      "title": "آموزش صفحه 6 ریاضی نهم ( زهرا حیدری )",
-      "sender_name": "کانال",
-      "category_id": 7,
-      "duration": 910,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-13T06:39:35.837Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T06:39:35.837Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "میدری",
-          "trendTitle": "میدری",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Sat, 12 Dec 2026 22:10:00 -0800",
-          "trendKeywords": [
-            "میدری"
-          ],
-          "page": 9
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T06:39:47.778Z"
     },
     "vqKQzov": {
       "video_code": "vqKQzov",
@@ -118846,44 +117526,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-13T15:38:08.311Z"
     },
-    "tdbEjfA": {
-      "video_code": "tdbEjfA",
-      "title": ". ولایت مداری یعنی این چیزی که سید حسن نصرالله میگه",
-      "sender_name": "محمد هادی ریحانی",
-      "category_id": 1,
-      "duration": 86,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-13T15:37:45.723Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T15:37:45.723Z",
-          "value": 42
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "حسن جوهرچی",
-          "trendTitle": "حسن جوهرچی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 13 Dec 2026 07:00:00 -0800",
-          "trendKeywords": [
-            "حسن",
-            "جوهرچی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T15:38:08.311Z"
-    },
     "1yIrdtm": {
       "video_code": "1yIrdtm",
       "title": "یک سریال ایرانی به حسن شماعی زاده پناه برد!",
@@ -118997,44 +117639,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-13T15:38:08.312Z"
-    },
-    "SWfZhOh": {
-      "video_code": "SWfZhOh",
-      "title": "کشتی سوم حسن یزدانی در مسابقات جهانی ۲۰۲۶ قهرمانان",
-      "sender_name": "پرشین فیلم",
-      "category_id": 11,
-      "duration": 343,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-13T15:37:48.369Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T15:37:48.369Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "حسن جوهرچی",
-          "trendTitle": "حسن جوهرچی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 13 Dec 2026 07:00:00 -0800",
-          "trendKeywords": [
-            "حسن",
-            "جوهرچی"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-13T15:38:08.314Z"
     },
     "w5OjViE": {
       "video_code": "w5OjViE",
@@ -127349,56 +125953,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T06:07:04.062Z"
     },
-    "m01CbRI": {
-      "video_code": "m01CbRI",
-      "title": "سریال هوش مصنوعی اینستاگرام بوس کن یا بمیر قسمت 25",
-      "sender_name": "فیلو فیلو",
-      "category_id": 3,
-      "duration": 109,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-15T04:16:19.896Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T06:06:51.502Z",
-          "value": 90
-        },
-        {
-          "at": "2026-12-15T01:36:02.218Z",
-          "value": 90
-        },
-        {
-          "at": "2026-12-15T02:56:03.165Z",
-          "value": 90
-        },
-        {
-          "at": "2026-12-15T04:16:19.896Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اینستاگرام",
-          "trendTitle": "اینستاگرام",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Sun, 13 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "اینستاگرام"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T04:16:37.791Z",
-      "commentMetricHistory": []
-    },
     "gQnQ5jU": {
       "video_code": "gQnQ5jU",
       "title": "سریال هوش مصنوعی اینستاگرام بوس کن یا بمیر قسمت 26",
@@ -131640,120 +130194,6 @@
       "lastTrendMatchedAt": "2026-12-22T18:28:17.154Z",
       "commentMetricHistory": []
     },
-    "YGLMKvw": {
-      "video_code": "YGLMKvw",
-      "title": "آهنگ تاسیان علیرضا قربانی",
-      "sender_name": "Elnaz ♡",
-      "category_id": 9,
-      "duration": 19,
-      "visit_count": 63,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-22T18:27:40.018Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-21T00:34:33.268Z",
-          "value": 60
-        },
-        {
-          "at": "2026-12-22T13:44:33.724Z",
-          "value": 62
-        },
-        {
-          "at": "2026-12-22T14:45:06.041Z",
-          "value": 62
-        },
-        {
-          "at": "2026-12-22T16:05:14.516Z",
-          "value": 63
-        },
-        {
-          "at": "2026-12-22T17:25:06.497Z",
-          "value": 63
-        },
-        {
-          "at": "2026-12-22T18:27:40.018Z",
-          "value": 63
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "علیرضا دبیر",
-          "trendTitle": "علیرضا دبیر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 01:50:00 -0800",
-          "trendKeywords": [
-            "علیرضا",
-            "دبیر"
-          ],
-          "page": 1
-        },
-        {
-          "query": "پیروز قربانی",
-          "trendTitle": "پیروز قربانی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 16 Dec 2026 06:30:00 -0800",
-          "trendKeywords": [
-            "پیروز",
-            "قربانی"
-          ],
-          "page": 1
-        },
-        {
-          "query": "علیرضا مرندی",
-          "trendTitle": "علیرضا مرندی",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Thu, 17 Dec 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "علیرضا",
-            "مرندی"
-          ],
-          "page": 1
-        },
-        {
-          "query": "علیرضا خمسه",
-          "trendTitle": "علیرضا خمسه",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 17 Dec 2026 10:40:00 -0800",
-          "trendKeywords": [
-            "علیرضا",
-            "خمسه"
-          ],
-          "page": 1
-        },
-        {
-          "query": "علیرضا یوسفی",
-          "trendTitle": "علیرضا یوسفی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 22 Dec 2026 04:00:00 -0800",
-          "trendKeywords": [
-            "علیرضا",
-            "یوسفی"
-          ],
-          "page": 1
-        },
-        {
-          "query": "محمد قربانی",
-          "trendTitle": "محمد قربانی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 22 Dec 2026 07:40:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "قربانی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-22T18:28:17.154Z",
-      "commentMetricHistory": []
-    },
     "K1t2Tk5": {
       "video_code": "K1t2Tk5",
       "title": "کلیپ طنز ثبت نام خود اظهاری",
@@ -133662,44 +132102,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-14T20:07:08.165Z"
-    },
-    "xGB24vM": {
-      "video_code": "xGB24vM",
-      "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم کده حمایت کنید (225)",
-      "sender_name": "فیلم کده",
-      "category_id": 21,
-      "duration": 77,
-      "visit_count": 63,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-14T17:46:43.674Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T17:46:43.674Z",
-          "value": 63
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سامانه حمایت",
-          "trendTitle": "سامانه حمایت",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 14 Dec 2026 09:10:00 -0800",
-          "trendKeywords": [
-            "سامانه",
-            "حمایت"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T17:46:54.937Z"
     },
     "YkUzJ0y": {
       "video_code": "YkUzJ0y",
@@ -138219,76 +136621,6 @@
         {
           "at": "2026-12-22T13:25:00.612Z",
           "value": 140
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سارا منجزی",
-          "trendTitle": "سارا منجزی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 14 Dec 2026 11:40:00 -0800",
-          "trendKeywords": [
-            "سارا",
-            "منجزی"
-          ],
-          "page": 1
-        },
-        {
-          "query": "سارا برومند",
-          "trendTitle": "سارا برومند",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 22 Dec 2026 03:40:00 -0800",
-          "trendKeywords": [
-            "سارا",
-            "برومند"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-22T13:25:06.219Z"
-    },
-    "Qq5sbml": {
-      "video_code": "Qq5sbml",
-      "title": "کلیپ طنز سارا عقابی / ماه عسل😂",
-      "sender_name": "رنگا رنگ",
-      "category_id": 6,
-      "duration": 21,
-      "visit_count": 63,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-22T13:25:00.612Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T20:20:01.528Z",
-          "value": 49
-        },
-        {
-          "at": "2026-12-15T22:36:16.933Z",
-          "value": 50
-        },
-        {
-          "at": "2026-12-15T23:56:04.592Z",
-          "value": 50
-        },
-        {
-          "at": "2026-12-16T01:36:24.641Z",
-          "value": 50
-        },
-        {
-          "at": "2026-12-22T12:05:41.828Z",
-          "value": 63
-        },
-        {
-          "at": "2026-12-22T13:25:00.612Z",
-          "value": 63
         }
       ],
       "playMetricHistory": [],
@@ -146243,49 +144575,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-15T10:36:16.503Z"
     },
-    "2NfbnS2": {
-      "video_code": "2NfbnS2",
-      "title": "سریال پاکستانی نشتر قسمت ۲۹ زیر نویس فارسی 2026",
-      "sender_name": "جعبه ای اسرار",
-      "category_id": 3,
-      "duration": 2350,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-15T11:56:00.783Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T10:36:07.675Z",
-          "value": 42
-        },
-        {
-          "at": "2026-12-15T11:56:00.783Z",
-          "value": 42
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "قیمت لیر",
-          "trendTitle": "قیمت لیر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 15 Dec 2026 02:10:00 -0800",
-          "trendKeywords": [
-            "قیمت",
-            "لیر"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T11:56:14.361Z"
-    },
     "9d99oK0": {
       "video_code": "9d99oK0",
       "title": "سریال عربستانی بهترین بخت قسمت ۱۲ زیر نویس فارسی 2026",
@@ -153299,47 +151588,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-15T16:58:01.471Z"
     },
-    "oX2AFSk": {
-      "video_code": "oX2AFSk",
-      "title": "کلیپ هوش مصنوعی / موسیقی/ آهنگ / اینستاگرام / تلگرام /موزیک ویدیو / ریمیکس 284",
-      "sender_name": "فیلو فیلو",
-      "category_id": 9,
-      "duration": 23,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-15T16:57:58.201Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T16:57:58.201Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "هوش مصنوعی ساخت ویدیو",
-          "trendTitle": "هوش مصنوعی ساخت ویدیو",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 15 Dec 2026 08:30:00 -0800",
-          "trendKeywords": [
-            "هوش",
-            "مصنوعی",
-            "ساخت",
-            "ویدیو"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T16:58:01.471Z"
-    },
     "KktvzoC": {
       "video_code": "KktvzoC",
       "title": "کلیپ هوش مصنوعی / موسیقی/ آهنگ / اینستاگرام / تلگرام /موزیک ویدیو / ریمیکس 290",
@@ -153377,47 +151625,6 @@
             "ویدیو"
           ],
           "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T16:58:01.471Z"
-    },
-    "7IG4iKB": {
-      "video_code": "7IG4iKB",
-      "title": "کلیپ هوش مصنوعی / موسیقی/ آهنگ / اینستاگرام / تلگرام /موزیک ویدیو / ریمیکس 286",
-      "sender_name": "فیلو فیلو",
-      "category_id": 9,
-      "duration": 23,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-15T16:57:59.423Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T16:57:59.423Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "هوش مصنوعی ساخت ویدیو",
-          "trendTitle": "هوش مصنوعی ساخت ویدیو",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 15 Dec 2026 08:30:00 -0800",
-          "trendKeywords": [
-            "هوش",
-            "مصنوعی",
-            "ساخت",
-            "ویدیو"
-          ],
-          "page": 14
         }
       ],
       "lastTrendMatchedAt": "2026-12-15T16:58:01.471Z"
@@ -155818,61 +154025,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-16T01:56:32.096Z"
     },
-    "6u7ZpBw": {
-      "video_code": "6u7ZpBw",
-      "title": "کلیپ بلوچی آهنگ بلوچی جان زندگی ماه",
-      "sender_name": "مریم",
-      "category_id": 9,
-      "duration": 59,
-      "visit_count": 63,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T01:56:19.624Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T20:36:13.098Z",
-          "value": 63
-        },
-        {
-          "at": "2026-12-15T21:55:42.633Z",
-          "value": 63
-        },
-        {
-          "at": "2026-12-15T23:15:50.434Z",
-          "value": 63
-        },
-        {
-          "at": "2026-12-16T00:36:02.815Z",
-          "value": 63
-        },
-        {
-          "at": "2026-12-16T01:56:19.624Z",
-          "value": 63
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "جان استونز",
-          "trendTitle": "جان استونز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 15 Dec 2026 12:00:00 -0800",
-          "trendKeywords": [
-            "جان",
-            "استونز"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-16T01:56:32.096Z"
-    },
     "iB66LHc": {
       "video_code": "iB66LHc",
       "title": "کلیپ تبریک تولد 3 آذر / آذر ماهی جان تولدت مبارک",
@@ -156917,68 +155069,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-16T00:36:24.835Z"
-    },
-    "GhQ1wwY": {
-      "video_code": "GhQ1wwY",
-      "title": "سیسترلی/سارا و سعیده فکر کردن من هیپنوتیزم شدم",
-      "sender_name": "AHIL TRUST BIULDING BRANDS",
-      "category_id": 6,
-      "duration": 1261,
-      "visit_count": 89,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-22T13:25:03.902Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T22:36:20.847Z",
-          "value": 82
-        },
-        {
-          "at": "2026-12-16T01:36:29.070Z",
-          "value": 82
-        },
-        {
-          "at": "2026-12-22T12:05:44.920Z",
-          "value": 89
-        },
-        {
-          "at": "2026-12-22T13:25:03.902Z",
-          "value": 89
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سارا منجزی",
-          "trendTitle": "سارا منجزی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 15 Dec 2026 11:50:00 -0800",
-          "trendKeywords": [
-            "سارا",
-            "منجزی"
-          ],
-          "page": 4
-        },
-        {
-          "query": "سارا برومند",
-          "trendTitle": "سارا برومند",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 22 Dec 2026 03:40:00 -0800",
-          "trendKeywords": [
-            "سارا",
-            "برومند"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-22T13:25:06.222Z"
     },
     "cpQhG6S": {
       "video_code": "cpQhG6S",
@@ -161141,44 +159231,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-16T06:19:51.794Z"
-    },
-    "mU62Hlk": {
-      "video_code": "mU62Hlk",
-      "title": "میم طنز / پارت ۱۱ 😂",
-      "sender_name": "فیلم و کلیپ برتر",
-      "category_id": 6,
-      "duration": 22,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-16T06:19:29.278Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-16T06:19:29.278Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "شمیم",
-          "trendTitle": "شمیم",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 15 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "شمیم"
-          ],
-          "page": 9
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-16T06:19:51.795Z"
     },
     "HxIoswO": {
       "video_code": "HxIoswO",
@@ -167044,45 +165096,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-16T15:18:44.335Z"
     },
-    "lWN1w9b": {
-      "video_code": "lWN1w9b",
-      "title": "روبوگوبو _ قسمت ۲۱ _ عملیات گرفتن جیرجیرک و روز بازی",
-      "sender_name": "رنگارنگ",
-      "category_id": 17,
-      "duration": 1449,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-16T14:16:16.402Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-16T14:16:16.402Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "عملیات نظامی",
-          "trendTitle": "عملیات نظامی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 16 Dec 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "عملیات",
-            "نظامی"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-16T14:16:25.805Z"
-    },
     "vwidUuU": {
       "video_code": "vwidUuU",
       "title": "فیلم سینمایی تجارت گناه | The Sin Trade 2026 دوبله فارسی",
@@ -167121,75 +165134,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-16T14:37:34.253Z"
-    },
-    "BZW0GHC": {
-      "video_code": "BZW0GHC",
-      "title": "دیتابیس آماده فرهنگ لغت ایتالیای به فارسی بصورت کامل دانلود بانک اطلاعاتی کامل دیکشنری لغات...",
-      "sender_name": "فایل سحرآمیز",
-      "category_id": 2,
-      "duration": 86,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-22T06:04:56.761Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-16T14:37:22.121Z",
-          "value": 77
-        },
-        {
-          "at": "2026-12-22T05:44:29.566Z",
-          "value": 90
-        },
-        {
-          "at": "2026-12-22T06:04:56.761Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "تجارت بانک",
-          "trendTitle": "تجارت بانک",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 16 Dec 2026 06:20:00 -0800",
-          "trendKeywords": [
-            "تجارت",
-            "بانک"
-          ],
-          "page": 6
-        },
-        {
-          "query": "بانک صادرات",
-          "trendTitle": "بانک صادرات",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Mon, 21 Dec 2026 21:00:00 -0800",
-          "trendKeywords": [
-            "بانک",
-            "صادرات"
-          ],
-          "page": 5
-        },
-        {
-          "query": "بانک رفاه",
-          "trendTitle": "بانک رفاه",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Mon, 21 Dec 2026 21:20:00 -0800",
-          "trendKeywords": [
-            "بانک",
-            "رفاه"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-22T06:05:12.285Z"
     },
     "vkM1TGE": {
       "video_code": "vkM1TGE",
@@ -170714,45 +168658,6 @@
         {
           "at": "2026-12-16T18:26:43.253Z",
           "value": 264
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "نیکو پاز",
-          "trendTitle": "نیکو پاز",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Wed, 16 Dec 2026 09:40:00 -0800",
-          "trendKeywords": [
-            "نیکو",
-            "پاز"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-16T18:27:20.230Z"
-    },
-    "jVhNXHq": {
-      "video_code": "jVhNXHq",
-      "title": "توگن آنکی: ماجرای آبشار کِگُن نیکّو قسمت نهم | Tougen Anki: Nikko Kegon no Taki-hen.E09",
-      "sender_name": "مهرزاد امیری",
-      "category_id": 21,
-      "duration": 1392,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-16T18:26:43.253Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-16T18:26:43.253Z",
-          "value": 42
         }
       ],
       "playMetricHistory": [],
@@ -176304,45 +174209,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-17T14:26:07.187Z"
     },
-    "rJaGc5W": {
-      "video_code": "rJaGc5W",
-      "title": "قسمت ۹ سریال دکتر ایکس | زیرنویس فارسی",
-      "sender_name": "آتی گرام",
-      "category_id": 3,
-      "duration": 3905,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-17T14:25:54.517Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-17T14:25:54.517Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دکتر مرندی",
-          "trendTitle": "دکتر مرندی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 17 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "دکتر",
-            "مرندی"
-          ],
-          "page": 10
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-17T14:26:07.187Z"
-    },
     "28WSwNA": {
       "video_code": "28WSwNA",
       "title": "طنز خنده دار دکتر ناشی",
@@ -176420,45 +174286,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-17T14:26:07.189Z"
-    },
-    "WpQGMAW": {
-      "video_code": "WpQGMAW",
-      "title": "سریال دکتر عشق فصل۱ قسمت ۲ بازیرنویس فاسی",
-      "sender_name": "امیرسالم",
-      "category_id": 3,
-      "duration": 4357,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-17T14:25:57.760Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-17T14:25:57.760Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "دکتر مرندی",
-          "trendTitle": "دکتر مرندی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Thu, 17 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "دکتر",
-            "مرندی"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-17T14:26:07.190Z"
     },
     "UKoBP1j": {
       "video_code": "UKoBP1j",
@@ -180258,49 +178085,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-18T08:05:27.614Z"
-    },
-    "eHGlk6M": {
-      "video_code": "eHGlk6M",
-      "title": "دانلود سریال اشرف رویا قسمت 64 فصل 2 با دوبله فارسی Esref Rüya",
-      "sender_name": "parvane",
-      "category_id": 3,
-      "duration": 4137,
-      "visit_count": 63,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T08:05:18.712Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-18T06:45:23.403Z",
-          "value": 63
-        },
-        {
-          "at": "2026-12-18T08:05:18.712Z",
-          "value": 63
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اشرف بروجردی",
-          "trendTitle": "اشرف بروجردی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 17 Dec 2026 21:20:00 -0800",
-          "trendKeywords": [
-            "اشرف",
-            "بروجردی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-18T08:05:27.615Z"
     },
     "G304qLq": {
       "video_code": "G304qLq",
@@ -185005,48 +182789,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-19T09:07:31.969Z"
-    },
-    "AdY5OW5": {
-      "video_code": "AdY5OW5",
-      "title": "آخرین وداع فاطمیه ۱۴۰۵ حسین ستوده",
-      "sender_name": "کانال برتر",
-      "category_id": 8,
-      "duration": 263,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-19T09:45:22.816Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-19T08:25:21.139Z",
-          "value": 90
-        },
-        {
-          "at": "2026-12-19T09:45:22.816Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "1405",
-          "trendTitle": "1405",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Fri, 18 Dec 2026 22:30:00 -0800",
-          "trendKeywords": [
-            "1405"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-19T09:45:28.920Z"
     },
     "nZRvIHX": {
       "video_code": "nZRvIHX",
@@ -200222,49 +197964,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-22T05:25:26.712Z"
     },
-    "EZcsm3T": {
-      "video_code": "EZcsm3T",
-      "title": "کلیپ زیبای تبریک روز مادر/ روز مادر مبارک",
-      "sender_name": "🍿فری تایم | freetime 🎬🎧",
-      "category_id": 28,
-      "duration": 20,
-      "visit_count": 63,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-22T05:24:56.293Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-22T04:19:47.721Z",
-          "value": 63
-        },
-        {
-          "at": "2026-12-22T05:24:56.293Z",
-          "value": 63
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 21 Dec 2026 19:30:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-22T05:25:26.712Z"
-    },
     "iRGls4D": {
       "video_code": "iRGls4D",
       "title": "کلیپ عاشقانه و رمانتیک روز زن / تبریک روز زن",
@@ -201221,45 +198920,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-22T04:20:26.130Z"
-    },
-    "TO0nTil": {
-      "video_code": "TO0nTil",
-      "title": "انیمیشن جدید مورچه/یک روز بارانی",
-      "sender_name": "خدیجه",
-      "category_id": 21,
-      "duration": 33,
-      "visit_count": 63,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-22T04:19:59.468Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-22T04:19:59.468Z",
-          "value": 63
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 21 Dec 2026 19:30:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-22T04:20:26.131Z"
     },
     "kiaXoHi": {
       "video_code": "kiaXoHi",
@@ -202676,68 +200336,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-22T07:25:26.035Z"
-    },
-    "QmHK6xA": {
-      "video_code": "QmHK6xA",
-      "title": "مهر مدل تشویقی طرح هزاران آفرین بر پیشرفت تو",
-      "sender_name": "آفِرچین | شکار تخفیف های واقعی",
-      "category_id": 7,
-      "duration": 12,
-      "visit_count": 90,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-23T04:34:27.151Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-22T06:04:51.563Z",
-          "value": 90
-        },
-        {
-          "at": "2026-12-22T07:25:13.854Z",
-          "value": 90
-        },
-        {
-          "at": "2026-12-22T11:25:04.670Z",
-          "value": 90
-        },
-        {
-          "at": "2026-12-23T04:34:27.151Z",
-          "value": 90
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "طرح ترافیک",
-          "trendTitle": "طرح ترافیک امروز",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Mon, 21 Dec 2026 21:10:00 -0800",
-          "trendKeywords": [
-            "طرح",
-            "ترافیک"
-          ],
-          "page": 3
-        },
-        {
-          "query": "خبرگزاری مهر",
-          "trendTitle": "خبرگزاری مهر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 22 Dec 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "خبرگزاری",
-            "مهر"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T04:34:49.792Z"
     },
     "2q41HLE": {
       "video_code": "2q41HLE",
@@ -207401,10 +204999,10 @@
       "sender_name": "تماشاخونه",
       "category_id": 21,
       "duration": 1350,
-      "visit_count": 54,
+      "visit_count": 62,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-22T18:27:44.439Z",
+      "lastMetricsFetchedAt": "2026-12-23T19:55:00.277Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207417,6 +205015,10 @@
         {
           "at": "2026-12-22T18:27:44.439Z",
           "value": 54
+        },
+        {
+          "at": "2026-12-23T19:55:00.277Z",
+          "value": 62
         }
       ],
       "playMetricHistory": [],
@@ -207434,9 +205036,19 @@
             "نقره"
           ],
           "page": 1
+        },
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 10
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T18:28:17.160Z"
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.202Z"
     },
     "NcD0snN": {
       "video_code": "NcD0snN",
@@ -218648,7 +216260,7 @@
       "visit_count": 30,
       "create_date": "2  روز پیش",
       "styled_create_date": "2  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-22T23:54:49.345Z",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:48.351Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -218656,6 +216268,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-22T23:54:49.345Z",
+          "value": 30
+        },
+        {
+          "at": "2026-12-23T19:54:48.351Z",
           "value": 30
         }
       ],
@@ -218674,9 +216290,19 @@
             "آقافضلی"
           ],
           "page": 11
+        },
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T23:54:56.015Z"
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.199Z"
     },
     "BlwkVSw": {
       "video_code": "BlwkVSw",
@@ -218684,10 +216310,10 @@
       "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
       "category_id": 28,
       "duration": 26,
-      "visit_count": 26,
-      "create_date": "2  روز پیش",
-      "styled_create_date": "2  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-22T23:54:49.345Z",
+      "visit_count": 28,
+      "create_date": "3  روز پیش",
+      "styled_create_date": "3  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:48.351Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -218696,6 +216322,10 @@
         {
           "at": "2026-12-22T23:54:49.345Z",
           "value": 26
+        },
+        {
+          "at": "2026-12-23T19:54:48.351Z",
+          "value": 28
         }
       ],
       "playMetricHistory": [],
@@ -218713,9 +216343,19 @@
             "آقافضلی"
           ],
           "page": 11
+        },
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T23:54:56.015Z"
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.199Z"
     },
     "mWwam0a": {
       "video_code": "mWwam0a",
@@ -237721,45 +235361,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-23T08:15:39.623Z"
     },
-    "jGgVKES": {
-      "video_code": "jGgVKES",
-      "title": "سریال پاکستانی محبت قسمت ۱۸ زیر نویس فارسی ۲۰۲۶",
-      "sender_name": "جعبه ای اسرار",
-      "category_id": 3,
-      "duration": 2430,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T08:15:36.147Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-23T08:15:36.147Z",
-          "value": 42
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "قیمت لیر",
-          "trendTitle": "قیمت لیر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 22 Dec 2026 23:40:00 -0800",
-          "trendKeywords": [
-            "قیمت",
-            "لیر"
-          ],
-          "page": 13
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T08:15:39.623Z"
-    },
     "UkLry5X": {
       "video_code": "UkLry5X",
       "title": "سریال چینی لنگرگاه ناآرام قسمت ۲۳ زیر نویس فارسی 2026",
@@ -238519,46 +236120,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-23T11:14:52.382Z"
-    },
-    "Wsmfw79": {
-      "video_code": "Wsmfw79",
-      "title": "سریال ترکی محمد سلطان پیروزی ها قسمت ۴۵ با زیرنویس فارسی Mehmed: Fetihler Sultanı",
-      "sender_name": "آی‌آرمووی",
-      "category_id": 3,
-      "duration": 8495,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T10:34:30.625Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-23T10:34:30.625Z",
-          "value": 42
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سلمان فارسی سریال",
-          "trendTitle": "سلمان فارسی سریال",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 23 Dec 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "سلمان",
-            "فارسی",
-            "سریال"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T10:34:46.927Z"
     },
     "ckuaGhH": {
       "video_code": "ckuaGhH",
@@ -241799,45 +239360,6 @@
             "وفایی"
           ],
           "page": 6
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T11:35:29.251Z"
-    },
-    "Zt9D0PT": {
-      "video_code": "Zt9D0PT",
-      "title": "طنز امیر حسین - نیازمند",
-      "sender_name": "فقط برای خنده (only for laugh)",
-      "category_id": 6,
-      "duration": 47,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T11:35:15.238Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-23T11:35:15.238Z",
-          "value": 42
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "حسین وفایی",
-          "trendTitle": "حسین وفایی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 23 Dec 2026 01:50:00 -0800",
-          "trendKeywords": [
-            "حسین",
-            "وفایی"
-          ],
-          "page": 5
         }
       ],
       "lastTrendMatchedAt": "2026-12-23T11:35:29.251Z"
@@ -250205,48 +247727,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-23T19:14:51.485Z"
     },
-    "I9HUUNx": {
-      "video_code": "I9HUUNx",
-      "title": "درگیری شدید در دیدار گالاتاسرای و آ.ا.ک در لیگ قهرمانان اروپا",
-      "sender_name": "d1400",
-      "category_id": 11,
-      "duration": 51,
-      "visit_count": 42,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T18:34:44.287Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-23T17:54:52.266Z",
-          "value": 42
-        },
-        {
-          "at": "2026-12-23T18:34:44.287Z",
-          "value": 42
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "گالاتاسرای",
-          "trendTitle": "گالاتاسرای",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 23 Dec 2026 09:20:00 -0800",
-          "trendKeywords": [
-            "گالاتاسرای"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T18:35:24.060Z"
-    },
     "LQD7bWL": {
       "video_code": "LQD7bWL",
       "title": "خلاصه بازی آاک آتن 3 - گالاتاسرای 3",
@@ -250256,7 +247736,7 @@
       "visit_count": 32,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T18:34:44.287Z",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:33.570Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -250269,6 +247749,10 @@
         {
           "at": "2026-12-23T18:34:44.287Z",
           "value": 32
+        },
+        {
+          "at": "2026-12-23T19:54:33.570Z",
+          "value": 32
         }
       ],
       "playMetricHistory": [],
@@ -250287,7 +247771,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T18:35:24.060Z"
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.180Z"
     },
     "3KvdWIG": {
       "video_code": "3KvdWIG",
@@ -250298,7 +247782,7 @@
       "visit_count": 32,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T18:34:44.287Z",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:33.570Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250310,6 +247794,10 @@
         },
         {
           "at": "2026-12-23T18:34:44.287Z",
+          "value": 32
+        },
+        {
+          "at": "2026-12-23T19:54:33.570Z",
           "value": 32
         }
       ],
@@ -250329,7 +247817,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T18:35:24.060Z"
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.180Z"
     },
     "BRPYBx6": {
       "video_code": "BRPYBx6",
@@ -250340,7 +247828,7 @@
       "visit_count": 101,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-23T18:34:44.287Z",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:33.570Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -250352,6 +247840,10 @@
         },
         {
           "at": "2026-12-23T18:34:44.287Z",
+          "value": 101
+        },
+        {
+          "at": "2026-12-23T19:54:33.570Z",
           "value": 101
         }
       ],
@@ -250371,7 +247863,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T18:35:24.060Z"
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.180Z"
     },
     "CjpgdMm": {
       "video_code": "CjpgdMm",
@@ -250987,10 +248479,10 @@
       "sender_name": "فیلم باز",
       "category_id": 3,
       "duration": 12,
-      "visit_count": 31,
-      "create_date": "6  روز پیش",
-      "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T18:34:58.265Z",
+      "visit_count": 33,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:37.255Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -250999,6 +248491,10 @@
         {
           "at": "2026-12-23T18:34:58.265Z",
           "value": 31
+        },
+        {
+          "at": "2026-12-23T19:54:37.255Z",
+          "value": 33
         }
       ],
       "playMetricHistory": [],
@@ -251017,7 +248513,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T18:35:24.078Z"
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.188Z"
     },
     "3sll6k4": {
       "video_code": "3sll6k4",
@@ -251028,7 +248524,7 @@
       "visit_count": 51,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T18:34:58.265Z",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:37.255Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251036,6 +248532,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-23T18:34:58.265Z",
+          "value": 51
+        },
+        {
+          "at": "2026-12-23T19:54:37.255Z",
           "value": 51
         }
       ],
@@ -251055,7 +248555,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T18:35:24.078Z"
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.188Z"
     },
     "YlirYPd": {
       "video_code": "YlirYPd",
@@ -251066,7 +248566,7 @@
       "visit_count": 18,
       "create_date": "دیروز",
       "styled_create_date": "دیروز",
-      "lastMetricsFetchedAt": "2026-12-23T18:35:02.974Z",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:39.457Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -251074,6 +248574,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-23T18:35:02.974Z",
+          "value": 18
+        },
+        {
+          "at": "2026-12-23T19:54:39.457Z",
           "value": 18
         }
       ],
@@ -251095,7 +248599,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T18:35:24.085Z"
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.192Z"
     },
     "nuikLFO": {
       "video_code": "nuikLFO",
@@ -258355,8 +255859,2021 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-23T19:34:53.258Z"
+    },
+    "0en6rve": {
+      "video_code": "0en6rve",
+      "title": "یه کلیپ از کارتونها دهه شصی ها که چه دورانی داشتیم",
+      "sender_name": "Jamahid Edalat",
+      "category_id": 21,
+      "duration": 29,
+      "visit_count": 863,
+      "create_date": "پریروز",
+      "styled_create_date": "پریروز",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 863
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.196Z"
+    },
+    "ZUY0Sec": {
+      "video_code": "ZUY0Sec",
+      "title": "ادیت از انیمیشن های خاطره انگیز دهه ۸۰",
+      "sender_name": "امیر",
+      "category_id": 21,
+      "duration": 15,
+      "visit_count": 260,
+      "create_date": "پریروز",
+      "styled_create_date": "پریروز",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 260
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.196Z"
+    },
+    "0nCJWTB": {
+      "video_code": "0nCJWTB",
+      "title": "rdivax/قسمت جدید/این دهه نودی فکر میکنه استاد رپه",
+      "sender_name": "خدیجه",
+      "duration": 797,
+      "visit_count": 102,
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 102
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.196Z"
+    },
+    "BF3wdGh": {
+      "video_code": "BF3wdGh",
+      "title": "یادآوری خاطرات شیرین دهه شصتی با نام پرین",
+      "sender_name": "حکیمو | Hakimo",
+      "category_id": 4,
+      "duration": 13,
+      "visit_count": 32,
+      "create_date": "17 ساعت پیش",
+      "styled_create_date": "17 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 32
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.196Z"
+    },
+    "IBUqVqy": {
+      "video_code": "IBUqVqy",
+      "title": "اصلا قابل درک نیستن .😂 وقتی میبینی بعضی ها صبح زود میرن میدوئن",
+      "sender_name": "محمد ارسام",
+      "category_id": 6,
+      "duration": 15,
+      "visit_count": 25,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 25
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.196Z"
+    },
+    "ELriEeb": {
+      "video_code": "ELriEeb",
+      "title": "فیلم کوتاه / بچه ی با درک",
+      "sender_name": "کلیپ اینستا و فیلم کوتاه",
+      "category_id": 3,
+      "duration": 68,
+      "visit_count": 345,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 345
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.197Z"
+    },
+    "tZcFERo": {
+      "video_code": "tZcFERo",
+      "title": "دهم ماه رجب سالروز ولادت دردانه حضرت امام رضا علیه السلام، امام جواد مبارک باشه...",
+      "sender_name": "حمید فرید",
+      "category_id": 8,
+      "duration": 54,
+      "visit_count": 9,
+      "create_date": "3  روز پیش",
+      "styled_create_date": "3  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 9
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.197Z"
+    },
+    "opmuaOk": {
+      "video_code": "opmuaOk",
+      "title": "ترسناک ترین سریال بچه های دهه هفتادی...😱⁉️👆🏼 او_یک_فرشته_بود 😈",
+      "sender_name": "رنگارنگ فالو_فالو  ifilo.net",
+      "category_id": 3,
+      "duration": 29,
+      "visit_count": 46,
+      "create_date": "3  روز پیش",
+      "styled_create_date": "3  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 46
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.197Z"
+    },
+    "ycuGMWj": {
+      "video_code": "ycuGMWj",
+      "title": "ساحل شو/قسمت،جدید/شعریادت نره اما سخت تر،با تم دهه شصت",
+      "sender_name": "خدیجه",
+      "category_id": 8,
+      "duration": 2765,
+      "visit_count": 427,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 427
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.197Z"
+    },
+    "Rp0ZgcL": {
+      "video_code": "Rp0ZgcL",
+      "title": "کلیپ طنز دهه شصتیا",
+      "sender_name": "فیلم-سریال-انیمیشن-موسیقی-کلیپ",
+      "category_id": 6,
+      "duration": 86,
+      "visit_count": 23,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 23
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.197Z"
+    },
+    "siN34U2": {
+      "video_code": "siN34U2",
+      "title": "کوبا همچنان به تمرینات نظامی خود برای مقابله با ایالات متحده ادامه می دهد",
+      "sender_name": "دانلود ویدیو - blackflyer.ir",
+      "category_id": 1,
+      "duration": 60,
+      "visit_count": 42,
+      "create_date": "3  روز پیش",
+      "styled_create_date": "3  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 42
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.197Z"
+    },
+    "KBl8qkI": {
+      "video_code": "KBl8qkI",
+      "title": "کارتون ماجراهای داک | فصل ۱ قسمت 23 | پایان فصل اول ماجراهای داک | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1320,
+      "visit_count": 50,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 50
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.197Z"
+    },
+    "WJIaHoS": {
+      "video_code": "WJIaHoS",
+      "title": "انیمیشن مرد عنکبوتی در نبرد نهایی: آیا عشق می تواند همه چیز را نجات دهد؟",
+      "sender_name": "آتی گرام",
+      "category_id": 21,
+      "duration": 322,
+      "visit_count": 13,
+      "create_date": "8 ساعت پیش",
+      "styled_create_date": "8 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 13
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.198Z"
+    },
+    "qGAhcBh": {
+      "video_code": "qGAhcBh",
+      "title": "آهنگهای خاطره انگیز و نوستالژی برای بچه های دهه شصت و دهه هفتاد",
+      "sender_name": "abbas",
+      "category_id": 9,
+      "duration": 42,
+      "visit_count": 259,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 259
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.198Z"
+    },
+    "c1dlm2T": {
+      "video_code": "c1dlm2T",
+      "title": "وقتی عشق یعنی درک کردن و همراه هم بودن",
+      "sender_name": "حکیمو | Hakimo",
+      "category_id": 4,
+      "duration": 32,
+      "visit_count": 58,
+      "create_date": "3  روز پیش",
+      "styled_create_date": "3  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:44.447Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:44.447Z",
+          "value": 58
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.198Z"
+    },
+    "lbbGgYR": {
+      "video_code": "lbbGgYR",
+      "title": "«دهه ۵۰ و ۶۰ را چطور جشن بگیریم؟ مناسبت هایی که واقعاً به یاد می مانند»",
+      "sender_name": "ثمینه عزیزان",
+      "category_id": 28,
+      "duration": 29,
+      "visit_count": 16,
+      "create_date": "3  روز پیش",
+      "styled_create_date": "3  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:45.812Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:45.812Z",
+          "value": 16
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.198Z"
+    },
+    "6EZ3ZB1": {
+      "video_code": "6EZ3ZB1",
+      "title": "حامد شاهانی/قسمت،جدید/ولاگ دهه پنجاه",
+      "sender_name": "خدیجه",
+      "category_id": 21,
+      "duration": 1934,
+      "visit_count": 368,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:45.812Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:45.812Z",
+          "value": 368
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.198Z"
+    },
+    "bUCHLIN": {
+      "video_code": "bUCHLIN",
+      "title": "رژگونه ای که صورتت را ۱۰ سال جوان تر نشان می دهد! راز آرایشگرهای حرفه ای که به شما نمی گویند",
+      "sender_name": "ثمینه عزیزان",
+      "category_id": 7,
+      "duration": 19,
+      "visit_count": 59,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:45.812Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:45.812Z",
+          "value": 59
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.198Z"
+    },
+    "PWwZaXw": {
+      "video_code": "PWwZaXw",
+      "title": "آهنگهای خاطره انگیز و نوستالژی برای بچه های دهه شصت و دهه هفتاد",
+      "sender_name": "فیلم باز",
+      "category_id": 9,
+      "duration": 42,
+      "visit_count": 78,
+      "create_date": "پریروز",
+      "styled_create_date": "پریروز",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:45.812Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:45.812Z",
+          "value": 78
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.198Z"
+    },
+    "S66bukL": {
+      "video_code": "S66bukL",
+      "title": "متلکهای دهه ۸۰....... متلکهای دهه ۸۰",
+      "sender_name": "آشپزی، رقص، روزمرگی",
+      "category_id": 21,
+      "duration": 27,
+      "visit_count": 10,
+      "create_date": "5 ساعت پیش",
+      "styled_create_date": "5 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:45.812Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:45.812Z",
+          "value": 10
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.198Z"
+    },
+    "xvUVZfV": {
+      "video_code": "xvUVZfV",
+      "title": "تصاویری نوستالژی دهه 60",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 21,
+      "duration": 21,
+      "visit_count": 6,
+      "create_date": "پریروز",
+      "styled_create_date": "پریروز",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:45.812Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:45.812Z",
+          "value": 6
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.198Z"
+    },
+    "OtVt8wh": {
+      "video_code": "OtVt8wh",
+      "title": "نوستالژی بازی/نوستالژی های دهه ۶۰",
+      "sender_name": "امیر",
+      "category_id": 1,
+      "duration": 18,
+      "visit_count": 17,
+      "create_date": "3  روز پیش",
+      "styled_create_date": "3  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:48.351Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:48.351Z",
+          "value": 17
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.199Z"
+    },
+    "day397c": {
+      "video_code": "day397c",
+      "title": "دنیای جدید فصل اول قسمت دهم | Shin Sekai Yori S02.E10",
+      "sender_name": "مهرزاد امیری",
+      "category_id": 30,
+      "duration": 1361,
+      "visit_count": 5,
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:48.351Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:48.351Z",
+          "value": 5
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.199Z"
+    },
+    "NlVZ6MW": {
+      "video_code": "NlVZ6MW",
+      "title": "این آهنگ واسع دهه شصتی ها خونده",
+      "sender_name": "Jamahid Edalat",
+      "category_id": 9,
+      "duration": 60,
+      "visit_count": 105,
+      "create_date": "5  روز پیش",
+      "styled_create_date": "5  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:48.351Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:48.351Z",
+          "value": 105
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.199Z"
+    },
+    "sg9k1HL": {
+      "video_code": "sg9k1HL",
+      "title": "دستی که غذا می دهد و اعتماد می سازد",
+      "sender_name": "حکیمو | Hakimo",
+      "category_id": 29,
+      "duration": 35,
+      "visit_count": 17,
+      "create_date": "5  روز پیش",
+      "styled_create_date": "5  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:48.351Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:48.351Z",
+          "value": 17
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.199Z"
+    },
+    "vA8gGxC": {
+      "video_code": "vA8gGxC",
+      "title": "فکت/اديت انگیزشی/حرف های مهم در کارتون ها که شاید در بچگی درک نکردیم",
+      "sender_name": "امیر",
+      "category_id": 21,
+      "duration": 61,
+      "visit_count": 110,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:48.351Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:48.351Z",
+          "value": 110
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 4
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.199Z"
+    },
+    "dHCaqqD": {
+      "video_code": "dHCaqqD",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 14 | اسکروج و نقشه گنج گمشده | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1351,
+      "visit_count": 41,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:55.921Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:55.921Z",
+          "value": 41
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 6
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.200Z"
+    },
+    "C7Rk9zN": {
+      "video_code": "C7Rk9zN",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 20 | سفر خطرناک به جزیره ناشناخته | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1351,
+      "visit_count": 41,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:55.921Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:55.921Z",
+          "value": 41
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 6
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.200Z"
+    },
+    "AJkyviW": {
+      "video_code": "AJkyviW",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 18 | ماجرای هیجانی در اعماق دریا | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1351,
+      "visit_count": 56,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:55.921Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:55.921Z",
+          "value": 56
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 6
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.200Z"
+    },
+    "a3ko0jS": {
+      "video_code": "a3ko0jS",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 17 | اسکروج در برابر گلومگلد شرور | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1351,
+      "visit_count": 46,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:55.921Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:55.921Z",
+          "value": 46
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 6
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.200Z"
+    },
+    "JDydsT5": {
+      "video_code": "JDydsT5",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 8 | راز بزرگ خانواده داک | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1351,
+      "visit_count": 48,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:55.921Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:55.921Z",
+          "value": 48
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 6
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.200Z"
+    },
+    "WFDp7tt": {
+      "video_code": "WFDp7tt",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 4 | ماجرای هیجانی خانواده داک | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1351,
+      "visit_count": 48,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:57.054Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:57.054Z",
+          "value": 48
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.201Z"
+    },
+    "POBzDwV": {
+      "video_code": "POBzDwV",
+      "title": "کارتون ماجراهای داک | فصل ۱ قسمت 18 | راز تازه خانواده داک | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1337,
+      "visit_count": 49,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:57.054Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:57.054Z",
+          "value": 49
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.201Z"
+    },
+    "a50RqKH": {
+      "video_code": "a50RqKH",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 19 | هیویی دیویی لویی و گنج مرموز | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1350,
+      "visit_count": 43,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:57.054Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:57.054Z",
+          "value": 43
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.201Z"
+    },
+    "DMa3j8N": {
+      "video_code": "DMa3j8N",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 15 | اردک ها و شهر طلایی پنهان | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1376,
+      "visit_count": 43,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:57.054Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:57.054Z",
+          "value": 43
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.201Z"
+    },
+    "RLeT3ae": {
+      "video_code": "RLeT3ae",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 21 | اسکروج و ساعت جادویی گنج | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1351,
+      "visit_count": 43,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:57.054Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:57.054Z",
+          "value": 43
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.201Z"
+    },
+    "GJ01bL9": {
+      "video_code": "GJ01bL9",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 1 | شروع فصل دوم ماجراهای داک | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1351,
+      "visit_count": 49,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:57.054Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:57.054Z",
+          "value": 49
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.201Z"
+    },
+    "6tsT9lt": {
+      "video_code": "6tsT9lt",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 22 | نبرد بزرگ اردک ها با دشمنان | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1351,
+      "visit_count": 43,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:57.054Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:57.054Z",
+          "value": 43
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.201Z"
+    },
+    "3yVEwVR": {
+      "video_code": "3yVEwVR",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 5 | اسکروج و نقشه گنج فصل دوم | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1351,
+      "visit_count": 43,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:57.054Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:57.054Z",
+          "value": 43
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.201Z"
+    },
+    "opGgBVj": {
+      "video_code": "opGgBVj",
+      "title": "اسباب بازی دخترا دهه ۸۰،یادتونه؟",
+      "sender_name": "آشپزی، رقص، روزمرگی",
+      "category_id": 17,
+      "duration": 29,
+      "visit_count": 35,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:57.054Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:57.054Z",
+          "value": 35
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 7
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.201Z"
+    },
+    "cVhuYTC": {
+      "video_code": "cVhuYTC",
+      "title": "کارتون ماجراهای داک | فصل ۱ قسمت 13 | اسکروج و سفر گنج تازه | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1352,
+      "visit_count": 54,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:58.016Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:58.016Z",
+          "value": 54
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.201Z"
+    },
+    "FDefqz5": {
+      "video_code": "FDefqz5",
+      "title": "کارتون های خاطره انگیز دهه ۶۰/مروری بر تاریخچه دنیای کارتون",
+      "sender_name": "امیر",
+      "category_id": 21,
+      "duration": 66,
+      "visit_count": 30,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:54:59.126Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:54:59.126Z",
+          "value": 30
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 9
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.201Z"
+    },
+    "WbN3xt4": {
+      "video_code": "WbN3xt4",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 11 | نقشه تازه گنج اسکروج | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1349,
+      "visit_count": 45,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:55:00.277Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:55:00.277Z",
+          "value": 45
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.202Z"
+    },
+    "MPPaIBo": {
+      "video_code": "MPPaIBo",
+      "title": "کارتون ماجراهای داک | فصل ۱ قسمت 15 | ماجرای بزرگ تازه اسکروج | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1346,
+      "visit_count": 48,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:55:00.277Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:55:00.277Z",
+          "value": 48
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.202Z"
+    },
+    "ujMm0T8": {
+      "video_code": "ujMm0T8",
+      "title": "کارتون ماجراهای داک | فصل ۱ قسمت 19 | ماجرای هیجانی تازه اسکروج | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1348,
+      "visit_count": 50,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:55:00.277Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:55:00.277Z",
+          "value": 50
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.202Z"
+    },
+    "ybFw1DE": {
+      "video_code": "ybFw1DE",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 12 | ماجرای تازه اردک های کوچولو | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1351,
+      "visit_count": 49,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:55:00.277Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:55:00.277Z",
+          "value": 49
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.202Z"
+    },
+    "A5jQ692": {
+      "video_code": "A5jQ692",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 13 | گنج بزرگ و پایان ماجرا | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1351,
+      "visit_count": 46,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:55:00.277Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:55:00.277Z",
+          "value": 46
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.202Z"
+    },
+    "Xbk6dhX": {
+      "video_code": "Xbk6dhX",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 9 | اسکروج و سفر خطرناک گنج | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1329,
+      "visit_count": 48,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:55:00.277Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:55:00.277Z",
+          "value": 48
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.202Z"
+    },
+    "JxAloVJ": {
+      "video_code": "JxAloVJ",
+      "title": "کارتون ماجراهای داک | فصل ۱ قسمت 20 | گنج بزرگ و پایان ماجرا | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1355,
+      "visit_count": 50,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:55:00.277Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:55:00.277Z",
+          "value": 50
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 10
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.202Z"
+    },
+    "oZgE5UA": {
+      "video_code": "oZgE5UA",
+      "title": "کارتون ماجراهای داک | فصل ۱ قسمت 10 | اسکروج و گنج پنهان بزرگ | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1352,
+      "visit_count": 53,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:55:01.399Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:55:01.399Z",
+          "value": 53
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.202Z"
+    },
+    "Fh5YElp": {
+      "video_code": "Fh5YElp",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 10 | اردک ها در برابر خطر بزرگ | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1350,
+      "visit_count": 41,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:55:01.399Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:55:01.399Z",
+          "value": 41
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.203Z"
+    },
+    "QJMNQdX": {
+      "video_code": "QJMNQdX",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 7 | اردک ها و ماجرای هیجانی تازه | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1351,
+      "visit_count": 47,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:55:01.399Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:55:01.399Z",
+          "value": 47
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.203Z"
+    },
+    "IjFYEa4": {
+      "video_code": "IjFYEa4",
+      "title": "کارتون ماجراهای داک | فصل ۲ قسمت 6 | اسکروج و گنج پنهان فصل دوم | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1390,
+      "visit_count": 44,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-23T19:55:01.399Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-23T19:55:01.399Z",
+          "value": 44
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "دهک",
+          "trendTitle": "دهک",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Wed, 23 Dec 2026 11:00:00 -0800",
+          "trendKeywords": [
+            "دهک"
+          ],
+          "page": 11
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-23T19:55:12.203Z"
     }
   },
-  "totalPagesFetched": 72386,
-  "totalVideosSeen": 899949
+  "totalPagesFetched": 72434,
+  "totalVideosSeen": 900525
 }
