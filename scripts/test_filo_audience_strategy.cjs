@@ -138,8 +138,11 @@ assert.deepEqual(legacyCore.coreTopics, ['comedy', 'music']);
 
 const ignoredOldPosts = getRecentStrategyHistory([
   { status: 'public_verified', submittedAt: new Date(now - 60000).toISOString() },
+  { status: 'submitted_pending_approval', audienceStrategyVersion: 1, topicSelectionLane: 'exploration', submittedAt: new Date(now - 50000).toISOString() },
+  { status: 'submitted_unconfirmed', audienceStrategyVersion: 1, topicSelectionLane: 'exploration', submittedAt: new Date(now - 40000).toISOString() },
   { status: 'rejected_by_filo', audienceStrategyVersion: 1, topicSelectionLane: 'exploration', submittedAt: new Date(now - 30000).toISOString() }
 ]);
-assert.equal(ignoredOldPosts.length, 0);
+assert.equal(ignoredOldPosts.length, 0,
+  'only public-verified posts may consume the 85/15 audience-strategy history');
 
 console.log('FILO_AUDIENCE_STRATEGY_TESTS_PASSED');
