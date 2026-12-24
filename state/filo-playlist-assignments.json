@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T05:20:17.417Z",
+  "updatedAt": "2026-12-24T05:26:16.145Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29542,22 +29542,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T05:20:17.417Z",
-    "result": "processed_videos",
+    "at": "2026-12-24T05:26:16.145Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 1,
-    "queuedBefore": 23,
+    "discoveredCandidates": 0,
+    "queuedBefore": 22,
     "queuedAfter": 0,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T05:59:16.855Z",
-      "remainingMs": 2361009,
+      "remainingMs": 1998754,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29566,16 +29566,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T05:19:16.855Z",
         "nextAllowedAt": "2026-12-24T05:59:16.855Z",
-        "remainingMs": 2361009
+        "remainingMs": 1998754
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "K5HJpP4",
-      "title": "جادوی سوسیس املت برای شروع روز",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    }
+    "playlistCount": 30
   }
 }
