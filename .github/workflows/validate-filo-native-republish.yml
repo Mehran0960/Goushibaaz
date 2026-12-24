@@ -14,6 +14,9 @@ on:
       - "scripts/filo_publish_flags.cjs"
       - "scripts/test_filo_publish_flags.cjs"
       - "scripts/test_filo_native_republish.cjs"
+      - "scripts/filo_title_correction.cjs"
+      - "scripts/test_filo_title_correction.cjs"
+      - ".github/workflows/filo-one-video-title-correction.yml"
       - "scripts/dispatch_filo_native_due.cjs"
       - "scripts/test_dispatch_filo_native_due.cjs"
       - "scripts/recent_publication.cjs"
@@ -64,6 +67,9 @@ on:
       - "scripts/filo_publish_flags.cjs"
       - "scripts/test_filo_publish_flags.cjs"
       - "scripts/test_filo_native_republish.cjs"
+      - "scripts/filo_title_correction.cjs"
+      - "scripts/test_filo_title_correction.cjs"
+      - ".github/workflows/filo-one-video-title-correction.yml"
       - "scripts/dispatch_filo_native_due.cjs"
       - "scripts/test_dispatch_filo_native_due.cjs"
       - "scripts/recent_publication.cjs"
@@ -166,3 +172,6 @@ jobs:
           node --check scripts/test_filo_trend_search_worker.cjs
           node scripts/test_filo_global_search.cjs
           node scripts/test_filo_trend_search_worker.cjs
+          node --check scripts/filo_title_correction.cjs
+          node --check scripts/test_filo_title_correction.cjs
+          node scripts/test_filo_title_correction.cjs
