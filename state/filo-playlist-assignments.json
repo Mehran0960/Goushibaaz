@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T22:26:50.676Z",
+  "updatedAt": "2026-12-24T22:41:37.372Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31203,37 +31203,65 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-24T22:01:08.964Z"
+    },
+    {
+      "code": "cTCgwNU",
+      "title": "آرایشگری میکاپ استایل هوش مصنوعی ۱۱",
+      "description": "آرایشگری میکاپ استایل هوش مصنوعی ۱۱\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آرایشگری میکاپ استایل هوش مصنوعی ۱۱",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T22:40:40.966Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798152040966,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "سلامت و زیبایی",
+      "playlistId": "1737143251985554",
+      "lastError": null,
+      "processedAt": "2026-12-24T22:41:37.372Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T22:26:50.676Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-24T22:41:37.372Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T22:40:12.093Z",
-      "remainingMs": 823159,
+      "nextAllowedAt": "2026-12-24T23:20:40.966Z",
+      "remainingMs": 2363986,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T22:00:12.093Z",
-        "nextAllowedAt": "2026-12-24T22:40:12.093Z",
-        "remainingMs": 823159
+        "lastOperationAt": "2026-12-24T22:40:40.966Z",
+        "nextAllowedAt": "2026-12-24T23:20:40.966Z",
+        "remainingMs": 2363986
       }
     },
     "playlistCount": 30,
-    "error": "filo_edit_write_rejected_http_200"
+    "lastVideo": {
+      "code": "cTCgwNU",
+      "title": "آرایشگری میکاپ استایل هوش مصنوعی ۱۱",
+      "playlist": "سلامت و زیبایی",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
