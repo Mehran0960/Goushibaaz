@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T16:39:57.342Z",
+  "updatedAt": "2026-12-24T16:51:24.400Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31027,36 +31027,65 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-24T16:10:50.840Z"
+    },
+    {
+      "code": "Kmnye0z",
+      "title": "تیزر سینمایی هیجانی فیلم",
+      "description": "فیلم و سریال های خارجی دختری در جنگل که ۴ قاتل زنجیره‌ای ای به دنبال او افتاده اند و او از لبهی سخره آویزون...\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "تیزر سینمایی هیجانی فیلم / تو کامنتا بنویس(فیلم) که اسم فیلم برات ارسال شه",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T16:50:22.950Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798131022950,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-24T16:51:24.399Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T16:39:57.342Z",
-    "result": "no_pending_video",
+    "at": "2026-12-24T16:51:24.400Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T16:49:54.279Z",
-      "remainingMs": 615712,
+      "nextAllowedAt": "2026-12-24T17:30:22.950Z",
+      "remainingMs": 2361079,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T16:09:54.279Z",
-        "nextAllowedAt": "2026-12-24T16:49:54.279Z",
-        "remainingMs": 615712
+        "lastOperationAt": "2026-12-24T16:50:22.950Z",
+        "nextAllowedAt": "2026-12-24T17:30:22.950Z",
+        "remainingMs": 2361079
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "Kmnye0z",
+      "title": "تیزر سینمایی هیجانی فیلم",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
