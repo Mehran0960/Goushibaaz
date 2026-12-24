@@ -516,7 +516,7 @@ function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbac
   // When the source headline is long, repetitive, or otherwise overloaded,
   // use the deterministic Persian editorial rules only if they improve it.
   // This is local-only: it adds no network call, wait, or publication dependency.
-  const sourceNeedsRewrite = !source || sourceTitleNeedsRewrite(sourceTitle);
+  const sourceNeedsRewrite = Boolean(source && sourceTitleNeedsRewrite(sourceTitle));
   if (sourceNeedsRewrite) {
     const editorial = fitFiloSourceTitle(persianFiloTitle(sourceTitle, sourceContext));
     const editorialCheck = editorial

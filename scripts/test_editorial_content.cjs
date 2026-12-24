@@ -43,6 +43,13 @@ assert.equal(buildFiloSourceTitle(repetitiveCookingCartoonTitle, 'cooking-cartoo
   cookingCartoonRewrite,
   'the shared source-title builder should prefer the supported rewrite over keyword stacking');
 
+const oversizedSakuraSource = 'ANIME SAKURA زن جذاب ژاپن انیمه دختر عاشق جدید ساز بازی زیبا موزیک موسیقی عشق بامزه هنر زندگی';
+const approvedSakuraFallback = 'ساکورا؛ اجرای ساز در دنیای انیمه';
+assert.equal(buildFiloSourceTitle(oversizedSakuraSource, 'sakura-fallback-01',
+  'ANIME SAKURA ژاپن انیمه دختر عاشق ساز موسیقی', approvedSakuraFallback),
+  approvedSakuraFallback,
+  'an approved caller-provided fallback must not be overridden when the raw source is too long to validate');
+
 const cakeFromAnimationTitle = 'درست کردن کیک از انیمیشن حس های درون';
 const cakeFromAnimationRewrite = 'کیک با الهام از انیمیشن «حس‌های درون»';
 assert.equal(persianFiloTitle(cakeFromAnimationTitle, ''), cakeFromAnimationRewrite,
