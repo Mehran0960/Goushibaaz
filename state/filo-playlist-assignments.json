@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T12:37:23.062Z",
+  "updatedAt": "2026-12-24T12:48:35.920Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26828,12 +26828,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 4,
-      "nextAttemptAt": "2026-12-24T12:41:08.117Z",
+      "attempts": 6,
+      "nextAttemptAt": "2026-12-24T18:48:35.920Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T06:41:08.117Z"
+      "lastError": "filo_edit_write_rejected_http_200",
+      "processedAt": "2026-12-24T12:48:35.920Z"
     },
     {
       "code": "3fSa7JM",
@@ -30895,36 +30895,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-24T12:08:14.886Z"
+    },
+    {
+      "code": "03gpL9y",
+      "title": "یک سفر به یاد موندنی به خونه خاله جون",
+      "description": "سفرمون به خونه‌ی خاله با یه عالمه خاطره‌ی قشنگ و سوغاتی‌های دست‌چین تموم شد... ‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌ ◝ ݂ ׄ ׄ\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "یک سفر به یاد موندنی به خونه خاله جون / دهه پنجاه",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T12:47:35.519Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798116455519,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-24T12:48:33.585Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T12:37:23.062Z",
-    "result": "no_pending_video",
+    "at": "2026-12-24T12:48:35.920Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T12:47:08.578Z",
-      "remainingMs": 604760,
+      "nextAllowedAt": "2026-12-24T13:27:35.519Z",
+      "remainingMs": 2364698,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T12:07:08.578Z",
-        "nextAllowedAt": "2026-12-24T12:47:08.578Z",
-        "remainingMs": 604760
+        "lastOperationAt": "2026-12-24T12:47:35.519Z",
+        "nextAllowedAt": "2026-12-24T13:27:35.519Z",
+        "remainingMs": 2364698
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "03gpL9y",
+      "title": "یک سفر به یاد موندنی به خونه خاله جون",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
