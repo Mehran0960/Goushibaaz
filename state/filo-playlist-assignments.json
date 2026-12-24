@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T15:57:17.135Z",
+  "updatedAt": "2026-12-24T16:10:52.857Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29184,12 +29184,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 4,
-      "nextAttemptAt": "2026-12-24T15:57:15.946Z",
+      "attempts": 6,
+      "nextAttemptAt": "2026-12-24T22:10:52.857Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T09:57:15.946Z"
+      "lastError": "filo_edit_write_rejected_http_200",
+      "processedAt": "2026-12-24T16:10:52.857Z"
     },
     {
       "code": "P9MZt1w",
@@ -31005,37 +31005,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-24T15:30:28.270Z"
+    },
+    {
+      "code": "oJE6CDN",
+      "title": "سفر به دنیای بی انتها انیمیشن های دو بعدی",
+      "description": "تفاوت سبک‌ها و تنوع شگفت‌انگیز در روایت داستان‌های بصری را در این انیمیشن دو بعدی مشاهده کنید. از دنیای فانتزی گرفته تا بافت‌های متفاوت، هر فریم تجربه‌ای جدید از هنر قصه‌گویی را به شما هدیه می‌دهد\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "سفر به دنیای بی انتها انیمیشن های دو بعدی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T16:09:54.279Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798128594279,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-24T16:10:50.840Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T15:57:17.135Z",
+    "at": "2026-12-24T16:10:52.857Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T16:09:24.909Z",
-      "remainingMs": 750664,
+      "nextAllowedAt": "2026-12-24T16:49:54.279Z",
+      "remainingMs": 2365125,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T15:29:24.909Z",
-        "nextAllowedAt": "2026-12-24T16:09:24.909Z",
-        "remainingMs": 750664
+        "lastOperationAt": "2026-12-24T16:09:54.279Z",
+        "nextAllowedAt": "2026-12-24T16:49:54.279Z",
+        "remainingMs": 2365125
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "oJE6CDN",
+      "title": "سفر به دنیای بی انتها انیمیشن های دو بعدی",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
