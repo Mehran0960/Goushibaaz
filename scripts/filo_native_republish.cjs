@@ -1248,6 +1248,11 @@ function classifyAudienceFit(item) {
       pattern: /(?:\bgta(?:\s*(?:v|5))?\b|grand theft auto|جی\s*تی\s*ای(?:\s*(?:وی|۵|5))?|minecraft|ماین.?کرفت|roblox|fortnite|free\s*fire|call\s*of\s*duty|gameplay|video games?|گیم[\s‌-]*پلی|بازی[\s‌-]*(?:کامپیوتری|ویدئویی|رایانه.?ای))/i
     },
     {
+      score: 2,
+      label: 'pets_animals',
+      pattern: /(?:\b(?:cats?|kittens?|dogs?|pupp(?:y|ies)|pets?|birds?|parrots?|rabbits?|squirrels?|hamsters?|wildlife)\b|گربه|سگ|توله|حیوان|جانور|پرنده|طوطی|خرگوش|سنجاب|همستر|حیات.?وحش)/i
+    },
+    {
       score: 3,
       label: 'comedy_entertainment',
       pattern: /(?:طنز|خنده|خنده.?دار|بامزه|کمدی|شوخی|سرگرمی|استند.?آپ|دوربین.?مخفی|سوتی|واکنش.?خنده.?دار)/i

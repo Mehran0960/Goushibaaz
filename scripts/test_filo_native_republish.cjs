@@ -126,7 +126,7 @@ assert.equal(classifyAudienceFit({
   title: 'نیما نوب سگ/قسمت جدید/از خفن ترین بانک سرقت کردیم(جی تی ای وی)/پایان فصل ۳'
 }).label, 'video_games',
 'explicit game evidence must outrank an incidental animal word in a program name');
-assert.equal(classifyAudienceFit({ title: 'سگ بامزه در حال بازی' }).label, 'secondary_interest',
+assert.equal(classifyAudienceFit({ title: 'سگ بامزه در حال بازی' }).label, 'pets_animals',
 'real animal content should keep its animal-interest classification');
 
 assert.equal(MAX_CONFIRMED_FILO_REJECTIONS_PER_CYCLE, 1,
