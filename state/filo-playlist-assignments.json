@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T19:48:08.535Z",
+  "updatedAt": "2026-12-24T19:57:37.721Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26733,12 +26733,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 6,
-      "nextAttemptAt": "2026-12-24T19:37:41.495Z",
+      "attempts": 8,
+      "nextAttemptAt": "2026-12-25T01:57:37.721Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T13:37:41.495Z"
+      "processedAt": "2026-12-24T19:57:37.721Z"
     },
     {
       "code": "IstqGi7",
@@ -31140,22 +31140,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T19:48:08.535Z",
+    "at": "2026-12-24T19:57:37.721Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T20:27:04.143Z",
-      "remainingMs": 2361111,
+      "remainingMs": 1787968,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31164,17 +31164,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T19:47:04.143Z",
         "nextAllowedAt": "2026-12-24T20:27:04.143Z",
-        "remainingMs": 2361111
+        "remainingMs": 1787968
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "zrGLNhT",
-      "title": "سفر به دنیای فانتزی و نوستالژیک باب اسفنجی",
-      "playlist": "نوستالژی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
