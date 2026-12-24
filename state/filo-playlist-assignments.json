@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T02:38:41.796Z",
+  "updatedAt": "2026-12-24T02:39:35.869Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28601,13 +28601,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "nextAttemptAt": null,
+      "status": "retry",
+      "attempts": 2,
+      "nextAttemptAt": "2026-12-24T08:39:35.868Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "filo_edit_write_rejected",
+      "processedAt": "2026-12-24T02:39:35.868Z"
     },
     {
       "code": "xYgSSh2",
@@ -28658,13 +28658,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T02:39:33.914Z"
     },
     {
       "code": "HjQT5RX",
@@ -29466,22 +29466,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T02:38:41.796Z",
+    "at": "2026-12-24T02:39:35.869Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 1,
-    "queuedBefore": 129,
-    "queuedAfter": 124,
-    "assignedThisRun": 3,
-    "alreadyCorrectThisRun": 1,
+    "discoveredCandidates": 0,
+    "queuedBefore": 124,
+    "queuedAfter": 123,
+    "assignedThisRun": 1,
+    "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T03:17:31.674Z",
-      "remainingMs": 2360705,
+      "remainingMs": 2298517,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29490,17 +29490,17 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T02:37:31.674Z",
         "nextAllowedAt": "2026-12-24T03:17:31.674Z",
-        "remainingMs": 2360705
+        "remainingMs": 2298517
       }
     },
     "playlistCount": 30,
     "lastVideo": {
-      "code": "uM0bffd",
-      "title": "نتیجه جراحی زیبایی",
-      "playlist": "سلامت و زیبایی",
+      "code": "0xDj2bx",
+      "title": "آخونده کم آورد 😄😄",
+      "playlist": "متفرقه",
       "status": "assigned",
       "reason": null
     },
-    "error": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    allow_download: true,\n    can_republish: true,\n    category_id: '8',\n    description: 'جهت حمایت، لایک و فالو فراموش نشه 😉❤✌\\n' +\n...\n    made_for_kids: false,\n+   only_in_filo: 0,\n-   only_in_filo: 1,\n    over18: false,\n    status_id: '1',\n    subtitle_file_name: '',\n    ti"
+    "error": "filo_edit_write_rejected"
   }
 }
