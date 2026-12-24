@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T15:17:48.135Z",
+  "updatedAt": "2026-12-24T15:30:30.556Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29260,12 +29260,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 4,
-      "nextAttemptAt": "2026-12-24T15:24:36.659Z",
+      "attempts": 6,
+      "nextAttemptAt": "2026-12-24T21:30:30.556Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T09:24:36.660Z"
+      "lastError": "filo_edit_write_rejected_http_200",
+      "processedAt": "2026-12-24T15:30:30.556Z"
     },
     {
       "code": "uXldMtn",
@@ -30983,37 +30983,66 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-24T14:49:54.718Z"
+    },
+    {
+      "code": "HNt0pVj",
+      "title": "موزیک غمگین از سریال جدید تاکسی با آهنگ جدید",
+      "description": "کلیپ موزیک غمگین از سریال جدید تاکسی با آهنگ جدید\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلیپ موزیک غمگین از سریال جدید تاکسی با آهنگ جدید",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T15:29:24.909Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798126164909,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-24T15:30:28.270Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T15:17:48.135Z",
+    "at": "2026-12-24T15:30:30.556Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T15:28:59.882Z",
-      "remainingMs": 693292,
+      "nextAllowedAt": "2026-12-24T16:09:24.909Z",
+      "remainingMs": 2359512,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T14:48:59.882Z",
-        "nextAllowedAt": "2026-12-24T15:28:59.882Z",
-        "remainingMs": 693292
+        "lastOperationAt": "2026-12-24T15:29:24.909Z",
+        "nextAllowedAt": "2026-12-24T16:09:24.909Z",
+        "remainingMs": 2359512
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "HNt0pVj",
+      "title": "موزیک غمگین از سریال جدید تاکسی با آهنگ جدید",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
