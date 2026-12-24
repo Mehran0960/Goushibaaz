@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T01:58:10.764Z",
+  "updatedAt": "2026-12-24T02:06:27.981Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28677,13 +28677,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "nextAttemptAt": null,
+      "status": "retry",
+      "attempts": 2,
+      "nextAttemptAt": "2026-12-24T08:06:27.981Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "filo_edit_write_rejected",
+      "processedAt": "2026-12-24T02:06:27.981Z"
     },
     {
       "code": "gn3pIzn",
@@ -28696,13 +28696,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "نوستالژی",
+      "playlistId": "1730734659446304",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T02:06:26.167Z"
     },
     {
       "code": "2rw9WqE",
@@ -28734,13 +28734,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T02:06:25.412Z"
     },
     {
       "code": "oSIKHBr",
@@ -28886,13 +28886,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "ترفندهای کاربردی",
+      "playlistId": "1729786101833163",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T02:06:24.742Z"
     },
     {
       "code": "sdwJngE",
@@ -29447,22 +29447,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T01:58:10.764Z",
+    "at": "2026-12-24T02:06:27.981Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 1,
-    "queuedBefore": 151,
-    "queuedAfter": 143,
-    "assignedThisRun": 3,
-    "alreadyCorrectThisRun": 4,
+    "discoveredCandidates": 0,
+    "queuedBefore": 143,
+    "queuedAfter": 140,
+    "assignedThisRun": 0,
+    "alreadyCorrectThisRun": 3,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T02:37:07.613Z",
-      "remainingMs": 2368004,
+      "remainingMs": 1862056,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29471,17 +29471,17 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T01:57:07.613Z",
         "nextAllowedAt": "2026-12-24T02:37:07.613Z",
-        "remainingMs": 2368004
+        "remainingMs": 1862056
       }
     },
     "playlistCount": 30,
     "lastVideo": {
-      "code": "A1friwR",
-      "title": "شلیک موشک به اسرائیل ( طنز )",
-      "playlist": "طنز و سرگرمی",
+      "code": "gn3pIzn",
+      "title": "نوستالژی خاطره انگیز ...",
+      "playlist": "نوستالژی",
       "status": "already_correct",
       "reason": null
     },
-    "error": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    allow_download: true,\n    can_republish: true,\n    category_id: '6',\n    description: 'فالو کن تا پستامون از دستت نره 😉❤✌\\n' +\n...\n    made_for_kids: false,\n+   only_in_filo: 0,\n-   only_in_filo: 1,\n    over18: false,\n    status_id: '1',\n    subtitle_file_name: '',\n    title"
+    "error": "filo_edit_write_rejected"
   }
 }
