@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T00:57:56.674Z",
+  "updatedAt": "2026-12-24T01:11:36.127Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -25561,13 +25561,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "nextAttemptAt": null,
+      "status": "retry",
+      "attempts": 2,
+      "nextAttemptAt": "2026-12-24T07:11:36.126Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "filo_edit_write_rejected",
+      "processedAt": "2026-12-24T01:11:36.126Z"
     },
     {
       "code": "g3Mu4SU",
@@ -25637,13 +25637,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T01:11:34.002Z"
     },
     {
       "code": "TOv7s69",
@@ -29406,42 +29406,61 @@
       "playlistId": "1729702540570702",
       "lastError": null,
       "processedAt": "2026-12-24T00:31:05.792Z"
+    },
+    {
+      "code": "rMQTRLj",
+      "title": "بازی «فرار از پزشکیان» رونمایی شد!",
+      "description": "",
+      "submittedAt": "",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798074630347,
+      "sourceOrder": 0,
+      "sources": [
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "سلامت و زیبایی",
+      "playlistId": "1737143251985554",
+      "lastError": null,
+      "processedAt": "2026-12-24T01:11:33.192Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T00:57:56.674Z",
+    "at": "2026-12-24T01:11:36.127Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 0,
+    "discoveredCandidates": 1,
     "queuedBefore": 168,
-    "queuedAfter": 167,
+    "queuedAfter": 166,
     "assignedThisRun": 1,
-    "alreadyCorrectThisRun": 0,
+    "alreadyCorrectThisRun": 1,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T01:10:06.990Z",
-      "remainingMs": 754864,
+      "nextAllowedAt": "2026-12-24T01:50:36.924Z",
+      "remainingMs": 2365167,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
         "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T00:30:06.990Z",
-        "nextAllowedAt": "2026-12-24T01:10:06.990Z",
-        "remainingMs": 754864
+        "lastOperationAt": "2026-12-24T01:10:36.924Z",
+        "nextAllowedAt": "2026-12-24T01:50:36.924Z",
+        "remainingMs": 2365167
       }
     },
     "playlistCount": 30,
     "lastVideo": {
-      "code": "g3Mu4SU",
-      "title": "میگه زن فقط چیز میده تو رابطه 🙈",
-      "playlist": "مذهبی",
-      "status": "assigned",
+      "code": "IstqGi7",
+      "title": "این ویدیو به طرز عجیبی بهت آرامش میده ...",
+      "playlist": "موسیقی",
+      "status": "already_correct",
       "reason": null
     },
     "error": "filo_edit_write_rejected"
