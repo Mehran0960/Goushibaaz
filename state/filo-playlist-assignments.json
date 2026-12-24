@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T08:42:58.220Z",
+  "updatedAt": "2026-12-24T08:46:51.455Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29637,22 +29637,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T08:42:58.220Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-24T08:46:51.455Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 1,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "discoveredCandidates": 0,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T09:21:35.075Z",
-      "remainingMs": 2339663,
+      "remainingMs": 2103435,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29661,17 +29661,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T08:41:35.075Z",
         "nextAllowedAt": "2026-12-24T09:21:35.075Z",
-        "remainingMs": 2339663
+        "remainingMs": 2103435
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "Ogw4EvP",
-      "title": "دگم نباش سفر با هواپیما",
-      "playlist": "وسیله نقلیه",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected"
+    "playlistCount": 30
   }
 }
