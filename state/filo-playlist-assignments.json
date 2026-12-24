@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T01:11:36.127Z",
+  "updatedAt": "2026-12-24T01:17:22.544Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -25618,13 +25618,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "nextAttemptAt": null,
+      "status": "retry",
+      "attempts": 2,
+      "nextAttemptAt": "2026-12-24T07:17:22.543Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "filo_edit_write_rejected",
+      "processedAt": "2026-12-24T01:17:22.543Z"
     },
     {
       "code": "IstqGi7",
@@ -25808,13 +25808,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T01:17:19.922Z"
     },
     {
       "code": "xGfK2Be",
@@ -25846,13 +25846,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T01:17:16.867Z"
     },
     {
       "code": "cRlMKJR",
@@ -29428,22 +29428,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T01:11:36.127Z",
+    "at": "2026-12-24T01:17:22.544Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 1,
-    "queuedBefore": 168,
-    "queuedAfter": 166,
-    "assignedThisRun": 1,
-    "alreadyCorrectThisRun": 1,
+    "discoveredCandidates": 0,
+    "queuedBefore": 166,
+    "queuedAfter": 164,
+    "assignedThisRun": 2,
+    "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T01:50:36.924Z",
-      "remainingMs": 2365167,
+      "remainingMs": 2023574,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29452,15 +29452,15 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T01:10:36.924Z",
         "nextAllowedAt": "2026-12-24T01:50:36.924Z",
-        "remainingMs": 2365167
+        "remainingMs": 2023574
       }
     },
     "playlistCount": 30,
     "lastVideo": {
-      "code": "IstqGi7",
-      "title": "این ویدیو به طرز عجیبی بهت آرامش میده ...",
-      "playlist": "موسیقی",
-      "status": "already_correct",
+      "code": "QCUOm0o",
+      "title": "پشت صحنه این کارو دیده بودی؟!",
+      "playlist": "متفرقه",
+      "status": "assigned",
       "reason": null
     },
     "error": "filo_edit_write_rejected"
