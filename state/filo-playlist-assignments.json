@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T07:21:45.197Z",
+  "updatedAt": "2026-12-24T07:26:13.347Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -25619,12 +25619,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 2,
-      "nextAttemptAt": "2026-12-24T07:17:22.543Z",
+      "attempts": 4,
+      "nextAttemptAt": "2026-12-24T13:26:13.347Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T01:17:22.543Z"
+      "processedAt": "2026-12-24T07:26:13.347Z"
     },
     {
       "code": "IstqGi7",
@@ -29599,22 +29599,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T07:21:45.197Z",
+    "at": "2026-12-24T07:26:13.347Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 1,
-    "queuedBefore": 23,
+    "discoveredCandidates": 0,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T08:00:39.914Z",
-      "remainingMs": 2358428,
+      "remainingMs": 2087939,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29623,17 +29623,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T07:20:39.914Z",
         "nextAllowedAt": "2026-12-24T08:00:39.914Z",
-        "remainingMs": 2358428
+        "remainingMs": 2087939
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "YO6EcqG",
-      "title": "سفر به آغاز خلقت زمین در دنیای سه بعدی",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected"
   }
 }
