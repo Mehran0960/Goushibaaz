@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T00:37:15.598Z",
+  "updatedAt": "2026-12-24T00:46:54.236Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -25504,13 +25504,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "هنرمندان",
+      "playlistId": "1733691965485694",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T00:46:48.369Z"
     },
     {
       "code": "VZm6XDE",
@@ -25751,13 +25751,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "سیاسی",
+      "playlistId": "1729878755185503",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T00:46:52.020Z"
     },
     {
       "code": "eVaaS0p",
@@ -25770,13 +25770,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "nextAttemptAt": null,
+      "status": "retry",
+      "attempts": 2,
+      "nextAttemptAt": "2026-12-24T06:46:54.235Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "filo_edit_write_rejected",
+      "processedAt": "2026-12-24T00:46:54.235Z"
     },
     {
       "code": "ZVxB8Iq",
@@ -25865,13 +25865,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "وسیله نقلیه",
+      "playlistId": "1735667096486224",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T00:46:51.070Z"
     },
     {
       "code": "RCXJrUe",
@@ -29409,22 +29409,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T00:37:15.598Z",
+    "at": "2026-12-24T00:46:54.236Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 171,
-    "queuedAfter": 171,
-    "assignedThisRun": 0,
-    "alreadyCorrectThisRun": 0,
+    "queuedAfter": 168,
+    "assignedThisRun": 2,
+    "alreadyCorrectThisRun": 1,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T01:10:06.990Z",
-      "remainingMs": 1992178,
+      "remainingMs": 1420647,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29433,10 +29433,17 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T00:30:06.990Z",
         "nextAllowedAt": "2026-12-24T01:10:06.990Z",
-        "remainingMs": 1992178
+        "remainingMs": 1420647
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "db9Dv14",
+      "title": "برگزاری رفراندوم",
+      "playlist": "سیاسی",
+      "status": "already_correct",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected"
   }
 }
