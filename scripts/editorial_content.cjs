@@ -11,6 +11,61 @@ function sourceText(fileTitle, description) {
   return [fileTitle, description].filter(Boolean).join(' ').toLocaleLowerCase('fa');
 }
 
+const STRUCTURED_EPISODE_MARKER = /^(?:قسمت|پارت)\s*(?:جدید|[0-9۰-۹]+|اول|دوم|سوم|چهارم|پنجم|ششم|هفتم|هشتم|نهم|دهم|یازدهم|دوازدهم)$/iu;
+const STRUCTURED_TITLE_GENERIC_WORDS = new Set([
+  'قسمت', 'پارت', 'جدید', 'فصل', 'پایان', 'چالش', 'سرگرمی', 'مسابقه',
+  'کلیپ', 'ویدیو', 'ویدئو', 'خفن', 'جذاب', 'دیدنی', 'باحال', 'ترین',
+  'از', 'در', 'با', 'به', 'که', 'را', 'این', 'و'
+]);
+const VIDEO_GAME_TITLE_EVIDENCE = /(?:\bgta(?:\s*(?:v|5))?\b|grand theft auto|جی\s*تی\s*ای(?:\s*(?:وی|۵|5))?|minecraft|ماین.?کرفت|roblox|fortnite|free\s*fire|call\s*of\s*duty|gameplay|گیم[\s‌-]*پلی|بازی[\s‌-]*(?:کامپیوتری|ویدئویی|رایانه.?ای))/iu;
+
+function hasStructuredProgramEpisodeFormat(value) {
+  const parts = String(value || '').normalize('NFKC').split(/[\/|]/u)
+    .map(part => part.replace(/\s+/gu, ' ').trim()).filter(Boolean);
+  return parts.length >= 3 && STRUCTURED_EPISODE_MARKER.test(parts[1]);
+}
+
+function structuredProgramEpisodeTitle(value) {
+  const parts = String(value || '').normalize('NFKC').split(/[\/|]/u)
+    .map(part => part.replace(/\s+/gu, ' ').trim()).filter(Boolean);
+  if (parts.length < 2) return '';
+
+  const program = parts[0].replace(/[،,؛:]+$/u, '').trim();
+  if (/^دگم\s+نباش$/u.test(program) &&
+      /سفر\s+با\s+هواپیما/u.test(parts.slice(1).join(' '))) {
+    return '«دگم نباش»؛ بحث درباره سفر با هواپیما';
+  }
+
+  if (parts.length < 3 || !STRUCTURED_EPISODE_MARKER.test(parts[1]) || !program) return '';
+  const topicParts = parts.slice(2).filter(part =>
+    !/^(?:پایان\s+)?فصل\s*[0-9۰-۹]+$/iu.test(part)
+  );
+  if (!topicParts.length) return '';
+
+  const rawTopic = topicParts[0];
+  const topic = rawTopic
+    .replace(/^\s*(?:از\s+)?(?:خفن|جذاب|دیدنی|باحال|جالب|عالی)(?:\s+ترین)?\s+/u, '')
+    .replace(/\s+/gu, ' ')
+    .trim();
+  const evidence = topicParts.join(' ');
+  const gameEvidence = VIDEO_GAME_TITLE_EVIDENCE.test(evidence);
+  const bankRobbery = /بانک/u.test(topic) && /(?:سرقت|دزدید|دزدی)/u.test(topic);
+
+  if (bankRobbery && gameEvidence) {
+    return '«' + program + '»؛ سرقت از بانک در جی‌تی‌ای ۵';
+  }
+  if (bankRobbery) {
+    return '«' + program + '»؛ سرقت از بانک';
+  }
+
+  const meaningful = (topic.match(/[\p{L}\p{N}]+/gu) || [])
+    .filter(word => word.length > 1 && !STRUCTURED_TITLE_GENERIC_WORDS.has(word.toLocaleLowerCase('fa-IR')));
+  if (meaningful.length < 2) return '';
+
+  const candidate = '«' + program + '»؛ ' + topic;
+  return candidate.length >= 20 && candidate.length <= 80 ? candidate : '';
+}
+
 const GENERIC_PRAISE_WORDS = new Set([
   'زیبا', 'قشنگ', 'عالی', 'جذاب', 'خاص', 'دیدنی', 'محشر', 'دلنشین', 'باحال', 'خفن', 'خوشگل'
 ]);
@@ -169,6 +224,10 @@ function persianTitle(fileTitle, description = '') {
 }
 
 function persianFiloTitleBase(fileTitle, description = '') {
+  const structuredTitle = structuredProgramEpisodeTitle(fileTitle);
+  if (structuredTitle) return structuredTitle;
+  if (hasStructuredProgramEpisodeFormat(fileTitle)) return '';
+
   const title = normalizedSourceTitle(fileTitle);
   const text = sourceText(title, description);
 
@@ -520,6 +579,13 @@ function fitFiloSourceTitle(value) {
  * floor is deliberately conservative after repeated platform-side short-title rejections.
  */
 function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbackTitle = '') {
+  const structuredTitle = structuredProgramEpisodeTitle(sourceTitle);
+  if (structuredTitle) {
+    const structuredCheck = validateFiloTitleForSubmit(structuredTitle);
+    return structuredCheck.ok ? structuredCheck.title : '';
+  }
+  if (hasStructuredProgramEpisodeFormat(sourceTitle)) return '';
+
   const source = fitFiloSourceTitle(sourceTitle);
   const fallback = fitFiloSourceTitle(fallbackTitle);
 
@@ -614,4 +680,4 @@ function appendFiloCallToAction(description, maxChars = 1100) {
   return [fallbackBody, FILO_STANDARD_CTA].filter(Boolean).join('\n\n');
 }
 
-module.exports = { looksRelevant, persianTitle, persianFiloTitle, fitShortTitle, buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction, hasStackedGenericPraise, isSpecificRegionalMusicTitle, regionalMusicRewriteTitle, FILO_STANDARD_CTA };
+module.exports = { looksRelevant, persianTitle, persianFiloTitle, fitShortTitle, buildFiloSourceTitle, structuredProgramEpisodeTitle, hasStructuredProgramEpisodeFormat, validateFiloTitleForSubmit, appendFiloCallToAction, hasStackedGenericPraise, isSpecificRegionalMusicTitle, regionalMusicRewriteTitle, FILO_STANDARD_CTA };

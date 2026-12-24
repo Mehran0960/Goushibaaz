@@ -65,9 +65,12 @@ function normalizeText(value) {
     .toLowerCase();
 }
 
+const VIDEO_GAME_PLAYLIST_PATTERN = /(?:\bgta(?:\s*(?:v|5))?\b|grand theft auto|جی\s*تی\s*ای(?:\s*(?:وی|۵|5))?|minecraft|ماین.?کرفت|roblox|fortnite|free\s*fire|call\s*of\s*duty|gameplay|video games?|گیم[\s‌-]*پلی|بازی[\s‌-]*(?:کامپیوتری|ویدئویی|رایانه.?ای))/iu;
+
 function classifyPlaylist(input) {
   const text = normalizeText(input);
   if (!text) return FALLBACK_PLAYLIST;
+  if (VIDEO_GAME_PLAYLIST_PATTERN.test(text)) return 'بازی بازی';
   for (const rule of PLAYLIST_RULES) {
     if (rule.terms.some(term => text.includes(normalizeText(term)))) return rule.name;
   }
@@ -180,6 +183,8 @@ function mergeCandidate(state, incoming, nowMs = Date.now()) {
   if (!code) return false;
   const title = String(incoming.title || '').trim().slice(0, 240);
   const description = String(incoming.description || '').trim().slice(0, 1400);
+  const sourceTitle = String(incoming.sourceTitle || '').trim().slice(0, 240);
+  const sourceDescription = String(incoming.sourceDescription || '').trim().slice(0, 1400);
   const submittedAt = String(incoming.submittedAt || '').trim();
   const createdAtRaw = String(incoming.createdAtRaw || '').trim().slice(0, 100);
   const parsedSubmittedAt = Date.parse(submittedAt);
@@ -192,6 +197,10 @@ function mergeCandidate(state, incoming, nowMs = Date.now()) {
   if (existing) {
     if (!existing.title && title) existing.title = title;
     if ((!existing.description || existing.description.length < description.length) && description) existing.description = description;
+    if (sourceTitle) existing.sourceTitle = sourceTitle;
+    if (sourceDescription && (!existing.sourceDescription || existing.sourceDescription.length < sourceDescription.length)) {
+      existing.sourceDescription = sourceDescription;
+    }
     if (!existing.submittedAt && submittedAt) existing.submittedAt = submittedAt;
     if (!existing.createdAtRaw && createdAtRaw) existing.createdAtRaw = createdAtRaw;
     if (!Number.isFinite(Number(existing.priorityMs)) || (Number.isFinite(parsedSubmittedAt) && parsedSubmittedAt > Number(existing.priorityMs))) {
@@ -199,12 +208,21 @@ function mergeCandidate(state, incoming, nowMs = Date.now()) {
     }
     if (!Array.isArray(existing.sources)) existing.sources = [];
     if (incoming.source && !existing.sources.includes(incoming.source)) existing.sources.push(incoming.source);
+    if (incoming.source === 'native-ledger' && existing.status === 'assigned' &&
+        existing.playlistName === 'حیوانات' && sourceTitle &&
+        classifyPlaylist(sourceTitle + '\n' + sourceDescription) === 'بازی بازی') {
+      existing.status = 'retry';
+      existing.nextAttemptAt = null;
+      existing.lastError = 'source_metadata_topic_reclassification';
+    }
     return false;
   }
   state.videos.push({
     code,
     title,
     description,
+    sourceTitle,
+    sourceDescription,
     submittedAt,
     createdAtRaw,
     priorityMs,
@@ -232,6 +250,8 @@ function seedFromLedger(state, ledger) {
       code,
       title: post.repostTitle || post.sourceTitle || '',
       description: post.repostDescription || '',
+      sourceTitle: post.sourceTitle || '',
+      sourceDescription: post.sourceDescription || '',
       submittedAt: post.submittedAt || post.publishedAt || '',
       source: 'native-ledger'
     });
@@ -389,7 +409,12 @@ async function writeEditModel(request, model) {
     timeout: 25000
   });
   const body = await parseResponse(response, 'filo_edit_write');
-  if (body.s !== true && body.s !== 1) throw new Error('filo_edit_write_rejected');
+  if (body.s !== true && body.s !== 1) {
+    const status = typeof response.status === 'function' ? response.status() : Number(response.status || 0);
+    const rawCode = body.error_code ?? body.code ?? body.e ?? body.error ?? body.reason ?? body.message ?? body.msg ?? '';
+    const safeCode = String(rawCode || '').replace(/[^a-zA-Z0-9_.:-]/gu, '').slice(0, 80);
+    throw new Error('filo_edit_write_rejected_http_' + status + (safeCode ? '_' + safeCode : ''));
+  }
   return body;
 }
 
@@ -522,7 +547,9 @@ async function applyToOneVideo(request, candidate, playlistIndex, beforeWrite = 
   const title = String(video.title || '').trim();
   if (!title) return { status: 'skipped', reason: 'video_title_missing' };
   const description = String(video.description || video.message || '').trim();
-  const playlistName = classifyPlaylist(title + '\n' + description);
+  const sourceEvidence = [candidate.sourceTitle, candidate.sourceDescription, title, description]
+    .filter(Boolean).join('\n');
+  const playlistName = classifyPlaylist(sourceEvidence);
   const target = getPlaylistByName(playlistIndex, playlistName);
   const currentPlaylistId = String(current.model.playlist_id ?? 0);
   if (currentPlaylistId === target.id) {
@@ -609,11 +636,9 @@ async function main() {
 
   try {
     state = loadState();
-    if (!state.ledgerSeeded) {
-      const ledger = readJson(LEDGER_PATH, null);
-      if (!ledger) throw new Error('filo_native_ledger_missing');
-      seedFromLedger(state, ledger);
-    }
+    const ledger = readJson(LEDGER_PATH, null);
+    if (!state.ledgerSeeded && !ledger) throw new Error('filo_native_ledger_missing');
+    if (ledger && Array.isArray(ledger.posts)) seedFromLedger(state, ledger);
     report.queuedBefore = state.videos.filter(item => ['pending', 'retry'].includes(item.status)).length;
     report.queuedAfter = report.queuedBefore;
     const activePublisherRuns = await assertPublisherIdle();

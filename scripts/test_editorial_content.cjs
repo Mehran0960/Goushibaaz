@@ -1,7 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const { looksRelevant, persianTitle, persianFiloTitle, buildFiloSourceTitle, validateFiloTitleForSubmit, appendFiloCallToAction, hasStackedGenericPraise, FILO_STANDARD_CTA } = require('./editorial_content.cjs');
+const { looksRelevant, persianTitle, persianFiloTitle, buildFiloSourceTitle, structuredProgramEpisodeTitle, hasStructuredProgramEpisodeFormat, validateFiloTitleForSubmit, appendFiloCallToAction, hasStackedGenericPraise, FILO_STANDARD_CTA } = require('./editorial_content.cjs');
 
 assert.equal(looksRelevant('Cat Jumpscare', 'A cat suddenly jumps in front of the camera'), true);
 assert.equal(looksRelevant('Unexpected football trick shot', ''), true);
@@ -57,6 +57,24 @@ assert.equal(persianFiloTitle(kyotoAnimeTitle, ''), kyotoAnimeRewrite,
 assert.equal(buildFiloSourceTitle(kyotoAnimeTitle, 'holmes-kyoto-episode-1', '', ''),
   kyotoAnimeRewrite,
   'the shared source-title builder should preserve the Persian dub and episode facts without keyword duplication');
+
+const gtaBankEpisodeSource = 'نیما نوب سگ/قسمت جدید/از خفن ترین بانک سرقت کردیم(جی تی ای وی)/پایان فصل ۳';
+const gtaBankEpisodeTitle = '«نیما نوب سگ»؛ سرقت از بانک در جی‌تی‌ای ۵';
+assert.equal(hasStructuredProgramEpisodeFormat(gtaBankEpisodeSource), true);
+assert.equal(structuredProgramEpisodeTitle(gtaBankEpisodeSource), gtaBankEpisodeTitle);
+assert.equal(persianFiloTitle(gtaBankEpisodeSource, ''), gtaBankEpisodeTitle);
+assert.equal(buildFiloSourceTitle(gtaBankEpisodeSource, 'NimaNoobDogGTA', '', ''), gtaBankEpisodeTitle);
+assert.equal(validateFiloTitleForSubmit(gtaBankEpisodeTitle).ok, true);
+assert.equal(
+  buildFiloSourceTitle('نیما نوب سگ/قسمت جدید/چالش/بازی/سرگرمی/مسابقه', 'generic-game-episode', '', ''),
+  '',
+  'program names and generic genre labels alone must not become a publishable episode title'
+);
+assert.equal(
+  structuredProgramEpisodeTitle('دگم نباش/سفر با هواپیما'),
+  '«دگم نباش»؛ بحث درباره سفر با هواپیما',
+  'named program titles should retain the specific topic after the program name'
+);
 
 const babyBusRailSafetyTitle = 'کارتون بیبی باس - انیمیشن بی بی باس - قوانین ایمنی راه آهن';
 const babyBusRailSafetyRewrite = 'قوانین ایمنی راه‌آهن در کارتون بیبی‌باس';

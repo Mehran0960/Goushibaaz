@@ -12,7 +12,10 @@ const CONTENT_EXCLUSIONS = [
 const MULTI_CLIP_RISK = /\b(compilation|roundup|recap|best of|top\s*\d+|ranking|highlights|viral moments|top moments)\b|[0-9۰-۹]+\s*تا\s*(?:فان|کلیپ|اتفاق|لحظه|ویدیو|ویدئو)|(?:چندتا|چند)\s*(?:کلیپ|اتفاق|لحظه|ویدیو|ویدئو|فان)|گلچین|گزیده|مجموعه(?:ای)? از|تاپ\s*\d+|برترین لحظات|بهترین لحظات|گلچین لحظات/i;
 
 // Editorial ranking only. A score never grants permission to republish a video.
+const VIDEO_GAME_TOPIC_PATTERN = /(?:\bgta(?:\s*(?:v|5))?\b|grand theft auto|جی\s*تی\s*ای(?:\s*(?:وی|۵|5))?|minecraft|ماین.?کرفت|roblox|fortnite|free\s*fire|call\s*of\s*duty|gameplay|video games?|گیم[\s‌-]*پلی|بازی[\s‌-]*(?:کامپیوتری|ویدئویی|رایانه.?ای))/iu;
+
 const TOPICS = [
+  { key: 'video_games', base: 20, patterns: [/\bgta\b|grand theft auto|minecraft|roblox|fortnite|free fire|call of duty|gameplay|video games?/i, /جی\s*تی\s*ای|ماین.?کرفت|گیم[\s‌-]*پلی|بازی[\s‌-]*(?:کامپیوتری|ویدئویی|رایانه.?ای)/i] },
   { key: 'news_current_affairs', base: 20, patterns: [/news|breaking|current affairs|journalism|reporting|press briefing|election|campaign|parliament|government|policy debate|public hearing|investigation/i, /خبر|اخبار|خبر فوری|گزارش خبری|خبرنگار|رویداد روز|انتخابات|سیاست|سیاسی|مجلس|دولت|مذاکره|تحلیل سیاسی|تحولات منطقه|تحولات جهان/i] },
   { key: 'economy_finance', base: 20, patterns: [/economy|economic|finance|inflation|interest rates?|currency|exchange rate|stock market|markets?|bitcoin|crypto|cryptocurrency|business|trade|industry/i, /اقتصاد|اقتصادی|مالی|تورم|نرخ بهره|ارز|دلار|طلا|بورس|بازار سرمایه|رمزارز|بیت.?کوین|کسب.?و.?کار|تجارت|صنعت/i] },
   { key: 'society_law', base: 20, patterns: [/society|social issue|law|legal|court|justice|civil rights|public services|community/i, /جامعه|اجتماعی|حقوق|قانون|دادگاه|عدالت|حقوق شهروندی|خدمات عمومی|مردم/i] },
@@ -114,6 +117,9 @@ function categoryFor(value) {
       puzzles_and_visual_illusions: 'science_tech',
       nostalgia_and_then_now: 'human_reaction',
       pets_animals: 'pets_animals',
+      video_games: 'video_games',
+      gaming: 'video_games',
+      games: 'video_games',
       sports_skill: 'sports_skill',
       science_tech: 'science_tech',
       satisfying_craft: 'satisfying_craft',
@@ -150,6 +156,7 @@ function categoryFor(value) {
     if (laneMap[lane]) return laneMap[lane];
   }
   const text = typeof value === 'string' ? cleanText(value) : candidateText(value);
+  if (VIDEO_GAME_TOPIC_PATTERN.test(text)) return 'video_games';
   let best = { key: 'general_entertainment', count: 0 };
   for (const topic of TOPICS) {
     const count = topic.patterns.reduce((sum, pattern) => sum + (pattern.test(text) ? 1 : 0), 0);

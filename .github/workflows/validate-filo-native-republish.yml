@@ -43,6 +43,8 @@ on:
       - "docs/CHANGELOG.md"
       - "scripts/quality_rank.cjs"
       - "scripts/test_quality_rank.cjs"
+      - "scripts/filo_playlist_assigner.cjs"
+      - "scripts/test_filo_playlist_assigner.cjs"
       - "scripts/editorial_content.cjs"
       - "scripts/test_editorial_content.cjs"
       - "scripts/trend_discovery.cjs"
@@ -93,6 +95,8 @@ on:
       - "docs/CHANGELOG.md"
       - "scripts/quality_rank.cjs"
       - "scripts/test_quality_rank.cjs"
+      - "scripts/filo_playlist_assigner.cjs"
+      - "scripts/test_filo_playlist_assigner.cjs"
       - "scripts/editorial_content.cjs"
       - "scripts/test_editorial_content.cjs"
       - "scripts/trend_discovery.cjs"
@@ -158,6 +162,9 @@ jobs:
           node scripts/test_filo_publication_cadence.cjs
           node scripts/test_filo_external_ingest_due.cjs
           node --check scripts/quality_rank.cjs
+          node --check scripts/filo_playlist_assigner.cjs
+          node --check scripts/test_filo_playlist_assigner.cjs
+          node scripts/test_filo_playlist_assigner.cjs
           node --check scripts/editorial_content.cjs
           node --check scripts/trend_discovery.cjs
           node --check scripts/test_quality_rank.cjs

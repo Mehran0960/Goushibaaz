@@ -55,6 +55,13 @@ assert.equal(classifyPlaylist('سفر به دنیای نوستالژیک انی�
 assert.equal(classifyPlaylist('دوربین مخفی و واکنش مردم'), 'دوربین مخفی');
 assert.equal(classifyPlaylist('طنز جالب مراسم ازدواج'), 'طنز و سرگرمی');
 assert.equal(classifyPlaylist('Freellow قسمت جدید چالش بازی سرگرمی مسابقه'), 'بازی بازی');
+assert.equal(
+  classifyPlaylist('نیما نوب سگ/قسمت جدید/از خفن ترین بانک سرقت کردیم(جی تی ای وی)/پایان فصل ۳'),
+  'بازی بازی',
+  'explicit GTA gameplay must outrank the word سگ embedded in a program name'
+);
+assert.equal(classifyPlaylist('سگ بامزه در حال بازی'), 'حیوانات',
+  'ordinary animal content must not be reclassified just because it mentions play');
 assert.equal(classifyPlaylist('سرت سلامت پدرم روز پدر مبارک باد'), 'مناسبتی');
 assert.equal(classifyPlaylist('سریال زیبای حرمسرای شاه قسمت اول ورژن هوش مصنوعی'), 'فیلم و سریال');
 assert.equal(classifyPlaylist('آموزش زمستونی؛ شیرینی آدم برفی درست کن'), 'آموزشی');
@@ -105,6 +112,26 @@ assert.equal(mergeCandidate(state, {
 assert.equal(state.videos.length, 1);
 assert.equal(state.videos[0].description, 'توضیحات تکمیلی');
 assert.deepEqual(state.videos[0].sources, ['native-ledger', 'filo-account']);
+
+const sourceReclassificationState = createInitialState(new Date(now).toISOString());
+mergeCandidate(sourceReclassificationState, {
+  code: 'NimaGTA01',
+  title: 'نیما،نوب سگ قسمت جدید چالش بازی سرگرمی مسابقه',
+  source: 'filo-account'
+});
+const assignedAnimal = sourceReclassificationState.videos[0];
+assignedAnimal.status = 'assigned';
+assignedAnimal.playlistName = 'حیوانات';
+mergeCandidate(sourceReclassificationState, {
+  code: 'NimaGTA01',
+  sourceTitle: 'نیما نوب سگ/قسمت جدید/از خفن ترین بانک سرقت کردیم(جی تی ای وی)/پایان فصل ۳',
+  sourceDescription: '',
+  source: 'native-ledger'
+});
+assert.equal(assignedAnimal.sourceTitle.includes('جی تی ای وی'), true);
+assert.equal(assignedAnimal.status, 'retry',
+  'newly linked source evidence should requeue only a misclassified animal playlist entry');
+assert.equal(assignedAnimal.lastError, 'source_metadata_topic_reclassification');
 assert.equal(selectNextCandidate(state, now).code, 'AbCdE12');
 state.videos[0].status = 'assigned';
 assert.equal(selectNextCandidate(state, now), null);

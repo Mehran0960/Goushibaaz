@@ -22,3 +22,11 @@ This feature is deliberately separate from the native Filo publisher.
 
 - The activity guard reads up to 100 queued/in-progress native publisher runs. Every in-progress run blocks playlist writes. A queued run blocks while it is younger than two hours; queued runs older than two hours are logged and ignored because the native publisher's job timeout is 60 minutes and historical GitHub queue records can remain stuck indefinitely without any job.
 - Missing or future queued timestamps fail closed. The guard is checked before each video and again after reading its edit model immediately before the playlist-only PUT. Publisher concurrency remains separate and takes precedence; up to 40 videos are processed in one run. Completed batches self-chain while work remains; the chain pauses at the next publication window and resumes after the deadline, or after the publisher workflow completes.
+
+
+## Source-aware topic classification
+
+- When the native publication ledger has the source title/description for an account video, the assigner merges that evidence into its queue on every run, not only during the initial inventory seed.
+- Playlist classification uses source title and source description before the public repost title. This prevents a proper program name (for example, one containing the word «سگ») from overriding explicit gameplay evidence in the episode.
+- Strong video-game evidence (GTA, Minecraft, Roblox, gameplay and explicit computer/video-game labels) takes precedence over incidental animal words. Ordinary animal clips still map to «حیوانات».
+- An already-assigned animal item is requeued only when newly linked source metadata proves it is gameplay; other assigned records are not reopened.

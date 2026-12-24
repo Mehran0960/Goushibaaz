@@ -127,7 +127,7 @@ const MAX_CONFIRMED_FILO_REJECTIONS_PER_CYCLE = 1;
 const MAX_PERMISSION_HINT_METRIC_PROBES = 4;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 9;
-const TITLE_REWRITE_POLICY_VERSION = 26;
+const TITLE_REWRITE_POLICY_VERSION = 27;
 const FILO_TITLE_MIN_CHARS = 20;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -1241,6 +1241,11 @@ function classifyAudienceFit(item) {
       score: 0,
       label: 'news_current_affairs',
       pattern: /(?:خبر\s*فوری|اخبار|گزارش\s*خبری|تحلیل\s*سیاسی|انتخابات|مجلس|دولت|مذاکره|تحولات\s*(?:منطقه|جهان)|سیاست|سیاسی)/i
+    },
+    {
+      score: 4,
+      label: 'video_games',
+      pattern: /(?:\bgta(?:\s*(?:v|5))?\b|grand theft auto|جی\s*تی\s*ای(?:\s*(?:وی|۵|5))?|minecraft|ماین.?کرفت|roblox|fortnite|free\s*fire|call\s*of\s*duty|gameplay|video games?|گیم[\s‌-]*پلی|بازی[\s‌-]*(?:کامپیوتری|ویدئویی|رایانه.?ای))/i
     },
     {
       score: 3,

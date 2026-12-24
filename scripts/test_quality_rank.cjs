@@ -11,6 +11,11 @@ assert.throws(() => validateSourceOrientation({ width: 2200, height: 1000 }), /s
 assert.throws(() => validateSourceOrientation({ width: 854, height: 480 }), /source_resolution_below_orientation_minimum/);
 
 assert.equal(categoryFor('Persian hidden camera prank reaction'), 'persian_comedy');
+assert.equal(categoryFor('نیما نوب سگ/قسمت جدید/از خفن ترین بانک سرقت کردیم(جی تی ای وی)/پایان فصل ۳'), 'video_games',
+  'explicit gameplay evidence must outrank an incidental animal word in a show name');
+assert.equal(categoryFor('Minecraft gameplay'), 'video_games');
+assert.equal(categoryFor('سگ بامزه در حال بازی'), 'pets_animals',
+  'real animal clips must remain in the animal topic lane');
 assert.equal(categoryFor('football trick shot and basketball dunk'), 'sports_skill');
 assert.equal(categoryFor('oddly satisfying restoration before and after'), 'satisfying_craft');
 assert.equal(categoryFor('آشپزی و ترفندهای غذایی'), 'food_cooking');
