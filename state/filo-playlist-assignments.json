@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T08:26:11.871Z",
+  "updatedAt": "2026-12-24T08:42:58.220Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28602,12 +28602,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 2,
-      "nextAttemptAt": "2026-12-24T08:39:35.868Z",
+      "attempts": 4,
+      "nextAttemptAt": "2026-12-24T14:42:58.219Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T02:39:35.868Z"
+      "processedAt": "2026-12-24T08:42:58.219Z"
     },
     {
       "code": "xYgSSh2",
@@ -29615,36 +29615,63 @@
       "playlistId": "1729702540570702",
       "lastError": null,
       "processedAt": "2026-12-24T08:02:04.086Z"
+    },
+    {
+      "code": "Ogw4EvP",
+      "title": "دگم نباش سفر با هواپیما",
+      "description": "",
+      "submittedAt": "",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798101713554,
+      "sourceOrder": 0,
+      "sources": [
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "وسیله نقلیه",
+      "playlistId": "1735667096486224",
+      "lastError": null,
+      "processedAt": "2026-12-24T08:42:56.115Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T08:26:11.871Z",
-    "result": "no_pending_video",
+    "at": "2026-12-24T08:42:58.220Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "discoveredCandidates": 1,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T08:41:08.797Z",
-      "remainingMs": 917815,
+      "nextAllowedAt": "2026-12-24T09:21:35.075Z",
+      "remainingMs": 2339663,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T08:01:08.797Z",
-        "nextAllowedAt": "2026-12-24T08:41:08.797Z",
-        "remainingMs": 917815
+        "lastOperationAt": "2026-12-24T08:41:35.075Z",
+        "nextAllowedAt": "2026-12-24T09:21:35.075Z",
+        "remainingMs": 2339663
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "Ogw4EvP",
+      "title": "دگم نباش سفر با هواپیما",
+      "playlist": "وسیله نقلیه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected"
   }
 }
