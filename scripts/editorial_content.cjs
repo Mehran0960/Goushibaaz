@@ -533,6 +533,9 @@ function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbac
   // use the deterministic Persian editorial rules only if they improve it.
   // This is local-only: it adds no network call, wait, or publication dependency.
   const sourceNeedsRewrite = Boolean(source && sourceTitleNeedsRewrite(sourceTitle));
+  // This known recipe/animation construction is factually accurate but awkward;
+  // allow its explicit Persian rewrite even when the longer headline scores equal.
+  const explicitRecipeRewrite = /^درست کردن کیک از انیمیشن\s+.+$/u.test(normalizeFiloTitleText(sourceTitle));
   if (sourceNeedsRewrite) {
     const editorial = fitFiloSourceTitle(persianFiloTitle(sourceTitle, sourceContext));
     const editorialCheck = editorial
@@ -543,6 +546,7 @@ function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbac
         editorialCheck && editorialCheck.ok &&
         fallbackTitleIsSourceSupported(editorial, sourceTitle, sourceContext) &&
         (!source ||
+          explicitRecipeRewrite ||
           filoTitleScore(editorial) > filoTitleScore(source) ||
           (filoTitleScore(editorial) === filoTitleScore(source) && editorial.length < source.length))) {
       return editorial;
