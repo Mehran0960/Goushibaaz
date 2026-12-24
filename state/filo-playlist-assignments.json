@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T14:09:26.795Z",
+  "updatedAt": "2026-12-24T14:17:16.952Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30964,22 +30964,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T14:09:26.795Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-24T14:17:16.952Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T14:48:30.994Z",
-      "remainingMs": 2367579,
+      "remainingMs": 1892413,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -30988,17 +30988,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T14:08:30.994Z",
         "nextAllowedAt": "2026-12-24T14:48:30.994Z",
-        "remainingMs": 2367579
+        "remainingMs": 1892413
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "p7BzsC8",
-      "title": "مینی سریال نبض آخر (قسمت اول)",
-      "playlist": "فیلم و سریال",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
