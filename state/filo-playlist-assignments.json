@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T23:06:32.410Z",
+  "updatedAt": "2026-12-24T23:22:00.245Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31225,36 +31225,65 @@
       "playlistId": "1737143251985554",
       "lastError": null,
       "processedAt": "2026-12-24T22:41:37.372Z"
+    },
+    {
+      "code": "GKAuepd",
+      "title": "آاین انیمیشن یکی از زیباترین هوش مصنوعی های ساخته",
+      "description": "پیشی آشپز عجب قدرتی داره آاین انیمیشن یکی از زیباترین هوش مصنوعی های ساخته شده میباشد ‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌ ◝ ݂ ׄ ׄ\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آاین انیمیشن یکی از زیباترین هوش مصنوعی های ساخته شده میباشد ❤️❤️❤️🤣😂🐈",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T23:21:08.856Z",
+      "createdAtRaw": "لحظاتی پیش",
+      "priorityMs": 1798154468856,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-24T23:22:00.245Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T23:06:32.410Z",
-    "result": "no_pending_video",
+    "at": "2026-12-24T23:22:00.245Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T23:20:40.966Z",
-      "remainingMs": 866541,
+      "nextAllowedAt": "2026-12-25T00:01:08.856Z",
+      "remainingMs": 2369848,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T22:40:40.966Z",
-        "nextAllowedAt": "2026-12-24T23:20:40.966Z",
-        "remainingMs": 866541
+        "lastOperationAt": "2026-12-24T23:21:08.856Z",
+        "nextAllowedAt": "2026-12-25T00:01:08.856Z",
+        "remainingMs": 2369848
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "GKAuepd",
+      "title": "آاین انیمیشن یکی از زیباترین هوش مصنوعی های ساخته",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
