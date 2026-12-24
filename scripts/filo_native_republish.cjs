@@ -127,7 +127,7 @@ const MAX_CONFIRMED_FILO_REJECTIONS_PER_CYCLE = 1;
 const MAX_PERMISSION_HINT_METRIC_PROBES = 4;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 9;
-const TITLE_REWRITE_POLICY_VERSION = 24;
+const TITLE_REWRITE_POLICY_VERSION = 25;
 const FILO_TITLE_MIN_CHARS = 20;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -2896,7 +2896,7 @@ function fitFiloTitleLength(value) {
   // before applying the 20–80 character publication bounds.
   let title = String(value || '').normalize('NFKC')
     .replace(/[\u0000-\u001F\u007F-\u009F\u200B\u200E-\u200F\u2060\uFEFF]/gu, ' ')
-    .replace(/[^\p{L}\p{N}\p{M}\p{Extended_Pictographic}\u200D\uFE0E\uFE0F\s،؛:,.!?؟()«»'’\-–—_]/gu, ' ')
+    .replace(/[^\p{L}\p{N}\p{M}\u200C\p{Extended_Pictographic}\u200D\uFE0E\uFE0F\s،؛:,.!?؟()«»'’\-–—_]/gu, ' ')
     .replace(/\s+/g, ' ').trim();
   if (title.length > FILO_TITLE_MAX_CHARS) {
     // Never cut a sentence in the middle just to satisfy the UI limit.

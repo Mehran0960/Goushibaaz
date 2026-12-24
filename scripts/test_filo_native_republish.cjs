@@ -1973,6 +1973,13 @@ const cookingCartoonMetadata = createRepostMetadata({
 assert.equal(cookingCartoonMetadata.title, 'روزمرگی آشپزی در قالب یک کارتون کوتاه',
   'native publishing must not pass through a duplicated keyword-stack title');
 
+const zwnjCakeMetadata = createRepostMetadata({
+  title: 'درست کردن کیک از انیمیشن حس های درون',
+  description: ''
+}, 'CakeAnimationZwnj01');
+assert.equal(zwnjCakeMetadata.title, 'کیک با الهام از انیمیشن «حس‌های درون»',
+  'native title normalization must preserve Persian ZWNJ characters');
+
 const cakeAnimationMetadata = createRepostMetadata({
   title: 'درست کردن کیک از انیمیشن حس های درون',
   description: ''
