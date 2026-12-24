@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T04:26:08.495Z",
+  "updatedAt": "2026-12-24T04:39:43.134Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29501,36 +29501,62 @@
       "playlistId": "1729629885389108",
       "lastError": null,
       "processedAt": "2026-12-24T03:59:14.463Z"
+    },
+    {
+      "code": "viQ2U2C",
+      "title": "انیمه هولمز کیوتو Holmes Of Kyoto فصل ۱ قسمت ۱ دوبله فارسی",
+      "description": "",
+      "submittedAt": "",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798087120245,
+      "sourceOrder": 0,
+      "sources": [
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-24T04:39:43.133Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T04:26:08.495Z",
-    "result": "no_pending_video",
+    "at": "2026-12-24T04:39:43.134Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "discoveredCandidates": 1,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T04:38:22.203Z",
-      "remainingMs": 752129,
+      "nextAllowedAt": "2026-12-24T05:18:49.447Z",
+      "remainingMs": 2367365,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T03:58:22.203Z",
-        "nextAllowedAt": "2026-12-24T04:38:22.203Z",
-        "remainingMs": 752129
+        "lastOperationAt": "2026-12-24T04:38:49.447Z",
+        "nextAllowedAt": "2026-12-24T05:18:49.447Z",
+        "remainingMs": 2367365
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "viQ2U2C",
+      "title": "انیمه هولمز کیوتو Holmes Of Kyoto فصل ۱ قسمت ۱ دوبله فارسی",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
