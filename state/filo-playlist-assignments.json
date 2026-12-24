@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T03:26:07.643Z",
+  "updatedAt": "2026-12-24T03:31:33.119Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27917,13 +27917,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "ورزشی",
+      "playlistId": "1730225626473283",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T03:31:30.800Z"
     },
     {
       "code": "zsvWrjC",
@@ -28069,13 +28069,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "nextAttemptAt": null,
+      "status": "retry",
+      "attempts": 2,
+      "nextAttemptAt": "2026-12-24T09:31:33.118Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "filo_edit_write_rejected",
+      "processedAt": "2026-12-24T03:31:33.118Z"
     },
     {
       "code": "P9MZt1w",
@@ -28126,13 +28126,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "آموزشی",
+      "playlistId": "1732908105412314",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T03:31:29.930Z"
     },
     {
       "code": "nVf8H8s",
@@ -29485,22 +29485,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T03:26:07.643Z",
+    "at": "2026-12-24T03:31:33.119Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 95,
-    "queuedAfter": 94,
-    "assignedThisRun": 1,
-    "alreadyCorrectThisRun": 0,
+    "queuedBefore": 94,
+    "queuedAfter": 92,
+    "assignedThisRun": 0,
+    "alreadyCorrectThisRun": 2,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T03:57:57.074Z",
-      "remainingMs": 1932573,
+      "remainingMs": 1607992,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29509,15 +29509,15 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T03:17:57.074Z",
         "nextAllowedAt": "2026-12-24T03:57:57.074Z",
-        "remainingMs": 1932573
+        "remainingMs": 1607992
       }
     },
     "playlistCount": 30,
     "lastVideo": {
-      "code": "t0tsvUC",
-      "title": "شهید مجید شهریاری",
-      "playlist": "علم و فناوری",
-      "status": "assigned",
+      "code": "vIe3bng",
+      "title": "خلاصه بازی بارسلونا - لاس پالماس",
+      "playlist": "ورزشی",
+      "status": "already_correct",
       "reason": null
     },
     "error": "filo_edit_write_rejected"
