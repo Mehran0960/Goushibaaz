@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T14:49:56.692Z",
+  "updatedAt": "2026-12-24T14:57:52.515Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29602,12 +29602,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 4,
-      "nextAttemptAt": "2026-12-24T14:57:33.298Z",
+      "attempts": 6,
+      "nextAttemptAt": "2026-12-24T20:57:52.514Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T08:57:33.298Z"
+      "lastError": "filo_edit_write_rejected_http_200",
+      "processedAt": "2026-12-24T14:57:52.514Z"
     },
     {
       "code": "Mjwx3XA",
@@ -30986,41 +30986,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T14:49:56.692Z",
+    "at": "2026-12-24T14:57:52.515Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T15:28:59.882Z",
-      "remainingMs": 2365836,
+      "remainingMs": 1888492,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T14:48:59.882Z",
         "nextAllowedAt": "2026-12-24T15:28:59.882Z",
-        "remainingMs": 2365836
+        "remainingMs": 1888492
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "d2m0Qmc",
-      "title": "تریلر فیلم سینمایی خارجی",
-      "playlist": "فیلم و سریال",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
