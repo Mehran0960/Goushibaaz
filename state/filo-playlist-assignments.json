@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T21:44:54.204Z",
+  "updatedAt": "2026-12-24T22:01:11.346Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29279,12 +29279,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 6,
-      "nextAttemptAt": "2026-12-24T21:57:17.135Z",
+      "attempts": 8,
+      "nextAttemptAt": "2026-12-25T04:01:11.345Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T15:57:17.135Z"
+      "processedAt": "2026-12-24T22:01:11.345Z"
     },
     {
       "code": "68uPiv6",
@@ -31181,37 +31181,66 @@
       "playlistId": "1735667096486224",
       "lastError": null,
       "processedAt": "2026-12-24T21:09:03.092Z"
+    },
+    {
+      "code": "CuVWepl",
+      "title": "فیلم لایو اکشن The Legend of Zelda",
+      "description": "فیلم لایو اکشن The Legend of Zelda/تیزر فیلم افسانه زلدا زیرنویس فارسی\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "فیلم لایو اکشن The Legend of Zelda/تیزر فیلم افسانه زلدا زیرنویس فارسی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T22:00:12.093Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798149612093,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-24T22:01:08.964Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T21:44:54.204Z",
+    "at": "2026-12-24T22:01:11.346Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T21:48:10.882Z",
-      "remainingMs": 218714,
+      "nextAllowedAt": "2026-12-24T22:40:12.093Z",
+      "remainingMs": 2365858,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T21:08:10.882Z",
-        "nextAllowedAt": "2026-12-24T21:48:10.882Z",
-        "remainingMs": 218714
+        "lastOperationAt": "2026-12-24T22:00:12.093Z",
+        "nextAllowedAt": "2026-12-24T22:40:12.093Z",
+        "remainingMs": 2365858
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "CuVWepl",
+      "title": "فیلم لایو اکشن The Legend of Zelda",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
