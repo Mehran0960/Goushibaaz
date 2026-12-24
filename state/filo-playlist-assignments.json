@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T11:57:24.978Z",
+  "updatedAt": "2026-12-24T12:08:17.174Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27474,12 +27474,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 4,
-      "nextAttemptAt": "2026-12-24T12:00:45.564Z",
+      "attempts": 6,
+      "nextAttemptAt": "2026-12-24T18:08:17.173Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T06:00:45.564Z"
+      "lastError": "filo_edit_write_rejected_http_200",
+      "processedAt": "2026-12-24T12:08:17.173Z"
     },
     {
       "code": "24GZqX2",
@@ -30873,36 +30873,66 @@
       "playlistId": "1729629885389108",
       "lastError": null,
       "processedAt": "2026-12-24T11:27:38.108Z"
+    },
+    {
+      "code": "WwBevoJ",
+      "title": "وقتی دو اسطوره شروع به خوندن میکنن ریمیکس زیبا",
+      "description": "این ویدئو دربارهٔ «وقتی دو اسطوره شروع به خوندن میکنن ♕ریمیکس زیبا 😍✨» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "وقتی دو اسطوره شروع به خوندن میکنن🎙🎼   ♕ریمیکس زیبا😍✨",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T12:07:08.578Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798114028578,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-24T12:08:14.886Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T11:57:24.978Z",
-    "result": "no_pending_video",
+    "at": "2026-12-24T12:08:17.174Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T12:06:42.831Z",
-      "remainingMs": 579216,
+      "nextAllowedAt": "2026-12-24T12:47:08.578Z",
+      "remainingMs": 2357009,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T11:26:42.831Z",
-        "nextAllowedAt": "2026-12-24T12:06:42.831Z",
-        "remainingMs": 579216
+        "lastOperationAt": "2026-12-24T12:07:08.578Z",
+        "nextAllowedAt": "2026-12-24T12:47:08.578Z",
+        "remainingMs": 2357009
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "WwBevoJ",
+      "title": "وقتی دو اسطوره شروع به خوندن میکنن ریمیکس زیبا",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
