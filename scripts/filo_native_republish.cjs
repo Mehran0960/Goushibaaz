@@ -2850,7 +2850,7 @@ function appendTrailingExpressiveEmoji(title, emoji) {
 
 function normalizeCaptionEditorialText(value) {
   return String(value || '').normalize('NFKC')
-    .replace(/[\u200B-\u200F\u2060\uFE0E]/g, '')
+    .replace(/[\u200B\u200D-\u200F\u2060\uFE0E]/g, '')
     .replace(/ك/g, 'ک')
     .replace(/[يى]/g, 'ی')
     .replace(/[\p{Extended_Pictographic}\p{Emoji_Modifier}\uFE0F\u200D]/gu, ' ')
