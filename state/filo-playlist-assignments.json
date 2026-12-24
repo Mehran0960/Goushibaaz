@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T01:46:44.508Z",
+  "updatedAt": "2026-12-24T01:58:10.764Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28715,13 +28715,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T01:58:06.801Z"
     },
     {
       "code": "FvOWCVP",
@@ -28829,13 +28829,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T01:58:07.526Z"
     },
     {
       "code": "L6WOAun",
@@ -29000,13 +29000,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "manual_review",
+      "attempts": 2,
       "nextAttemptAt": null,
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    allow_download: true,\n    can_republish: true,\n    category_id: '6',\n    description: 'فالو کن تا پستامون از دستت نره 😉❤✌\\n' +\n...\n    made_for_kids: false,\n+   only_in_filo: 0,\n-   only_in_filo: 1,\n    over18: false,\n    status_id: '1',\n    subtitle_file_name: '',\n    title",
+      "processedAt": "2026-12-24T01:58:10.763Z"
     },
     {
       "code": "HzCkLo7",
@@ -29114,13 +29114,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T01:58:06.025Z"
     },
     {
       "code": "Euvyt6h",
@@ -29152,13 +29152,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "ترفندهای کاربردی",
+      "playlistId": "1729786101833163",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T01:58:03.925Z"
     },
     {
       "code": "RQ2j8fe",
@@ -29171,13 +29171,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T01:58:00.921Z"
     },
     {
       "code": "cOtGkyR",
@@ -29209,13 +29209,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "اقتصادی",
+      "playlistId": "1729714935446527",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T01:58:01.667Z"
     },
     {
       "code": "65RhmNA",
@@ -29425,44 +29425,63 @@
       "playlistId": "1737143251985554",
       "lastError": null,
       "processedAt": "2026-12-24T01:11:33.192Z"
+    },
+    {
+      "code": "c7I2GRf",
+      "title": "کارتون کوتاه آشپزی کارتون کوتاه با هوش مصنوعی روزمرگی",
+      "description": "",
+      "submittedAt": "",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798077417839,
+      "sourceOrder": 0,
+      "sources": [
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-24T01:58:00.140Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T01:46:44.508Z",
+    "at": "2026-12-24T01:58:10.764Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 0,
-    "queuedBefore": 162,
-    "queuedAfter": 150,
-    "assignedThisRun": 9,
-    "alreadyCorrectThisRun": 3,
+    "discoveredCandidates": 1,
+    "queuedBefore": 151,
+    "queuedAfter": 143,
+    "assignedThisRun": 3,
+    "alreadyCorrectThisRun": 4,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T01:50:36.924Z",
-      "remainingMs": 273977,
+      "nextAllowedAt": "2026-12-24T02:37:07.613Z",
+      "remainingMs": 2368004,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T01:10:36.924Z",
-        "nextAllowedAt": "2026-12-24T01:50:36.924Z",
-        "remainingMs": 273977
+        "lastOperationAt": "2026-12-24T01:57:07.613Z",
+        "nextAllowedAt": "2026-12-24T02:37:07.613Z",
+        "remainingMs": 2368004
       }
     },
     "playlistCount": 30,
     "lastVideo": {
-      "code": "Euvyt6h",
-      "title": "فیلترینگ رو بر نمیدارین..؟!",
-      "playlist": "متفرقه",
-      "status": "assigned",
+      "code": "A1friwR",
+      "title": "شلیک موشک به اسرائیل ( طنز )",
+      "playlist": "طنز و سرگرمی",
+      "status": "already_correct",
       "reason": null
     },
-    "error": "filo_edit_write_rejected"
+    "error": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    allow_download: true,\n    can_republish: true,\n    category_id: '6',\n    description: 'فالو کن تا پستامون از دستت نره 😉❤✌\\n' +\n...\n    made_for_kids: false,\n+   only_in_filo: 0,\n-   only_in_filo: 1,\n    over18: false,\n    status_id: '1',\n    subtitle_file_name: '',\n    title"
   }
 }
