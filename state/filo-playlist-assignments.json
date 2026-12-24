@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T15:37:51.275Z",
+  "updatedAt": "2026-12-24T15:46:34.758Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31008,14 +31008,14 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T15:37:51.275Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-24T15:46:34.758Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 22,
-    "queuedAfter": 22,
+    "queuedAfter": 0,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
@@ -31023,19 +31023,18 @@
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T16:09:24.909Z",
-      "remainingMs": 1914671,
+      "remainingMs": 1390558,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T15:29:24.909Z",
         "nextAllowedAt": "2026-12-24T16:09:24.909Z",
-        "remainingMs": 1914671
+        "remainingMs": 1390558
       }
     },
-    "playlistCount": 30,
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
