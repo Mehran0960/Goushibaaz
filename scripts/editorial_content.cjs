@@ -537,7 +537,9 @@ function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbac
         editorial !== source &&
         editorialCheck && editorialCheck.ok &&
         fallbackTitleIsSourceSupported(editorial, sourceTitle, sourceContext) &&
-        (!source || filoTitleScore(editorial) > filoTitleScore(source))) {
+        (!source ||
+          filoTitleScore(editorial) > filoTitleScore(source) ||
+          (filoTitleScore(editorial) === filoTitleScore(source) && editorial.length < source.length))) {
       return editorial;
     }
   }

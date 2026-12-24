@@ -70,6 +70,9 @@ const cakeFromAnimationTitle = 'درست کردن کیک از انیمیشن ح�
 const cakeFromAnimationRewrite = 'کیک با الهام از انیمیشن «حس‌های درون»';
 assert.equal(persianFiloTitle(cakeFromAnimationTitle, ''), cakeFromAnimationRewrite,
   'the cake title should preserve the recipe subject and animation name in natural Persian');
+assert.equal(buildFiloSourceTitle(cakeFromAnimationTitle, 'cake-animation-builder-01', '', ''),
+  cakeFromAnimationRewrite,
+  'a shorter source-supported title should win even when the editorial score ties the source score');
 assert.equal(buildFiloSourceTitle(cakeFromAnimationTitle, 'cake-animation-01', '', ''),
   cakeFromAnimationRewrite,
   'the shared title builder should replace the raw, awkward source wording');
