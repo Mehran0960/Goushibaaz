@@ -50,6 +50,14 @@ assert.equal(buildFiloSourceTitle(oversizedSakuraSource, 'sakura-fallback-01',
   approvedSakuraFallback,
   'an approved caller-provided fallback must not be overridden when the raw source is too long to validate');
 
+const kyotoAnimeTitle = 'انیمه هولمز کیوتو/Holmes Of Kyoto فصل ۱ قسمت ۱ دوبله فارسی';
+const kyotoAnimeRewrite = 'انیمه هولمز کیوتو؛ قسمت اول با دوبله فارسی';
+assert.equal(persianFiloTitle(kyotoAnimeTitle, ''), kyotoAnimeRewrite,
+  'duplicated Persian/English anime names and redundant season metadata should become a clean Persian headline');
+assert.equal(buildFiloSourceTitle(kyotoAnimeTitle, 'holmes-kyoto-episode-1', '', ''),
+  kyotoAnimeRewrite,
+  'the shared source-title builder should preserve the Persian dub and episode facts without keyword duplication');
+
 const babyBusRailSafetyTitle = 'کارتون بیبی باس - انیمیشن بی بی باس - قوانین ایمنی راه آهن';
 const babyBusRailSafetyRewrite = 'قوانین ایمنی راه‌آهن در کارتون بیبی‌باس';
 assert.equal(persianFiloTitle(babyBusRailSafetyTitle, ''), babyBusRailSafetyRewrite,

@@ -39,7 +39,8 @@ jobs:
     if: >-
       github.event_name == 'issues' &&
       github.event.issue.user.login == 'Mehran0960' &&
-      github.event.issue.title == 'run-filo-title-correction:GzVK0hM' &&
+      (github.event.issue.title == 'run-filo-title-correction:GzVK0hM' ||
+       github.event.issue.title == 'run-filo-title-correction:viQ2U2C') &&
       github.event.issue.body == 'run-filo-title-correction'
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -74,6 +75,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           GITHUB_REF: ${{ github.ref }}
+          FILO_TITLE_CORRECTION_CODE: ${{ github.event.issue.title == 'run-filo-title-correction:viQ2U2C' && 'viQ2U2C' || 'GzVK0hM' }}
         run: |
           test -n "$FILO_USER" && test -n "$FILO_PASS"
           test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"

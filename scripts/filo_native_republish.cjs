@@ -127,7 +127,7 @@ const MAX_CONFIRMED_FILO_REJECTIONS_PER_CYCLE = 1;
 const MAX_PERMISSION_HINT_METRIC_PROBES = 4;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 9;
-const TITLE_REWRITE_POLICY_VERSION = 22;
+const TITLE_REWRITE_POLICY_VERSION = 23;
 const FILO_TITLE_MIN_CHARS = 20;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -3150,6 +3150,9 @@ function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCo
   try { cleaned = primaryEditorialTitleSegment(cleanRepostCaptionTitle(sourceTitle)); } catch { cleaned = ''; }
 
   const rules = [
+    // Remove duplicated Persian/English anime names and redundant season metadata while retaining episode/dub facts.
+    [/^انیمه\s+هولمز\s+کیوتو(?:\s*[\/|]\s*Holmes\s+Of\s+Kyoto)?\s+فصل\s*[۱1]\s+قسمت\s*[۱1]\s+دوبله\s+فارسی$/iu,
+      () => ['انیمه هولمز کیوتو؛ قسمت اول با دوبله فارسی']],
     // Collapse duplicate BabyBus format labels while retaining the actual railway-safety topic.
     [/^کارتون\s+بیبی\s*باس\s*[-–—]\s*انیمیشن\s+بی\s*بی\s*باس\s*[-–—]\s*(قوانین\s+ایمنی\s+راه\s+آهن)$/u,
       match => [match[1].replace(/\s+راه\s+آهن$/u, ' راه‌آهن') + ' در کارتون بیبی‌باس']],

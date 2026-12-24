@@ -11,26 +11,43 @@ const BASE = 'https://ifilo.net';
 const VAULT = 'https://filo-card-rollback-vault.m-hoseyni-6966.workers.dev';
 const PLAYLIST_STATE = path.join(__dirname, '..', 'state', 'filo-playlist-assignments.json');
 
-const TITLE_CORRECTION = Object.freeze({
-  repository: 'Mehran0960/Goushibaaz',
-  videoCode: 'GzVK0hM',
-  expectedOldTitle: 'آهنگ قشنگ هندی عالی صددرصد',
-  newTitle: 'ترانه زیبا به سبک هندی',
-  expectedPlaylist: 'موسیقی'
+const TITLE_CORRECTIONS = Object.freeze({
+  'GzVK0hM': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'GzVK0hM',
+    expectedOldTitle: 'آهنگ قشنگ هندی عالی صددرصد',
+    newTitle: 'ترانه زیبا به سبک هندی',
+    expectedPlaylist: 'موسیقی'
+  }),
+  'viQ2U2C': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'viQ2U2C',
+    expectedOldTitle: 'انیمه هولمز کیوتو Holmes Of Kyoto فصل ۱ قسمت ۱ دوبله فارسی',
+    newTitle: 'انیمه هولمز کیوتو؛ قسمت اول با دوبله فارسی',
+    expectedPlaylist: 'فیلم و سریال'
+  })
 });
+const TITLE_CORRECTION = TITLE_CORRECTIONS['GzVK0hM'];
 
-function assertAuthorizedTarget(repository, ref) {
-  if (repository !== TITLE_CORRECTION.repository) throw new Error('title_correction_repository_not_allowlisted');
+function resolveTitleCorrection(videoCode) {
+  const correction = TITLE_CORRECTIONS[String(videoCode || '').trim()];
+  if (!correction) throw new Error('title_correction_video_not_allowlisted');
+  return correction;
+}
+
+function assertAuthorizedTarget(repository, ref, videoCode = 'GzVK0hM') {
+  const correction = resolveTitleCorrection(videoCode);
+  if (repository !== correction.repository) throw new Error('title_correction_repository_not_allowlisted');
   if (ref !== 'refs/heads/main') throw new Error('title_correction_must_run_on_main');
-  if (TITLE_CORRECTION.newTitle.length < 20 || TITLE_CORRECTION.newTitle.length > 80) {
+  if (correction.newTitle.length < 20 || correction.newTitle.length > 80) {
     throw new Error('title_correction_title_length_invalid');
   }
 }
 
-function planTitleCorrection(currentTitle) {
+function planTitleCorrection(currentTitle, correction = TITLE_CORRECTION) {
   const title = String(currentTitle || '').trim();
-  if (title === TITLE_CORRECTION.newTitle) return 'already_correct';
-  if (title !== TITLE_CORRECTION.expectedOldTitle) {
+  if (title === correction.newTitle) return 'already_correct';
+  if (title !== correction.expectedOldTitle) {
     throw new Error('title_correction_expected_title_mismatch');
   }
   return 'update';
@@ -42,12 +59,12 @@ function metadataWithoutTitle(model) {
   return metadata;
 }
 
-function readPlaylistState() {
+function readPlaylistState(correction = TITLE_CORRECTION) {
   const state = JSON.parse(fs.readFileSync(PLAYLIST_STATE, 'utf8'));
   const entry = Array.isArray(state.videos)
-    ? state.videos.find(item => item && item.code === TITLE_CORRECTION.videoCode)
+    ? state.videos.find(item => item && item.code === correction.videoCode)
     : null;
-  if (!entry || entry.status !== 'assigned' || entry.playlistName !== TITLE_CORRECTION.expectedPlaylist) {
+  if (!entry || entry.status !== 'assigned' || entry.playlistName !== correction.expectedPlaylist) {
     throw new Error('title_correction_video_not_confirmed_in_playlist_backfill');
   }
   return entry;
@@ -130,16 +147,16 @@ async function vaultBackup(token, repository, videoCode, transactionId, snapshot
   return createBody;
 }
 
-async function readEditModel(request) {
+async function readEditModel(request, correction = TITLE_CORRECTION) {
   const response = await request.post(BASE + '/api/v1/video/edit', {
-    data: { c: TITLE_CORRECTION.videoCode, id: '' },
+    data: { c: correction.videoCode, id: '' },
     headers: { Accept: 'application/json' },
     timeout: 20000
   });
   const body = await parseJsonResponse(response, 'title_correction_edit_read');
   if (!body.video || typeof body.video !== 'object') throw new Error('title_correction_video_missing');
   const actualCode = String(body.video.video_code || body.video.videoCode || '');
-  if (actualCode !== TITLE_CORRECTION.videoCode) throw new Error('title_correction_video_identity_mismatch');
+  if (actualCode !== correction.videoCode) throw new Error('title_correction_video_identity_mismatch');
   return { body, video: body.video, model: buildFormModel(body.video, body.isRepublish) };
 }
 
@@ -172,9 +189,10 @@ function assertOriginalRestored(before, after) {
 
 async function main() {
   const repository = process.env.GITHUB_REPOSITORY || '';
-  assertAuthorizedTarget(repository, process.env.GITHUB_REF || '');
+  const correction = resolveTitleCorrection(process.env.FILO_TITLE_CORRECTION_CODE || '');
+  assertAuthorizedTarget(repository, process.env.GITHUB_REF || '', correction.videoCode);
   if (!process.env.FILO_USER || !process.env.FILO_PASS) throw new Error('title_correction_filo_credentials_missing');
-  readPlaylistState();
+  readPlaylistState(correction);
 
   await assertPublishersIdle(repository, process.env.GITHUB_TOKEN);
 
@@ -199,7 +217,7 @@ async function main() {
       else await route.abort('blockedbyclient');
     });
 
-    const editPage = await page.goto(BASE + '/video/edit?c=' + encodeURIComponent(TITLE_CORRECTION.videoCode), {
+    const editPage = await page.goto(BASE + '/video/edit?c=' + encodeURIComponent(correction.videoCode), {
       waitUntil: 'domcontentloaded',
       timeout: 30000
     });
@@ -208,19 +226,19 @@ async function main() {
     const titleField = page.locator('input[name="title"]');
     await titleField.waitFor({ state: 'visible', timeout: 20000 });
 
-    const current = await readEditModel(page.request);
+    const current = await readEditModel(page.request, correction);
     if (current.body.isLockEdit === true) throw new Error('title_correction_video_edit_locked');
     if (Number(current.video.status_id) !== 1) throw new Error('title_correction_video_not_public');
     if (String(await titleField.inputValue()).trim() !== String(current.video.title || '').trim()) {
       throw new Error('title_correction_visible_form_mismatch');
     }
 
-    const plan = planTitleCorrection(current.video.title);
+    const plan = planTitleCorrection(current.video.title, correction);
     if (plan === 'already_correct') {
       console.log(JSON.stringify({
         result: 'already_correct',
-        videoCode: TITLE_CORRECTION.videoCode,
-        title: TITLE_CORRECTION.newTitle,
+        videoCode: correction.videoCode,
+        title: correction.newTitle,
         changed: false
       }));
       return;
@@ -229,12 +247,12 @@ async function main() {
     const snapshot = current.model;
     const token = await getOidcToken();
     const transactionId = 'goushibaaz-title-' + process.env.GITHUB_RUN_ID + '-' + process.env.GITHUB_RUN_ATTEMPT;
-    await vaultBackup(token, repository, TITLE_CORRECTION.videoCode, transactionId, snapshot);
+    await vaultBackup(token, repository, correction.videoCode, transactionId, snapshot);
 
     // Recheck the publisher immediately before the single video-edit write.
     await assertPublishersIdle(repository, process.env.GITHUB_TOKEN);
 
-    const updated = { ...snapshot, title: TITLE_CORRECTION.newTitle, jost_save_cards: false };
+    const updated = { ...snapshot, title: correction.newTitle, jost_save_cards: false };
     let writeError = null;
     try {
       await putEditModel(page.request, updated);
@@ -245,8 +263,8 @@ async function main() {
     let verified = null;
     let verificationError = writeError;
     try {
-      verified = await readEditModel(page.request);
-      assertTitleOnlyChange(snapshot, verified, TITLE_CORRECTION.newTitle);
+      verified = await readEditModel(page.request, correction);
+      assertTitleOnlyChange(snapshot, verified, correction.newTitle);
       verificationError = null;
     } catch (error) {
       verificationError = error;
@@ -261,7 +279,7 @@ async function main() {
       }
       try {
         await putEditModel(page.request, { ...snapshot, jost_save_cards: false });
-        const restored = await readEditModel(page.request);
+        const restored = await readEditModel(page.request, correction);
         assertOriginalRestored(snapshot, restored);
       } catch (rollbackError) {
         throw new Error('CRITICAL_TITLE_CORRECTION_ROLLBACK_FAILED:' + String(rollbackError.message || rollbackError).slice(0, 250));
@@ -272,9 +290,9 @@ async function main() {
 
     console.log(JSON.stringify({
       result: 'saved_and_verified',
-      videoCode: TITLE_CORRECTION.videoCode,
-      previousTitle: TITLE_CORRECTION.expectedOldTitle,
-      title: TITLE_CORRECTION.newTitle,
+      videoCode: correction.videoCode,
+      previousTitle: correction.expectedOldTitle,
+      title: correction.newTitle,
       transactionId,
       encryptedBackupRetained: true,
       titleOnlyChange: true,
@@ -296,6 +314,8 @@ if (require.main === module) {
 
 module.exports = {
   TITLE_CORRECTION,
+  TITLE_CORRECTIONS,
+  resolveTitleCorrection,
   assertAuthorizedTarget,
   planTitleCorrection,
   metadataWithoutTitle,

@@ -183,6 +183,11 @@ function persianFiloTitleBase(fileTitle, description = '') {
     return 'روزمرگی آشپزی در قالب یک کارتون کوتاه';
   }
 
+  // Remove duplicated Persian/English franchise text and metadata; keep the episode and Persian dub facts.
+  if (/^انیمه\s+هولمز\s+کیوتو\s*(?:[\/|]\s*Holmes\s+Of\s+Kyoto)?\s+فصل\s*[۱1]\s+قسمت\s*[۱1]\s+دوبله\s+فارسی$/iu.test(title)) {
+    return 'انیمه هولمز کیوتو؛ قسمت اول با دوبله فارسی';
+  }
+
   // Keep the real educational subject and the named character; remove duplicate format labels.
   if (/^کارتون\s+بیبی\s*باس\s*[-–—]\s*انیمیشن\s+بی\s*بی\s*باس\s*[-–—]\s*قوانین\s+ایمنی\s+راه\s+آهن$/u.test(title)) {
     return 'قوانین ایمنی راه‌آهن در کارتون بیبی‌باس';

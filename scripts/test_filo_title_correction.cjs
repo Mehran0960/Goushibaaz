@@ -3,6 +3,8 @@
 const assert = require('node:assert/strict');
 const {
   TITLE_CORRECTION,
+  TITLE_CORRECTIONS,
+  resolveTitleCorrection,
   assertAuthorizedTarget,
   planTitleCorrection,
   metadataWithoutTitle,
@@ -15,6 +17,17 @@ assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/main');
 assert.equal(TITLE_CORRECTION.videoCode, 'GzVK0hM');
 assert.equal(TITLE_CORRECTION.newTitle, 'ترانه زیبا به سبک هندی');
 assert.ok(TITLE_CORRECTION.newTitle.length >= 20 && TITLE_CORRECTION.newTitle.length <= 80);
+
+const kyotoCorrection = resolveTitleCorrection('viQ2U2C');
+assert.equal(kyotoCorrection.expectedOldTitle, 'انیمه هولمز کیوتو Holmes Of Kyoto فصل ۱ قسمت ۱ دوبله فارسی');
+assert.equal(kyotoCorrection.newTitle, 'انیمه هولمز کیوتو؛ قسمت اول با دوبله فارسی');
+assert.equal(kyotoCorrection.expectedPlaylist, 'فیلم و سریال');
+assert.ok(kyotoCorrection.newTitle.length >= 20 && kyotoCorrection.newTitle.length <= 80);
+assert.equal(planTitleCorrection(kyotoCorrection.expectedOldTitle, kyotoCorrection), 'update');
+assert.equal(planTitleCorrection(kyotoCorrection.newTitle, kyotoCorrection), 'already_correct');
+assert.throws(() => planTitleCorrection('عنوان غیرمنتظره', kyotoCorrection), /expected_title_mismatch/);
+assert.throws(() => resolveTitleCorrection('Unknown01'), /not_allowlisted/);
+assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/main', 'viQ2U2C');
 
 assert.throws(() => assertAuthorizedTarget('other/repo', 'refs/heads/main'), /repository_not_allowlisted/);
 assert.throws(() => assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/other'), /must_run_on_main/);

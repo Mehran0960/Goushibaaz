@@ -1980,6 +1980,13 @@ const cakeAnimationMetadata = createRepostMetadata({
 assert.equal(cakeAnimationMetadata.title, 'کیک با الهام از انیمیشن «حس‌های درون»',
   'native publishing must turn an awkward source phrase into a natural factual title');
 
+const kyotoAnimeMetadata = createRepostMetadata({
+  title: 'انیمه هولمز کیوتو/Holmes Of Kyoto فصل ۱ قسمت ۱ دوبله فارسی',
+  description: ''
+}, 'HolmesKyotoEpisode1');
+assert.equal(kyotoAnimeMetadata.title, 'انیمه هولمز کیوتو؛ قسمت اول با دوبله فارسی',
+  'native publishing must remove bilingual duplication and redundant season metadata while retaining episode/dub facts');
+
 const babyBusRailSafetyMetadata = createRepostMetadata({
   title: 'کارتون بیبی باس - انیمیشن بی بی باس - قوانین ایمنی راه آهن',
   description: ''
