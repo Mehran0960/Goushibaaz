@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T18:18:51.029Z",
+  "updatedAt": "2026-12-24T18:27:07.764Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27170,12 +27170,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 6,
-      "nextAttemptAt": "2026-12-24T18:17:50.091Z",
+      "attempts": 8,
+      "nextAttemptAt": "2026-12-25T00:27:07.763Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T12:17:50.091Z"
+      "processedAt": "2026-12-24T18:27:07.763Z"
     },
     {
       "code": "7Spvvxf",
@@ -31096,22 +31096,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T18:18:51.029Z",
+    "at": "2026-12-24T18:27:07.764Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T18:57:53.350Z",
-      "remainingMs": 2366511,
+      "remainingMs": 1866607,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31120,17 +31120,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T18:17:53.350Z",
         "nextAllowedAt": "2026-12-24T18:57:53.350Z",
-        "remainingMs": 2366511
+        "remainingMs": 1866607
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "xYKGZYM",
-      "title": "سفر با اون پرایدِ سفیدِ امانتیِ همسایه شروع شد",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
