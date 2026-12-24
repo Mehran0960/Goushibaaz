@@ -127,7 +127,7 @@ const MAX_CONFIRMED_FILO_REJECTIONS_PER_CYCLE = 1;
 const MAX_PERMISSION_HINT_METRIC_PROBES = 4;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 9;
-const TITLE_REWRITE_POLICY_VERSION = 21;
+const TITLE_REWRITE_POLICY_VERSION = 22;
 const FILO_TITLE_MIN_CHARS = 20;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -3150,6 +3150,12 @@ function createDistinctRepostTitle(sourceTitle, sourceDescription = '', sourceCo
   try { cleaned = primaryEditorialTitleSegment(cleanRepostCaptionTitle(sourceTitle)); } catch { cleaned = ''; }
 
   const rules = [
+    // Collapse duplicate BabyBus format labels while retaining the actual railway-safety topic.
+    [/^کارتون\s+بیبی\s*باس\s*[-–—]\s*انیمیشن\s+بی\s*بی\s*باس\s*[-–—]\s*(قوانین\s+ایمنی\s+راه\s+آهن)$/u,
+      match => [match[1].replace(/\s+راه\s+آهن$/u, ' راه‌آهن') + ' در کارتون بیبی‌باس']],
+    // Replace AI-cartoon keyword stacks with a readable headline; "viral" is omitted as unneeded hype.
+    [/^کارتون\s+(.+?)\s+در\s+واقعیت\s+(?:کلیپ\s+)?طنز\s+(?:وایرالی\s+)?ساخته\s+شده\s+با\s+هوش\s+مصنوعی$/u,
+      match => [match[1].trim() + ' در دنیای واقعی؛ کلیپی طنز با هوش مصنوعی']],
     // Replace keyword-stacked Sakura/anime/music metadata with a readable, source-grounded Persian headline.
     [/(?=.*(?:\banime\b|انیمه))(?=.*(?:\bsakura\b|ساکورا))(?=.*(?:ساز|نوازند|موزیک|موسیقی|آهنگ)).*/iu, () => ['ساکورا؛ اجرای ساز در دنیای انیمه']],
     [/^ناستیا\s+استیسی\s+ناستیا[\s،,]+ناستیا\s+و\s+بابایی[\s،,]+برنامه\s+کودک\s+ناستیا[\s،,]+چالش$/u,()=>['ناستیا و استیسی چالش با بابایی']],

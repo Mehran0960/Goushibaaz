@@ -177,16 +177,27 @@ function persianFiloTitleBase(fileTitle, description = '') {
   }
 
   // Collapse duplicated format/category metadata into one natural, source-grounded hook.
-  if (/(?:کارتون|انیمیشن)\\s+کوتاه/u.test(title) &&
+  if (/(?:کارتون|انیمیشن)\s+کوتاه/u.test(title) &&
       /آشپزی/u.test(title) &&
       /روزمرگی|روزمره/u.test(title)) {
     return 'روزمرگی آشپزی در قالب یک کارتون کوتاه';
   }
 
+  // Keep the real educational subject and the named character; remove duplicate format labels.
+  if (/^کارتون\s+بیبی\s*باس\s*[-–—]\s*انیمیشن\s+بی\s*بی\s*باس\s*[-–—]\s*قوانین\s+ایمنی\s+راه\s+آهن$/u.test(title)) {
+    return 'قوانین ایمنی راه‌آهن در کارتون بیبی‌باس';
+  }
+
+  // Turn AI-cartoon keyword stacks into a complete, factual Persian headline.
+  const aiCartoonMatch = title.match(/^کارتون\s+(.+?)\s+در\s+واقعیت\s+(?:کلیپ\s+)?طنز\s+(?:وایرالی\s+)?ساخته\s+شده\s+با\s+هوش\s+مصنوعی$/u);
+  if (aiCartoonMatch) {
+    return aiCartoonMatch[1].trim() + ' در دنیای واقعی؛ کلیپی طنز با هوش مصنوعی';
+  }
+
   // Preserve the concrete recipe subject and the named animation without copying the raw syntax.
-  const cakeAnimationMatch = title.match(/^درست کردن کیک از انیمیشن\\s+(.+)$/u);
+  const cakeAnimationMatch = title.match(/^درست کردن کیک از انیمیشن\s+(.+)$/u);
   if (cakeAnimationMatch) {
-    const animationName = cakeAnimationMatch[1].trim().replace(/\\s+های/u, '‌های');
+    const animationName = cakeAnimationMatch[1].trim().replace(/\s+های/u, '‌های');
     return 'کیک با الهام از انیمیشن «' + animationName + '»';
   }
 

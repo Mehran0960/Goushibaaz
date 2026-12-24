@@ -50,6 +50,22 @@ assert.equal(buildFiloSourceTitle(oversizedSakuraSource, 'sakura-fallback-01',
   approvedSakuraFallback,
   'an approved caller-provided fallback must not be overridden when the raw source is too long to validate');
 
+const babyBusRailSafetyTitle = 'کارتون بیبی باس - انیمیشن بی بی باس - قوانین ایمنی راه آهن';
+const babyBusRailSafetyRewrite = 'قوانین ایمنی راه‌آهن در کارتون بیبی‌باس';
+assert.equal(persianFiloTitle(babyBusRailSafetyTitle, ''), babyBusRailSafetyRewrite,
+  'duplicated BabyBus format labels should yield to the real railway-safety topic');
+assert.equal(buildFiloSourceTitle(babyBusRailSafetyTitle, 'babybus-rail-safety-01', '', ''),
+  babyBusRailSafetyRewrite,
+  'the shared builder should prefer the factual BabyBus rewrite');
+
+const aiPehlavanTitle = 'کارتون پهلوانان در واقعیت کلیپ طنز وایرالی ساخته شده با هوش مصنوعی';
+const aiPehlavanRewrite = 'پهلوانان در دنیای واقعی؛ کلیپی طنز با هوش مصنوعی';
+assert.equal(persianFiloTitle(aiPehlavanTitle, ''), aiPehlavanRewrite,
+  'AI-cartoon metadata stacks should become natural Persian headlines');
+assert.equal(buildFiloSourceTitle(aiPehlavanTitle, 'ai-pehlavan-01', '', ''),
+  aiPehlavanRewrite,
+  'the shared builder should prefer the supported AI-cartoon rewrite');
+
 const cakeFromAnimationTitle = 'درست کردن کیک از انیمیشن حس های درون';
 const cakeFromAnimationRewrite = 'کیک با الهام از انیمیشن «حس‌های درون»';
 assert.equal(persianFiloTitle(cakeFromAnimationTitle, ''), cakeFromAnimationRewrite,

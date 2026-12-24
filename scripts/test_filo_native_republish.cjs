@@ -1980,4 +1980,18 @@ const cakeAnimationMetadata = createRepostMetadata({
 assert.equal(cakeAnimationMetadata.title, 'کیک با الهام از انیمیشن «حس‌های درون»',
   'native publishing must turn an awkward source phrase into a natural factual title');
 
+const babyBusRailSafetyMetadata = createRepostMetadata({
+  title: 'کارتون بیبی باس - انیمیشن بی بی باس - قوانین ایمنی راه آهن',
+  description: ''
+}, 'BabyBusRailSafety01');
+assert.equal(babyBusRailSafetyMetadata.title, 'قوانین ایمنی راه‌آهن در کارتون بیبی‌باس',
+  'native publishing must retain the actual BabyBus subject without duplicated format labels');
+
+const aiPehlavanMetadata = createRepostMetadata({
+  title: 'کارتون پهلوانان در واقعیت کلیپ طنز وایرالی ساخته شده با هوش مصنوعی',
+  description: ''
+}, 'AIPehlavan01');
+assert.equal(aiPehlavanMetadata.title, 'پهلوانان در دنیای واقعی؛ کلیپی طنز با هوش مصنوعی',
+  'native publishing must remove viral keyword stuffing while preserving the AI-comedy subject');
+
 console.log('FILO_NATIVE_REPUBLISH_TESTS_PASSED');
