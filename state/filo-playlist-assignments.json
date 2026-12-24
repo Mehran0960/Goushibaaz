@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T03:59:47.550Z",
+  "updatedAt": "2026-12-24T04:06:48.558Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29504,22 +29504,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T03:59:47.550Z",
-    "result": "processed_videos",
+    "at": "2026-12-24T04:06:48.558Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 1,
-    "queuedBefore": 41,
+    "discoveredCandidates": 0,
+    "queuedBefore": 22,
     "queuedAfter": 0,
-    "assignedThisRun": 11,
-    "alreadyCorrectThisRun": 8,
+    "assignedThisRun": 0,
+    "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T04:38:22.203Z",
-      "remainingMs": 2368413,
+      "remainingMs": 1912632,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29528,16 +29528,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T03:58:22.203Z",
         "nextAllowedAt": "2026-12-24T04:38:22.203Z",
-        "remainingMs": 2368413
+        "remainingMs": 1912632
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "XlZiPi6",
-      "title": "۱۰  ویدیوی ترسناک واقعی 😱😨",
-      "playlist": "ترسناک",
-      "status": "already_correct",
-      "reason": null
-    }
+    "playlistCount": 30
   }
 }
