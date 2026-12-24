@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T20:57:53.407Z",
+  "updatedAt": "2026-12-24T21:09:04.966Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29602,12 +29602,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 6,
-      "nextAttemptAt": "2026-12-24T20:57:52.514Z",
+      "attempts": 8,
+      "nextAttemptAt": "2026-12-25T03:09:04.966Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T14:57:52.514Z"
+      "processedAt": "2026-12-24T21:09:04.966Z"
     },
     {
       "code": "Mjwx3XA",
@@ -31159,37 +31159,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-24T20:28:42.593Z"
+    },
+    {
+      "code": "9gCqMmV",
+      "title": "پرواز با هواپیما های ساخت کشور در حضور خانواده خلبان فیلم",
+      "description": "پرواز با هواپیما های ساخت کشور در حضور خانواده خلبان +فیلم\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "پرواز با هواپیما های ساخت کشور در حضور خانواده خلبان +فیلم",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T21:08:10.882Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798146490882,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "وسیله نقلیه",
+      "playlistId": "1735667096486224",
+      "lastError": null,
+      "processedAt": "2026-12-24T21:09:03.092Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T20:57:53.407Z",
+    "at": "2026-12-24T21:09:04.966Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T21:07:42.952Z",
-      "remainingMs": 610847,
+      "nextAllowedAt": "2026-12-24T21:48:10.882Z",
+      "remainingMs": 2369194,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T20:27:42.952Z",
-        "nextAllowedAt": "2026-12-24T21:07:42.952Z",
-        "remainingMs": 610847
+        "lastOperationAt": "2026-12-24T21:08:10.882Z",
+        "nextAllowedAt": "2026-12-24T21:48:10.882Z",
+        "remainingMs": 2369194
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "9gCqMmV",
+      "title": "پرواز با هواپیما های ساخت کشور در حضور خانواده خلبان فیلم",
+      "playlist": "وسیله نقلیه",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
