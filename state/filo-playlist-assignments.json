@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T22:01:11.346Z",
+  "updatedAt": "2026-12-24T22:06:36.805Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31206,22 +31206,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T22:01:11.346Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-24T22:06:36.805Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T22:40:12.093Z",
-      "remainingMs": 2365858,
+      "remainingMs": 2034821,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31230,17 +31230,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T22:00:12.093Z",
         "nextAllowedAt": "2026-12-24T22:40:12.093Z",
-        "remainingMs": 2365858
+        "remainingMs": 2034821
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "CuVWepl",
-      "title": "فیلم لایو اکشن The Legend of Zelda",
-      "playlist": "فیلم و سریال",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
