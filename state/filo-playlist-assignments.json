@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T06:41:08.118Z",
+  "updatedAt": "2026-12-24T06:46:43.798Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -25600,12 +25600,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 2,
-      "nextAttemptAt": "2026-12-24T06:37:15.597Z",
+      "attempts": 4,
+      "nextAttemptAt": "2026-12-24T12:46:43.798Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T00:37:15.597Z"
+      "processedAt": "2026-12-24T06:46:43.798Z"
     },
     {
       "code": "rBiluiw",
@@ -29580,22 +29580,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T06:41:08.118Z",
+    "at": "2026-12-24T06:46:43.798Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 1,
-    "queuedBefore": 23,
+    "discoveredCandidates": 0,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T07:20:13.059Z",
-      "remainingMs": 2367235,
+      "remainingMs": 2030552,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29604,17 +29604,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T06:40:13.059Z",
         "nextAllowedAt": "2026-12-24T07:20:13.059Z",
-        "remainingMs": 2367235
+        "remainingMs": 2030552
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "In245xs",
-      "title": "کوتاه ژانر و اجتماعی ( جشن هنر )",
-      "playlist": "هنرمندان",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected"
   }
 }
