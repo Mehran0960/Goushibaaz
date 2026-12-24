@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T10:36:41.429Z",
+  "updatedAt": "2026-12-24T10:50:23.285Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30829,36 +30829,65 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-24T10:17:18.192Z"
+    },
+    {
+      "code": "vSRRTJ4",
+      "title": "کارتون سگهای نگهبان - اسباب بازی سگهای نگهبان -خداحافظ مگس",
+      "description": "کارتون سگهای نگهبان - اسباب بازی سگهای نگهبان -خداحافظ مگس - بازی کودکان\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کارتون سگهای نگهبان - اسباب بازی سگهای نگهبان -خداحافظ مگس - بازی کودکان",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T10:46:18.329Z",
+      "createdAtRaw": "4 دقیقه پیش",
+      "priorityMs": 1798109178329,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "حیوانات",
+      "playlistId": "1729702540570702",
+      "lastError": null,
+      "processedAt": "2026-12-24T10:50:23.285Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T10:36:41.429Z",
-    "result": "no_pending_video",
+    "at": "2026-12-24T10:50:23.285Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T10:45:51.715Z",
-      "remainingMs": 568898,
+      "nextAllowedAt": "2026-12-24T11:26:18.329Z",
+      "remainingMs": 2177525,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T10:05:51.715Z",
-        "nextAllowedAt": "2026-12-24T10:45:51.715Z",
-        "remainingMs": 568898
+        "lastOperationAt": "2026-12-24T10:46:18.329Z",
+        "nextAllowedAt": "2026-12-24T11:26:18.329Z",
+        "remainingMs": 2177525
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "vSRRTJ4",
+      "title": "کارتون سگهای نگهبان - اسباب بازی سگهای نگهبان -خداحافظ مگس",
+      "playlist": "حیوانات",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
