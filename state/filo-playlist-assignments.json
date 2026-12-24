@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T20:18:28.435Z",
+  "updatedAt": "2026-12-24T20:28:44.706Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30381,12 +30381,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 6,
-      "nextAttemptAt": "2026-12-24T20:09:26.795Z",
+      "attempts": 8,
+      "nextAttemptAt": "2026-12-25T02:28:44.706Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T14:09:26.795Z"
+      "processedAt": "2026-12-24T20:28:44.706Z"
     },
     {
       "code": "GzVK0hM",
@@ -31137,37 +31137,66 @@
       "playlistId": "1730734659446304",
       "lastError": null,
       "processedAt": "2026-12-24T19:48:06.050Z"
+    },
+    {
+      "code": "XjZy1T8",
+      "title": "سلام رفقا موزیک جدید به اسم خسته لذت ببرید",
+      "description": "این ویدئو دربارهٔ «موزیک خسته / موزیک جدید امیر حسین / خسته» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "موزیک خسته / موزیک جدید امیر حسین / خسته",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T20:27:42.952Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798144062952,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-24T20:28:42.593Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T20:18:28.435Z",
+    "at": "2026-12-24T20:28:44.706Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T20:27:04.143Z",
-      "remainingMs": 537751,
+      "nextAllowedAt": "2026-12-24T21:07:42.952Z",
+      "remainingMs": 2363668,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T19:47:04.143Z",
-        "nextAllowedAt": "2026-12-24T20:27:04.143Z",
-        "remainingMs": 537751
+        "lastOperationAt": "2026-12-24T20:27:42.952Z",
+        "nextAllowedAt": "2026-12-24T21:07:42.952Z",
+        "remainingMs": 2363668
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "XjZy1T8",
+      "title": "سلام رفقا موزیک جدید به اسم خسته لذت ببرید",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
