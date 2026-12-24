@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T18:46:56.236Z",
+  "updatedAt": "2026-12-24T18:56:39.178Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31096,14 +31096,14 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T18:46:56.236Z",
-    "result": "no_pending_video",
-    "inventoryComplete": true,
-    "accountPagesScanned": 1,
-    "accountRowsSeen": 24,
+    "at": "2026-12-24T18:56:39.178Z",
+    "result": "failed_open_for_publication",
+    "inventoryComplete": false,
+    "accountPagesScanned": 0,
+    "accountRowsSeen": 0,
     "discoveredCandidates": 0,
     "queuedBefore": 22,
-    "queuedAfter": 0,
+    "queuedAfter": 22,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
@@ -31111,7 +31111,7 @@
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T18:57:53.350Z",
-      "remainingMs": 683140,
+      "remainingMs": 106625,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31120,9 +31120,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T18:17:53.350Z",
         "nextAllowedAt": "2026-12-24T18:57:53.350Z",
-        "remainingMs": 683140
+        "remainingMs": 106625
       }
     },
-    "playlistCount": 30
+    "error": "filo_login_submit_stayed_disabled:{\"fieldState\":[{\"type\":\"text\",\"placeholder\":\"شماره موبایل یا ایمیل\",\"required\":true,\"disabled\":false,\"valid\":true,\"valueLength\":11,\"validationMessage\":\"\"},{\"type\":\"password\",\"placeholder\":\"رمز عبور\",\"required\":true,\"disabled\":false,\"valid\":true,\"valueLength\":10,\"validationMessage\":\"\"}],\"ordinaryTypingRetry\":true}"
   }
 }
