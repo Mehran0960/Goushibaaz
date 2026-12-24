@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T10:02:59.042Z",
+  "updatedAt": "2026-12-24T10:17:18.192Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30807,44 +30807,65 @@
       "lastError": null,
       "processedAt": "2026-12-24T10:02:55.481Z",
       "sourceTitle": "نیما نوب سگ/قسمت جدید/از خفن ترین بانک سرقت کردیم(جی تی ای وی)/پایان فصل ۳"
+    },
+    {
+      "code": "VfirFlr",
+      "title": "یه توپ آتشی دارم میسازم نتیجشو",
+      "description": "یه توپ آتشی دارم میسازم نتیجشو!\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "یه توپ آتشی دارم میسازم نتیجشو ! سرگرمی پیشی هوش مصنوعی کارتون کودک کاردستی حمایت کن",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T10:05:51.715Z",
+      "createdAtRaw": "11 دقیقه پیش",
+      "priorityMs": 1798106751715,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-24T10:17:18.192Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T10:02:59.042Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-24T10:17:18.192Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 25,
-    "queuedAfter": 22,
+    "queuedBefore": 23,
+    "queuedAfter": 0,
     "assignedThisRun": 1,
-    "alreadyCorrectThisRun": 2,
+    "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
-      "reason": "publication_window_open",
-      "nextAllowedAt": null,
-      "remainingMs": null,
+      "reason": "publication_not_due_yet",
+      "nextAllowedAt": "2026-12-24T10:45:51.715Z",
+      "remainingMs": 1734376,
       "cadence": {
-        "allowed": true,
-        "status": "allowed",
-        "todayCount": 35,
+        "allowed": false,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T09:22:01.158Z",
-        "nextAllowedAt": null,
-        "remainingMs": 0
+        "lastOperationAt": "2026-12-24T10:05:51.715Z",
+        "nextAllowedAt": "2026-12-24T10:45:51.715Z",
+        "remainingMs": 1734376
       }
     },
     "playlistCount": 30,
     "lastVideo": {
-      "code": "A9pFbdf",
-      "title": "می دونستی گروه کیدزشو به غیر از اینجا کلی اپلیکیشن باحال داره",
-      "playlist": "حیوانات",
-      "status": "already_correct",
+      "code": "VfirFlr",
+      "title": "یه توپ آتشی دارم میسازم نتیجشو",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
       "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    }
   }
 }
