@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T01:26:15.192Z",
+  "updatedAt": "2026-12-24T01:37:08.371Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -25523,13 +25523,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "nextAttemptAt": null,
+      "status": "retry",
+      "attempts": 2,
+      "nextAttemptAt": "2026-12-24T07:37:08.370Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "filo_edit_write_rejected",
+      "processedAt": "2026-12-24T01:37:08.370Z"
     },
     {
       "code": "zHgCBo4",
@@ -29428,22 +29428,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T01:26:15.192Z",
+    "at": "2026-12-24T01:37:08.371Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 164,
+    "queuedBefore": 162,
     "queuedAfter": 162,
-    "assignedThisRun": 1,
-    "alreadyCorrectThisRun": 1,
+    "assignedThisRun": 0,
+    "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T01:50:36.924Z",
-      "remainingMs": 1485082,
+      "remainingMs": 829326,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29452,17 +29452,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T01:10:36.924Z",
         "nextAllowedAt": "2026-12-24T01:50:36.924Z",
-        "remainingMs": 1485082
+        "remainingMs": 829326
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "TOv7s69",
-      "title": "میگه خدا وجود نداره ! 😳",
-      "playlist": "متفرقه",
-      "status": "already_correct",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected"
   }
 }
