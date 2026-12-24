@@ -25,6 +25,13 @@ const TITLE_CORRECTIONS = Object.freeze({
     expectedOldTitle: 'انیمه هولمز کیوتو Holmes Of Kyoto فصل ۱ قسمت ۱ دوبله فارسی',
     newTitle: 'انیمه هولمز کیوتو؛ قسمت اول با دوبله فارسی',
     expectedPlaylist: 'فیلم و سریال'
+  }),
+  'MzlUTlN': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'MzlUTlN',
+    expectedOldTitle: 'نیما،نوب سگ قسمت جدید چالش بازی سرگرمی مسابقه',
+    newTitle: '«نیما نوب سگ»؛ سرقت از بانک در جی‌تی‌ای ۵',
+    expectedPlaylist: 'بازی بازی'
   })
 });
 const TITLE_CORRECTION = TITLE_CORRECTIONS['GzVK0hM'];

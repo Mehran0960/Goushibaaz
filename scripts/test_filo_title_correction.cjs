@@ -29,6 +29,15 @@ assert.throws(() => planTitleCorrection('عنوان غیرمنتظره', kyotoCo
 assert.throws(() => resolveTitleCorrection('Unknown01'), /not_allowlisted/);
 assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/main', 'viQ2U2C');
 
+const gtaEpisodeCorrection = resolveTitleCorrection('MzlUTlN');
+assert.equal(gtaEpisodeCorrection.expectedOldTitle, 'نیما،نوب سگ قسمت جدید چالش بازی سرگرمی مسابقه');
+assert.equal(gtaEpisodeCorrection.newTitle, '«نیما نوب سگ»؛ سرقت از بانک در جی‌تی‌ای ۵');
+assert.equal(gtaEpisodeCorrection.expectedPlaylist, 'بازی بازی');
+assert.equal(planTitleCorrection(gtaEpisodeCorrection.expectedOldTitle, gtaEpisodeCorrection), 'update');
+assert.equal(planTitleCorrection(gtaEpisodeCorrection.newTitle, gtaEpisodeCorrection), 'already_correct');
+assert.throws(() => planTitleCorrection('عنوان غیرمنتظره', gtaEpisodeCorrection), /expected_title_mismatch/);
+assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/main', 'MzlUTlN');
+
 assert.throws(() => assertAuthorizedTarget('other/repo', 'refs/heads/main'), /repository_not_allowlisted/);
 assert.throws(() => assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/other'), /must_run_on_main/);
 
