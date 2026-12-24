@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-23T23:57:26.580Z",
+  "updatedAt": "2026-12-24T00:06:50.684Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26055,13 +26055,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "nextAttemptAt": null,
+      "status": "retry",
+      "attempts": 2,
+      "nextAttemptAt": "2026-12-24T06:06:50.684Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "filo_edit_write_rejected",
+      "processedAt": "2026-12-24T00:06:50.684Z"
     },
     {
       "code": "7Spvvxf",
@@ -29390,22 +29390,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-23T23:57:26.580Z",
+    "at": "2026-12-24T00:06:50.684Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 190,
+    "queuedBefore": 187,
     "queuedAfter": 187,
-    "assignedThisRun": 2,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T00:29:39.645Z",
-      "remainingMs": 1962025,
+      "remainingMs": 1390807,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29414,17 +29414,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-23T23:49:39.645Z",
         "nextAllowedAt": "2026-12-24T00:29:39.645Z",
-        "remainingMs": 1962025
+        "remainingMs": 1390807
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "wR7IrVn",
-      "title": "وعده بهشت   ---   وعده بهشت",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    allow_download: true,\n    can_republish: true,\n    category_id: '28',\n    description: '#دعا ی روز چهارم ماه مبارک #رمضان',\n...\n    made_for_kids: false,\n+   only_in_filo: 0,\n-   only_in_filo: 1,\n    over18: false,\n    status_id: '1',\n    subtitle_file_name: '',\n    title: 'د"
+    "error": "filo_edit_write_rejected"
   }
 }
