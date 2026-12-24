@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T13:17:39.110Z",
+  "updatedAt": "2026-12-24T13:29:06.733Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26676,12 +26676,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 4,
-      "nextAttemptAt": "2026-12-24T13:21:45.197Z",
+      "attempts": 6,
+      "nextAttemptAt": "2026-12-24T19:29:06.732Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T07:21:45.197Z"
+      "lastError": "filo_edit_write_rejected_http_200",
+      "processedAt": "2026-12-24T13:29:06.732Z"
     },
     {
       "code": "g3Mu4SU",
@@ -30917,37 +30917,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-24T12:48:33.585Z"
+    },
+    {
+      "code": "zAWqxMS",
+      "title": "طنز هوش مصنوعی (این دیگه چی بود اخه)",
+      "description": "این ویدئو دربارهٔ «طنز هوش مصنوعی (این دیگه چی بود اخه) 🤣🤣🤣👀» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلیپ طنز هوش مصنوعی (این دیگه چی بود اخه) 🤣🤣🤣👀",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T13:28:04.448Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798118884448,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
+      "lastError": null,
+      "processedAt": "2026-12-24T13:29:04.767Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T13:17:39.110Z",
+    "at": "2026-12-24T13:29:06.733Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T13:27:35.519Z",
-      "remainingMs": 621371,
+      "nextAllowedAt": "2026-12-24T14:08:04.448Z",
+      "remainingMs": 2361090,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T12:47:35.519Z",
-        "nextAllowedAt": "2026-12-24T13:27:35.519Z",
-        "remainingMs": 621371
+        "lastOperationAt": "2026-12-24T13:28:04.448Z",
+        "nextAllowedAt": "2026-12-24T14:08:04.448Z",
+        "remainingMs": 2361090
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "zAWqxMS",
+      "title": "طنز هوش مصنوعی (این دیگه چی بود اخه)",
+      "playlist": "طنز و سرگرمی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
