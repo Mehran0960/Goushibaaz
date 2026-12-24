@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T18:56:39.178Z",
+  "updatedAt": "2026-12-24T19:07:27.582Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26828,12 +26828,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 6,
-      "nextAttemptAt": "2026-12-24T18:48:35.920Z",
+      "attempts": 8,
+      "nextAttemptAt": "2026-12-25T01:07:27.582Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T12:48:35.920Z"
+      "processedAt": "2026-12-24T19:07:27.582Z"
     },
     {
       "code": "3fSa7JM",
@@ -31093,36 +31093,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-24T18:18:48.806Z"
+    },
+    {
+      "code": "sOtG2lZ",
+      "title": "انیمیشن کوتاه: گربه نارنجی: حیوانات خنده دار. گربه هوش مصنوعی",
+      "description": "انیمیشن کوتاه:::: گربه نارنجی::: حیوانات خنده دار. گربه هوش مصنوعی\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "انیمیشن کوتاه :::: گربه نارنجی ::: حیوانات خنده دار . گربه هوش مصنوعی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T19:06:32.825Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798139192825,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "حیوانات",
+      "playlistId": "1729702540570702",
+      "lastError": null,
+      "processedAt": "2026-12-24T19:07:25.703Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T18:56:39.178Z",
+    "at": "2026-12-24T19:07:27.582Z",
     "result": "failed_open_for_publication",
-    "inventoryComplete": false,
-    "accountPagesScanned": 0,
-    "accountRowsSeen": 0,
+    "inventoryComplete": true,
+    "accountPagesScanned": 1,
+    "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T18:57:53.350Z",
-      "remainingMs": 106625,
+      "nextAllowedAt": "2026-12-24T19:46:32.825Z",
+      "remainingMs": 2368334,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
-        "todayCount": 34,
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T18:17:53.350Z",
-        "nextAllowedAt": "2026-12-24T18:57:53.350Z",
-        "remainingMs": 106625
+        "lastOperationAt": "2026-12-24T19:06:32.825Z",
+        "nextAllowedAt": "2026-12-24T19:46:32.825Z",
+        "remainingMs": 2368334
       }
     },
-    "error": "filo_login_submit_stayed_disabled:{\"fieldState\":[{\"type\":\"text\",\"placeholder\":\"شماره موبایل یا ایمیل\",\"required\":true,\"disabled\":false,\"valid\":true,\"valueLength\":11,\"validationMessage\":\"\"},{\"type\":\"password\",\"placeholder\":\"رمز عبور\",\"required\":true,\"disabled\":false,\"valid\":true,\"valueLength\":10,\"validationMessage\":\"\"}],\"ordinaryTypingRetry\":true}"
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "sOtG2lZ",
+      "title": "انیمیشن کوتاه: گربه نارنجی: حیوانات خنده دار. گربه هوش مصنوعی",
+      "playlist": "حیوانات",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
