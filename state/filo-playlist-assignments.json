@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T12:48:35.920Z",
+  "updatedAt": "2026-12-24T12:57:15.573Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26714,12 +26714,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 4,
-      "nextAttemptAt": "2026-12-24T12:46:43.798Z",
+      "attempts": 6,
+      "nextAttemptAt": "2026-12-24T18:57:15.573Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T06:46:43.798Z"
+      "lastError": "filo_edit_write_rejected_http_200",
+      "processedAt": "2026-12-24T12:57:15.573Z"
     },
     {
       "code": "rBiluiw",
@@ -30920,22 +30920,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T12:48:35.920Z",
+    "at": "2026-12-24T12:57:15.573Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T13:27:35.519Z",
-      "remainingMs": 2364698,
+      "remainingMs": 1841593,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -30944,17 +30944,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T12:47:35.519Z",
         "nextAllowedAt": "2026-12-24T13:27:35.519Z",
-        "remainingMs": 2364698
+        "remainingMs": 1841593
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "03gpL9y",
-      "title": "یک سفر به یاد موندنی به خونه خاله جون",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
