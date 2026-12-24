@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T03:19:04.144Z",
+  "updatedAt": "2026-12-24T03:26:07.643Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28031,13 +28031,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "علم و فناوری",
+      "playlistId": "1729832782454649",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T03:26:05.754Z"
     },
     {
       "code": "5jo1GtE",
@@ -28164,13 +28164,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "nextAttemptAt": null,
+      "status": "retry",
+      "attempts": 2,
+      "nextAttemptAt": "2026-12-24T09:26:07.643Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "filo_edit_write_rejected",
+      "processedAt": "2026-12-24T03:26:07.643Z"
     },
     {
       "code": "68uPiv6",
@@ -29485,22 +29485,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T03:19:04.144Z",
+    "at": "2026-12-24T03:26:07.643Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 1,
-    "queuedBefore": 97,
-    "queuedAfter": 95,
+    "discoveredCandidates": 0,
+    "queuedBefore": 95,
+    "queuedAfter": 94,
     "assignedThisRun": 1,
-    "alreadyCorrectThisRun": 1,
+    "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T03:57:57.074Z",
-      "remainingMs": 2358475,
+      "remainingMs": 1932573,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29509,15 +29509,15 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T03:17:57.074Z",
         "nextAllowedAt": "2026-12-24T03:57:57.074Z",
-        "remainingMs": 2358475
+        "remainingMs": 1932573
       }
     },
     "playlistCount": 30,
     "lastVideo": {
-      "code": "OaE05O0",
-      "title": "خلاصه بازی امپولی - آث میلان",
-      "playlist": "ورزشی",
-      "status": "already_correct",
+      "code": "t0tsvUC",
+      "title": "شهید مجید شهریاری",
+      "playlist": "علم و فناوری",
+      "status": "assigned",
       "reason": null
     },
     "error": "filo_edit_write_rejected"
