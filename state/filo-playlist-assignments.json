@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T15:30:30.556Z",
+  "updatedAt": "2026-12-24T15:37:51.275Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29203,12 +29203,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 4,
-      "nextAttemptAt": "2026-12-24T15:35:16.359Z",
+      "attempts": 6,
+      "nextAttemptAt": "2026-12-24T21:37:51.275Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T09:35:16.359Z"
+      "lastError": "filo_edit_write_rejected_http_200",
+      "processedAt": "2026-12-24T15:37:51.275Z"
     },
     {
       "code": "CRYszU4",
@@ -31008,22 +31008,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T15:30:30.556Z",
+    "at": "2026-12-24T15:37:51.275Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T16:09:24.909Z",
-      "remainingMs": 2359512,
+      "remainingMs": 1914671,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -31032,17 +31032,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T15:29:24.909Z",
         "nextAllowedAt": "2026-12-24T16:09:24.909Z",
-        "remainingMs": 2359512
+        "remainingMs": 1914671
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "HNt0pVj",
-      "title": "موزیک غمگین از سریال جدید تاکسی با آهنگ جدید",
-      "playlist": "موسیقی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
