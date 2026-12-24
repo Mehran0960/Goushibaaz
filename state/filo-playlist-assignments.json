@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T07:47:00.617Z",
+  "updatedAt": "2026-12-24T08:02:05.984Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29267,12 +29267,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 2,
-      "nextAttemptAt": "2026-12-24T07:46:44.507Z",
+      "attempts": 4,
+      "nextAttemptAt": "2026-12-24T14:02:05.984Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T01:46:44.507Z"
+      "processedAt": "2026-12-24T08:02:05.984Z"
     },
     {
       "code": "GzVK0hM",
@@ -29596,37 +29596,63 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-24T07:21:43.054Z"
+    },
+    {
+      "code": "UWmsv8B",
+      "title": "انیمه مشعل سیاه قسمت 8 (دوبله فارسی)",
+      "description": "",
+      "submittedAt": "",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798099261616,
+      "sourceOrder": 0,
+      "sources": [
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "حیوانات",
+      "playlistId": "1729702540570702",
+      "lastError": null,
+      "processedAt": "2026-12-24T08:02:04.086Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T07:47:00.617Z",
+    "at": "2026-12-24T08:02:05.984Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "discoveredCandidates": 1,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T08:00:39.914Z",
-      "remainingMs": 841360,
+      "nextAllowedAt": "2026-12-24T08:41:08.797Z",
+      "remainingMs": 2366937,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T07:20:39.914Z",
-        "nextAllowedAt": "2026-12-24T08:00:39.914Z",
-        "remainingMs": 841360
+        "lastOperationAt": "2026-12-24T08:01:08.797Z",
+        "nextAllowedAt": "2026-12-24T08:41:08.797Z",
+        "remainingMs": 2366937
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "UWmsv8B",
+      "title": "انیمه مشعل سیاه قسمت 8 (دوبله فارسی)",
+      "playlist": "حیوانات",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected"
   }
 }
