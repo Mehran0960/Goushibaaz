@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T11:17:20.354Z",
+  "updatedAt": "2026-12-24T11:27:38.109Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30851,36 +30851,65 @@
       "playlistId": "1729702540570702",
       "lastError": null,
       "processedAt": "2026-12-24T10:50:23.285Z"
+    },
+    {
+      "code": "bhKrY4E",
+      "title": "طنز خنده دار ایرانی کامیار حسینی جدید ۳۹",
+      "description": "کلیپ طنز خنده دار ایرانی کامیار حسینی جدید ۳\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلیپ طنز خنده دار ایرانی کامیار حسینی جدید ۳۹",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T11:26:42.831Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798111602831,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
+      "lastError": null,
+      "processedAt": "2026-12-24T11:27:38.108Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T11:17:20.354Z",
-    "result": "no_pending_video",
+    "at": "2026-12-24T11:27:38.109Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T11:26:18.329Z",
-      "remainingMs": 557910,
+      "nextAllowedAt": "2026-12-24T12:06:42.831Z",
+      "remainingMs": 2365477,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T10:46:18.329Z",
-        "nextAllowedAt": "2026-12-24T11:26:18.329Z",
-        "remainingMs": 557910
+        "lastOperationAt": "2026-12-24T11:26:42.831Z",
+        "nextAllowedAt": "2026-12-24T12:06:42.831Z",
+        "remainingMs": 2365477
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "bhKrY4E",
+      "title": "طنز خنده دار ایرانی کامیار حسینی جدید ۳۹",
+      "playlist": "طنز و سرگرمی",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
