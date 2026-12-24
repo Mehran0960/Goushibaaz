@@ -35,6 +35,22 @@ assert.equal(persianFiloTitle('Bird Drinking Water from Bottle Cap', ''), 'پر�
 assert.equal(persianFiloTitle('Wood restoration before and after', 'A damaged chair is transformed'), 'بازسازی صندلی آسیب‌دیده');
 assert.equal(persianFiloTitle('Cooking food art', ''), '', 'generic cooking metadata must not generate a generic caption');
 
+const repetitiveCookingCartoonTitle = 'کارتون کوتاه آشپزی کارتون کوتاه با هوش مصنوعی روزمرگی';
+const cookingCartoonRewrite = 'روزمرگی آشپزی در قالب یک کارتون کوتاه';
+assert.equal(persianFiloTitle(repetitiveCookingCartoonTitle, ''), cookingCartoonRewrite,
+  'duplicated animation/category metadata should become a natural Persian headline');
+assert.equal(buildFiloSourceTitle(repetitiveCookingCartoonTitle, 'cooking-cartoon-01', '', ''),
+  cookingCartoonRewrite,
+  'the shared source-title builder should prefer the supported rewrite over keyword stacking');
+
+const cakeFromAnimationTitle = 'درست کردن کیک از انیمیشن حس های درون';
+const cakeFromAnimationRewrite = 'کیک با الهام از انیمیشن «حس‌های درون»';
+assert.equal(persianFiloTitle(cakeFromAnimationTitle, ''), cakeFromAnimationRewrite,
+  'the cake title should preserve the recipe subject and animation name in natural Persian');
+assert.equal(buildFiloSourceTitle(cakeFromAnimationTitle, 'cake-animation-01', '', ''),
+  cakeFromAnimationRewrite,
+  'the shared title builder should replace the raw, awkward source wording');
+
 for (const title of [
   persianFiloTitle('Cat Jumpscare', ''),
   persianFiloTitle('Unexpected football trick shot', ''),

@@ -176,6 +176,20 @@ function persianFiloTitleBase(fileTitle, description = '') {
     return regionalMusicRewriteTitle(title);
   }
 
+  // Collapse duplicated format/category metadata into one natural, source-grounded hook.
+  if (/(?:کارتون|انیمیشن)\\s+کوتاه/u.test(title) &&
+      /آشپزی/u.test(title) &&
+      /روزمرگی|روزمره/u.test(title)) {
+    return 'روزمرگی آشپزی در قالب یک کارتون کوتاه';
+  }
+
+  // Preserve the concrete recipe subject and the named animation without copying the raw syntax.
+  const cakeAnimationMatch = title.match(/^درست کردن کیک از انیمیشن\\s+(.+)$/u);
+  if (cakeAnimationMatch) {
+    const animationName = cakeAnimationMatch[1].trim().replace(/\\s+های/u, '‌های');
+    return 'کیک با الهام از انیمیشن «' + animationName + '»';
+  }
+
   // Prefer an actual subject or named franchise to a generic entertainment hook.
   if (/\bspongebob(?:\s+squarepants)?\b|باب[\s‌-]*اسفنجی/u.test(text)) {
     return 'انیمیشن باب اسفنجی';
@@ -492,10 +506,31 @@ function fitFiloSourceTitle(value) {
 function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbackTitle = '') {
   const source = fitFiloSourceTitle(sourceTitle);
   const fallback = fitFiloSourceTitle(fallbackTitle);
+
+  // Keep the existing source-supported fallback precedence.
   if (source && fallback &&
       preferFactualCompactFallback(source, fallback, sourceContext)) {
     return fallback;
   }
+
+  // When the source headline is long, repetitive, or otherwise overloaded,
+  // use the deterministic Persian editorial rules only if they improve it.
+  // This is local-only: it adds no network call, wait, or publication dependency.
+  const sourceNeedsRewrite = !source || sourceTitleNeedsRewrite(sourceTitle);
+  if (sourceNeedsRewrite) {
+    const editorial = fitFiloSourceTitle(persianFiloTitle(sourceTitle, sourceContext));
+    const editorialCheck = editorial
+      ? validateFiloTitleForSubmit(editorial)
+      : null;
+    if (editorial &&
+        editorial !== source &&
+        editorialCheck && editorialCheck.ok &&
+        fallbackTitleIsSourceSupported(editorial, sourceTitle, sourceContext) &&
+        (!source || filoTitleScore(editorial) > filoTitleScore(source))) {
+      return editorial;
+    }
+  }
+
   return source || fallback;
 }
 

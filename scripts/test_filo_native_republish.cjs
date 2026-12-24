@@ -1966,4 +1966,18 @@ assert.ok(hindiMusicMetadata.description.includes('ترانه زیبا به سب
 assert.ok(!/قشنگ هندی عالی صددرصد/u.test(hindiMusicMetadata.description),
   'unsupported praise must not leak into the final description');
 
+const cookingCartoonMetadata = createRepostMetadata({
+  title: 'کارتون کوتاه آشپزی کارتون کوتاه با هوش مصنوعی روزمرگی',
+  description: ''
+}, 'CookingCartoon01');
+assert.equal(cookingCartoonMetadata.title, 'روزمرگی آشپزی در قالب یک کارتون کوتاه',
+  'native publishing must not pass through a duplicated keyword-stack title');
+
+const cakeAnimationMetadata = createRepostMetadata({
+  title: 'درست کردن کیک از انیمیشن حس های درون',
+  description: ''
+}, 'CakeAnimation01');
+assert.equal(cakeAnimationMetadata.title, 'کیک با الهام از انیمیشن «حس‌های درون»',
+  'native publishing must turn an awkward source phrase into a natural factual title');
+
 console.log('FILO_NATIVE_REPUBLISH_TESTS_PASSED');
