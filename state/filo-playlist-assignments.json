@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T21:09:04.966Z",
+  "updatedAt": "2026-12-24T21:17:17.245Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31184,22 +31184,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T21:09:04.966Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-24T21:17:17.245Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T21:48:10.882Z",
-      "remainingMs": 2369194,
+      "remainingMs": 1873271,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31208,17 +31208,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T21:08:10.882Z",
         "nextAllowedAt": "2026-12-24T21:48:10.882Z",
-        "remainingMs": 2369194
+        "remainingMs": 1873271
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "9gCqMmV",
-      "title": "پرواز با هواپیما های ساخت کشور در حضور خانواده خلبان فیلم",
-      "playlist": "وسیله نقلیه",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
