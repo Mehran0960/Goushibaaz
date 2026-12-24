@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T03:06:31.494Z",
+  "updatedAt": "2026-12-24T03:19:04.144Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27974,13 +27974,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "ورزشی",
+      "playlistId": "1730225626473283",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T03:19:01.961Z"
     },
     {
       "code": "VTO0q9M",
@@ -28088,13 +28088,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "nextAttemptAt": null,
+      "status": "retry",
+      "attempts": 2,
+      "nextAttemptAt": "2026-12-24T09:19:04.144Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "filo_edit_write_rejected",
+      "processedAt": "2026-12-24T03:19:04.144Z"
     },
     {
       "code": "CRYszU4",
@@ -29463,40 +29463,59 @@
       "playlistId": "1732908105412314",
       "lastError": null,
       "processedAt": "2026-12-24T02:38:32.782Z"
+    },
+    {
+      "code": "Rt3BlFd",
+      "title": "کارتون بیبی باس - انیمیشن بی بی باس - قوانین ایمنی راه آهن",
+      "description": "",
+      "submittedAt": "",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798082278081,
+      "sourceOrder": 0,
+      "sources": [
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-24T03:19:01.014Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T03:06:31.494Z",
+    "at": "2026-12-24T03:19:04.144Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 0,
-    "queuedBefore": 103,
-    "queuedAfter": 96,
-    "assignedThisRun": 0,
-    "alreadyCorrectThisRun": 7,
+    "discoveredCandidates": 1,
+    "queuedBefore": 97,
+    "queuedAfter": 95,
+    "assignedThisRun": 1,
+    "alreadyCorrectThisRun": 1,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T03:17:31.674Z",
-      "remainingMs": 685957,
+      "nextAllowedAt": "2026-12-24T03:57:57.074Z",
+      "remainingMs": 2358475,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T02:37:31.674Z",
-        "nextAllowedAt": "2026-12-24T03:17:31.674Z",
-        "remainingMs": 685957
+        "lastOperationAt": "2026-12-24T03:17:57.074Z",
+        "nextAllowedAt": "2026-12-24T03:57:57.074Z",
+        "remainingMs": 2358475
       }
     },
     "playlistCount": 30,
     "lastVideo": {
-      "code": "IxMCWq5",
-      "title": "خلاصه بازی ذوب آهن - شمس آذر قزوین",
+      "code": "OaE05O0",
+      "title": "خلاصه بازی امپولی - آث میلان",
       "playlist": "ورزشی",
       "status": "already_correct",
       "reason": null
