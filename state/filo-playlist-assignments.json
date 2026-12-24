@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T09:22:38.506Z",
+  "updatedAt": "2026-12-24T09:24:36.660Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28146,12 +28146,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 2,
-      "nextAttemptAt": "2026-12-24T09:06:31.494Z",
+      "attempts": 4,
+      "nextAttemptAt": "2026-12-24T15:24:36.659Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T03:06:31.494Z"
+      "processedAt": "2026-12-24T09:24:36.660Z"
     },
     {
       "code": "uXldMtn",
@@ -29634,26 +29634,63 @@
       "playlistId": "1735667096486224",
       "lastError": null,
       "processedAt": "2026-12-24T08:42:56.115Z"
+    },
+    {
+      "code": "MzlUTlN",
+      "title": "نیما،نوب سگ قسمت جدید چالش بازی سرگرمی مسابقه",
+      "description": "",
+      "submittedAt": "",
+      "createdAtRaw": "2 دقیقه پیش",
+      "priorityMs": 1798104151691,
+      "sourceOrder": 0,
+      "sources": [
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "حیوانات",
+      "playlistId": "1729702540570702",
+      "lastError": null,
+      "processedAt": "2026-12-24T09:24:34.492Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T09:22:38.506Z",
-    "result": "skipped_publisher_active",
-    "inventoryComplete": false,
-    "accountPagesScanned": 0,
-    "accountRowsSeen": 0,
-    "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "at": "2026-12-24T09:24:36.660Z",
+    "result": "failed_open_for_publication",
+    "inventoryComplete": true,
+    "accountPagesScanned": 1,
+    "accountRowsSeen": 24,
+    "discoveredCandidates": 1,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "activePublisherRuns": [
-      {
-        "id": 51554152830,
-        "status": "in_progress",
-        "createdAt": "2026-12-24T09:19:23Z"
+    "publicationWindow": {
+      "pause": false,
+      "reason": "publication_not_due_yet",
+      "nextAllowedAt": "2026-12-24T10:02:01.158Z",
+      "remainingMs": 2268893,
+      "cadence": {
+        "allowed": false,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
+        "maxDaily": 36,
+        "minGapMs": 2400000,
+        "lastOperationAt": "2026-12-24T09:22:01.158Z",
+        "nextAllowedAt": "2026-12-24T10:02:01.158Z",
+        "remainingMs": 2268893
       }
-    ]
+    },
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "MzlUTlN",
+      "title": "نیما،نوب سگ قسمت جدید چالش بازی سرگرمی مسابقه",
+      "playlist": "حیوانات",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected"
   }
 }
