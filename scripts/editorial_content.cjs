@@ -532,15 +532,16 @@ function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbac
   // When the source headline is long, repetitive, or otherwise overloaded,
   // use the deterministic Persian editorial rules only if they improve it.
   // This is local-only: it adds no network call, wait, or publication dependency.
-  const sourceNeedsRewrite = Boolean(source && sourceTitleNeedsRewrite(sourceTitle));
-  // These exact source patterns have narrow, deterministic editorial rewrites.
-  // They may bypass generic score/token matching only because each rewrite is
-  // derived from the exact subject, format and facts explicitly present in source metadata.
-  const normalizedSource = normalizeFiloTitleText(sourceTitle);
+  // Evaluate exact rewrite patterns against the intact source text. The generic
+  // title normalizer intentionally splits slash-delimited metadata, which is too
+  // aggressive for bilingual franchise titles before their specific rewrite runs.
+  const explicitSourceText = String(sourceTitle || '').normalize('NFKC').replace(/\s+/gu, ' ').trim();
   const explicitSourceRewrite =
-    /^درست کردن کیک از انیمیشن\s+.+$/u.test(normalizedSource) ||
-    /^کارتون\s+.+?\s+در\s+واقعیت\s+(?:کلیپ\s+)?طنز\s+(?:وایرالی\s+)?ساخته\s+شده\s+با\s+هوش\s+مصنوعی$/u.test(normalizedSource) ||
-    /^انیمه\s+هولمز\s+کیوتو\s*(?:[\/|]\s*Holmes\s+Of\s+Kyoto)?\s+فصل\s*[۱1]\s+قسمت\s*[۱1]\s+دوبله\s+فارسی$/iu.test(normalizedSource);
+    /^درست کردن کیک از انیمیشن\s+.+$/u.test(explicitSourceText) ||
+    /^کارتون\s+.+?\s+در\s+واقعیت\s+(?:کلیپ\s+)?طنز\s+(?:وایرالی\s+)?ساخته\s+شده\s+با\s+هوش\s+مصنوعی$/u.test(explicitSourceText) ||
+    /^انیمه\s+هولمز\s+کیوتو\s*(?:[\/|]\s*Holmes\s+Of\s+Kyoto)?\s+فصل\s*[۱1]\s+قسمت\s*[۱1]\s+دوبله\s+فارسی$/iu.test(explicitSourceText);
+  const sourceNeedsRewrite = Boolean((source && sourceTitleNeedsRewrite(sourceTitle)) ||
+    (!source && explicitSourceRewrite));
   if (sourceNeedsRewrite) {
     const editorial = fitFiloSourceTitle(persianFiloTitle(sourceTitle, sourceContext));
     const editorialCheck = editorial
