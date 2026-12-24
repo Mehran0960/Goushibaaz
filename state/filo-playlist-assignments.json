@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T00:31:08.138Z",
+  "updatedAt": "2026-12-24T00:37:15.598Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -25599,13 +25599,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "nextAttemptAt": null,
+      "status": "retry",
+      "attempts": 2,
+      "nextAttemptAt": "2026-12-24T06:37:15.597Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "filo_edit_write_rejected",
+      "processedAt": "2026-12-24T00:37:15.597Z"
     },
     {
       "code": "rBiluiw",
@@ -29409,22 +29409,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T00:31:08.138Z",
+    "at": "2026-12-24T00:37:15.598Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 1,
-    "queuedBefore": 172,
+    "discoveredCandidates": 0,
+    "queuedBefore": 171,
     "queuedAfter": 171,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T01:10:06.990Z",
-      "remainingMs": 2363443,
+      "remainingMs": 1992178,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29433,17 +29433,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T00:30:06.990Z",
         "nextAllowedAt": "2026-12-24T01:10:06.990Z",
-        "remainingMs": 2363443
+        "remainingMs": 1992178
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "H4b6F1V",
-      "title": "نیما تکیدو و نیواد میم طنز بازار خلازیر",
-      "playlist": "حیوانات",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected"
   }
 }
