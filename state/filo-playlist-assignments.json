@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T18:06:42.274Z",
+  "updatedAt": "2026-12-24T18:18:51.029Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27474,12 +27474,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 6,
-      "nextAttemptAt": "2026-12-24T18:08:17.173Z",
+      "attempts": 8,
+      "nextAttemptAt": "2026-12-25T00:18:51.029Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T12:08:17.173Z"
+      "processedAt": "2026-12-24T18:18:51.029Z"
     },
     {
       "code": "24GZqX2",
@@ -31071,36 +31071,66 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-24T17:31:47.193Z"
+    },
+    {
+      "code": "xYKGZYM",
+      "title": "سفر با اون پرایدِ سفیدِ امانتیِ همسایه شروع شد",
+      "description": "سفر با اون پرایدِ سفیدِ امانتیِ همسایه شروع شد... ‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌ ᨒ join➛ ̊· · ̊\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "🚗​سفر با اون پرایدِ سفیدِ امانتیِ همسایه شروع شد",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T18:17:53.350Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798136273350,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-24T18:18:48.806Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T18:06:42.274Z",
-    "result": "no_pending_video",
+    "at": "2026-12-24T18:18:51.029Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T18:10:50.648Z",
-      "remainingMs": 268200,
+      "nextAllowedAt": "2026-12-24T18:57:53.350Z",
+      "remainingMs": 2366511,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
-        "todayCount": 33,
+        "todayCount": 34,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T17:30:50.648Z",
-        "nextAllowedAt": "2026-12-24T18:10:50.648Z",
-        "remainingMs": 268200
+        "lastOperationAt": "2026-12-24T18:17:53.350Z",
+        "nextAllowedAt": "2026-12-24T18:57:53.350Z",
+        "remainingMs": 2366511
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "xYKGZYM",
+      "title": "سفر با اون پرایدِ سفیدِ امانتیِ همسایه شروع شد",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
