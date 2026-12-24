@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T05:06:36.807Z",
+  "updatedAt": "2026-12-24T05:20:17.417Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29520,36 +29520,62 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-24T04:39:43.133Z"
+    },
+    {
+      "code": "K5HJpP4",
+      "title": "جادوی سوسیس املت برای شروع روز",
+      "description": "",
+      "submittedAt": "",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798089555132,
+      "sourceOrder": 0,
+      "sources": [
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-24T05:20:17.417Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T05:06:36.807Z",
-    "result": "no_pending_video",
+    "at": "2026-12-24T05:20:17.417Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "discoveredCandidates": 1,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T05:18:49.447Z",
-      "remainingMs": 751200,
+      "nextAllowedAt": "2026-12-24T05:59:16.855Z",
+      "remainingMs": 2361009,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T04:38:49.447Z",
-        "nextAllowedAt": "2026-12-24T05:18:49.447Z",
-        "remainingMs": 751200
+        "lastOperationAt": "2026-12-24T05:19:16.855Z",
+        "nextAllowedAt": "2026-12-24T05:59:16.855Z",
+        "remainingMs": 2361009
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "K5HJpP4",
+      "title": "جادوی سوسیس املت برای شروع روز",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
