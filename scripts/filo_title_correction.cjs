@@ -244,6 +244,7 @@ async function main() {
       return;
     }
 
+    const before = current;
     const snapshot = current.model;
     const token = await getOidcToken();
     const transactionId = 'goushibaaz-title-' + process.env.GITHUB_RUN_ID + '-' + process.env.GITHUB_RUN_ATTEMPT;
@@ -264,7 +265,7 @@ async function main() {
     let verificationError = writeError;
     try {
       verified = await readEditModel(page.request, correction);
-      assertTitleOnlyChange(snapshot, verified, correction.newTitle);
+      assertTitleOnlyChange(before, verified, correction.newTitle);
       verificationError = null;
     } catch (error) {
       verificationError = error;
@@ -280,7 +281,7 @@ async function main() {
       try {
         await putEditModel(page.request, { ...snapshot, jost_save_cards: false });
         const restored = await readEditModel(page.request, correction);
-        assertOriginalRestored(snapshot, restored);
+        assertOriginalRestored(before, restored);
       } catch (rollbackError) {
         throw new Error('CRITICAL_TITLE_CORRECTION_ROLLBACK_FAILED:' + String(rollbackError.message || rollbackError).slice(0, 250));
       }
