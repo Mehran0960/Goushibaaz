@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T03:31:33.119Z",
+  "updatedAt": "2026-12-24T03:37:38.673Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27993,13 +27993,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "ورزشی",
+      "playlistId": "1730225626473283",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T03:37:35.157Z"
     },
     {
       "code": "wjtrmL7",
@@ -28012,13 +28012,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "manual_review",
+      "attempts": 2,
       "nextAttemptAt": null,
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    allow_download: true,\n    can_republish: true,\n    category_id: '1',\n    description: 'اگه مفید بود، #لایک و #فالو یادتون نره ❤✌\\n' +\n...\n    made_for_kids: false,\n+   only_in_filo: 0,\n-   only_in_filo: 1,\n    over18: false,\n    status_id: '1',\n    subtitle_file_name: '',\n   ",
+      "processedAt": "2026-12-24T03:37:38.673Z"
     },
     {
       "code": "t0tsvUC",
@@ -29485,22 +29485,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T03:31:33.119Z",
+    "at": "2026-12-24T03:37:38.673Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 94,
-    "queuedAfter": 92,
+    "queuedBefore": 92,
+    "queuedAfter": 90,
     "assignedThisRun": 0,
-    "alreadyCorrectThisRun": 2,
+    "alreadyCorrectThisRun": 1,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-24T03:57:57.074Z",
-      "remainingMs": 1607992,
+      "remainingMs": 1242185,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -29509,17 +29509,17 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T03:17:57.074Z",
         "nextAllowedAt": "2026-12-24T03:57:57.074Z",
-        "remainingMs": 1607992
+        "remainingMs": 1242185
       }
     },
     "playlistCount": 30,
     "lastVideo": {
-      "code": "vIe3bng",
+      "code": "VTO0q9M",
       "title": "خلاصه بازی بارسلونا - لاس پالماس",
       "playlist": "ورزشی",
       "status": "already_correct",
       "reason": null
     },
-    "error": "filo_edit_write_rejected"
+    "error": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    allow_download: true,\n    can_republish: true,\n    category_id: '1',\n    description: 'اگه مفید بود، #لایک و #فالو یادتون نره ❤✌\\n' +\n...\n    made_for_kids: false,\n+   only_in_filo: 0,\n-   only_in_filo: 1,\n    over18: false,\n    status_id: '1',\n    subtitle_file_name: '',\n   "
   }
 }
