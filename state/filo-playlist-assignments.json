@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T10:01:21.043Z",
+  "updatedAt": "2026-12-24T10:02:59.042Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -4011,13 +4011,13 @@
         "native-ledger",
         "filo-account"
       ],
-      "status": "retry",
-      "attempts": 1,
+      "status": "already_correct",
+      "attempts": 2,
       "nextAttemptAt": null,
       "playlistName": "حیوانات",
       "playlistId": "1729702540570702",
-      "lastError": "source_metadata_topic_reclassification",
-      "processedAt": "2026-12-23T23:11:13.716Z",
+      "lastError": null,
+      "processedAt": "2026-12-24T10:02:57.050Z",
       "sourceTitle": "ولاد-ولاد و نیکی ولاد و نیکیتا برنامه کودک ولاد و نیکی ولاد جعبه های رنگی بازی"
     },
     {
@@ -8798,13 +8798,13 @@
         "native-ledger",
         "filo-account"
       ],
-      "status": "retry",
-      "attempts": 1,
+      "status": "already_correct",
+      "attempts": 2,
       "nextAttemptAt": null,
       "playlistName": "حیوانات",
       "playlistId": "1729702540570702",
-      "lastError": "source_metadata_topic_reclassification",
-      "processedAt": "2026-12-23T22:37:39.361Z",
+      "lastError": null,
+      "processedAt": "2026-12-24T10:02:56.206Z",
       "sourceTitle": "ویدیو: راز زندگی خصوصی | آموزش داستانی درباره حریم خصوصی و احترام | آریزیلا گیمز"
     },
     {
@@ -28082,12 +28082,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 2,
-      "nextAttemptAt": "2026-12-24T09:48:48.593Z",
+      "attempts": 4,
+      "nextAttemptAt": "2026-12-24T16:02:59.041Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T03:48:48.593Z"
+      "lastError": "filo_edit_write_rejected_http_200",
+      "processedAt": "2026-12-24T10:02:59.041Z"
     },
     {
       "code": "n2Bqjaa",
@@ -30799,46 +30799,52 @@
         "filo-account",
         "native-ledger"
       ],
-      "status": "retry",
-      "attempts": 1,
+      "status": "assigned",
+      "attempts": 2,
       "nextAttemptAt": null,
-      "playlistName": "حیوانات",
-      "playlistId": "1729702540570702",
-      "lastError": "source_metadata_topic_reclassification",
-      "processedAt": "2026-12-24T09:24:34.492Z",
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-24T10:02:55.481Z",
       "sourceTitle": "نیما نوب سگ/قسمت جدید/از خفن ترین بانک سرقت کردیم(جی تی ای وی)/پایان فصل ۳"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T10:01:21.043Z",
-    "result": "paused_publication_due",
+    "at": "2026-12-24T10:02:59.042Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 25,
-    "queuedAfter": 4,
-    "assignedThisRun": 0,
-    "alreadyCorrectThisRun": 0,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
+    "alreadyCorrectThisRun": 2,
     "skippedThisRun": 0,
     "publicationWindow": {
-      "pause": true,
-      "reason": "publication_due_approaching",
-      "nextAllowedAt": "2026-12-24T10:02:01.158Z",
-      "remainingMs": 40199,
+      "pause": false,
+      "reason": "publication_window_open",
+      "nextAllowedAt": null,
+      "remainingMs": null,
       "cadence": {
-        "allowed": false,
-        "status": "publication_cooldown",
+        "allowed": true,
+        "status": "allowed",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-24T09:22:01.158Z",
-        "nextAllowedAt": "2026-12-24T10:02:01.158Z",
-        "remainingMs": 40199
+        "nextAllowedAt": null,
+        "remainingMs": 0
       }
     },
     "playlistCount": 30,
-    "resumeAt": "2026-12-24T10:02:01.158Z",
-    "publicationPauseReason": "publication_due_approaching"
+    "lastVideo": {
+      "code": "A9pFbdf",
+      "title": "می دونستی گروه کیدزشو به غیر از اینجا کلی اپلیکیشن باحال داره",
+      "playlist": "حیوانات",
+      "status": "already_correct",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
