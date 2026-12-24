@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T14:37:28.750Z",
+  "updatedAt": "2026-12-24T14:49:56.692Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29716,12 +29716,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 4,
-      "nextAttemptAt": "2026-12-24T14:42:58.219Z",
+      "attempts": 6,
+      "nextAttemptAt": "2026-12-24T20:49:56.692Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T08:42:58.219Z"
+      "lastError": "filo_edit_write_rejected_http_200",
+      "processedAt": "2026-12-24T14:49:56.692Z"
     },
     {
       "code": "xYgSSh2",
@@ -30961,36 +30961,66 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-24T14:09:24.691Z"
+    },
+    {
+      "code": "d2m0Qmc",
+      "title": "تریلر فیلم سینمایی خارجی",
+      "description": "سینمایی که از دل پاریس یخ زده هست بسیار زیبا و دیدنی برام تو کامنت ها بنویسید ( اسم) که اسم فیلم براتون ارسال کنم\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "تریلر فیلم سینمایی خارجی / برای دریافت اسم فیلم تو کامنتا بنویس ( اسم)",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T14:48:59.882Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798123739882,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-24T14:49:54.718Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T14:37:28.750Z",
-    "result": "no_pending_video",
+    "at": "2026-12-24T14:49:56.692Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T14:48:30.994Z",
-      "remainingMs": 680697,
+      "nextAllowedAt": "2026-12-24T15:28:59.882Z",
+      "remainingMs": 2365836,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T14:08:30.994Z",
-        "nextAllowedAt": "2026-12-24T14:48:30.994Z",
-        "remainingMs": 680697
+        "lastOperationAt": "2026-12-24T14:48:59.882Z",
+        "nextAllowedAt": "2026-12-24T15:28:59.882Z",
+        "remainingMs": 2365836
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "d2m0Qmc",
+      "title": "تریلر فیلم سینمایی خارجی",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
