@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T02:26:46.830Z",
+  "updatedAt": "2026-12-24T02:38:41.796Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28810,13 +28810,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "سلامت و زیبایی",
+      "playlistId": "1737143251985554",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T02:38:38.412Z"
     },
     {
       "code": "A1friwR",
@@ -28924,13 +28924,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "manual_review",
+      "attempts": 2,
       "nextAttemptAt": null,
       "playlistName": null,
       "playlistId": null,
-      "lastError": null,
-      "processedAt": null
+      "lastError": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    allow_download: true,\n    can_republish: true,\n    category_id: '8',\n    description: 'جهت حمایت، لایک و فالو فراموش نشه 😉❤✌\\n' +\n...\n    made_for_kids: false,\n+   only_in_filo: 0,\n-   only_in_filo: 1,\n    over18: false,\n    status_id: '1',\n    subtitle_file_name: '',\n    ti",
+      "processedAt": "2026-12-24T02:38:41.796Z"
     },
     {
       "code": "iHOz7q8",
@@ -28962,13 +28962,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "وسیله نقلیه",
+      "playlistId": "1735667096486224",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T02:38:35.988Z"
     },
     {
       "code": "QgKhUjK",
@@ -29095,13 +29095,13 @@
       "sources": [
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "already_correct",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "سیاسی",
+      "playlistId": "1729878755185503",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-24T02:38:33.621Z"
     },
     {
       "code": "Ui6MXyL",
@@ -29444,44 +29444,63 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-24T01:58:00.140Z"
+    },
+    {
+      "code": "WFu3UR3",
+      "title": "درست کردن کیک از انیمیشن حس های درون",
+      "description": "",
+      "submittedAt": "",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798079849898,
+      "sourceOrder": 0,
+      "sources": [
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "آموزشی",
+      "playlistId": "1732908105412314",
+      "lastError": null,
+      "processedAt": "2026-12-24T02:38:32.782Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T02:26:46.830Z",
+    "at": "2026-12-24T02:38:41.796Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 0,
-    "queuedBefore": 137,
-    "queuedAfter": 128,
+    "discoveredCandidates": 1,
+    "queuedBefore": 129,
+    "queuedAfter": 124,
     "assignedThisRun": 3,
-    "alreadyCorrectThisRun": 5,
+    "alreadyCorrectThisRun": 1,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T02:37:07.613Z",
-      "remainingMs": 653489,
+      "nextAllowedAt": "2026-12-24T03:17:31.674Z",
+      "remainingMs": 2360705,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T01:57:07.613Z",
-        "nextAllowedAt": "2026-12-24T02:37:07.613Z",
-        "remainingMs": 653489
+        "lastOperationAt": "2026-12-24T02:37:31.674Z",
+        "nextAllowedAt": "2026-12-24T03:17:31.674Z",
+        "remainingMs": 2360705
       }
     },
     "playlistCount": 30,
     "lastVideo": {
-      "code": "QgKhUjK",
-      "title": "عاقبت هَوَل بودن !",
-      "playlist": "طنز و سرگرمی",
-      "status": "already_correct",
+      "code": "uM0bffd",
+      "title": "نتیجه جراحی زیبایی",
+      "playlist": "سلامت و زیبایی",
+      "status": "assigned",
       "reason": null
     },
-    "error": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    allow_download: true,\n    can_republish: true,\n    category_id: '4',\n    description: 'جهت حمایت، لایک و فالو فراموش نشه 😉❤✌\\n' +\n...\n    made_for_kids: false,\n+   only_in_filo: 0,\n-   only_in_filo: 1,\n    over18: false,\n    status_id: '1',\n    subtitle_file_name: '',\n    ti"
+    "error": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    allow_download: true,\n    can_republish: true,\n    category_id: '8',\n    description: 'جهت حمایت، لایک و فالو فراموش نشه 😉❤✌\\n' +\n...\n    made_for_kids: false,\n+   only_in_filo: 0,\n-   only_in_filo: 1,\n    over18: false,\n    status_id: '1',\n    subtitle_file_name: '',\n    ti"
   }
 }
