@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T13:57:27.902Z",
+  "updatedAt": "2026-12-24T14:09:26.795Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30381,12 +30381,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 4,
-      "nextAttemptAt": "2026-12-24T14:02:05.984Z",
+      "attempts": 6,
+      "nextAttemptAt": "2026-12-24T20:09:26.795Z",
       "playlistName": null,
       "playlistId": null,
-      "lastError": "filo_edit_write_rejected",
-      "processedAt": "2026-12-24T08:02:05.984Z"
+      "lastError": "filo_edit_write_rejected_http_200",
+      "processedAt": "2026-12-24T14:09:26.795Z"
     },
     {
       "code": "GzVK0hM",
@@ -30939,37 +30939,66 @@
       "playlistId": "1729629885389108",
       "lastError": null,
       "processedAt": "2026-12-24T13:29:04.767Z"
+    },
+    {
+      "code": "p7BzsC8",
+      "title": "مینی سریال نبض آخر (قسمت اول)",
+      "description": "مینی سریال نبض آخر (قسمت اول). امیدوارم خوشتون بیاد....!!!!\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "مینی سریال نبض آخر (قسمت اول)",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-24T14:08:30.994Z",
+      "createdAtRaw": "لحظاتی پیش",
+      "priorityMs": 1798121310994,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-24T14:09:24.691Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T13:57:27.902Z",
+    "at": "2026-12-24T14:09:26.795Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-24T14:08:04.448Z",
-      "remainingMs": 658747,
+      "nextAllowedAt": "2026-12-24T14:48:30.994Z",
+      "remainingMs": 2367579,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T13:28:04.448Z",
-        "nextAllowedAt": "2026-12-24T14:08:04.448Z",
-        "remainingMs": 658747
+        "lastOperationAt": "2026-12-24T14:08:30.994Z",
+        "nextAllowedAt": "2026-12-24T14:48:30.994Z",
+        "remainingMs": 2367579
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "p7BzsC8",
+      "title": "مینی سریال نبض آخر (قسمت اول)",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
