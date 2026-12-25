@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T10:06:52.730Z",
+  "updatedAt": "2026-12-25T10:20:41.360Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29279,12 +29279,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 10,
-      "nextAttemptAt": "2026-12-25T10:09:43.307Z",
+      "attempts": 12,
+      "nextAttemptAt": "2026-12-25T16:20:41.359Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T04:09:43.307Z"
+      "processedAt": "2026-12-25T10:20:41.359Z"
     },
     {
       "code": "68uPiv6",
@@ -31577,36 +31577,66 @@
       "playlistId": "1732908105412314",
       "lastError": null,
       "processedAt": "2026-12-25T09:40:15.421Z"
+    },
+    {
+      "code": "Vcvn2b2",
+      "title": "فراگمان اول قسمت چهاردهم سریال اومور اوستا",
+      "description": "فراگمان اول قسمت چهاردهم سریال «اومور اوستا\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "فراگمان اول قسمت چهاردهم سریال اومور اوستا",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T10:19:43.395Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798193983395,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-25T10:20:39.065Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T10:06:52.730Z",
-    "result": "no_pending_video",
+    "at": "2026-12-25T10:20:41.360Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T10:19:15.729Z",
-      "remainingMs": 762730,
+      "nextAllowedAt": "2026-12-25T10:59:43.395Z",
+      "remainingMs": 2365397,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
-        "todayCount": 34,
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T09:39:15.729Z",
-        "nextAllowedAt": "2026-12-25T10:19:15.729Z",
-        "remainingMs": 762730
+        "lastOperationAt": "2026-12-25T10:19:43.395Z",
+        "nextAllowedAt": "2026-12-25T10:59:43.395Z",
+        "remainingMs": 2365397
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "Vcvn2b2",
+      "title": "فراگمان اول قسمت چهاردهم سریال اومور اوستا",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
