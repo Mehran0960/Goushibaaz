@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T08:11:37.822Z",
+  "updatedAt": "2026-12-25T08:19:15.777Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26733,12 +26733,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 10,
-      "nextAttemptAt": "2026-12-25T08:16:25.763Z",
+      "attempts": 12,
+      "nextAttemptAt": "2026-12-25T14:19:15.777Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T02:16:25.763Z"
+      "processedAt": "2026-12-25T08:19:15.777Z"
     },
     {
       "code": "IstqGi7",
@@ -31511,37 +31511,66 @@
       "playlistId": "1729702540570702",
       "lastError": null,
       "processedAt": "2026-12-25T07:38:49.418Z"
+    },
+    {
+      "code": "5ZvGy8N",
+      "title": "سفر خاطره انگیز به دنیای ماشین های مسابقه",
+      "description": "وقتی صحبت از کارتون‌های ماندگار می‌شود، صحبت از داستان لایتنینگ مک‌کوئین است. این سکانس خاص از انیمیشن Cars، ما را به روزهای بی‌دغدغه بچگی می‌برد؛ جایی که هیجان مسابقات و دوستی‌های واقعی در جاده‌های پرماجرا، تمام روح و روان ما را درگیر می‌کرد. تماشای دوباره این لحظات، انگار بازگشت به دوران طلایی کودکی است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "سفر خاطره انگیز به دنیای ماشین های مسابقه",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T08:18:21.257Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798186701257,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "وسیله نقلیه",
+      "playlistId": "1735667096486224",
+      "lastError": null,
+      "processedAt": "2026-12-25T08:19:13.859Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T08:11:37.822Z",
+    "at": "2026-12-25T08:19:15.777Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T08:17:49.079Z",
-      "remainingMs": 391685,
+      "nextAllowedAt": "2026-12-25T08:58:21.257Z",
+      "remainingMs": 2368116,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
-        "todayCount": 34,
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T07:37:49.079Z",
-        "nextAllowedAt": "2026-12-25T08:17:49.079Z",
-        "remainingMs": 391685
+        "lastOperationAt": "2026-12-25T08:18:21.257Z",
+        "nextAllowedAt": "2026-12-25T08:58:21.257Z",
+        "remainingMs": 2368116
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "5ZvGy8N",
+      "title": "سفر خاطره انگیز به دنیای ماشین های مسابقه",
+      "playlist": "وسیله نقلیه",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
