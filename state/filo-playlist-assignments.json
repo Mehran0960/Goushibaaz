@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T01:45:49.724Z",
+  "updatedAt": "2026-12-25T02:08:13.852Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26676,12 +26676,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 8,
-      "nextAttemptAt": "2026-12-25T01:48:08.535Z",
+      "attempts": 10,
+      "nextAttemptAt": "2026-12-25T08:08:13.852Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T19:48:08.535Z"
+      "processedAt": "2026-12-25T02:08:13.852Z"
     },
     {
       "code": "g3Mu4SU",
@@ -31313,37 +31313,66 @@
       "playlistId": "1729629885389108",
       "lastError": null,
       "processedAt": "2026-12-25T01:27:35.577Z"
+    },
+    {
+      "code": "8GwfSFY",
+      "title": "شب یلدا از کجا وارد فرهنگ ایرانیان شد",
+      "description": "شب یلدا از کجا وارد فرهنگ ایرانیان شد؟\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "شب یلدا از کجا وارد فرهنگ ایرانیان شد؟",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T02:07:08.155Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798164428155,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "مناسبتی",
+      "playlistId": "1740513249194829",
+      "lastError": null,
+      "processedAt": "2026-12-25T02:08:11.688Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T01:45:49.724Z",
+    "at": "2026-12-25T02:08:13.852Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T02:06:39.998Z",
-      "remainingMs": 1271761,
+      "nextAllowedAt": "2026-12-25T02:47:08.155Z",
+      "remainingMs": 2358685,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T01:26:39.998Z",
-        "nextAllowedAt": "2026-12-25T02:06:39.998Z",
-        "remainingMs": 1271761
+        "lastOperationAt": "2026-12-25T02:07:08.155Z",
+        "nextAllowedAt": "2026-12-25T02:47:08.155Z",
+        "remainingMs": 2358685
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "8GwfSFY",
+      "title": "شب یلدا از کجا وارد فرهنگ ایرانیان شد",
+      "playlist": "مناسبتی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
