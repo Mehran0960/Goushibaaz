@@ -33,6 +33,7 @@ const validPost = {
   newVideoCode: 'AbCd123',
   publicUrl: 'https://ifilo.net/v/AbCd123',
   status: 'public_verified',
+  sourceTitle: 'عنوان اصلی برای مخاطب یوتیوب',
   repostTitle: 'عنوان آزمایشی برای ویدئوی گوشی‌باز',
   repostDescription: 'توضیحات آزمایشی',
   feedTagLabel: 'طنز',
