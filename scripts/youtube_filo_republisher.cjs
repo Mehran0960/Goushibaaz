@@ -613,6 +613,7 @@ module.exports = {
   TARGET_HANDLE,
   TARGET_CHANNEL_ID,
   parseCredentials,
+  parseSsrVideoData,
   safeFiloPageUrl,
   selectPost,
   buildYouTubeMetadata,
