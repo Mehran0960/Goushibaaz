@@ -11,6 +11,7 @@ const {
   isAllowedFiloMediaUrl,
   mediaKind,
   createLedger,
+  recordSourceFailure,
   parseSsrVideoData
 } = require('./youtube_filo_republisher.cjs');
 
@@ -57,8 +58,33 @@ const afterOne = selectPost(sourceState, { items: [{ filoVideoCode: 'NewPost1' }
 assert.equal(afterOne.newVideoCode, 'NewPost2');
 assert.equal(selectPost(sourceState, { items: [] }, baseline, Date.parse('2026-12-25T03:01:00.000Z')), null);
 
+const retryLedger = {
+  items: [],
+  failures: {
+    NewPost1: {
+      attempts: 1,
+      nextRetryAt: '2026-12-25T04:30:00.000Z'
+    }
+  }
+};
+assert.equal(
+  selectPost(sourceState, retryLedger, baseline, Date.parse('2026-12-25T04:00:00.000Z')).newVideoCode,
+  'NewPost2',
+  'a temporarily unavailable source must not block later YouTube candidates'
+);
+assert.equal(
+  selectPost(sourceState, retryLedger, baseline, Date.parse('2026-12-25T04:31:00.000Z')).newVideoCode,
+  'NewPost1',
+  'the failed source must become eligible again after its backoff'
+);
+recordSourceFailure(retryLedger, validPost, new Error('temporary CDN error'), Date.parse('2026-12-25T04:00:00.000Z'));
+assert.equal(retryLedger.failures.AbCd123.attempts, 1);
+assert.equal(retryLedger.failures.AbCd123.nextRetryAt, '2026-12-25T04:10:00.000Z');
+
 const metadata = buildYouTubeMetadata(validPost);
-assert.equal(metadata.snippet.title, validPost.repostTitle);
+assert.equal(metadata.snippet.title, validPost.sourceTitle);
+assert.match(metadata.snippet.description, /کانال گوشی‌باز را دنبال کنید/);
+assert.doesNotMatch(metadata.snippet.description, /فیلو/i);
 assert.equal(metadata.snippet.categoryId, '24');
 assert.equal(metadata.status.privacyStatus, 'public');
 assert.equal(metadata.status.selfDeclaredMadeForKids, false);
@@ -87,5 +113,6 @@ const ledger = createLedger();
 assert.equal(ledger.targetHandle, '@gushibaaz');
 assert.equal(ledger.targetChannelId, 'UC98J6frB2O9ihBAW0AdEQog');
 assert.deepEqual(ledger.items, []);
+assert.deepEqual(ledger.failures, {});
 
 console.log('YOUTUBE_FILO_REPUBLISHER_TESTS_OK');
