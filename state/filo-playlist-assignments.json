@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T15:48:10.794Z",
+  "updatedAt": "2026-12-25T16:06:35.354Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29260,12 +29260,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 12,
-      "nextAttemptAt": "2026-12-25T15:46:35.392Z",
+      "attempts": 14,
+      "nextAttemptAt": "2026-12-25T22:06:35.354Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T09:46:35.392Z"
+      "processedAt": "2026-12-25T16:06:35.354Z"
     },
     {
       "code": "uXldMtn",
@@ -31778,22 +31778,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T15:48:10.794Z",
+    "at": "2026-12-25T16:06:35.354Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T16:27:15.484Z",
-      "remainingMs": 2368737,
+      "remainingMs": 1264124,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31802,17 +31802,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T15:47:15.484Z",
         "nextAllowedAt": "2026-12-25T16:27:15.484Z",
-        "remainingMs": 2368737
+        "remainingMs": 1264124
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "9d2z9q8",
-      "title": "مستند آشپزی در طبیعت",
-      "playlist": "فیلم و سریال",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
