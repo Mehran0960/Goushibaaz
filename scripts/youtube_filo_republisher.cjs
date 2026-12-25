@@ -558,65 +558,96 @@ async function downloadFiloMedia(post, workDir) {
     console.log('YOUTUBE_SOURCE_SESSION_VERIFIED ' + JSON.stringify(login));
 
     const sourceCode = String(post.sourceCode || post.newVideoCode);
-    // Use Filo's own authenticated republish-detail API first. This avoids
-    // depending on a public page that may return geo-restriction 403 responses.
-    const detailResult = await page.evaluate(async code => {
-      const response = await fetch('/api/v1/republish/' + encodeURIComponent(code), {
-        method: 'GET',
-        credentials: 'include',
-        referrer: location.origin + '/republish/' + encodeURIComponent(code),
-        referrerPolicy: 'same-origin',
-        headers: { 'Accept': 'application/json', 'X-Requested-With': 'XMLHttpRequest' },
-        cache: 'no-store',
-        signal: AbortSignal.timeout(7000)
-      });
-      return { status: response.status, body: await response.text() };
-    }, sourceCode);
-    if (!detailResult || detailResult.status !== 200) {
-      throw new Error('filo_republish_detail_http_' + (detailResult ? detailResult.status : 'no_response'));
+    let detailDirectUrl = null;
+    let detailStatus = null;
+
+    // A previously published Filo video may no longer be eligible for
+    // /api/v1/republish/{sourceCode}. It is already public_verified, so try
+    // its public page before treating a 403 as a media failure.
+    try {
+      const detailResult = await page.evaluate(async code => {
+        const response = await fetch('/api/v1/republish/' + encodeURIComponent(code), {
+          method: 'GET',
+          credentials: 'include',
+          referrer: location.origin + '/republish/' + encodeURIComponent(code),
+          referrerPolicy: 'same-origin',
+          headers: { 'Accept': 'application/json', 'X-Requested-With': 'XMLHttpRequest' },
+          cache: 'no-store',
+          signal: AbortSignal.timeout(7000)
+        });
+        return { status: response.status, body: await response.text() };
+      }, sourceCode);
+      detailStatus = detailResult ? detailResult.status : null;
+      if (detailResult && detailResult.status === 200) {
+        let detailPayload;
+        try { detailPayload = JSON.parse(detailResult.body); }
+        catch { throw new Error('filo_republish_detail_invalid_json'); }
+        const detailRoot = detailPayload && detailPayload.data && typeof detailPayload.data === 'object'
+          ? detailPayload.data
+          : detailPayload && detailPayload.r && typeof detailPayload.r === 'object'
+            ? detailPayload.r : detailPayload;
+        const detailVideo = detailRoot && (detailRoot.republish_video || detailRoot.video);
+        if (detailVideo && typeof detailVideo === 'object') {
+          detailDirectUrl = findDirectFiloMediaUrl(detailRoot) || findDirectFiloMediaUrl(detailVideo);
+          console.log('YOUTUBE_SOURCE_DETAIL_VERIFIED ' + JSON.stringify({
+            sourceCode,
+            videoFields: Object.keys(detailVideo).slice(0, 24),
+            directMediaUrlFound: Boolean(detailDirectUrl)
+          }));
+        }
+      } else {
+        console.log('YOUTUBE_REPUBLISH_DETAIL_UNAVAILABLE ' + JSON.stringify({ status: detailStatus }));
+      }
+    } catch (error) {
+      console.log('YOUTUBE_REPUBLISH_DETAIL_FALLBACK ' + String(error && error.message || error).slice(0, 220));
     }
-    let detailPayload;
-    try { detailPayload = JSON.parse(detailResult.body); }
-    catch { throw new Error('filo_republish_detail_invalid_json'); }
-    const detailRoot = detailPayload && detailPayload.data && typeof detailPayload.data === 'object'
-      ? detailPayload.data
-      : detailPayload && detailPayload.r && typeof detailPayload.r === 'object'
-        ? detailPayload.r : detailPayload;
-    const detailVideo = detailRoot && (detailRoot.republish_video || detailRoot.video);
-    if (!detailVideo || typeof detailVideo !== 'object') {
-      throw new Error('filo_republish_detail_video_missing');
-    }
-    const detailDirectUrl = findDirectFiloMediaUrl(detailRoot) || findDirectFiloMediaUrl(detailVideo);
-    console.log('YOUTUBE_SOURCE_DETAIL_VERIFIED ' + JSON.stringify({
-      sourceCode,
-      videoFields: Object.keys(detailVideo).slice(0, 24),
-      directMediaUrlFound: Boolean(detailDirectUrl)
-    }));
 
     let mediaPageUrl = pageUrl;
     let ssr = null;
-    let mediaInfo = { kind: 'direct', url: detailDirectUrl, duration: 0 };
-    if (!detailDirectUrl) {
+    let mediaInfo = detailDirectUrl
+      ? { kind: 'direct', url: detailDirectUrl, duration: 0 }
+      : null;
+
+    if (!mediaInfo) {
       const pageResponse = await page.goto(pageUrl, {
         waitUntil: 'domcontentloaded',
         timeout: 30000
       });
-      ssr = await page.evaluate(() => window.__SSR_VIDEO__ || null).catch(() => null);
-      if (!pageResponse || pageResponse.status() >= 400 || !ssr || !ssr.videoUrl) {
-        mediaPageUrl = FILO_BASE + '/republish/' + encodeURIComponent(sourceCode);
-        const republishResponse = await page.goto(mediaPageUrl, {
-          waitUntil: 'domcontentloaded',
-          timeout: 30000
-        });
-        await page.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {});
-        await page.waitForTimeout(1200);
+      if (pageResponse && pageResponse.status() < 400) {
+        await page.waitForLoadState('networkidle', { timeout: 7000 }).catch(() => {});
+        await page.waitForTimeout(500);
         ssr = await page.evaluate(() => window.__SSR_VIDEO__ || null).catch(() => null);
-        if (!republishResponse || republishResponse.status() >= 400) {
-          throw new Error('filo_authenticated_video_page_http_' + (republishResponse ? republishResponse.status() : 'no_response'));
+        try {
+          mediaInfo = await extractMediaUrl(page, mediaPageUrl, []);
+        } catch (error) {
+          console.log('YOUTUBE_PUBLIC_PAGE_MEDIA_UNAVAILABLE ' + String(error && error.message || error).slice(0, 220));
         }
+      } else {
+        console.log('YOUTUBE_PUBLIC_PAGE_UNAVAILABLE ' + JSON.stringify({
+          status: pageResponse ? pageResponse.status() : null
+        }));
       }
+    }
+
+    if (!mediaInfo) {
+      mediaPageUrl = FILO_BASE + '/republish/' + encodeURIComponent(sourceCode);
+      const republishResponse = await page.goto(mediaPageUrl, {
+        waitUntil: 'domcontentloaded',
+        timeout: 30000
+      });
+      await page.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {});
+      await page.waitForTimeout(800);
+      if (!republishResponse || republishResponse.status() >= 400) {
+        throw new Error('filo_media_pages_unavailable:' + JSON.stringify({
+          publicPageStatus: null,
+          republishPageStatus: republishResponse ? republishResponse.status() : null,
+          republishDetailStatus: detailStatus
+        }));
+      }
+      ssr = await page.evaluate(() => window.__SSR_VIDEO__ || null).catch(() => null);
       mediaInfo = await extractMediaUrl(page, mediaPageUrl, []);
     }
+
     const pageIdentity = await page.evaluate(() => ({
       videoCode: String((window.__SSR_VIDEO__ || {}).videoCode || '')
     })).catch(() => ({ videoCode: '' }));
@@ -625,23 +656,45 @@ async function downloadFiloMedia(post, workDir) {
       throw new Error('filo_authenticated_video_code_mismatch');
     }
 
-    const directUrl = String(detailDirectUrl || (ssr && ssr.videoUrl) ||
-      (mediaInfo.kind === 'direct' ? mediaInfo.url : '')).trim();
-    if (!directUrl || !isAllowedFiloMediaUrl(directUrl) || mediaKind(directUrl, 'video/mp4') !== 'direct') {
-      throw new Error('filo_authenticated_direct_mp4_url_missing_or_invalid');
+    const selectedUrl = String(detailDirectUrl || (ssr && ssr.videoUrl) || (mediaInfo && mediaInfo.url) || '').trim();
+    if (!selectedUrl || !isAllowedFiloMediaUrl(selectedUrl)) {
+      throw new Error('filo_media_url_missing_or_untrusted');
+    }
+    const selectedKind = mediaKind(selectedUrl, mediaInfo && mediaInfo.contentType || '');
+    if (!['direct', 'hls'].includes(selectedKind)) {
+      throw new Error('filo_media_kind_unsupported:' + String(selectedKind || 'unknown'));
     }
 
     const rawPath = path.join(workDir, 'filo-source.mp4');
     const finalPath = path.join(workDir, 'youtube-upload.mp4');
     const cookies = await context.cookies();
-    const bytes = await downloadDirect(directUrl, rawPath, {
-      'user-agent': USER_AGENT,
-      referer: mediaPageUrl,
-      accept: '*/*',
-      cookie: cookiesForUrl(cookies, directUrl)
-    });
-    const probe = probeMedia(rawPath);
-    fs.copyFileSync(rawPath, finalPath);
+    let bytes;
+    if (selectedKind === 'direct') {
+      bytes = await downloadDirect(selectedUrl, rawPath, {
+        'user-agent': USER_AGENT,
+        referer: mediaPageUrl,
+        accept: '*/*',
+        cookie: cookiesForUrl(cookies, selectedUrl)
+      });
+      fs.copyFileSync(rawPath, finalPath);
+    } else {
+      const cookieHeader = cookiesForUrl(cookies, selectedUrl);
+      const requestHeaders = [
+        'Referer: ' + mediaPageUrl,
+        'User-Agent: ' + USER_AGENT,
+        ...(cookieHeader ? ['Cookie: ' + cookieHeader] : [])
+      ].join('\r\n') + '\r\n';
+      runFfmpeg([
+        '-y', '-hide_banner', '-loglevel', 'error',
+        '-headers', requestHeaders,
+        '-i', selectedUrl,
+        '-c', 'copy',
+        '-movflags', '+faststart',
+        finalPath
+      ], 'filo_hls_download_failed');
+    }
+
+    const probe = probeMedia(finalPath);
     const stat = fs.statSync(finalPath);
     if (stat.size < 50000 || stat.size > MAX_MEDIA_BYTES) {
       throw new Error('youtube_upload_file_size_invalid');
@@ -657,9 +710,9 @@ async function downloadFiloMedia(post, workDir) {
       durationSeconds: probe.durationSeconds || Number(ssr && ssr.duration) || mediaInfo.duration || null,
       width: probe.width,
       height: probe.height,
-      sourceKind: 'direct',
-      sourceHost: new URL(directUrl).hostname,
-      sourceVideoCode: String((ssr && ssr.videoCode) || post.sourceCode || post.newVideoCode),
+      sourceKind: selectedKind === 'hls' ? 'hls_transcoded_container' : 'direct',
+      sourceHost: new URL(selectedUrl).hostname,
+      sourceVideoCode: String((ssr && ssr.videoCode) || post.newVideoCode),
       accessRoute: mediaPageUrl.includes('/republish/') ? 'authenticated_republish_page' : 'public_video_page'
     };
   } finally {
