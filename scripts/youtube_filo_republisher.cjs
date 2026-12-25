@@ -59,11 +59,18 @@ function safeFiloPageUrl(post) {
 function selectPost(sourceState, ledger, baselineAt, now = Date.now(), includeBaseline = false) {
   const posts = Array.isArray(sourceState && sourceState.posts) ? sourceState.posts : [];
   const items = Array.isArray(ledger && ledger.items) ? ledger.items : [];
+  const failures = ledger && ledger.failures && typeof ledger.failures === 'object'
+    ? ledger.failures : {};
   const known = new Set(items.map(item => String(item.filoVideoCode || '')).filter(Boolean));
   const baseline = Date.parse(baselineAt || '1970-01-01T00:00:00.000Z');
   const eligible = posts.filter(post => {
-    if (!post || post.status !== 'public_verified' || !post.newVideoCode || !post.repostTitle) return false;
-    if (known.has(String(post.newVideoCode))) return false;
+    if (!post || post.status !== 'public_verified' || !post.newVideoCode ||
+        !(post.youtubeTitle || post.sourceTitle || post.repostTitle)) return false;
+    const code = String(post.newVideoCode);
+    if (known.has(code)) return false;
+    const failure = failures[code];
+    const retryAt = Date.parse(failure && failure.nextRetryAt || '');
+    if (Number.isFinite(retryAt) && retryAt > now) return false;
     const submittedAt = Date.parse(post.submittedAt || post.verifiedAt || '');
     if (!Number.isFinite(submittedAt) || submittedAt > now) return false;
     if (!includeBaseline && submittedAt <= baseline) return false;
@@ -74,16 +81,45 @@ function selectPost(sourceState, ledger, baselineAt, now = Date.now(), includeBa
   return eligible[0] || null;
 }
 
+function recordSourceFailure(ledger, post, error, now = Date.now()) {
+  if (!ledger.failures || typeof ledger.failures !== 'object') ledger.failures = {};
+  const code = String(post && post.newVideoCode || '');
+  if (!code) return;
+  const previous = ledger.failures[code] || {};
+  const attempts = Math.max(0, Number(previous.attempts) || 0) + 1;
+  const backoffMinutes = [10, 30, 120, 360, 1440][Math.min(attempts - 1, 4)];
+  const safeError = String(error && error.message || error || 'unknown_source_error')
+    .replace(/[\r\n]+/g, ' ').slice(0, 500);
+  const nextRetryAt = new Date(now + backoffMinutes * 60 * 1000).toISOString();
+  ledger.failures[code] = {
+    attempts,
+    lastAttemptAt: new Date(now).toISOString(),
+    nextRetryAt,
+    lastError: safeError
+  };
+  ledger.lastOutcome = {
+    status: 'source_download_retry_scheduled',
+    filoVideoCode: code,
+    attempts,
+    nextRetryAt,
+    error: safeError
+  };
+}
 function clampText(value, maxLength) {
   return Array.from(String(value || '').replace(/\s+/g, ' ').trim()).slice(0, maxLength).join('');
 }
 
 function buildYouTubeMetadata(post) {
-  const title = clampText(post.repostTitle || post.sourceTitle, 100);
+  const title = clampText(post.youtubeTitle || post.sourceTitle || post.repostTitle, 100);
   if (!title) throw new Error('youtube_title_missing');
-  const description = String(post.repostDescription || post.repostTitle || title)
-    .replace(/\r\n/g, '\n').trim().slice(0, 5000);
-  const labels = [post.feedTagLabel, 'گوشی‌باز']
+
+  // Never reuse Filo's caption or CTA on YouTube.
+  const description = [
+    title,
+    '',
+    'برای ویدئوهای بیشتر، کانال گوشی‌باز را دنبال کنید.'
+  ].join('\n').slice(0, 5000);
+  const labels = [post.feedTagLabel, post.topicSelectionTopic, 'گوشی‌باز']
     .map(value => clampText(value, 60)).filter(Boolean);
   return {
     snippet: {
@@ -99,7 +135,6 @@ function buildYouTubeMetadata(post) {
     }
   };
 }
-
 function isAllowedFiloMediaUrl(value) {
   try {
     const url = new URL(value);
@@ -470,6 +505,7 @@ function createLedger() {
     targetChannelId: TARGET_CHANNEL_ID,
     baselineAt: '2026-12-25T02:50:54.000Z',
     items: [],
+    failures: {},
     lastOutcome: null
   };
 }
@@ -487,6 +523,7 @@ async function run() {
     throw new Error('youtube_ledger_target_mismatch');
   }
   if (!Array.isArray(ledger.items)) ledger.items = [];
+  if (!ledger.failures || typeof ledger.failures !== 'object') ledger.failures = {};
 
   const accessToken = await refreshAccessToken(credentials);
   const channel = await verifyTargetChannel(accessToken);
@@ -511,12 +548,22 @@ async function run() {
   const workDir = fs.mkdtempSync(path.join(os.tmpdir(), 'goushibaaz-youtube-'));
   let media;
   try {
-    media = await downloadFiloMedia(post, workDir);
+    try {
+      media = await downloadFiloMedia(post, workDir);
+      if (ledger.failures[code]) delete ledger.failures[code];
+    } catch (error) {
+      recordSourceFailure(ledger, post, error);
+      writeJson(LEDGER_PATH, ledger);
+      console.error('YOUTUBE_SOURCE_RETRY_SCHEDULED ' + JSON.stringify(ledger.failures[code]));
+      throw error;
+    }
     const metadata = buildYouTubeMetadata(post);
     const record = {
       filoVideoCode: code,
       filoPublicUrl: safeFiloPageUrl(post),
       title: metadata.snippet.title,
+      topicKey: clampText(post.topicSelectionTopic || post.feedTagLabel || post.categoryId || 'unclassified', 80),
+      topicLabel: clampText(post.feedTagLabel || '', 60),
       submittedAt: post.submittedAt || post.verifiedAt || null,
       mediaSha256: media.sha256,
       mediaBytes: media.bytes,
@@ -621,5 +668,6 @@ module.exports = {
   isAllowedFiloMediaUrl,
   mediaKind,
   createLedger,
+  recordSourceFailure,
   checkQueue
 };
