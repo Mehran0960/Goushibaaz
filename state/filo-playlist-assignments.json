@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T00:26:39.608Z",
+  "updatedAt": "2026-12-25T00:43:11.497Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27170,12 +27170,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 8,
-      "nextAttemptAt": "2026-12-25T00:27:07.763Z",
+      "attempts": 10,
+      "nextAttemptAt": "2026-12-25T06:43:11.497Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T18:27:07.763Z"
+      "processedAt": "2026-12-25T00:43:11.497Z"
     },
     {
       "code": "7Spvvxf",
@@ -31269,37 +31269,66 @@
       "playlistId": "1732862023354366",
       "lastError": null,
       "processedAt": "2026-12-25T00:02:41.887Z"
+    },
+    {
+      "code": "v3qVOeF",
+      "title": "سکانس طنز سریال پایتخت",
+      "description": "این ویدئو دربارهٔ «سکانس طنز سریال پایتخت / میکس / فیلم / معرفی سریال» است. میکاپ\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "سکانس طنز سریال پایتخت 😂😂😂 / میکس / فیلم / معرفی سریال",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T00:42:07.081Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798159327081,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "سلامت و زیبایی",
+      "playlistId": "1737143251985554",
+      "lastError": null,
+      "processedAt": "2026-12-25T00:43:09.567Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T00:26:39.608Z",
+    "at": "2026-12-25T00:43:11.497Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T00:41:39.074Z",
-      "remainingMs": 923373,
+      "nextAllowedAt": "2026-12-25T01:22:07.081Z",
+      "remainingMs": 2359506,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T00:01:39.074Z",
-        "nextAllowedAt": "2026-12-25T00:41:39.074Z",
-        "remainingMs": 923373
+        "lastOperationAt": "2026-12-25T00:42:07.081Z",
+        "nextAllowedAt": "2026-12-25T01:22:07.081Z",
+        "remainingMs": 2359506
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "v3qVOeF",
+      "title": "سکانس طنز سریال پایتخت",
+      "playlist": "سلامت و زیبایی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
