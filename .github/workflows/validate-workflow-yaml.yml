@@ -50,6 +50,10 @@ jobs:
         with:
           node-version: 22
           package-manager-cache: false
+      - name: Test the independent YouTube publisher and queue policy
+        run: |
+          node --check scripts/youtube_filo_republisher.cjs
+          node scripts/test_youtube_filo_republisher.cjs
       - name: Test the read-only YouTube OAuth channel preflight
         run: |
           node --check scripts/youtube_oauth_preflight.cjs
