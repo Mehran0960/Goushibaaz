@@ -188,8 +188,8 @@ jobs:
           console.log('CONTENT_POLICY_JSON_OK');
           NODE
           check_contains .github/workflows/dispatch-short-publishers.yml '    - cron: "*/5 * * * *"'
-          check_contains scripts/synchronized_scheduler.cjs 'const MIN_DISPATCH_INTERVAL_MINUTES = 10;'
-          check_contains scripts/synchronized_scheduler.cjs 'const MAX_DISPATCH_INTERVAL_MINUTES = 15;'
+          check_contains scripts/synchronized_scheduler.cjs 'const MIN_DISPATCH_INTERVAL_MINUTES = 40;'
+          check_contains scripts/synchronized_scheduler.cjs 'const MAX_DISPATCH_INTERVAL_MINUTES = 40;'
           check_contains .github/workflows/share-filo-links.yml '    - cron: "*/5 * * * *"'
           check_contains scripts/share_filo_links.cjs 'const MIN_INTERVAL_MS = 30 * 60 * 1000;'
           check_contains scripts/synchronized_scheduler.cjs 'const MAX_DESTINATION_STARTS_PER_UTC_DAY = 1200;'
