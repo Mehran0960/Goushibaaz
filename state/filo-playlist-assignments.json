@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T05:30:22.545Z",
+  "updatedAt": "2026-12-25T05:37:08.975Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31448,22 +31448,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T05:30:22.545Z",
-    "result": "processed_videos",
+    "at": "2026-12-25T05:37:08.975Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 0,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T06:09:26.616Z",
-      "remainingMs": 2365632,
+      "remainingMs": 1962241,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31472,16 +31472,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T05:29:26.616Z",
         "nextAllowedAt": "2026-12-25T06:09:26.616Z",
-        "remainingMs": 2365632
+        "remainingMs": 1962241
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "SIiir9p",
-      "title": "آموزش ساخت خانه چوبی زیبا در ماینکرفت",
-      "playlist": "بازی بازی",
-      "status": "assigned",
-      "reason": null
-    }
+    "playlistCount": 30
   }
 }
