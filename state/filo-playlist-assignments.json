@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T02:37:12.032Z",
+  "updatedAt": "2026-12-25T02:48:30.086Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29792,12 +29792,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 8,
-      "nextAttemptAt": "2026-12-25T02:37:32.471Z",
+      "attempts": 10,
+      "nextAttemptAt": "2026-12-25T08:48:30.086Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T20:37:32.471Z"
+      "processedAt": "2026-12-25T02:48:30.086Z"
     },
     {
       "code": "gn3pIzn",
@@ -31335,37 +31335,66 @@
       "playlistId": "1740513249194829",
       "lastError": null,
       "processedAt": "2026-12-25T02:08:11.688Z"
+    },
+    {
+      "code": "WAxjeir",
+      "title": "طنز سم خنده دار - راننده ناشنوا",
+      "description": "این ویدئو دربارهٔ «طنز سم خنده دار - راننده ناشنوا» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "طنز سم خنده دار - راننده ناشنوا",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T02:47:33.992Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798166853992,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
+      "lastError": null,
+      "processedAt": "2026-12-25T02:48:27.839Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T02:37:12.032Z",
+    "at": "2026-12-25T02:48:30.086Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T02:47:08.155Z",
-      "remainingMs": 616653,
+      "nextAllowedAt": "2026-12-25T03:27:33.992Z",
+      "remainingMs": 2367260,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T02:07:08.155Z",
-        "nextAllowedAt": "2026-12-25T02:47:08.155Z",
-        "remainingMs": 616653
+        "lastOperationAt": "2026-12-25T02:47:33.992Z",
+        "nextAllowedAt": "2026-12-25T03:27:33.992Z",
+        "remainingMs": 2367260
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "WAxjeir",
+      "title": "طنز سم خنده دار - راننده ناشنوا",
+      "playlist": "طنز و سرگرمی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
