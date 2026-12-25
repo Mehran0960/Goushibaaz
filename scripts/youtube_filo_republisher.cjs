@@ -584,7 +584,7 @@ async function downloadFiloMedia(post, workDir) {
     if (!detailVideo || typeof detailVideo !== 'object') {
       throw new Error('filo_republish_detail_video_missing');
     }
-    const detailDirectUrl = findDirectFiloMediaUrl(detailVideo);
+    const detailDirectUrl = findDirectFiloMediaUrl(detailRoot) || findDirectFiloMediaUrl(detailVideo);
     console.log('YOUTUBE_SOURCE_DETAIL_VERIFIED ' + JSON.stringify({
       sourceCode,
       videoFields: Object.keys(detailVideo).slice(0, 24),
