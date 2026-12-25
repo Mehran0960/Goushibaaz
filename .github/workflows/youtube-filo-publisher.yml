@@ -63,7 +63,7 @@ jobs:
       - name: Check whether a verified Filo video needs processing
         id: queue
         env:
-          YOUTUBE_MODE: \${{ github.event_name == 'push' && 'dry_run' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'publish') }}
+          YOUTUBE_MODE: ${{ github.event_name == 'push' && 'dry_run' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'publish') }}
         run: node scripts/youtube_filo_republisher.cjs --check-queue
 
       - name: Install isolated media tools only when a video is due
@@ -78,8 +78,8 @@ jobs:
       - name: Cross-publish one newly verified Filo video to the locked Gushibaaz channel
         if: steps.queue.outputs.due == 'true'
         env:
-          YOUTUBE_OAUTH_JSON: \${{ secrets.YOUTUBE_OAUTH_JSON }}
-          YOUTUBE_MODE: \${{ github.event_name == 'push' && 'dry_run' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'publish') }}
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          YOUTUBE_MODE: ${{ github.event_name == 'push' && 'dry_run' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'publish') }}
         run: node scripts/youtube_filo_republisher.cjs
 
       - name: Persist the independent YouTube publication ledger
