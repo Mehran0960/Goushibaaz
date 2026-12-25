@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T08:46:24.625Z",
+  "updatedAt": "2026-12-25T09:00:03.069Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30381,12 +30381,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 10,
-      "nextAttemptAt": "2026-12-25T08:37:12.032Z",
+      "attempts": 12,
+      "nextAttemptAt": "2026-12-25T15:00:03.069Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T02:37:12.032Z"
+      "processedAt": "2026-12-25T09:00:03.069Z"
     },
     {
       "code": "GzVK0hM",
@@ -31533,37 +31533,66 @@
       "playlistId": "1735667096486224",
       "lastError": null,
       "processedAt": "2026-12-25T08:19:13.859Z"
+    },
+    {
+      "code": "HDxgCEz",
+      "title": "زن تک تیرانداز در فیلم امریکایی",
+      "description": "این ویدئو دربارهٔ «زن تک تیرانداز در فیلم امریکایی» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "زن تک تیرانداز در فیلم امریکایی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T08:58:45.829Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798189125829,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-25T09:00:01.033Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T08:46:24.625Z",
+    "at": "2026-12-25T09:00:03.069Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T08:58:21.257Z",
-      "remainingMs": 737030,
+      "nextAllowedAt": "2026-12-25T09:38:45.829Z",
+      "remainingMs": 2346971,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
-        "todayCount": 34,
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T08:18:21.257Z",
-        "nextAllowedAt": "2026-12-25T08:58:21.257Z",
-        "remainingMs": 737030
+        "lastOperationAt": "2026-12-25T08:58:45.829Z",
+        "nextAllowedAt": "2026-12-25T09:38:45.829Z",
+        "remainingMs": 2346971
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "HDxgCEz",
+      "title": "زن تک تیرانداز در فیلم امریکایی",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
