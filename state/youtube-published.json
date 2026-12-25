@@ -5,19 +5,11 @@
   "baselineAt": "2026-12-25T02:50:54.000Z",
   "items": [],
   "lastOutcome": {
-    "status": "dry_run_source_error",
+    "status": "queue_retry_reset_after_source_fallback_fix",
     "target": "@gushibaaz",
     "targetChannelId": "UC98J6frB2O9ihBAW0AdEQog",
-    "filoVideoCode": "PzX2Uy6",
-    "error": "filo_republish_detail_http_403",
-    "checkedAt": "2026-12-25T03:41:19.725Z"
+    "resetAt": "2026-12-25T03:42:21.648Z",
+    "note": "Cleared dry-run-only media probe backoff; HLS/public-page fallback is now enabled."
   },
-  "failures": {
-    "PzX2Uy6": {
-      "attempts": 8,
-      "lastAttemptAt": "2026-12-25T03:40:19.365Z",
-      "nextRetryAt": "2026-12-26T03:40:19.365Z",
-      "lastError": "filo_republish_detail_http_403"
-    }
-  }
+  "failures": {}
 }
