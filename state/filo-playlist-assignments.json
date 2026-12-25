@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T16:46:23.635Z",
+  "updatedAt": "2026-12-25T16:57:53.580Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29184,12 +29184,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 12,
-      "nextAttemptAt": "2026-12-25T16:26:24.439Z",
+      "attempts": 14,
+      "nextAttemptAt": "2026-12-25T22:57:53.580Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T10:26:24.439Z"
+      "processedAt": "2026-12-25T16:57:53.580Z"
     },
     {
       "code": "P9MZt1w",
@@ -31800,11 +31800,11 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T16:46:23.635Z",
+    "at": "2026-12-25T16:57:53.580Z",
     "result": "failed_open_for_publication",
-    "inventoryComplete": false,
-    "accountPagesScanned": 0,
-    "accountRowsSeen": 0,
+    "inventoryComplete": true,
+    "accountPagesScanned": 1,
+    "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 22,
     "queuedAfter": 22,
@@ -31815,18 +31815,19 @@
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T17:07:46.932Z",
-      "remainingMs": 1326539,
+      "remainingMs": 614460,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
-        "todayCount": 35,
+        "todayCount": 34,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T16:27:46.932Z",
         "nextAllowedAt": "2026-12-25T17:07:46.932Z",
-        "remainingMs": 1326539
+        "remainingMs": 614460
       }
     },
-    "error": "filo_login_not_confirmed:{\"loginPageHttpStatus\":200,\"loginApiHttpStatus\":null,\"uploadRouteHttpStatus\":200,\"responseKeys\":[],\"hasSessionCookie\":false,\"cookieNames\":[\"_ga\",\"client_viewport_width\",\"_ga_CD9KMSC3CB\"],\"pageEvidence\":{\"path\":\"/upload\",\"title\":\"بارگذاری ویدیو - فیلو\",\"hasLogoutLink\":false,\"hasPasswordField\":false,\"hasFileInput\":false,\"hasUploadForm\":false,\"loginPrompt\":false,\"accessDenied"
+    "playlistCount": 30,
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
