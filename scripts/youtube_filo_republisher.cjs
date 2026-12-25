@@ -188,10 +188,51 @@ function cookiesForUrl(cookies, urlValue) {
   }).map(cookie => cookie.name + '=' + cookie.value).join('; ');
 }
 
+function parseSsrVideoData(html) {
+  const source = String(html || '');
+  const marker = 'window.__SSR_VIDEO__';
+  const markerIndex = source.indexOf(marker);
+  if (markerIndex < 0) return null;
+  const objectStart = source.indexOf('{', markerIndex + marker.length);
+  if (objectStart < 0) return null;
+  let depth = 0;
+  let inString = false;
+  let escaped = false;
+  for (let index = objectStart; index < source.length; index += 1) {
+    const char = source[index];
+    if (inString) {
+      if (escaped) escaped = false;
+      else if (char === '\\') escaped = true;
+      else if (char === '"') inString = false;
+      continue;
+    }
+    if (char === '"') {
+      inString = true;
+      continue;
+    }
+    if (char === '{') depth += 1;
+    else if (char === '}') {
+      depth -= 1;
+      if (depth === 0) {
+        try {
+          const value = JSON.parse(source.slice(objectStart, index + 1));
+          return value && typeof value === 'object' ? value : null;
+        } catch {
+          return null;
+        }
+      }
+    }
+  }
+  return null;
+}
+
 async function extractMediaUrl(page, pageUrl, responseCandidates) {
   const info = await page.evaluate(() => {
     const video = document.querySelector('#plr video, video');
+    const ssr = window.__SSR_VIDEO__ || {};
     const sources = [];
+    if (ssr.videoUrl) sources.push({ url: ssr.videoUrl, type: 'video/mp4' });
+    if (ssr.streamUrl) sources.push({ url: ssr.streamUrl, type: 'application/x-mpegURL' });
     if (video) {
       if (video.currentSrc) sources.push({ url: video.currentSrc, type: video.getAttribute('type') || '' });
       if (video.src) sources.push({ url: video.src, type: video.getAttribute('type') || '' });
@@ -203,8 +244,8 @@ async function extractMediaUrl(page, pageUrl, responseCandidates) {
       .map(entry => entry.name).filter(Boolean);
     return {
       title: document.title || '',
-      hasVideo: Boolean(video),
-      duration: video && Number.isFinite(video.duration) ? video.duration : null,
+      hasVideo: Boolean(video || ssr.videoUrl || ssr.streamUrl),
+      duration: Number(ssr.duration || video && video.duration) || null,
       sources,
       performanceUrls
     };
@@ -231,7 +272,7 @@ async function extractMediaUrl(page, pageUrl, responseCandidates) {
     }
   }
   const unique = [...new Map(candidates.map(item => [item.url, item])).values()];
-  const priority = { hls: 0, dash: 1, direct: 2 };
+  const priority = { direct: 0, hls: 1, dash: 2 };
   unique.sort((a, b) => priority[a.kind] - priority[b.kind]);
   if (!unique.length) {
     throw new Error('filo_media_stream_not_found; video=' + Boolean(info.hasVideo) +
@@ -277,8 +318,59 @@ function probeMedia(filePath) {
 }
 
 async function downloadFiloMedia(post, workDir) {
-  const { chromium } = require('playwright');
   const pageUrl = safeFiloPageUrl(post);
+  const finalPath = path.join(workDir, 'youtube-upload.mp4');
+  const rawPath = path.join(workDir, 'filo-source.bin');
+  const requestHeaders = {
+    'user-agent': USER_AGENT,
+    referer: pageUrl,
+    accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+  };
+
+  // Prefer Filo's server-rendered direct MP4 URL. This avoids browser startup,
+  // HLS segment assembly, and unnecessary media transcoding for normal videos.
+  try {
+    const pageResponse = await fetch(pageUrl, {
+      headers: requestHeaders,
+      redirect: 'follow',
+      signal: AbortSignal.timeout(45000)
+    });
+    if (!pageResponse.ok) throw new Error('filo_public_page_http_' + pageResponse.status);
+    const finalPageUrl = new URL(pageResponse.url || pageUrl);
+    if (!['ifilo.net', ...[]].includes(finalPageUrl.hostname) &&
+        !finalPageUrl.hostname.endsWith('.ifilo.net')) {
+      throw new Error('filo_public_page_redirect_host_invalid');
+    }
+    const html = await pageResponse.text();
+    const ssr = parseSsrVideoData(html);
+    const directUrl = ssr && String(ssr.videoUrl || '').trim();
+    if (directUrl && isAllowedFiloMediaUrl(directUrl) && mediaKind(directUrl, 'video/mp4') === 'direct') {
+      await downloadDirect(directUrl, rawPath, {
+        'user-agent': USER_AGENT,
+        referer: pageUrl,
+        accept: '*/*'
+      });
+      const probe = probeMedia(rawPath);
+      fs.copyFileSync(rawPath, finalPath);
+      const stat = fs.statSync(finalPath);
+      const sha256 = crypto.createHash('sha256').update(fs.readFileSync(finalPath)).digest('hex');
+      return {
+        filePath: finalPath,
+        bytes: stat.size,
+        sha256,
+        durationSeconds: probe.durationSeconds || Number(ssr.duration) || null,
+        width: probe.width,
+        height: probe.height,
+        sourceKind: 'direct',
+        sourceHost: new URL(directUrl).hostname
+      };
+    }
+  } catch (error) {
+    console.log('YOUTUBE_DIRECT_MEDIA_FAST_PATH_FALLBACK ' +
+      String(error && error.message || error).replace(/[\r\n]+/g, ' ').slice(0, 180));
+  }
+
+  const { chromium } = require('playwright');
   const browser = await chromium.launch({ headless: true });
   let context;
   try {
@@ -317,18 +409,16 @@ async function downloadFiloMedia(post, workDir) {
 
     const media = await extractMediaUrl(page, pageUrl, responseCandidates);
     const cookies = await context.cookies(media.url);
-    const requestHeaders = {
+    const mediaHeaders = {
       'user-agent': USER_AGENT,
       referer: pageUrl,
       accept: '*/*'
     };
     const cookieHeader = cookiesForUrl(cookies, media.url);
-    if (cookieHeader) requestHeaders.cookie = cookieHeader;
+    if (cookieHeader) mediaHeaders.cookie = cookieHeader;
 
-    const rawPath = path.join(workDir, 'filo-source.bin');
-    const finalPath = path.join(workDir, 'youtube-upload.mp4');
     if (media.kind === 'direct') {
-      await downloadDirect(media.url, rawPath, requestHeaders);
+      await downloadDirect(media.url, rawPath, mediaHeaders);
       const probe = probeMedia(rawPath);
       const extension = path.extname(new URL(media.url).pathname).toLowerCase();
       if (extension === '.mp4') {
@@ -341,7 +431,7 @@ async function downloadFiloMedia(post, workDir) {
         ], 'filo_media_mp4_conversion_failed');
       }
     } else {
-      const headerString = Object.entries(requestHeaders).map(([key, value]) =>
+      const headerString = Object.entries(mediaHeaders).map(([key, value]) =>
         key.replace(/(^|-)([a-z])/g, (_, a, b) => a + b.toUpperCase()) + ': ' + value + '\r\n'
       ).join('');
       runFfmpeg([
