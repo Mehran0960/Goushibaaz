@@ -53,14 +53,6 @@ jobs:
           node-version: 22
           package-manager-cache: false
 
-      - name: Install isolated media tools
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
-          npm init -y >/dev/null
-          npm install --no-save playwright >/dev/null
-          npx playwright install --with-deps chromium >/dev/null
-
       - name: Validate YouTube publisher and regression tests
         run: |
           node --check scripts/youtube_filo_republisher.cjs
@@ -68,10 +60,26 @@ jobs:
           node --check scripts/youtube_oauth_preflight.cjs
           node scripts/test_youtube_oauth_preflight.cjs
 
-      - name: Cross-publish one newly verified Filo video to the locked Gushibaaz channel
+      - name: Check whether a verified Filo video needs processing
+        id: queue
         env:
-          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
-          YOUTUBE_MODE: ${{ github.event_name == 'push' && 'dry_run' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'publish') }}
+          YOUTUBE_MODE: \${{ github.event_name == 'push' && 'dry_run' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'publish') }}
+        run: node scripts/youtube_filo_republisher.cjs --check-queue
+
+      - name: Install isolated media tools only when a video is due
+        if: steps.queue.outputs.due == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          npm init -y >/dev/null
+          npm install --no-save playwright >/dev/null
+          npx playwright install --with-deps chromium >/dev/null
+
+      - name: Cross-publish one newly verified Filo video to the locked Gushibaaz channel
+        if: steps.queue.outputs.due == 'true'
+        env:
+          YOUTUBE_OAUTH_JSON: \${{ secrets.YOUTUBE_OAUTH_JSON }}
+          YOUTUBE_MODE: \${{ github.event_name == 'push' && 'dry_run' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'publish') }}
         run: node scripts/youtube_filo_republisher.cjs
 
       - name: Persist the independent YouTube publication ledger
