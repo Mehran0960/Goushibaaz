@@ -115,9 +115,11 @@ function isAllowedFiloMediaUrl(value) {
 function mediaKind(url, contentType = '') {
   const value = String(url || '').toLowerCase();
   const type = String(contentType || '').toLowerCase();
+  if (/\.(?:ts|m4s|aac)(?:$|[?#])/.test(value) || type.includes('mp2t')) return null;
   if (/\.m3u8(?:$|[?#])/.test(value) || type.includes('mpegurl')) return 'hls';
   if (/\.mpd(?:$|[?#])/.test(value) || type.includes('dash+xml')) return 'dash';
-  if (/\.(?:mp4|m4v|webm|mov)(?:$|[?#])/.test(value) || type.startsWith('video/')) return 'direct';
+  if (/\.(?:mp4|m4v|webm|mov)(?:$|[?#])/.test(value) ||
+      type.startsWith('video/mp4') || type.startsWith('video/webm') || type.startsWith('video/quicktime')) return 'direct';
   return null;
 }
 
