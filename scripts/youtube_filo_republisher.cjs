@@ -564,9 +564,11 @@ async function downloadFiloMedia(post, workDir) {
       const response = await fetch('/api/v1/republish/' + encodeURIComponent(code), {
         method: 'GET',
         credentials: 'include',
+        referrer: location.origin + '/republish/' + encodeURIComponent(code),
+        referrerPolicy: 'same-origin',
         headers: { 'Accept': 'application/json', 'X-Requested-With': 'XMLHttpRequest' },
         cache: 'no-store',
-        signal: AbortSignal.timeout(12000)
+        signal: AbortSignal.timeout(7000)
       });
       return { status: response.status, body: await response.text() };
     }, sourceCode);
