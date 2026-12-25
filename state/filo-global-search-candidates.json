@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-25T16:14:57.737Z",
-  "trendsFetchedAt": "2026-12-25T16:14:14.683Z",
+  "updatedAt": "2026-12-25T16:34:49.217Z",
+  "trendsFetchedAt": "2026-12-25T16:34:06.234Z",
   "trends": [
+    {
+      "title": "ترامپ",
+      "keywords": [
+        "ترامپ"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Fri, 25 Dec 2026 08:00:00 -0800",
+      "ageHours": 0.6
+    },
     {
       "title": "بازیگران سریال خط قرمز",
       "keywords": [
@@ -14,7 +23,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 25 Dec 2026 07:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "قیمت امروز طلا نوبیتکس",
@@ -25,7 +34,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 25 Dec 2026 07:30:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     },
     {
       "title": "امیرحسین حسینزاده",
@@ -33,9 +42,20 @@
         "امیرحسین",
         "حسینزاده"
       ],
-      "traffic": 500,
+      "traffic": 1000,
       "publishedAt": "Fri, 25 Dec 2026 07:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
+    },
+    {
+      "title": "فیلم مرکز تنش",
+      "keywords": [
+        "فیلم",
+        "مرکز",
+        "تنش"
+      ],
+      "traffic": 200,
+      "publishedAt": "Fri, 25 Dec 2026 08:10:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "میرحسین موسوی",
@@ -45,7 +65,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 25 Dec 2026 07:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "محمد جواد حسین نژاد",
@@ -57,7 +77,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 25 Dec 2026 07:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "اسماعیل هنیه",
@@ -67,40 +87,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 25 Dec 2026 07:20:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "وزیر دفاع و پشتیبانی نیروهای مسلح",
-      "keywords": [
-        "وزیر",
-        "دفاع",
-        "پشتیبانی",
-        "نیروهای",
-        "مسلح"
-      ],
-      "traffic": 100,
-      "publishedAt": "Fri, 25 Dec 2026 07:10:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "آزادراه تهران–شمال",
-      "keywords": [
-        "آزادراه",
-        "تهران",
-        "شمال"
-      ],
-      "traffic": 100,
-      "publishedAt": "Fri, 25 Dec 2026 07:10:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "سردار",
-      "keywords": [
-        "سردار"
-      ],
-      "traffic": 100,
-      "publishedAt": "Fri, 25 Dec 2026 07:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.2
     }
   ],
   "queries": {
@@ -1290,31 +1277,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-22T16:05:32.756Z"
     },
-    "the angry birds movie 3 review phone game spinoff runs out of gas as it birdsplains climate crisis": {
-      "query": "The Angry Birds Movie 3 review – phone game spinoff runs out of gas as it birdsplains climate crisis",
-      "normalized": "the angry birds movie 3 review phone game spinoff runs out of gas as it birdsplains climate crisis",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-22T14:44:43.613Z",
-      "lastAttemptAt": "2026-12-22T16:05:32.756Z",
-      "lastError": null,
-      "trendTitle": "angry birds movie 3",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 22 Dec 2026 06:10:00 -0800",
-      "trendKeywords": [
-        "angry",
-        "birds",
-        "movie"
-      ],
-      "lastTrendSeenAt": "2026-12-22T16:24:01.964Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-22T16:05:32.756Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-22T16:05:32.756Z"
-    },
     "کالابرگ": {
       "query": "کالابرگ",
       "normalized": "کالابرگ",
@@ -2294,25 +2256,25 @@
       "query": "تدارک شبکه نمایش برای روز پدر",
       "normalized": "تدارک شبکه نمایش برای روز پدر",
       "nextPage": 1,
-      "complete": true,
+      "complete": false,
       "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-22T18:27:10.287Z",
-      "lastAttemptAt": "2026-12-22T19:35:56.050Z",
+      "lastAttemptAt": null,
       "lastError": null,
-      "trendTitle": "فیلم روز پدر",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Tue, 22 Dec 2026 09:40:00 -0800",
+      "trendTitle": "فیلم مرکز تنش",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 25 Dec 2026 08:10:00 -0800",
       "trendKeywords": [
         "فیلم",
-        "روز",
-        "پدر"
+        "مرکز",
+        "تنش"
       ],
-      "lastTrendSeenAt": "2026-12-22T20:14:14.337Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-22T19:35:56.050Z",
-      "refreshOnly": false,
+      "refreshOnly": true,
       "lastRefreshAt": "2026-12-22T19:35:56.050Z"
     },
     "کوچک ترین تحرکات جنگنده f ۱۵ آمریکایی زیر ذره بین پدافند ایران فیلم": {
@@ -9325,7 +9287,7 @@
         "طلا",
         "نوبیتکس"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T15:52:21.721Z",
@@ -9350,7 +9312,7 @@
         "طلا",
         "نوبیتکس"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T15:52:21.724Z",
@@ -16021,7 +15983,7 @@
         "خط",
         "قرمز"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T16:14:56.401Z",
@@ -18357,26 +18319,25 @@
       "query": "همراه با فیلم‌های آخر هفته تلویزیون؛ از «پدر» تا «نارویک»",
       "normalized": "همراه با فیلم های آخر هفته تلویزیون از پدر تا نارویک",
       "nextPage": 1,
-      "complete": true,
+      "complete": false,
       "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-24T21:57:26.301Z",
-      "lastAttemptAt": "2026-12-25T01:53:14.911Z",
+      "lastAttemptAt": null,
       "lastError": null,
-      "trendTitle": "جدول پخش شبکه سه",
+      "trendTitle": "فیلم مرکز تنش",
       "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 24 Dec 2026 10:50:00 -0800",
+      "trendPublishedAt": "Fri, 25 Dec 2026 08:10:00 -0800",
       "trendKeywords": [
-        "جدول",
-        "پخش",
-        "شبکه",
-        "سه"
+        "فیلم",
+        "مرکز",
+        "تنش"
       ],
-      "lastTrendSeenAt": "2026-12-25T02:14:03.670Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T01:53:14.911Z",
-      "refreshOnly": false,
+      "refreshOnly": true,
       "lastRefreshAt": "2026-12-25T01:53:14.911Z"
     },
     "is ups stock a better buy than a 1 year treasury for 2027": {
@@ -20190,7 +20151,7 @@
         "خط",
         "قرمز"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T16:14:56.401Z",
@@ -22505,13 +22466,13 @@
       "lastAttemptAt": "2026-12-25T15:35:08.682Z",
       "lastError": null,
       "trendTitle": "امیرحسین حسینزاده",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Fri, 25 Dec 2026 07:10:00 -0800",
       "trendKeywords": [
         "امیرحسین",
         "حسینزاده"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T15:35:08.682Z"
@@ -22527,13 +22488,13 @@
       "lastAttemptAt": "2026-12-25T15:35:08.682Z",
       "lastError": null,
       "trendTitle": "امیرحسین حسینزاده",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Fri, 25 Dec 2026 07:10:00 -0800",
       "trendKeywords": [
         "امیرحسین",
         "حسینزاده"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T15:35:08.682Z"
@@ -22625,7 +22586,7 @@
         "مسلح"
       ],
       "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T15:35:08.701Z"
     },
@@ -22650,7 +22611,7 @@
         "مسلح"
       ],
       "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T15:35:08.701Z"
     },
@@ -22673,7 +22634,7 @@
         "شمال"
       ],
       "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T15:35:08.704Z"
     },
@@ -22696,7 +22657,7 @@
         "شمال"
       ],
       "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T15:35:08.704Z"
     },
@@ -22740,7 +22701,7 @@
         "سردار"
       ],
       "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T15:35:08.709Z"
     },
@@ -22761,7 +22722,7 @@
         "سردار"
       ],
       "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T15:35:08.709Z"
     },
@@ -22849,7 +22810,7 @@
         "نوبیتکس"
       ],
       "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T15:52:21.728Z"
     },
@@ -22935,7 +22896,7 @@
         "اسماعیل",
         "هنیه"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T15:52:21.745Z"
@@ -22957,7 +22918,7 @@
         "اسماعیل",
         "هنیه"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T15:52:21.745Z"
@@ -22979,7 +22940,7 @@
         "اسماعیل",
         "هنیه"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T15:52:21.745Z"
@@ -23003,7 +22964,7 @@
         "شمال"
       ],
       "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T15:52:21.745Z"
     },
@@ -23089,7 +23050,7 @@
         "خط",
         "قرمز"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.408Z"
@@ -23105,13 +23066,13 @@
       "lastAttemptAt": "2026-12-25T16:14:56.408Z",
       "lastError": null,
       "trendTitle": "امیرحسین حسینزاده",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Fri, 25 Dec 2026 07:10:00 -0800",
       "trendKeywords": [
         "امیرحسین",
         "حسینزاده"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.408Z"
@@ -23133,7 +23094,7 @@
         "میرحسین",
         "موسوی"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.414Z"
@@ -23155,7 +23116,7 @@
         "میرحسین",
         "موسوی"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.414Z"
@@ -23177,7 +23138,7 @@
         "میرحسین",
         "موسوی"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.414Z"
@@ -23201,7 +23162,7 @@
         "حسین",
         "نژاد"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.414Z"
@@ -23225,7 +23186,7 @@
         "حسین",
         "نژاد"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.414Z"
@@ -23249,7 +23210,7 @@
         "حسین",
         "نژاد"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.414Z"
@@ -23271,9 +23232,108 @@
         "سردار"
       ],
       "lastTrendSeenAt": "2026-12-25T16:14:14.835Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.414Z"
+    },
+    "ترامپ": {
+      "query": "ترامپ",
+      "normalized": "ترامپ",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-25T16:34:06.783Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "ترامپ",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Fri, 25 Dec 2026 08:00:00 -0800",
+      "trendKeywords": [
+        "ترامپ"
+      ],
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
+      "activeInLatestFeed": true
+    },
+    "ولایتی ایران فریب ترامپ و آیزنکوت را نمی خورد": {
+      "query": "ولایتی: ایران فریب ترامپ و آیزنکوت را نمی‌خورد",
+      "normalized": "ولایتی ایران فریب ترامپ و آیزنکوت را نمی خورد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-25T16:34:06.783Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "ترامپ",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Fri, 25 Dec 2026 08:00:00 -0800",
+      "trendKeywords": [
+        "ترامپ"
+      ],
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
+      "activeInLatestFeed": true
+    },
+    "نشست آیزنکوت با نتانیاهو پس از سفر به آمریکا چه کسی در این دیدار حضور داشت": {
+      "query": "نشست آیزنکوت با نتانیاهو پس از سفر به آمریکا/ چه کسی در این دیدار حضور داشت؟",
+      "normalized": "نشست آیزنکوت با نتانیاهو پس از سفر به آمریکا چه کسی در این دیدار حضور داشت",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-25T16:34:06.783Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "ترامپ",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Fri, 25 Dec 2026 08:00:00 -0800",
+      "trendKeywords": [
+        "ترامپ"
+      ],
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
+      "activeInLatestFeed": true
+    },
+    "قیمت سکه و طلا در بازار آزاد ۴ دی ۱۴۰۵": {
+      "query": "قیمت سکه و طلا در بازار آزاد ۴ دی ۱۴۰۵",
+      "normalized": "قیمت سکه و طلا در بازار آزاد ۴ دی ۱۴۰۵",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-25T16:34:06.783Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "قیمت امروز طلا نوبیتکس",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Fri, 25 Dec 2026 07:30:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "طلا",
+        "نوبیتکس"
+      ],
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
+      "activeInLatestFeed": true
+    },
+    "فیلم مرکز تنش": {
+      "query": "فیلم مرکز تنش",
+      "normalized": "فیلم مرکز تنش",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-25T16:34:06.783Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "فیلم مرکز تنش",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 25 Dec 2026 08:10:00 -0800",
+      "trendKeywords": [
+        "فیلم",
+        "مرکز",
+        "تنش"
+      ],
+      "lastTrendSeenAt": "2026-12-25T16:34:06.783Z",
+      "activeInLatestFeed": true
     }
   },
   "items": {
