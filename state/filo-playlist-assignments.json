@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T03:57:25.767Z",
+  "updatedAt": "2026-12-25T04:09:43.308Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29279,12 +29279,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 8,
-      "nextAttemptAt": "2026-12-25T04:01:11.345Z",
+      "attempts": 10,
+      "nextAttemptAt": "2026-12-25T10:09:43.307Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T22:01:11.345Z"
+      "processedAt": "2026-12-25T04:09:43.307Z"
     },
     {
       "code": "68uPiv6",
@@ -31379,36 +31379,66 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-25T03:28:50.572Z"
+    },
+    {
+      "code": "DwyGPAv",
+      "title": "طنز احسان هاپفول - هوش مصنوعی",
+      "description": "این ویدئو دربارهٔ «طنز احسان هاپفول - هوش مصنوعی» است. طنز احسان هاپفول - هوش مصنوعی\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "طنز احسان هاپفول - هوش مصنوعی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T04:08:30.700Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798171710700,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
+      "lastError": null,
+      "processedAt": "2026-12-25T04:09:41.476Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T03:57:25.767Z",
-    "result": "no_pending_video",
+    "at": "2026-12-25T04:09:43.308Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T04:08:00.807Z",
-      "remainingMs": 654160,
+      "nextAllowedAt": "2026-12-25T04:48:30.700Z",
+      "remainingMs": 2350689,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T03:28:00.807Z",
-        "nextAllowedAt": "2026-12-25T04:08:00.807Z",
-        "remainingMs": 654160
+        "lastOperationAt": "2026-12-25T04:08:30.700Z",
+        "nextAllowedAt": "2026-12-25T04:48:30.700Z",
+        "remainingMs": 2350689
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "DwyGPAv",
+      "title": "طنز احسان هاپفول - هوش مصنوعی",
+      "playlist": "طنز و سرگرمی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
