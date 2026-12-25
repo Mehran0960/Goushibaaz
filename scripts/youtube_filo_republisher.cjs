@@ -15,7 +15,7 @@ const SOURCE_STATE_PATH = path.join('state', 'filo-native-republished.json');
 const LEDGER_PATH = path.join('state', 'youtube-published.json');
 const OUTPUT_DIR = path.join('out', 'youtube-publisher');
 const MAX_MEDIA_BYTES = 500 * 1024 * 1024;
-const USER_AGENT = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36';
+const USER_AGENT = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/129 Safari/537.36';
 
 function normalizeHandle(value) {
   return String(value || '').trim().replace(/^@/, '').toLowerCase();
