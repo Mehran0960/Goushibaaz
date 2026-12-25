@@ -1,11 +1,8 @@
 {
   "version": 2,
   "ranking_version": "goushibaaz_trend_intelligence_v1_trendsuploader_adapted",
-  "updated_at": "2026-12-25T18:42:31.847324+00:00",
-  "queries": [
-    "site:vkvideo.ru/video/ (فارسی OR ایرانی OR Persian OR Farsi) (ویدیو OR کلیپ OR طنز OR مهارت)",
-    "site:vimeo.com/ (short film OR amazing skill OR nature OR satisfying process) video"
-  ],
+  "updated_at": "2026-12-25T21:15:24.963412+00:00",
+  "status": "public_telegram_repost_and_bing_fallback",
   "count": 500,
   "quota_ledger": {
     "firecrawl_month": "2026-12",
@@ -13,12 +10,12 @@
     "firecrawl_monthly_credit_budget": 800,
     "firecrawl_reserved_credits": 200,
     "youtube_day": "2026-12-25",
-    "youtube_search_calls_used": 6,
+    "youtube_search_calls_used": 7,
     "youtube_daily_search_budget": 30,
     "youtube_searches_per_run": 1,
     "youtube_search_interval_seconds": 2880,
-    "youtube_search_last_at": "2026-12-25T18:42:31.847324+00:00",
-    "updated_at": "2026-12-25T18:42:31.847324+00:00"
+    "youtube_search_last_at": "2026-12-25T21:15:24.963412+00:00",
+    "updated_at": "2026-12-25T21:15:24.963412+00:00"
   },
   "items": [
     {
@@ -309,7 +306,9 @@
       "growth_priority_metric": 3597404.5,
       "combined_engagement_velocity_per_hour": 25072.32,
       "cumulative_social_engagement": 1207052,
-      "growth_priority_acceleration_per_hour2": 85447.3
+      "growth_priority_acceleration_per_hour2": 85447.3,
+      "last_views": 189622762,
+      "last_seen_at": "2026-12-25T18:42:31.847324+00:00"
     },
     {
       "id": "bbae49a61663671e301dea41a71bad889f093eb78607e71b2d39b09eb8974ca4",
@@ -2159,228 +2158,6 @@
       "last_seen_at": "2026-12-19T05:07:40.110287+00:00"
     },
     {
-      "id": "7badc5b34d4e2fc988412941b4d311700f9d2425271fbb7787fd62a9701dbb41",
-      "url": "https://www.youtube.com/watch?v=_ZUqEla8nko",
-      "title": "Guess The Flag",
-      "description": "",
-      "platform": "youtube",
-      "source": "youtube_global_chart",
-      "metric_evidence": "native_youtube_api_statistics",
-      "views": 243259458,
-      "likes": 3622645,
-      "comments": 24032,
-      "shares": 0,
-      "published_at": "2026-12-19T17:00:17Z",
-      "age_hours": 145.70412425666666,
-      "duration_seconds": 54,
-      "discovered_at": "2026-12-25T18:42:31.847324+00:00",
-      "chart_region": "CA",
-      "chart_category": "entertainment",
-      "chart_rank": 6,
-      "chart_regions": [
-        "CA"
-      ],
-      "chart_region_count": 1,
-      "chart_average_rank": 6.0,
-      "likes_history": [
-        {
-          "observed_at": "2026-12-24T18:42:48.905530+00:00",
-          "likes": 3554986
-        },
-        {
-          "observed_at": "2026-12-24T21:35:19.386852+00:00",
-          "likes": 3559570
-        },
-        {
-          "observed_at": "2026-12-25T00:13:50.397363+00:00",
-          "likes": 3562474
-        },
-        {
-          "observed_at": "2026-12-25T01:52:21.113603+00:00",
-          "likes": 3564132
-        },
-        {
-          "observed_at": "2026-12-25T08:39:57.639328+00:00",
-          "likes": 3584797
-        },
-        {
-          "observed_at": "2026-12-25T11:30:07.817396+00:00",
-          "likes": 3593401
-        },
-        {
-          "observed_at": "2026-12-25T15:59:26.421388+00:00",
-          "likes": 3614312
-        },
-        {
-          "observed_at": "2026-12-25T18:42:31.847324+00:00",
-          "likes": 3622645
-        }
-      ],
-      "likes_velocity_per_hour": 3065.66,
-      "likes_velocity_kind": "observed",
-      "likes_delta_last_interval": 8333,
-      "likes_measurement_interval_hours": 2.718,
-      "likes_acceleration_per_hour2": -442.13,
-      "comments_history": [
-        {
-          "observed_at": "2026-12-24T18:42:48.905530+00:00",
-          "comments": 23090
-        },
-        {
-          "observed_at": "2026-12-24T21:35:19.386852+00:00",
-          "comments": 23167
-        },
-        {
-          "observed_at": "2026-12-25T00:13:50.397363+00:00",
-          "comments": 23204
-        },
-        {
-          "observed_at": "2026-12-25T01:52:21.113603+00:00",
-          "comments": 23231
-        },
-        {
-          "observed_at": "2026-12-25T08:39:57.639328+00:00",
-          "comments": 23513
-        },
-        {
-          "observed_at": "2026-12-25T11:30:07.817396+00:00",
-          "comments": 23633
-        },
-        {
-          "observed_at": "2026-12-25T15:59:26.421388+00:00",
-          "comments": 23897
-        },
-        {
-          "observed_at": "2026-12-25T18:42:31.847324+00:00",
-          "comments": 24032
-        }
-      ],
-      "comments_velocity_per_hour": 49.67,
-      "comments_velocity_kind": "observed",
-      "comments_delta_last_interval": 135,
-      "comments_measurement_interval_hours": 2.718,
-      "comments_acceleration_per_hour2": -2.54,
-      "views_history": [
-        {
-          "observed_at": "2026-12-24T18:42:48.905530+00:00",
-          "views": 238342867
-        },
-        {
-          "observed_at": "2026-12-24T21:35:19.386852+00:00",
-          "views": 238969333
-        },
-        {
-          "observed_at": "2026-12-25T00:13:50.397363+00:00",
-          "views": 239267107
-        },
-        {
-          "observed_at": "2026-12-25T01:52:21.113603+00:00",
-          "views": 239414547
-        },
-        {
-          "observed_at": "2026-12-25T08:39:57.639328+00:00",
-          "views": 240654912
-        },
-        {
-          "observed_at": "2026-12-25T11:30:07.817396+00:00",
-          "views": 241359940
-        },
-        {
-          "observed_at": "2026-12-25T15:59:26.421388+00:00",
-          "views": 242408285
-        },
-        {
-          "observed_at": "2026-12-25T18:42:31.847324+00:00",
-          "views": 243259458
-        }
-      ],
-      "metrics_observed_at": "2026-12-25T18:42:31.847324+00:00",
-      "views_velocity_per_hour": 313141.48,
-      "views_velocity_kind": "observed",
-      "views_delta_last_interval": 851173,
-      "views_measurement_interval_hours": 2.718,
-      "views_acceleration_per_hour2": 22084.83,
-      "momentum_priority_score": 19.56,
-      "persian_language_signal": false,
-      "language_signal_basis": "no_persian_language_evidence",
-      "language_score_bonus": 0.0,
-      "language_priority_bonus": 0.0,
-      "follow_growth_score": 27.8,
-      "retention_potential_score": 0.5,
-      "youtube_chart_signal_score": 1.6,
-      "retention_evidence_basis": "metadata_proxy_not_measured_watch_time",
-      "watch_time_observed": false,
-      "score_confidence": "high",
-      "content_lane": "unclassified",
-      "hook_signals": [],
-      "news_risk_signal": false,
-      "sensitive_risk_signal": false,
-      "safety_review_signal": false,
-      "compilation_signal": false,
-      "promotional_signal": false,
-      "stale_signal": true,
-      "source_platform": "youtube",
-      "candidate_action": "deprioritize_stale_candidate",
-      "rights_status": "not_assessed",
-      "score_note": "Heuristic triage only; actual follower growth and publication rights are not established by this score.",
-      "distribution_guidance": {
-        "instagram": {
-          "preferred_route": "native_repost_with_original_credit_when_available; otherwise rights-cleared original edit",
-          "do_not_assume": "downloading and re-uploading a public Reel is equivalent to native reposting",
-          "publishing_automation": "not_connected",
-          "policy_reference": "https://about.fb.com/ltam/news/2024/05/ayudando-a-los-creadores-a-encontrar-nuevas-audiencias/",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "tiktok": {
-          "preferred_route": "native reuse feature when available, or rights-cleared original/meaningfully edited post",
-          "do_not_assume": "For You eligibility and permission to publish are the same thing",
-          "publishing_automation": "not_connected; Content Posting API approval and audit may be required",
-          "policy_reference": "https://support.tiktok.com/en/using-tiktok/exploring-videos/how-tiktok-recommends-content",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "youtube": {
-          "preferred_route": "native Remix when available, or an accurately contextualized post using media cleared for the intended use",
-          "do_not_assume": "YouTube Partner Program reused-content rules are a universal ban on posting; direct platform payouts are out of scope here",
-          "publishing_automation": "not_connected; export bundle only; copyright, Community Guidelines, and spam rules still apply",
-          "policy_reference": "https://support.google.com/youtube/answer/2801973",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "telegram": {
-          "preferred_route": "native link/forward when appropriate, or rights-cleared original upload",
-          "do_not_assume": "public availability means permission to copy the media file",
-          "publishing_automation": "Bot API route is opt-in and disabled by default",
-          "policy_reference": "https://core.telegram.org/bots/api#sendvideo",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "aparat": {
-          "preferred_route": "rights-cleared original upload or a supported native share feature",
-          "do_not_assume": "a stable authorized upload API exists until verified",
-          "publishing_automation": "not_connected; export/manual fallback",
-          "policy_reference": "",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "x": {
-          "preferred_route": "native link/share with context, or a distinct localized post",
-          "do_not_assume": "repeated identical automated cross-posts are safe",
-          "publishing_automation": "not_connected",
-          "policy_reference": "https://help.x.com/en/rules-and-policies/authenticity",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        }
-      },
-      "growth_priority_tier": 2,
-      "growth_priority_signal": "observed_view_velocity",
-      "growth_priority_metric": 313141.48,
-      "combined_engagement_velocity_per_hour": 3115.33,
-      "cumulative_social_engagement": 3646677,
-      "growth_priority_acceleration_per_hour2": 22084.83
-    },
-    {
       "id": "6032deef5d8763263e38f8739b3dcabcda1a5fee5b9aa4b8de2d5500448d8084",
       "url": "https://www.youtube.com/watch?v=Y8bWpNz3o8I",
       "title": "Parkour with santa #parkour #christmas #shorts #santa",
@@ -3979,7 +3756,9 @@
       "growth_priority_metric": 196009.67,
       "combined_engagement_velocity_per_hour": 1066.23,
       "cumulative_social_engagement": 755275,
-      "growth_priority_acceleration_per_hour2": 0.0
+      "growth_priority_acceleration_per_hour2": 0.0,
+      "last_views": 102718058,
+      "last_seen_at": "2026-12-25T18:42:31.847324+00:00"
     },
     {
       "id": "2b443342f3af904e689f104bff0e393722076a6676a55da177023149935fc0cd",
@@ -4328,6 +4107,229 @@
       "growth_priority_acceleration_per_hour2": 0.0,
       "last_views": 29636294,
       "last_seen_at": "2026-12-16T17:37:53.860401+00:00"
+    },
+    {
+      "id": "7badc5b34d4e2fc988412941b4d311700f9d2425271fbb7787fd62a9701dbb41",
+      "url": "https://www.youtube.com/watch?v=_ZUqEla8nko",
+      "title": "Guess The Flag",
+      "description": "",
+      "platform": "youtube",
+      "source": "youtube_global_chart",
+      "metric_evidence": "native_youtube_api_statistics",
+      "views": 243706805,
+      "likes": 3626721,
+      "comments": 24104,
+      "shares": 0,
+      "published_at": "2026-12-19T17:00:17Z",
+      "age_hours": 148.2522120588889,
+      "duration_seconds": 54,
+      "discovered_at": "2026-12-25T21:15:24.963412+00:00",
+      "chart_region": "TR",
+      "chart_category": "entertainment",
+      "chart_rank": 6,
+      "chart_regions": [
+        "AU",
+        "TR"
+      ],
+      "chart_region_count": 2,
+      "chart_average_rank": 6.5,
+      "likes_history": [
+        {
+          "observed_at": "2026-12-24T21:35:19.386852+00:00",
+          "likes": 3559570
+        },
+        {
+          "observed_at": "2026-12-25T00:13:50.397363+00:00",
+          "likes": 3562474
+        },
+        {
+          "observed_at": "2026-12-25T01:52:21.113603+00:00",
+          "likes": 3564132
+        },
+        {
+          "observed_at": "2026-12-25T08:39:57.639328+00:00",
+          "likes": 3584797
+        },
+        {
+          "observed_at": "2026-12-25T11:30:07.817396+00:00",
+          "likes": 3593401
+        },
+        {
+          "observed_at": "2026-12-25T15:59:26.421388+00:00",
+          "likes": 3614312
+        },
+        {
+          "observed_at": "2026-12-25T18:42:31.847324+00:00",
+          "likes": 3622645
+        },
+        {
+          "observed_at": "2026-12-25T21:15:24.963412+00:00",
+          "likes": 3626721
+        }
+      ],
+      "likes_velocity_per_hour": 1599.63,
+      "likes_velocity_kind": "observed",
+      "likes_delta_last_interval": 4076,
+      "likes_measurement_interval_hours": 2.548,
+      "likes_acceleration_per_hour2": -556.76,
+      "comments_history": [
+        {
+          "observed_at": "2026-12-24T21:35:19.386852+00:00",
+          "comments": 23167
+        },
+        {
+          "observed_at": "2026-12-25T00:13:50.397363+00:00",
+          "comments": 23204
+        },
+        {
+          "observed_at": "2026-12-25T01:52:21.113603+00:00",
+          "comments": 23231
+        },
+        {
+          "observed_at": "2026-12-25T08:39:57.639328+00:00",
+          "comments": 23513
+        },
+        {
+          "observed_at": "2026-12-25T11:30:07.817396+00:00",
+          "comments": 23633
+        },
+        {
+          "observed_at": "2026-12-25T15:59:26.421388+00:00",
+          "comments": 23897
+        },
+        {
+          "observed_at": "2026-12-25T18:42:31.847324+00:00",
+          "comments": 24032
+        },
+        {
+          "observed_at": "2026-12-25T21:15:24.963412+00:00",
+          "comments": 24104
+        }
+      ],
+      "comments_velocity_per_hour": 28.26,
+      "comments_velocity_kind": "observed",
+      "comments_delta_last_interval": 72,
+      "comments_measurement_interval_hours": 2.548,
+      "comments_acceleration_per_hour2": -8.13,
+      "views_history": [
+        {
+          "observed_at": "2026-12-24T21:35:19.386852+00:00",
+          "views": 238969333
+        },
+        {
+          "observed_at": "2026-12-25T00:13:50.397363+00:00",
+          "views": 239267107
+        },
+        {
+          "observed_at": "2026-12-25T01:52:21.113603+00:00",
+          "views": 239414547
+        },
+        {
+          "observed_at": "2026-12-25T08:39:57.639328+00:00",
+          "views": 240654912
+        },
+        {
+          "observed_at": "2026-12-25T11:30:07.817396+00:00",
+          "views": 241359940
+        },
+        {
+          "observed_at": "2026-12-25T15:59:26.421388+00:00",
+          "views": 242408285
+        },
+        {
+          "observed_at": "2026-12-25T18:42:31.847324+00:00",
+          "views": 243259458
+        },
+        {
+          "observed_at": "2026-12-25T21:15:24.963412+00:00",
+          "views": 243706805
+        }
+      ],
+      "metrics_observed_at": "2026-12-25T21:15:24.963412+00:00",
+      "views_velocity_per_hour": 175561.85,
+      "views_velocity_kind": "observed",
+      "views_delta_last_interval": 447347,
+      "views_measurement_interval_hours": 2.548,
+      "views_acceleration_per_hour2": -52249.45,
+      "momentum_priority_score": 7.56,
+      "persian_language_signal": false,
+      "language_signal_basis": "no_persian_language_evidence",
+      "language_score_bonus": 0.0,
+      "language_priority_bonus": 0.0,
+      "follow_growth_score": 28.1,
+      "retention_potential_score": 0.5,
+      "youtube_chart_signal_score": 2.4,
+      "retention_evidence_basis": "metadata_proxy_not_measured_watch_time",
+      "watch_time_observed": false,
+      "score_confidence": "high",
+      "content_lane": "unclassified",
+      "hook_signals": [],
+      "news_risk_signal": false,
+      "sensitive_risk_signal": false,
+      "safety_review_signal": false,
+      "compilation_signal": false,
+      "promotional_signal": false,
+      "stale_signal": true,
+      "source_platform": "youtube",
+      "candidate_action": "deprioritize_stale_candidate",
+      "rights_status": "not_assessed",
+      "score_note": "Heuristic triage only; actual follower growth and publication rights are not established by this score.",
+      "distribution_guidance": {
+        "instagram": {
+          "preferred_route": "native_repost_with_original_credit_when_available; otherwise rights-cleared original edit",
+          "do_not_assume": "downloading and re-uploading a public Reel is equivalent to native reposting",
+          "publishing_automation": "not_connected",
+          "policy_reference": "https://about.fb.com/ltam/news/2024/05/ayudando-a-los-creadores-a-encontrar-nuevas-audiencias/",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "tiktok": {
+          "preferred_route": "native reuse feature when available, or rights-cleared original/meaningfully edited post",
+          "do_not_assume": "For You eligibility and permission to publish are the same thing",
+          "publishing_automation": "not_connected; Content Posting API approval and audit may be required",
+          "policy_reference": "https://support.tiktok.com/en/using-tiktok/exploring-videos/how-tiktok-recommends-content",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "youtube": {
+          "preferred_route": "native Remix when available, or an accurately contextualized post using media cleared for the intended use",
+          "do_not_assume": "YouTube Partner Program reused-content rules are a universal ban on posting; direct platform payouts are out of scope here",
+          "publishing_automation": "not_connected; export bundle only; copyright, Community Guidelines, and spam rules still apply",
+          "policy_reference": "https://support.google.com/youtube/answer/2801973",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "telegram": {
+          "preferred_route": "native link/forward when appropriate, or rights-cleared original upload",
+          "do_not_assume": "public availability means permission to copy the media file",
+          "publishing_automation": "Bot API route is opt-in and disabled by default",
+          "policy_reference": "https://core.telegram.org/bots/api#sendvideo",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "aparat": {
+          "preferred_route": "rights-cleared original upload or a supported native share feature",
+          "do_not_assume": "a stable authorized upload API exists until verified",
+          "publishing_automation": "not_connected; export/manual fallback",
+          "policy_reference": "",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "x": {
+          "preferred_route": "native link/share with context, or a distinct localized post",
+          "do_not_assume": "repeated identical automated cross-posts are safe",
+          "publishing_automation": "not_connected",
+          "policy_reference": "https://help.x.com/en/rules-and-policies/authenticity",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        }
+      },
+      "growth_priority_tier": 2,
+      "growth_priority_signal": "observed_view_velocity",
+      "growth_priority_metric": 175561.85,
+      "combined_engagement_velocity_per_hour": 1627.89,
+      "cumulative_social_engagement": 3650825,
+      "growth_priority_acceleration_per_hour2": 0.0
     },
     {
       "id": "10795a80a21657659d083b408662cee87a311741af6e3c6f72315f899d1435e2",
@@ -7013,231 +7015,6 @@
       "growth_priority_acceleration_per_hour2": 0.0
     },
     {
-      "id": "49a44654e98d03fd811d80b77231014923be2bc5111277bbf6cb388c6cd3db50",
-      "url": "https://www.youtube.com/watch?v=9C3BXHhxUz8",
-      "title": "Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳",
-      "description": "#ishowspeed #china #meme #chinadance #funny #dance #edit #aura \n\n@IShowSpeed",
-      "platform": "youtube",
-      "source": "youtube_global_chart",
-      "metric_evidence": "native_youtube_api_statistics",
-      "views": 104615943,
-      "likes": 2347743,
-      "comments": 13157,
-      "shares": 0,
-      "published_at": "2026-12-17T23:11:10Z",
-      "age_hours": 187.52273536777778,
-      "duration_seconds": 47,
-      "discovered_at": "2026-12-25T18:42:31.847324+00:00",
-      "chart_region": "US",
-      "chart_category": "entertainment",
-      "chart_rank": 5,
-      "chart_regions": [
-        "CA",
-        "US"
-      ],
-      "chart_region_count": 2,
-      "chart_average_rank": 6.5,
-      "likes_history": [
-        {
-          "observed_at": "2026-12-24T18:42:48.905530+00:00",
-          "likes": 2310911
-        },
-        {
-          "observed_at": "2026-12-24T21:35:19.386852+00:00",
-          "likes": 2320845
-        },
-        {
-          "observed_at": "2026-12-25T00:13:50.397363+00:00",
-          "likes": 2327194
-        },
-        {
-          "observed_at": "2026-12-25T01:52:21.113603+00:00",
-          "likes": 2329701
-        },
-        {
-          "observed_at": "2026-12-25T08:39:57.639328+00:00",
-          "likes": 2337413
-        },
-        {
-          "observed_at": "2026-12-25T11:30:07.817396+00:00",
-          "likes": 2339640
-        },
-        {
-          "observed_at": "2026-12-25T15:59:26.421388+00:00",
-          "likes": 2344413
-        },
-        {
-          "observed_at": "2026-12-25T18:42:31.847324+00:00",
-          "likes": 2347743
-        }
-      ],
-      "likes_velocity_per_hour": 1225.09,
-      "likes_velocity_kind": "observed",
-      "likes_delta_last_interval": 3330,
-      "likes_measurement_interval_hours": 2.718,
-      "likes_acceleration_per_hour2": 44.88,
-      "comments_history": [
-        {
-          "observed_at": "2026-12-24T18:42:48.905530+00:00",
-          "comments": 12922
-        },
-        {
-          "observed_at": "2026-12-24T21:35:19.386852+00:00",
-          "comments": 12963
-        },
-        {
-          "observed_at": "2026-12-25T00:13:50.397363+00:00",
-          "comments": 13001
-        },
-        {
-          "observed_at": "2026-12-25T01:52:21.113603+00:00",
-          "comments": 13021
-        },
-        {
-          "observed_at": "2026-12-25T08:39:57.639328+00:00",
-          "comments": 13074
-        },
-        {
-          "observed_at": "2026-12-25T11:30:07.817396+00:00",
-          "comments": 13093
-        },
-        {
-          "observed_at": "2026-12-25T15:59:26.421388+00:00",
-          "comments": 13134
-        },
-        {
-          "observed_at": "2026-12-25T18:42:31.847324+00:00",
-          "comments": 13157
-        }
-      ],
-      "comments_velocity_per_hour": 8.46,
-      "comments_velocity_kind": "observed",
-      "comments_delta_last_interval": 23,
-      "comments_measurement_interval_hours": 2.718,
-      "comments_acceleration_per_hour2": -0.19,
-      "views_history": [
-        {
-          "observed_at": "2026-12-24T18:42:48.905530+00:00",
-          "views": 102006068
-        },
-        {
-          "observed_at": "2026-12-24T21:35:19.386852+00:00",
-          "views": 102624920
-        },
-        {
-          "observed_at": "2026-12-25T00:13:50.397363+00:00",
-          "views": 103044542
-        },
-        {
-          "observed_at": "2026-12-25T01:52:21.113603+00:00",
-          "views": 103231030
-        },
-        {
-          "observed_at": "2026-12-25T08:39:57.639328+00:00",
-          "views": 103792453
-        },
-        {
-          "observed_at": "2026-12-25T11:30:07.817396+00:00",
-          "views": 103990098
-        },
-        {
-          "observed_at": "2026-12-25T15:59:26.421388+00:00",
-          "views": 104313298
-        },
-        {
-          "observed_at": "2026-12-25T18:42:31.847324+00:00",
-          "views": 104615943
-        }
-      ],
-      "metrics_observed_at": "2026-12-25T18:42:31.847324+00:00",
-      "views_velocity_per_hour": 111341.3,
-      "views_velocity_kind": "observed",
-      "views_delta_last_interval": 302645,
-      "views_measurement_interval_hours": 2.718,
-      "views_acceleration_per_hour2": 10916.29,
-      "momentum_priority_score": 19.51,
-      "persian_language_signal": false,
-      "language_signal_basis": "no_persian_language_evidence",
-      "language_score_bonus": 0.0,
-      "language_priority_bonus": 0.0,
-      "follow_growth_score": 25.4,
-      "retention_potential_score": 0.5,
-      "youtube_chart_signal_score": 2.6,
-      "retention_evidence_basis": "metadata_proxy_not_measured_watch_time",
-      "watch_time_observed": false,
-      "score_confidence": "high",
-      "content_lane": "music_or_dance",
-      "hook_signals": [
-        "music_or_dance"
-      ],
-      "news_risk_signal": false,
-      "sensitive_risk_signal": false,
-      "safety_review_signal": false,
-      "compilation_signal": false,
-      "promotional_signal": false,
-      "stale_signal": true,
-      "source_platform": "youtube",
-      "candidate_action": "deprioritize_stale_candidate",
-      "rights_status": "not_assessed",
-      "score_note": "Heuristic triage only; actual follower growth and publication rights are not established by this score.",
-      "distribution_guidance": {
-        "instagram": {
-          "preferred_route": "native_repost_with_original_credit_when_available; otherwise rights-cleared original edit",
-          "do_not_assume": "downloading and re-uploading a public Reel is equivalent to native reposting",
-          "publishing_automation": "not_connected",
-          "policy_reference": "https://about.fb.com/ltam/news/2024/05/ayudando-a-los-creadores-a-encontrar-nuevas-audiencias/",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "tiktok": {
-          "preferred_route": "native reuse feature when available, or rights-cleared original/meaningfully edited post",
-          "do_not_assume": "For You eligibility and permission to publish are the same thing",
-          "publishing_automation": "not_connected; Content Posting API approval and audit may be required",
-          "policy_reference": "https://support.tiktok.com/en/using-tiktok/exploring-videos/how-tiktok-recommends-content",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "youtube": {
-          "preferred_route": "native Remix when available, or an accurately contextualized post using media cleared for the intended use",
-          "do_not_assume": "YouTube Partner Program reused-content rules are a universal ban on posting; direct platform payouts are out of scope here",
-          "publishing_automation": "not_connected; export bundle only; copyright, Community Guidelines, and spam rules still apply",
-          "policy_reference": "https://support.google.com/youtube/answer/2801973",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "telegram": {
-          "preferred_route": "native link/forward when appropriate, or rights-cleared original upload",
-          "do_not_assume": "public availability means permission to copy the media file",
-          "publishing_automation": "Bot API route is opt-in and disabled by default",
-          "policy_reference": "https://core.telegram.org/bots/api#sendvideo",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "aparat": {
-          "preferred_route": "rights-cleared original upload or a supported native share feature",
-          "do_not_assume": "a stable authorized upload API exists until verified",
-          "publishing_automation": "not_connected; export/manual fallback",
-          "policy_reference": "",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "x": {
-          "preferred_route": "native link/share with context, or a distinct localized post",
-          "do_not_assume": "repeated identical automated cross-posts are safe",
-          "publishing_automation": "not_connected",
-          "policy_reference": "https://help.x.com/en/rules-and-policies/authenticity",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        }
-      },
-      "growth_priority_tier": 2,
-      "growth_priority_signal": "observed_view_velocity",
-      "growth_priority_metric": 111341.3,
-      "combined_engagement_velocity_per_hour": 1233.55,
-      "cumulative_social_engagement": 2360900,
-      "growth_priority_acceleration_per_hour2": 10916.29
-    },
-    {
       "id": "bfeb07de2f8e63e3554dcc85c01610ff84333dfa62d29340837d82b3208f22b8",
       "url": "https://www.youtube.com/watch?v=Em9R49e-T1M",
       "title": "R.I.P. Punch The Monkey",
@@ -7484,6 +7261,230 @@
       "combined_engagement_velocity_per_hour": 0.0,
       "cumulative_social_engagement": 163814,
       "growth_priority_acceleration_per_hour2": 452.87
+    },
+    {
+      "id": "49a44654e98d03fd811d80b77231014923be2bc5111277bbf6cb388c6cd3db50",
+      "url": "https://www.youtube.com/watch?v=9C3BXHhxUz8",
+      "title": "Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳",
+      "description": "#ishowspeed #china #meme #chinadance #funny #dance #edit #aura \n\n@IShowSpeed",
+      "platform": "youtube",
+      "source": "youtube_global_chart",
+      "metric_evidence": "native_youtube_api_statistics",
+      "views": 104858282,
+      "likes": 2350521,
+      "comments": 13185,
+      "shares": 0,
+      "published_at": "2026-12-17T23:11:10Z",
+      "age_hours": 190.07082316999998,
+      "duration_seconds": 47,
+      "discovered_at": "2026-12-25T21:15:24.963412+00:00",
+      "chart_region": "AU",
+      "chart_category": "entertainment",
+      "chart_rank": 6,
+      "chart_regions": [
+        "AU"
+      ],
+      "chart_region_count": 1,
+      "chart_average_rank": 6.0,
+      "likes_history": [
+        {
+          "observed_at": "2026-12-24T21:35:19.386852+00:00",
+          "likes": 2320845
+        },
+        {
+          "observed_at": "2026-12-25T00:13:50.397363+00:00",
+          "likes": 2327194
+        },
+        {
+          "observed_at": "2026-12-25T01:52:21.113603+00:00",
+          "likes": 2329701
+        },
+        {
+          "observed_at": "2026-12-25T08:39:57.639328+00:00",
+          "likes": 2337413
+        },
+        {
+          "observed_at": "2026-12-25T11:30:07.817396+00:00",
+          "likes": 2339640
+        },
+        {
+          "observed_at": "2026-12-25T15:59:26.421388+00:00",
+          "likes": 2344413
+        },
+        {
+          "observed_at": "2026-12-25T18:42:31.847324+00:00",
+          "likes": 2347743
+        },
+        {
+          "observed_at": "2026-12-25T21:15:24.963412+00:00",
+          "likes": 2350521
+        }
+      ],
+      "likes_velocity_per_hour": 1090.23,
+      "likes_velocity_kind": "observed",
+      "likes_delta_last_interval": 2778,
+      "likes_measurement_interval_hours": 2.548,
+      "likes_acceleration_per_hour2": -51.22,
+      "comments_history": [
+        {
+          "observed_at": "2026-12-24T21:35:19.386852+00:00",
+          "comments": 12963
+        },
+        {
+          "observed_at": "2026-12-25T00:13:50.397363+00:00",
+          "comments": 13001
+        },
+        {
+          "observed_at": "2026-12-25T01:52:21.113603+00:00",
+          "comments": 13021
+        },
+        {
+          "observed_at": "2026-12-25T08:39:57.639328+00:00",
+          "comments": 13074
+        },
+        {
+          "observed_at": "2026-12-25T11:30:07.817396+00:00",
+          "comments": 13093
+        },
+        {
+          "observed_at": "2026-12-25T15:59:26.421388+00:00",
+          "comments": 13134
+        },
+        {
+          "observed_at": "2026-12-25T18:42:31.847324+00:00",
+          "comments": 13157
+        },
+        {
+          "observed_at": "2026-12-25T21:15:24.963412+00:00",
+          "comments": 13185
+        }
+      ],
+      "comments_velocity_per_hour": 10.99,
+      "comments_velocity_kind": "observed",
+      "comments_delta_last_interval": 28,
+      "comments_measurement_interval_hours": 2.548,
+      "comments_acceleration_per_hour2": 0.96,
+      "views_history": [
+        {
+          "observed_at": "2026-12-24T21:35:19.386852+00:00",
+          "views": 102624920
+        },
+        {
+          "observed_at": "2026-12-25T00:13:50.397363+00:00",
+          "views": 103044542
+        },
+        {
+          "observed_at": "2026-12-25T01:52:21.113603+00:00",
+          "views": 103231030
+        },
+        {
+          "observed_at": "2026-12-25T08:39:57.639328+00:00",
+          "views": 103792453
+        },
+        {
+          "observed_at": "2026-12-25T11:30:07.817396+00:00",
+          "views": 103990098
+        },
+        {
+          "observed_at": "2026-12-25T15:59:26.421388+00:00",
+          "views": 104313298
+        },
+        {
+          "observed_at": "2026-12-25T18:42:31.847324+00:00",
+          "views": 104615943
+        },
+        {
+          "observed_at": "2026-12-25T21:15:24.963412+00:00",
+          "views": 104858282
+        }
+      ],
+      "metrics_observed_at": "2026-12-25T21:15:24.963412+00:00",
+      "views_velocity_per_hour": 95106.22,
+      "views_velocity_kind": "observed",
+      "views_delta_last_interval": 242339,
+      "views_measurement_interval_hours": 2.548,
+      "views_acceleration_per_hour2": -6165.69,
+      "momentum_priority_score": 7.48,
+      "persian_language_signal": false,
+      "language_signal_basis": "no_persian_language_evidence",
+      "language_score_bonus": 0.0,
+      "language_priority_bonus": 0.0,
+      "follow_growth_score": 24.2,
+      "retention_potential_score": 0.5,
+      "youtube_chart_signal_score": 1.6,
+      "retention_evidence_basis": "metadata_proxy_not_measured_watch_time",
+      "watch_time_observed": false,
+      "score_confidence": "high",
+      "content_lane": "music_or_dance",
+      "hook_signals": [
+        "music_or_dance"
+      ],
+      "news_risk_signal": false,
+      "sensitive_risk_signal": false,
+      "safety_review_signal": false,
+      "compilation_signal": false,
+      "promotional_signal": false,
+      "stale_signal": true,
+      "source_platform": "youtube",
+      "candidate_action": "deprioritize_stale_candidate",
+      "rights_status": "not_assessed",
+      "score_note": "Heuristic triage only; actual follower growth and publication rights are not established by this score.",
+      "distribution_guidance": {
+        "instagram": {
+          "preferred_route": "native_repost_with_original_credit_when_available; otherwise rights-cleared original edit",
+          "do_not_assume": "downloading and re-uploading a public Reel is equivalent to native reposting",
+          "publishing_automation": "not_connected",
+          "policy_reference": "https://about.fb.com/ltam/news/2024/05/ayudando-a-los-creadores-a-encontrar-nuevas-audiencias/",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "tiktok": {
+          "preferred_route": "native reuse feature when available, or rights-cleared original/meaningfully edited post",
+          "do_not_assume": "For You eligibility and permission to publish are the same thing",
+          "publishing_automation": "not_connected; Content Posting API approval and audit may be required",
+          "policy_reference": "https://support.tiktok.com/en/using-tiktok/exploring-videos/how-tiktok-recommends-content",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "youtube": {
+          "preferred_route": "native Remix when available, or an accurately contextualized post using media cleared for the intended use",
+          "do_not_assume": "YouTube Partner Program reused-content rules are a universal ban on posting; direct platform payouts are out of scope here",
+          "publishing_automation": "not_connected; export bundle only; copyright, Community Guidelines, and spam rules still apply",
+          "policy_reference": "https://support.google.com/youtube/answer/2801973",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "telegram": {
+          "preferred_route": "native link/forward when appropriate, or rights-cleared original upload",
+          "do_not_assume": "public availability means permission to copy the media file",
+          "publishing_automation": "Bot API route is opt-in and disabled by default",
+          "policy_reference": "https://core.telegram.org/bots/api#sendvideo",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "aparat": {
+          "preferred_route": "rights-cleared original upload or a supported native share feature",
+          "do_not_assume": "a stable authorized upload API exists until verified",
+          "publishing_automation": "not_connected; export/manual fallback",
+          "policy_reference": "",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "x": {
+          "preferred_route": "native link/share with context, or a distinct localized post",
+          "do_not_assume": "repeated identical automated cross-posts are safe",
+          "publishing_automation": "not_connected",
+          "policy_reference": "https://help.x.com/en/rules-and-policies/authenticity",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        }
+      },
+      "growth_priority_tier": 2,
+      "growth_priority_signal": "observed_view_velocity",
+      "growth_priority_metric": 95106.22,
+      "combined_engagement_velocity_per_hour": 1101.22,
+      "cumulative_social_engagement": 2363706,
+      "growth_priority_acceleration_per_hour2": 0.0
     },
     {
       "id": "0f4cf379da41f30e6da7d85225d6c0e53e9740a84a2a0f94db80581fd05abad9",
@@ -21044,7 +21045,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-04T17:24:01+00:00",
-      "age_hours": 1225.308568701111,
+      "age_hours": 1227.8566565033334,
       "persian_signal": true,
       "discovered_at": "2026-11-04T19:44:11.211000+00:00",
       "source": "telegram_native_video",
@@ -21725,7 +21726,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-07T16:33:22+00:00",
-      "age_hours": 1154.1527353677777,
+      "age_hours": 1156.70082317,
       "persian_signal": true,
       "discovered_at": "2026-11-07T20:14:05.229981+00:00",
       "source": "telegram_native_video",
@@ -22292,7 +22293,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-07T16:33:11+00:00",
-      "age_hours": 1154.1557909233334,
+      "age_hours": 1156.7038787255556,
       "persian_signal": true,
       "discovered_at": "2026-11-07T20:14:05.229981+00:00",
       "source": "telegram_native_video",
@@ -23606,7 +23607,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-04T17:20:20+00:00",
-      "age_hours": 1225.36995759,
+      "age_hours": 1227.9180453922222,
       "persian_signal": true,
       "discovered_at": "2026-11-04T19:44:11.211000+00:00",
       "source": "telegram_native_video",
@@ -23727,7 +23728,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-04T17:20:20+00:00",
-      "age_hours": 1225.36995759,
+      "age_hours": 1227.9180453922222,
       "persian_signal": true,
       "discovered_at": "2026-11-04T19:44:11.211000+00:00",
       "source": "telegram_native_video",
@@ -25214,7 +25215,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-08T12:06:37+00:00",
-      "age_hours": 1134.5985687011112,
+      "age_hours": 1137.1466565033334,
       "persian_signal": true,
       "discovered_at": "2026-11-08T15:10:58.998075+00:00",
       "source": "telegram_native_video",
@@ -25333,7 +25334,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-08T12:06:37+00:00",
-      "age_hours": 1134.5985687011112,
+      "age_hours": 1137.1466565033334,
       "persian_signal": true,
       "discovered_at": "2026-11-08T15:10:58.998075+00:00",
       "source": "telegram_native_video",
@@ -28675,236 +28676,6 @@
       "last_seen_at": "2026-12-14T23:46:15.747423+00:00"
     },
     {
-      "id": "8428b5117f7ce5afc0176bfaca325e34becb7ba89f9266465bd73bd65970983a",
-      "url": "https://www.youtube.com/watch?v=xdH8aV60Hlw",
-      "title": "Good Night? More Like Cookie Night! 😂",
-      "description": "🍪😂 A SECRET COOKIE MISSION GONE WRONG!\nIt's bedtime for these two adorable 18-month-old twins, and everything seems peaceful. ❤️ The baby boy wishes his little sister good night, closes his eyes, and pretends to fall asleep.\n\nBut he has a secret plan! 🤫\n\nAs soon as he thinks his sister is asleep, he quietly pulls out his hidden chocolate-chip cookies from underneath the blanket. He's just about to enjoy his secret midnight snack when suddenly… his sister opens her eyes! 😳😂\n\nCaught red-handed, the little boy freezes in surprise. But wait… the biggest twist is still coming!\n\nHis sneaky twin sister slowly pulls BOTH hands out from underneath her blanket, revealing that she's been hiding her own cookies all along! 🍪🍪\n\nThe baby boy is absolutely shocked! He thought he was the only one with a secret cookie stash. But his sister was one step ahead of him! 🤣\n\nAnd that cheeky little wink from his sister makes the ending even funnier! Both twins burst into adorable laughter. ❤️😂\n\nWho was sneakier? Baby Brother or Baby Sister? 🤔🍪\n\nWatch until the end and tell us in the comments!\n\n❤️ Don't forget to LIKE, SHARE & SUBSCRIBE for more adorable twin baby moments, funny sibling moments, cute baby reactions, and hilarious family comedy!\n\n#BabyTwins #FunnyBabies #BabyComedy #TwinBabies #CuteBabies #FunnyTwins #BabyGirl #BabyBoy #CookieTime #SiblingComedy #FunnyBabyVideo #YouTubeShorts #Shorts",
-      "platform": "youtube",
-      "source": "youtube_global_chart",
-      "metric_evidence": "native_youtube_api_statistics",
-      "views": 221529555,
-      "likes": 977764,
-      "comments": 5031,
-      "shares": 0,
-      "published_at": "2026-12-22T20:00:14Z",
-      "age_hours": 70.70495759,
-      "duration_seconds": 11,
-      "discovered_at": "2026-12-25T18:42:31.847324+00:00",
-      "chart_region": "IN",
-      "chart_category": "howto",
-      "chart_rank": 1,
-      "chart_regions": [
-        "CA",
-        "GB",
-        "IN",
-        "US"
-      ],
-      "chart_region_count": 4,
-      "chart_average_rank": 3.25,
-      "likes_history": [
-        {
-          "observed_at": "2026-12-24T18:42:48.905530+00:00",
-          "likes": 975965
-        },
-        {
-          "observed_at": "2026-12-24T21:35:19.386852+00:00",
-          "likes": 976182
-        },
-        {
-          "observed_at": "2026-12-25T00:13:50.397363+00:00",
-          "likes": 976368
-        },
-        {
-          "observed_at": "2026-12-25T01:52:21.113603+00:00",
-          "likes": 976514
-        },
-        {
-          "observed_at": "2026-12-25T08:39:57.639328+00:00",
-          "likes": 977059
-        },
-        {
-          "observed_at": "2026-12-25T11:30:07.817396+00:00",
-          "likes": 977170
-        },
-        {
-          "observed_at": "2026-12-25T15:59:26.421388+00:00",
-          "likes": 977615
-        },
-        {
-          "observed_at": "2026-12-25T18:42:31.847324+00:00",
-          "likes": 977764
-        }
-      ],
-      "likes_velocity_per_hour": 54.82,
-      "likes_velocity_kind": "observed",
-      "likes_delta_last_interval": 149,
-      "likes_measurement_interval_hours": 2.718,
-      "likes_acceleration_per_hour2": -12.3,
-      "comments_history": [
-        {
-          "observed_at": "2026-12-24T18:42:48.905530+00:00",
-          "comments": 5030
-        },
-        {
-          "observed_at": "2026-12-24T21:35:19.386852+00:00",
-          "comments": 5031
-        },
-        {
-          "observed_at": "2026-12-25T00:13:50.397363+00:00",
-          "comments": 5032
-        },
-        {
-          "observed_at": "2026-12-25T01:52:21.113603+00:00",
-          "comments": 5035
-        },
-        {
-          "observed_at": "2026-12-25T08:39:57.639328+00:00",
-          "comments": 5029
-        },
-        {
-          "observed_at": "2026-12-25T11:30:07.817396+00:00",
-          "comments": 5029
-        },
-        {
-          "observed_at": "2026-12-25T15:59:26.421388+00:00",
-          "comments": 5031
-        },
-        {
-          "observed_at": "2026-12-25T18:42:31.847324+00:00",
-          "comments": 5031
-        }
-      ],
-      "comments_velocity_per_hour": 0.0,
-      "comments_velocity_kind": "observed",
-      "comments_delta_last_interval": 0,
-      "comments_measurement_interval_hours": 2.718,
-      "comments_acceleration_per_hour2": -0.12,
-      "views_history": [
-        {
-          "observed_at": "2026-12-24T18:42:48.905530+00:00",
-          "views": 221231227
-        },
-        {
-          "observed_at": "2026-12-24T21:35:19.386852+00:00",
-          "views": 221271068
-        },
-        {
-          "observed_at": "2026-12-25T00:13:50.397363+00:00",
-          "views": 221292814
-        },
-        {
-          "observed_at": "2026-12-25T01:52:21.113603+00:00",
-          "views": 221303397
-        },
-        {
-          "observed_at": "2026-12-25T08:39:57.639328+00:00",
-          "views": 221384895
-        },
-        {
-          "observed_at": "2026-12-25T11:30:07.817396+00:00",
-          "views": 221425571
-        },
-        {
-          "observed_at": "2026-12-25T15:59:26.421388+00:00",
-          "views": 221489173
-        },
-        {
-          "observed_at": "2026-12-25T18:42:31.847324+00:00",
-          "views": 221529555
-        }
-      ],
-      "metrics_observed_at": "2026-12-25T18:42:31.847324+00:00",
-      "views_velocity_per_hour": 14856.3,
-      "views_velocity_kind": "observed",
-      "views_delta_last_interval": 40382,
-      "views_measurement_interval_hours": 2.718,
-      "views_acceleration_per_hour2": 190.47,
-      "momentum_priority_score": 13.9,
-      "persian_language_signal": false,
-      "language_signal_basis": "no_persian_language_evidence",
-      "language_score_bonus": 0.0,
-      "language_priority_bonus": 0.0,
-      "follow_growth_score": 68.4,
-      "retention_potential_score": 6.0,
-      "youtube_chart_signal_score": 5.2,
-      "retention_evidence_basis": "metadata_proxy_not_measured_watch_time",
-      "watch_time_observed": false,
-      "score_confidence": "high",
-      "content_lane": "comedy",
-      "hook_signals": [
-        "comedy",
-        "surprise_or_reveal",
-        "human_reaction_or_relatable",
-        "wholesome_or_heartwarming"
-      ],
-      "news_risk_signal": false,
-      "sensitive_risk_signal": false,
-      "safety_review_signal": false,
-      "compilation_signal": false,
-      "promotional_signal": false,
-      "stale_signal": true,
-      "source_platform": "youtube",
-      "candidate_action": "deprioritize_stale_candidate",
-      "rights_status": "not_assessed",
-      "score_note": "Heuristic triage only; actual follower growth and publication rights are not established by this score.",
-      "distribution_guidance": {
-        "instagram": {
-          "preferred_route": "native_repost_with_original_credit_when_available; otherwise rights-cleared original edit",
-          "do_not_assume": "downloading and re-uploading a public Reel is equivalent to native reposting",
-          "publishing_automation": "not_connected",
-          "policy_reference": "https://about.fb.com/ltam/news/2024/05/ayudando-a-los-creadores-a-encontrar-nuevas-audiencias/",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "tiktok": {
-          "preferred_route": "native reuse feature when available, or rights-cleared original/meaningfully edited post",
-          "do_not_assume": "For You eligibility and permission to publish are the same thing",
-          "publishing_automation": "not_connected; Content Posting API approval and audit may be required",
-          "policy_reference": "https://support.tiktok.com/en/using-tiktok/exploring-videos/how-tiktok-recommends-content",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "youtube": {
-          "preferred_route": "native Remix when available, or an accurately contextualized post using media cleared for the intended use",
-          "do_not_assume": "YouTube Partner Program reused-content rules are a universal ban on posting; direct platform payouts are out of scope here",
-          "publishing_automation": "not_connected; export bundle only; copyright, Community Guidelines, and spam rules still apply",
-          "policy_reference": "https://support.google.com/youtube/answer/2801973",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "telegram": {
-          "preferred_route": "native link/forward when appropriate, or rights-cleared original upload",
-          "do_not_assume": "public availability means permission to copy the media file",
-          "publishing_automation": "Bot API route is opt-in and disabled by default",
-          "policy_reference": "https://core.telegram.org/bots/api#sendvideo",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "aparat": {
-          "preferred_route": "rights-cleared original upload or a supported native share feature",
-          "do_not_assume": "a stable authorized upload API exists until verified",
-          "publishing_automation": "not_connected; export/manual fallback",
-          "policy_reference": "",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        },
-        "x": {
-          "preferred_route": "native link/share with context, or a distinct localized post",
-          "do_not_assume": "repeated identical automated cross-posts are safe",
-          "publishing_automation": "not_connected",
-          "policy_reference": "https://help.x.com/en/rules-and-policies/authenticity",
-          "rights_must_be_checked_for_file_reuse": true,
-          "publishing_authorized": false
-        }
-      },
-      "growth_priority_tier": 2,
-      "growth_priority_signal": "observed_view_velocity",
-      "growth_priority_metric": 14856.3,
-      "combined_engagement_velocity_per_hour": 54.82,
-      "cumulative_social_engagement": 982795,
-      "growth_priority_acceleration_per_hour2": 190.47
-    },
-    {
       "id": "1576c475e293ddecb79b660705a6d167cf8f47ffa1302015ee2dcbd3e76c50df",
       "url": "https://www.youtube.com/watch?v=5X8G2P5p9QE",
       "title": "He did the Most SAVAGE Celebration😭🔥 #shorts",
@@ -30350,7 +30121,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-08T10:45:58+00:00",
-      "age_hours": 1135.942735367778,
+      "age_hours": 1138.4908231699999,
       "persian_signal": true,
       "discovered_at": "2026-11-08T15:10:58.998075+00:00",
       "source": "telegram_native_video",
@@ -30471,7 +30242,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-07T14:48:28+00:00",
-      "age_hours": 1155.9010687011112,
+      "age_hours": 1158.4491565033334,
       "persian_signal": true,
       "discovered_at": "2026-11-07T20:14:05.229981+00:00",
       "source": "telegram_native_video",
@@ -30590,7 +30361,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-07T14:48:28+00:00",
-      "age_hours": 1155.9010687011112,
+      "age_hours": 1158.4491565033334,
       "persian_signal": true,
       "discovered_at": "2026-11-07T20:14:05.229981+00:00",
       "source": "telegram_native_video",
@@ -30834,7 +30605,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-11-20T20:06:52+00:00",
-      "age_hours": 838.5944020344446,
+      "age_hours": 841.1424898366666,
       "persian_signal": true,
       "discovered_at": "2026-11-21T07:25:15.598142+00:00",
       "source": "telegram_native_video",
@@ -32728,7 +32499,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-08T10:45:58+00:00",
-      "age_hours": 1135.942735367778,
+      "age_hours": 1138.4908231699999,
       "persian_signal": true,
       "discovered_at": "2026-11-08T15:10:58.998075+00:00",
       "source": "telegram_native_video",
@@ -33519,7 +33290,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-08T10:45:35+00:00",
-      "age_hours": 1135.9491242566667,
+      "age_hours": 1138.4972120588889,
       "persian_signal": true,
       "discovered_at": "2026-11-08T15:10:58.998075+00:00",
       "source": "telegram_native_video",
@@ -33992,7 +33763,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-09T22:04:31+00:00",
-      "age_hours": 380.63356870111113,
+      "age_hours": 383.1816565033334,
       "persian_signal": true,
       "discovered_at": "2026-12-10T06:55:32.226678+00:00",
       "source": "telegram_native_video",
@@ -34337,7 +34108,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-09T22:04:31+00:00",
-      "age_hours": 380.63356870111113,
+      "age_hours": 383.1816565033334,
       "persian_signal": true,
       "discovered_at": "2026-12-10T06:55:32.226678+00:00",
       "source": "telegram_native_video",
@@ -35084,7 +34855,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-19T21:59:13+00:00",
-      "age_hours": 860.7219020344445,
+      "age_hours": 863.2699898366666,
       "persian_signal": true,
       "discovered_at": "2026-11-20T07:12:39.856086+00:00",
       "source": "telegram_native_video",
@@ -35432,7 +35203,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-04T14:47:49+00:00",
-      "age_hours": 1227.9119020344444,
+      "age_hours": 1230.4599898366666,
       "persian_signal": true,
       "discovered_at": "2026-11-04T19:44:11.211000+00:00",
       "source": "telegram_native_video",
@@ -35551,7 +35322,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-04T14:48:04+00:00",
-      "age_hours": 1227.9077353677776,
+      "age_hours": 1230.45582317,
       "persian_signal": true,
       "discovered_at": "2026-11-04T19:44:11.211000+00:00",
       "source": "telegram_native_video",
@@ -35893,7 +35664,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-09T22:04:31+00:00",
-      "age_hours": 380.63356870111113,
+      "age_hours": 383.1816565033334,
       "persian_signal": true,
       "discovered_at": "2026-12-10T06:55:32.226678+00:00",
       "source": "telegram_native_video",
@@ -36388,7 +36159,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-19T21:59:13+00:00",
-      "age_hours": 860.7219020344445,
+      "age_hours": 863.2699898366666,
       "persian_signal": true,
       "discovered_at": "2026-11-20T07:12:39.856086+00:00",
       "source": "telegram_native_video",
@@ -36737,7 +36508,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-19T21:59:13+00:00",
-      "age_hours": 860.7219020344445,
+      "age_hours": 863.2699898366666,
       "persian_signal": true,
       "discovered_at": "2026-11-20T07:12:39.856086+00:00",
       "source": "telegram_native_video",
@@ -37308,7 +37079,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-19T21:59:12+00:00",
-      "age_hours": 860.7221798122223,
+      "age_hours": 863.2702676144444,
       "persian_signal": true,
       "discovered_at": "2026-11-20T07:12:39.856086+00:00",
       "source": "telegram_native_video",
@@ -38030,7 +37801,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-10T20:42:24+00:00",
-      "age_hours": 1078.0021798122223,
+      "age_hours": 1080.5502676144445,
       "persian_signal": true,
       "discovered_at": "2026-11-11T06:13:26.327100+00:00",
       "source": "telegram_native_video",
@@ -38279,7 +38050,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-10T20:42:24+00:00",
-      "age_hours": 1078.0021798122223,
+      "age_hours": 1080.5502676144445,
       "persian_signal": true,
       "discovered_at": "2026-11-11T06:13:26.327100+00:00",
       "source": "telegram_native_video",
@@ -38401,7 +38172,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-19T21:59:12+00:00",
-      "age_hours": 860.7221798122223,
+      "age_hours": 863.2702676144444,
       "persian_signal": true,
       "discovered_at": "2026-11-20T07:12:39.856086+00:00",
       "source": "telegram_native_video",
@@ -38524,7 +38295,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-19T21:59:12+00:00",
-      "age_hours": 860.7221798122223,
+      "age_hours": 863.2702676144444,
       "persian_signal": true,
       "discovered_at": "2026-11-20T07:12:39.856086+00:00",
       "source": "telegram_native_video",
@@ -38811,7 +38582,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-10T20:42:16+00:00",
-      "age_hours": 1078.0044020344444,
+      "age_hours": 1080.5524898366666,
       "persian_signal": true,
       "discovered_at": "2026-11-11T06:13:26.327100+00:00",
       "source": "telegram_native_video",
@@ -39273,7 +39044,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-10T20:42:16+00:00",
-      "age_hours": 1078.0044020344444,
+      "age_hours": 1080.5524898366666,
       "persian_signal": true,
       "discovered_at": "2026-11-11T06:13:26.327100+00:00",
       "source": "telegram_native_video",
@@ -39524,7 +39295,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-19T21:59:12+00:00",
-      "age_hours": 860.7221798122223,
+      "age_hours": 863.2702676144444,
       "persian_signal": true,
       "discovered_at": "2026-11-20T07:12:39.856086+00:00",
       "source": "telegram_native_video",
@@ -40000,7 +39771,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-04T14:47:32+00:00",
-      "age_hours": 1227.9166242566666,
+      "age_hours": 1230.4647120588888,
       "persian_signal": true,
       "discovered_at": "2026-11-04T19:44:11.211000+00:00",
       "source": "telegram_native_video",
@@ -40733,7 +40504,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-09T22:08:02+00:00",
-      "age_hours": 1100.5749575900002,
+      "age_hours": 1103.1230453922221,
       "persian_signal": true,
       "discovered_at": "2026-11-10T12:37:40.557956+00:00",
       "source": "telegram_native_video",
@@ -40839,6 +40610,236 @@
       "combined_engagement_velocity_per_hour": 0.0,
       "cumulative_social_engagement": 0,
       "growth_priority_acceleration_per_hour2": 52.95
+    },
+    {
+      "id": "8428b5117f7ce5afc0176bfaca325e34becb7ba89f9266465bd73bd65970983a",
+      "url": "https://www.youtube.com/watch?v=xdH8aV60Hlw",
+      "title": "Good Night? More Like Cookie Night! 😂",
+      "description": "🍪😂 A SECRET COOKIE MISSION GONE WRONG!\nIt's bedtime for these two adorable 18-month-old twins, and everything seems peaceful. ❤️ The baby boy wishes his little sister good night, closes his eyes, and pretends to fall asleep.\n\nBut he has a secret plan! 🤫\n\nAs soon as he thinks his sister is asleep, he quietly pulls out his hidden chocolate-chip cookies from underneath the blanket. He's just about to enjoy his secret midnight snack when suddenly… his sister opens her eyes! 😳😂\n\nCaught red-handed, the little boy freezes in surprise. But wait… the biggest twist is still coming!\n\nHis sneaky twin sister slowly pulls BOTH hands out from underneath her blanket, revealing that she's been hiding her own cookies all along! 🍪🍪\n\nThe baby boy is absolutely shocked! He thought he was the only one with a secret cookie stash. But his sister was one step ahead of him! 🤣\n\nAnd that cheeky little wink from his sister makes the ending even funnier! Both twins burst into adorable laughter. ❤️😂\n\nWho was sneakier? Baby Brother or Baby Sister? 🤔🍪\n\nWatch until the end and tell us in the comments!\n\n❤️ Don't forget to LIKE, SHARE & SUBSCRIBE for more adorable twin baby moments, funny sibling moments, cute baby reactions, and hilarious family comedy!\n\n#BabyTwins #FunnyBabies #BabyComedy #TwinBabies #CuteBabies #FunnyTwins #BabyGirl #BabyBoy #CookieTime #SiblingComedy #FunnyBabyVideo #YouTubeShorts #Shorts",
+      "platform": "youtube",
+      "source": "youtube_global_chart",
+      "metric_evidence": "native_youtube_api_statistics",
+      "views": 221550690,
+      "likes": 977884,
+      "comments": 5030,
+      "shares": 0,
+      "published_at": "2026-12-22T20:00:14Z",
+      "age_hours": 73.25304539222222,
+      "duration_seconds": 11,
+      "discovered_at": "2026-12-25T21:15:24.963412+00:00",
+      "chart_region": "TR",
+      "chart_category": "howto",
+      "chart_rank": 1,
+      "chart_regions": [
+        "AU",
+        "BR",
+        "DE",
+        "TR"
+      ],
+      "chart_region_count": 4,
+      "chart_average_rank": 3.5,
+      "likes_history": [
+        {
+          "observed_at": "2026-12-24T21:35:19.386852+00:00",
+          "likes": 976182
+        },
+        {
+          "observed_at": "2026-12-25T00:13:50.397363+00:00",
+          "likes": 976368
+        },
+        {
+          "observed_at": "2026-12-25T01:52:21.113603+00:00",
+          "likes": 976514
+        },
+        {
+          "observed_at": "2026-12-25T08:39:57.639328+00:00",
+          "likes": 977059
+        },
+        {
+          "observed_at": "2026-12-25T11:30:07.817396+00:00",
+          "likes": 977170
+        },
+        {
+          "observed_at": "2026-12-25T15:59:26.421388+00:00",
+          "likes": 977615
+        },
+        {
+          "observed_at": "2026-12-25T18:42:31.847324+00:00",
+          "likes": 977764
+        },
+        {
+          "observed_at": "2026-12-25T21:15:24.963412+00:00",
+          "likes": 977884
+        }
+      ],
+      "likes_velocity_per_hour": 47.09,
+      "likes_velocity_kind": "observed",
+      "likes_delta_last_interval": 120,
+      "likes_measurement_interval_hours": 2.548,
+      "likes_acceleration_per_hour2": -2.93,
+      "comments_history": [
+        {
+          "observed_at": "2026-12-24T21:35:19.386852+00:00",
+          "comments": 5031
+        },
+        {
+          "observed_at": "2026-12-25T00:13:50.397363+00:00",
+          "comments": 5032
+        },
+        {
+          "observed_at": "2026-12-25T01:52:21.113603+00:00",
+          "comments": 5035
+        },
+        {
+          "observed_at": "2026-12-25T08:39:57.639328+00:00",
+          "comments": 5029
+        },
+        {
+          "observed_at": "2026-12-25T11:30:07.817396+00:00",
+          "comments": 5029
+        },
+        {
+          "observed_at": "2026-12-25T15:59:26.421388+00:00",
+          "comments": 5031
+        },
+        {
+          "observed_at": "2026-12-25T18:42:31.847324+00:00",
+          "comments": 5031
+        },
+        {
+          "observed_at": "2026-12-25T21:15:24.963412+00:00",
+          "comments": 5030
+        }
+      ],
+      "comments_velocity_per_hour": -0.39,
+      "comments_velocity_kind": "observed",
+      "comments_delta_last_interval": -1,
+      "comments_measurement_interval_hours": 2.548,
+      "comments_acceleration_per_hour2": -0.15,
+      "views_history": [
+        {
+          "observed_at": "2026-12-24T21:35:19.386852+00:00",
+          "views": 221271068
+        },
+        {
+          "observed_at": "2026-12-25T00:13:50.397363+00:00",
+          "views": 221292814
+        },
+        {
+          "observed_at": "2026-12-25T01:52:21.113603+00:00",
+          "views": 221303397
+        },
+        {
+          "observed_at": "2026-12-25T08:39:57.639328+00:00",
+          "views": 221384895
+        },
+        {
+          "observed_at": "2026-12-25T11:30:07.817396+00:00",
+          "views": 221425571
+        },
+        {
+          "observed_at": "2026-12-25T15:59:26.421388+00:00",
+          "views": 221489173
+        },
+        {
+          "observed_at": "2026-12-25T18:42:31.847324+00:00",
+          "views": 221529555
+        },
+        {
+          "observed_at": "2026-12-25T21:15:24.963412+00:00",
+          "views": 221550690
+        }
+      ],
+      "metrics_observed_at": "2026-12-25T21:15:24.963412+00:00",
+      "views_velocity_per_hour": 8294.46,
+      "views_velocity_kind": "observed",
+      "views_delta_last_interval": 21135,
+      "views_measurement_interval_hours": 2.548,
+      "views_acceleration_per_hour2": -2492.03,
+      "momentum_priority_score": 8.12,
+      "persian_language_signal": false,
+      "language_signal_basis": "no_persian_language_evidence",
+      "language_score_bonus": 0.0,
+      "language_priority_bonus": 0.0,
+      "follow_growth_score": 55.8,
+      "retention_potential_score": 6.0,
+      "youtube_chart_signal_score": 5.2,
+      "retention_evidence_basis": "metadata_proxy_not_measured_watch_time",
+      "watch_time_observed": false,
+      "score_confidence": "high",
+      "content_lane": "comedy",
+      "hook_signals": [
+        "comedy",
+        "surprise_or_reveal",
+        "human_reaction_or_relatable",
+        "wholesome_or_heartwarming"
+      ],
+      "news_risk_signal": false,
+      "sensitive_risk_signal": false,
+      "safety_review_signal": false,
+      "compilation_signal": false,
+      "promotional_signal": false,
+      "stale_signal": true,
+      "source_platform": "youtube",
+      "candidate_action": "deprioritize_stale_candidate",
+      "rights_status": "not_assessed",
+      "score_note": "Heuristic triage only; actual follower growth and publication rights are not established by this score.",
+      "distribution_guidance": {
+        "instagram": {
+          "preferred_route": "native_repost_with_original_credit_when_available; otherwise rights-cleared original edit",
+          "do_not_assume": "downloading and re-uploading a public Reel is equivalent to native reposting",
+          "publishing_automation": "not_connected",
+          "policy_reference": "https://about.fb.com/ltam/news/2024/05/ayudando-a-los-creadores-a-encontrar-nuevas-audiencias/",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "tiktok": {
+          "preferred_route": "native reuse feature when available, or rights-cleared original/meaningfully edited post",
+          "do_not_assume": "For You eligibility and permission to publish are the same thing",
+          "publishing_automation": "not_connected; Content Posting API approval and audit may be required",
+          "policy_reference": "https://support.tiktok.com/en/using-tiktok/exploring-videos/how-tiktok-recommends-content",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "youtube": {
+          "preferred_route": "native Remix when available, or an accurately contextualized post using media cleared for the intended use",
+          "do_not_assume": "YouTube Partner Program reused-content rules are a universal ban on posting; direct platform payouts are out of scope here",
+          "publishing_automation": "not_connected; export bundle only; copyright, Community Guidelines, and spam rules still apply",
+          "policy_reference": "https://support.google.com/youtube/answer/2801973",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "telegram": {
+          "preferred_route": "native link/forward when appropriate, or rights-cleared original upload",
+          "do_not_assume": "public availability means permission to copy the media file",
+          "publishing_automation": "Bot API route is opt-in and disabled by default",
+          "policy_reference": "https://core.telegram.org/bots/api#sendvideo",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "aparat": {
+          "preferred_route": "rights-cleared original upload or a supported native share feature",
+          "do_not_assume": "a stable authorized upload API exists until verified",
+          "publishing_automation": "not_connected; export/manual fallback",
+          "policy_reference": "",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        },
+        "x": {
+          "preferred_route": "native link/share with context, or a distinct localized post",
+          "do_not_assume": "repeated identical automated cross-posts are safe",
+          "publishing_automation": "not_connected",
+          "policy_reference": "https://help.x.com/en/rules-and-policies/authenticity",
+          "rights_must_be_checked_for_file_reuse": true,
+          "publishing_authorized": false
+        }
+      },
+      "growth_priority_tier": 2,
+      "growth_priority_signal": "observed_view_velocity",
+      "growth_priority_metric": 8294.46,
+      "combined_engagement_velocity_per_hour": 47.09,
+      "cumulative_social_engagement": 982914,
+      "growth_priority_acceleration_per_hour2": 0.0
     },
     {
       "id": "4493aad297a406cf07bb1cfd0f4b52e648d8565724a446725598abaa9fb5307e",
@@ -41153,7 +41154,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-06T21:55:53+00:00",
-      "age_hours": 452.77745759,
+      "age_hours": 455.32554539222224,
       "persian_signal": true,
       "discovered_at": "2026-12-07T08:03:44.447484+00:00",
       "source": "telegram_native_video",
@@ -41272,7 +41273,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-10T20:11:49+00:00",
-      "age_hours": 1078.5119020344446,
+      "age_hours": 1081.0599898366665,
       "persian_signal": true,
       "discovered_at": "2026-11-11T06:13:26.327100+00:00",
       "source": "telegram_native_video",
@@ -41394,7 +41395,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-09T20:40:56+00:00",
-      "age_hours": 382.02662425666665,
+      "age_hours": 384.5747120588889,
       "persian_signal": true,
       "discovered_at": "2026-12-10T06:55:32.226678+00:00",
       "source": "telegram_native_video",
@@ -41513,7 +41514,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-11T22:04:02+00:00",
-      "age_hours": 1052.6416242566668,
+      "age_hours": 1055.1897120588887,
       "persian_signal": true,
       "discovered_at": "2026-11-12T07:08:01.799796+00:00",
       "source": "telegram_native_video",
@@ -41813,7 +41814,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-06T21:55:53+00:00",
-      "age_hours": 452.77745759,
+      "age_hours": 455.32554539222224,
       "persian_signal": true,
       "discovered_at": "2026-12-07T08:03:44.447484+00:00",
       "source": "telegram_native_video",
@@ -41933,7 +41934,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-08T09:13:43+00:00",
-      "age_hours": 1137.4802353677778,
+      "age_hours": 1140.02832317,
       "persian_signal": true,
       "discovered_at": "2026-11-08T15:10:58.998075+00:00",
       "source": "telegram_native_video",
@@ -42054,7 +42055,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-08T09:13:34+00:00",
-      "age_hours": 1137.4827353677779,
+      "age_hours": 1140.03082317,
       "persian_signal": true,
       "discovered_at": "2026-11-08T15:10:58.998075+00:00",
       "source": "telegram_native_video",
@@ -42172,7 +42173,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-10T20:11:49+00:00",
-      "age_hours": 1078.5119020344446,
+      "age_hours": 1081.0599898366665,
       "persian_signal": true,
       "discovered_at": "2026-11-11T06:13:26.327100+00:00",
       "source": "telegram_native_video",
@@ -42718,7 +42719,9 @@
       "growth_priority_metric": 7320.57,
       "combined_engagement_velocity_per_hour": 81.59,
       "cumulative_social_engagement": 426980,
-      "growth_priority_acceleration_per_hour2": 0.0
+      "growth_priority_acceleration_per_hour2": 0.0,
+      "last_views": 34364718,
+      "last_seen_at": "2026-12-25T18:42:31.847324+00:00"
     },
     {
       "id": "d7659c439dd4735840c4ef85ab2aaee5eddd4ae7bef99e8f6fa5136406a88345",
@@ -42860,7 +42863,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-10T20:11:49+00:00",
-      "age_hours": 1078.5119020344446,
+      "age_hours": 1081.0599898366665,
       "persian_signal": true,
       "discovered_at": "2026-11-11T06:13:26.327100+00:00",
       "source": "telegram_native_video",
@@ -42982,7 +42985,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-06T21:55:53+00:00",
-      "age_hours": 452.77745759,
+      "age_hours": 455.32554539222224,
       "persian_signal": true,
       "discovered_at": "2026-12-07T08:03:44.447484+00:00",
       "source": "telegram_native_video",
@@ -43317,7 +43320,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-08T09:13:26+00:00",
-      "age_hours": 1137.48495759,
+      "age_hours": 1140.0330453922222,
       "persian_signal": true,
       "discovered_at": "2026-11-08T15:10:58.998075+00:00",
       "source": "telegram_native_video",
@@ -43435,7 +43438,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-10T20:11:49+00:00",
-      "age_hours": 1078.5119020344446,
+      "age_hours": 1081.0599898366665,
       "persian_signal": true,
       "discovered_at": "2026-11-11T06:13:26.327100+00:00",
       "source": "telegram_native_video",
@@ -43724,7 +43727,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-09T20:40:56+00:00",
-      "age_hours": 382.02662425666665,
+      "age_hours": 384.5747120588889,
       "persian_signal": true,
       "discovered_at": "2026-12-10T06:55:32.226678+00:00",
       "source": "telegram_native_video",
@@ -45078,7 +45081,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-09T20:40:43+00:00",
-      "age_hours": 382.0302353677778,
+      "age_hours": 384.57832317000003,
       "persian_signal": true,
       "discovered_at": "2026-12-10T06:55:32.226678+00:00",
       "source": "telegram_native_video",
@@ -45197,7 +45200,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-09T20:40:56+00:00",
-      "age_hours": 382.02662425666665,
+      "age_hours": 384.5747120588889,
       "persian_signal": true,
       "discovered_at": "2026-12-10T06:55:32.226678+00:00",
       "source": "telegram_native_video",
@@ -45318,7 +45321,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-09T20:40:56+00:00",
-      "age_hours": 382.02662425666665,
+      "age_hours": 384.5747120588889,
       "persian_signal": true,
       "discovered_at": "2026-12-10T06:55:32.226678+00:00",
       "source": "telegram_native_video",
@@ -45627,7 +45630,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-09T20:40:56+00:00",
-      "age_hours": 382.02662425666665,
+      "age_hours": 384.5747120588889,
       "persian_signal": true,
       "discovered_at": "2026-12-10T06:55:32.226678+00:00",
       "source": "telegram_native_video",
@@ -45746,7 +45749,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-06T21:55:53+00:00",
-      "age_hours": 452.77745759,
+      "age_hours": 455.32554539222224,
       "persian_signal": true,
       "discovered_at": "2026-12-07T08:03:44.447484+00:00",
       "source": "telegram_native_video",
@@ -46314,7 +46317,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-05T19:47:00+00:00",
-      "age_hours": 1198.9255131455554,
+      "age_hours": 1201.4736009477776,
       "persian_signal": true,
       "discovered_at": "2026-11-06T06:40:58.644233+00:00",
       "source": "telegram_native_video",
@@ -46432,7 +46435,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-11T21:11:38+00:00",
-      "age_hours": 1053.51495759,
+      "age_hours": 1056.0630453922222,
       "persian_signal": true,
       "discovered_at": "2026-11-12T07:08:01.799796+00:00",
       "source": "telegram_native_video",
@@ -46555,7 +46558,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-03T20:22:26+00:00",
-      "age_hours": 1246.33495759,
+      "age_hours": 1248.8830453922221,
       "persian_signal": true,
       "discovered_at": "2026-11-04T12:06:35.947704+00:00",
       "source": "telegram_native_video",
@@ -46673,7 +46676,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-11T21:11:38+00:00",
-      "age_hours": 1053.51495759,
+      "age_hours": 1056.0630453922222,
       "persian_signal": true,
       "discovered_at": "2026-11-12T07:08:01.799796+00:00",
       "source": "telegram_native_video",
@@ -46796,7 +46799,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-05T19:41:27+00:00",
-      "age_hours": 1199.0180131455554,
+      "age_hours": 1201.5661009477778,
       "persian_signal": true,
       "discovered_at": "2026-11-06T06:40:58.644233+00:00",
       "source": "telegram_native_video",
@@ -47038,7 +47041,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-11T21:11:38+00:00",
-      "age_hours": 1053.51495759,
+      "age_hours": 1056.0630453922222,
       "persian_signal": true,
       "discovered_at": "2026-11-12T07:08:01.799796+00:00",
       "source": "telegram_native_video",
@@ -49285,7 +49288,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-08T08:09:12+00:00",
-      "age_hours": 1138.5555131455556,
+      "age_hours": 1141.1036009477777,
       "persian_signal": true,
       "discovered_at": "2026-11-08T15:10:58.998075+00:00",
       "source": "telegram_native_video",
@@ -50264,7 +50267,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-09T20:16:48+00:00",
-      "age_hours": 1102.428846478889,
+      "age_hours": 1104.976934281111,
       "persian_signal": true,
       "discovered_at": "2026-11-10T02:43:43.430501+00:00",
       "source": "telegram_native_video",
@@ -50570,7 +50573,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-21T20:15:29+00:00",
-      "age_hours": 814.4507909233334,
+      "age_hours": 816.9988787255555,
       "persian_signal": true,
       "discovered_at": "2026-11-22T08:06:42.754297+00:00",
       "source": "telegram_native_video",
@@ -50873,7 +50876,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-21T20:15:29+00:00",
-      "age_hours": 814.4507909233334,
+      "age_hours": 816.9988787255555,
       "persian_signal": true,
       "discovered_at": "2026-11-22T08:06:42.754297+00:00",
       "source": "telegram_native_video",
@@ -51228,7 +51231,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-06T20:52:07+00:00",
-      "age_hours": 453.8402353677778,
+      "age_hours": 456.38832317000004,
       "persian_signal": true,
       "discovered_at": "2026-12-07T08:03:44.447484+00:00",
       "source": "telegram_native_video",
@@ -51349,7 +51352,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-06T20:52:35+00:00",
-      "age_hours": 453.83245759,
+      "age_hours": 456.38054539222225,
       "persian_signal": true,
       "discovered_at": "2026-12-07T08:03:44.447484+00:00",
       "source": "telegram_native_video",
@@ -51658,7 +51661,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-06T20:52:07+00:00",
-      "age_hours": 453.8402353677778,
+      "age_hours": 456.38832317000004,
       "persian_signal": true,
       "discovered_at": "2026-12-07T08:03:44.447484+00:00",
       "source": "telegram_native_video",
@@ -51777,7 +51780,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-19T19:46:42+00:00",
-      "age_hours": 862.9305131455557,
+      "age_hours": 865.4786009477777,
       "persian_signal": true,
       "discovered_at": "2026-11-20T07:12:39.856086+00:00",
       "source": "telegram_native_video",
@@ -52066,7 +52069,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-19T19:46:42+00:00",
-      "age_hours": 862.9305131455557,
+      "age_hours": 865.4786009477777,
       "persian_signal": true,
       "discovered_at": "2026-11-20T07:12:39.856086+00:00",
       "source": "telegram_native_video",
@@ -52190,7 +52193,7 @@
       "telegram_channel": "VahidOnline",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-01T15:08:52+00:00",
-      "age_hours": 1299.561068701111,
+      "age_hours": 1302.1091565033332,
       "persian_signal": true,
       "discovered_at": "2026-11-02T05:59:00.916524+00:00",
       "source": "telegram_native_video",
@@ -52540,7 +52543,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-10T18:55:16+00:00",
-      "age_hours": 1079.787735367778,
+      "age_hours": 1082.33582317,
       "persian_signal": true,
       "discovered_at": "2026-11-11T06:13:26.327100+00:00",
       "source": "telegram_native_video",
@@ -52662,7 +52665,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-10T18:55:16+00:00",
-      "age_hours": 1079.787735367778,
+      "age_hours": 1082.33582317,
       "persian_signal": true,
       "discovered_at": "2026-11-11T06:13:26.327100+00:00",
       "source": "telegram_native_video",
@@ -52785,7 +52788,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-05T18:38:04+00:00",
-      "age_hours": 1200.0744020344443,
+      "age_hours": 1202.6224898366665,
       "persian_signal": true,
       "discovered_at": "2026-11-06T06:40:58.644233+00:00",
       "source": "telegram_native_video",
@@ -52903,7 +52906,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-19T19:46:18+00:00",
-      "age_hours": 862.9371798122223,
+      "age_hours": 865.4852676144444,
       "persian_signal": true,
       "discovered_at": "2026-11-20T07:12:39.856086+00:00",
       "source": "telegram_native_video",
@@ -53027,7 +53030,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-09T19:30:22+00:00",
-      "age_hours": 1103.202735367778,
+      "age_hours": 1105.7508231699999,
       "persian_signal": true,
       "discovered_at": "2026-11-10T02:43:43.430501+00:00",
       "source": "telegram_native_video",
@@ -53145,7 +53148,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-19T19:46:18+00:00",
-      "age_hours": 862.9371798122223,
+      "age_hours": 865.4852676144444,
       "persian_signal": true,
       "discovered_at": "2026-11-20T07:12:39.856086+00:00",
       "source": "telegram_native_video",
@@ -53406,7 +53409,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-05T18:38:04+00:00",
-      "age_hours": 1200.0744020344443,
+      "age_hours": 1202.6224898366665,
       "persian_signal": true,
       "discovered_at": "2026-11-06T06:40:58.644233+00:00",
       "source": "telegram_native_video",
@@ -53930,7 +53933,7 @@
       "telegram_channel": "VahidOnline",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-01T15:07:43+00:00",
-      "age_hours": 1299.5802353677777,
+      "age_hours": 1302.12832317,
       "persian_signal": true,
       "discovered_at": "2026-11-02T05:59:00.916524+00:00",
       "source": "telegram_native_video",
@@ -54056,7 +54059,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-11-10T18:55:16+00:00",
-      "age_hours": 1079.787735367778,
+      "age_hours": 1082.33582317,
       "persian_signal": true,
       "discovered_at": "2026-11-11T06:13:26.327100+00:00",
       "source": "telegram_native_video",
@@ -54305,7 +54308,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-05T18:38:04+00:00",
-      "age_hours": 1200.0744020344443,
+      "age_hours": 1202.6224898366665,
       "persian_signal": true,
       "discovered_at": "2026-11-06T06:40:58.644233+00:00",
       "source": "telegram_native_video",
@@ -54653,7 +54656,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-05T18:38:04+00:00",
-      "age_hours": 1200.0744020344443,
+      "age_hours": 1202.6224898366665,
       "persian_signal": true,
       "discovered_at": "2026-11-06T06:40:58.644233+00:00",
       "source": "telegram_native_video",
@@ -54926,7 +54929,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-03T19:18:12+00:00",
-      "age_hours": 1247.4055131455555,
+      "age_hours": 1249.9536009477777,
       "persian_signal": true,
       "discovered_at": "2026-11-04T12:06:35.947704+00:00",
       "source": "telegram_native_video",
@@ -55045,7 +55048,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-05T18:38:04+00:00",
-      "age_hours": 1200.0744020344443,
+      "age_hours": 1202.6224898366665,
       "persian_signal": true,
       "discovered_at": "2026-11-06T06:40:58.644233+00:00",
       "source": "telegram_native_video",
@@ -55566,7 +55569,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-09T19:30:22+00:00",
-      "age_hours": 1103.202735367778,
+      "age_hours": 1105.7508231699999,
       "persian_signal": true,
       "discovered_at": "2026-11-10T02:43:43.430501+00:00",
       "source": "telegram_native_video",
@@ -55687,7 +55690,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-09T19:31:46+00:00",
-      "age_hours": 1103.1794020344446,
+      "age_hours": 1105.7274898366666,
       "persian_signal": true,
       "discovered_at": "2026-11-10T02:43:43.430501+00:00",
       "source": "telegram_native_video",
@@ -55805,7 +55808,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-04T18:37:30+00:00",
-      "age_hours": 504.08384647888886,
+      "age_hours": 506.6319342811111,
       "persian_signal": true,
       "discovered_at": "2026-12-05T07:42:17.752664+00:00",
       "source": "telegram_native_video",
@@ -56470,7 +56473,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-09T19:30:22+00:00",
-      "age_hours": 1103.202735367778,
+      "age_hours": 1105.7508231699999,
       "persian_signal": true,
       "discovered_at": "2026-11-10T02:43:43.430501+00:00",
       "source": "telegram_native_video",
@@ -56592,7 +56595,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-09T19:30:39+00:00",
-      "age_hours": 1103.1980131455557,
+      "age_hours": 1105.7461009477777,
       "persian_signal": true,
       "discovered_at": "2026-11-10T02:43:43.430501+00:00",
       "source": "telegram_native_video",
@@ -56934,7 +56937,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-06T19:46:13+00:00",
-      "age_hours": 454.9385687011111,
+      "age_hours": 457.48665650333334,
       "persian_signal": true,
       "discovered_at": "2026-12-07T08:03:44.447484+00:00",
       "source": "telegram_native_video",
@@ -57053,7 +57056,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-06T19:46:13+00:00",
-      "age_hours": 454.9385687011111,
+      "age_hours": 457.48665650333334,
       "persian_signal": true,
       "discovered_at": "2026-12-07T08:03:44.447484+00:00",
       "source": "telegram_native_video",
@@ -57493,7 +57496,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-09T18:17:09+00:00",
-      "age_hours": 384.42301314555556,
+      "age_hours": 386.9711009477778,
       "persian_signal": true,
       "discovered_at": "2026-12-10T06:55:32.226678+00:00",
       "source": "telegram_native_video",
@@ -57612,7 +57615,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-06T19:46:13+00:00",
-      "age_hours": 454.9385687011111,
+      "age_hours": 457.48665650333334,
       "persian_signal": true,
       "discovered_at": "2026-12-07T08:03:44.447484+00:00",
       "source": "telegram_native_video",
@@ -57732,7 +57735,7 @@
       "telegram_channel": "VahidOnline",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-01T13:12:17+00:00",
-      "age_hours": 1301.5041242566665,
+      "age_hours": 1304.052212058889,
       "persian_signal": true,
       "discovered_at": "2026-11-02T05:59:00.916524+00:00",
       "source": "telegram_native_video",
@@ -57864,7 +57867,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-09T18:17:21+00:00",
-      "age_hours": 384.4196798122222,
+      "age_hours": 386.9677676144445,
       "persian_signal": true,
       "discovered_at": "2026-12-10T06:55:32.226678+00:00",
       "source": "telegram_native_video",
@@ -58437,7 +58440,7 @@
       "telegram_channel": "gizmiztel",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-09T19:30:22+00:00",
-      "age_hours": 1103.202735367778,
+      "age_hours": 1105.7508231699999,
       "persian_signal": true,
       "discovered_at": "2026-11-10T02:43:43.430501+00:00",
       "source": "telegram_native_video",
@@ -58555,7 +58558,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "gizmiztel",
       "published_at": "2026-12-09T18:17:09+00:00",
-      "age_hours": 384.42301314555556,
+      "age_hours": 386.9711009477778,
       "persian_signal": true,
       "discovered_at": "2026-12-10T06:55:32.226678+00:00",
       "source": "telegram_native_video",
@@ -59650,7 +59653,7 @@
       "telegram_channel": "VahidOnline",
       "telegram_channel_priority": 0,
       "published_at": "2026-10-31T17:24:52+00:00",
-      "age_hours": 1321.2944020344444,
+      "age_hours": 1323.8424898366666,
       "persian_signal": true,
       "discovered_at": "2026-11-01T20:29:45.668741+00:00",
       "source": "telegram_native_video",
@@ -59794,7 +59797,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-08T13:20:50+00:00",
-      "age_hours": 413.3616242566667,
+      "age_hours": 415.90971205888894,
       "persian_signal": true,
       "discovered_at": "2026-12-09T17:12:16.337888+00:00",
       "source": "telegram_native_video",
@@ -61514,7 +61517,7 @@
       "telegram_channel": "keereker",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-02T21:01:12+00:00",
-      "age_hours": 1269.6888464788888,
+      "age_hours": 1272.236934281111,
       "persian_signal": true,
       "discovered_at": "2026-11-03T11:54:47.990773+00:00",
       "source": "telegram_native_video",
@@ -61640,7 +61643,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "khandbazar20",
       "published_at": "2026-12-13T09:46:23+00:00",
-      "age_hours": 296.93579092333334,
+      "age_hours": 299.4838787255556,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -61936,7 +61939,7 @@
       "telegram_channel": "keereker",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-02T21:01:14+00:00",
-      "age_hours": 1269.6882909233332,
+      "age_hours": 1272.2363787255556,
       "persian_signal": true,
       "discovered_at": "2026-11-03T11:54:47.990773+00:00",
       "source": "telegram_native_video",
@@ -62512,7 +62515,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-12T14:24:28+00:00",
-      "age_hours": 316.3010687011111,
+      "age_hours": 318.84915650333335,
       "persian_signal": true,
       "discovered_at": "2026-12-14T01:46:56.295249+00:00",
       "source": "telegram_native_video",
@@ -62866,7 +62869,7 @@
       "telegram_channel": "VahidOnline",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-02T12:56:45+00:00",
-      "age_hours": 1277.7630131455555,
+      "age_hours": 1280.3111009477777,
       "persian_signal": true,
       "discovered_at": "2026-11-03T19:28:56.802021+00:00",
       "source": "telegram_native_video",
@@ -63789,7 +63792,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "vaybabamumad",
       "published_at": "2026-11-13T16:58:06+00:00",
-      "age_hours": 1009.7405131455556,
+      "age_hours": 1012.2886009477777,
       "persian_signal": true,
       "discovered_at": "2026-11-14T02:30:35.501572+00:00",
       "source": "telegram_native_video",
@@ -63916,7 +63919,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "keereker",
       "published_at": "2026-12-13T09:15:52+00:00",
-      "age_hours": 297.44440203444447,
+      "age_hours": 299.9924898366667,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -64035,7 +64038,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "vaybabamumad",
       "published_at": "2026-11-13T16:58:06+00:00",
-      "age_hours": 1009.7405131455556,
+      "age_hours": 1012.2886009477777,
       "persian_signal": true,
       "discovered_at": "2026-11-14T02:30:35.501572+00:00",
       "source": "telegram_native_video",
@@ -64352,7 +64355,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "keereker",
       "published_at": "2026-12-13T09:15:42+00:00",
-      "age_hours": 297.4471798122222,
+      "age_hours": 299.99526761444446,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -64701,7 +64704,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "vaybabamumad",
       "published_at": "2026-11-13T16:57:34+00:00",
-      "age_hours": 1009.7494020344445,
+      "age_hours": 1012.2974898366666,
       "persian_signal": true,
       "discovered_at": "2026-11-14T02:30:35.501572+00:00",
       "source": "telegram_native_video",
@@ -64831,7 +64834,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "keereker",
       "published_at": "2026-12-13T09:15:39+00:00",
-      "age_hours": 297.44801314555554,
+      "age_hours": 299.9961009477778,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -64950,7 +64953,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "vaybabamumad",
       "published_at": "2026-11-13T16:58:09+00:00",
-      "age_hours": 1009.7396798122223,
+      "age_hours": 1012.2877676144444,
       "persian_signal": true,
       "discovered_at": "2026-11-14T02:30:35.501572+00:00",
       "source": "telegram_native_video",
@@ -65079,7 +65082,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "vaybabamumad",
       "published_at": "2026-11-13T16:58:06+00:00",
-      "age_hours": 1009.7405131455556,
+      "age_hours": 1012.2886009477777,
       "persian_signal": true,
       "discovered_at": "2026-11-14T02:30:35.501572+00:00",
       "source": "telegram_native_video",
@@ -65206,7 +65209,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "vaybabamumad",
       "published_at": "2026-11-13T16:57:58+00:00",
-      "age_hours": 1009.7427353677779,
+      "age_hours": 1012.29082317,
       "persian_signal": true,
       "discovered_at": "2026-11-14T02:30:35.501572+00:00",
       "source": "telegram_native_video",
@@ -65565,7 +65568,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "keereker",
       "published_at": "2026-12-13T09:15:33+00:00",
-      "age_hours": 297.4496798122222,
+      "age_hours": 299.99776761444446,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -65684,7 +65687,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-10T15:25:49+00:00",
-      "age_hours": 363.2785687011111,
+      "age_hours": 365.82665650333337,
       "persian_signal": true,
       "discovered_at": "2026-12-12T05:51:36.365536+00:00",
       "source": "telegram_native_video",
@@ -66223,7 +66226,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "regaplus",
       "published_at": "2026-11-04T19:30:09+00:00",
-      "age_hours": 1223.206346478889,
+      "age_hours": 1225.7544342811111,
       "persian_signal": true,
       "discovered_at": "2026-11-06T11:36:45.615601+00:00",
       "source": "telegram_native_video",
@@ -66777,7 +66780,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-06T13:54:31+00:00",
-      "age_hours": 460.80023536777776,
+      "age_hours": 463.34832317,
       "persian_signal": true,
       "discovered_at": "2026-12-08T05:48:44.616115+00:00",
       "source": "telegram_native_video",
@@ -66915,7 +66918,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "vaybabamumad",
       "published_at": "2026-12-06T12:50:31+00:00",
-      "age_hours": 461.8669020344444,
+      "age_hours": 464.4149898366667,
       "persian_signal": true,
       "discovered_at": "2026-12-06T22:46:45.103723+00:00",
       "source": "telegram_native_video",
@@ -67050,7 +67053,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "vaybabamumad",
       "published_at": "2026-12-06T12:50:21+00:00",
-      "age_hours": 461.8696798122222,
+      "age_hours": 464.4177676144445,
       "persian_signal": true,
       "discovered_at": "2026-12-06T22:46:45.103723+00:00",
       "source": "telegram_native_video",
@@ -67186,7 +67189,7 @@
       "telegram_channel": "regaplus",
       "telegram_channel_priority": 0,
       "published_at": "2026-10-29T14:30:38+00:00",
-      "age_hours": 1372.1982909233332,
+      "age_hours": 1374.7463787255556,
       "persian_signal": true,
       "discovered_at": "2026-10-31T20:41:44.972009+00:00",
       "source": "telegram_native_video",
@@ -67626,7 +67629,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "keereker",
       "published_at": "2026-12-13T07:35:22+00:00",
-      "age_hours": 299.1194020344444,
+      "age_hours": 301.6674898366667,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -67745,7 +67748,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "keereker",
       "published_at": "2026-12-13T07:35:33+00:00",
-      "age_hours": 299.1163464788889,
+      "age_hours": 301.66443428111114,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -67864,7 +67867,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "keereker",
       "published_at": "2026-12-13T07:33:49+00:00",
-      "age_hours": 299.1452353677778,
+      "age_hours": 301.69332317000004,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -68161,7 +68164,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "keereker",
       "published_at": "2026-12-13T07:35:18+00:00",
-      "age_hours": 299.12051314555555,
+      "age_hours": 301.6686009477778,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -69357,7 +69360,7 @@
       "telegram_channel": "keereker",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-08T18:52:36+00:00",
-      "age_hours": 1127.8321798122222,
+      "age_hours": 1130.3802676144444,
       "persian_signal": true,
       "discovered_at": "2026-11-09T06:23:32.539177+00:00",
       "source": "telegram_native_video",
@@ -69693,7 +69696,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "keereker",
       "published_at": "2026-12-12T21:04:08+00:00",
-      "age_hours": 309.63995759,
+      "age_hours": 312.18804539222225,
       "persian_signal": true,
       "discovered_at": "2026-12-13T09:59:54.067013+00:00",
       "source": "telegram_native_video",
@@ -69812,7 +69815,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "keereker",
       "published_at": "2026-12-12T21:03:58+00:00",
-      "age_hours": 309.6427353677778,
+      "age_hours": 312.19082317000004,
       "persian_signal": true,
       "discovered_at": "2026-12-13T09:59:54.067013+00:00",
       "source": "telegram_native_video",
@@ -69934,7 +69937,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "vaybabamumad",
       "published_at": "2026-12-06T12:50:13+00:00",
-      "age_hours": 461.8719020344444,
+      "age_hours": 464.4199898366667,
       "persian_signal": true,
       "discovered_at": "2026-12-06T22:46:45.103723+00:00",
       "source": "telegram_native_video",
@@ -70069,7 +70072,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-10T16:44:50+00:00",
-      "age_hours": 361.96162425666665,
+      "age_hours": 364.5097120588889,
       "persian_signal": true,
       "discovered_at": "2026-12-12T05:51:36.365536+00:00",
       "source": "telegram_native_video",
@@ -70362,7 +70365,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-11-13T18:23:11+00:00",
-      "age_hours": 1008.3224575900001,
+      "age_hours": 1010.8705453922222,
       "persian_signal": true,
       "discovered_at": "2026-11-15T06:27:16.032949+00:00",
       "source": "telegram_native_video",
@@ -70494,7 +70497,7 @@
       "telegram_channel": "vaybabamumad",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-03T22:21:00+00:00",
-      "age_hours": 1244.3588464788888,
+      "age_hours": 1246.906934281111,
       "persian_signal": true,
       "discovered_at": "2026-11-04T12:06:35.947704+00:00",
       "source": "telegram_native_video",
@@ -70613,7 +70616,7 @@
       "telegram_channel": "VahidOnline",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-04T06:04:25+00:00",
-      "age_hours": 1236.6352353677778,
+      "age_hours": 1239.18332317,
       "persian_signal": true,
       "discovered_at": "2026-11-05T12:18:19.911610+00:00",
       "source": "telegram_native_video",
@@ -70909,7 +70912,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "thezoomit",
       "published_at": "2026-12-13T08:49:12+00:00",
-      "age_hours": 297.88884647888887,
+      "age_hours": 300.4369342811111,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -71258,7 +71261,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-10T16:03:59+00:00",
-      "age_hours": 362.64245759,
+      "age_hours": 365.19054539222225,
       "persian_signal": true,
       "discovered_at": "2026-12-12T05:51:36.365536+00:00",
       "source": "telegram_native_video",
@@ -71388,7 +71391,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-10T16:14:49+00:00",
-      "age_hours": 362.46190203444445,
+      "age_hours": 365.0099898366667,
       "persian_signal": true,
       "discovered_at": "2026-12-12T05:51:36.365536+00:00",
       "source": "telegram_native_video",
@@ -71518,7 +71521,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-11T19:53:27+00:00",
-      "age_hours": 334.81801314555554,
+      "age_hours": 337.3661009477778,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -72271,7 +72274,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-14T15:22:04+00:00",
-      "age_hours": 267.3410687011111,
+      "age_hours": 269.8891565033333,
       "persian_signal": true,
       "discovered_at": "2026-12-16T15:22:23.250668+00:00",
       "source": "telegram_native_video",
@@ -72630,7 +72633,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "khandbazar20",
       "published_at": "2026-12-13T13:15:05+00:00",
-      "age_hours": 293.45745759,
+      "age_hours": 296.00554539222225,
       "persian_signal": true,
       "discovered_at": "2026-12-14T01:46:56.295249+00:00",
       "source": "telegram_native_video",
@@ -72752,7 +72755,7 @@
       "telegram_channel": "keereker",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-07T17:04:24+00:00",
-      "age_hours": 1153.6355131455557,
+      "age_hours": 1156.1836009477777,
       "persian_signal": true,
       "discovered_at": "2026-11-08T05:58:16.136989+00:00",
       "source": "telegram_native_video",
@@ -73047,7 +73050,7 @@
       "telegram_channel": "VahidOnline",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-07T16:52:35+00:00",
-      "age_hours": 1153.83245759,
+      "age_hours": 1156.380545392222,
       "persian_signal": true,
       "discovered_at": "2026-11-09T06:23:32.539177+00:00",
       "source": "telegram_native_video",
@@ -73569,7 +73572,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-11-19T13:09:13+00:00",
-      "age_hours": 869.5552353677779,
+      "age_hours": 872.10332317,
       "persian_signal": true,
       "discovered_at": "2026-11-21T07:25:15.598142+00:00",
       "source": "telegram_native_video",
@@ -74544,7 +74547,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-13T13:51:53+00:00",
-      "age_hours": 292.84412425666665,
+      "age_hours": 295.3922120588889,
       "persian_signal": true,
       "discovered_at": "2026-12-15T13:15:21.377069+00:00",
       "source": "telegram_native_video",
@@ -74675,7 +74678,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "khandbazar20",
       "published_at": "2026-12-13T12:15:06+00:00",
-      "age_hours": 294.4571798122222,
+      "age_hours": 297.00526761444445,
       "persian_signal": true,
       "discovered_at": "2026-12-14T01:46:56.295249+00:00",
       "source": "telegram_native_video",
@@ -74794,7 +74797,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-11T19:50:47+00:00",
-      "age_hours": 334.86245759,
+      "age_hours": 337.4105453922223,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -75086,7 +75089,7 @@
       "telegram_channel": "vaybabamumad",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-05T21:22:25+00:00",
-      "age_hours": 1197.3352353677776,
+      "age_hours": 1199.88332317,
       "persian_signal": true,
       "discovered_at": "2026-11-06T06:40:58.644233+00:00",
       "source": "telegram_native_video",
@@ -75584,7 +75587,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-14T01:50:21+00:00",
-      "age_hours": 280.8696798122222,
+      "age_hours": 283.4177676144444,
       "persian_signal": true,
       "discovered_at": "2026-12-16T15:22:23.250668+00:00",
       "source": "telegram_native_video",
@@ -75719,7 +75722,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-07T19:50:36+00:00",
-      "age_hours": 430.86551314555555,
+      "age_hours": 433.4136009477778,
       "persian_signal": true,
       "discovered_at": "2026-12-09T11:16:26.461628+00:00",
       "source": "telegram_native_video",
@@ -76022,7 +76025,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "khandbazar20",
       "published_at": "2026-12-13T12:02:51+00:00",
-      "age_hours": 294.6613464788889,
+      "age_hours": 297.20943428111116,
       "persian_signal": true,
       "discovered_at": "2026-12-14T01:46:56.295249+00:00",
       "source": "telegram_native_video",
@@ -76317,7 +76320,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "khandbazar20",
       "published_at": "2026-12-13T06:11:48+00:00",
-      "age_hours": 300.5121798122222,
+      "age_hours": 303.06026761444446,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -76438,7 +76441,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-13T15:25:06+00:00",
-      "age_hours": 291.29051314555556,
+      "age_hours": 293.8386009477778,
       "persian_signal": true,
       "discovered_at": "2026-12-16T15:22:23.250668+00:00",
       "source": "telegram_native_video",
@@ -76579,7 +76582,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-08T16:45:40+00:00",
-      "age_hours": 409.9477353677778,
+      "age_hours": 412.49582317000005,
       "persian_signal": true,
       "discovered_at": "2026-12-11T13:57:16.653980+00:00",
       "source": "telegram_native_video",
@@ -76722,7 +76725,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "thezoomit",
       "published_at": "2026-12-13T07:30:07+00:00",
-      "age_hours": 299.20690203444445,
+      "age_hours": 301.7549898366667,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -77554,7 +77557,7 @@
       "telegram_channel": "regaplus",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-06T08:30:29+00:00",
-      "age_hours": 1186.2007909233332,
+      "age_hours": 1188.7488787255554,
       "persian_signal": true,
       "discovered_at": "2026-11-08T15:10:58.998075+00:00",
       "source": "telegram_native_video",
@@ -77688,7 +77691,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "farda_ai",
       "published_at": "2026-12-12T18:50:13+00:00",
-      "age_hours": 311.8719020344444,
+      "age_hours": 314.4199898366667,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -77811,7 +77814,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "farda_ai",
       "published_at": "2026-12-12T20:45:10+00:00",
-      "age_hours": 309.9560687011111,
+      "age_hours": 312.5041565033334,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -78159,7 +78162,7 @@
       "telegram_channel": "vaybabamumad",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-05T17:01:17+00:00",
-      "age_hours": 1201.68745759,
+      "age_hours": 1204.235545392222,
       "persian_signal": true,
       "discovered_at": "2026-11-06T06:40:58.644233+00:00",
       "source": "telegram_native_video",
@@ -78281,7 +78284,7 @@
       "telegram_channel": "vaybabamumad",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-05T17:00:52+00:00",
-      "age_hours": 1201.6944020344445,
+      "age_hours": 1204.2424898366667,
       "persian_signal": true,
       "discovered_at": "2026-11-06T06:40:58.644233+00:00",
       "source": "telegram_native_video",
@@ -78400,7 +78403,7 @@
       "telegram_channel": "vaybabamumad",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-05T17:01:28+00:00",
-      "age_hours": 1201.6844020344445,
+      "age_hours": 1204.2324898366667,
       "persian_signal": true,
       "discovered_at": "2026-11-06T06:40:58.644233+00:00",
       "source": "telegram_native_video",
@@ -79123,7 +79126,7 @@
       "telegram_channel": "vaybabamumad",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-05T17:00:46+00:00",
-      "age_hours": 1201.696068701111,
+      "age_hours": 1204.2441565033332,
       "persian_signal": true,
       "discovered_at": "2026-11-06T06:40:58.644233+00:00",
       "source": "telegram_native_video",
@@ -79244,7 +79247,7 @@
       "telegram_channel": "vaybabamumad",
       "telegram_channel_priority": 0,
       "published_at": "2026-11-05T17:01:28+00:00",
-      "age_hours": 1201.6844020344445,
+      "age_hours": 1204.2324898366667,
       "persian_signal": true,
       "discovered_at": "2026-11-06T06:40:58.644233+00:00",
       "source": "telegram_native_video",
@@ -79362,7 +79365,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "VahidOnline",
       "published_at": "2026-12-13T15:23:15+00:00",
-      "age_hours": 291.32134647888887,
+      "age_hours": 293.8694342811111,
       "persian_signal": true,
       "discovered_at": "2026-12-16T15:22:23.250668+00:00",
       "source": "telegram_native_video",
@@ -79905,7 +79908,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "farda_ai",
       "published_at": "2026-12-12T19:32:59+00:00",
-      "age_hours": 311.15912425666664,
+      "age_hours": 313.7072120588889,
       "persian_signal": true,
       "discovered_at": "2026-12-13T13:25:50.586655+00:00",
       "source": "telegram_native_video",
@@ -80030,7 +80033,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "farda_ai",
       "published_at": "2026-12-12T21:50:08+00:00",
-      "age_hours": 308.87329092333334,
+      "age_hours": 311.4213787255556,
       "persian_signal": true,
       "discovered_at": "2026-12-14T01:46:56.295249+00:00",
       "source": "telegram_native_video",
@@ -82753,7 +82756,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "comedi",
       "published_at": "2026-12-13T17:23:05+00:00",
-      "age_hours": 289.32412425666666,
+      "age_hours": 291.8722120588889,
       "persian_signal": true,
       "discovered_at": "2026-12-14T22:59:21.510715+00:00",
       "source": "telegram_native_video",
@@ -83110,7 +83113,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "insta_clip85",
       "published_at": "2026-12-13T16:53:55+00:00",
-      "age_hours": 289.81023536777775,
+      "age_hours": 292.35832317,
       "persian_signal": true,
       "discovered_at": "2026-12-14T22:59:21.510715+00:00",
       "source": "telegram_native_video",
@@ -83241,7 +83244,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "insta_clip85",
       "published_at": "2026-12-13T16:53:54+00:00",
-      "age_hours": 289.81051314555555,
+      "age_hours": 292.3586009477778,
       "persian_signal": true,
       "discovered_at": "2026-12-14T22:59:21.510715+00:00",
       "source": "telegram_native_video",
@@ -83372,7 +83375,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "insta_clip85",
       "published_at": "2026-12-13T16:53:54+00:00",
-      "age_hours": 289.81051314555555,
+      "age_hours": 292.3586009477778,
       "persian_signal": true,
       "discovered_at": "2026-12-14T22:59:21.510715+00:00",
       "source": "telegram_native_video",
@@ -83503,7 +83506,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "insta_clip85",
       "published_at": "2026-12-13T10:29:08+00:00",
-      "age_hours": 296.2232909233333,
+      "age_hours": 298.77137872555556,
       "persian_signal": true,
       "discovered_at": "2026-12-14T22:59:21.510715+00:00",
       "source": "telegram_native_video",
@@ -83634,7 +83637,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "insta_clip85",
       "published_at": "2026-12-13T10:29:07+00:00",
-      "age_hours": 296.2235687011111,
+      "age_hours": 298.77165650333336,
       "persian_signal": true,
       "discovered_at": "2026-12-14T22:59:21.510715+00:00",
       "source": "telegram_native_video",
@@ -83765,7 +83768,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "insta_clip85",
       "published_at": "2026-12-13T10:29:08+00:00",
-      "age_hours": 296.2232909233333,
+      "age_hours": 298.77137872555556,
       "persian_signal": true,
       "discovered_at": "2026-12-14T22:59:21.510715+00:00",
       "source": "telegram_native_video",
@@ -83896,7 +83899,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "insta_clip85",
       "published_at": "2026-12-13T07:16:56+00:00",
-      "age_hours": 299.4266242566667,
+      "age_hours": 301.97471205888894,
       "persian_signal": true,
       "discovered_at": "2026-12-14T22:59:21.510715+00:00",
       "source": "telegram_native_video",
@@ -84029,7 +84032,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "insta_clip85",
       "published_at": "2026-12-13T07:16:57+00:00",
-      "age_hours": 299.4263464788889,
+      "age_hours": 301.97443428111114,
       "persian_signal": true,
       "discovered_at": "2026-12-14T22:59:21.510715+00:00",
       "source": "telegram_native_video",
@@ -84160,7 +84163,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "kafeh_khande",
       "published_at": "2026-12-13T10:29:40+00:00",
-      "age_hours": 296.21440203444445,
+      "age_hours": 298.7624898366667,
       "persian_signal": true,
       "discovered_at": "2026-12-15T13:15:21.377069+00:00",
       "source": "telegram_native_video",
@@ -84295,7 +84298,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "kafeh_khande",
       "published_at": "2026-12-13T07:17:03+00:00",
-      "age_hours": 299.4246798122222,
+      "age_hours": 301.9727676144445,
       "persian_signal": true,
       "discovered_at": "2026-12-15T05:02:47.287026+00:00",
       "source": "telegram_native_video",
@@ -84430,7 +84433,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "AIpersianChannel",
       "published_at": "2026-12-13T10:49:38+00:00",
-      "age_hours": 295.88162425666667,
+      "age_hours": 298.4297120588889,
       "persian_signal": true,
       "discovered_at": "2026-12-14T01:46:56.295249+00:00",
       "source": "telegram_native_video",
@@ -84551,7 +84554,7 @@
       "telegram_repost_channels": [],
       "telegram_channel": "kafeh_khande",
       "published_at": "2026-12-13T10:29:38+00:00",
-      "age_hours": 296.21495759,
+      "age_hours": 298.76304539222224,
       "persian_signal": true,
       "discovered_at": "2026-12-15T05:02:47.287026+00:00",
       "source": "telegram_native_video",
