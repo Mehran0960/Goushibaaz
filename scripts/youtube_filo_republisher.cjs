@@ -337,6 +337,9 @@ async function downloadFiloMedia(post, workDir) {
   const html = await pageResponse.text();
   const ssr = parseSsrVideoData(html);
   if (!ssr) throw new Error('filo_ssr_video_metadata_missing');
+  if (String(ssr.videoCode || '') !== String(post.newVideoCode || '')) {
+    throw new Error('filo_ssr_video_code_mismatch');
+  }
   const directUrl = String(ssr.videoUrl || '').trim();
   if (!directUrl || !isAllowedFiloMediaUrl(directUrl) || mediaKind(directUrl, 'video/mp4') !== 'direct') {
     throw new Error('filo_ssr_direct_mp4_url_missing_or_invalid');
