@@ -7,13 +7,9 @@ on:
       - "scripts/youtube_filo_republisher.cjs"
       - "scripts/test_youtube_filo_republisher.cjs"
       - ".github/workflows/youtube-filo-publisher.yml"
-  workflow_run:
-    workflows:
-      - "Filo native authorized republisher"
-    types: [completed]
-    branches: [main]
+  # Independent polling only; no dependency on Filo workflow completion.
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "*/10 * * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -34,14 +30,10 @@ concurrency:
 
 jobs:
   publish:
-    if: >-
-      github.event_name != 'workflow_run' ||
-      (github.event.workflow_run.conclusion == 'success' &&
-       github.event.workflow_run.event != 'pull_request')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - name: Checkout the latest Filo publication state
+      - name: Checkout the shared approved-content pool (read-only for YouTube)
         uses: actions/checkout@v7
         with:
           ref: main
@@ -60,7 +52,7 @@ jobs:
           node --check scripts/youtube_oauth_preflight.cjs
           node scripts/test_youtube_oauth_preflight.cjs
 
-      - name: Check whether a verified Filo video needs processing
+      - name: Check the independent YouTube queue
         id: queue
         env:
           YOUTUBE_MODE: ${{ github.event_name == 'push' && 'dry_run' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'publish') }}
@@ -72,7 +64,7 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
 
-      - name: Cross-publish one newly verified Filo video to the locked Gushibaaz channel
+      - name: Publish one eligible shared-pool video to the locked Gushibaaz channel
         if: steps.queue.outputs.due == 'true'
         env:
           YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
