@@ -337,8 +337,7 @@ async function downloadFiloMedia(post, workDir) {
     });
     if (!pageResponse.ok) throw new Error('filo_public_page_http_' + pageResponse.status);
     const finalPageUrl = new URL(pageResponse.url || pageUrl);
-    if (!['ifilo.net', ...[]].includes(finalPageUrl.hostname) &&
-        !finalPageUrl.hostname.endsWith('.ifilo.net')) {
+    if (finalPageUrl.hostname !== 'ifilo.net' && !finalPageUrl.hostname.endsWith('.ifilo.net')) {
       throw new Error('filo_public_page_redirect_host_invalid');
     }
     const html = await pageResponse.text();
