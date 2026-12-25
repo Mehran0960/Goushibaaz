@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-24T23:46:22.382Z",
+  "updatedAt": "2026-12-25T00:02:43.939Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27493,12 +27493,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 8,
-      "nextAttemptAt": "2026-12-24T23:57:31.310Z",
+      "attempts": 10,
+      "nextAttemptAt": "2026-12-25T06:02:43.939Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T17:57:31.310Z"
+      "processedAt": "2026-12-25T00:02:43.939Z"
     },
     {
       "code": "AJPichh",
@@ -31247,36 +31247,66 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-24T23:22:00.245Z"
+    },
+    {
+      "code": "48bRzCI",
+      "title": "آخرین فرصت تجربه ساندویچ چیزاستیک در سیدنی",
+      "description": "اگر عاشق طعم اصیل ساندویچ‌های چیزاستیک هستید، فرصت را از دست ندهید! این هفته آخرین روزهای فعالیت ما پیش از تعطیلات کریسمس است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آخرین فرصت تجربه ساندویچ چیزاستیک در سیدنی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T00:01:39.074Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798156899074,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "عاشقانه",
+      "playlistId": "1732862023354366",
+      "lastError": null,
+      "processedAt": "2026-12-25T00:02:41.887Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-24T23:46:22.382Z",
-    "result": "no_pending_video",
+    "at": "2026-12-25T00:02:43.939Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T00:01:08.856Z",
-      "remainingMs": 905127,
+      "nextAllowedAt": "2026-12-25T00:41:39.074Z",
+      "remainingMs": 2359493,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-24T23:21:08.856Z",
-        "nextAllowedAt": "2026-12-25T00:01:08.856Z",
-        "remainingMs": 905127
+        "lastOperationAt": "2026-12-25T00:01:39.074Z",
+        "nextAllowedAt": "2026-12-25T00:41:39.074Z",
+        "remainingMs": 2359493
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "48bRzCI",
+      "title": "آخرین فرصت تجربه ساندویچ چیزاستیک در سیدنی",
+      "playlist": "عاشقانه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
