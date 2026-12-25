@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T01:27:37.415Z",
+  "updatedAt": "2026-12-25T01:36:58.212Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26885,12 +26885,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 8,
-      "nextAttemptAt": "2026-12-25T01:26:30.343Z",
+      "attempts": 10,
+      "nextAttemptAt": "2026-12-25T07:36:58.212Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T19:26:30.343Z"
+      "processedAt": "2026-12-25T01:36:58.212Z"
     },
     {
       "code": "ZVxB8Iq",
@@ -31316,22 +31316,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T01:27:37.415Z",
+    "at": "2026-12-25T01:36:58.212Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T02:06:39.998Z",
-      "remainingMs": 2364839,
+      "remainingMs": 1802120,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31340,17 +31340,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T01:26:39.998Z",
         "nextAllowedAt": "2026-12-25T02:06:39.998Z",
-        "remainingMs": 2364839
+        "remainingMs": 1802120
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "fKaOKr3",
-      "title": "طنز سم خنده دار - مشتری کم شنوا",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
