@@ -16,8 +16,8 @@ const OPTIONAL_DESTINATION_RESERVE =
 const FUTURE_PLATFORM_RESERVE = 3 + OPTIONAL_DESTINATION_RESERVE;
 const MAX_DESTINATION_STARTS_PER_UTC_DAY = 1200;
 const INTERVALS = [5, 8, 10, 15, 20, 25, 30, 40, 50, 60, 90, 120, 180, 240, 360, 480, 720, 960, 1200, 1440];
-const MIN_DISPATCH_INTERVAL_MINUTES = 10;
-const MAX_DISPATCH_INTERVAL_MINUTES = 15;
+const MIN_DISPATCH_INTERVAL_MINUTES = 40;
+const MAX_DISPATCH_INTERVAL_MINUTES = 40;
 const API_VERSION = '2022-11-28';
 const TOKEN = process.env.GH_TOKEN;
 const CURRENT_REPO = process.env.GITHUB_REPOSITORY;
@@ -58,11 +58,11 @@ function clampLegacyNextDueAt(state, now) {
   if (!Number.isFinite(dueAt)) return false;
   const lastDispatchAt = Date.parse(state && state.lastDispatchAt || '');
   const anchor = Number.isFinite(lastDispatchAt) ? lastDispatchAt : now;
-  const maximumDueAt = anchor + MAX_DISPATCH_INTERVAL_MINUTES * 60000;
-  if (dueAt <= maximumDueAt) return false;
-  state.nextDueAt = iso(maximumDueAt);
-  state.lastIntervalMinutes = MAX_DISPATCH_INTERVAL_MINUTES;
-  state.lastDecision = 'clamped_legacy_next_due_to_new_interval_ceiling';
+  const minimumDueAt = anchor + MIN_DISPATCH_INTERVAL_MINUTES * 60000;
+  if (dueAt >= minimumDueAt) return false;
+  state.nextDueAt = iso(minimumDueAt);
+  state.lastIntervalMinutes = MIN_DISPATCH_INTERVAL_MINUTES;
+  state.lastDecision = 'raised_legacy_next_due_to_minimum_interval';
   return true;
 }
 
