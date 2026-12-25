@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T04:09:43.308Z",
+  "updatedAt": "2026-12-25T04:17:26.060Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29184,12 +29184,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 8,
-      "nextAttemptAt": "2026-12-25T04:16:36.383Z",
+      "attempts": 10,
+      "nextAttemptAt": "2026-12-25T10:17:26.059Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T22:16:36.383Z"
+      "processedAt": "2026-12-25T04:17:26.059Z"
     },
     {
       "code": "P9MZt1w",
@@ -31404,22 +31404,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T04:09:43.308Z",
+    "at": "2026-12-25T04:17:26.060Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T04:48:30.700Z",
-      "remainingMs": 2350689,
+      "remainingMs": 1885196,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31428,17 +31428,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T04:08:30.700Z",
         "nextAllowedAt": "2026-12-25T04:48:30.700Z",
-        "remainingMs": 2350689
+        "remainingMs": 1885196
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "DwyGPAv",
-      "title": "طنز احسان هاپفول - هوش مصنوعی",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
