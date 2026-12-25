@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T21:58:39.169Z",
+  "updatedAt": "2026-12-25T22:06:47.591Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29260,12 +29260,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 14,
-      "nextAttemptAt": "2026-12-25T22:06:35.354Z",
+      "attempts": 16,
+      "nextAttemptAt": "2026-12-26T04:06:47.591Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T16:06:35.354Z"
+      "processedAt": "2026-12-25T22:06:47.591Z"
     },
     {
       "code": "uXldMtn",
@@ -31976,41 +31976,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T21:58:39.169Z",
+    "at": "2026-12-25T22:06:47.591Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T22:37:42.393Z",
-      "remainingMs": 2366882,
+      "remainingMs": 1876076,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T21:57:42.393Z",
         "nextAllowedAt": "2026-12-25T22:37:42.393Z",
-        "remainingMs": 2366882
+        "remainingMs": 1876076
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "Mtt8Sjb",
-      "title": "طنز نیما تکیدو - اتراق ایونت",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
