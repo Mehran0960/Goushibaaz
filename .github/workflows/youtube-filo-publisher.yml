@@ -29,7 +29,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: goushibaaz-youtube-cross-publisher
+  group: goushibaaz-youtube-cross-publisher-v2
   cancel-in-progress: false
 
 jobs:
@@ -66,14 +66,11 @@ jobs:
           YOUTUBE_MODE: ${{ github.event_name == 'push' && 'dry_run' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'publish') }}
         run: node scripts/youtube_filo_republisher.cjs --check-queue
 
-      - name: Install isolated media tools only when a video is due
+      - name: Install MP4 validation tools only when a video is due
         if: steps.queue.outputs.due == 'true'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
-          npm init -y >/dev/null
-          npm install --no-save playwright >/dev/null
-          npx playwright install --with-deps chromium >/dev/null
 
       - name: Cross-publish one newly verified Filo video to the locked Gushibaaz channel
         if: steps.queue.outputs.due == 'true'
