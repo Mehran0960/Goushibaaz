@@ -494,8 +494,11 @@ async function downloadFiloMedia(post, workDir) {
     // Filo may block its public page for non-Iran IPs. The authenticated
     // republish route is a second, account-authorized way to access the same
     // source video; it does not depend on the Filo publishing workflow.
-    if (!pageResponse || pageResponse.status() >= 400 || !ssr) {
-      mediaPageUrl = FILO_BASE + '/republish/' + encodeURIComponent(post.newVideoCode);
+    if (!pageResponse || pageResponse.status() >= 400 || !ssr || !ssr.videoUrl) {
+      // The /republish route accepts the original source code, not the new
+      // code of a video already published by this account.
+      const sourceCode = String(post.sourceCode || post.newVideoCode);
+      mediaPageUrl = FILO_BASE + '/republish/' + encodeURIComponent(sourceCode);
       pageResponse = await page.goto(mediaPageUrl, {
         waitUntil: 'domcontentloaded',
         timeout: 30000
@@ -509,6 +512,9 @@ async function downloadFiloMedia(post, workDir) {
       throw new Error('filo_authenticated_video_page_http_' + (pageResponse ? pageResponse.status() : 'no_response'));
     }
 
+    const expectedPageCode = mediaPageUrl.includes('/republish/')
+      ? String(post.sourceCode || post.newVideoCode)
+      : String(post.newVideoCode);
     const pageIdentity = await page.evaluate(() => ({
       path: location.pathname,
       title: document.title || '',
@@ -517,7 +523,7 @@ async function downloadFiloMedia(post, workDir) {
       videoTitle: String(document.querySelector('input[name="title"]')?.value || '')
     })).catch(() => ({ path: '', title: '', videoCode: '', hasVideo: false, videoTitle: '' }));
 
-    if (pageIdentity.videoCode && pageIdentity.videoCode !== String(post.newVideoCode)) {
+    if (pageIdentity.videoCode && pageIdentity.videoCode !== expectedPageCode) {
       throw new Error('filo_authenticated_video_code_mismatch');
     }
 
@@ -555,7 +561,7 @@ async function downloadFiloMedia(post, workDir) {
       height: probe.height,
       sourceKind: 'direct',
       sourceHost: new URL(directUrl).hostname,
-      sourceVideoCode: String((ssr && ssr.videoCode) || post.newVideoCode),
+      sourceVideoCode: String((ssr && ssr.videoCode) || post.sourceCode || post.newVideoCode),
       accessRoute: mediaPageUrl.includes('/republish/') ? 'authenticated_republish_page' : 'public_video_page'
     };
   } finally {
