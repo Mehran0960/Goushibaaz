@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T14:57:52.802Z",
+  "updatedAt": "2026-12-25T15:07:40.405Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30381,12 +30381,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 12,
-      "nextAttemptAt": "2026-12-25T15:00:03.069Z",
+      "attempts": 14,
+      "nextAttemptAt": "2026-12-25T21:07:40.405Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T09:00:03.069Z"
+      "processedAt": "2026-12-25T15:07:40.405Z"
     },
     {
       "code": "GzVK0hM",
@@ -31731,36 +31731,66 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-25T14:27:36.431Z"
+    },
+    {
+      "code": "2vUkDeL",
+      "title": "مه و یخ زدگی، دلیل تصادف زنجیره ای ۱۵ خودرو در جاده اردبیل-مشگین",
+      "description": "طبق اعلام پلیس‌راه اردبیل، درپی افت شدید دما، مه‌گرفتگی و یخ‌زدگی سطح جاده، ۱۵ خودرو در جاده اردبیل-مشگین‌شهر با هم تصادف کردند. خوشبختانه این سانحه تلفات جانی نداشته است. منبع: فارس اردبیل\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "مه و یخ زدگی، دلیل تصادف زنجیره ای ۱۵ خودرو در جاده اردبیل-مشگین شهر + فیلم",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T15:06:46.150Z",
+      "createdAtRaw": "لحظاتی پیش",
+      "priorityMs": 1798211206150,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "وسیله نقلیه",
+      "playlistId": "1735667096486224",
+      "lastError": null,
+      "processedAt": "2026-12-25T15:07:38.143Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T14:57:52.802Z",
-    "result": "no_pending_video",
+    "at": "2026-12-25T15:07:40.405Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T15:06:21.227Z",
-      "remainingMs": 526936,
+      "nextAllowedAt": "2026-12-25T15:46:46.150Z",
+      "remainingMs": 2370293,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
-        "todayCount": 34,
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T14:26:21.227Z",
-        "nextAllowedAt": "2026-12-25T15:06:21.227Z",
-        "remainingMs": 526936
+        "lastOperationAt": "2026-12-25T15:06:46.150Z",
+        "nextAllowedAt": "2026-12-25T15:46:46.150Z",
+        "remainingMs": 2370293
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "2vUkDeL",
+      "title": "مه و یخ زدگی، دلیل تصادف زنجیره ای ۱۵ خودرو در جاده اردبیل-مشگین",
+      "playlist": "وسیله نقلیه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
