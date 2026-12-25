@@ -35,7 +35,7 @@ const validPost = {
   status: 'public_verified',
   sourceTitle: 'عنوان اصلی برای مخاطب یوتیوب',
   repostTitle: 'عنوان آزمایشی برای ویدئوی گوشی‌باز',
-  repostDescription: 'توضیحات آزمایشی',
+  repostDescription: 'در فیلو دنبال کنید؛ این کپشن مخصوص فیلو است.',
   feedTagLabel: 'طنز',
   submittedAt: '2026-12-25T03:00:00.000Z'
 };
@@ -90,7 +90,7 @@ assert.equal(metadata.snippet.categoryId, '24');
 assert.equal(metadata.status.privacyStatus, 'public');
 assert.equal(metadata.status.selfDeclaredMadeForKids, false);
 assert.equal(Array.from(buildYouTubeMetadata({
-  ...validPost, repostTitle: 'و'.repeat(150)
+  ...validPost, sourceTitle: 'و'.repeat(150), repostTitle: 'و'.repeat(150)
 }).snippet.title).length, 100);
 
 assert.equal(isAllowedFiloMediaUrl('https://cdn.ifilo.net/media/video.mp4?token=abc'), true);
