@@ -812,9 +812,25 @@ async function run() {
       media = await downloadFiloMedia(post, workDir);
       if (ledger.failures[code]) delete ledger.failures[code];
     } catch (error) {
-      recordSourceFailure(ledger, post, error);
-      writeJson(LEDGER_PATH, ledger);
-      console.error('YOUTUBE_SOURCE_RETRY_SCHEDULED ' + JSON.stringify(ledger.failures[code]));
+      const safeError = String(error && error.message || error || 'unknown_source_error')
+        .replace(/[\r\n]+/g, ' ').slice(0, 500);
+      if (mode === 'dry_run') {
+        // Diagnostic pushes must never postpone the scheduled publisher.
+        ledger.lastOutcome = {
+          status: 'dry_run_source_error',
+          target: TARGET_HANDLE,
+          targetChannelId: TARGET_CHANNEL_ID,
+          filoVideoCode: code,
+          error: safeError,
+          checkedAt: new Date().toISOString()
+        };
+        writeJson(LEDGER_PATH, ledger);
+        console.error('YOUTUBE_DRY_RUN_SOURCE_FAILED ' + safeError);
+      } else {
+        recordSourceFailure(ledger, post, safeError);
+        writeJson(LEDGER_PATH, ledger);
+        console.error('YOUTUBE_SOURCE_RETRY_SCHEDULED ' + JSON.stringify(ledger.failures[code]));
+      }
       throw error;
     }
     const metadata = buildYouTubeMetadata(post);
