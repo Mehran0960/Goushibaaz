@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T12:46:49.108Z",
+  "updatedAt": "2026-12-25T13:02:40.553Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27170,12 +27170,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 12,
-      "nextAttemptAt": "2026-12-25T12:51:22.083Z",
+      "attempts": 14,
+      "nextAttemptAt": "2026-12-25T19:02:40.553Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T06:51:22.083Z"
+      "processedAt": "2026-12-25T13:02:40.553Z"
     },
     {
       "code": "7Spvvxf",
@@ -31665,36 +31665,66 @@
       "playlistId": "1737143251985554",
       "lastError": null,
       "processedAt": "2026-12-25T12:22:13.660Z"
+    },
+    {
+      "code": "Quh91Pq",
+      "title": "امیر تتلو موزیک ویدیو انرژی هسته ای",
+      "description": "دانلود موزیک ویدیو امیر تتلو به نام انرژی هسته ای Amir Tataloo – Energy Hasteei\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "امیر تتلو موزیک ویدیو  انرژی هسته ای",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T13:01:42.120Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798203702120,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-25T13:02:37.371Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T12:46:49.108Z",
-    "result": "no_pending_video",
+    "at": "2026-12-25T13:02:40.553Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T13:01:14.949Z",
-      "remainingMs": 892275,
+      "nextAllowedAt": "2026-12-25T13:41:42.120Z",
+      "remainingMs": 2368247,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T12:21:14.949Z",
-        "nextAllowedAt": "2026-12-25T13:01:14.949Z",
-        "remainingMs": 892275
+        "lastOperationAt": "2026-12-25T13:01:42.120Z",
+        "nextAllowedAt": "2026-12-25T13:41:42.120Z",
+        "remainingMs": 2368247
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "Quh91Pq",
+      "title": "امیر تتلو موزیک ویدیو انرژی هسته ای",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
