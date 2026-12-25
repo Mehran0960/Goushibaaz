@@ -71,13 +71,6 @@ jobs:
           YOUTUBE_MODE: ${{ github.event_name == 'push' && 'dry_run' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'publish') }}
         run: node scripts/youtube_filo_republisher.cjs
 
-      - name: Persist the independent YouTube publication ledger
+      - name: Persist the independent YouTube publication ledger with retry-safe git writes
         if: always()
-        run: |
-          if [ -n "$(git status --porcelain -- state/youtube-published.json)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add state/youtube-published.json
-            git commit -m "Record Gushibaaz YouTube cross-post state [skip ci]"
-            git push
-          fi
+        run: bash scripts/persist_state_file.sh state/youtube-published.json "Record Gushibaaz YouTube cross-post state [skip ci]"
