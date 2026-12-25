@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T06:36:47.125Z",
+  "updatedAt": "2026-12-25T06:51:22.084Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27170,12 +27170,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 10,
-      "nextAttemptAt": "2026-12-25T06:43:11.497Z",
+      "attempts": 12,
+      "nextAttemptAt": "2026-12-25T12:51:22.083Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T00:43:11.497Z"
+      "processedAt": "2026-12-25T06:51:22.083Z"
     },
     {
       "code": "7Spvvxf",
@@ -31467,36 +31467,66 @@
       "playlistId": "1735667096486224",
       "lastError": null,
       "processedAt": "2026-12-25T06:10:49.215Z"
+    },
+    {
+      "code": "5sc823a",
+      "title": "نیما تکیدو رفتیم اسکی بازی ولی طوفان شد",
+      "description": "بازی بسیار بسیار بسیار بسیار بسیار بسیار بسیار بسیار جذاب و دیدنی و خفن و پر مخاطب از نیما تکیدو که در این چالش قراره با نیواد بریم اسکی بازی\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "نیما تکیدو/رفتیم اسکی بازی ولی طوفان شد",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T06:50:19.869Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798181419869,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-25T06:51:20.003Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T06:36:47.125Z",
-    "result": "no_pending_video",
+    "at": "2026-12-25T06:51:22.084Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T06:49:54.576Z",
-      "remainingMs": 805846,
+      "nextAllowedAt": "2026-12-25T07:30:19.869Z",
+      "remainingMs": 2362527,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T06:09:54.576Z",
-        "nextAllowedAt": "2026-12-25T06:49:54.576Z",
-        "remainingMs": 805846
+        "lastOperationAt": "2026-12-25T06:50:19.869Z",
+        "nextAllowedAt": "2026-12-25T07:30:19.869Z",
+        "remainingMs": 2362527
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "5sc823a",
+      "title": "نیما تکیدو رفتیم اسکی بازی ولی طوفان شد",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
