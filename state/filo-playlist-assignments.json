@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T16:36:57.850Z",
+  "updatedAt": "2026-12-25T16:40:04.152Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31800,7 +31800,7 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T16:36:57.850Z",
+    "at": "2026-12-25T16:40:04.152Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": false,
     "accountPagesScanned": 0,
@@ -31815,7 +31815,7 @@
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T17:07:46.932Z",
-      "remainingMs": 1891906,
+      "remainingMs": 1680883,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31824,9 +31824,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T16:27:46.932Z",
         "nextAllowedAt": "2026-12-25T17:07:46.932Z",
-        "remainingMs": 1891906
+        "remainingMs": 1680883
       }
     },
-    "error": "filo_login_not_confirmed:{\"loginPageHttpStatus\":200,\"loginApiHttpStatus\":null,\"uploadRouteHttpStatus\":200,\"responseKeys\":[],\"hasSessionCookie\":false,\"cookieNames\":[\"_ga\",\"client_viewport_width\",\"_ga_CD9KMSC3CB\"],\"pageEvidence\":{\"path\":\"/upload\",\"title\":\"بارگذاری ویدیو - فیلو\",\"hasLogoutLink\":false,\"hasPasswordField\":false,\"hasFileInput\":false,\"hasUploadForm\":false,\"loginPrompt\":false,\"accessDenied"
+    "error": "filo_login_api_rejected:{\"httpStatus\":502,\"responseKeys\":[],\"explicitApiRejection\":false}"
   }
 }
