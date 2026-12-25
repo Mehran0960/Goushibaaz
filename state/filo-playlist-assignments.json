@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T04:37:35.268Z",
+  "updatedAt": "2026-12-25T04:50:04.787Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31401,37 +31401,65 @@
       "playlistId": "1729629885389108",
       "lastError": null,
       "processedAt": "2026-12-25T04:09:41.476Z"
+    },
+    {
+      "code": "CyQloMi",
+      "title": "سکانسی که در فیلم امام علی (ع) به میرباقری الهام شد",
+      "description": "ویدیویی بسیار بسیار بسیار بسیار بسیار بسیار بسیار جذاب و دیدنی و خفن و پر مخاطب در مورد سکانسی از فیلم امام علی علیه السلام که به میر باقری الهام شد\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "سکانسی که در فیلم امام علی (ع) به میرباقری الهام شد",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T04:48:57.492Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798174137492,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-25T04:50:04.786Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T04:37:35.268Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-25T04:50:04.787Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T04:48:30.700Z",
-      "remainingMs": 676526,
+      "nextAllowedAt": "2026-12-25T05:28:57.492Z",
+      "remainingMs": 2354770,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T04:08:30.700Z",
-        "nextAllowedAt": "2026-12-25T04:48:30.700Z",
-        "remainingMs": 676526
+        "lastOperationAt": "2026-12-25T04:48:57.492Z",
+        "nextAllowedAt": "2026-12-25T05:28:57.492Z",
+        "remainingMs": 2354770
       }
     },
     "playlistCount": 30,
-    "error": "filo_edit_write_rejected_http_200"
+    "lastVideo": {
+      "code": "CyQloMi",
+      "title": "سکانسی که در فیلم امام علی (ع) به میرباقری الهام شد",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
