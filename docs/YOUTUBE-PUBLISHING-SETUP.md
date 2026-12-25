@@ -1,59 +1,63 @@
-# اتصال امن کانال YouTube گوشی‌باز
+# اتصال خودکار YouTube برای گوشی‌باز
 
-## مقصد مصوب
+## مقصد قطعی
 
-- کانال مقصد: @gushibaaz
-- الگوی محتوا: همان فایل منتشرشده در فیلو، بدون تدوین یا تغییر تصویر/صدا.
-- وضعیت فعلی: فقط بررسی اتصال حساب پیاده‌سازی شده است؛ این مخزن هنوز ناشر YouTube ندارد.
-- کنترل انتشار: workflow اتصال صرفاً کانال را می‌خواند و هیچ ویدئویی آپلود نمی‌کند.
+- شناسهٔ کانال: \`@gushibaaz\`
+- Channel ID تأییدشده: \`UC98J6frB2O9ihBAW0AdEQog\`
+- هیچ کانال یا شناسهٔ دیگری مقصد مجاز نیست.
+- نام نمایشی برنامهٔ OAuth در صفحهٔ Google ممکن است به‌دلیل اشتراک پروژهٔ قدیمی هنوز \`OfferChin YouTube Uploader\` باشد؛ مقصد واقعی با Channel ID بالا کنترل می‌شود، نه نام نمایشی OAuth.
 
-## یک‌بار اتصال OAuth
+## وضعیت اتصال
 
-1. در Google Cloud Console یک پروژه بساز و YouTube Data API v3 را فعال کن:
-   https://console.cloud.google.com/
-2. در Google Auth Platform، صفحهٔ رضایت OAuth را برای نوع کاربر External تنظیم کن.
-3. یک OAuth Client از نوع Web application بساز و این نشانی را دقیقاً به Authorized redirect URIs اضافه کن:
-   https://developers.google.com/oauthplayground
-4. در OAuth 2.0 Playground تنظیمات (چرخ‌دنده) را باز کن، گزینهٔ Use your own OAuth credentials را فعال کن و Client ID و Client Secret خودت را وارد کن:
-   https://developers.google.com/oauthplayground
-5. این دو scope را درخواست کن:
-   - https://www.googleapis.com/auth/youtube.upload
-   - https://www.googleapis.com/auth/youtube.readonly
-6. با همان حساب Google که مالک یا مدیر کانال @gushibaaz است اجازه بده. در مرحلهٔ دوم Playground کد را به توکن تبدیل کن و Refresh Token را بردار.
-7. در GitHub مخزن Mehran0960/Goushibaaz، به Settings → Secrets and variables → Actions برو و یک Repository Secret با نام YOUTUBE_OAUTH_JSON بساز. مقدار آن باید JSON زیر باشد و مقادیر واقعی را خودت داخل GitHub وارد کنی:
+- OAuth Client: \`Gushibaaz YouTube Uploader\`
+- پروژهٔ Google Cloud: \`YutubTrends\`
+- مجوزها: \`youtube.upload\` و \`youtube.readonly\`
+- GitHub Actions Secret: \`YOUTUBE_OAUTH_JSON\` در مخزن \`Mehran0960/Goushibaaz\`
+- گردش‌کار بررسی اتصال: \`Verify Gushibaaz YouTube Connection (No Upload)\`
+- آخرین بررسی اتصال در 2026-12-25 موفق شد و کانال «گوشی باز» با Channel ID بالا تأیید شد.
 
-    {
-      "client_id": "YOUR_CLIENT_ID",
-      "client_secret": "YOUR_CLIENT_SECRET",
-      "refresh_token": "YOUR_REFRESH_TOKEN"
-    }
+مقدار Secret باید یک JSON شامل \`client_id\`، \`client_secret\` و \`refresh_token\` باشد. هیچ‌یک از این مقادیر نباید در کد، issue، commit، log یا چت ثبت شوند.
 
-Client Secret و Refresh Token را در چت، issue، commit یا log قرار نده. فقط در GitHub Secret ذخیره کن.
+## انتشار مستقل از فیلو
 
-## نکتهٔ ماندگاری توکن
+ناشر در فایل‌های زیر قرار دارد:
 
-برای OAuth خارجی، حالت Testing باعث می‌شود مجوز و Refresh Token برای scopeهای YouTube بعد از ۷ روز منقضی شوند. برای اتصال پایدار، وضعیت برنامه باید با الزامات Google در حالت Production تنظیم شود. برنامهٔ Production که هنوز Verify نشده ممکن است هشدار «Google hasn't verified this app» نشان دهد و محدودیت‌های خودش را داشته باشد؛ پیام‌های Google را نادیده نگیر و در صورت مسدودشدن دسترسی، فرایند رسمی بررسی را طی کن.
+- \`.github/workflows/youtube-filo-publisher.yml\`
+- \`scripts/youtube_filo_republisher.cjs\`
+- \`scripts/test_youtube_filo_republisher.cjs\`
+- دفتر ثبت انتشارها: \`state/youtube-published.json\`
 
-## بررسی اتصال؛ بدون انتشار
+ناشر از دو مسیر اجرا می‌شود:
+1. پس از تکمیل موفق گردش‌کار \`Filo native authorized republisher\`
+2. هر ۱۵ دقیقه به‌عنوان مسیر بازیابی مستقل
 
-پس از ذخیرهٔ secret:
+این کار یک گردش‌کار جداگانه است. خطا، کندی یا محدودیت YouTube باعث توقف، تأخیر یا شکست انتشار فیلو نمی‌شود.
 
-1. در GitHub → Actions، workflow با نام Verify Gushibaaz YouTube Connection (No Upload) را باز کن.
-2. روی Run workflow بزن.
-3. اجرای موفق باید YOUTUBE_CHANNEL_PREFLIGHT_PASSED، نام کانال و Channel ID را نمایش دهد.
-4. این workflow فقط تطبیق می‌دهد که حساب مجازشده واقعاً کانال @gushibaaz را مدیریت می‌کند. هیچ درخواست upload یا تغییر عمومی روی کانال انجام نمی‌دهد.
+## انتخاب محتوا و جلوگیری از انتشار اشتباه
 
-## گیت‌های پیش از فعال‌سازی انتشار
+- فقط رکوردهای دارای وضعیت \`public_verified\` از \`state/filo-native-republished.json\` واجد شرایط هستند.
+- کد و نشانی عمومی ویدئوی فیلو باید دقیقاً با هم منطبق باشند.
+- تاریخ مبنا \`2026-12-25T02:50:54Z\` است؛ ویدئوهای قدیمی‌تر عمداً به‌صورت انبوه به YouTube منتقل نمی‌شوند.
+- در هر اجرا حداکثر یک ویدئوی جدید منتشر می‌شود.
+- دفتر ثبت YouTube از ارسال تکراری همان کد فیلو جلوگیری می‌کند.
+- در هر اجرا، نام کاربری و Channel ID عمومی با کانال تحت مدیریت حساب OAuth تطبیق داده می‌شود. در صورت ابهام در حساب یا کانال، انتشار متوقف می‌شود.
+- وضعیت انتشار YouTube به‌صورت \`public\` تنظیم می‌شود.
+- عنوان و توضیحات از اطلاعات همان رکورد تأییدشدهٔ فیلو ساخته می‌شوند.
+- فایل ویدئو از صفحهٔ عمومی همان ویدئوی فیلو دریافت می‌شود؛ هیچ منبع ویدئویی دیگر یا کانال دیگر انتخاب نمی‌شود. در صورت نیاز فقط تبدیل فنی قالب/بسته‌بندی برای سازگاری آپلود انجام می‌شود.
 
-- مجوز بازنشر باید انتشار در YouTube را نیز پوشش دهد؛ مجوز native فیلو به‌تنهایی مجوز مقصد YouTube محسوب نمی‌شود.
-- وضعیت‌های pending، unconfirmed یا هر رکوردی که بازبینی حقوقی/درآمدزایی دارد، قابل انتشار خودکار نیست.
-- قبل از فعال‌سازی، مسیر دریافت همان فایل رسانه‌ای از انتشار فیلو باید جداگانه تست شود و هش آن با فایل مقصد تطبیق داده شود.
-- انتشار عمومی خودکار تا وقتی تأیید نهایی مالک پروژه ثبت نشده باشد غیرفعال می‌ماند.
-- هیچ رمزی از حساب Google یا Filo در مخزن ذخیره نمی‌شود؛ فقط OAuth credential مخصوص API در GitHub Secret قرار می‌گیرد.
+## رفتار در خطا
 
-## مستندات رسمی
+- خطای YouTube روی چرخهٔ فیلو اثر ندارد.
+- کدهای یک ویدئو پیش از انتقال در دفتر ثبت نگهداری می‌شوند تا خطای مبهم شبکه باعث آپلود تکراری نشود.
+- اگر نتیجهٔ آپلود مبهم باشد، رکورد به حالت \`submitted_unconfirmed\` می‌رود و همان ویدئو خودکار دوباره ارسال نمی‌شود تا احتمال تکرار ناخواسته ایجاد نشود.
+- تاریخچهٔ اجرا و نتیجه در GitHub Actions قابل بررسی است.
 
-- YouTube videos.insert: https://developers.google.com/youtube/v3/docs/videos/insert
-- YouTube upload guide: https://developers.google.com/youtube/v3/guides/uploading_a_video
-- YouTube OAuth scopes: https://developers.google.com/identity/protocols/oauth2/scopes
-- Google OAuth app publishing status: https://developers.google.com/identity/protocols/oauth2/production-readiness/overview
+## آزمایش
+
+گردش‌کار \`Gushibaaz YouTube cross-publisher\` در اولین اجرا پس از نصب، به‌صورت dry-run اجرا می‌شود: کانال را بررسی و فایل را از فیلو دریافت و اعتبارسنجی می‌کند، اما آپلودی انجام نمی‌دهد. پس از آن اجراهای خودکار فقط ویدئوهای جدید و واجد شرایط را منتشر می‌کنند.
+
+اجرای دستی پیش‌فرض نیز dry-run است. برای عیب‌یابی نباید Secret یا توکن‌ها در log چاپ شوند.
+
+## مجوز محتوا
+
+مالک پروژه اعلام کرده مجوزهای محتوای منتشرشده، بازنشر در YouTube را نیز پوشش می‌دهند. این تأیید مبنای فعال‌سازی مسیر است. درآمدزایی مستقیم YouTube هدف این اتصال نیست.
