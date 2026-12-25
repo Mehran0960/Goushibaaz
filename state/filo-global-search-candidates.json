@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-25T05:15:08.630Z",
-  "trendsFetchedAt": "2026-12-25T05:14:21.848Z",
+  "updatedAt": "2026-12-25T05:34:29.580Z",
+  "trendsFetchedAt": "2026-12-25T05:34:06.833Z",
   "trends": [
+    {
+      "title": "داوری",
+      "keywords": [
+        "داوری"
+      ],
+      "traffic": 2000,
+      "publishedAt": "Thu, 24 Dec 2026 18:00:00 -0800",
+      "ageHours": 3.6
+    },
     {
       "title": "کالابرگ",
       "keywords": [
@@ -11,34 +20,25 @@
       ],
       "traffic": 1000,
       "publishedAt": "Thu, 24 Dec 2026 19:30:00 -0800",
-      "ageHours": 1.7
-    },
-    {
-      "title": "داوری",
-      "keywords": [
-        "داوری"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Thu, 24 Dec 2026 18:00:00 -0800",
-      "ageHours": 3.2
+      "ageHours": 2.1
     },
     {
       "title": "بودجه",
       "keywords": [
         "بودجه"
       ],
-      "traffic": 500,
+      "traffic": 1000,
       "publishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "کارمند",
       "keywords": [
         "کارمند"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "قطر",
@@ -47,7 +47,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "سردار آزمون",
@@ -57,7 +57,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 24 Dec 2026 20:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "مجید مجیدی",
@@ -67,18 +67,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Thu, 24 Dec 2026 19:40:00 -0800",
-      "ageHours": 1.6
-    },
-    {
-      "title": "اوقات شرعی قم",
-      "keywords": [
-        "اوقات",
-        "شرعی",
-        "قم"
-      ],
-      "traffic": 100,
-      "publishedAt": "Thu, 24 Dec 2026 17:50:00 -0800",
-      "ageHours": 3.4
+      "ageHours": 1.9
     }
   ],
   "queries": {
@@ -1094,30 +1083,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-24T04:54:50.102Z"
     },
-    "خبر جدید": {
-      "query": "خبر جدید",
-      "normalized": "خبر جدید",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 22,
-      "videosSeen": 388,
-      "createdAt": "2026-12-22T04:19:13.567Z",
-      "lastAttemptAt": "2026-12-22T05:25:26.718Z",
-      "lastError": null,
-      "trendTitle": "خبر جدید",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 21 Dec 2026 19:20:00 -0800",
-      "trendKeywords": [
-        "خبر",
-        "جدید"
-      ],
-      "lastTrendSeenAt": "2026-12-22T05:24:31.974Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-22T05:25:26.718Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-22T05:25:26.718Z"
-    },
     "اخبار": {
       "query": "اخبار",
       "normalized": "اخبار",
@@ -1181,28 +1146,6 @@
       "termination": "empty_page",
       "completedAt": "2026-12-22T04:45:26.545Z"
     },
-    "طرح ترافیک فردا اجرا نمی شود": {
-      "query": "طرح ترافیک فردا اجرا نمی‌شود",
-      "normalized": "طرح ترافیک فردا اجرا نمی شود",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 1,
-      "createdAt": "2026-12-22T04:44:42.805Z",
-      "lastAttemptAt": "2026-12-22T04:45:26.545Z",
-      "lastError": null,
-      "trendTitle": "اخبار روز",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 21 Dec 2026 19:30:00 -0800",
-      "trendKeywords": [
-        "اخبار",
-        "روز"
-      ],
-      "lastTrendSeenAt": "2026-12-22T05:24:31.974Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T04:45:26.545Z"
-    },
     "قیمت طلا امروز سه شنبه ۱ دی ۱۴۰۵ طلا کاهش یافت": {
       "query": "قیمت طلا امروز سه‌شنبه ۱ دی ۱۴۰۵/ طلا کاهش یافت",
       "normalized": "قیمت طلا امروز سه شنبه ۱ دی ۱۴۰۵ طلا کاهش یافت",
@@ -1226,28 +1169,6 @@
       "completedAt": "2026-12-22T06:45:10.669Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-22T06:45:10.669Z"
-    },
-    "پیش بینی قیمت طلا و سکه فردا ۱ دی طلا زمستان را با چه قیمتی آغاز خواهد کرد": {
-      "query": "پیش‌بینی قیمت طلا و سکه فردا ۱ دی؛ طلا زمستان را با چه قیمتی آغاز خواهد کرد؟",
-      "normalized": "پیش بینی قیمت طلا و سکه فردا ۱ دی طلا زمستان را با چه قیمتی آغاز خواهد کرد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-22T04:44:42.806Z",
-      "lastAttemptAt": "2026-12-22T04:45:26.556Z",
-      "lastError": null,
-      "trendTitle": "خبر جدید",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 21 Dec 2026 19:20:00 -0800",
-      "trendKeywords": [
-        "خبر",
-        "جدید"
-      ],
-      "lastTrendSeenAt": "2026-12-22T05:24:31.974Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T04:45:26.556Z"
     },
     "فوتسال": {
       "query": "فوتسال",
@@ -1311,29 +1232,6 @@
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-22T05:04:50.253Z"
-    },
-    "سایت تامین اجتماعی": {
-      "query": "سایت تامین اجتماعی",
-      "normalized": "سایت تامین اجتماعی",
-      "nextPage": 8,
-      "complete": true,
-      "pagesFetched": 7,
-      "videosSeen": 101,
-      "createdAt": "2026-12-22T05:24:31.974Z",
-      "lastAttemptAt": "2026-12-22T05:25:26.721Z",
-      "lastError": null,
-      "trendTitle": "سایت تامین اجتماعی",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Mon, 21 Dec 2026 20:30:00 -0800",
-      "trendKeywords": [
-        "سایت",
-        "تامین",
-        "اجتماعی"
-      ],
-      "lastTrendSeenAt": "2026-12-22T05:24:31.974Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T05:25:26.721Z"
     },
     "واریز حقوق بازنشستگان و مستمری بگیران از امروز 28 آذر 1405 زمانبندی و اطلاعیه تامین اجتماعی": {
       "query": "واریز حقوق بازنشستگان و مستمری‌بگیران از امروز (28 آذر 1405) + زمانبندی و اطلاعیه تامین اجتماعی",
@@ -1454,48 +1352,6 @@
       "completedAt": "2026-12-22T07:04:57.623Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-22T07:04:57.623Z"
-    },
-    "آرش آرامش محاصره دریایی به تنهایی جمهوری اسلامی را عقب نمی راند": {
-      "query": "آرش آرامش: محاصره دریایی به‌تنهایی جمهوری اسلامی را عقب نمی‌راند",
-      "normalized": "آرش آرامش محاصره دریایی به تنهایی جمهوری اسلامی را عقب نمی راند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-22T05:24:31.974Z",
-      "lastAttemptAt": "2026-12-22T05:25:26.727Z",
-      "lastError": null,
-      "trendTitle": "اخبار",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 21 Dec 2026 20:00:00 -0800",
-      "trendKeywords": [
-        "اخبار"
-      ],
-      "lastTrendSeenAt": "2026-12-22T05:24:31.974Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T05:25:26.727Z"
-    },
-    "بسنت مردم ایران بهای فساد و اولویت های نادرست رژیم را می پردازند سنتکام ۱۲۲ کشتی به دلایل بشردوستانه از محاصره دریایی عبور کرده اند": {
-      "query": "🔴 بسنت: مردم ایران بهای فساد و اولویت‌های نادرست رژیم را می‌پردازند؛ سنتکام: ۱۲۲ کشتی به دلایل بشردوستانه از محاصره دریایی عبور کرده‌اند",
-      "normalized": "بسنت مردم ایران بهای فساد و اولویت های نادرست رژیم را می پردازند سنتکام ۱۲۲ کشتی به دلایل بشردوستانه از محاصره دریایی عبور کرده اند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-22T05:24:31.974Z",
-      "lastAttemptAt": "2026-12-22T05:25:26.727Z",
-      "lastError": null,
-      "trendTitle": "اخبار",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Mon, 21 Dec 2026 20:00:00 -0800",
-      "trendKeywords": [
-        "اخبار"
-      ],
-      "lastTrendSeenAt": "2026-12-22T05:24:31.974Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T05:25:26.727Z"
     },
     "اجرای طرح ترافیک تهران در روز سه شنبه لغو شد": {
       "query": "اجرای طرح ترافیک تهران در روز سه‌شنبه لغو شد",
@@ -5084,7 +4940,7 @@
       "trendKeywords": [
         "کالابرگ"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T05:15:07.244Z",
@@ -17643,7 +17499,7 @@
         "قم"
       ],
       "lastTrendSeenAt": "2026-12-25T05:14:22.139Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T04:54:32.216Z",
       "refreshOnly": false,
@@ -22289,12 +22145,12 @@
       "lastAttemptAt": "2026-12-25T05:15:07.247Z",
       "lastError": null,
       "trendTitle": "داوری",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Thu, 24 Dec 2026 18:00:00 -0800",
       "trendKeywords": [
         "داوری"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T05:15:07.247Z",
@@ -22312,12 +22168,12 @@
       "lastAttemptAt": "2026-12-25T05:15:07.247Z",
       "lastError": null,
       "trendTitle": "داوری",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Thu, 24 Dec 2026 18:00:00 -0800",
       "trendKeywords": [
         "داوری"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T05:15:07.247Z",
@@ -22335,12 +22191,12 @@
       "lastAttemptAt": "2026-12-25T05:15:07.247Z",
       "lastError": null,
       "trendTitle": "داوری",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Thu, 24 Dec 2026 18:00:00 -0800",
       "trendKeywords": [
         "داوری"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T05:15:07.247Z",
@@ -22366,7 +22222,7 @@
         "قم"
       ],
       "lastTrendSeenAt": "2026-12-25T05:14:22.139Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T05:15:07.248Z",
       "refreshOnly": false,
@@ -22391,7 +22247,7 @@
         "قم"
       ],
       "lastTrendSeenAt": "2026-12-25T05:14:22.139Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T05:15:07.248Z",
       "refreshOnly": false,
@@ -22433,12 +22289,12 @@
       "lastAttemptAt": "2026-12-25T04:54:32.221Z",
       "lastError": null,
       "trendTitle": "بودجه",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "بودجه"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T04:54:32.221Z",
@@ -22456,12 +22312,12 @@
       "lastAttemptAt": "2026-12-25T04:54:32.221Z",
       "lastError": null,
       "trendTitle": "بودجه",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "بودجه"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T04:54:32.221Z",
@@ -22479,12 +22335,12 @@
       "lastAttemptAt": "2026-12-25T04:54:32.221Z",
       "lastError": null,
       "trendTitle": "بودجه",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "بودجه"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T04:54:32.221Z",
@@ -22502,12 +22358,12 @@
       "lastAttemptAt": "2026-12-25T04:54:32.224Z",
       "lastError": null,
       "trendTitle": "کارمند",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "کارمند"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T04:54:32.224Z",
@@ -22530,7 +22386,7 @@
       "trendKeywords": [
         "کالابرگ"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T05:15:07.248Z",
@@ -22553,7 +22409,7 @@
       "trendKeywords": [
         "کالابرگ"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T05:15:07.248Z",
@@ -22576,7 +22432,7 @@
       "trendKeywords": [
         "قطر"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T04:35:03.471Z"
@@ -22640,7 +22496,7 @@
         "قطر"
       ],
       "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T05:15:07.248Z"
     },
@@ -22661,7 +22517,7 @@
         "قطر"
       ],
       "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T05:15:07.248Z"
     },
@@ -22682,7 +22538,7 @@
         "سردار",
         "آزمون"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T05:15:07.254Z"
@@ -22704,7 +22560,7 @@
         "سردار",
         "آزمون"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T05:15:07.254Z"
@@ -22727,7 +22583,7 @@
         "آزمون"
       ],
       "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T05:15:07.254Z"
     },
@@ -22748,7 +22604,7 @@
         "مجید",
         "مجیدی"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T05:15:07.259Z"
@@ -22770,7 +22626,7 @@
         "مجید",
         "مجیدی"
       ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T05:15:07.259Z"
@@ -22793,9 +22649,95 @@
         "مجیدی"
       ],
       "lastTrendSeenAt": "2026-12-25T05:14:22.139Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T05:15:07.259Z"
+    },
+    "وزیرة التربیة والتعلیم والتعلیم العالی تجتمع مع السفیر الهندی لدی الدولة": {
+      "query": "وزيرة التربية والتعليم والتعليم العالي تجتمع مع السفير الهندي لدى الدولة",
+      "normalized": "وزیرة التربیة والتعلیم والتعلیم العالی تجتمع مع السفیر الهندی لدی الدولة",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-25T05:34:06.973Z",
+      "lastAttemptAt": "2026-12-25T05:34:29.219Z",
+      "lastError": null,
+      "trendTitle": "قطر",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
+      "trendKeywords": [
+        "قطر"
+      ],
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-25T05:34:29.219Z"
+    },
+    "وزیر البلدیة یجتمع مع السفیر الهندی لدی الدولة": {
+      "query": "وزير البلدية يجتمع مع السفير الهندي لدى الدولة",
+      "normalized": "وزیر البلدیة یجتمع مع السفیر الهندی لدی الدولة",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-25T05:34:06.973Z",
+      "lastAttemptAt": "2026-12-25T05:34:29.219Z",
+      "lastError": null,
+      "trendTitle": "قطر",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
+      "trendKeywords": [
+        "قطر"
+      ],
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-25T05:34:29.219Z"
+    },
+    "مدیرعامل تراکتور زنوزی که انصراف داد سردار آزمون هم مردد شد": {
+      "query": "مدیرعامل تراکتور: زنوزی که انصراف داد، سردار آزمون هم مردد شد",
+      "normalized": "مدیرعامل تراکتور زنوزی که انصراف داد سردار آزمون هم مردد شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-25T05:34:06.973Z",
+      "lastAttemptAt": "2026-12-25T05:34:29.219Z",
+      "lastError": null,
+      "trendTitle": "سردار آزمون",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 24 Dec 2026 20:40:00 -0800",
+      "trendKeywords": [
+        "سردار",
+        "آزمون"
+      ],
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-25T05:34:29.219Z"
+    },
+    "مجید مجیدی فیلمساز اسرائیلی را رسوا کرد": {
+      "query": "مجید مجیدی فیلمساز اسرائیلی را رسوا کرد",
+      "normalized": "مجید مجیدی فیلمساز اسرائیلی را رسوا کرد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-25T05:34:06.973Z",
+      "lastAttemptAt": "2026-12-25T05:34:29.219Z",
+      "lastError": null,
+      "trendTitle": "مجید مجیدی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Thu, 24 Dec 2026 19:40:00 -0800",
+      "trendKeywords": [
+        "مجید",
+        "مجیدی"
+      ],
+      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-25T05:34:29.219Z"
     }
   },
   "items": {
@@ -263200,6 +263142,6 @@
       "lastTrendMatchedAt": "2026-12-25T05:15:07.255Z"
     }
   },
-  "totalPagesFetched": 75277,
+  "totalPagesFetched": 75285,
   "totalVideosSeen": 932070
 }
