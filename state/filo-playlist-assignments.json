@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T21:18:12.537Z",
+  "updatedAt": "2026-12-25T21:26:56.256Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29792,12 +29792,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 14,
-      "nextAttemptAt": "2026-12-25T21:17:29.853Z",
+      "attempts": 16,
+      "nextAttemptAt": "2026-12-26T03:26:56.256Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T15:17:29.853Z"
+      "processedAt": "2026-12-25T21:26:56.256Z"
     },
     {
       "code": "gn3pIzn",
@@ -31933,15 +31933,16 @@
     {
       "code": "Rmiaz4w",
       "title": "هنر آشپزی و لذت چاشنی های بی نظیر",
-      "description": "",
-      "sourceTitle": "",
+      "description": "ما تمام تلاشمان را می‌کنیم تا با بهترین مواد اولیه و طعم‌های اصیل، تجربه‌ای متفاوت از یک غذای خوشمزه را برای شما رقم بزنیم.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "هنر آشپزی و لذت چاشنی های بی نظیر",
       "sourceDescription": "",
-      "submittedAt": "",
+      "submittedAt": "2026-12-25T21:17:16.335Z",
       "createdAtRaw": "1 دقیقه پیش",
-      "priorityMs": 1798233427097,
+      "priorityMs": 1798233436335,
       "sourceOrder": 0,
       "sources": [
-        "filo-account"
+        "filo-account",
+        "native-ledger"
       ],
       "status": "assigned",
       "attempts": 1,
@@ -31953,22 +31954,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T21:18:12.537Z",
+    "at": "2026-12-25T21:26:56.256Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 1,
-    "queuedBefore": 23,
+    "discoveredCandidates": 0,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T21:57:16.335Z",
-      "remainingMs": 2368624,
+      "remainingMs": 1842055,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31977,17 +31978,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T21:17:16.335Z",
         "nextAllowedAt": "2026-12-25T21:57:16.335Z",
-        "remainingMs": 2368624
+        "remainingMs": 1842055
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "Rmiaz4w",
-      "title": "هنر آشپزی و لذت چاشنی های بی نظیر",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
