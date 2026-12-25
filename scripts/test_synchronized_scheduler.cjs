@@ -9,8 +9,8 @@ const {
   MAX_DISPATCH_INTERVAL_MINUTES
 } = require('./synchronized_scheduler.cjs');
 
-assert.equal(MIN_DISPATCH_INTERVAL_MINUTES, 10);
-assert.equal(MAX_DISPATCH_INTERVAL_MINUTES, 15);
+assert.equal(MIN_DISPATCH_INTERVAL_MINUTES, 40);
+assert.equal(MAX_DISPATCH_INTERVAL_MINUTES, 40);
 
 const lowPressure = intervalForPressure({
   accountActive: 0,
@@ -19,7 +19,7 @@ const lowPressure = intervalForPressure({
   outcomes: [],
   budgetedPlatforms: 4
 });
-assert.equal(lowPressure.selected, 10);
+assert.equal(lowPressure.selected, 40);
 assert.ok(lowPressure.selected >= MIN_DISPATCH_INTERVAL_MINUTES);
 assert.ok(lowPressure.selected <= MAX_DISPATCH_INTERVAL_MINUTES);
 
@@ -30,7 +30,7 @@ const highPressure = intervalForPressure({
   outcomes: [],
   budgetedPlatforms: 4
 });
-assert.equal(highPressure.selected, 15);
+assert.equal(highPressure.selected, 40);
 assert.ok(highPressure.selected <= MAX_DISPATCH_INTERVAL_MINUTES);
 assert.ok(highPressure.projectedStartsAtSelected <= 1200);
 
@@ -44,11 +44,11 @@ assert.equal(
   legacyState.nextDueAt,
   new Date(legacyLastDispatch + MAX_DISPATCH_INTERVAL_MINUTES * 60 * 1000).toISOString()
 );
-assert.equal(legacyState.lastDecision, 'clamped_legacy_next_due_to_new_interval_ceiling');
+assert.equal(legacyState.lastDecision, 'raised_legacy_next_due_to_minimum_interval');
 
 const alreadyCappedState = {
   lastDispatchAt: new Date(legacyLastDispatch).toISOString(),
-  nextDueAt: new Date(legacyLastDispatch + 10 * 60 * 1000).toISOString()
+  nextDueAt: new Date(legacyLastDispatch + 40 * 60 * 1000).toISOString()
 };
 assert.equal(clampLegacyNextDueAt(alreadyCappedState, now), false);
 
