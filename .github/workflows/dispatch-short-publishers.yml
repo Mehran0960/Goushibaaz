@@ -2,7 +2,7 @@ name: Synchronized adaptive short-video publisher scheduler
 
 on:
   schedule:
-    # Poll every five minutes; actual synchronized starts remain 10-15 minutes apart.
+    # Poll every five minutes; actual synchronized starts are spaced by at least 40 minutes.
     - cron: "*/5 * * * *"
   workflow_dispatch:
 
