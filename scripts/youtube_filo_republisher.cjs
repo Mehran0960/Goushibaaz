@@ -282,8 +282,9 @@ async function extractMediaUrl(page, pageUrl, responseCandidates) {
 }
 
 async function downloadDirect(url, outputPath, headers) {
-  const response = await fetch(url, { headers, signal: AbortSignal.timeout(180000) });
+  const response = await fetch(url, { headers, redirect: 'follow', signal: AbortSignal.timeout(180000) });
   if (!response.ok || !response.body) throw new Error('filo_media_download_http_' + response.status);
+  if (!isAllowedFiloMediaUrl(response.url || url)) throw new Error('filo_media_redirect_host_invalid');
   const contentLength = Number(response.headers.get('content-length') || 0);
   if (contentLength > MAX_MEDIA_BYTES) throw new Error('filo_media_exceeds_size_limit');
   await pipeline(Readable.fromWeb(response.body), fs.createWriteStream(outputPath));
