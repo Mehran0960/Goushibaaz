@@ -10,7 +10,8 @@ const {
   buildYouTubeMetadata,
   isAllowedFiloMediaUrl,
   mediaKind,
-  createLedger
+  createLedger,
+  parseSsrVideoData
 } = require('./youtube_filo_republisher.cjs');
 
 const credentials = parseCredentials(JSON.stringify({
@@ -73,6 +74,14 @@ assert.equal(mediaKind('https://cdn.ifilo.net/v/master.m3u8?x=1'), 'hls');
 assert.equal(mediaKind('https://cdn.ifilo.net/v/master.mpd'), 'dash');
 assert.equal(mediaKind('https://cdn.ifilo.net/v/file.mp4'), 'direct');
 assert.equal(mediaKind('https://cdn.ifilo.net/v/segment.ts', 'video/mp2t'), null);
+
+
+const ssr = parseSsrVideoData('<script>window.__SSR_VIDEO__ = {"videoCode":"WAxjeir","videoUrl":"https://ice.ifilo.net/filo/video/example/D1Ei-720.mp4","nested":{"duration":23,"caption":"brace } inside string"}};</script>');
+assert.equal(ssr.videoCode, 'WAxjeir');
+assert.equal(ssr.duration, undefined);
+assert.equal(ssr.nested.duration, 23);
+assert.equal(ssr.nested.caption, 'brace } inside string');
+assert.equal(parseSsrVideoData('<html>no SSR state</html>'), null);
 
 const ledger = createLedger();
 assert.equal(ledger.targetHandle, '@gushibaaz');
