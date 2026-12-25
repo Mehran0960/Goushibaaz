@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T07:26:11.802Z",
+  "updatedAt": "2026-12-25T07:38:51.561Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26714,12 +26714,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 10,
-      "nextAttemptAt": "2026-12-25T07:27:37.415Z",
+      "attempts": 12,
+      "nextAttemptAt": "2026-12-25T13:38:51.561Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T01:27:37.415Z"
+      "processedAt": "2026-12-25T07:38:51.561Z"
     },
     {
       "code": "rBiluiw",
@@ -31489,37 +31489,66 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-25T06:51:20.003Z"
+    },
+    {
+      "code": "4TDG5Id",
+      "title": "آموزش میکاپ با محصولات شیگلم",
+      "description": "در این ویدئو یک میکاپ کامل و جذاب با استفاده از محصولات متنوع برند شیگلم را تماشا کنید؛ از انتخاب کانسلر و کرم‌پودر مناسب تا استفاده از رژگونه‌های شاین و مات و در نهایت تکمیل آرایش با سایه چشم و رژلب‌های کاربردی\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آموزش میکاپ با محصولات شیگلم",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T07:37:49.079Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798184269079,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "حیوانات",
+      "playlistId": "1729702540570702",
+      "lastError": null,
+      "processedAt": "2026-12-25T07:38:49.418Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T07:26:11.802Z",
+    "at": "2026-12-25T07:38:51.561Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T07:30:19.869Z",
-      "remainingMs": 270970,
+      "nextAllowedAt": "2026-12-25T08:17:49.079Z",
+      "remainingMs": 2362172,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
-        "todayCount": 34,
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T06:50:19.869Z",
-        "nextAllowedAt": "2026-12-25T07:30:19.869Z",
-        "remainingMs": 270970
+        "lastOperationAt": "2026-12-25T07:37:49.079Z",
+        "nextAllowedAt": "2026-12-25T08:17:49.079Z",
+        "remainingMs": 2362172
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "4TDG5Id",
+      "title": "آموزش میکاپ با محصولات شیگلم",
+      "playlist": "حیوانات",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
