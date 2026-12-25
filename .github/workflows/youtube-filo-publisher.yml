@@ -1,17 +1,15 @@
 name: Gushibaaz YouTube cross-publisher
 
 on:
-  # Independent polling only; no dependency on Filo workflow completion.
-  schedule:
-    - cron: "*/10 * * * *"
+  # Temporary safety pause: no automatic publishing schedule.
+  # Manual runs are restricted to diagnostics only.
   workflow_dispatch:
     inputs:
       mode:
-        description: "Dry run checks the media and channel without uploading. Publish sends one new, verified Filo video."
+        description: "Publishing is paused; only a non-publishing dry run is available."
         type: choice
         options:
           - dry_run
-          - publish
         default: dry_run
         required: true
 
@@ -46,10 +44,10 @@ jobs:
           node --check scripts/youtube_oauth_preflight.cjs
           node scripts/test_youtube_oauth_preflight.cjs
 
-      - name: Check the independent YouTube queue
+      - name: Check the independent YouTube queue (diagnostic only)
         id: queue
         env:
-          YOUTUBE_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'publish' }}
+          YOUTUBE_MODE: dry_run
         run: node scripts/youtube_filo_republisher.cjs --check-queue
 
       - name: Restore YouTube source-browser cache
@@ -68,15 +66,16 @@ jobs:
           npm install --no-save playwright >/dev/null
           npx playwright install --with-deps chromium
 
+      # TEMPORARILY DISABLED: this step performs the YouTube upload.
       - name: Publish one eligible shared-pool video to the locked Gushibaaz channel
-        if: steps.queue.outputs.due == 'true'
+        if: false
         env:
           YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
-          YOUTUBE_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'publish' }}
+          YOUTUBE_MODE: dry_run
         run: node scripts/youtube_filo_republisher.cjs
 
       - name: Persist the independent YouTube publication ledger with retry-safe git writes
         if: always()
-        run: bash scripts/persist_state_file.sh state/youtube-published.json "Record Gushibaaz YouTube cross-post state [skip ci]"
+        run: bash scripts/persist_state_file.sh state/youtube-published.json "Record Gushibaaz YouTube cross-poster diagnostic state [skip ci]"
