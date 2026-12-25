@@ -1,12 +1,6 @@
 name: Gushibaaz YouTube cross-publisher
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "scripts/youtube_filo_republisher.cjs"
-      - "scripts/test_youtube_filo_republisher.cjs"
-      - ".github/workflows/youtube-filo-publisher.yml"
   # Independent polling only; no dependency on Filo workflow completion.
   schedule:
     - cron: "*/10 * * * *"
@@ -55,7 +49,7 @@ jobs:
       - name: Check the independent YouTube queue
         id: queue
         env:
-          YOUTUBE_MODE: ${{ github.event_name == 'push' && 'dry_run' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'publish') }}
+          YOUTUBE_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'publish' }}
         run: node scripts/youtube_filo_republisher.cjs --check-queue
 
       - name: Restore YouTube source-browser cache
