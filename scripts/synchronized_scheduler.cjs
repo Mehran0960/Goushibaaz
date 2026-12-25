@@ -55,11 +55,11 @@ function freshState(now) {
 
 function clampLegacyNextDueAt(state, now) {
   const dueAt = Date.parse(state && state.nextDueAt || '');
-  if (!Number.isFinite(dueAt)) return false;
   const lastDispatchAt = Date.parse(state && state.lastDispatchAt || '');
+  if (!Number.isFinite(dueAt) && !Number.isFinite(lastDispatchAt)) return false;
   const anchor = Number.isFinite(lastDispatchAt) ? lastDispatchAt : now;
   const minimumDueAt = anchor + MIN_DISPATCH_INTERVAL_MINUTES * 60000;
-  if (dueAt >= minimumDueAt) return false;
+  if (Number.isFinite(dueAt) && dueAt >= minimumDueAt) return false;
   state.nextDueAt = iso(minimumDueAt);
   state.lastIntervalMinutes = MIN_DISPATCH_INTERVAL_MINUTES;
   state.lastDecision = 'raised_legacy_next_due_to_minimum_interval';
