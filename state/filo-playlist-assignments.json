@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T12:22:16.111Z",
+  "updatedAt": "2026-12-25T12:27:07.387Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27474,12 +27474,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 12,
-      "nextAttemptAt": "2026-12-25T12:26:41.888Z",
+      "attempts": 14,
+      "nextAttemptAt": "2026-12-25T18:27:07.387Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T06:26:41.888Z"
+      "processedAt": "2026-12-25T12:27:07.387Z"
     },
     {
       "code": "24GZqX2",
@@ -31668,22 +31668,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T12:22:16.111Z",
+    "at": "2026-12-25T12:27:07.387Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T13:01:14.949Z",
-      "remainingMs": 2364356,
+      "remainingMs": 2069587,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31692,17 +31692,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T12:21:14.949Z",
         "nextAllowedAt": "2026-12-25T13:01:14.949Z",
-        "remainingMs": 2364356
+        "remainingMs": 2069587
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "hY96eKT",
-      "title": "سفر به آخرین بهشت روی زمین در راجا امپات",
-      "playlist": "سلامت و زیبایی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
