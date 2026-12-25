@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T18:30:23.309Z",
+  "updatedAt": "2026-12-25T18:37:29.334Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27474,12 +27474,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 14,
-      "nextAttemptAt": "2026-12-25T18:27:07.387Z",
+      "attempts": 16,
+      "nextAttemptAt": "2026-12-26T00:37:29.334Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T12:27:07.387Z"
+      "processedAt": "2026-12-25T18:37:29.334Z"
     },
     {
       "code": "24GZqX2",
@@ -31866,22 +31866,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T18:30:23.309Z",
+    "at": "2026-12-25T18:37:29.334Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T19:09:26.516Z",
-      "remainingMs": 2368279,
+      "remainingMs": 1937510,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31890,17 +31890,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T18:29:26.516Z",
         "nextAllowedAt": "2026-12-25T19:09:26.516Z",
-        "remainingMs": 2368279
+        "remainingMs": 1937510
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "ADViMRP",
-      "title": "«مهگل»؛ ۲۴ ساعت تو استخر خالی زندگی کردم",
-      "playlist": "بازی بازی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
