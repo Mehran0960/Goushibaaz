@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T12:06:39.914Z",
+  "updatedAt": "2026-12-25T12:22:16.111Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27493,12 +27493,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 12,
-      "nextAttemptAt": "2026-12-25T12:10:51.350Z",
+      "attempts": 14,
+      "nextAttemptAt": "2026-12-25T18:22:16.110Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T06:10:51.350Z"
+      "processedAt": "2026-12-25T12:22:16.110Z"
     },
     {
       "code": "AJPichh",
@@ -31643,36 +31643,66 @@
       "playlistId": "1737143251985554",
       "lastError": null,
       "processedAt": "2026-12-25T11:41:35.364Z"
+    },
+    {
+      "code": "hY96eKT",
+      "title": "سفر به آخرین بهشت روی زمین در راجا امپات",
+      "description": "تجربه حضور در منطقه میسول و زیبایی‌های خیره‌کننده راجا امپات که به حق لقب آخرین بهشت روی زمین را دارد. مناظر زیر آب و طبیعت بکر این منطقه واقعاً مسحورکننده است\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "سفر به آخرین بهشت روی زمین در راجا امپات",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T12:21:14.949Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798201274949,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "سلامت و زیبایی",
+      "playlistId": "1737143251985554",
+      "lastError": null,
+      "processedAt": "2026-12-25T12:22:13.660Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T12:06:39.914Z",
-    "result": "no_pending_video",
+    "at": "2026-12-25T12:22:16.111Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T12:20:42.757Z",
-      "remainingMs": 861507,
+      "nextAllowedAt": "2026-12-25T13:01:14.949Z",
+      "remainingMs": 2364356,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T11:40:42.757Z",
-        "nextAllowedAt": "2026-12-25T12:20:42.757Z",
-        "remainingMs": 861507
+        "lastOperationAt": "2026-12-25T12:21:14.949Z",
+        "nextAllowedAt": "2026-12-25T13:01:14.949Z",
+        "remainingMs": 2364356
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "hY96eKT",
+      "title": "سفر به آخرین بهشت روی زمین در راجا امپات",
+      "playlist": "سلامت و زیبایی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
