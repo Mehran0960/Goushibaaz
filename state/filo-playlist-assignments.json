@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T17:09:33.352Z",
+  "updatedAt": "2026-12-25T17:17:18.903Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31822,22 +31822,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T17:09:33.352Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-25T17:17:18.903Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T17:48:27.486Z",
-      "remainingMs": 2360985,
+      "remainingMs": 1887814,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31846,17 +31846,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T17:08:27.486Z",
         "nextAllowedAt": "2026-12-25T17:48:27.486Z",
-        "remainingMs": 2360985
+        "remainingMs": 1887814
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "TS1gBgm",
-      "title": "«مهدی جهان»؛ اشکان شادکامی این ویدئو رو نبینه(دعوا)",
-      "playlist": "بازی بازی",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
