@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T09:00:03.069Z",
+  "updatedAt": "2026-12-25T09:06:46.342Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29792,12 +29792,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 10,
-      "nextAttemptAt": "2026-12-25T08:48:30.086Z",
+      "attempts": 12,
+      "nextAttemptAt": "2026-12-25T15:06:46.341Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T02:48:30.086Z"
+      "processedAt": "2026-12-25T09:06:46.341Z"
     },
     {
       "code": "gn3pIzn",
@@ -31558,22 +31558,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T09:00:03.069Z",
+    "at": "2026-12-25T09:06:46.342Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T09:38:45.829Z",
-      "remainingMs": 2346971,
+      "remainingMs": 1940455,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31582,17 +31582,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T08:58:45.829Z",
         "nextAllowedAt": "2026-12-25T09:38:45.829Z",
-        "remainingMs": 2346971
+        "remainingMs": 1940455
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "HDxgCEz",
-      "title": "زن تک تیرانداز در فیلم امریکایی",
-      "playlist": "فیلم و سریال",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
