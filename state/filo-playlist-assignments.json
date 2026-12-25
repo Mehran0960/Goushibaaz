@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T05:57:51.702Z",
+  "updatedAt": "2026-12-25T06:10:51.351Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27493,12 +27493,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 10,
-      "nextAttemptAt": "2026-12-25T06:02:43.939Z",
+      "attempts": 12,
+      "nextAttemptAt": "2026-12-25T12:10:51.350Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T00:02:43.939Z"
+      "processedAt": "2026-12-25T06:10:51.350Z"
     },
     {
       "code": "AJPichh",
@@ -31445,36 +31445,66 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-25T05:30:22.544Z"
+    },
+    {
+      "code": "pfa475Q",
+      "title": "انفجار خودرو بمب گذاری شده در دمشق سوریه فیلم",
+      "description": "خودرو بمب‌گذاری‌شده در دمشق سوریه منفجر شد. در این حادثه که در منطقه المزه در پایتخت سوریه رخ داد، تا کنون ۲ نفر کشته شدند./تسنیم\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "انفجار خودرو بمب گذاری شده در دمشق سوریه + فیلم",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T06:09:54.576Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798178994576,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "وسیله نقلیه",
+      "playlistId": "1735667096486224",
+      "lastError": null,
+      "processedAt": "2026-12-25T06:10:49.215Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T05:57:51.702Z",
-    "result": "no_pending_video",
+    "at": "2026-12-25T06:10:51.351Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T06:09:26.616Z",
-      "remainingMs": 714761,
+      "nextAllowedAt": "2026-12-25T06:49:54.576Z",
+      "remainingMs": 2366403,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T05:29:26.616Z",
-        "nextAllowedAt": "2026-12-25T06:09:26.616Z",
-        "remainingMs": 714761
+        "lastOperationAt": "2026-12-25T06:09:54.576Z",
+        "nextAllowedAt": "2026-12-25T06:49:54.576Z",
+        "remainingMs": 2366403
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "pfa475Q",
+      "title": "انفجار خودرو بمب گذاری شده در دمشق سوریه فیلم",
+      "playlist": "وسیله نقلیه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
