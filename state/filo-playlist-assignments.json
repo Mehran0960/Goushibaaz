@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T20:17:46.532Z",
+  "updatedAt": "2026-12-25T20:31:45.200Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26676,12 +26676,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 14,
-      "nextAttemptAt": "2026-12-25T20:17:18.483Z",
+      "attempts": 16,
+      "nextAttemptAt": "2026-12-26T02:31:45.199Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T14:17:18.483Z"
+      "processedAt": "2026-12-25T20:31:45.199Z"
     },
     {
       "code": "g3Mu4SU",
@@ -31907,37 +31907,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-25T19:51:15.439Z"
+    },
+    {
+      "code": "wRhHrp7",
+      "title": "رفتیم ارزونترین بازار تهران و کلی وسیله عجیب",
+      "description": "این ویدئو دربارهٔ «رفتیم ارزونترین بازار تهران و کلی وسیله عجیب خریدیم ویدیو کامل 😆» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "رفتیم ارزونترین بازار تهران و کلی وسیله عجیب خریدیم😂 ویدیو کامل 😆",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T20:30:52.477Z",
+      "createdAtRaw": "لحظاتی پیش",
+      "priorityMs": 1798230652477,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-25T20:31:42.509Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T20:17:46.532Z",
+    "at": "2026-12-25T20:31:45.200Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T20:30:23.629Z",
-      "remainingMs": 779895,
+      "nextAllowedAt": "2026-12-25T21:10:52.477Z",
+      "remainingMs": 2370976,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T19:50:23.629Z",
-        "nextAllowedAt": "2026-12-25T20:30:23.629Z",
-        "remainingMs": 779895
+        "lastOperationAt": "2026-12-25T20:30:52.477Z",
+        "nextAllowedAt": "2026-12-25T21:10:52.477Z",
+        "remainingMs": 2370976
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "wRhHrp7",
+      "title": "رفتیم ارزونترین بازار تهران و کلی وسیله عجیب",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
