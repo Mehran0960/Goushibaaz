@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T22:39:06.619Z",
+  "updatedAt": "2026-12-25T22:46:26.834Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31998,41 +31998,33 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T22:39:06.619Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-25T22:46:26.834Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T23:18:11.607Z",
-      "remainingMs": 2368574,
+      "remainingMs": 1923767,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T22:38:11.607Z",
         "nextAllowedAt": "2026-12-25T23:18:11.607Z",
-        "remainingMs": 2368574
+        "remainingMs": 1923767
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "zlEblEb",
-      "title": "آماده سازی و نمایش هنر آشپزی سیدحلال",
-      "playlist": "عاشقانه",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
