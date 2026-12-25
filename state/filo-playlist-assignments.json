@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T19:26:41.963Z",
+  "updatedAt": "2026-12-25T19:36:58.851Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31888,11 +31888,11 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T19:26:41.963Z",
+    "at": "2026-12-25T19:36:58.851Z",
     "result": "failed_open_for_publication",
-    "inventoryComplete": true,
-    "accountPagesScanned": 1,
-    "accountRowsSeen": 24,
+    "inventoryComplete": false,
+    "accountPagesScanned": 0,
+    "accountRowsSeen": 0,
     "discoveredCandidates": 0,
     "queuedBefore": 22,
     "queuedAfter": 22,
@@ -31903,7 +31903,7 @@
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T19:49:52.089Z",
-      "remainingMs": 1412708,
+      "remainingMs": 774377,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31912,10 +31912,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T19:09:52.089Z",
         "nextAllowedAt": "2026-12-25T19:49:52.089Z",
-        "remainingMs": 1412708
+        "remainingMs": 774377
       }
     },
-    "playlistCount": 30,
-    "error": "filo_edit_write_rejected_http_200"
+    "error": "filo_login_page_http_502"
   }
 }
