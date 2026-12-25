@@ -460,7 +460,11 @@ async function run() {
   let post = selectPost(sourceState, ledger, ledger.baselineAt, Date.now(), false);
   let probeOnly = false;
   if (mode === 'dry_run' && !post) {
-    post = selectPost(sourceState, { items: [] }, '1970-01-01T00:00:00.000Z', Date.now(), true);
+    const probeCandidates = (sourceState.posts || []).filter(candidate => {
+      if (!candidate || candidate.status !== 'public_verified' || !candidate.newVideoCode || !candidate.repostTitle) return false;
+      try { safeFiloPageUrl(candidate); return true; } catch { return false; }
+    }).sort((a, b) => Date.parse(b.submittedAt || b.verifiedAt || '') - Date.parse(a.submittedAt || a.verifiedAt || ''));
+    post = probeCandidates[0] || null;
     probeOnly = Boolean(post);
   }
   if (!post) {
