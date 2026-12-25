@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T14:27:38.764Z",
+  "updatedAt": "2026-12-25T14:38:00.402Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26790,12 +26790,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 12,
-      "nextAttemptAt": "2026-12-25T14:37:33.869Z",
+      "attempts": 14,
+      "nextAttemptAt": "2026-12-25T20:38:00.401Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T08:37:33.869Z"
+      "processedAt": "2026-12-25T14:38:00.401Z"
     },
     {
       "code": "g91pkaC",
@@ -31734,22 +31734,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T14:27:38.764Z",
+    "at": "2026-12-25T14:38:00.402Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T15:06:21.227Z",
-      "remainingMs": 2346609,
+      "remainingMs": 1722849,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31758,17 +31758,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T14:26:21.227Z",
         "nextAllowedAt": "2026-12-25T15:06:21.227Z",
-        "remainingMs": 2346609
+        "remainingMs": 1722849
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "NOKTzNC",
-      "title": "مست بیست قسمت جدید چالش بازی سرگرمی مسابقه،دوبله فارسی",
-      "playlist": "بازی بازی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
