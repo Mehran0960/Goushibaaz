@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T17:37:54.571Z",
+  "updatedAt": "2026-12-25T17:49:53.808Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31819,36 +31819,65 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-25T17:09:30.599Z"
+    },
+    {
+      "code": "04pwB90",
+      "title": "آقا شب یلدا رو این شکلی به هم تبریک بگید",
+      "description": "آقا شب یلدا رو این شکلی به هم تبریک بگید\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلیپ تبریک یلدا|ویژه طنز تبریک شب یلدا|شوخی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T17:48:56.818Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798220936818,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "مناسبتی",
+      "playlistId": "1740513249194829",
+      "lastError": null,
+      "processedAt": "2026-12-25T17:49:53.807Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T17:37:54.571Z",
-    "result": "no_pending_video",
+    "at": "2026-12-25T17:49:53.808Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T17:48:27.486Z",
-      "remainingMs": 652949,
+      "nextAllowedAt": "2026-12-25T18:28:56.818Z",
+      "remainingMs": 2367631,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
-        "todayCount": 34,
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T17:08:27.486Z",
-        "nextAllowedAt": "2026-12-25T17:48:27.486Z",
-        "remainingMs": 652949
+        "lastOperationAt": "2026-12-25T17:48:56.818Z",
+        "nextAllowedAt": "2026-12-25T18:28:56.818Z",
+        "remainingMs": 2367631
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "04pwB90",
+      "title": "آقا شب یلدا رو این شکلی به هم تبریک بگید",
+      "playlist": "مناسبتی",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
