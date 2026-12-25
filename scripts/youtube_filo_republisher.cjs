@@ -376,6 +376,8 @@ async function loginFiloForMedia(page, context) {
 
   const password = page.locator('input[type="password"]').first();
   await password.waitFor({ state: 'visible', timeout: 15000 });
+  await page.waitForLoadState('networkidle', { timeout: 10000 }).catch(() => {});
+  await page.waitForTimeout(1200);
   const passwordForm = password.locator('xpath=ancestor::form[1]');
   const usernameSelectors = [
     'input[autocomplete="username"]',
@@ -409,7 +411,22 @@ async function loginFiloForMedia(page, context) {
   for (let attempt = 0; attempt < 24; attempt += 1) {
     enabled = await submit.isEnabled().catch(() => false);
     if (enabled) break;
-    await new Promise(resolve => setTimeout(resolve, 350));
+    await new Promise(resolve => setTimeout(resolve, 400));
+  }
+  if (!enabled) {
+    // Match Filo's own trusted keyboard-input fallback; never bypass a
+    // captcha, verification challenge, or disabled submit control.
+    await username.fill('');
+    await username.type(process.env.FILO_USER, { delay: 25 });
+    await password.fill('');
+    await password.type(process.env.FILO_PASS, { delay: 25 });
+    await password.press('Tab').catch(() => {});
+    await page.waitForTimeout(900);
+    for (let attempt = 0; attempt < 16; attempt += 1) {
+      enabled = await submit.isEnabled().catch(() => false);
+      if (enabled) break;
+      await page.waitForTimeout(350);
+    }
   }
   if (!enabled) throw new Error('filo_login_submit_stayed_disabled');
 
@@ -613,7 +630,10 @@ function checkQueue() {
   if (ledger.targetChannelId !== TARGET_CHANNEL_ID || normalizeHandle(ledger.targetHandle) !== normalizeHandle(TARGET_HANDLE)) {
     throw new Error('youtube_ledger_target_mismatch');
   }
-  let post = selectPost(sourceState, ledger, ledger.baselineAt, Date.now(), false);
+  // Manual/push dry-runs are diagnostic only and may re-test a temporarily
+  // failed source. Scheduled publishing always respects the stored backoff.
+  const selectionLedger = mode === 'dry_run' ? { ...ledger, failures: {} } : ledger;
+  let post = selectPost(sourceState, selectionLedger, ledger.baselineAt, Date.now(), false);
   if (mode === 'dry_run' && !post) {
     post = (sourceState.posts || []).filter(candidate => {
       if (!candidate || candidate.status !== 'public_verified' || !candidate.newVideoCode || !candidate.repostTitle) return false;
@@ -663,7 +683,9 @@ async function run() {
   const channel = await verifyTargetChannel(accessToken);
   console.log('YOUTUBE_TARGET_VERIFIED ' + JSON.stringify(channel));
 
-  let post = selectPost(sourceState, ledger, ledger.baselineAt, Date.now(), false);
+  // Dry-runs may re-test a failed candidate without changing the schedule's retry policy.
+  const selectionLedger = mode === 'dry_run' ? { ...ledger, failures: {} } : ledger;
+  let post = selectPost(sourceState, selectionLedger, ledger.baselineAt, Date.now(), false);
   let probeOnly = false;
   if (mode === 'dry_run' && !post) {
     const probeCandidates = (sourceState.posts || []).filter(candidate => {
