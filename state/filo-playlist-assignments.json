@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T19:11:01.738Z",
+  "updatedAt": "2026-12-25T19:17:19.688Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26847,12 +26847,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 14,
-      "nextAttemptAt": "2026-12-25T19:06:25.381Z",
+      "attempts": 16,
+      "nextAttemptAt": "2026-12-26T01:17:19.688Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T13:06:25.381Z"
+      "processedAt": "2026-12-25T19:17:19.688Z"
     },
     {
       "code": "db9Dv14",
@@ -31888,22 +31888,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T19:11:01.738Z",
+    "at": "2026-12-25T19:17:19.688Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T19:49:52.089Z",
-      "remainingMs": 2365199,
+      "remainingMs": 1975053,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31912,17 +31912,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T19:09:52.089Z",
         "nextAllowedAt": "2026-12-25T19:49:52.089Z",
-        "remainingMs": 2365199
+        "remainingMs": 1975053
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "wNTrAMz",
-      "title": "طنز نیما تکیدو - انواع رفیق",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
