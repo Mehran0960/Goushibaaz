@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T15:37:41.978Z",
+  "updatedAt": "2026-12-25T15:48:10.794Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29393,12 +29393,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 12,
-      "nextAttemptAt": "2026-12-25T15:40:17.282Z",
+      "attempts": 14,
+      "nextAttemptAt": "2026-12-25T21:48:10.794Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T09:40:17.282Z"
+      "processedAt": "2026-12-25T15:48:10.794Z"
     },
     {
       "code": "53v68cY",
@@ -31753,37 +31753,66 @@
       "playlistId": "1735667096486224",
       "lastError": null,
       "processedAt": "2026-12-25T15:07:38.143Z"
+    },
+    {
+      "code": "9d2z9q8",
+      "title": "مستند آشپزی در طبیعت",
+      "description": "این مستند تو دل طبیعت آشپزی می چسبه\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "مستند آشپزی در طبیعت",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T15:47:15.484Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798213635484,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-25T15:48:08.665Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T15:37:41.978Z",
+    "at": "2026-12-25T15:48:10.794Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T15:46:46.150Z",
-      "remainingMs": 564166,
+      "nextAllowedAt": "2026-12-25T16:27:15.484Z",
+      "remainingMs": 2368737,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
-        "todayCount": 34,
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T15:06:46.150Z",
-        "nextAllowedAt": "2026-12-25T15:46:46.150Z",
-        "remainingMs": 564166
+        "lastOperationAt": "2026-12-25T15:47:15.484Z",
+        "nextAllowedAt": "2026-12-25T16:27:15.484Z",
+        "remainingMs": 2368737
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "9d2z9q8",
+      "title": "مستند آشپزی در طبیعت",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
