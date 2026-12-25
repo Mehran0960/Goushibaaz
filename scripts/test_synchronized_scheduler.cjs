@@ -52,4 +52,15 @@ const alreadyCappedState = {
 };
 assert.equal(clampLegacyNextDueAt(alreadyCappedState, now), false);
 
+const missingDueState = {
+  lastDispatchAt: new Date(legacyLastDispatch).toISOString(),
+  nextDueAt: null
+};
+assert.equal(clampLegacyNextDueAt(missingDueState, now), true);
+assert.equal(
+  missingDueState.nextDueAt,
+  new Date(legacyLastDispatch + MIN_DISPATCH_INTERVAL_MINUTES * 60 * 1000).toISOString(),
+  'a missing legacy due time must still respect the 40-minute minimum from the prior dispatch'
+);
+
 console.log('FILO_SYNCHRONIZED_SCHEDULER_CADENCE_TESTS_OK');
