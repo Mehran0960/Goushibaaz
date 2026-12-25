@@ -1,9 +1,19 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-25T16:55:03.461Z",
-  "trendsFetchedAt": "2026-12-25T16:54:11.633Z",
+  "updatedAt": "2026-12-25T17:14:49.456Z",
+  "trendsFetchedAt": "2026-12-25T17:14:03.704Z",
   "trends": [
+    {
+      "title": "احمد وحیدی",
+      "keywords": [
+        "احمد",
+        "وحیدی"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Fri, 25 Dec 2026 08:20:00 -0800",
+      "ageHours": 0.9
+    },
     {
       "title": "ترامپ",
       "keywords": [
@@ -11,29 +21,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 25 Dec 2026 08:00:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "بازیگران سریال خط قرمز",
-      "keywords": [
-        "بازیگران",
-        "سریال",
-        "خط",
-        "قرمز"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Fri, 25 Dec 2026 07:50:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "امیرحسین حسینزاده",
-      "keywords": [
-        "امیرحسین",
-        "حسینزاده"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Fri, 25 Dec 2026 07:10:00 -0800",
-      "ageHours": 1.7
+      "ageHours": 1.2
     },
     {
       "title": "فیلم مرکز تنش",
@@ -42,9 +30,9 @@
         "مرکز",
         "تنش"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Fri, 25 Dec 2026 08:10:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     },
     {
       "title": "میرحسین موسوی",
@@ -52,18 +40,18 @@
         "میرحسین",
         "موسوی"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Fri, 25 Dec 2026 07:40:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
-      "title": "احمد وحیدی",
+      "title": "فاطمه معتمدآریا",
       "keywords": [
-        "احمد",
-        "وحیدی"
+        "فاطمه",
+        "معتمدآریا"
       ],
-      "traffic": 100,
-      "publishedAt": "Fri, 25 Dec 2026 08:20:00 -0800",
+      "traffic": 200,
+      "publishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
       "ageHours": 0.6
     },
     {
@@ -74,9 +62,18 @@
         "حسین",
         "نژاد"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Fri, 25 Dec 2026 07:40:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
+    },
+    {
+      "title": "s27",
+      "keywords": [
+        "s27"
+      ],
+      "traffic": 100,
+      "publishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "اسماعیل هنیه",
@@ -86,7 +83,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 25 Dec 2026 07:20:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     }
   ],
   "queries": {
@@ -1200,30 +1197,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-22T16:24:42.645Z"
     },
-    "fars نظر آیت الله مکارم شیرازی در مورد تجمعات شبانه در ایام اعتکاف": {
-      "query": "fars | نظر آیت الله مکارم شیرازی در مورد تجمعات شبانه در ایام اعتکاف",
-      "normalized": "fars نظر آیت الله مکارم شیرازی در مورد تجمعات شبانه در ایام اعتکاف",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-22T15:04:12.847Z",
-      "lastAttemptAt": "2026-12-22T17:05:18.582Z",
-      "lastError": null,
-      "trendTitle": "احکام اعتکاف",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 22 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "احکام",
-        "اعتکاف"
-      ],
-      "lastTrendSeenAt": "2026-12-22T17:04:11.197Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-22T17:05:18.582Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-22T17:05:18.582Z"
-    },
     "باشگاه فوتبال پاری سن ژرمن": {
       "query": "باشگاه فوتبال پاری سن-ژرمن",
       "normalized": "باشگاه فوتبال پاری سن ژرمن",
@@ -1471,56 +1444,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-22T18:28:17.161Z"
     },
-    "پاریس علیه بارسا آنها دو کواراتسخلیا می خواهند": {
-      "query": "پاریس علیه بارسا: آنها دو کواراتسخلیا می‌خواهند",
-      "normalized": "پاریس علیه بارسا آنها دو کواراتسخلیا می خواهند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-22T17:04:11.197Z",
-      "lastAttemptAt": "2026-12-22T17:05:18.587Z",
-      "lastError": null,
-      "trendTitle": "باشگاه فوتبال پاری سن-ژرمن",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Tue, 22 Dec 2026 07:20:00 -0800",
-      "trendKeywords": [
-        "باشگاه",
-        "فوتبال",
-        "پاری",
-        "سن",
-        "ژرمن"
-      ],
-      "lastTrendSeenAt": "2026-12-22T17:04:11.197Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T17:05:18.587Z"
-    },
-    "بارسلونا در تعقیب نابغه ۱۶ ساله رقابت با بایرن و چلسی": {
-      "query": "بارسلونا در تعقیب نابغه ۱۶ ساله؛ رقابت با بایرن و چلسی",
-      "normalized": "بارسلونا در تعقیب نابغه ۱۶ ساله رقابت با بایرن و چلسی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-22T17:04:11.197Z",
-      "lastAttemptAt": "2026-12-22T17:05:18.587Z",
-      "lastError": null,
-      "trendTitle": "باشگاه فوتبال پاری سن-ژرمن",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Tue, 22 Dec 2026 07:20:00 -0800",
-      "trendKeywords": [
-        "باشگاه",
-        "فوتبال",
-        "پاری",
-        "سن",
-        "ژرمن"
-      ],
-      "lastTrendSeenAt": "2026-12-22T17:04:11.197Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T17:05:18.587Z"
-    },
     "پدافند": {
       "query": "پدافند",
       "normalized": "پدافند",
@@ -1661,74 +1584,6 @@
       "completedAt": "2026-12-22T19:35:56.047Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-22T19:35:56.047Z"
-    },
-    "قیمت نقره امروز به ۴۱۱ هزار تومان رسید فاصله تا کف معاملات فقط ۲ هزار و ۸۶۰ تومان است": {
-      "query": "قیمت نقره امروز به ۴۱۱ هزار تومان رسید │ فاصله تا کف معاملات فقط ۲ هزار و ۸۶۰ تومان است",
-      "normalized": "قیمت نقره امروز به ۴۱۱ هزار تومان رسید فاصله تا کف معاملات فقط ۲ هزار و ۸۶۰ تومان است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-22T17:04:11.197Z",
-      "lastAttemptAt": "2026-12-22T17:05:18.595Z",
-      "lastError": null,
-      "trendTitle": "قیمت نقره",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 22 Dec 2026 08:20:00 -0800",
-      "trendKeywords": [
-        "قیمت",
-        "نقره"
-      ],
-      "lastTrendSeenAt": "2026-12-22T17:04:11.197Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T17:05:18.595Z"
-    },
-    "نشست پولادی با مدیرعامل صندوق بازنشستگی کشوری موضوع افزایش و تسهیل پرداخت تسهیلات مالی به بازنشستگان پیگیری شد": {
-      "query": "نشست پولادی با مدیرعامل صندوق بازنشستگی کشوری/ موضوع افزایش و تسهیل پرداخت تسهیلات مالی به بازنشستگان پیگیری شد",
-      "normalized": "نشست پولادی با مدیرعامل صندوق بازنشستگی کشوری موضوع افزایش و تسهیل پرداخت تسهیلات مالی به بازنشستگان پیگیری شد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-22T17:04:11.197Z",
-      "lastAttemptAt": "2026-12-22T17:05:18.595Z",
-      "lastError": null,
-      "trendTitle": "وام",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 22 Dec 2026 07:50:00 -0800",
-      "trendKeywords": [
-        "وام"
-      ],
-      "lastTrendSeenAt": "2026-12-22T17:04:11.197Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T17:05:18.595Z"
-    },
-    "نماز شب سیزدهم ماه رجب": {
-      "query": "نماز شب سیزدهم ماه رجب",
-      "normalized": "نماز شب سیزدهم ماه رجب",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-22T17:04:11.197Z",
-      "lastAttemptAt": "2026-12-22T17:05:18.595Z",
-      "lastError": null,
-      "trendTitle": "نماز شب سیزدهم ماه رجب",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 22 Dec 2026 06:30:00 -0800",
-      "trendKeywords": [
-        "نماز",
-        "شب",
-        "سیزدهم",
-        "ماه",
-        "رجب"
-      ],
-      "lastTrendSeenAt": "2026-12-22T17:04:11.197Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-22T17:05:18.595Z"
     },
     "واریز ۷۵ میلیون تومانی وام ضروری به ۳۲ هزار بازنشسته گامی برای کاهش دغدغه های اقتصادی": {
       "query": "واریز ۷۵ میلیون تومانی وام ضروری به ۳۲ هزار بازنشسته؛ گامی برای کاهش دغدغه‌های اقتصادی",
@@ -2028,14 +1883,14 @@
       "lastAttemptAt": "2026-12-25T16:55:01.324Z",
       "lastError": null,
       "trendTitle": "فیلم مرکز تنش",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 25 Dec 2026 08:10:00 -0800",
       "trendKeywords": [
         "فیلم",
         "مرکز",
         "تنش"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T16:55:01.324Z",
@@ -14425,24 +14280,24 @@
       "normalized": "مراسم خاکسپاری پری امیرحمزه",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-24T11:54:09.595Z",
-      "lastAttemptAt": "2026-12-24T13:14:47.206Z",
+      "lastAttemptAt": "2026-12-25T17:14:48.164Z",
       "lastError": null,
-      "trendTitle": "مسعود کرامتی",
+      "trendTitle": "فاطمه معتمدآریا",
       "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 24 Dec 2026 03:10:00 -0800",
+      "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
       "trendKeywords": [
-        "مسعود",
-        "کرامتی"
+        "فاطمه",
+        "معتمدآریا"
       ],
-      "lastTrendSeenAt": "2026-12-24T13:14:07.446Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-24T13:14:47.206Z",
+      "completedAt": "2026-12-25T17:14:48.164Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-24T13:14:47.206Z"
+      "lastRefreshAt": "2026-12-25T17:14:48.164Z"
     },
     "کمالوند دنبال سه امتیاز دیدار با ذوب آهن هستیم": {
       "query": "کمالوند: دنبال سه امتیاز دیدار با ذوب‌آهن هستیم",
@@ -14855,27 +14710,24 @@
       "normalized": "مراسم خاکسپاری پریدخت امیرحمزه",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
+      "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-24T13:34:07.888Z",
-      "lastAttemptAt": "2026-12-24T17:54:43.854Z",
+      "lastAttemptAt": "2026-12-25T17:14:48.164Z",
       "lastError": null,
-      "trendTitle": "مراسم تشییع پیکر پری امیرحمزه",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Thu, 24 Dec 2026 08:10:00 -0800",
+      "trendTitle": "فاطمه معتمدآریا",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
       "trendKeywords": [
-        "مراسم",
-        "تشییع",
-        "پیکر",
-        "پری",
-        "امیرحمزه"
+        "فاطمه",
+        "معتمدآریا"
       ],
-      "lastTrendSeenAt": "2026-12-24T18:34:02.346Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-24T17:54:43.854Z",
+      "completedAt": "2026-12-25T17:14:48.164Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-24T17:54:43.854Z"
+      "lastRefreshAt": "2026-12-25T17:14:48.164Z"
     },
     "ساعت بازی پرسپولیس": {
       "query": "ساعت بازی پرسپولیس",
@@ -15749,7 +15601,7 @@
         "قرمز"
       ],
       "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T16:14:56.401Z",
       "refreshOnly": false,
@@ -18091,14 +17943,14 @@
       "lastAttemptAt": "2026-12-25T16:55:01.324Z",
       "lastError": null,
       "trendTitle": "فیلم مرکز تنش",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 25 Dec 2026 08:10:00 -0800",
       "trendKeywords": [
         "فیلم",
         "مرکز",
         "تنش"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T16:55:01.324Z",
@@ -19917,7 +19769,7 @@
         "قرمز"
       ],
       "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T16:14:56.401Z",
       "refreshOnly": false,
@@ -22238,7 +22090,7 @@
         "حسینزاده"
       ],
       "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T16:55:01.331Z",
       "refreshOnly": false,
@@ -22262,7 +22114,7 @@
         "حسینزاده"
       ],
       "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T16:55:01.331Z",
       "refreshOnly": false,
@@ -22665,7 +22517,7 @@
         "اسماعیل",
         "هنیه"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.268Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T16:55:01.335Z",
@@ -22689,7 +22541,7 @@
         "اسماعیل",
         "هنیه"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.268Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T16:55:01.335Z",
@@ -22713,7 +22565,7 @@
         "اسماعیل",
         "هنیه"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.268Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T16:55:01.335Z",
@@ -22826,7 +22678,7 @@
         "قرمز"
       ],
       "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.408Z"
     },
@@ -22848,7 +22700,7 @@
         "حسینزاده"
       ],
       "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.408Z"
     },
@@ -22863,13 +22715,13 @@
       "lastAttemptAt": "2026-12-25T16:14:56.414Z",
       "lastError": null,
       "trendTitle": "میرحسین موسوی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 25 Dec 2026 07:40:00 -0800",
       "trendKeywords": [
         "میرحسین",
         "موسوی"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.414Z"
@@ -22885,13 +22737,13 @@
       "lastAttemptAt": "2026-12-25T16:14:56.414Z",
       "lastError": null,
       "trendTitle": "میرحسین موسوی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 25 Dec 2026 07:40:00 -0800",
       "trendKeywords": [
         "میرحسین",
         "موسوی"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.414Z"
@@ -22907,13 +22759,13 @@
       "lastAttemptAt": "2026-12-25T16:14:56.414Z",
       "lastError": null,
       "trendTitle": "میرحسین موسوی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 25 Dec 2026 07:40:00 -0800",
       "trendKeywords": [
         "میرحسین",
         "موسوی"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.414Z"
@@ -22929,7 +22781,7 @@
       "lastAttemptAt": "2026-12-25T16:14:56.414Z",
       "lastError": null,
       "trendTitle": "محمد جواد حسین نژاد",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Fri, 25 Dec 2026 07:40:00 -0800",
       "trendKeywords": [
         "محمد",
@@ -22937,7 +22789,7 @@
         "حسین",
         "نژاد"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.414Z"
@@ -22953,7 +22805,7 @@
       "lastAttemptAt": "2026-12-25T16:14:56.414Z",
       "lastError": null,
       "trendTitle": "محمد جواد حسین نژاد",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Fri, 25 Dec 2026 07:40:00 -0800",
       "trendKeywords": [
         "محمد",
@@ -22961,7 +22813,7 @@
         "حسین",
         "نژاد"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.414Z"
@@ -22977,7 +22829,7 @@
       "lastAttemptAt": "2026-12-25T16:14:56.414Z",
       "lastError": null,
       "trendTitle": "محمد جواد حسین نژاد",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Fri, 25 Dec 2026 07:40:00 -0800",
       "trendKeywords": [
         "محمد",
@@ -22985,7 +22837,7 @@
         "حسین",
         "نژاد"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:14:56.414Z"
@@ -23027,7 +22879,7 @@
       "trendKeywords": [
         "ترامپ"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:55:01.347Z"
@@ -23048,7 +22900,7 @@
       "trendKeywords": [
         "ترامپ"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:55:01.347Z"
@@ -23108,14 +22960,14 @@
       "lastAttemptAt": "2026-12-25T16:55:01.353Z",
       "lastError": null,
       "trendTitle": "فیلم مرکز تنش",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 25 Dec 2026 08:10:00 -0800",
       "trendKeywords": [
         "فیلم",
         "مرکز",
         "تنش"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:55:01.353Z"
@@ -23136,7 +22988,7 @@
       "trendKeywords": [
         "ترامپ"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:55:01.353Z"
@@ -23152,13 +23004,13 @@
       "lastAttemptAt": "2026-12-25T16:55:01.360Z",
       "lastError": null,
       "trendTitle": "احمد وحیدی",
-      "trendTraffic": 100,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Fri, 25 Dec 2026 08:20:00 -0800",
       "trendKeywords": [
         "احمد",
         "وحیدی"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:55:01.360Z"
@@ -23174,13 +23026,13 @@
       "lastAttemptAt": "2026-12-25T16:55:01.360Z",
       "lastError": null,
       "trendTitle": "احمد وحیدی",
-      "trendTraffic": 100,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Fri, 25 Dec 2026 08:20:00 -0800",
       "trendKeywords": [
         "احمد",
         "وحیدی"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:55:01.360Z"
@@ -23196,16 +23048,101 @@
       "lastAttemptAt": "2026-12-25T16:55:01.360Z",
       "lastError": null,
       "trendTitle": "احمد وحیدی",
-      "trendTraffic": 100,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Fri, 25 Dec 2026 08:20:00 -0800",
       "trendKeywords": [
         "احمد",
         "وحیدی"
       ],
-      "lastTrendSeenAt": "2026-12-25T16:54:11.912Z",
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-25T16:55:01.360Z"
+    },
+    "فاطمه معتمدآریا": {
+      "query": "فاطمه معتمدآریا",
+      "normalized": "فاطمه معتمدآریا",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 241,
+      "createdAt": "2026-12-25T17:14:04.267Z",
+      "lastAttemptAt": "2026-12-25T17:14:48.172Z",
+      "lastError": null,
+      "trendTitle": "فاطمه معتمدآریا",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+      "trendKeywords": [
+        "فاطمه",
+        "معتمدآریا"
+      ],
+      "lastTrendSeenAt": "2026-12-25T17:14:04.267Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-25T17:14:48.172Z"
+    },
+    "s27": {
+      "query": "s27",
+      "normalized": "s27",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 295,
+      "createdAt": "2026-12-25T17:14:04.268Z",
+      "lastAttemptAt": "2026-12-25T17:14:48.180Z",
+      "lastError": null,
+      "trendTitle": "s27",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+      "trendKeywords": [
+        "s27"
+      ],
+      "lastTrendSeenAt": "2026-12-25T17:14:04.268Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-25T17:14:48.180Z"
+    },
+    "سامسونگ می خواهد با گوشی جدیدش فیلم برداری زیر آب را متحول کند": {
+      "query": "سامسونگ می‌خواهد با گوشی جدیدش فیلم‌برداری زیر آب را متحول کند",
+      "normalized": "سامسونگ می خواهد با گوشی جدیدش فیلم برداری زیر آب را متحول کند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-25T17:14:04.268Z",
+      "lastAttemptAt": "2026-12-25T17:14:48.180Z",
+      "lastError": null,
+      "trendTitle": "s27",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+      "trendKeywords": [
+        "s27"
+      ],
+      "lastTrendSeenAt": "2026-12-25T17:14:04.268Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-25T17:14:48.180Z"
+    },
+    "مشخصات سری گلکسی s27 سامسونگ فاش شد از مدل جدید پرو تا دوربین 200 مگاپیکسلی اولترا": {
+      "query": "مشخصات سری گلکسی S27 سامسونگ فاش شد؛ از مدل جدید پرو تا دوربین 200 مگاپیکسلی اولترا",
+      "normalized": "مشخصات سری گلکسی s27 سامسونگ فاش شد از مدل جدید پرو تا دوربین 200 مگاپیکسلی اولترا",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-25T17:14:04.268Z",
+      "lastAttemptAt": "2026-12-25T17:14:48.180Z",
+      "lastError": null,
+      "trendTitle": "s27",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+      "trendKeywords": [
+        "s27"
+      ],
+      "lastTrendSeenAt": "2026-12-25T17:14:04.268Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-25T17:14:48.180Z"
     }
   },
   "items": {
@@ -23692,61 +23629,6 @@
         {
           "at": "2026-12-20T11:04:47.483Z",
           "value": 96
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "حمید بورد",
-          "trendTitle": "حمید بورد",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 6 Dec 2026 18:30:00 -0800",
-          "trendKeywords": [
-            "حمید",
-            "بورد"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-20T11:05:06.445Z",
-      "commentMetricHistory": []
-    },
-    "w87CXVb": {
-      "video_code": "w87CXVb",
-      "title": "آهنگ حمید هیراد به نام کاش باران بزند",
-      "sender_name": "Elnaz ♡",
-      "category_id": 9,
-      "duration": 21,
-      "visit_count": 86,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T11:04:47.483Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-07T03:55:41.862Z",
-          "value": 73
-        },
-        {
-          "at": "2026-12-20T08:04:36.726Z",
-          "value": 85
-        },
-        {
-          "at": "2026-12-20T09:24:37.235Z",
-          "value": 86
-        },
-        {
-          "at": "2026-12-20T10:44:26.388Z",
-          "value": 86
-        },
-        {
-          "at": "2026-12-20T11:04:47.483Z",
-          "value": 86
         }
       ],
       "playMetricHistory": [],
@@ -36171,10 +36053,10 @@
       "sender_name": "elham",
       "category_id": 8,
       "duration": 39,
-      "visit_count": 57,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:19.452Z",
+      "visit_count": 92,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:27.600Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -36195,6 +36077,10 @@
         {
           "at": "2026-12-11T13:06:19.452Z",
           "value": 57
+        },
+        {
+          "at": "2026-12-25T17:14:27.600Z",
+          "value": 92
         }
       ],
       "playMetricHistory": [],
@@ -36222,9 +36108,21 @@
             "بهروزآذر"
           ],
           "page": 1
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.701Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.165Z",
+      "commentMetricHistory": []
     },
     "9FeqL3X": {
       "video_code": "9FeqL3X",
@@ -36232,10 +36130,10 @@
       "sender_name": "AMIR",
       "category_id": 8,
       "duration": 18,
-      "visit_count": 21,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:19.452Z",
+      "visit_count": 25,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:27.600Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -36248,6 +36146,10 @@
         {
           "at": "2026-12-11T13:06:19.452Z",
           "value": 21
+        },
+        {
+          "at": "2026-12-25T17:14:27.600Z",
+          "value": 25
         }
       ],
       "playMetricHistory": [],
@@ -36264,9 +36166,21 @@
             "مهاجرانی"
           ],
           "page": 1
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.701Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.165Z",
+      "commentMetricHistory": []
     },
     "a6dDHKY": {
       "video_code": "a6dDHKY",
@@ -36274,10 +36188,10 @@
       "sender_name": "امیرالمومنین علی علیه السلام",
       "category_id": 2,
       "duration": 611,
-      "visit_count": 20,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:19.452Z",
+      "visit_count": 27,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:27.600Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -36290,6 +36204,10 @@
         {
           "at": "2026-12-11T13:06:19.452Z",
           "value": 20
+        },
+        {
+          "at": "2026-12-25T17:14:27.600Z",
+          "value": 27
         }
       ],
       "playMetricHistory": [],
@@ -36306,9 +36224,21 @@
             "مهاجرانی"
           ],
           "page": 1
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.701Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.165Z",
+      "commentMetricHistory": []
     },
     "DKQmyQW": {
       "video_code": "DKQmyQW",
@@ -36316,10 +36246,10 @@
       "sender_name": "رنگارنگ",
       "category_id": 8,
       "duration": 13,
-      "visit_count": 22,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:20.664Z",
+      "visit_count": 28,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:29.173Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -36332,6 +36262,10 @@
         {
           "at": "2026-12-11T13:06:20.664Z",
           "value": 22
+        },
+        {
+          "at": "2026-12-25T17:14:29.173Z",
+          "value": 28
         }
       ],
       "playMetricHistory": [],
@@ -36348,9 +36282,21 @@
             "مهاجرانی"
           ],
           "page": 1
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.701Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.166Z",
+      "commentMetricHistory": []
     },
     "Q2jPa6f": {
       "video_code": "Q2jPa6f",
@@ -36358,10 +36304,10 @@
       "sender_name": "امیرالمومنین علی علیه السلام",
       "category_id": 8,
       "duration": 149,
-      "visit_count": 6,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:20.664Z",
+      "visit_count": 8,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:29.173Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -36374,6 +36320,10 @@
         {
           "at": "2026-12-11T13:06:20.664Z",
           "value": 6
+        },
+        {
+          "at": "2026-12-25T17:14:29.173Z",
+          "value": 8
         }
       ],
       "playMetricHistory": [],
@@ -36390,9 +36340,21 @@
             "مهاجرانی"
           ],
           "page": 1
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.701Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.166Z",
+      "commentMetricHistory": []
     },
     "u0231qR": {
       "video_code": "u0231qR",
@@ -36462,10 +36424,10 @@
       "sender_name": "خدیجه",
       "category_id": 8,
       "duration": 18,
-      "visit_count": 9,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:20.664Z",
+      "visit_count": 16,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:30.756Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -36478,6 +36440,10 @@
         {
           "at": "2026-12-11T13:06:20.664Z",
           "value": 9
+        },
+        {
+          "at": "2026-12-25T17:14:30.756Z",
+          "value": 16
         }
       ],
       "playMetricHistory": [],
@@ -36494,9 +36460,21 @@
             "مهاجرانی"
           ],
           "page": 2
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.701Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.166Z",
+      "commentMetricHistory": []
     },
     "vB1arwl": {
       "video_code": "vB1arwl",
@@ -36504,10 +36482,10 @@
       "sender_name": "موسسه تحقیقاتی حضرت ولی عصر واحد خراسان جنوبی",
       "category_id": 2,
       "duration": 611,
-      "visit_count": 17,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:20.664Z",
+      "visit_count": 19,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:32.151Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -36520,6 +36498,10 @@
         {
           "at": "2026-12-11T13:06:20.664Z",
           "value": 17
+        },
+        {
+          "at": "2026-12-25T17:14:32.151Z",
+          "value": 19
         }
       ],
       "playMetricHistory": [],
@@ -36536,9 +36518,21 @@
             "مهاجرانی"
           ],
           "page": 2
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.702Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.167Z",
+      "commentMetricHistory": []
     },
     "OuplPs4": {
       "video_code": "OuplPs4",
@@ -36587,10 +36581,10 @@
       "title": "کلیپ استوری شهادت حضرت فاطمه",
       "sender_name": "کهکشان سرگرمی",
       "duration": 60,
-      "visit_count": 23,
+      "visit_count": 25,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:27.637Z",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:45.776Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -36603,6 +36597,10 @@
         {
           "at": "2026-12-11T13:06:27.637Z",
           "value": 23
+        },
+        {
+          "at": "2026-12-25T17:14:45.776Z",
+          "value": 25
         }
       ],
       "playMetricHistory": [],
@@ -36619,9 +36617,22 @@
             "مهاجرانی"
           ],
           "page": 7
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 14
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.707Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.172Z",
+      "category_id": 8,
+      "commentMetricHistory": []
     },
     "xvYetuX": {
       "video_code": "xvYetuX",
@@ -44372,10 +44383,10 @@
       "title": "نوحه شهادت حضرت فاطمه زهرا س کلیپ شهادت حضرت فاطمه س",
       "sender_name": "کهکشان سرگرمی",
       "duration": 148,
-      "visit_count": 29,
+      "visit_count": 31,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:27.637Z",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:35.732Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -44388,6 +44399,10 @@
         {
           "at": "2026-12-11T13:06:27.637Z",
           "value": 29
+        },
+        {
+          "at": "2026-12-25T17:14:35.732Z",
+          "value": 31
         }
       ],
       "playMetricHistory": [],
@@ -44415,9 +44430,22 @@
             "مهاجرانی"
           ],
           "page": 8
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.707Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.167Z",
+      "category_id": 8,
+      "commentMetricHistory": []
     },
     "lyxr5wO": {
       "video_code": "lyxr5wO",
@@ -44425,10 +44453,10 @@
       "sender_name": "خدیجه",
       "category_id": 8,
       "duration": 16,
-      "visit_count": 41,
-      "create_date": " ۴ هفته پیش",
-      "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:24.347Z",
+      "visit_count": 44,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:39.036Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -44441,6 +44469,10 @@
         {
           "at": "2026-12-11T13:06:24.347Z",
           "value": 41
+        },
+        {
+          "at": "2026-12-25T17:14:39.036Z",
+          "value": 44
         }
       ],
       "playMetricHistory": [],
@@ -44468,9 +44500,21 @@
             "مهاجرانی"
           ],
           "page": 5
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.704Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.169Z",
+      "commentMetricHistory": []
     },
     "Rh81Wod": {
       "video_code": "Rh81Wod",
@@ -44478,10 +44522,10 @@
       "sender_name": "تماشا بشرط صلوات برحضرت فاطمه(س)",
       "category_id": 8,
       "duration": 125,
-      "visit_count": 18,
+      "visit_count": 21,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:27.637Z",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:37.605Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -44494,6 +44538,10 @@
         {
           "at": "2026-12-11T13:06:27.637Z",
           "value": 18
+        },
+        {
+          "at": "2026-12-25T17:14:37.605Z",
+          "value": 21
         }
       ],
       "playMetricHistory": [],
@@ -44521,9 +44569,21 @@
             "مهاجرانی"
           ],
           "page": 8
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 8
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.707Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.169Z",
+      "commentMetricHistory": []
     },
     "FCTaVVb": {
       "video_code": "FCTaVVb",
@@ -44635,10 +44695,10 @@
       "title": "اگر شما به فاطمه زهرا سلام الله علیها محبت داشته باشید این فضیلت از آن شماست",
       "sender_name": "هجران وطن",
       "duration": 67,
-      "visit_count": 30,
+      "visit_count": 34,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:26.656Z",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:44.590Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -44651,6 +44711,10 @@
         {
           "at": "2026-12-11T13:06:26.656Z",
           "value": 30
+        },
+        {
+          "at": "2026-12-25T17:14:44.590Z",
+          "value": 34
         }
       ],
       "playMetricHistory": [],
@@ -44678,9 +44742,22 @@
             "مهاجرانی"
           ],
           "page": 7
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.706Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.171Z",
+      "category_id": 8,
+      "commentMetricHistory": []
     },
     "nsJ1TwG": {
       "video_code": "nsJ1TwG",
@@ -44998,10 +45075,10 @@
       "title": "اگر شما به فاطمه زهرا (سلام الله علیها) محبت داشته باشید، این فضیلت از آن شماست.",
       "sender_name": "F",
       "duration": 67,
-      "visit_count": 40,
+      "visit_count": 48,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:26.656Z",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:44.590Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -45014,6 +45091,10 @@
         {
           "at": "2026-12-11T13:06:26.656Z",
           "value": 40
+        },
+        {
+          "at": "2026-12-25T17:14:44.590Z",
+          "value": 48
         }
       ],
       "playMetricHistory": [],
@@ -45041,9 +45122,22 @@
             "مهاجرانی"
           ],
           "page": 7
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 13
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.706Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.171Z",
+      "category_id": 8,
+      "commentMetricHistory": []
     },
     "1uEHyjR": {
       "video_code": "1uEHyjR",
@@ -56785,44 +56879,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-09T12:51:36.211Z"
     },
-    "UabICyA": {
-      "video_code": "UabICyA",
-      "title": "فرار از زندان (Prison Break) فصل 2 قسمت: 19 دوبله فارسی",
-      "sender_name": "فیلم کده",
-      "category_id": 3,
-      "duration": 2523,
-      "visit_count": 123,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-09T12:51:31.092Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T12:51:31.092Z",
-          "value": 123
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فرار زندان",
-          "trendTitle": "فرار از زندان",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Wed, 9 Dec 2026 01:30:00 -0800",
-          "trendKeywords": [
-            "فرار",
-            "زندان"
-          ],
-          "page": 12
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T12:51:36.211Z"
-    },
     "fZVjHY7": {
       "video_code": "fZVjHY7",
       "title": "خلاصه بازی صنعت نفت 2 - آلومینیوم 1",
@@ -60466,44 +60522,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-18T01:25:26.248Z",
       "commentMetricHistory": []
-    },
-    "qiia1lx": {
-      "video_code": "qiia1lx",
-      "title": "✅ آهنگ عرفان طهماسبی ساقی امشب پناهم بده Erfan Tahmasbi – Saghi Emshab Panaham",
-      "sender_name": "🌺 ثـــریا 🌺",
-      "category_id": 9,
-      "duration": 250,
-      "visit_count": 123,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-09T21:07:45.853Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-09T21:07:45.853Z",
-          "value": 123
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فوتبال امشب",
-          "trendTitle": "فوتبال امشب",
-          "trendTraffic": 20000,
-          "trendPublishedAt": "Wed, 9 Dec 2026 11:50:00 -0800",
-          "trendKeywords": [
-            "فوتبال",
-            "امشب"
-          ],
-          "page": 6
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-09T21:08:38.503Z"
     },
     "Yny7I4M": {
       "video_code": "Yny7I4M",
@@ -65364,80 +65382,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-12T12:49:54.266Z"
-    },
-    "dldc7E9": {
-      "video_code": "dldc7E9",
-      "title": "من از افت فرانسه ویدیو که با هوش مصنوعی ساخت من از افت فرانسه ویدیو که با هوش مصنوعی ساخت",
-      "sender_name": "آریزیلا گیمز  🌍",
-      "category_id": 2,
-      "duration": 7,
-      "visit_count": 57,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-15T18:18:39.232Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T04:46:04.306Z",
-          "value": 50
-        },
-        {
-          "at": "2026-12-12T12:49:46.007Z",
-          "value": 54
-        },
-        {
-          "at": "2026-12-15T16:57:42.014Z",
-          "value": 57
-        },
-        {
-          "at": "2026-12-15T18:18:39.232Z",
-          "value": 57
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "پپه",
-          "trendTitle": "پپه",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 9 Dec 2026 13:50:00 -0800",
-          "trendKeywords": [
-            "پپه"
-          ],
-          "page": 4
-        },
-        {
-          "query": "آرتور هیز",
-          "trendTitle": "آرتور هیز",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sat, 12 Dec 2026 04:10:00 -0800",
-          "trendKeywords": [
-            "آرتور",
-            "هیز"
-          ],
-          "page": 9
-        },
-        {
-          "query": "هوش مصنوعی ساخت ویدیو",
-          "trendTitle": "هوش مصنوعی ساخت ویدیو",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 15 Dec 2026 08:30:00 -0800",
-          "trendKeywords": [
-            "هوش",
-            "مصنوعی",
-            "ساخت",
-            "ویدیو"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T18:19:09.540Z",
-      "commentMetricHistory": []
     },
     "UjgFf3n": {
       "video_code": "UjgFf3n",
@@ -78896,64 +78840,6 @@
       "lastTrendMatchedAt": "2026-12-22T04:20:26.130Z",
       "commentMetricHistory": []
     },
-    "nE2oQVT": {
-      "video_code": "nE2oQVT",
-      "title": "روز مادر - ولادت حضرت فاطمه زهرا(س)",
-      "sender_name": "امیر",
-      "category_id": 8,
-      "duration": 68,
-      "visit_count": 13,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-22T04:20:01.709Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T05:26:21.184Z",
-          "value": 5
-        },
-        {
-          "at": "2026-12-11T13:06:19.452Z",
-          "value": 6
-        },
-        {
-          "at": "2026-12-22T04:20:01.709Z",
-          "value": 13
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اخبار روز",
-          "trendTitle": "اخبار روز",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 10 Dec 2026 20:20:00 -0800",
-          "trendKeywords": [
-            "اخبار",
-            "روز"
-          ],
-          "page": 8
-        },
-        {
-          "query": "فاطمه مهاجرانی",
-          "trendTitle": "فاطمه مهاجرانی",
-          "trendTraffic": 10000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 03:10:00 -0800",
-          "trendKeywords": [
-            "فاطمه",
-            "مهاجرانی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-22T04:20:26.131Z",
-      "commentMetricHistory": []
-    },
     "DwLnuo1": {
       "video_code": "DwLnuo1",
       "title": "یک روز برفی ورفتن به طبیعت برای سر خوردن ولذت بردن از این هوادر یک روز زمستانی",
@@ -82069,10 +81955,10 @@
       "sender_name": "محمد",
       "category_id": 1,
       "duration": 74,
-      "visit_count": 91,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:19.452Z",
+      "visit_count": 105,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:27.600Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -82081,48 +81967,10 @@
         {
           "at": "2026-12-11T13:06:19.452Z",
           "value": 91
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فاطمه مهاجرانی",
-          "trendTitle": "فاطمه مهاجرانی",
-          "trendTraffic": 10000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 03:10:00 -0800",
-          "trendKeywords": [
-            "فاطمه",
-            "مهاجرانی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.701Z"
-    },
-    "voLje8G": {
-      "video_code": "voLje8G",
-      "title": "۹ اذر۱۴۰۵ روز ولادت حضرت فاطمه زهرا وروز زن برتمام مادرها مبارک",
-      "sender_name": "رضا داوری",
-      "category_id": 8,
-      "duration": 32,
-      "visit_count": 36,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T05:35:03.105Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T13:06:19.452Z",
-          "value": 31
         },
         {
-          "at": "2026-12-23T05:35:03.105Z",
-          "value": 36
+          "at": "2026-12-25T17:14:27.600Z",
+          "value": 105
         }
       ],
       "playMetricHistory": [],
@@ -82141,73 +81989,18 @@
           "page": 1
         },
         {
-          "query": "تقویم ۱۴۰۵",
-          "trendTitle": "تقویم ۱۴۰۵",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Tue, 22 Dec 2026 21:00:00 -0800",
-          "trendKeywords": [
-            "تقویم",
-            "۱۴۰۵"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T05:35:19.792Z",
-      "commentMetricHistory": []
-    },
-    "azc1vXJ": {
-      "video_code": "azc1vXJ",
-      "title": "میلاد حضرت فاطمه زهرا (س) مبارک باد",
-      "sender_name": "کهکشان سرگرمی",
-      "category_id": 8,
-      "duration": 167,
-      "visit_count": 23,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-22T16:05:14.502Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-11T13:06:19.452Z",
-          "value": 17
-        },
-        {
-          "at": "2026-12-22T16:05:14.502Z",
-          "value": 23
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فاطمه مهاجرانی",
-          "trendTitle": "فاطمه مهاجرانی",
-          "trendTraffic": 10000,
-          "trendPublishedAt": "Fri, 11 Dec 2026 03:10:00 -0800",
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
           "trendKeywords": [
             "فاطمه",
-            "مهاجرانی"
+            "معتمدآریا"
           ],
           "page": 1
-        },
-        {
-          "query": "میلاد حضرت علی",
-          "trendTitle": "میلاد حضرت علی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Tue, 22 Dec 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "میلاد",
-            "حضرت",
-            "علی"
-          ],
-          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T16:05:32.765Z",
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.165Z",
       "commentMetricHistory": []
     },
     "bFp0Kyb": {
@@ -82216,10 +82009,10 @@
       "sender_name": "🌺 ثـــریا 🌺",
       "category_id": 28,
       "duration": 46,
-      "visit_count": 46,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-11T13:06:19.452Z",
+      "visit_count": 53,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:29.173Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -82228,6 +82021,10 @@
         {
           "at": "2026-12-11T13:06:19.452Z",
           "value": 46
+        },
+        {
+          "at": "2026-12-25T17:14:29.173Z",
+          "value": 53
         }
       ],
       "playMetricHistory": [],
@@ -82244,9 +82041,21 @@
             "مهاجرانی"
           ],
           "page": 1
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-11T13:06:41.701Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.166Z",
+      "commentMetricHistory": []
     },
     "qAyqQvL": {
       "video_code": "qAyqQvL",
@@ -82309,10 +82118,10 @@
       "sender_name": "رضا",
       "category_id": 28,
       "duration": 35,
-      "visit_count": 44,
+      "visit_count": 48,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-22T16:05:15.999Z",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:32.151Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -82329,6 +82138,10 @@
         {
           "at": "2026-12-22T16:05:15.999Z",
           "value": 44
+        },
+        {
+          "at": "2026-12-25T17:14:32.151Z",
+          "value": 48
         }
       ],
       "playMetricHistory": [],
@@ -82368,9 +82181,20 @@
             "علی"
           ],
           "page": 3
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 4
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T16:05:32.765Z",
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.167Z",
       "commentMetricHistory": []
     },
     "e0F66ou": {
@@ -82379,10 +82203,10 @@
       "sender_name": "خدیجه",
       "category_id": 8,
       "duration": 16,
-      "visit_count": 49,
-      "create_date": " ۴ هفته پیش",
-      "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T03:06:03.798Z",
+      "visit_count": 54,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:35.732Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -82395,6 +82219,10 @@
         {
           "at": "2026-12-12T03:06:03.798Z",
           "value": 49
+        },
+        {
+          "at": "2026-12-25T17:14:35.732Z",
+          "value": 54
         }
       ],
       "playMetricHistory": [],
@@ -82421,9 +82249,21 @@
             "تسلیت"
           ],
           "page": 2
+        },
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 7
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T03:06:14.614Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.168Z",
+      "commentMetricHistory": []
     },
     "dCyNOXm": {
       "video_code": "dCyNOXm",
@@ -86859,10 +86699,10 @@
       "sender_name": "Benjamin",
       "category_id": 3,
       "duration": 2287,
-      "visit_count": 160,
+      "visit_count": 180,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-12T09:05:53.993Z",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:38.033Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -86871,6 +86711,10 @@
         {
           "at": "2026-12-12T09:05:53.993Z",
           "value": 160
+        },
+        {
+          "at": "2026-12-25T17:14:38.033Z",
+          "value": 180
         }
       ],
       "playMetricHistory": [],
@@ -86887,9 +86731,20 @@
             "۲۷"
           ],
           "page": 5
+        },
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 9
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T09:06:05.370Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.177Z",
+      "commentMetricHistory": []
     },
     "89UOJ8T": {
       "video_code": "89UOJ8T",
@@ -86934,10 +86789,10 @@
       "title": "سریال هوش مصنوعی آخرین عهد لوسیفر قسمت 27",
       "sender_name": "فیلو فیلو",
       "duration": 139,
-      "visit_count": 213,
+      "visit_count": 222,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-12T09:05:53.993Z",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:41.297Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -86946,6 +86801,10 @@
         {
           "at": "2026-12-12T09:05:53.993Z",
           "value": 213
+        },
+        {
+          "at": "2026-12-25T17:14:41.297Z",
+          "value": 222
         }
       ],
       "playMetricHistory": [],
@@ -86962,9 +86821,21 @@
             "۲۷"
           ],
           "page": 5
+        },
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T09:06:05.370Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.178Z",
+      "category_id": 3,
+      "commentMetricHistory": []
     },
     "F7CjoGd": {
       "video_code": "F7CjoGd",
@@ -86972,10 +86843,10 @@
       "sender_name": "فیلو باز",
       "category_id": 21,
       "duration": 14,
-      "visit_count": 846,
-      "create_date": " ۴ هفته پیش",
-      "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-12T09:05:53.993Z",
+      "visit_count": 851,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:41.297Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -86984,6 +86855,10 @@
         {
           "at": "2026-12-12T09:05:53.993Z",
           "value": 846
+        },
+        {
+          "at": "2026-12-25T17:14:41.297Z",
+          "value": 851
         }
       ],
       "playMetricHistory": [],
@@ -87000,9 +86875,20 @@
             "۲۷"
           ],
           "page": 5
+        },
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 11
         }
       ],
-      "lastTrendMatchedAt": "2026-12-12T09:06:05.370Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.178Z",
+      "commentMetricHistory": []
     },
     "muszLda": {
       "video_code": "muszLda",
@@ -92619,85 +92505,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-12T15:26:39.287Z"
     },
-    "p1vPrWL": {
-      "video_code": "p1vPrWL",
-      "title": "يادش بخیر / برف میومد مدرسه تعطیل میشد کارتون",
-      "sender_name": "هوش مصنوعی/ طنز /فیلم و سریال",
-      "category_id": 21,
-      "duration": 30,
-      "visit_count": 86,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T05:54:35.996Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-12T15:26:22.642Z",
-          "value": 84
-        },
-        {
-          "at": "2026-12-16T13:36:31.533Z",
-          "value": 84
-        },
-        {
-          "at": "2026-12-16T14:55:45.432Z",
-          "value": 84
-        },
-        {
-          "at": "2026-12-19T05:45:07.051Z",
-          "value": 84
-        },
-        {
-          "at": "2026-12-23T04:34:33.937Z",
-          "value": 86
-        },
-        {
-          "at": "2026-12-23T05:54:35.996Z",
-          "value": 86
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "آیا تعطیل",
-          "trendTitle": "آیا فردا تعطیل است",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 06:20:00 -0800",
-          "trendKeywords": [
-            "آیا",
-            "تعطیل"
-          ],
-          "page": 1
-        },
-        {
-          "query": "برف",
-          "trendTitle": "برف",
-          "trendTraffic": 5000,
-          "trendPublishedAt": "Wed, 16 Dec 2026 05:20:00 -0800",
-          "trendKeywords": [
-            "برف"
-          ],
-          "page": 1
-        },
-        {
-          "query": "تعطیل",
-          "trendTitle": "امروز تعطیل است",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Fri, 18 Dec 2026 21:10:00 -0800",
-          "trendKeywords": [
-            "تعطیل"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T05:54:57.797Z",
-      "commentMetricHistory": []
-    },
     "Ze30oGg": {
       "video_code": "Ze30oGg",
       "title": "برترین گلهای ملی کریستیانو رونالدو",
@@ -94220,64 +94027,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-22T05:04:50.258Z",
-      "commentMetricHistory": []
-    },
-    "u23g63V": {
-      "video_code": "u23g63V",
-      "title": "بازی کودکانه ،اسباب بازی ها ،کارتون ها پلیس آمبولانس بازی",
-      "sender_name": "فیلم کده",
-      "category_id": 21,
-      "duration": 485,
-      "visit_count": 57,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T02:45:13.783Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:15.626Z",
-          "value": 46
-        },
-        {
-          "at": "2026-12-18T01:25:10.112Z",
-          "value": 57
-        },
-        {
-          "at": "2026-12-18T02:45:13.783Z",
-          "value": 57
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بازی injustice",
-          "trendTitle": "بازی injustice 3",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 12:00:00 -0800",
-          "trendKeywords": [
-            "بازی",
-            "injustice"
-          ],
-          "page": 1
-        },
-        {
-          "query": "بازی امشب",
-          "trendTitle": "بازی امشب",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 17 Dec 2026 12:00:00 -0800",
-          "trendKeywords": [
-            "بازی",
-            "امشب"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-18T02:45:18.934Z",
       "commentMetricHistory": []
     },
     "1QZUfPO": {
@@ -108641,43 +108390,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-14T06:07:04.064Z"
     },
-    "khQLntp": {
-      "video_code": "khQLntp",
-      "title": "سریال هوش مصنوعی عاشقانه اینستاگرام مد و سرنوشت قسمت 47",
-      "sender_name": "منتخب فیلو",
-      "category_id": 3,
-      "duration": 126,
-      "visit_count": 123,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-14T06:06:55.561Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T06:06:55.561Z",
-          "value": 123
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اینستاگرام",
-          "trendTitle": "اینستاگرام",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Sun, 13 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "اینستاگرام"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-14T06:07:04.064Z"
-    },
     "72Rqxmu": {
       "video_code": "72Rqxmu",
       "title": "سریال هوش مصنوعی عاشقانه اینستاگرام مد و سرنوشت قسمت 28",
@@ -112781,67 +112493,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-14T17:06:46.154Z"
-    },
-    "D8ea1gR": {
-      "video_code": "D8ea1gR",
-      "title": "بازی GTA خاطره کودکی یا شیطانی! | زین الله امینی",
-      "sender_name": "زین الله امینی",
-      "category_id": 17,
-      "duration": 84,
-      "visit_count": 57,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T02:45:15.139Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-14T15:56:25.582Z",
-          "value": 55
-        },
-        {
-          "at": "2026-12-14T17:06:14.137Z",
-          "value": 56
-        },
-        {
-          "at": "2026-12-18T01:25:11.423Z",
-          "value": 57
-        },
-        {
-          "at": "2026-12-18T02:45:15.139Z",
-          "value": 57
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "gta",
-          "trendTitle": "gta v",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Mon, 14 Dec 2026 06:20:00 -0800",
-          "trendKeywords": [
-            "gta"
-          ],
-          "page": 1
-        },
-        {
-          "query": "بازی امشب",
-          "trendTitle": "بازی امشب",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 17 Dec 2026 12:00:00 -0800",
-          "trendKeywords": [
-            "بازی",
-            "امشب"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-18T02:45:18.935Z",
-      "commentMetricHistory": []
     },
     "l3qWSnq": {
       "video_code": "l3qWSnq",
@@ -127859,45 +127510,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-20T14:04:42.382Z"
-    },
-    "90eHMev": {
-      "video_code": "90eHMev",
-      "title": "نبرد مرد عنکبوتی و اسپایدرمن,",
-      "sender_name": "⭐استودیو بحرانی|فیلم و انیمیشن⭐",
-      "category_id": 21,
-      "duration": 322,
-      "visit_count": 123,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-15T16:17:32.278Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-15T16:17:32.278Z",
-          "value": 123
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مرد عنکبوتی",
-          "trendTitle": "مرد عنکبوتی",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 15 Dec 2026 07:50:00 -0800",
-          "trendKeywords": [
-            "مرد",
-            "عنکبوتی"
-          ],
-          "page": 7
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-15T16:17:41.989Z"
     },
     "7ueIyOq": {
       "video_code": "7ueIyOq",
@@ -151704,49 +151316,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-18T18:07:38.629Z"
     },
-    "jnK8OVR": {
-      "video_code": "jnK8OVR",
-      "title": "آهنگ جدید احسان دریادل - سقوط",
-      "sender_name": "منتخب فیلو¹✅",
-      "category_id": 9,
-      "duration": 290,
-      "visit_count": 57,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-18T18:06:53.222Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-18T16:45:26.788Z",
-          "value": 57
-        },
-        {
-          "at": "2026-12-18T18:06:53.222Z",
-          "value": 57
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "احسان محروقی",
-          "trendTitle": "احسان محروقی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 18 Dec 2026 08:10:00 -0800",
-          "trendKeywords": [
-            "احسان",
-            "محروقی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-18T18:07:38.629Z"
-    },
     "iObq5Cz": {
       "video_code": "iObq5Cz",
       "title": "حضور یامال روی فرش قرمز توپ طلا",
@@ -160980,49 +160549,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-20T14:04:42.379Z"
     },
-    "0QHRrmv": {
-      "video_code": "0QHRrmv",
-      "title": "ترسناک ترین مرد اونیه که بفهمه دوستش داری",
-      "sender_name": "Feri 8133",
-      "category_id": 3,
-      "duration": 59,
-      "visit_count": 86,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T15:24:49.636Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-20T14:04:28.597Z",
-          "value": 86
-        },
-        {
-          "at": "2026-12-20T15:24:49.636Z",
-          "value": 86
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "مرد سههزارچهره",
-          "trendTitle": "مرد سههزارچهره",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 20 Dec 2026 05:40:00 -0800",
-          "trendKeywords": [
-            "مرد",
-            "سههزارچهره"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-20T15:25:16.021Z"
-    },
     "tlCLn3Y": {
       "video_code": "tlCLn3Y",
       "title": "یک نکته درباره مونولوگ احساسی مرد سه هزارچهره",
@@ -163741,45 +163267,6 @@
         {
           "at": "2026-12-20T16:52:19.178Z",
           "value": 298
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال پایتخت ۸",
-          "trendTitle": "سریال پایتخت ۸",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 20 Dec 2026 08:20:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "پایتخت"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-20T16:52:26.691Z"
-    },
-    "ZjheEgK": {
-      "video_code": "ZjheEgK",
-      "title": "قسمت ۳۸ سریال پاکستانی بانو با زیرنویس فارسی",
-      "sender_name": "خدیجه",
-      "category_id": 3,
-      "duration": 2342,
-      "visit_count": 86,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-20T16:52:19.178Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-20T16:52:19.178Z",
-          "value": 86
         }
       ],
       "playMetricHistory": [],
@@ -169058,49 +168545,6 @@
         {
           "at": "2026-12-22T08:04:57.567Z",
           "value": 110
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "طلا گرمی",
-          "trendTitle": "طلا گرمی چند",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 21 Dec 2026 22:20:00 -0800",
-          "trendKeywords": [
-            "طلا",
-            "گرمی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-22T08:05:21.754Z"
-    },
-    "k2bv3y5": {
-      "video_code": "k2bv3y5",
-      "title": "🍊 وقتی عاشقی، ولی دلار و طلا دارن آسمون رو می شکافن! 😂",
-      "sender_name": "A",
-      "category_id": 4,
-      "duration": 15,
-      "visit_count": 86,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-22T08:04:57.567Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-22T06:44:54.150Z",
-          "value": 86
-        },
-        {
-          "at": "2026-12-22T08:04:57.567Z",
-          "value": 86
         }
       ],
       "playMetricHistory": [],
@@ -197057,10 +196501,10 @@
       "sender_name": "کنترل فرآیند پاسارگاد ✅",
       "category_id": 3,
       "duration": 1296,
-      "visit_count": 1031,
+      "visit_count": 1134,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T09:34:59.460Z",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:28.048Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -197073,6 +196517,10 @@
         {
           "at": "2026-12-23T09:34:59.460Z",
           "value": 1031
+        },
+        {
+          "at": "2026-12-25T17:14:28.048Z",
+          "value": 1134
         }
       ],
       "playMetricHistory": [],
@@ -197090,9 +196538,19 @@
             "لیر"
           ],
           "page": 2
+        },
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-23T09:35:09.780Z"
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.172Z"
     },
     "U3BtpxT": {
       "video_code": "U3BtpxT",
@@ -198990,45 +198448,6 @@
             "لیر"
           ],
           "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T08:15:39.620Z"
-    },
-    "u07RoCn": {
-      "video_code": "u07RoCn",
-      "title": "سریال چینی والاحضرت شاهدخت قسمت ۱۰ زیر نویس فارسی 202۵",
-      "sender_name": "جعبه ای اسرار",
-      "category_id": 3,
-      "duration": 2709,
-      "visit_count": 57,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T08:15:31.703Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-23T08:15:31.703Z",
-          "value": 57
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "قیمت لیر",
-          "trendTitle": "قیمت لیر",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 22 Dec 2026 23:40:00 -0800",
-          "trendKeywords": [
-            "قیمت",
-            "لیر"
-          ],
-          "page": 9
         }
       ],
       "lastTrendMatchedAt": "2026-12-23T08:15:39.620Z"
@@ -206734,45 +206153,6 @@
             "زنده"
           ],
           "page": 9
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T13:35:26.707Z"
-    },
-    "Um9MAgk": {
-      "video_code": "Um9MAgk",
-      "title": "اجرای زنده آهنگ سکوت فرزاد فرزین",
-      "sender_name": "کلیپ موسیقی",
-      "category_id": 9,
-      "duration": 16,
-      "visit_count": 57,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-23T13:35:00.992Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-23T13:35:00.992Z",
-          "value": 57
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "نتایج زنده",
-          "trendTitle": "نتایج زنده",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Wed, 23 Dec 2026 05:00:00 -0800",
-          "trendKeywords": [
-            "نتایج",
-            "زنده"
-          ],
-          "page": 1
         }
       ],
       "lastTrendMatchedAt": "2026-12-23T13:35:26.707Z"
@@ -240130,64 +239510,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-25T01:15:03.984Z"
     },
-    "tBDG9d3": {
-      "video_code": "tBDG9d3",
-      "title": "کارتون وقت ماجراجویی | جیک و فین تو سرزمین اوو | فصل 2 قسمت 10 | دوبله فارسی",
-      "sender_name": "تماشاخونه",
-      "category_id": 21,
-      "duration": 1354,
-      "visit_count": 57,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-25T01:14:50.301Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-24T18:54:41.071Z",
-          "value": 57
-        },
-        {
-          "at": "2026-12-24T20:14:40.670Z",
-          "value": 57
-        },
-        {
-          "at": "2026-12-24T21:32:45.174Z",
-          "value": 57
-        },
-        {
-          "at": "2026-12-24T22:34:35.779Z",
-          "value": 57
-        },
-        {
-          "at": "2026-12-24T23:54:40.755Z",
-          "value": 57
-        },
-        {
-          "at": "2026-12-25T01:14:50.301Z",
-          "value": 57
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اوپو",
-          "trendTitle": "اوپو",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 24 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "اوپو"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-25T01:15:03.984Z"
-    },
     "d4WAFim": {
       "video_code": "d4WAFim",
       "title": "دوچرخه سواری در محیط فانتزی/سرگرمی",
@@ -263840,8 +263162,732 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-25T16:55:01.354Z"
+    },
+    "IaEr0p9": {
+      "video_code": "IaEr0p9",
+      "title": "سخنرانی فاطمه مهاجرانی در امیرکبیر به تشنج کشیده شد",
+      "sender_name": "d1400",
+      "category_id": 1,
+      "duration": 60,
+      "visit_count": 85,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:27.600Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:27.600Z",
+          "value": 85
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.165Z"
+    },
+    "0HxDVd2": {
+      "video_code": "0HxDVd2",
+      "title": "توضیحاتی بسیار زیبا در مورد فضائل حضرت فاطمه سلام الله علیها",
+      "sender_name": "موسسه تحقیقاتی حضرت ولی عصر واحد خراسان جنوبی",
+      "category_id": 2,
+      "duration": 2525,
+      "visit_count": 108,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:30.756Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:30.756Z",
+          "value": 108
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "فاطمه معتمدآریا",
+          "trendTitle": "فاطمه معتمدآریا",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:40:00 -0800",
+          "trendKeywords": [
+            "فاطمه",
+            "معتمدآریا"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.166Z"
+    },
+    "LFxb1RP": {
+      "video_code": "LFxb1RP",
+      "title": "سریال ترکی محبوبم تویی قسمت 27",
+      "sender_name": "Benjamin",
+      "category_id": 3,
+      "duration": 8272,
+      "visit_count": 1929,
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:28.048Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:28.048Z",
+          "value": 1929
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.172Z"
+    },
+    "8KhJM9c": {
+      "video_code": "8KhJM9c",
+      "title": "سریال چینی شکوفه در تاریکی قسمت 27| 2026 Blossom in Darkness | زیرنویس فارسی | فری تایم",
+      "sender_name": "🍿فری تایم | freetime 🎬🎧",
+      "category_id": 3,
+      "duration": 3107,
+      "visit_count": 259,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:28.048Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:28.048Z",
+          "value": 259
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.172Z"
+    },
+    "AN5QZ5q": {
+      "video_code": "AN5QZ5q",
+      "title": "فراگمان اول قسمت 27 سریال زیرزمین بازیرنویس فارسی",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 42,
+      "visit_count": 41,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:28.048Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:28.048Z",
+          "value": 41
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.172Z"
+    },
+    "rPyReg0": {
+      "video_code": "rPyReg0",
+      "title": "سریال شربت زغال اخته قسمت 427 (دوبله فارسی)",
+      "sender_name": "کنترل فرآیند پاسارگاد ✅",
+      "category_id": 3,
+      "duration": 2718,
+      "visit_count": 188,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:28.048Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:28.048Z",
+          "value": 188
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.172Z"
+    },
+    "iyGNRsh": {
+      "video_code": "iyGNRsh",
+      "title": "شب احمقانه فصل اول قسمت هفتم | Fool Night E01.S07",
+      "sender_name": "مهرزاد امیری",
+      "category_id": 0,
+      "duration": 1618,
+      "visit_count": 785,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:28.048Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:28.048Z",
+          "value": 785
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.173Z"
+    },
+    "PVcIrdv": {
+      "video_code": "PVcIrdv",
+      "title": "طنز-خنده-بلاگری-چالش-جذاب-مجموعه 035 (27)",
+      "sender_name": "فیلم-سریال-انیمیشن-موسیقی-کلیپ",
+      "category_id": 6,
+      "duration": 93,
+      "visit_count": 36,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:28.048Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:28.048Z",
+          "value": 36
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.173Z"
+    },
+    "Ub7yghN": {
+      "video_code": "Ub7yghN",
+      "title": "کلیپ هوش مصنوعی / اینستاگرام / تلگرام / ایرانی / طنز / کمدی / تولید محتوا 127",
+      "sender_name": "فیلو فیلو",
+      "category_id": 6,
+      "duration": 23,
+      "visit_count": 17,
+      "create_date": "3  روز پیش",
+      "styled_create_date": "3  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:28.048Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:28.048Z",
+          "value": 17
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.173Z"
+    },
+    "gkxkh8k": {
+      "video_code": "gkxkh8k",
+      "title": "🎀گیم پلی افسی 27 🎀",
+      "sender_name": "fatigimer | فاطی گیمر",
+      "category_id": 17,
+      "duration": 48,
+      "visit_count": 111,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:28.048Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:28.048Z",
+          "value": 111
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.173Z"
+    },
+    "M0LmUE8": {
+      "video_code": "M0LmUE8",
+      "title": "سریال قهوه شور قسمت 27 (دوبله فارسی)",
+      "sender_name": "کنترل فرآیند پاسارگاد ✅",
+      "category_id": 3,
+      "duration": 1111,
+      "visit_count": 417,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:28.048Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:28.048Z",
+          "value": 417
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.173Z"
+    },
+    "9VaBeve": {
+      "video_code": "9VaBeve",
+      "title": "فراگمان قسمت 27 سریال زیرزمین",
+      "sender_name": "منتخب فیلو¹✅",
+      "category_id": 3,
+      "duration": 71,
+      "visit_count": 80,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:28.048Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:28.048Z",
+          "value": 80
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.173Z"
+    },
+    "Elhq97o": {
+      "video_code": "Elhq97o",
+      "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم باز از ما حمایت کنید (527)",
+      "sender_name": "فیلم باز",
+      "category_id": 21,
+      "duration": 23,
+      "visit_count": 198,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:28.048Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:28.048Z",
+          "value": 198
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.173Z"
+    },
+    "RPPQvlp": {
+      "video_code": "RPPQvlp",
+      "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم کده حمایت کنید (427)",
+      "sender_name": "فیلم کده",
+      "category_id": 21,
+      "duration": 60,
+      "visit_count": 140,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:28.048Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:28.048Z",
+          "value": 140
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.173Z"
+    },
+    "72oufcw": {
+      "video_code": "72oufcw",
+      "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم باز از ما حمایت کنید (527)",
+      "sender_name": "فیلو باز",
+      "category_id": 21,
+      "duration": 12,
+      "visit_count": 165,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:28.048Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:28.048Z",
+          "value": 165
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.173Z"
+    },
+    "hcCFMBJ": {
+      "video_code": "hcCFMBJ",
+      "title": "کارتون آمفیبیا | فصل ۲ قسمت 27 | راز بزرگ دنیای قورباغه ها | دوبله فارسی",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 670,
+      "visit_count": 49,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:30.660Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:30.660Z",
+          "value": 49
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.173Z"
+    },
+    "1jqOa3I": {
+      "video_code": "1jqOa3I",
+      "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم کده حمایت کنید (727)",
+      "sender_name": "فیلم کده",
+      "category_id": 21,
+      "duration": 34,
+      "visit_count": 30,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:30.660Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:30.660Z",
+          "value": 30
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.173Z"
+    },
+    "Lo8TXxG": {
+      "video_code": "Lo8TXxG",
+      "title": "فراگمان قسمت 27 سریال هنوز هفده سالشه",
+      "sender_name": "منتخب فیلو¹✅",
+      "category_id": 3,
+      "duration": 79,
+      "visit_count": 309,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:30.660Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:30.660Z",
+          "value": 309
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.174Z"
+    },
+    "kPjXInE": {
+      "video_code": "kPjXInE",
+      "title": "هوش مصنوعی بوس کن یا بمیر قسمت 27",
+      "sender_name": "missingLove",
+      "category_id": 2,
+      "duration": 102,
+      "visit_count": 176,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-25T17:14:36.882Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-25T17:14:36.882Z",
+          "value": 176
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "s27",
+          "trendTitle": "s27",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Fri, 25 Dec 2026 08:50:00 -0800",
+          "trendKeywords": [
+            "s27"
+          ],
+          "page": 8
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-25T17:14:48.177Z"
     }
   },
-  "totalPagesFetched": 76489,
-  "totalVideosSeen": 945267
+  "totalPagesFetched": 76527,
+  "totalVideosSeen": 945803
 }
