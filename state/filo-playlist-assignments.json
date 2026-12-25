@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T14:17:18.484Z",
+  "updatedAt": "2026-12-25T14:27:38.764Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26733,12 +26733,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 12,
-      "nextAttemptAt": "2026-12-25T14:19:15.777Z",
+      "attempts": 14,
+      "nextAttemptAt": "2026-12-25T20:27:38.764Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T08:19:15.777Z"
+      "processedAt": "2026-12-25T14:27:38.764Z"
     },
     {
       "code": "IstqGi7",
@@ -31709,37 +31709,66 @@
       "playlistId": "1735667096486224",
       "lastError": null,
       "processedAt": "2026-12-25T13:43:11.215Z"
+    },
+    {
+      "code": "NOKTzNC",
+      "title": "مست بیست قسمت جدید چالش بازی سرگرمی مسابقه،دوبله فارسی",
+      "description": "مست بیست/قسمت جدید/چالش/بازی/سرگرمی/مسابقه،دوبله فارسی\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "پوریا وست/مستربیست(دوبله)/قسمت جدید/فصل سوم مسابقات بیست گیمز؛قهرمانان جهان قسمت ۲",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T14:26:21.227Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798208781227,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-25T14:27:36.431Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T14:17:18.484Z",
+    "at": "2026-12-25T14:27:38.764Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T14:22:13.262Z",
-      "remainingMs": 315677,
+      "nextAllowedAt": "2026-12-25T15:06:21.227Z",
+      "remainingMs": 2346609,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
-        "todayCount": 34,
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T13:42:13.262Z",
-        "nextAllowedAt": "2026-12-25T14:22:13.262Z",
-        "remainingMs": 315677
+        "lastOperationAt": "2026-12-25T14:26:21.227Z",
+        "nextAllowedAt": "2026-12-25T15:06:21.227Z",
+        "remainingMs": 2346609
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "NOKTzNC",
+      "title": "مست بیست قسمت جدید چالش بازی سرگرمی مسابقه،دوبله فارسی",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
