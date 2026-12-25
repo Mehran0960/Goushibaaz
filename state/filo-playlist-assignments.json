@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T18:18:08.578Z",
+  "updatedAt": "2026-12-25T18:30:23.309Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27493,12 +27493,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 14,
-      "nextAttemptAt": "2026-12-25T18:22:16.110Z",
+      "attempts": 16,
+      "nextAttemptAt": "2026-12-26T00:30:23.309Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T12:22:16.110Z"
+      "processedAt": "2026-12-25T18:30:23.309Z"
     },
     {
       "code": "AJPichh",
@@ -31841,36 +31841,66 @@
       "playlistId": "1740513249194829",
       "lastError": null,
       "processedAt": "2026-12-25T17:49:53.807Z"
+    },
+    {
+      "code": "ADViMRP",
+      "title": "«مهگل»؛ ۲۴ ساعت تو استخر خالی زندگی کردم",
+      "description": "مهگل/قسمت جدید/چالش/بازی/سرگرمی/مسابقه\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "مهگل/قسمت جدید/۲۴ ساعت تو استخر خالی زندگی کردم",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T18:29:26.516Z",
+      "createdAtRaw": "لحظاتی پیش",
+      "priorityMs": 1798223366516,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-25T18:30:20.963Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T18:18:08.578Z",
-    "result": "no_pending_video",
+    "at": "2026-12-25T18:30:23.309Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T18:28:56.818Z",
-      "remainingMs": 668988,
+      "nextAllowedAt": "2026-12-25T19:09:26.516Z",
+      "remainingMs": 2368279,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T17:48:56.818Z",
-        "nextAllowedAt": "2026-12-25T18:28:56.818Z",
-        "remainingMs": 668988
+        "lastOperationAt": "2026-12-25T18:29:26.516Z",
+        "nextAllowedAt": "2026-12-25T19:09:26.516Z",
+        "remainingMs": 2368279
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "ADViMRP",
+      "title": "«مهگل»؛ ۲۴ ساعت تو استخر خالی زندگی کردم",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
