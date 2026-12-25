@@ -380,15 +380,10 @@ async function loginFiloForMedia(page, context) {
   await page.waitForTimeout(1200);
   const passwordForm = password.locator('xpath=ancestor::form[1]');
   const usernameSelectors = [
-    'input[autocomplete="username"]',
-    'input[type="tel"]',
-    'input[name*="phone" i]',
-    'input[name*="mobile" i]',
-    'input[placeholder*="شماره"]',
-    'input[type="email"]',
-    'input[name*="user" i]',
-    'input[name*="email" i]',
-    'input[type="text"]'
+    'input[autocomplete="username"]', 'input[type="tel"]',
+    'input[name*="phone" i]', 'input[name*="mobile" i]',
+    'input[placeholder*="شماره"]', 'input[type="email"]',
+    'input[name*="user" i]', 'input[name*="email" i]', 'input[type="text"]'
   ];
   const username = await visibleFiloLocator(passwordForm, usernameSelectors) ||
     await visibleFiloLocator(page, usernameSelectors);
@@ -411,15 +406,14 @@ async function loginFiloForMedia(page, context) {
   for (let attempt = 0; attempt < 24; attempt += 1) {
     enabled = await submit.isEnabled().catch(() => false);
     if (enabled) break;
-    await new Promise(resolve => setTimeout(resolve, 400));
+    await page.waitForTimeout(400);
   }
   if (!enabled) {
-    // Match Filo's own trusted keyboard-input fallback; never bypass a
-    // captcha, verification challenge, or disabled submit control.
     await username.fill('');
     await username.type(process.env.FILO_USER, { delay: 25 });
     await password.fill('');
     await password.type(process.env.FILO_PASS, { delay: 25 });
+    await username.press('Tab').catch(() => {});
     await password.press('Tab').catch(() => {});
     await page.waitForTimeout(900);
     for (let attempt = 0; attempt < 16; attempt += 1) {
@@ -437,35 +431,114 @@ async function loginFiloForMedia(page, context) {
         url.pathname === '/api/v1/users/login' &&
         response.request().method() === 'POST';
     } catch { return false; }
-  }, { timeout: 20000 }).catch(() => null);
+  }, { timeout: 15000 }).catch(() => null);
 
   await submit.click();
   const loginResponse = await loginResponsePromise;
-  if (!loginResponse) throw new Error('filo_login_api_response_missing');
-  if (loginResponse.status() < 200 || loginResponse.status() >= 400) {
-    throw new Error('filo_login_api_http_' + loginResponse.status());
+  let responsePayload = null;
+  if (loginResponse) {
+    const responseText = await loginResponse.text().catch(() => '');
+    try { responsePayload = JSON.parse(responseText); } catch { responsePayload = null; }
+  }
+  const responseStatus = loginResponse ? loginResponse.status() : null;
+  const explicitApiRejection = Boolean(responsePayload && typeof responsePayload === 'object' && (
+    responsePayload.success === false || responsePayload.status === false ||
+    responsePayload.error || responsePayload.errors
+  ));
+  if (!loginResponse || responseStatus < 200 || responseStatus >= 400 || explicitApiRejection) {
+    throw new Error('filo_login_api_rejected:' + JSON.stringify({
+      httpStatus: responseStatus,
+      explicitApiRejection,
+      responseKeys: responsePayload && typeof responsePayload === 'object'
+        ? Object.keys(responsePayload).slice(0, 12) : []
+    }));
   }
 
-  await page.waitForTimeout(1200);
+  await page.waitForTimeout(1800);
   const uploadResponse = await page.goto(FILO_BASE + '/upload', {
     waitUntil: 'domcontentloaded',
     timeout: 30000
   });
-  const evidence = await page.evaluate(() => ({
-    path: location.pathname,
-    hasLogoutLink: Array.from(document.querySelectorAll('a')).some(a =>
+  const evidence = await page.evaluate(() => {
+    const bodyText = String(document.body && document.body.innerText || '')
+      .replace(/\s+/g, ' ').slice(0, 900);
+    const path = location.pathname;
+    const hasLogoutLink = Array.from(document.querySelectorAll('a')).some(a =>
       /خروج|logout|sign.?out/i.test((a.innerText || '') + ' ' + (a.getAttribute('href') || ''))
-    ),
-    hasPassword: Array.from(document.querySelectorAll('input[type="password"]'))
-      .some(input => input.offsetParent !== null),
-    body: String(document.body && document.body.innerText || '').slice(0, 900)
-  })).catch(() => ({ path: new URL(page.url()).pathname, hasLogoutLink: false, hasPassword: true, body: '' }));
+    );
+    const hasPasswordField = Array.from(document.querySelectorAll('input[type="password"]'))
+      .some(input => input.offsetParent !== null);
+    const hasFileInput = Boolean(document.querySelector('input[type="file"]'));
+    const hasUploadForm = Boolean(document.querySelector(
+      'form[action*="upload" i], [data-upload-form], .upload-form'
+    ));
+    const loginPrompt = /ورود به حساب|وارد حساب شوید|لطفا وارد شوید|رمز عبور|sign in to|please log in|login required/i.test(bodyText);
+    const accessDenied = /دسترسی غیرمجاز|access denied|forbidden/i.test((document.title || '') + ' ' + bodyText);
+    return { path, title: document.title || '', hasLogoutLink, hasPasswordField, hasFileInput, hasUploadForm, loginPrompt, accessDenied };
+  }).catch(() => ({
+    path: new URL(page.url()).pathname, title: '', hasLogoutLink: false,
+    hasPasswordField: true, hasFileInput: false, hasUploadForm: false,
+    loginPrompt: true, accessDenied: false
+  }));
 
-  if ((uploadResponse && uploadResponse.status() >= 400) ||
-      /\/login(?:\/|$)/i.test(evidence.path) || evidence.hasPassword) {
-    throw new Error('filo_login_not_confirmed_for_youtube_source');
+  const cookieNames = (await context.cookies(FILO_BASE))
+    .map(cookie => cookie.name)
+    .filter(name => !/(csrf|xsrf)/i.test(name));
+  const hasSessionCookie = cookieNames.some(name => /(session|auth|token|user|sid|jwt)/i.test(name));
+  const isUploadRoute = /^\/upload(?:\/|$)/i.test(evidence.path);
+  const routeHasNoLoginScreen = isUploadRoute &&
+    !evidence.hasPasswordField && !evidence.loginPrompt &&
+    !/\/login(?:\/|$)/i.test(evidence.path);
+  const verifiedBy = evidence.hasLogoutLink
+    ? 'logout_link'
+    : routeHasNoLoginScreen && (hasSessionCookie || evidence.hasFileInput || evidence.hasUploadForm)
+      ? 'authenticated_upload_route'
+      : null;
+
+  if ((uploadResponse && uploadResponse.status() >= 400) || evidence.accessDenied || !verifiedBy) {
+    throw new Error('filo_login_not_confirmed:' + JSON.stringify({
+      loginPageHttpStatus: loginPageStatus,
+      loginApiHttpStatus: responseStatus,
+      uploadRouteHttpStatus: uploadResponse ? uploadResponse.status() : null,
+      hasSessionCookie,
+      cookieNames: cookieNames.slice(0, 12),
+      evidence
+    }));
   }
-  return { authenticated: true, verifiedBy: evidence.hasLogoutLink ? 'logout_link' : 'upload_route' };
+  return { authenticated: true, verifiedBy, hasSessionCookie };
+}
+function findDirectFiloMediaUrl(value, depth = 0) {
+  if (depth > 8 || value === null || value === undefined) return null;
+  if (typeof value === 'string') {
+    const candidate = value.trim();
+    try {
+      if (isAllowedFiloMediaUrl(candidate) && mediaKind(candidate, 'video/mp4') === 'direct') return candidate;
+    } catch {}
+    return null;
+  }
+  if (Array.isArray(value)) {
+    for (const item of value) {
+      const found = findDirectFiloMediaUrl(item, depth + 1);
+      if (found) return found;
+    }
+    return null;
+  }
+  if (typeof value === 'object') {
+    const preferred = ['videoUrl','video_url','fileUrl','file_url','mediaUrl','media_url','downloadUrl','download_url','url','src'];
+    for (const key of preferred) {
+      if (value[key] !== undefined) {
+        const found = findDirectFiloMediaUrl(value[key], depth + 1);
+        if (found) return found;
+      }
+    }
+    for (const [key, nested] of Object.entries(value)) {
+      if (!preferred.includes(key)) {
+        const found = findDirectFiloMediaUrl(nested, depth + 1);
+        if (found) return found;
+      }
+    }
+  }
+  return null;
 }
 
 async function downloadFiloMedia(post, workDir) {
@@ -484,51 +557,74 @@ async function downloadFiloMedia(post, workDir) {
     const login = await loginFiloForMedia(page, context);
     console.log('YOUTUBE_SOURCE_SESSION_VERIFIED ' + JSON.stringify(login));
 
-    let mediaPageUrl = pageUrl;
-    let pageResponse = await page.goto(pageUrl, {
-      waitUntil: 'domcontentloaded',
-      timeout: 30000
-    });
-    let ssr = await page.evaluate(() => window.__SSR_VIDEO__ || null).catch(() => null);
+    const sourceCode = String(post.sourceCode || post.newVideoCode);
+    // Use Filo's own authenticated republish-detail API first. This avoids
+    // depending on a public page that may return geo-restriction 403 responses.
+    const detailResult = await page.evaluate(async code => {
+      const response = await fetch('/api/v1/republish/' + encodeURIComponent(code), {
+        method: 'GET',
+        credentials: 'include',
+        headers: { 'Accept': 'application/json', 'X-Requested-With': 'XMLHttpRequest' },
+        cache: 'no-store',
+        signal: AbortSignal.timeout(12000)
+      });
+      return { status: response.status, body: await response.text() };
+    }, sourceCode);
+    if (!detailResult || detailResult.status !== 200) {
+      throw new Error('filo_republish_detail_http_' + (detailResult ? detailResult.status : 'no_response'));
+    }
+    let detailPayload;
+    try { detailPayload = JSON.parse(detailResult.body); }
+    catch { throw new Error('filo_republish_detail_invalid_json'); }
+    const detailRoot = detailPayload && detailPayload.data && typeof detailPayload.data === 'object'
+      ? detailPayload.data
+      : detailPayload && detailPayload.r && typeof detailPayload.r === 'object'
+        ? detailPayload.r : detailPayload;
+    const detailVideo = detailRoot && (detailRoot.republish_video || detailRoot.video);
+    if (!detailVideo || typeof detailVideo !== 'object') {
+      throw new Error('filo_republish_detail_video_missing');
+    }
+    const detailDirectUrl = findDirectFiloMediaUrl(detailVideo);
+    console.log('YOUTUBE_SOURCE_DETAIL_VERIFIED ' + JSON.stringify({
+      sourceCode,
+      videoFields: Object.keys(detailVideo).slice(0, 24),
+      directMediaUrlFound: Boolean(detailDirectUrl)
+    }));
 
-    // Filo may block its public page for non-Iran IPs. The authenticated
-    // republish route is a second, account-authorized way to access the same
-    // source video; it does not depend on the Filo publishing workflow.
-    if (!pageResponse || pageResponse.status() >= 400 || !ssr || !ssr.videoUrl) {
-      // The /republish route accepts the original source code, not the new
-      // code of a video already published by this account.
-      const sourceCode = String(post.sourceCode || post.newVideoCode);
-      mediaPageUrl = FILO_BASE + '/republish/' + encodeURIComponent(sourceCode);
-      pageResponse = await page.goto(mediaPageUrl, {
+    let mediaPageUrl = pageUrl;
+    let ssr = null;
+    let mediaInfo = { kind: 'direct', url: detailDirectUrl, duration: 0 };
+    if (!detailDirectUrl) {
+      const pageResponse = await page.goto(pageUrl, {
         waitUntil: 'domcontentloaded',
         timeout: 30000
       });
-      await page.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {});
-      await page.waitForTimeout(1200);
       ssr = await page.evaluate(() => window.__SSR_VIDEO__ || null).catch(() => null);
+      if (!pageResponse || pageResponse.status() >= 400 || !ssr || !ssr.videoUrl) {
+        mediaPageUrl = FILO_BASE + '/republish/' + encodeURIComponent(sourceCode);
+        const republishResponse = await page.goto(mediaPageUrl, {
+          waitUntil: 'domcontentloaded',
+          timeout: 30000
+        });
+        await page.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {});
+        await page.waitForTimeout(1200);
+        ssr = await page.evaluate(() => window.__SSR_VIDEO__ || null).catch(() => null);
+        if (!republishResponse || republishResponse.status() >= 400) {
+          throw new Error('filo_authenticated_video_page_http_' + (republishResponse ? republishResponse.status() : 'no_response'));
+        }
+      }
+      mediaInfo = await extractMediaUrl(page, mediaPageUrl, []);
     }
-
-    if (!pageResponse || pageResponse.status() >= 400) {
-      throw new Error('filo_authenticated_video_page_http_' + (pageResponse ? pageResponse.status() : 'no_response'));
-    }
-
-    const expectedPageCode = mediaPageUrl.includes('/republish/')
-      ? String(post.sourceCode || post.newVideoCode)
-      : String(post.newVideoCode);
     const pageIdentity = await page.evaluate(() => ({
-      path: location.pathname,
-      title: document.title || '',
-      videoCode: String((window.__SSR_VIDEO__ || {}).videoCode || ''),
-      hasVideo: Boolean(document.querySelector('#plr video, video')),
-      videoTitle: String(document.querySelector('input[name="title"]')?.value || '')
-    })).catch(() => ({ path: '', title: '', videoCode: '', hasVideo: false, videoTitle: '' }));
-
+      videoCode: String((window.__SSR_VIDEO__ || {}).videoCode || '')
+    })).catch(() => ({ videoCode: '' }));
+    const expectedPageCode = mediaPageUrl.includes('/republish/') ? sourceCode : String(post.newVideoCode);
     if (pageIdentity.videoCode && pageIdentity.videoCode !== expectedPageCode) {
       throw new Error('filo_authenticated_video_code_mismatch');
     }
 
-    const mediaInfo = await extractMediaUrl(page, mediaPageUrl, []);
-    const directUrl = String((ssr && ssr.videoUrl) || (mediaInfo.kind === 'direct' ? mediaInfo.url : '')).trim();
+    const directUrl = String(detailDirectUrl || (ssr && ssr.videoUrl) ||
+      (mediaInfo.kind === 'direct' ? mediaInfo.url : '')).trim();
     if (!directUrl || !isAllowedFiloMediaUrl(directUrl) || mediaKind(directUrl, 'video/mp4') !== 'direct') {
       throw new Error('filo_authenticated_direct_mp4_url_missing_or_invalid');
     }
