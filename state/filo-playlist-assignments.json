@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T05:17:25.944Z",
+  "updatedAt": "2026-12-25T05:30:22.545Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31423,36 +31423,65 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-25T04:50:04.786Z"
+    },
+    {
+      "code": "SIiir9p",
+      "title": "آموزش ساخت خانه چوبی زیبا در ماینکرفت",
+      "description": "در این ویدئو یاد می‌گیرید چطور با استفاده از بلوک‌های چوبی، یک خانه بسیار زیبا و با جزئیات در دنیای ماینکرفت بسازید. این آموزش برای کسانی که دوست دارند معماری خود را در بازی ارتقا دهند عالی است\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آموزش ساخت خانه چوبی زیبا در ماینکرفت",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T05:29:26.616Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798176566616,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-25T05:30:22.544Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T05:17:25.944Z",
-    "result": "no_pending_video",
+    "at": "2026-12-25T05:30:22.545Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T05:28:57.492Z",
-      "remainingMs": 709966,
+      "nextAllowedAt": "2026-12-25T06:09:26.616Z",
+      "remainingMs": 2365632,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T04:48:57.492Z",
-        "nextAllowedAt": "2026-12-25T05:28:57.492Z",
-        "remainingMs": 709966
+        "lastOperationAt": "2026-12-25T05:29:26.616Z",
+        "nextAllowedAt": "2026-12-25T06:09:26.616Z",
+        "remainingMs": 2365632
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "SIiir9p",
+      "title": "آموزش ساخت خانه چوبی زیبا در ماینکرفت",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
