@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T23:06:34.420Z",
+  "updatedAt": "2026-12-25T23:19:34.682Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28082,12 +28082,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 14,
-      "nextAttemptAt": "2026-12-25T23:09:33.352Z",
+      "attempts": 16,
+      "nextAttemptAt": "2026-12-26T05:19:34.681Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T17:09:33.352Z"
+      "processedAt": "2026-12-25T23:19:34.681Z"
     },
     {
       "code": "n2Bqjaa",
@@ -31995,37 +31995,66 @@
       "playlistId": "1732862023354366",
       "lastError": null,
       "processedAt": "2026-12-25T22:39:04.225Z"
+    },
+    {
+      "code": "AIepLYT",
+      "title": "می دونستی کنتور گاز خونت می تونه برات درآمد داشته باشه؟مهان مصرف",
+      "description": "می‌دونستی کنتور گاز خونت می‌تونه برات درآمد داشته باشه؟ مهان،سامانه مصرف هوشمند انرژی با چند تغییر ساده در مصرف گاز و ثبت عکس کنتور در مهان، می‌تونی تا ماهی ۶ میلیون تومان و بلکه بیشتر درآمد داشته باشی. همین الان ثبت‌نام کن و از کنتور گاز خونه‌ات درآمد کسب کن اگه هم کنتور گازتون مشاع و مشترک باشه کافیه مدیر مجتمع اقدام کنه بعد میتونید درآمد اونو صرف هزینه های ساختمون کنید....به همین راحتی،پس تا دیرتر نشده شروع کنید.... ۲۰۰ هزارتومان بابت هر دعوت و با ثبت کنتور گاز در سامانه، پاداش ۵۰ هزار تومانی ورود واریز روزانه نقدی پس از ثبت عکس از کنتور، مسابقه نظرسنجی واریز نقدی بابت کاهش مصرف و.......... که میتونین ازشون جوایز نقدی بگیرید...خیلی راحت....همین حتماً شماره اشتراک گاز خونه تون و عکس کنتور رو بفرست و با تکمیل اطلاعات به سطح ۲ برس تا بتونی پاداش‌هات رو به کارت بانکیت منتقل کنی موفق باشید\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "می دونستی کنتور گاز خونت می تونه برات درآمد داشته باشه؟مهان مصرف هوشمند انرژی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T23:18:36.887Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798240716887,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "مالی - مالی",
+      "playlistId": "1733398116096036",
+      "lastError": null,
+      "processedAt": "2026-12-25T23:19:32.676Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T23:06:34.420Z",
+    "at": "2026-12-25T23:19:34.682Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T23:18:11.607Z",
-      "remainingMs": 718532,
+      "nextAllowedAt": "2026-12-25T23:58:36.887Z",
+      "remainingMs": 2366298,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T22:38:11.607Z",
-        "nextAllowedAt": "2026-12-25T23:18:11.607Z",
-        "remainingMs": 718532
+        "lastOperationAt": "2026-12-25T23:18:36.887Z",
+        "nextAllowedAt": "2026-12-25T23:58:36.887Z",
+        "remainingMs": 2366298
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "AIepLYT",
+      "title": "می دونستی کنتور گاز خونت می تونه برات درآمد داشته باشه؟مهان مصرف",
+      "playlist": "مالی - مالی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
