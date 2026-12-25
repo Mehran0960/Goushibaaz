@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T02:08:13.852Z",
+  "updatedAt": "2026-12-25T02:16:25.763Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26733,12 +26733,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 8,
-      "nextAttemptAt": "2026-12-25T01:57:37.721Z",
+      "attempts": 10,
+      "nextAttemptAt": "2026-12-25T08:16:25.763Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-24T19:57:37.721Z"
+      "processedAt": "2026-12-25T02:16:25.763Z"
     },
     {
       "code": "IstqGi7",
@@ -31338,22 +31338,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T02:08:13.852Z",
+    "at": "2026-12-25T02:16:25.763Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T02:47:08.155Z",
-      "remainingMs": 2358685,
+      "remainingMs": 1863002,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31362,17 +31362,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T02:07:08.155Z",
         "nextAllowedAt": "2026-12-25T02:47:08.155Z",
-        "remainingMs": 2358685
+        "remainingMs": 1863002
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "8GwfSFY",
-      "title": "شب یلدا از کجا وارد فرهنگ ایرانیان شد",
-      "playlist": "مناسبتی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
