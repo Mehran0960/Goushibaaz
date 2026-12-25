@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T16:17:35.302Z",
+  "updatedAt": "2026-12-25T16:28:42.094Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29279,12 +29279,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 12,
-      "nextAttemptAt": "2026-12-25T16:20:41.359Z",
+      "attempts": 14,
+      "nextAttemptAt": "2026-12-25T22:28:42.094Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T10:20:41.359Z"
+      "processedAt": "2026-12-25T16:28:42.094Z"
     },
     {
       "code": "68uPiv6",
@@ -31775,37 +31775,66 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-25T15:48:08.665Z"
+    },
+    {
+      "code": "PsBIQR8",
+      "title": "موزیک ویدیو آهنگ شبهای بندر",
+      "description": "این ویدئو دربارهٔ «موزیک ویدیو آهنگ شبهای بندر» است. ویدیو بندری # ریمیکس جدید\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "موزیک ویدیو آهنگ شبهای بندر",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T16:27:46.932Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798216066932,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-25T16:28:39.974Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T16:17:35.302Z",
+    "at": "2026-12-25T16:28:42.094Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T16:27:15.484Z",
-      "remainingMs": 601281,
+      "nextAllowedAt": "2026-12-25T17:07:46.932Z",
+      "remainingMs": 2367914,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
-        "todayCount": 34,
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T15:47:15.484Z",
-        "nextAllowedAt": "2026-12-25T16:27:15.484Z",
-        "remainingMs": 601281
+        "lastOperationAt": "2026-12-25T16:27:46.932Z",
+        "nextAllowedAt": "2026-12-25T17:07:46.932Z",
+        "remainingMs": 2367914
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "PsBIQR8",
+      "title": "موزیک ویدیو آهنگ شبهای بندر",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
