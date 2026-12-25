@@ -6,7 +6,6 @@ const os = require('node:os');
 const crypto = require('node:crypto');
 const { pipeline } = require('node:stream/promises');
 const { Readable } = require('node:stream');
-const { chromium } = require('playwright');
 const { execFileSync } = require('node:child_process');
 
 const TARGET_HANDLE = '@gushibaaz';
@@ -278,6 +277,7 @@ function probeMedia(filePath) {
 }
 
 async function downloadFiloMedia(post, workDir) {
+  const { chromium } = require('playwright');
   const pageUrl = safeFiloPageUrl(post);
   const browser = await chromium.launch({ headless: true });
   let context;
@@ -398,9 +398,10 @@ async function startResumableUpload(accessToken, metadata, media) {
   return { uploadUrl: location };
 }
 
-async function uploadMedia(accessToken, metadata, media) {
+async function uploadMedia(accessToken, metadata, media, onUploadStarted = null) {
   const session = await startResumableUpload(accessToken, metadata, media);
   if (!session.uploadUrl) throw new Error('youtube_resumable_session_not_created');
+  if (typeof onUploadStarted === 'function') await onUploadStarted();
   const file = fs.readFileSync(media.filePath);
   const response = await fetch(session.uploadUrl, {
     method: 'PUT',
@@ -426,6 +427,34 @@ async function uploadMedia(accessToken, metadata, media) {
     privacyStatus: result.status && result.status.privacyStatus || 'unknown',
     uploadStatus: result.status && result.status.uploadStatus || 'unknown'
   };
+}
+
+function checkQueue() {
+  const mode = String(process.env.YOUTUBE_MODE || 'dry_run').toLowerCase();
+  if (!['dry_run', 'publish'].includes(mode)) throw new Error('invalid_youtube_mode');
+  const sourceState = readJson(SOURCE_STATE_PATH, null);
+  if (!sourceState || !Array.isArray(sourceState.posts)) throw new Error('filo_native_publication_state_missing');
+  const ledger = readJson(LEDGER_PATH, createLedger());
+  if (ledger.targetChannelId !== TARGET_CHANNEL_ID || normalizeHandle(ledger.targetHandle) !== normalizeHandle(TARGET_HANDLE)) {
+    throw new Error('youtube_ledger_target_mismatch');
+  }
+  let post = selectPost(sourceState, ledger, ledger.baselineAt, Date.now(), false);
+  if (mode === 'dry_run' && !post) {
+    post = (sourceState.posts || []).filter(candidate => {
+      if (!candidate || candidate.status !== 'public_verified' || !candidate.newVideoCode || !candidate.repostTitle) return false;
+      try { safeFiloPageUrl(candidate); return true; } catch { return false; }
+    }).sort((a, b) => Date.parse(b.submittedAt || b.verifiedAt || '') - Date.parse(a.submittedAt || a.verifiedAt || ''))[0] || null;
+  }
+  const due = Boolean(post);
+  const output = 'due=' + String(due).toLowerCase() + '\n' +
+    'mode=' + mode + '\n' +
+    'filo_video_code=' + (due ? String(post.newVideoCode) : '') + '\n';
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, output);
+  console.log('YOUTUBE_QUEUE_CHECK ' + JSON.stringify({
+    due, mode, target: TARGET_HANDLE,
+    filoVideoCode: due ? String(post.newVideoCode) : null
+  }));
+  return { due, post };
 }
 
 function createLedger() {
@@ -468,8 +497,6 @@ async function run() {
     probeOnly = Boolean(post);
   }
   if (!post) {
-    ledger.lastOutcome = { status: 'no_new_eligible_filo_video', checkedAt: new Date().toISOString() };
-    writeJson(LEDGER_PATH, ledger);
     console.log('YOUTUBE_NO_NEW_ELIGIBLE_FILO_VIDEO');
     return;
   }
@@ -517,24 +544,35 @@ async function run() {
     const item = {
       ...record,
       status: 'upload_started',
-      uploadStartedAt: new Date().toISOString()
+      uploadStartedAt: null
     };
-    ledger.items.push(item);
-    ledger.lastOutcome = { status: 'upload_started', filoVideoCode: code, checkedAt: item.uploadStartedAt };
-    writeJson(LEDGER_PATH, ledger);
-
+    let uploadStarted = false;
     let uploaded;
     try {
-      uploaded = await uploadMedia(accessToken, metadata, media);
+      uploaded = await uploadMedia(accessToken, metadata, media, async () => {
+        uploadStarted = true;
+        item.uploadStartedAt = new Date().toISOString();
+        ledger.items.push(item);
+        ledger.lastOutcome = { status: 'upload_started', filoVideoCode: code, checkedAt: item.uploadStartedAt };
+        writeJson(LEDGER_PATH, ledger);
+      });
     } catch (error) {
-      item.status = 'submitted_unconfirmed';
-      item.error = String(error && error.message || error).replace(/[\r\n]+/g, ' ').slice(0, 500);
-      item.failedAt = new Date().toISOString();
-      ledger.lastOutcome = { status: item.status, filoVideoCode: code, checkedAt: item.failedAt, error: item.error };
+      const failedAt = new Date().toISOString();
+      const safeError = String(error && error.message || error).replace(/[\r\n]+/g, ' ').slice(0, 500);
+      if (uploadStarted) {
+        item.status = 'submitted_unconfirmed';
+        item.error = safeError;
+        item.failedAt = failedAt;
+      }
+      ledger.lastOutcome = {
+        status: uploadStarted ? 'submitted_unconfirmed' : 'resumable_session_creation_failed',
+        filoVideoCode: code,
+        checkedAt: failedAt,
+        error: safeError
+      };
       writeJson(LEDGER_PATH, ledger);
       throw error;
     }
-
     item.status = 'uploaded';
     item.videoId = uploaded.videoId;
     item.youtubeUrl = uploaded.url;
@@ -559,7 +597,8 @@ async function run() {
 }
 
 if (require.main === module) {
-  run().catch(error => {
+  const task = process.argv.includes('--check-queue') ? Promise.resolve(checkQueue()) : run();
+  task.catch(error => {
     console.error('YOUTUBE_PUBLISHER_FAILED ' + String(error && error.message || error).slice(0, 700));
     process.exitCode = 1;
   });
@@ -574,5 +613,6 @@ module.exports = {
   buildYouTubeMetadata,
   isAllowedFiloMediaUrl,
   mediaKind,
-  createLedger
+  createLedger,
+  checkQueue
 };
