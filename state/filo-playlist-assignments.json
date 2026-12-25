@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T16:28:42.094Z",
+  "updatedAt": "2026-12-25T16:36:57.850Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -31800,22 +31800,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T16:28:42.094Z",
+    "at": "2026-12-25T16:36:57.850Z",
     "result": "failed_open_for_publication",
-    "inventoryComplete": true,
-    "accountPagesScanned": 1,
-    "accountRowsSeen": 24,
+    "inventoryComplete": false,
+    "accountPagesScanned": 0,
+    "accountRowsSeen": 0,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-25T17:07:46.932Z",
-      "remainingMs": 2367914,
+      "remainingMs": 1891906,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -31824,17 +31824,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-25T16:27:46.932Z",
         "nextAllowedAt": "2026-12-25T17:07:46.932Z",
-        "remainingMs": 2367914
+        "remainingMs": 1891906
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "PsBIQR8",
-      "title": "موزیک ویدیو آهنگ شبهای بندر",
-      "playlist": "موسیقی",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "error": "filo_login_not_confirmed:{\"loginPageHttpStatus\":200,\"loginApiHttpStatus\":null,\"uploadRouteHttpStatus\":200,\"responseKeys\":[],\"hasSessionCookie\":false,\"cookieNames\":[\"_ga\",\"client_viewport_width\",\"_ga_CD9KMSC3CB\"],\"pageEvidence\":{\"path\":\"/upload\",\"title\":\"بارگذاری ویدیو - فیلو\",\"hasLogoutLink\":false,\"hasPasswordField\":false,\"hasFileInput\":false,\"hasUploadForm\":false,\"loginPrompt\":false,\"accessDenied"
   }
 }
