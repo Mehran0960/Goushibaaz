@@ -319,7 +319,7 @@ async function extractMediaUrl(page, pageUrl, responseCandidates) {
 async function downloadDirect(url, outputPath, headers) {
   const response = await fetch(url, { headers, redirect: 'follow', signal: AbortSignal.timeout(180000) });
   if (!response.ok || !response.body) throw new Error('filo_media_download_http_' + response.status);
-  if (!isAllowedFiloMediaUrl(response.url || url)) throw new Error('filo_media_redirect_host_invalid');
+  if (!isAllowedFiloMediaUrl(response.url || url)) throw new Error('filo_media_redirect_host_invalid:' + new URL(response.url || url).hostname);
   const contentLength = Number(response.headers.get('content-length') || 0);
   if (contentLength > MAX_MEDIA_BYTES) throw new Error('filo_media_exceeds_size_limit');
   await pipeline(Readable.fromWeb(response.body), fs.createWriteStream(outputPath));
@@ -353,64 +353,198 @@ function probeMedia(filePath) {
   };
 }
 
-async function downloadFiloMedia(post, workDir) {
-  const pageUrl = safeFiloPageUrl(post);
-  const pageResponse = await fetch(pageUrl, {
-    headers: {
-      'user-agent': USER_AGENT,
-      referer: FILO_BASE,
-      accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
-    },
-    redirect: 'follow',
-    signal: AbortSignal.timeout(45000)
-  });
-  if (!pageResponse.ok) throw new Error('filo_public_page_http_' + pageResponse.status);
-  const finalPageUrl = new URL(pageResponse.url || pageUrl);
-  if (finalPageUrl.hostname !== 'ifilo.net' && !finalPageUrl.hostname.endsWith('.ifilo.net')) {
-    throw new Error('filo_public_page_redirect_host_invalid');
+async function visibleFiloLocator(page, selectors) {
+  for (const selector of selectors) {
+    const locator = page.locator(selector).first();
+    if (await locator.isVisible().catch(() => false)) return locator;
   }
-
-  const html = await pageResponse.text();
-  const ssr = parseSsrVideoData(html);
-  if (!ssr) throw new Error('filo_ssr_video_metadata_missing');
-  if (String(ssr.videoCode || '') !== String(post.newVideoCode || '')) {
-    throw new Error('filo_ssr_video_code_mismatch');
-  }
-  const directUrl = String(ssr.videoUrl || '').trim();
-  if (!directUrl || !isAllowedFiloMediaUrl(directUrl) || mediaKind(directUrl, 'video/mp4') !== 'direct') {
-    throw new Error('filo_ssr_direct_mp4_url_missing_or_invalid');
-  }
-
-  const rawPath = path.join(workDir, 'filo-source.mp4');
-  const finalPath = path.join(workDir, 'youtube-upload.mp4');
-  const bytes = await downloadDirect(directUrl, rawPath, {
-    'user-agent': USER_AGENT,
-    referer: pageUrl,
-    accept: '*/*'
-  });
-  const probe = probeMedia(rawPath);
-  fs.copyFileSync(rawPath, finalPath);
-  const stat = fs.statSync(finalPath);
-  if (stat.size < 50000 || stat.size > MAX_MEDIA_BYTES) {
-    throw new Error('youtube_upload_file_size_invalid');
-  }
-  if (!probe.width || !probe.height || !probe.durationSeconds) {
-    throw new Error('filo_mp4_probe_incomplete');
-  }
-  const sha256 = crypto.createHash('sha256').update(fs.readFileSync(finalPath)).digest('hex');
-  return {
-    filePath: finalPath,
-    bytes: stat.size,
-    sha256,
-    durationSeconds: probe.durationSeconds || Number(ssr.duration) || null,
-    width: probe.width,
-    height: probe.height,
-    sourceKind: 'direct',
-    sourceHost: new URL(directUrl).hostname,
-    sourceVideoCode: String(ssr.videoCode || '')
-  };
+  return null;
 }
 
+async function loginFiloForMedia(page, context) {
+  if (!process.env.FILO_USER || !process.env.FILO_PASS) {
+    throw new Error('filo_credentials_missing_for_youtube_source');
+  }
+  const loginResponsePage = await page.goto(FILO_BASE + '/login?m=3&r=%2Fupload', {
+    waitUntil: 'domcontentloaded',
+    timeout: 30000
+  });
+  const loginPageStatus = loginResponsePage ? loginResponsePage.status() : null;
+  if (loginPageStatus !== null && loginPageStatus >= 400) {
+    throw new Error('filo_login_page_http_' + loginPageStatus);
+  }
+
+  const password = page.locator('input[type="password"]').first();
+  await password.waitFor({ state: 'visible', timeout: 15000 });
+  const passwordForm = password.locator('xpath=ancestor::form[1]');
+  const usernameSelectors = [
+    'input[autocomplete="username"]',
+    'input[type="tel"]',
+    'input[name*="phone" i]',
+    'input[name*="mobile" i]',
+    'input[placeholder*="شماره"]',
+    'input[type="email"]',
+    'input[name*="user" i]',
+    'input[name*="email" i]',
+    'input[type="text"]'
+  ];
+  const username = await visibleFiloLocator(passwordForm, usernameSelectors) ||
+    await visibleFiloLocator(page, usernameSelectors);
+  if (!username) throw new Error('filo_username_field_not_found');
+
+  await username.fill(process.env.FILO_USER);
+  await username.dispatchEvent('input').catch(() => {});
+  await username.dispatchEvent('change').catch(() => {});
+  await password.fill(process.env.FILO_PASS);
+  await password.dispatchEvent('input').catch(() => {});
+  await password.dispatchEvent('change').catch(() => {});
+  const submit = await visibleFiloLocator(passwordForm, [
+    'button[type="submit"]', 'input[type="submit"]'
+  ]) || await visibleFiloLocator(page, [
+    'button[type="submit"]', 'input[type="submit"]'
+  ]);
+  if (!submit) throw new Error('filo_login_submit_not_found');
+
+  let enabled = false;
+  for (let attempt = 0; attempt < 24; attempt += 1) {
+    enabled = await submit.isEnabled().catch(() => false);
+    if (enabled) break;
+    await new Promise(resolve => setTimeout(resolve, 350));
+  }
+  if (!enabled) throw new Error('filo_login_submit_stayed_disabled');
+
+  const loginResponsePromise = page.waitForResponse(response => {
+    try {
+      const url = new URL(response.url());
+      return url.hostname === 'ifilo.net' &&
+        url.pathname === '/api/v1/users/login' &&
+        response.request().method() === 'POST';
+    } catch { return false; }
+  }, { timeout: 20000 }).catch(() => null);
+
+  await submit.click();
+  const loginResponse = await loginResponsePromise;
+  if (!loginResponse) throw new Error('filo_login_api_response_missing');
+  if (loginResponse.status() < 200 || loginResponse.status() >= 400) {
+    throw new Error('filo_login_api_http_' + loginResponse.status());
+  }
+
+  await page.waitForTimeout(1200);
+  const uploadResponse = await page.goto(FILO_BASE + '/upload', {
+    waitUntil: 'domcontentloaded',
+    timeout: 30000
+  });
+  const evidence = await page.evaluate(() => ({
+    path: location.pathname,
+    hasLogoutLink: Array.from(document.querySelectorAll('a')).some(a =>
+      /خروج|logout|sign.?out/i.test((a.innerText || '') + ' ' + (a.getAttribute('href') || ''))
+    ),
+    hasPassword: Array.from(document.querySelectorAll('input[type="password"]'))
+      .some(input => input.offsetParent !== null),
+    body: String(document.body && document.body.innerText || '').slice(0, 900)
+  })).catch(() => ({ path: new URL(page.url()).pathname, hasLogoutLink: false, hasPassword: true, body: '' }));
+
+  if ((uploadResponse && uploadResponse.status() >= 400) ||
+      /\/login(?:\/|$)/i.test(evidence.path) || evidence.hasPassword) {
+    throw new Error('filo_login_not_confirmed_for_youtube_source');
+  }
+  return { authenticated: true, verifiedBy: evidence.hasLogoutLink ? 'logout_link' : 'upload_route' };
+}
+
+async function downloadFiloMedia(post, workDir) {
+  const pageUrl = safeFiloPageUrl(post);
+  const { chromium } = require('playwright');
+  let browser;
+  try {
+    browser = await chromium.launch({ headless: true });
+    const context = await browser.newContext({
+      locale: 'fa-IR',
+      viewport: { width: 1365, height: 1000 },
+      userAgent: USER_AGENT
+    });
+    const page = await context.newPage();
+    page.setDefaultTimeout(15000);
+    const login = await loginFiloForMedia(page, context);
+    console.log('YOUTUBE_SOURCE_SESSION_VERIFIED ' + JSON.stringify(login));
+
+    let mediaPageUrl = pageUrl;
+    let pageResponse = await page.goto(pageUrl, {
+      waitUntil: 'domcontentloaded',
+      timeout: 30000
+    });
+    let ssr = await page.evaluate(() => window.__SSR_VIDEO__ || null).catch(() => null);
+
+    // Filo may block its public page for non-Iran IPs. The authenticated
+    // republish route is a second, account-authorized way to access the same
+    // source video; it does not depend on the Filo publishing workflow.
+    if (!pageResponse || pageResponse.status() >= 400 || !ssr) {
+      mediaPageUrl = FILO_BASE + '/republish/' + encodeURIComponent(post.newVideoCode);
+      pageResponse = await page.goto(mediaPageUrl, {
+        waitUntil: 'domcontentloaded',
+        timeout: 30000
+      });
+      await page.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {});
+      await page.waitForTimeout(1200);
+      ssr = await page.evaluate(() => window.__SSR_VIDEO__ || null).catch(() => null);
+    }
+
+    if (!pageResponse || pageResponse.status() >= 400) {
+      throw new Error('filo_authenticated_video_page_http_' + (pageResponse ? pageResponse.status() : 'no_response'));
+    }
+
+    const pageIdentity = await page.evaluate(() => ({
+      path: location.pathname,
+      title: document.title || '',
+      videoCode: String((window.__SSR_VIDEO__ || {}).videoCode || ''),
+      hasVideo: Boolean(document.querySelector('#plr video, video')),
+      videoTitle: String(document.querySelector('input[name="title"]')?.value || '')
+    })).catch(() => ({ path: '', title: '', videoCode: '', hasVideo: false, videoTitle: '' }));
+
+    if (pageIdentity.videoCode && pageIdentity.videoCode !== String(post.newVideoCode)) {
+      throw new Error('filo_authenticated_video_code_mismatch');
+    }
+
+    const mediaInfo = await extractMediaUrl(page, mediaPageUrl, []);
+    const directUrl = String((ssr && ssr.videoUrl) || (mediaInfo.kind === 'direct' ? mediaInfo.url : '')).trim();
+    if (!directUrl || !isAllowedFiloMediaUrl(directUrl) || mediaKind(directUrl, 'video/mp4') !== 'direct') {
+      throw new Error('filo_authenticated_direct_mp4_url_missing_or_invalid');
+    }
+
+    const rawPath = path.join(workDir, 'filo-source.mp4');
+    const finalPath = path.join(workDir, 'youtube-upload.mp4');
+    const cookies = await context.cookies();
+    const bytes = await downloadDirect(directUrl, rawPath, {
+      'user-agent': USER_AGENT,
+      referer: mediaPageUrl,
+      accept: '*/*',
+      cookie: cookiesForUrl(cookies, directUrl)
+    });
+    const probe = probeMedia(rawPath);
+    fs.copyFileSync(rawPath, finalPath);
+    const stat = fs.statSync(finalPath);
+    if (stat.size < 50000 || stat.size > MAX_MEDIA_BYTES) {
+      throw new Error('youtube_upload_file_size_invalid');
+    }
+    if (!probe.width || !probe.height || !probe.durationSeconds) {
+      throw new Error('filo_mp4_probe_incomplete');
+    }
+    const sha256 = crypto.createHash('sha256').update(fs.readFileSync(finalPath)).digest('hex');
+    return {
+      filePath: finalPath,
+      bytes: stat.size,
+      sha256,
+      durationSeconds: probe.durationSeconds || Number(ssr && ssr.duration) || mediaInfo.duration || null,
+      width: probe.width,
+      height: probe.height,
+      sourceKind: 'direct',
+      sourceHost: new URL(directUrl).hostname,
+      sourceVideoCode: String((ssr && ssr.videoCode) || post.newVideoCode),
+      accessRoute: mediaPageUrl.includes('/republish/') ? 'authenticated_republish_page' : 'public_video_page'
+    };
+  } finally {
+    if (browser) await browser.close().catch(() => {});
+  }
+}
 async function startResumableUpload(accessToken, metadata, media) {
   const response = await fetch(
     'https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',
