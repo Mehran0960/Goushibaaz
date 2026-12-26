@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T03:46:41.008Z",
+  "updatedAt": "2026-12-26T04:02:39.598Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29602,12 +29602,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 16,
-      "nextAttemptAt": "2026-12-26T03:46:57.423Z",
+      "attempts": 18,
+      "nextAttemptAt": "2026-12-26T10:02:39.597Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T21:46:57.423Z"
+      "processedAt": "2026-12-26T04:02:39.597Z"
     },
     {
       "code": "Mjwx3XA",
@@ -32149,37 +32149,66 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-26T03:22:15.272Z"
+    },
+    {
+      "code": "oGLDkRW",
+      "title": "طنز هوش مصنوعی از این کلیپا زیاد گذاشتم",
+      "description": "این ویدئو دربارهٔ «طنز هوش مصنوعی از این کلیپا زیاد گذاشتم 😍💫» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلیپ طنز هوش مصنوعی 🤣🤣🤣🤣از این کلیپا زیاد گذاشتم فالو کن برو نگاه کن😍💫",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T04:01:44.702Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798257704702,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
+      "lastError": null,
+      "processedAt": "2026-12-26T04:02:37.644Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T03:46:41.008Z",
+    "at": "2026-12-26T04:02:39.598Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T04:01:18.657Z",
-      "remainingMs": 899908,
+      "nextAllowedAt": "2026-12-26T04:41:44.702Z",
+      "remainingMs": 2367511,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T03:21:18.657Z",
-        "nextAllowedAt": "2026-12-26T04:01:18.657Z",
-        "remainingMs": 899908
+        "lastOperationAt": "2026-12-26T04:01:44.702Z",
+        "nextAllowedAt": "2026-12-26T04:41:44.702Z",
+        "remainingMs": 2367511
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "oGLDkRW",
+      "title": "طنز هوش مصنوعی از این کلیپا زیاد گذاشتم",
+      "playlist": "طنز و سرگرمی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
