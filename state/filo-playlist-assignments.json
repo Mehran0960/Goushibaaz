@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T13:38:40.048Z",
+  "updatedAt": "2026-12-26T13:46:41.415Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26847,12 +26847,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 20,
-      "nextAttemptAt": "2026-12-26T13:37:20.262Z",
+      "attempts": 22,
+      "nextAttemptAt": "2026-12-26T19:46:41.415Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T07:37:20.262Z"
+      "processedAt": "2026-12-26T13:46:41.415Z"
     },
     {
       "code": "db9Dv14",
@@ -32482,41 +32482,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T13:38:40.048Z",
+    "at": "2026-12-26T13:46:41.415Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T14:17:42.273Z",
-      "remainingMs": 2364154,
+      "remainingMs": 1884317,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T13:37:42.273Z",
         "nextAllowedAt": "2026-12-26T14:17:42.273Z",
-        "remainingMs": 2364154
+        "remainingMs": 1884317
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "HDDbNFH",
-      "title": "دوعا و یامان در سریال قانون طبیعت",
-      "playlist": "فیلم و سریال",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
