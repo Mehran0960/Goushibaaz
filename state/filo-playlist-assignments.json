@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T22:57:18.837Z",
+  "updatedAt": "2026-12-26T23:11:24.224Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29279,12 +29279,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 22,
-      "nextAttemptAt": "2026-12-26T23:01:36.863Z",
+      "attempts": 24,
+      "nextAttemptAt": "2026-12-27T05:11:24.224Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T17:01:36.863Z"
+      "processedAt": "2026-12-26T23:11:24.224Z"
     },
     {
       "code": "68uPiv6",
@@ -32743,36 +32743,66 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-26T22:30:57.571Z"
+    },
+    {
+      "code": "y8Nk4Pm",
+      "title": "طنز خنده بازار از شبکه اینترنشنال",
+      "description": "تصاویری طنز و خنده دار از شبکه اینترنشنال از اعتراضات مردمی ایران\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "طنز خنده بازار از شبکه اینترنشنال",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T23:10:27.881Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798326627881,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
+      "lastError": null,
+      "processedAt": "2026-12-26T23:11:21.742Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T22:57:18.837Z",
-    "result": "no_pending_video",
+    "at": "2026-12-26T23:11:24.224Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T23:10:01.188Z",
-      "remainingMs": 781927,
+      "nextAllowedAt": "2026-12-26T23:50:27.881Z",
+      "remainingMs": 2367608,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T22:30:01.188Z",
-        "nextAllowedAt": "2026-12-26T23:10:01.188Z",
-        "remainingMs": 781927
+        "lastOperationAt": "2026-12-26T23:10:27.881Z",
+        "nextAllowedAt": "2026-12-26T23:50:27.881Z",
+        "remainingMs": 2367608
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "y8Nk4Pm",
+      "title": "طنز خنده بازار از شبکه اینترنشنال",
+      "playlist": "طنز و سرگرمی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
