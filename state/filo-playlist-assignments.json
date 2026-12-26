@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T04:37:41.738Z",
+  "updatedAt": "2026-12-26T04:47:29.202Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29279,12 +29279,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 16,
-      "nextAttemptAt": "2026-12-26T04:39:06.618Z",
+      "attempts": 18,
+      "nextAttemptAt": "2026-12-26T10:47:29.201Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T22:39:06.618Z"
+      "processedAt": "2026-12-26T04:47:29.201Z"
     },
     {
       "code": "68uPiv6",
@@ -32171,36 +32171,66 @@
       "playlistId": "1729629885389108",
       "lastError": null,
       "processedAt": "2026-12-26T04:02:37.644Z"
+    },
+    {
+      "code": "TY5dAFk",
+      "title": "سکانسی از فیلم بورسیه",
+      "description": "ویدیویی بسیار بسیار بسیار بسیار بسیار بسیار بسیار جذاب و دیدنی و خفن و پر مخاطب از سکانسی از فیلم بورسیه\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "سکانسی از فیلم بورسیه",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T04:46:30.488Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798260390488,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "اقتصادی",
+      "playlistId": "1729714935446527",
+      "lastError": null,
+      "processedAt": "2026-12-26T04:47:26.970Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T04:37:41.738Z",
-    "result": "no_pending_video",
+    "at": "2026-12-26T04:47:29.202Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T04:41:44.702Z",
-      "remainingMs": 262333,
+      "nextAllowedAt": "2026-12-26T05:26:30.488Z",
+      "remainingMs": 2364961,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T04:01:44.702Z",
-        "nextAllowedAt": "2026-12-26T04:41:44.702Z",
-        "remainingMs": 262333
+        "lastOperationAt": "2026-12-26T04:46:30.488Z",
+        "nextAllowedAt": "2026-12-26T05:26:30.488Z",
+        "remainingMs": 2364961
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "TY5dAFk",
+      "title": "سکانسی از فیلم بورسیه",
+      "playlist": "اقتصادی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
