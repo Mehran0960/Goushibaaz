@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T16:06:44.823Z",
+  "updatedAt": "2026-12-26T16:20:38.581Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29602,12 +29602,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 20,
-      "nextAttemptAt": "2026-12-26T16:10:54.588Z",
+      "attempts": 22,
+      "nextAttemptAt": "2026-12-26T22:20:38.581Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T10:10:54.588Z"
+      "processedAt": "2026-12-26T16:20:38.581Z"
     },
     {
       "code": "Mjwx3XA",
@@ -32545,37 +32545,66 @@
       "playlistId": "1740513249194829",
       "lastError": null,
       "processedAt": "2026-12-26T15:40:05.053Z"
+    },
+    {
+      "code": "DdqaR8y",
+      "title": "کارتون گربه نارنجی و حیوانات خنده‌دار انیمیشن کوتاه",
+      "description": "کارتون گربه نارنجی و حیوانات خنده‌دار انیمیشن کوتاه. برنامه کودک. سرگرمی. کارتون. هوش مصنوعی گربه نارنجی، گربه نارنجی و حیوانات. خنده‌ دار. انیمیشن کوتاه. برنامه کودک\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "انیمیشن کوتاه . برنامه کودک . سرگرمی . کارتون . هوش مصنوعی . گربه نارنجی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T16:19:36.148Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798301976148,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "حیوانات",
+      "playlistId": "1729702540570702",
+      "lastError": null,
+      "processedAt": "2026-12-26T16:20:36.013Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T16:06:44.823Z",
+    "at": "2026-12-26T16:20:38.581Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T16:19:06.354Z",
-      "remainingMs": 762987,
+      "nextAllowedAt": "2026-12-26T16:59:36.148Z",
+      "remainingMs": 2364060,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T15:39:06.354Z",
-        "nextAllowedAt": "2026-12-26T16:19:06.354Z",
-        "remainingMs": 762987
+        "lastOperationAt": "2026-12-26T16:19:36.148Z",
+        "nextAllowedAt": "2026-12-26T16:59:36.148Z",
+        "remainingMs": 2364060
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "DdqaR8y",
+      "title": "کارتون گربه نارنجی و حیوانات خنده دار انیمیشن کوتاه",
+      "playlist": "حیوانات",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
