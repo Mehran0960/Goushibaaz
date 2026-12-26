@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T20:17:30.496Z",
+  "updatedAt": "2026-12-26T20:29:46.380Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26714,12 +26714,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 22,
-      "nextAttemptAt": "2026-12-26T20:26:20.020Z",
+      "attempts": 24,
+      "nextAttemptAt": "2026-12-27T02:29:46.379Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T14:26:20.020Z"
+      "processedAt": "2026-12-26T20:29:46.379Z"
     },
     {
       "code": "rBiluiw",
@@ -32655,36 +32655,66 @@
       "playlistId": "1732862023354366",
       "lastError": null,
       "processedAt": "2026-12-26T19:48:22.660Z"
+    },
+    {
+      "code": "RQdGgv1",
+      "title": "آهنگ جدید مخصوص استوری",
+      "description": "با این آهنگ زندگی قشنگ‌تره، غرق شو توی حس و حالش\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آهنگ جدید❤️😍مخصوص استوری",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T20:28:41.290Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798316921290,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-26T20:29:43.480Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T20:17:30.496Z",
-    "result": "no_pending_video",
+    "at": "2026-12-26T20:29:46.380Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T20:27:28.134Z",
-      "remainingMs": 617502,
+      "nextAllowedAt": "2026-12-26T21:08:41.290Z",
+      "remainingMs": 2360380,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T19:47:28.134Z",
-        "nextAllowedAt": "2026-12-26T20:27:28.134Z",
-        "remainingMs": 617502
+        "lastOperationAt": "2026-12-26T20:28:41.290Z",
+        "nextAllowedAt": "2026-12-26T21:08:41.290Z",
+        "remainingMs": 2360380
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "RQdGgv1",
+      "title": "آهنگ جدید مخصوص استوری",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
