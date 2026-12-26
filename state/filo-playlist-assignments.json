@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T01:46:35.021Z",
+  "updatedAt": "2026-12-26T02:01:29.105Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26714,12 +26714,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 16,
-      "nextAttemptAt": "2026-12-26T01:51:17.476Z",
+      "attempts": 18,
+      "nextAttemptAt": "2026-12-26T08:01:29.105Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T19:51:17.476Z"
+      "processedAt": "2026-12-26T02:01:29.105Z"
     },
     {
       "code": "rBiluiw",
@@ -32083,36 +32083,66 @@
       "playlistId": "1732908105412314",
       "lastError": null,
       "processedAt": "2026-12-26T01:21:01.306Z"
+    },
+    {
+      "code": "1sbIcUf",
+      "title": "چالش خنده دار آشپزی من در برابر مادربزرگ ترفندهای بامزه آشپزخانه",
+      "description": "چالش خنده دار آشپزی من در برابر مادربزرگ ترفندهای بامزه آشپزخانه‌ای\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "چالش خنده دار آشپزی من در برابر مادربزرگ ترفندهای بامزه آشپزخانه ای",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T02:00:24.148Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798250424148,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
+      "lastError": null,
+      "processedAt": "2026-12-26T02:01:26.739Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T01:46:35.021Z",
-    "result": "no_pending_video",
+    "at": "2026-12-26T02:01:29.105Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T01:59:58.789Z",
-      "remainingMs": 823726,
+      "nextAllowedAt": "2026-12-26T02:40:24.148Z",
+      "remainingMs": 2360106,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T01:19:58.789Z",
-        "nextAllowedAt": "2026-12-26T01:59:58.789Z",
-        "remainingMs": 823726
+        "lastOperationAt": "2026-12-26T02:00:24.148Z",
+        "nextAllowedAt": "2026-12-26T02:40:24.148Z",
+        "remainingMs": 2360106
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "1sbIcUf",
+      "title": "چالش خنده دار آشپزی من در برابر مادربزرگ ترفندهای بامزه آشپزخانه",
+      "playlist": "طنز و سرگرمی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
