@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T17:01:36.864Z",
+  "updatedAt": "2026-12-26T17:06:43.264Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -32592,22 +32592,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T17:01:36.864Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-26T17:06:43.264Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T17:40:22.852Z",
-      "remainingMs": 2350700,
+      "remainingMs": 2037963,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -32616,17 +32616,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T17:00:22.852Z",
         "nextAllowedAt": "2026-12-26T17:40:22.852Z",
-        "remainingMs": 2350700
+        "remainingMs": 2037963
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "ZVNocmC",
-      "title": "طنز خنده دار هوش مصنوعی",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
