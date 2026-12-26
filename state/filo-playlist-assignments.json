@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T10:37:26.286Z",
+  "updatedAt": "2026-12-26T10:51:24.799Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29279,12 +29279,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 18,
-      "nextAttemptAt": "2026-12-26T10:47:29.201Z",
+      "attempts": 20,
+      "nextAttemptAt": "2026-12-26T16:51:24.798Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T04:47:29.201Z"
+      "processedAt": "2026-12-26T10:51:24.798Z"
     },
     {
       "code": "68uPiv6",
@@ -32369,37 +32369,66 @@
       "playlistId": "1730734659446304",
       "lastError": null,
       "processedAt": "2026-12-26T10:10:52.704Z"
+    },
+    {
+      "code": "JDo4U7j",
+      "title": "گودزیلا وقتی شخصیت های کارتونی فیلم تماشا می کنند",
+      "description": "گودزیلا/وقتی شخصیت های کارتونی فیلم تماشا می کنند\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "گودزیلا/وقتی شخصیت های کارتونی فیلم تماشا می کنند",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T10:50:25.045Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798282225045,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-26T10:51:22.895Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T10:37:26.286Z",
+    "at": "2026-12-26T10:51:24.799Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T10:49:56.588Z",
-      "remainingMs": 771265,
+      "nextAllowedAt": "2026-12-26T11:30:25.045Z",
+      "remainingMs": 2362982,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T10:09:56.588Z",
-        "nextAllowedAt": "2026-12-26T10:49:56.588Z",
-        "remainingMs": 771265
+        "lastOperationAt": "2026-12-26T10:50:25.045Z",
+        "nextAllowedAt": "2026-12-26T11:30:25.045Z",
+        "remainingMs": 2362982
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "JDo4U7j",
+      "title": "گودزیلا وقتی شخصیت های کارتونی فیلم تماشا می کنند",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
