@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T19:48:24.535Z",
+  "updatedAt": "2026-12-26T19:57:59.235Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26847,12 +26847,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 22,
-      "nextAttemptAt": "2026-12-26T19:46:41.415Z",
+      "attempts": 24,
+      "nextAttemptAt": "2026-12-27T01:57:59.234Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T13:46:41.415Z"
+      "processedAt": "2026-12-26T19:57:59.234Z"
     },
     {
       "code": "db9Dv14",
@@ -32658,41 +32658,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T19:48:24.535Z",
+    "at": "2026-12-26T19:57:59.235Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T20:27:28.134Z",
-      "remainingMs": 2367363,
+      "remainingMs": 1789964,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T19:47:28.134Z",
         "nextAllowedAt": "2026-12-26T20:27:28.134Z",
-        "remainingMs": 2367363
+        "remainingMs": 1789964
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "XkoL5d0",
-      "title": "آموزش طرز تهیه زرشک پلو مرغ خوشمزه",
-      "playlist": "عاشقانه",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
