@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T21:10:19.587Z",
+  "updatedAt": "2026-12-26T21:17:39.423Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26733,12 +26733,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 22,
-      "nextAttemptAt": "2026-12-26T21:06:21.684Z",
+      "attempts": 24,
+      "nextAttemptAt": "2026-12-27T03:17:39.422Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T15:06:21.684Z"
+      "processedAt": "2026-12-26T21:17:39.423Z"
     },
     {
       "code": "IstqGi7",
@@ -32702,41 +32702,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T21:10:19.587Z",
+    "at": "2026-12-26T21:17:39.423Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T21:49:07.827Z",
-      "remainingMs": 2356571,
+      "remainingMs": 1909888,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T21:09:07.827Z",
         "nextAllowedAt": "2026-12-26T21:49:07.827Z",
-        "remainingMs": 2356571
+        "remainingMs": 1909888
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "Jomasyr",
-      "title": "دانلود آهنگ جدید احسان حسینی Ehsan Hosseini – Roozhaye Sakhte",
-      "playlist": "موسیقی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
