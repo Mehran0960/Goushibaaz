@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T06:37:29.578Z",
+  "updatedAt": "2026-12-26T06:48:44.575Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27493,12 +27493,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 18,
-      "nextAttemptAt": "2026-12-26T06:40:30.985Z",
+      "attempts": 20,
+      "nextAttemptAt": "2026-12-26T12:48:44.575Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T00:40:30.985Z"
+      "processedAt": "2026-12-26T06:48:44.575Z"
     },
     {
       "code": "AJPichh",
@@ -32237,36 +32237,66 @@
       "playlistId": "1730734659446304",
       "lastError": null,
       "processedAt": "2026-12-26T06:08:06.836Z"
+    },
+    {
+      "code": "43h6NgB",
+      "title": "سفر به دهکده زیبای گردشگری زانوس",
+      "description": "تجربه حضور در دهکده ساحری زانوس با کلبه‌های چوبی و مناظر خیره‌کننده که در میان برف و طبیعت بکر پناه گرفته است. این مکان تجربه‌ای متفاوت از آرامش و زیبایی را به شما هدیه می‌دهد\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "سفر به دهکده زیبای گردشگری زانوس",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T06:47:38.880Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798267658880,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "سلامت و زیبایی",
+      "playlistId": "1737143251985554",
+      "lastError": null,
+      "processedAt": "2026-12-26T06:48:42.462Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T06:37:29.578Z",
-    "result": "no_pending_video",
+    "at": "2026-12-26T06:48:44.575Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T06:47:13.614Z",
-      "remainingMs": 603787,
+      "nextAllowedAt": "2026-12-26T07:27:38.880Z",
+      "remainingMs": 2358520,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T06:07:13.614Z",
-        "nextAllowedAt": "2026-12-26T06:47:13.614Z",
-        "remainingMs": 603787
+        "lastOperationAt": "2026-12-26T06:47:38.880Z",
+        "nextAllowedAt": "2026-12-26T07:27:38.880Z",
+        "remainingMs": 2358520
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "43h6NgB",
+      "title": "سفر به دهکده زیبای گردشگری زانوس",
+      "playlist": "سلامت و زیبایی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
