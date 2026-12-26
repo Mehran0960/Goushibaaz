@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T22:19:40.253Z",
+  "updatedAt": "2026-12-26T22:31:01.312Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29602,12 +29602,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 22,
-      "nextAttemptAt": "2026-12-26T22:20:38.581Z",
+      "attempts": 24,
+      "nextAttemptAt": "2026-12-27T04:31:01.312Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T16:20:38.581Z"
+      "processedAt": "2026-12-26T22:31:01.312Z"
     },
     {
       "code": "Mjwx3XA",
@@ -32721,36 +32721,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-26T21:57:39.097Z"
+    },
+    {
+      "code": "dC9SxYE",
+      "title": "«سه تفنگدار»؛ خونه زنجبیلی خودمونو درست کردیم",
+      "description": "سه تفنگدار/قسمت جدید/چالش/بازی/سرگرمی/مسابقه\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "سه تفنگدار/قسمت جدید/خونه زنجبیلی خودمونو درست کردیم",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T22:30:01.188Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798324201188,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-26T22:30:57.571Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T22:19:40.253Z",
-    "result": "no_pending_video",
+    "at": "2026-12-26T22:31:01.312Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T22:29:33.375Z",
-      "remainingMs": 612884,
+      "nextAllowedAt": "2026-12-26T23:10:01.188Z",
+      "remainingMs": 2367514,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T21:49:33.375Z",
-        "nextAllowedAt": "2026-12-26T22:29:33.375Z",
-        "remainingMs": 612884
+        "lastOperationAt": "2026-12-26T22:30:01.188Z",
+        "nextAllowedAt": "2026-12-26T23:10:01.188Z",
+        "remainingMs": 2367514
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "dC9SxYE",
+      "title": "«سه تفنگدار»؛ خونه زنجبیلی خودمونو درست کردیم",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
