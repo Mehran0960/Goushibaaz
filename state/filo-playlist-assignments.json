@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T05:17:14.988Z",
+  "updatedAt": "2026-12-26T05:27:52.465Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28082,12 +28082,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 16,
-      "nextAttemptAt": "2026-12-26T05:19:34.681Z",
+      "attempts": 18,
+      "nextAttemptAt": "2026-12-26T11:27:52.465Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T23:19:34.681Z"
+      "processedAt": "2026-12-26T05:27:52.465Z"
     },
     {
       "code": "n2Bqjaa",
@@ -32193,37 +32193,66 @@
       "playlistId": "1729714935446527",
       "lastError": null,
       "processedAt": "2026-12-26T04:47:26.970Z"
+    },
+    {
+      "code": "GJIAHEN",
+      "title": "هشدار پزشکی. عجیب ترین ماده مخدر جهان وارد ایران شده که متأسفانه",
+      "description": "عجیب‌ترین ماده‌مخدر جهان وارد ایران شده که متأسفانه هیچ راه درمانی هم ندارد..\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "هشدار پزشکی . عجیب ترین ماده مخدر جهان وارد ایران شده که متأسفانه هیچ راه درمانی هم ندارد.",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T05:26:49.809Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798262809809,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "سلامت و زیبایی",
+      "playlistId": "1737143251985554",
+      "lastError": null,
+      "processedAt": "2026-12-26T05:27:49.707Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T05:17:14.988Z",
+    "at": "2026-12-26T05:27:52.465Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T05:26:30.488Z",
-      "remainingMs": 577011,
+      "nextAllowedAt": "2026-12-26T06:06:49.809Z",
+      "remainingMs": 2363196,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T04:46:30.488Z",
-        "nextAllowedAt": "2026-12-26T05:26:30.488Z",
-        "remainingMs": 577011
+        "lastOperationAt": "2026-12-26T05:26:49.809Z",
+        "nextAllowedAt": "2026-12-26T06:06:49.809Z",
+        "remainingMs": 2363196
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "GJIAHEN",
+      "title": "هشدار پزشکی. عجیب ترین ماده مخدر جهان وارد ایران شده که متأسفانه",
+      "playlist": "سلامت و زیبایی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
