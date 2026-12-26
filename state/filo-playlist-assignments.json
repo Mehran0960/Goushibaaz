@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T21:57:41.181Z",
+  "updatedAt": "2026-12-26T22:06:10.840Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29792,12 +29792,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 22,
-      "nextAttemptAt": "2026-12-26T21:57:27.047Z",
+      "attempts": 24,
+      "nextAttemptAt": "2026-12-27T04:06:10.840Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T15:57:27.047Z"
+      "processedAt": "2026-12-26T22:06:10.840Z"
     },
     {
       "code": "gn3pIzn",
@@ -32724,41 +32724,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T21:57:41.181Z",
+    "at": "2026-12-26T22:06:10.840Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T22:29:33.375Z",
-      "remainingMs": 1934452,
+      "remainingMs": 1424683,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T21:49:33.375Z",
         "nextAllowedAt": "2026-12-26T22:29:33.375Z",
-        "remainingMs": 1934452
+        "remainingMs": 1424683
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "gVAMRX7",
-      "title": "آهنگ زیبای رضا بهرام بنام بیمار",
-      "playlist": "موسیقی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
