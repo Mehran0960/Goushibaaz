@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T12:17:30.630Z",
+  "updatedAt": "2026-12-26T12:26:20.755Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -32438,40 +32438,33 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T12:17:30.630Z",
-    "result": "processed_videos",
+    "at": "2026-12-26T12:26:20.755Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 0,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T12:56:28.840Z",
-      "remainingMs": 2358815,
+      "remainingMs": 1826545,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T12:16:28.840Z",
         "nextAllowedAt": "2026-12-26T12:56:28.840Z",
-        "remainingMs": 2358815
+        "remainingMs": 1826545
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "nY5y3R4",
-      "title": "نیما تکیدو دیدن برنامه آشپزی وقتی گرسنه ای",
-      "playlist": "حیوانات",
-      "status": "assigned",
-      "reason": null
-    }
+    "playlistCount": 30
   }
 }
