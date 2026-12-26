@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T16:46:17.232Z",
+  "updatedAt": "2026-12-26T17:01:36.864Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29279,12 +29279,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 20,
-      "nextAttemptAt": "2026-12-26T16:51:24.798Z",
+      "attempts": 22,
+      "nextAttemptAt": "2026-12-26T23:01:36.863Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T10:51:24.798Z"
+      "processedAt": "2026-12-26T17:01:36.863Z"
     },
     {
       "code": "68uPiv6",
@@ -32567,37 +32567,66 @@
       "playlistId": "1729702540570702",
       "lastError": null,
       "processedAt": "2026-12-26T16:20:36.013Z"
+    },
+    {
+      "code": "ZVNocmC",
+      "title": "طنز خنده دار هوش مصنوعی",
+      "description": "این ویدئو دربارهٔ «طنز خیلی خنده دار هوش مصنوعی 🤣🤣🩵✨» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلیپ طنز خیلی خنده دار هوش مصنوعی 🤣🤣🩵✨",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T17:00:22.852Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798304422852,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
+      "lastError": null,
+      "processedAt": "2026-12-26T17:01:34.245Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T16:46:17.232Z",
+    "at": "2026-12-26T17:01:36.864Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T16:59:36.148Z",
-      "remainingMs": 820339,
+      "nextAllowedAt": "2026-12-26T17:40:22.852Z",
+      "remainingMs": 2350700,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T16:19:36.148Z",
-        "nextAllowedAt": "2026-12-26T16:59:36.148Z",
-        "remainingMs": 820339
+        "lastOperationAt": "2026-12-26T17:00:22.852Z",
+        "nextAllowedAt": "2026-12-26T17:40:22.852Z",
+        "remainingMs": 2350700
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "ZVNocmC",
+      "title": "طنز خنده دار هوش مصنوعی",
+      "playlist": "طنز و سرگرمی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
