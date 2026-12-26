@@ -1,20 +1,9 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-26T06:34:59.214Z",
-  "trendsFetchedAt": "2026-12-26T06:34:08.464Z",
+  "updatedAt": "2026-12-26T06:54:47.330Z",
+  "trendsFetchedAt": "2026-12-26T06:54:05.783Z",
   "trends": [
-    {
-      "title": "وضعیت تعطیلی مدارس فردا",
-      "keywords": [
-        "وضعیت",
-        "تعطیلی",
-        "مدارس"
-      ],
-      "traffic": 2000,
-      "publishedAt": "Fri, 25 Dec 2026 19:10:00 -0800",
-      "ageHours": 3.4
-    },
     {
       "title": "ابلاغیه",
       "keywords": [
@@ -22,19 +11,30 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 25 Dec 2026 22:10:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
-      "title": "طرح زوج و فرد تهران امروز",
+      "title": "باشگاه فوتبال تراکتور",
       "keywords": [
-        "طرح",
-        "زوج",
-        "فرد",
+        "باشگاه",
+        "فوتبال",
+        "تراکتور"
+      ],
+      "traffic": 500,
+      "publishedAt": "Fri, 25 Dec 2026 20:10:00 -0800",
+      "ageHours": 2.7
+    },
+    {
+      "title": "شاخص آلودگی هوا تهران امروز",
+      "keywords": [
+        "شاخص",
+        "آلودگی",
+        "هوا",
         "تهران"
       ],
       "traffic": 500,
-      "publishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
-      "ageHours": 1.4
+      "publishedAt": "Fri, 25 Dec 2026 19:50:00 -0800",
+      "ageHours": 3.1
     },
     {
       "title": "ابلاغ",
@@ -43,7 +43,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 25 Dec 2026 22:10:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "بانک",
@@ -52,27 +52,18 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 25 Dec 2026 21:50:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     },
     {
-      "title": "اوشین",
+      "title": "نهضت ملی مسکن",
       "keywords": [
-        "اوشین"
+        "نهضت",
+        "ملی",
+        "مسکن"
       ],
-      "traffic": 200,
-      "publishedAt": "Fri, 25 Dec 2026 19:40:00 -0800",
-      "ageHours": 2.9
-    },
-    {
-      "title": "ساعت کاری بانک ها",
-      "keywords": [
-        "ساعت",
-        "کاری",
-        "بانک"
-      ],
-      "traffic": 200,
-      "publishedAt": "Fri, 25 Dec 2026 19:40:00 -0800",
-      "ageHours": 2.9
+      "traffic": 100,
+      "publishedAt": "Fri, 25 Dec 2026 22:30:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "کارت ملی",
@@ -82,7 +73,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 25 Dec 2026 21:50:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     },
     {
       "title": "بانک مسکن",
@@ -92,7 +83,19 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 25 Dec 2026 21:50:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
+    },
+    {
+      "title": "طرح زوج و فرد تهران امروز",
+      "keywords": [
+        "طرح",
+        "زوج",
+        "فرد",
+        "تهران"
+      ],
+      "traffic": 100,
+      "publishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
+      "ageHours": 1.7
     },
     {
       "title": "جورجینا",
@@ -101,7 +104,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 25 Dec 2026 20:20:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.6
     }
   ],
   "queries": {
@@ -299,7 +302,7 @@
         "بانک"
       ],
       "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T06:34:57.669Z",
       "refreshOnly": false,
@@ -413,29 +416,6 @@
       "completedAt": "2026-12-24T17:34:35.470Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-24T17:34:35.469Z"
-    },
-    "کویت": {
-      "query": "کویت",
-      "normalized": "کویت",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 46,
-      "videosSeen": 848,
-      "createdAt": "2026-12-21T22:44:32.054Z",
-      "lastAttemptAt": "2026-12-23T06:35:18.576Z",
-      "lastError": null,
-      "trendTitle": "کویت",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 22 Dec 2026 20:20:00 -0800",
-      "trendKeywords": [
-        "کویت"
-      ],
-      "lastTrendSeenAt": "2026-12-23T06:34:34.698Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T06:35:18.576Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T06:35:18.576Z"
     },
     "خبرگزاری فارس": {
       "query": "خبرگزاری فارس",
@@ -624,7 +604,7 @@
         "بانک",
         "مسکن"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T06:14:48.789Z",
@@ -681,29 +661,6 @@
       "completedAt": "2026-12-23T09:54:45.761Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-23T09:54:45.761Z"
-    },
-    "کویت حملات موشکی و پهپادی جمهوری اسلامی را محکوم کرد و بر حق دفاع از خود تاکید کرد": {
-      "query": "کویت حملات موشکی و پهپادی جمهوری اسلامی را محکوم کرد و بر حق دفاع از خود تاکید کرد",
-      "normalized": "کویت حملات موشکی و پهپادی جمهوری اسلامی را محکوم کرد و بر حق دفاع از خود تاکید کرد",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-22T12:44:32.137Z",
-      "lastAttemptAt": "2026-12-23T06:35:18.576Z",
-      "lastError": null,
-      "trendTitle": "کویت",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 22 Dec 2026 20:20:00 -0800",
-      "trendKeywords": [
-        "کویت"
-      ],
-      "lastTrendSeenAt": "2026-12-23T06:34:34.698Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T06:35:18.576Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T06:35:18.576Z"
     },
     "مبینا نعمت زاده": {
       "query": "مبینا نعمت زاده",
@@ -1094,98 +1051,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-23T06:35:18.576Z"
     },
-    "روبیالس": {
-      "query": "روبیالس",
-      "normalized": "روبیالس",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 8,
-      "createdAt": "2026-12-23T05:14:19.908Z",
-      "lastAttemptAt": "2026-12-23T06:35:18.576Z",
-      "lastError": null,
-      "trendTitle": "روبیالس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 22 Dec 2026 20:50:00 -0800",
-      "trendKeywords": [
-        "روبیالس"
-      ],
-      "lastTrendSeenAt": "2026-12-23T06:34:34.698Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T06:35:18.576Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T06:35:18.576Z"
-    },
-    "حکم نهایی پرونده بوسه جنجالی دیوان عالی اسپانیا محکومیت روبیالس به تعرض جنسی را تایید کرد": {
-      "query": "حکم نهایی پرونده بوسه جنجالی؛ دیوان عالی اسپانیا محکومیت روبیالس به تعرض جنسی را تایید کرد",
-      "normalized": "حکم نهایی پرونده بوسه جنجالی دیوان عالی اسپانیا محکومیت روبیالس به تعرض جنسی را تایید کرد",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T05:14:19.908Z",
-      "lastAttemptAt": "2026-12-23T06:35:18.576Z",
-      "lastError": null,
-      "trendTitle": "روبیالس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 22 Dec 2026 20:50:00 -0800",
-      "trendKeywords": [
-        "روبیالس"
-      ],
-      "lastTrendSeenAt": "2026-12-23T06:34:34.698Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T06:35:18.576Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T06:35:18.576Z"
-    },
-    "شکست جدید روبیالس در دادگاه شادی حریم شکنی را توجیه نمی کند": {
-      "query": "شکست جدید روبیالس در دادگاه؛ شادی، حریم‌شکنی را توجیه نمی‌کند",
-      "normalized": "شکست جدید روبیالس در دادگاه شادی حریم شکنی را توجیه نمی کند",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T05:14:19.908Z",
-      "lastAttemptAt": "2026-12-23T06:35:18.576Z",
-      "lastError": null,
-      "trendTitle": "روبیالس",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 22 Dec 2026 20:50:00 -0800",
-      "trendKeywords": [
-        "روبیالس"
-      ],
-      "lastTrendSeenAt": "2026-12-23T06:34:34.698Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T06:35:18.576Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T06:35:18.576Z"
-    },
-    "شورای همکاری خلیج فارس و چند کشور عربی حمله موشکی سپاه به کویت را محکوم کردند": {
-      "query": "شورای همکاری خلیج فارس و چند کشور عربی حملهٔ موشکی سپاه به کویت را محکوم کردند",
-      "normalized": "شورای همکاری خلیج فارس و چند کشور عربی حمله موشکی سپاه به کویت را محکوم کردند",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T05:14:19.908Z",
-      "lastAttemptAt": "2026-12-23T06:35:18.576Z",
-      "lastError": null,
-      "trendTitle": "کویت",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 22 Dec 2026 20:20:00 -0800",
-      "trendKeywords": [
-        "کویت"
-      ],
-      "lastTrendSeenAt": "2026-12-23T06:34:34.698Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T06:35:18.576Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T06:35:18.576Z"
-    },
     "کارگران کم درآمد با قسط ماهانه 3 میلیون تومانی خانه دار می شوند": {
       "query": "کارگران کم درآمد با قسط ماهانه 3 میلیون تومانی خانه‌دار می‌شوند",
       "normalized": "کارگران کم درآمد با قسط ماهانه 3 میلیون تومانی خانه دار می شوند",
@@ -1237,31 +1102,6 @@
       "completedAt": "2026-12-23T07:15:01.533Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-23T07:15:01.533Z"
-    },
-    "توزیع ۳۰ هزار بسته یلدایی میان نیازمندان آذربایجان غربی": {
-      "query": "توزیع ۳۰ هزار بسته یلدایی میان نیازمندان آذربایجان‌غربی",
-      "normalized": "توزیع ۳۰ هزار بسته یلدایی میان نیازمندان آذربایجان غربی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T05:54:11.060Z",
-      "lastAttemptAt": "2026-12-23T05:54:57.805Z",
-      "lastError": null,
-      "trendTitle": "کمیته امداد امام خمینی(ره)",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 22 Dec 2026 21:20:00 -0800",
-      "trendKeywords": [
-        "کمیته",
-        "امداد",
-        "امام",
-        "خمینی",
-        "ره"
-      ],
-      "lastTrendSeenAt": "2026-12-23T06:34:34.698Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T05:54:57.805Z"
     },
     "شهرک امید سبز": {
       "query": "شهرک امید سبز",
@@ -1332,31 +1172,6 @@
         "سبز"
       ],
       "lastTrendSeenAt": "2026-12-23T06:54:44.846Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T06:15:06.975Z"
-    },
-    "پویش یلدای مهربانی برای حمایت از خانواده های نیازمند آغاز شد": {
-      "query": "پویش «یلدای مهربانی» برای حمایت از خانواده‌های نیازمند آغاز شد",
-      "normalized": "پویش یلدای مهربانی برای حمایت از خانواده های نیازمند آغاز شد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T06:14:35.596Z",
-      "lastAttemptAt": "2026-12-23T06:15:06.975Z",
-      "lastError": null,
-      "trendTitle": "کمیته امداد امام خمینی(ره)",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 22 Dec 2026 21:20:00 -0800",
-      "trendKeywords": [
-        "کمیته",
-        "امداد",
-        "امام",
-        "خمینی",
-        "ره"
-      ],
-      "lastTrendSeenAt": "2026-12-23T06:34:34.698Z",
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T06:15:06.975Z"
@@ -1663,25 +1478,25 @@
       "normalized": "نهضت ملی مسکن",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 11,
-      "videosSeen": 122,
+      "pagesFetched": 16,
+      "videosSeen": 175,
       "createdAt": "2026-12-23T06:54:44.846Z",
-      "lastAttemptAt": "2026-12-23T08:15:39.615Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.592Z",
       "lastError": null,
       "trendTitle": "نهضت ملی مسکن",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 22 Dec 2026 21:30:00 -0800",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 25 Dec 2026 22:30:00 -0800",
       "trendKeywords": [
         "نهضت",
         "ملی",
         "مسکن"
       ],
-      "lastTrendSeenAt": "2026-12-23T08:54:35.747Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T08:15:39.615Z",
+      "completedAt": "2026-12-26T06:54:45.592Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T08:15:39.615Z"
+      "lastRefreshAt": "2026-12-26T06:54:45.592Z"
     },
     "طرح محلات الگو در ۲۲ استان اجرایی شد": {
       "query": "طرح محلات الگو در ۲۲ استان اجرایی شد",
@@ -9859,7 +9674,7 @@
         "بانک",
         "مسکن"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T06:14:48.792Z",
@@ -9883,7 +9698,7 @@
         "بانک",
         "مسکن"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T06:14:48.792Z",
@@ -15774,25 +15589,26 @@
       "normalized": "هشدار تشدید آلودگی هوا در چهار کلان شهر ایران احتمال کاهش بیش از دو سال از عمر تهرانی ها",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
+      "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-25T07:35:04.040Z",
-      "lastAttemptAt": "2026-12-26T05:14:37.587Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.592Z",
       "lastError": null,
-      "trendTitle": "آلودگی هوای تهران",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Fri, 25 Dec 2026 19:20:00 -0800",
+      "trendTitle": "شاخص آلودگی هوا تهران امروز",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 25 Dec 2026 19:50:00 -0800",
       "trendKeywords": [
+        "شاخص",
         "آلودگی",
-        "هوای",
+        "هوا",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T05:14:37.587Z",
+      "completedAt": "2026-12-26T06:54:45.592Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T05:14:37.587Z"
+      "lastRefreshAt": "2026-12-26T06:54:45.592Z"
     },
     "وضعیت هوای فردا در تهران پیش بینی هواشناسی روز جمعه ۴ دی": {
       "query": "وضعیت هوای فردا در تهران؛ پیش‌بینی هواشناسی روز جمعه ۴ دی",
@@ -18215,7 +18031,7 @@
         "مدارس"
       ],
       "lastTrendSeenAt": "2026-12-26T06:34:08.808Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T06:34:57.669Z",
       "refreshOnly": false,
@@ -20913,13 +20729,13 @@
       "normalized": "آلودگی هوا مدارس تهران حضوری مدارس آذربایجان شرقی غیرحضوری",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 6,
+      "pagesFetched": 7,
       "videosSeen": 0,
       "createdAt": "2026-12-25T20:34:25.819Z",
-      "lastAttemptAt": "2026-12-26T05:34:32.747Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.592Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
-      "trendTraffic": 500,
+      "trendTraffic": 100,
       "trendPublishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
         "طرح",
@@ -20927,12 +20743,12 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T05:34:32.747Z",
+      "completedAt": "2026-12-26T06:54:45.592Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T05:34:32.747Z"
+      "lastRefreshAt": "2026-12-26T06:54:45.592Z"
     },
     "مدارس تهران شنبه حضوری است اجرای طرح زوج و فرد از درب منازل": {
       "query": "مدارس تهران شنبه حضوری است/ اجرای طرح زوج و فرد از درب منازل",
@@ -21716,7 +21532,7 @@
         "مدارس"
       ],
       "lastTrendSeenAt": "2026-12-26T06:34:08.808Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:54:33.735Z",
       "refreshOnly": false,
@@ -21741,7 +21557,7 @@
         "مدارس"
       ],
       "lastTrendSeenAt": "2026-12-26T06:34:08.808Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:54:33.739Z",
       "refreshOnly": false,
@@ -21835,7 +21651,7 @@
         "بانک"
       ],
       "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:54:33.739Z",
       "refreshOnly": false,
@@ -21860,7 +21676,7 @@
         "بانک"
       ],
       "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:54:33.744Z",
       "refreshOnly": false,
@@ -21906,7 +21722,7 @@
         "اوشین"
       ],
       "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:54:33.747Z",
       "refreshOnly": false,
@@ -21929,7 +21745,7 @@
         "اوشین"
       ],
       "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:54:33.747Z",
       "refreshOnly": false,
@@ -21952,7 +21768,7 @@
         "اوشین"
       ],
       "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:54:33.747Z",
       "refreshOnly": false,
@@ -22017,7 +21833,7 @@
       "trendKeywords": [
         "جورجینا"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T06:34:57.674Z",
@@ -22061,7 +21877,7 @@
       "trendKeywords": [
         "جورجینا"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T06:34:57.674Z",
@@ -22071,15 +21887,15 @@
     "طرح زوج و فرد تهران امروز": {
       "query": "طرح زوج و فرد تهران امروز",
       "normalized": "طرح زوج و فرد تهران امروز",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 4,
+      "pagesFetched": 5,
+      "videosSeen": 8,
       "createdAt": "2026-12-26T05:34:03.402Z",
-      "lastAttemptAt": "2026-12-26T05:34:32.747Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.592Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
-      "trendTraffic": 500,
+      "trendTraffic": 100,
       "trendPublishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
         "طرح",
@@ -22087,23 +21903,25 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T05:34:32.747Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T06:54:45.592Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T06:54:45.592Z"
     },
     "طرح زوج فرد تهران": {
       "query": "طرح زوج فرد تهران",
       "normalized": "طرح زوج فرد تهران",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 13,
+      "pagesFetched": 5,
+      "videosSeen": 26,
       "createdAt": "2026-12-26T05:34:03.402Z",
-      "lastAttemptAt": "2026-12-26T05:34:32.748Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.593Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
-      "trendTraffic": 500,
+      "trendTraffic": 100,
       "trendPublishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
         "طرح",
@@ -22111,10 +21929,12 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T05:34:32.748Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T06:54:45.593Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T06:54:45.593Z"
     },
     "اعلام نحوه فعالیت مدارس آذربایجان شرقی برای فردا شنبه": {
       "query": "اعلام نحوه فعالیت مدارس آذربایجان‌شرقی برای فردا شنبه",
@@ -22163,12 +21983,12 @@
     "رونالدو گران ترین هدیه کریسمس را به جورجینا داد": {
       "query": "رونالدو گران‌ترین هدیه کریسمس را به جورجینا داد",
       "normalized": "رونالدو گران ترین هدیه کریسمس را به جورجینا داد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-26T05:34:03.402Z",
-      "lastAttemptAt": "2026-12-26T05:34:32.748Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.593Z",
       "lastError": null,
       "trendTitle": "جورجینا",
       "trendTraffic": 100,
@@ -22176,10 +21996,12 @@
       "trendKeywords": [
         "جورجینا"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T05:34:32.748Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T06:54:45.593Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T06:54:45.593Z"
     },
     "بانک": {
       "query": "بانک",
@@ -22197,7 +22019,7 @@
       "trendKeywords": [
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T06:14:48.799Z"
@@ -22219,7 +22041,7 @@
         "بانک"
       ],
       "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-26T06:14:48.799Z"
     },
@@ -22239,7 +22061,7 @@
       "trendKeywords": [
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T06:14:48.799Z"
@@ -22261,7 +22083,7 @@
         "کارت",
         "ملی"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T06:14:48.805Z"
@@ -22283,7 +22105,7 @@
         "کارت",
         "ملی"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T06:14:48.805Z"
@@ -22305,7 +22127,7 @@
         "کارت",
         "ملی"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T06:14:48.805Z"
@@ -22392,7 +22214,7 @@
       "trendKeywords": [
         "ابلاغیه"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.808Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T06:34:57.674Z"
@@ -22413,7 +22235,7 @@
       "trendKeywords": [
         "ابلاغیه"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.808Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T06:34:57.674Z"
@@ -22434,7 +22256,7 @@
       "trendKeywords": [
         "ابلاغیه"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.808Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T06:34:57.674Z"
@@ -22455,7 +22277,7 @@
       "trendKeywords": [
         "ابلاغ"
       ],
-      "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T06:34:57.684Z"
@@ -22477,7 +22299,7 @@
         "ابلاغ"
       ],
       "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-26T06:34:57.684Z"
     },
@@ -22498,9 +22320,235 @@
         "ابلاغ"
       ],
       "lastTrendSeenAt": "2026-12-26T06:34:08.809Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-26T06:34:57.684Z"
+    },
+    "باشگاه فوتبال تراکتور": {
+      "query": "باشگاه فوتبال تراکتور",
+      "normalized": "باشگاه فوتبال تراکتور",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 269,
+      "createdAt": "2026-12-26T06:54:06.153Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.607Z",
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال تراکتور",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 25 Dec 2026 20:10:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "تراکتور"
+      ],
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T06:54:45.607Z"
+    },
+    "باشگاه تراکتور علیه منصور عظیمی شکایت کرد": {
+      "query": "باشگاه تراکتور علیه منصور عظیمی شکایت کرد",
+      "normalized": "باشگاه تراکتور علیه منصور عظیمی شکایت کرد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T06:54:06.153Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.607Z",
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال تراکتور",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 25 Dec 2026 20:10:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "تراکتور"
+      ],
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T06:54:45.607Z"
+    },
+    "شکایت قضایی زنوزی از معاون سابق تراکتور ادعای یک خبرگزاری": {
+      "query": "شکایت قضایی زنوزی از معاون سابق تراکتور/ ادعای یک خبرگزاری",
+      "normalized": "شکایت قضایی زنوزی از معاون سابق تراکتور ادعای یک خبرگزاری",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T06:54:06.153Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.607Z",
+      "lastError": null,
+      "trendTitle": "باشگاه فوتبال تراکتور",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 25 Dec 2026 20:10:00 -0800",
+      "trendKeywords": [
+        "باشگاه",
+        "فوتبال",
+        "تراکتور"
+      ],
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T06:54:45.607Z"
+    },
+    "شاخص آلودگی هوا تهران امروز": {
+      "query": "شاخص آلودگی هوا تهران امروز",
+      "normalized": "شاخص آلودگی هوا تهران امروز",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 9,
+      "createdAt": "2026-12-26T06:54:06.153Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.607Z",
+      "lastError": null,
+      "trendTitle": "شاخص آلودگی هوا تهران امروز",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 25 Dec 2026 19:50:00 -0800",
+      "trendKeywords": [
+        "شاخص",
+        "آلودگی",
+        "هوا",
+        "تهران"
+      ],
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T06:54:45.607Z"
+    },
+    "شاخص آلودگی هوا تهران": {
+      "query": "شاخص آلودگی هوا تهران",
+      "normalized": "شاخص آلودگی هوا تهران",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 4,
+      "videosSeen": 39,
+      "createdAt": "2026-12-26T06:54:06.153Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.608Z",
+      "lastError": null,
+      "trendTitle": "شاخص آلودگی هوا تهران امروز",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 25 Dec 2026 19:50:00 -0800",
+      "trendKeywords": [
+        "شاخص",
+        "آلودگی",
+        "هوا",
+        "تهران"
+      ],
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T06:54:45.608Z"
+    },
+    "امتحانات دانش آموزان حضوری برگزار می شود مدارس تا پایان هفته حضوری": {
+      "query": "امتحانات دانش‌آموزان حضوری برگزار می‌شود/مدارس تا پایان هفته حضوری",
+      "normalized": "امتحانات دانش آموزان حضوری برگزار می شود مدارس تا پایان هفته حضوری",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T06:54:06.153Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.608Z",
+      "lastError": null,
+      "trendTitle": "ابلاغ",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 25 Dec 2026 22:10:00 -0800",
+      "trendKeywords": [
+        "ابلاغ"
+      ],
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T06:54:45.608Z"
+    },
+    "فرهادی امتحانات دانش آموزان قطعا حضوری برگزار می شود": {
+      "query": "فرهادی: امتحانات دانش‌آموزان قطعاً حضوری برگزار می‌شود",
+      "normalized": "فرهادی امتحانات دانش آموزان قطعا حضوری برگزار می شود",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T06:54:06.153Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.608Z",
+      "lastError": null,
+      "trendTitle": "ابلاغ",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 25 Dec 2026 22:10:00 -0800",
+      "trendKeywords": [
+        "ابلاغ"
+      ],
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T06:54:45.608Z"
+    },
+    "چراغ سبز 2 بانک بزرگ روسیه به گشایش ال سی برای بانک های ایرانی": {
+      "query": "چراغ سبز 2 بانک بزرگ روسیه به گشایش ال‌سی برای بانک‌های ایرانی",
+      "normalized": "چراغ سبز 2 بانک بزرگ روسیه به گشایش ال سی برای بانک های ایرانی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T06:54:06.153Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.608Z",
+      "lastError": null,
+      "trendTitle": "بانک",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 25 Dec 2026 21:50:00 -0800",
+      "trendKeywords": [
+        "بانک"
+      ],
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T06:54:45.608Z"
+    },
+    "واگذاری زمین به ۳۲ متقاضی مرحله دوم نهضت ملی مسکن کردکوی": {
+      "query": "واگذاری زمین به ۳۲ متقاضی مرحله دوم نهضت ملی مسکن کردکوی",
+      "normalized": "واگذاری زمین به ۳۲ متقاضی مرحله دوم نهضت ملی مسکن کردکوی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T06:54:06.153Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.608Z",
+      "lastError": null,
+      "trendTitle": "نهضت ملی مسکن",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 25 Dec 2026 22:30:00 -0800",
+      "trendKeywords": [
+        "نهضت",
+        "ملی",
+        "مسکن"
+      ],
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T06:54:45.608Z"
+    },
+    "خبرهای خوش وزیر راه برای زوج های جوان و دهک های کم درآمد": {
+      "query": "خبرهای خوش وزیر راه برای زوج‌های جوان و دهک‌های کم‌درآمد",
+      "normalized": "خبرهای خوش وزیر راه برای زوج های جوان و دهک های کم درآمد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T06:54:06.153Z",
+      "lastAttemptAt": "2026-12-26T06:54:45.608Z",
+      "lastError": null,
+      "trendTitle": "نهضت ملی مسکن",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 25 Dec 2026 22:30:00 -0800",
+      "trendKeywords": [
+        "نهضت",
+        "ملی",
+        "مسکن"
+      ],
+      "lastTrendSeenAt": "2026-12-26T06:54:06.153Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T06:54:45.608Z"
     }
   },
   "items": {
@@ -234615,19 +234663,15 @@
       "sender_name": "هجران وطن",
       "category_id": 3,
       "duration": 3020,
-      "visit_count": 5,
-      "create_date": "23 ساعت پیش",
-      "styled_create_date": "23 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-25T13:34:32.972Z",
+      "visit_count": 6,
+      "create_date": "پریروز",
+      "styled_create_date": "پریروز",
+      "lastMetricsFetchedAt": "2026-12-26T06:54:29.825Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T00:34:51.905Z",
-          "value": 3
-        },
         {
           "at": "2026-12-25T01:52:50.420Z",
           "value": 4
@@ -234647,6 +234691,10 @@
         {
           "at": "2026-12-25T13:34:32.972Z",
           "value": 5
+        },
+        {
+          "at": "2026-12-26T06:54:29.825Z",
+          "value": 6
         }
       ],
       "playMetricHistory": [],
@@ -234664,9 +234712,21 @@
             "فانتزی"
           ],
           "page": 1
+        },
+        {
+          "query": "باشگاه فوتبال تراکتور",
+          "trendTitle": "باشگاه فوتبال تراکتور",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 25 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "فوتبال",
+            "تراکتور"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-25T13:34:41.421Z"
+      "lastTrendMatchedAt": "2026-12-26T06:54:45.593Z"
     },
     "PHO2pgY": {
       "video_code": "PHO2pgY",
@@ -234851,19 +234911,15 @@
       "sender_name": "هجران وطن",
       "category_id": 3,
       "duration": 2380,
-      "visit_count": 8,
-      "create_date": "23 ساعت پیش",
-      "styled_create_date": "23 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-25T13:34:32.972Z",
+      "visit_count": 10,
+      "create_date": "پریروز",
+      "styled_create_date": "پریروز",
+      "lastMetricsFetchedAt": "2026-12-26T06:54:29.825Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T00:34:51.905Z",
-          "value": 6
-        },
         {
           "at": "2026-12-25T01:52:50.420Z",
           "value": 7
@@ -234883,6 +234939,10 @@
         {
           "at": "2026-12-25T13:34:32.972Z",
           "value": 8
+        },
+        {
+          "at": "2026-12-26T06:54:29.825Z",
+          "value": 10
         }
       ],
       "playMetricHistory": [],
@@ -234900,9 +234960,21 @@
             "فانتزی"
           ],
           "page": 2
+        },
+        {
+          "query": "باشگاه فوتبال تراکتور",
+          "trendTitle": "باشگاه فوتبال تراکتور",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 25 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "فوتبال",
+            "تراکتور"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-25T13:34:41.421Z"
+      "lastTrendMatchedAt": "2026-12-26T06:54:45.593Z"
     },
     "Y6dh3E4": {
       "video_code": "Y6dh3E4",
@@ -235087,19 +235159,15 @@
       "sender_name": "هجران وطن",
       "category_id": 3,
       "duration": 3381,
-      "visit_count": 6,
-      "create_date": "23 ساعت پیش",
-      "styled_create_date": "23 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-25T13:34:32.972Z",
+      "visit_count": 7,
+      "create_date": "پریروز",
+      "styled_create_date": "پریروز",
+      "lastMetricsFetchedAt": "2026-12-26T06:54:29.825Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T00:34:50.711Z",
-          "value": 4
-        },
         {
           "at": "2026-12-25T01:52:50.420Z",
           "value": 5
@@ -235119,6 +235187,10 @@
         {
           "at": "2026-12-25T13:34:32.972Z",
           "value": 6
+        },
+        {
+          "at": "2026-12-26T06:54:29.825Z",
+          "value": 7
         }
       ],
       "playMetricHistory": [],
@@ -235136,9 +235208,21 @@
             "فانتزی"
           ],
           "page": 2
+        },
+        {
+          "query": "باشگاه فوتبال تراکتور",
+          "trendTitle": "باشگاه فوتبال تراکتور",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Fri, 25 Dec 2026 20:10:00 -0800",
+          "trendKeywords": [
+            "باشگاه",
+            "فوتبال",
+            "تراکتور"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-25T13:34:41.421Z"
+      "lastTrendMatchedAt": "2026-12-26T06:54:45.593Z"
     },
     "aQ9999v": {
       "video_code": "aQ9999v",
@@ -265428,6 +265512,6 @@
       "lastTrendMatchedAt": "2026-12-26T06:34:57.682Z"
     }
   },
-  "totalPagesFetched": 77663,
-  "totalVideosSeen": 958576
+  "totalPagesFetched": 77712,
+  "totalVideosSeen": 958963
 }
