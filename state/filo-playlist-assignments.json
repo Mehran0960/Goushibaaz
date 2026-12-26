@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T08:37:27.062Z",
+  "updatedAt": "2026-12-26T08:49:57.100Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26676,12 +26676,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 18,
-      "nextAttemptAt": "2026-12-26T08:41:48.576Z",
+      "attempts": 20,
+      "nextAttemptAt": "2026-12-26T14:49:57.100Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T02:41:48.576Z"
+      "processedAt": "2026-12-26T08:49:57.100Z"
     },
     {
       "code": "g3Mu4SU",
@@ -32303,36 +32303,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-26T08:09:39.890Z"
+    },
+    {
+      "code": "Mo5UqSa",
+      "title": "یه آهنگ زبیا وبامزه ببینید لذت ببرید",
+      "description": "این ویدئو دربارهٔ «یه آهنگ زبیا وبامزه ببینید لذت ببرید» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "یه آهنگ زبیا وبامزه ببینید لذت ببرید",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T08:49:01.173Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798274941173,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-26T08:49:54.848Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T08:37:27.062Z",
-    "result": "no_pending_video",
+    "at": "2026-12-26T08:49:57.100Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T08:48:34.487Z",
-      "remainingMs": 685895,
+      "nextAllowedAt": "2026-12-26T09:29:01.173Z",
+      "remainingMs": 2367257,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T08:08:34.487Z",
-        "nextAllowedAt": "2026-12-26T08:48:34.487Z",
-        "remainingMs": 685895
+        "lastOperationAt": "2026-12-26T08:49:01.173Z",
+        "nextAllowedAt": "2026-12-26T09:29:01.173Z",
+        "remainingMs": 2367257
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "Mo5UqSa",
+      "title": "یه آهنگ زبیا وبامزه ببینید لذت ببرید",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
