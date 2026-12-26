@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-26T11:34:52.426Z",
-  "trendsFetchedAt": "2026-12-26T11:34:10.594Z",
+  "updatedAt": "2026-12-26T11:54:37.815Z",
+  "trendsFetchedAt": "2026-12-26T11:54:03.473Z",
   "trends": [
     {
       "title": "کیم جونگ اون",
@@ -13,7 +13,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Sat, 26 Dec 2026 02:00:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "خبرنگار",
@@ -22,17 +22,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sat, 26 Dec 2026 01:00:00 -0800",
-      "ageHours": 2.6
-    },
-    {
-      "title": "قیمت لیر",
-      "keywords": [
-        "قیمت",
-        "لیر"
-      ],
-      "traffic": 500,
-      "publishedAt": "Sat, 26 Dec 2026 01:00:00 -0800",
-      "ageHours": 2.6
+      "ageHours": 2.9
     },
     {
       "title": "والیبال",
@@ -41,7 +31,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sat, 26 Dec 2026 02:10:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.7
     },
     {
       "title": "جی کی رولینگ",
@@ -52,7 +42,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sat, 26 Dec 2026 01:40:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.2
     },
     {
       "title": "پلیس",
@@ -61,7 +51,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sat, 26 Dec 2026 01:30:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "کانادا",
@@ -70,7 +60,17 @@
       ],
       "traffic": 200,
       "publishedAt": "Sat, 26 Dec 2026 01:20:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.6
+    },
+    {
+      "title": "رافائل لیائو",
+      "keywords": [
+        "رافائل",
+        "لیائو"
+      ],
+      "traffic": 100,
+      "publishedAt": "Sat, 26 Dec 2026 03:30:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "قیمت ارزهای دیجیتال",
@@ -81,7 +81,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 26 Dec 2026 03:10:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     }
   ],
   "queries": {
@@ -957,7 +957,7 @@
         "لیر"
       ],
       "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T10:54:41.339Z",
       "refreshOnly": false,
@@ -1298,27 +1298,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-23T11:54:46.235Z"
     },
-    "تن نحیف کالابرگ": {
-      "query": "تن ِنحیف‌کالابرگ",
-      "normalized": "تن نحیف کالابرگ",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T10:54:37.045Z",
-      "lastAttemptAt": "2026-12-23T10:55:22.505Z",
-      "lastError": null,
-      "trendTitle": "معیشت",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 23 Dec 2026 02:00:00 -0800",
-      "trendKeywords": [
-        "معیشت"
-      ],
-      "lastTrendSeenAt": "2026-12-23T11:34:37.432Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T10:55:22.505Z"
-    },
     "سریال سلمان فارسی": {
       "query": "سریال سلمان فارسی",
       "normalized": "سریال سلمان فارسی",
@@ -1365,29 +1344,6 @@
       "termination": "empty_page",
       "completedAt": "2026-12-23T11:14:52.391Z"
     },
-    "ساعت بازی استقلال": {
-      "query": "ساعت بازی استقلال",
-      "normalized": "ساعت بازی استقلال",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 266,
-      "createdAt": "2026-12-23T11:14:07.126Z",
-      "lastAttemptAt": "2026-12-23T11:14:52.400Z",
-      "lastError": null,
-      "trendTitle": "ساعت بازی استقلال",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 23 Dec 2026 02:50:00 -0800",
-      "trendKeywords": [
-        "ساعت",
-        "بازی",
-        "استقلال"
-      ],
-      "lastTrendSeenAt": "2026-12-23T11:34:37.432Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T11:14:52.400Z"
-    },
     "malavan vs esteghlal": {
       "query": "malavan vs esteghlal",
       "normalized": "malavan vs esteghlal",
@@ -1407,52 +1363,6 @@
         "esteghlal"
       ],
       "lastTrendSeenAt": "2026-12-23T12:14:31.443Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T11:35:29.232Z"
-    },
-    "وضعیت عجیب ورزشگاه ملوان قبل از بازی استقلال": {
-      "query": "وضعیت عجیب ورزشگاه ملوان قبل از بازی استقلال",
-      "normalized": "وضعیت عجیب ورزشگاه ملوان قبل از بازی استقلال",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T11:34:37.432Z",
-      "lastAttemptAt": "2026-12-23T11:35:29.232Z",
-      "lastError": null,
-      "trendTitle": "malavan vs esteghlal",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 23 Dec 2026 03:00:00 -0800",
-      "trendKeywords": [
-        "malavan",
-        "vs",
-        "esteghlal"
-      ],
-      "lastTrendSeenAt": "2026-12-23T11:34:37.432Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T11:35:29.232Z"
-    },
-    "بختیاری زاده ملوان تیم خطرناکی است": {
-      "query": "بختیاری‌زاده: ملوان تیم خطرناکی است",
-      "normalized": "بختیاری زاده ملوان تیم خطرناکی است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T11:34:37.432Z",
-      "lastAttemptAt": "2026-12-23T11:35:29.232Z",
-      "lastError": null,
-      "trendTitle": "malavan vs esteghlal",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 23 Dec 2026 03:00:00 -0800",
-      "trendKeywords": [
-        "malavan",
-        "vs",
-        "esteghlal"
-      ],
-      "lastTrendSeenAt": "2026-12-23T11:34:37.432Z",
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T11:35:29.232Z"
@@ -1542,29 +1452,6 @@
         "استقلال"
       ],
       "lastTrendSeenAt": "2026-12-23T12:14:31.442Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T11:35:29.246Z"
-    },
-    "افشین قطبی استقلال یکی از بهترین تیم های آسیاست اما در حمله و دفاع ضعف دارد": {
-      "query": "افشین قطبی: استقلال یکی از بهترین تیم‌های آسیاست، اما در حمله و دفاع ضعف دارد",
-      "normalized": "افشین قطبی استقلال یکی از بهترین تیم های آسیاست اما در حمله و دفاع ضعف دارد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T11:34:37.432Z",
-      "lastAttemptAt": "2026-12-23T11:35:29.246Z",
-      "lastError": null,
-      "trendTitle": "ساعت بازی استقلال",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 23 Dec 2026 02:50:00 -0800",
-      "trendKeywords": [
-        "ساعت",
-        "بازی",
-        "استقلال"
-      ],
-      "lastTrendSeenAt": "2026-12-23T11:34:37.432Z",
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-23T11:35:29.246Z"
@@ -21613,7 +21500,7 @@
         "جونگ",
         "اون"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T11:34:50.501Z",
@@ -21638,7 +21525,7 @@
         "جونگ",
         "اون"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T11:34:50.501Z",
@@ -21995,7 +21882,7 @@
         "اون"
       ],
       "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T11:34:50.501Z",
       "refreshOnly": false,
@@ -22090,7 +21977,7 @@
         "لیر"
       ],
       "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T11:14:34.338Z",
       "refreshOnly": false,
@@ -22134,7 +22021,7 @@
       "trendKeywords": [
         "خبرنگار"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T10:54:41.343Z",
@@ -22251,7 +22138,7 @@
         "لیر"
       ],
       "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T11:14:34.338Z",
       "refreshOnly": false,
@@ -22273,7 +22160,7 @@
       "trendKeywords": [
         "پلیس"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T11:14:34.345Z",
@@ -22338,7 +22225,7 @@
       "trendKeywords": [
         "کانادا"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T11:14:34.349Z",
@@ -22405,7 +22292,7 @@
         "کی",
         "رولینگ"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T11:34:50.507Z",
@@ -22430,7 +22317,7 @@
         "کی",
         "رولینگ"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T11:34:50.507Z",
@@ -22551,12 +22438,12 @@
     "والیبال": {
       "query": "والیبال",
       "normalized": "والیبال",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 285,
+      "pagesFetched": 21,
+      "videosSeen": 378,
       "createdAt": "2026-12-26T10:34:07.868Z",
-      "lastAttemptAt": "2026-12-26T10:34:42.477Z",
+      "lastAttemptAt": "2026-12-26T11:54:36.805Z",
       "lastError": null,
       "trendTitle": "والیبال",
       "trendTraffic": 200,
@@ -22564,62 +22451,68 @@
       "trendKeywords": [
         "والیبال"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T10:34:42.477Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T11:54:36.805Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T11:54:36.805Z"
     },
     "تنها تیم بدون پیروزی والیبال ایران": {
       "query": "تنها تیم بدون پیروزی والیبال ایران!",
       "normalized": "تنها تیم بدون پیروزی والیبال ایران",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-26T10:34:07.868Z",
-      "lastAttemptAt": "2026-12-26T10:34:42.477Z",
+      "lastAttemptAt": "2026-12-26T11:54:36.805Z",
       "lastError": null,
       "trendTitle": "والیبال",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sat, 26 Dec 2026 02:10:00 -0800",
       "trendKeywords": [
         "والیبال"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:14:06.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T10:34:42.477Z"
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T11:54:36.805Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T11:54:36.805Z"
     },
     "تیم رویایی والیبال ایران شماره ٩": {
       "query": "تیم رویایی والیبال ایران- شماره ٩",
       "normalized": "تیم رویایی والیبال ایران شماره ٩",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-26T10:34:07.868Z",
-      "lastAttemptAt": "2026-12-26T10:34:42.477Z",
+      "lastAttemptAt": "2026-12-26T11:54:36.805Z",
       "lastError": null,
       "trendTitle": "والیبال",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sat, 26 Dec 2026 02:10:00 -0800",
       "trendKeywords": [
         "والیبال"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:14:06.572Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T10:34:42.477Z"
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T11:54:36.805Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T11:54:36.805Z"
     },
     "دانشگاه های کانادا برای تسهیل پذیرش دانشجویان ایرانی تدابیر تازه ای اتخاذ کردند": {
       "query": "دانشگاه‌های کانادا برای تسهیل پذیرش دانشجویان ایرانی تدابیر تازه‌ای اتخاذ کردند",
       "normalized": "دانشگاه های کانادا برای تسهیل پذیرش دانشجویان ایرانی تدابیر تازه ای اتخاذ کردند",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-26T10:34:07.868Z",
-      "lastAttemptAt": "2026-12-26T10:34:42.477Z",
+      "lastAttemptAt": "2026-12-26T11:54:36.805Z",
       "lastError": null,
       "trendTitle": "کانادا",
       "trendTraffic": 200,
@@ -22627,20 +22520,22 @@
       "trendKeywords": [
         "کانادا"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T10:34:42.477Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T11:54:36.805Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T11:54:36.805Z"
     },
     "چند دانشگاه کانادا موقتا برای متقاضیان ایرانی آزمون زبان آنلاین آکسفورد را می پذیرند": {
       "query": "چند دانشگاه کانادا موقتا برای متقاضیان ایرانی آزمون زبان آنلاین آکسفورد را می‌پذیرند",
       "normalized": "چند دانشگاه کانادا موقتا برای متقاضیان ایرانی آزمون زبان آنلاین آکسفورد را می پذیرند",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-26T10:34:07.868Z",
-      "lastAttemptAt": "2026-12-26T10:34:42.477Z",
+      "lastAttemptAt": "2026-12-26T11:54:36.805Z",
       "lastError": null,
       "trendTitle": "کانادا",
       "trendTraffic": 200,
@@ -22648,10 +22543,12 @@
       "trendKeywords": [
         "کانادا"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T10:34:42.477Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T11:54:36.805Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T11:54:36.805Z"
     },
     "قیمت لیر ترکیه امروز جمعه ۴ دی ۱۴۰۵ جدول": {
       "query": "قیمت لیر ترکیه امروز جمعه ۴ دی ۱۴۰۵ + جدول",
@@ -22824,7 +22721,7 @@
       "trendKeywords": [
         "خبرنگار"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T11:14:34.349Z"
@@ -22846,7 +22743,7 @@
         "خبرنگار"
       ],
       "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-26T11:14:34.349Z"
     },
@@ -22867,7 +22764,7 @@
         "والیبال"
       ],
       "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-26T11:34:50.507Z"
     },
@@ -22888,7 +22785,7 @@
         "والیبال"
       ],
       "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-26T11:34:50.507Z"
     },
@@ -22910,7 +22807,7 @@
         "کی",
         "رولینگ"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T11:34:50.507Z"
@@ -22931,7 +22828,7 @@
       "trendKeywords": [
         "پلیس"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T11:34:50.507Z"
@@ -22952,7 +22849,7 @@
       "trendKeywords": [
         "پلیس"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T11:34:50.507Z"
@@ -22975,7 +22872,7 @@
         "ارزهای",
         "دیجیتال"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T11:34:50.514Z"
@@ -22998,7 +22895,7 @@
         "ارزهای",
         "دیجیتال"
       ],
-      "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T11:34:50.514Z"
@@ -23022,9 +22919,142 @@
         "دیجیتال"
       ],
       "lastTrendSeenAt": "2026-12-26T11:34:10.774Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-26T11:34:50.514Z"
+    },
+    "ترس رهبر کره شمالی پس از حمله به ایران کیم ۷ پناهگاه را بازسازی کرد": {
+      "query": "ترس رهبر کره شمالی پس از حمله به ایران؛ کیم ۷ پناهگاه را بازسازی کرد",
+      "normalized": "ترس رهبر کره شمالی پس از حمله به ایران کیم ۷ پناهگاه را بازسازی کرد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T11:54:03.830Z",
+      "lastAttemptAt": "2026-12-26T11:54:36.805Z",
+      "lastError": null,
+      "trendTitle": "کیم جونگ اون",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Sat, 26 Dec 2026 02:00:00 -0800",
+      "trendKeywords": [
+        "کیم",
+        "جونگ",
+        "اون"
+      ],
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T11:54:36.805Z"
+    },
+    "بازداشت تحلیلگر معروف لبنانی حامی مقاومت در بغداد گزارش ها از ضرب وشتم هنگام بازداشت": {
+      "query": "بازداشت تحلیلگر معروف لبنانی حامی مقاومت در بغداد؛ گزارش‌ها از ضرب‌وشتم هنگام بازداشت",
+      "normalized": "بازداشت تحلیلگر معروف لبنانی حامی مقاومت در بغداد گزارش ها از ضرب وشتم هنگام بازداشت",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T11:54:03.830Z",
+      "lastAttemptAt": "2026-12-26T11:54:36.805Z",
+      "lastError": null,
+      "trendTitle": "خبرنگار",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sat, 26 Dec 2026 01:00:00 -0800",
+      "trendKeywords": [
+        "خبرنگار"
+      ],
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T11:54:36.805Z"
+    },
+    "رافائل لیائو": {
+      "query": "رافائل لیائو",
+      "normalized": "رافائل لیائو",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 19,
+      "createdAt": "2026-12-26T11:54:03.830Z",
+      "lastAttemptAt": "2026-12-26T11:54:36.806Z",
+      "lastError": null,
+      "trendTitle": "رافائل لیائو",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 26 Dec 2026 03:30:00 -0800",
+      "trendKeywords": [
+        "رافائل",
+        "لیائو"
+      ],
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T11:54:36.806Z"
+    },
+    "لیائو پس از 6 ماه در فهرست فروش گالاتاسرای": {
+      "query": "لیائو پس از 6 ماه در فهرست فروش گالاتاسرای!",
+      "normalized": "لیائو پس از 6 ماه در فهرست فروش گالاتاسرای",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T11:54:03.830Z",
+      "lastAttemptAt": "2026-12-26T11:54:36.806Z",
+      "lastError": null,
+      "trendTitle": "رافائل لیائو",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 26 Dec 2026 03:30:00 -0800",
+      "trendKeywords": [
+        "رافائل",
+        "لیائو"
+      ],
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T11:54:36.806Z"
+    },
+    "دو مانع بزرگ بر سر راه انتقال رافائل لیائو به رم": {
+      "query": "دو مانع بزرگ بر سر راه انتقال رافائل لیائو به رم",
+      "normalized": "دو مانع بزرگ بر سر راه انتقال رافائل لیائو به رم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T11:54:03.830Z",
+      "lastAttemptAt": "2026-12-26T11:54:36.806Z",
+      "lastError": null,
+      "trendTitle": "رافائل لیائو",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 26 Dec 2026 03:30:00 -0800",
+      "trendKeywords": [
+        "رافائل",
+        "لیائو"
+      ],
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T11:54:36.806Z"
+    },
+    "قیمت بیت کوین و اتریوم امروز شنبه ۵ دی ۱۴۰۵ افزایش قیمت بیت کوین": {
+      "query": "قیمت بیت‌کوین و اتریوم امروز شنبه ۵ دی ۱۴۰۵ | افزایش قیمت بیت‌کوین",
+      "normalized": "قیمت بیت کوین و اتریوم امروز شنبه ۵ دی ۱۴۰۵ افزایش قیمت بیت کوین",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T11:54:03.830Z",
+      "lastAttemptAt": "2026-12-26T11:54:36.806Z",
+      "lastError": null,
+      "trendTitle": "قیمت ارزهای دیجیتال",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sat, 26 Dec 2026 03:10:00 -0800",
+      "trendKeywords": [
+        "قیمت",
+        "ارزهای",
+        "دیجیتال"
+      ],
+      "lastTrendSeenAt": "2026-12-26T11:54:03.830Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T11:54:36.806Z"
     }
   },
   "items": {
@@ -164237,53 +164267,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-24T09:14:48.477Z"
     },
-    "GsqRYYG": {
-      "video_code": "GsqRYYG",
-      "title": "دانلود آهنگ جدید محمد راستگو به نام خوش به حالم",
-      "sender_name": "Tehsong",
-      "category_id": 9,
-      "duration": 29,
-      "visit_count": 31,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-22T18:27:40.018Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-22T16:05:14.516Z",
-          "value": 31
-        },
-        {
-          "at": "2026-12-22T17:25:06.497Z",
-          "value": 31
-        },
-        {
-          "at": "2026-12-22T18:27:40.018Z",
-          "value": 31
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمد قربانی",
-          "trendTitle": "محمد قربانی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 22 Dec 2026 07:40:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "قربانی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-22T18:28:17.154Z"
-    },
     "jqpLFxH": {
       "video_code": "jqpLFxH",
       "title": "تیتراژ سریال شب آفتابی محمد اصفهانی",
@@ -266328,8 +266311,46 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-26T11:14:34.343Z"
+    },
+    "cWJ3iVa": {
+      "video_code": "cWJ3iVa",
+      "title": "قسمت ۱۵ سریال چینی لیایو جای با،زیرنویس فارسس",
+      "sender_name": "خدیجه",
+      "duration": 2389,
+      "visit_count": 105,
+      "create_date": "4  روز پیش",
+      "styled_create_date": "4  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-26T11:54:32.389Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-26T11:54:32.389Z",
+          "value": 105
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "رافائل لیائو",
+          "trendTitle": "رافائل لیائو",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 26 Dec 2026 03:30:00 -0800",
+          "trendKeywords": [
+            "رافائل",
+            "لیائو"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-26T11:54:36.805Z"
     }
   },
-  "totalPagesFetched": 78164,
-  "totalVideosSeen": 963421
+  "totalPagesFetched": 78186,
+  "totalVideosSeen": 963533
 }
