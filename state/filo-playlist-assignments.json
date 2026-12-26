@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T16:20:38.581Z",
+  "updatedAt": "2026-12-26T16:26:36.114Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29393,12 +29393,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 20,
-      "nextAttemptAt": "2026-12-26T16:17:33.799Z",
+      "attempts": 22,
+      "nextAttemptAt": "2026-12-26T22:26:36.114Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T10:17:33.799Z"
+      "processedAt": "2026-12-26T16:26:36.114Z"
     },
     {
       "code": "53v68cY",
@@ -32570,22 +32570,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T16:20:38.581Z",
+    "at": "2026-12-26T16:26:36.114Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T16:59:36.148Z",
-      "remainingMs": 2364060,
+      "remainingMs": 2001563,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -32594,17 +32594,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T16:19:36.148Z",
         "nextAllowedAt": "2026-12-26T16:59:36.148Z",
-        "remainingMs": 2364060
+        "remainingMs": 2001563
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "DdqaR8y",
-      "title": "کارتون گربه نارنجی و حیوانات خنده دار انیمیشن کوتاه",
-      "playlist": "حیوانات",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
