@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T03:06:31.742Z",
+  "updatedAt": "2026-12-26T03:22:17.090Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30381,12 +30381,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 16,
-      "nextAttemptAt": "2026-12-26T03:18:12.537Z",
+      "attempts": 18,
+      "nextAttemptAt": "2026-12-26T09:22:17.089Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T21:18:12.537Z"
+      "processedAt": "2026-12-26T03:22:17.089Z"
     },
     {
       "code": "GzVK0hM",
@@ -32127,37 +32127,66 @@
       "playlistId": "1730225626473283",
       "lastError": null,
       "processedAt": "2026-12-26T02:41:46.788Z"
+    },
+    {
+      "code": "4QMmkyI",
+      "title": "آموزش خرید سلاح در بازی جی تی ای ۶",
+      "description": "در این ویدئو به بررسی مراحل و نحوه خرید انواع تفنگ و تجهیزات نظامی در بازی جدید جی تی ای ۶ می‌پردازیم\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آموزش خرید سلاح در بازی جی تی ای ۶",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T03:21:18.657Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798255278657,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-26T03:22:15.272Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T03:06:31.742Z",
+    "at": "2026-12-26T03:22:17.090Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T03:20:52.997Z",
-      "remainingMs": 883014,
+      "nextAllowedAt": "2026-12-26T04:01:18.657Z",
+      "remainingMs": 2363703,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T02:40:52.997Z",
-        "nextAllowedAt": "2026-12-26T03:20:52.997Z",
-        "remainingMs": 883014
+        "lastOperationAt": "2026-12-26T03:21:18.657Z",
+        "nextAllowedAt": "2026-12-26T04:01:18.657Z",
+        "remainingMs": 2363703
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "4QMmkyI",
+      "title": "آموزش خرید سلاح در بازی جی تی ای ۶",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
