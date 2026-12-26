@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T07:29:04.515Z",
+  "updatedAt": "2026-12-26T07:37:20.262Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26847,12 +26847,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 18,
-      "nextAttemptAt": "2026-12-26T07:26:26.498Z",
+      "attempts": 20,
+      "nextAttemptAt": "2026-12-26T13:37:20.262Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T01:26:26.498Z"
+      "processedAt": "2026-12-26T07:37:20.262Z"
     },
     {
       "code": "db9Dv14",
@@ -32284,22 +32284,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T07:29:04.515Z",
+    "at": "2026-12-26T07:37:20.262Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T08:08:04.561Z",
-      "remainingMs": 2362859,
+      "remainingMs": 1866922,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -32308,17 +32308,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T07:28:04.561Z",
         "nextAllowedAt": "2026-12-26T08:08:04.561Z",
-        "remainingMs": 2362859
+        "remainingMs": 1866922
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "r8lQSF2",
-      "title": "طنز و لحظات خنده دار در بازی جی تی ای ۵",
-      "playlist": "بازی بازی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
