@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T13:26:42.104Z",
+  "updatedAt": "2026-12-26T13:38:40.048Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27170,12 +27170,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 20,
-      "nextAttemptAt": "2026-12-26T13:29:04.514Z",
+      "attempts": 22,
+      "nextAttemptAt": "2026-12-26T19:38:40.048Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T07:29:04.514Z"
+      "processedAt": "2026-12-26T13:38:40.048Z"
     },
     {
       "code": "7Spvvxf",
@@ -32457,36 +32457,66 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-26T12:58:27.174Z"
+    },
+    {
+      "code": "HDDbNFH",
+      "title": "دوعا و یامان در سریال قانون طبیعت",
+      "description": "این ویدئو دربارهٔ «دوعا و یامان در سریال قانون طبیعت/میکس سریال های ترکی» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "دوعا و یامان در سریال قانون طبیعت/میکس سریال های ترکی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T13:37:42.273Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798292262273,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-26T13:38:38.286Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T13:26:42.104Z",
-    "result": "no_pending_video",
+    "at": "2026-12-26T13:38:40.048Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T13:37:13.485Z",
-      "remainingMs": 651007,
+      "nextAllowedAt": "2026-12-26T14:17:42.273Z",
+      "remainingMs": 2364154,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T12:57:13.485Z",
-        "nextAllowedAt": "2026-12-26T13:37:13.485Z",
-        "remainingMs": 651007
+        "lastOperationAt": "2026-12-26T13:37:42.273Z",
+        "nextAllowedAt": "2026-12-26T14:17:42.273Z",
+        "remainingMs": 2364154
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "HDDbNFH",
+      "title": "دوعا و یامان در سریال قانون طبیعت",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
