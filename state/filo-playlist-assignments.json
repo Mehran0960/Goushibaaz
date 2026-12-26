@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T07:14:49.780Z",
+  "updatedAt": "2026-12-26T07:29:04.515Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27170,12 +27170,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 18,
-      "nextAttemptAt": "2026-12-26T07:21:03.263Z",
+      "attempts": 20,
+      "nextAttemptAt": "2026-12-26T13:29:04.514Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T01:21:03.263Z"
+      "processedAt": "2026-12-26T07:29:04.514Z"
     },
     {
       "code": "7Spvvxf",
@@ -32259,36 +32259,66 @@
       "playlistId": "1737143251985554",
       "lastError": null,
       "processedAt": "2026-12-26T06:48:42.462Z"
+    },
+    {
+      "code": "r8lQSF2",
+      "title": "طنز و لحظات خنده دار در بازی جی تی ای ۵",
+      "description": "وقتی بازی جی تی ای ۵ با اتفاقات عجیب و غریب و موقعیت‌های خنده‌دار روبرو می‌شه، واقعاً نمی‌شه جلوی خنده‌ات رو بگیری! این قسمت از ماجراجویی‌ها پر از لحظات غیرمنتظره و سم است که تا حالا ندیده بودید\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "طنز و لحظات خنده دار در بازی جی تی ای ۵",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T07:28:04.561Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798270084561,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-26T07:29:02.308Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T07:14:49.780Z",
-    "result": "no_pending_video",
+    "at": "2026-12-26T07:29:04.515Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T07:27:38.880Z",
-      "remainingMs": 789251,
+      "nextAllowedAt": "2026-12-26T08:08:04.561Z",
+      "remainingMs": 2362859,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T06:47:38.880Z",
-        "nextAllowedAt": "2026-12-26T07:27:38.880Z",
-        "remainingMs": 789251
+        "lastOperationAt": "2026-12-26T07:28:04.561Z",
+        "nextAllowedAt": "2026-12-26T08:08:04.561Z",
+        "remainingMs": 2362859
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "r8lQSF2",
+      "title": "طنز و لحظات خنده دار در بازی جی تی ای ۵",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
