@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T14:59:33.657Z",
+  "updatedAt": "2026-12-26T15:06:21.684Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26733,12 +26733,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 20,
-      "nextAttemptAt": "2026-12-26T14:57:36.422Z",
+      "attempts": 22,
+      "nextAttemptAt": "2026-12-26T21:06:21.684Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T08:57:36.422Z"
+      "processedAt": "2026-12-26T15:06:21.684Z"
     },
     {
       "code": "IstqGi7",
@@ -32526,22 +32526,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T14:59:33.657Z",
+    "at": "2026-12-26T15:06:21.684Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T15:38:39.666Z",
-      "remainingMs": 2369987,
+      "remainingMs": 1959611,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -32550,17 +32550,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T14:58:39.666Z",
         "nextAllowedAt": "2026-12-26T15:38:39.666Z",
-        "remainingMs": 2369987
+        "remainingMs": 1959611
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "f9SBgU4",
-      "title": "«سیسترلی»؛ ۵ نفروارد ویلا شدیم ولی یکی از ما واقعی نبود(معمای ترسناک)",
-      "playlist": "ترسناک",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
