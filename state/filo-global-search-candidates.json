@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-26T07:54:51.393Z",
-  "trendsFetchedAt": "2026-12-26T07:54:03.198Z",
+  "updatedAt": "2026-12-26T08:14:37.882Z",
+  "trendsFetchedAt": "2026-12-26T08:14:09.963Z",
   "trends": [
     {
       "title": "سریال اوشین",
@@ -12,7 +12,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 25 Dec 2026 23:20:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "ابلاغیه",
@@ -21,7 +21,19 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 25 Dec 2026 22:10:00 -0800",
-      "ageHours": 1.7
+      "ageHours": 2.1
+    },
+    {
+      "title": "طرح زوج و فرد تهران امروز",
+      "keywords": [
+        "طرح",
+        "زوج",
+        "فرد",
+        "تهران"
+      ],
+      "traffic": 500,
+      "publishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
+      "ageHours": 3.1
     },
     {
       "title": "سامسونگ s27 اولترا",
@@ -32,7 +44,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 25 Dec 2026 23:30:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "ابلاغ",
@@ -41,7 +53,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 25 Dec 2026 22:10:00 -0800",
-      "ageHours": 1.7
+      "ageHours": 2.1
     },
     {
       "title": "کارت ملی",
@@ -51,7 +63,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 25 Dec 2026 21:50:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "بانک",
@@ -60,7 +72,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 25 Dec 2026 21:50:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "ثبت نام ارشد ۱۴۰۶",
@@ -72,7 +84,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 25 Dec 2026 23:00:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
     },
     {
       "title": "بانک مسکن",
@@ -82,19 +94,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 25 Dec 2026 21:50:00 -0800",
-      "ageHours": 2.1
-    },
-    {
-      "title": "طرح زوج و فرد تهران امروز",
-      "keywords": [
-        "طرح",
-        "زوج",
-        "فرد",
-        "تهران"
-      ],
-      "traffic": 100,
-      "publishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
-      "ageHours": 2.7
+      "ageHours": 2.4
     },
     {
       "title": "جورجینا",
@@ -103,7 +103,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 25 Dec 2026 20:20:00 -0800",
-      "ageHours": 3.6
+      "ageHours": 3.9
     }
   ],
   "queries": {
@@ -493,7 +493,7 @@
         "بانک",
         "مسکن"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:34:40.786Z",
@@ -1041,54 +1041,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-24T06:54:38.998Z"
     },
-    "امروز بانک ها باز است": {
-      "query": "امروز بانک ها باز است",
-      "normalized": "امروز بانک ها باز است",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 2,
-      "createdAt": "2026-12-23T06:34:34.698Z",
-      "lastAttemptAt": "2026-12-23T07:54:57.467Z",
-      "lastError": null,
-      "trendTitle": "امروز بانک ها باز است",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 22 Dec 2026 22:00:00 -0800",
-      "trendKeywords": [
-        "بانک",
-        "باز"
-      ],
-      "lastTrendSeenAt": "2026-12-23T07:54:15.842Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T07:54:57.467Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T07:54:57.467Z"
-    },
-    "بانک باز": {
-      "query": "بانک باز",
-      "normalized": "بانک باز",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 361,
-      "createdAt": "2026-12-23T06:34:34.698Z",
-      "lastAttemptAt": "2026-12-23T07:54:57.473Z",
-      "lastError": null,
-      "trendTitle": "امروز بانک ها باز است",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 22 Dec 2026 22:00:00 -0800",
-      "trendKeywords": [
-        "بانک",
-        "باز"
-      ],
-      "lastTrendSeenAt": "2026-12-23T07:54:15.842Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T07:54:57.473Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T07:54:57.473Z"
-    },
     "باشگاه فوتبال منچستر یونایتد": {
       "query": "باشگاه فوتبال منچستر یونایتد",
       "normalized": "باشگاه فوتبال منچستر یونایتد",
@@ -1291,29 +1243,6 @@
       "completedAt": "2026-12-23T08:15:39.615Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-23T08:15:39.615Z"
-    },
-    "جبهه آزادی افغانستان خواستار بررسی مستقل پرونده شهرک امید سبز از سوی سازمان ملل و نهادهای بین المللی شد": {
-      "query": "جبهه آزادی افغانستان خواستار بررسی مستقل پرونده «شهرک امید سبز» از سوی سازمان ملل و نهادهای بین‌المللی شد",
-      "normalized": "جبهه آزادی افغانستان خواستار بررسی مستقل پرونده شهرک امید سبز از سوی سازمان ملل و نهادهای بین المللی شد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T07:14:16.054Z",
-      "lastAttemptAt": "2026-12-23T07:15:01.533Z",
-      "lastError": null,
-      "trendTitle": "شهرک امید سبز",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 22 Dec 2026 21:40:00 -0800",
-      "trendKeywords": [
-        "شهرک",
-        "امید",
-        "سبز"
-      ],
-      "lastTrendSeenAt": "2026-12-23T07:54:15.842Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T07:15:01.533Z"
     },
     "استانداری هرمزگان": {
       "query": "استانداری هرمزگان",
@@ -1526,29 +1455,6 @@
       "completedAt": "2026-12-23T10:15:13.260Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-23T10:15:13.260Z"
-    },
-    "بازنشستگان تامین اجتماعی": {
-      "query": "بازنشستگان تامین اجتماعی",
-      "normalized": "بازنشستگان تامین اجتماعی",
-      "nextPage": 8,
-      "complete": true,
-      "pagesFetched": 7,
-      "videosSeen": 89,
-      "createdAt": "2026-12-23T07:54:15.842Z",
-      "lastAttemptAt": "2026-12-23T07:54:57.480Z",
-      "lastError": null,
-      "trendTitle": "بازنشستگان تامین اجتماعی",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Tue, 22 Dec 2026 22:00:00 -0800",
-      "trendKeywords": [
-        "بازنشستگان",
-        "تامین",
-        "اجتماعی"
-      ],
-      "lastTrendSeenAt": "2026-12-23T07:54:15.842Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T07:54:57.480Z"
     },
     "فارس بازنشستگان منتظر ۳ میلیون تومان کمک معیشتی نباشند": {
       "query": "فارس: بازنشستگان منتظر ۳ میلیون تومان کمک معیشتی نباشند",
@@ -9395,7 +9301,7 @@
         "بانک",
         "مسکن"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:34:40.794Z",
@@ -9419,7 +9325,7 @@
         "بانک",
         "مسکن"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:34:40.794Z",
@@ -19293,7 +19199,7 @@
         "s27",
         "اولترا"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:54:50.208Z",
@@ -19477,7 +19383,7 @@
         "s27",
         "اولترا"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:54:50.208Z",
@@ -20458,13 +20364,13 @@
       "normalized": "آلودگی هوا مدارس تهران حضوری مدارس آذربایجان شرقی غیرحضوری",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 7,
+      "pagesFetched": 8,
       "videosSeen": 0,
       "createdAt": "2026-12-25T20:34:25.819Z",
-      "lastAttemptAt": "2026-12-26T06:54:45.592Z",
+      "lastAttemptAt": "2026-12-26T08:14:35.938Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
-      "trendTraffic": 100,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
         "طرح",
@@ -20472,12 +20378,12 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T06:54:45.592Z",
+      "completedAt": "2026-12-26T08:14:35.938Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T06:54:45.592Z"
+      "lastRefreshAt": "2026-12-26T08:14:35.938Z"
     },
     "مدارس تهران شنبه حضوری است اجرای طرح زوج و فرد از درب منازل": {
       "query": "مدارس تهران شنبه حضوری است/ اجرای طرح زوج و فرد از درب منازل",
@@ -21462,10 +21368,10 @@
       "normalized": "پخش مجدد اوشین از نتفلیکس ژاپن از نوستالژی دهه شصتی ها تا سانسور و افسانه تغییر داستان در تلویزیون ایران",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
+      "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-26T04:34:24.352Z",
-      "lastAttemptAt": "2026-12-26T07:11:37.118Z",
+      "lastAttemptAt": "2026-12-26T08:14:35.938Z",
       "lastError": null,
       "trendTitle": "سریال اوشین",
       "trendTraffic": 500,
@@ -21474,22 +21380,22 @@
         "سریال",
         "اوشین"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.190Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T07:11:37.118Z",
+      "completedAt": "2026-12-26T08:14:35.938Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T07:11:37.118Z"
+      "lastRefreshAt": "2026-12-26T08:14:35.938Z"
     },
     "پخش جهانی سال های دور از خانه روایت بدون سانسور اوشین آغاز می شود": {
       "query": "پخش جهانی سال‌های دور از خانه؛ روایت بدون سانسور اوشین آغاز می‌شود",
       "normalized": "پخش جهانی سال های دور از خانه روایت بدون سانسور اوشین آغاز می شود",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
+      "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-26T04:34:24.352Z",
-      "lastAttemptAt": "2026-12-26T07:11:37.118Z",
+      "lastAttemptAt": "2026-12-26T08:14:35.938Z",
       "lastError": null,
       "trendTitle": "سریال اوشین",
       "trendTraffic": 500,
@@ -21498,12 +21404,12 @@
         "سریال",
         "اوشین"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.190Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T07:11:37.118Z",
+      "completedAt": "2026-12-26T08:14:35.938Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T07:11:37.118Z"
+      "lastRefreshAt": "2026-12-26T08:14:35.938Z"
     },
     "برترینها": {
       "query": "برترینها",
@@ -21564,7 +21470,7 @@
       "trendKeywords": [
         "جورجینا"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:54:50.212Z",
@@ -21608,7 +21514,7 @@
       "trendKeywords": [
         "جورجینا"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:54:50.212Z",
@@ -21620,13 +21526,13 @@
       "normalized": "طرح زوج و فرد تهران امروز",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 8,
+      "pagesFetched": 7,
+      "videosSeen": 12,
       "createdAt": "2026-12-26T05:34:03.402Z",
-      "lastAttemptAt": "2026-12-26T06:54:45.592Z",
+      "lastAttemptAt": "2026-12-26T08:14:35.940Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
-      "trendTraffic": 100,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
         "طرح",
@@ -21634,25 +21540,25 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T06:54:45.592Z",
+      "completedAt": "2026-12-26T08:14:35.940Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T06:54:45.592Z"
+      "lastRefreshAt": "2026-12-26T08:14:35.939Z"
     },
     "طرح زوج فرد تهران": {
       "query": "طرح زوج فرد تهران",
       "normalized": "طرح زوج فرد تهران",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 26,
+      "pagesFetched": 7,
+      "videosSeen": 39,
       "createdAt": "2026-12-26T05:34:03.402Z",
-      "lastAttemptAt": "2026-12-26T06:54:45.593Z",
+      "lastAttemptAt": "2026-12-26T08:14:35.940Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
-      "trendTraffic": 100,
+      "trendTraffic": 500,
       "trendPublishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
         "طرح",
@@ -21660,12 +21566,12 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T06:54:45.593Z",
+      "completedAt": "2026-12-26T08:14:35.940Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T06:54:45.593Z"
+      "lastRefreshAt": "2026-12-26T08:14:35.940Z"
     },
     "اعلام نحوه فعالیت مدارس آذربایجان شرقی برای فردا شنبه": {
       "query": "اعلام نحوه فعالیت مدارس آذربایجان‌شرقی برای فردا شنبه",
@@ -21716,10 +21622,10 @@
       "normalized": "رونالدو گران ترین هدیه کریسمس را به جورجینا داد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-26T05:34:03.402Z",
-      "lastAttemptAt": "2026-12-26T06:54:45.593Z",
+      "lastAttemptAt": "2026-12-26T08:14:35.940Z",
       "lastError": null,
       "trendTitle": "جورجینا",
       "trendTraffic": 100,
@@ -21727,12 +21633,12 @@
       "trendKeywords": [
         "جورجینا"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T06:54:45.593Z",
+      "completedAt": "2026-12-26T08:14:35.940Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T06:54:45.593Z"
+      "lastRefreshAt": "2026-12-26T08:14:35.940Z"
     },
     "بانک": {
       "query": "بانک",
@@ -21750,7 +21656,7 @@
       "trendKeywords": [
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:34:40.799Z",
@@ -21818,7 +21724,7 @@
         "کارت",
         "ملی"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:34:40.804Z",
@@ -21842,7 +21748,7 @@
         "کارت",
         "ملی"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:34:40.804Z",
@@ -21866,7 +21772,7 @@
         "کارت",
         "ملی"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:34:40.804Z",
@@ -21955,7 +21861,7 @@
       "trendKeywords": [
         "ابلاغیه"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.190Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:54:50.213Z",
@@ -21978,7 +21884,7 @@
       "trendKeywords": [
         "ابلاغیه"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.190Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:54:50.213Z",
@@ -22001,7 +21907,7 @@
       "trendKeywords": [
         "ابلاغیه"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:54:50.213Z",
@@ -22024,7 +21930,7 @@
       "trendKeywords": [
         "ابلاغ"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T07:54:50.215Z",
@@ -22384,7 +22290,7 @@
       "trendKeywords": [
         "ابلاغ"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T07:34:40.804Z"
@@ -22406,7 +22312,7 @@
         "ابلاغ"
       ],
       "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-26T07:34:40.804Z"
     },
@@ -22429,7 +22335,7 @@
         "ارشد",
         "۱۴۰۶"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T07:34:40.805Z"
@@ -22454,7 +22360,7 @@
         "۱۴۰۶"
       ],
       "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-26T07:34:40.805Z"
     },
@@ -22477,7 +22383,7 @@
         "ارشد",
         "۱۴۰۶"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T07:34:40.805Z"
@@ -22499,7 +22405,7 @@
         "سریال",
         "اوشین"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.190Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T07:54:50.220Z"
@@ -22522,7 +22428,7 @@
         "s27",
         "اولترا"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T07:54:50.222Z"
@@ -22543,7 +22449,7 @@
       "trendKeywords": [
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T07:54:50.222Z"
@@ -22564,10 +22470,55 @@
       "trendKeywords": [
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-26T07:54:03.616Z",
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T07:54:50.222Z"
+    },
+    "دانشگاه امیرکبیر خبر داد ابلاغ ضوابط جدید فعالیت آزمایشگاه های ارائه دهنده خدمات پژوهشی": {
+      "query": "دانشگاه امیرکبیر خبر داد: ابلاغ ضوابط جدید فعالیت آزمایشگاه‌های ارائه‌دهنده خدمات پژوهشی",
+      "normalized": "دانشگاه امیرکبیر خبر داد ابلاغ ضوابط جدید فعالیت آزمایشگاه های ارائه دهنده خدمات پژوهشی",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T08:14:10.191Z",
+      "lastAttemptAt": "2026-12-26T08:14:35.940Z",
+      "lastError": null,
+      "trendTitle": "ابلاغ",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 25 Dec 2026 22:10:00 -0800",
+      "trendKeywords": [
+        "ابلاغ"
+      ],
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T08:14:35.940Z"
+    },
+    "جزئیات سهمیه های کنکور ارشد ۱۴۰۶ ثبت نام تا ۶ دی ادامه دارد": {
+      "query": "جزئیات سهمیه‌های کنکور ارشد ۱۴۰۶؛ ثبت‌نام تا ۶ دی ادامه دارد",
+      "normalized": "جزئیات سهمیه های کنکور ارشد ۱۴۰۶ ثبت نام تا ۶ دی ادامه دارد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T08:14:10.191Z",
+      "lastAttemptAt": "2026-12-26T08:14:35.940Z",
+      "lastError": null,
+      "trendTitle": "ثبت نام ارشد ۱۴۰۶",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 25 Dec 2026 23:00:00 -0800",
+      "trendKeywords": [
+        "ثبت",
+        "نام",
+        "ارشد",
+        "۱۴۰۶"
+      ],
+      "lastTrendSeenAt": "2026-12-26T08:14:10.191Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T08:14:35.941Z"
     }
   },
   "items": {
@@ -265569,6 +265520,6 @@
       "lastTrendMatchedAt": "2026-12-26T07:54:50.216Z"
     }
   },
-  "totalPagesFetched": 77803,
-  "totalVideosSeen": 959896
+  "totalPagesFetched": 77815,
+  "totalVideosSeen": 959913
 }
