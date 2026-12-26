@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T23:11:24.224Z",
+  "updatedAt": "2026-12-26T23:17:30.657Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -32768,22 +32768,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T23:11:24.224Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-26T23:17:30.657Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T23:50:27.881Z",
-      "remainingMs": 2367608,
+      "remainingMs": 1997190,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -32792,17 +32792,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T23:10:27.881Z",
         "nextAllowedAt": "2026-12-26T23:50:27.881Z",
-        "remainingMs": 2367608
+        "remainingMs": 1997190
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "y8Nk4Pm",
-      "title": "طنز خنده بازار از شبکه اینترنشنال",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
