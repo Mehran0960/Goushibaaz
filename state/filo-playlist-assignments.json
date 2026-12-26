@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T00:57:24.287Z",
+  "updatedAt": "2026-12-26T01:21:03.263Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27170,12 +27170,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 16,
-      "nextAttemptAt": "2026-12-26T01:11:01.738Z",
+      "attempts": 18,
+      "nextAttemptAt": "2026-12-26T07:21:03.263Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T19:11:01.738Z"
+      "processedAt": "2026-12-26T01:21:03.263Z"
     },
     {
       "code": "7Spvvxf",
@@ -32061,36 +32061,66 @@
       "playlistId": "1737143251985554",
       "lastError": null,
       "processedAt": "2026-12-26T00:40:28.965Z"
+    },
+    {
+      "code": "RC90mpZ",
+      "title": "آموزش طرز تهیه ماهی کبابی با حشوی مخصوص",
+      "description": "در این ویدئو با روش تهیه یک ماهی کبابی اصیل و خوشمزه آشنا می‌شوید که با حشوی مخصوص و سنتی تزئین شده تا طعم واقعی سفره‌های خانگی را به شما هدیه دهد\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آموزش طرز تهیه ماهی کبابی با حشوی مخصوص",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T01:19:58.789Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798247998789,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "آموزشی",
+      "playlistId": "1732908105412314",
+      "lastError": null,
+      "processedAt": "2026-12-26T01:21:01.306Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T00:57:24.287Z",
-    "result": "no_pending_video",
+    "at": "2026-12-26T01:21:03.263Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T01:19:32.094Z",
-      "remainingMs": 1347479,
+      "nextAllowedAt": "2026-12-26T01:59:58.789Z",
+      "remainingMs": 2358329,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T00:39:32.094Z",
-        "nextAllowedAt": "2026-12-26T01:19:32.094Z",
-        "remainingMs": 1347479
+        "lastOperationAt": "2026-12-26T01:19:58.789Z",
+        "nextAllowedAt": "2026-12-26T01:59:58.789Z",
+        "remainingMs": 2358329
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "RC90mpZ",
+      "title": "آموزش طرز تهیه ماهی کبابی با حشوی مخصوص",
+      "playlist": "آموزشی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
