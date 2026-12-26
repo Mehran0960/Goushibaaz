@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T21:37:21.872Z",
+  "updatedAt": "2026-12-26T21:50:40.294Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -32699,37 +32699,57 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-26T21:10:16.267Z"
+    },
+    {
+      "code": "gVAMRX7",
+      "title": "آهنگ زیبای رضا بهرام بنام بیمار",
+      "description": "Reza Bahram Bimar آهنگ زیبای رضا بهرام بنام بیمار\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "☑️ آهنگ زیبای رضا بهرام بنام بیمار",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T21:49:33.375Z",
+      "createdAtRaw": "",
+      "priorityMs": 1798321773375,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "nextAttemptAt": null,
+      "playlistName": null,
+      "playlistId": null,
+      "lastError": null,
+      "processedAt": null
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T21:37:21.872Z",
+    "at": "2026-12-26T21:50:40.294Z",
     "result": "failed_open_for_publication",
-    "inventoryComplete": true,
-    "accountPagesScanned": 1,
-    "accountRowsSeen": 24,
+    "inventoryComplete": false,
+    "accountPagesScanned": 0,
+    "accountRowsSeen": 0,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 22,
+    "queuedBefore": 23,
+    "queuedAfter": 23,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T21:49:07.827Z",
-      "remainingMs": 728111,
+      "nextAllowedAt": "2026-12-26T22:29:33.375Z",
+      "remainingMs": 2364259,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T21:09:07.827Z",
-        "nextAllowedAt": "2026-12-26T21:49:07.827Z",
-        "remainingMs": 728111
+        "lastOperationAt": "2026-12-26T21:49:33.375Z",
+        "nextAllowedAt": "2026-12-26T22:29:33.375Z",
+        "remainingMs": 2364259
       }
     },
-    "playlistCount": 30,
-    "error": "filo_edit_write_rejected_http_200"
+    "error": "filo_login_submit_stayed_disabled:{\"fieldState\":[{\"type\":\"text\",\"placeholder\":\"شماره موبایل یا ایمیل\",\"required\":true,\"disabled\":false,\"valid\":true,\"valueLength\":11,\"validationMessage\":\"\"},{\"type\":\"password\",\"placeholder\":\"رمز عبور\",\"required\":true,\"disabled\":false,\"valid\":true,\"valueLength\":10,\"validationMessage\":\"\"}],\"ordinaryTypingRetry\":true}"
   }
 }
