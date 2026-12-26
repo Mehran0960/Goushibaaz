@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T09:57:39.016Z",
+  "updatedAt": "2026-12-26T10:10:54.588Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29602,12 +29602,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 18,
-      "nextAttemptAt": "2026-12-26T10:02:39.597Z",
+      "attempts": 20,
+      "nextAttemptAt": "2026-12-26T16:10:54.588Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T04:02:39.597Z"
+      "processedAt": "2026-12-26T10:10:54.588Z"
     },
     {
       "code": "Mjwx3XA",
@@ -32347,37 +32347,66 @@
       "playlistId": "1735667096486224",
       "lastError": null,
       "processedAt": "2026-12-26T09:30:29.131Z"
+    },
+    {
+      "code": "nDJNkfM",
+      "title": "خاطرات خاطره انگیز کارتون گوش مروارید",
+      "description": "اگر از نسل خاطره‌بازها هستید، حتماً داستان جذاب و جادویی کارتون گوش مروارید را به یاد دارید. بیایید با هم به دنیای نوستالژیک این انیمیشن سفر کنیم و ببینیم چقدر از جزئیات آن را در ذهن خود حفظ کرده‌اید\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "خاطرات خاطره انگیز کارتون گوش مروارید",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T10:09:56.588Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798279796588,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "نوستالژی",
+      "playlistId": "1730734659446304",
+      "lastError": null,
+      "processedAt": "2026-12-26T10:10:52.704Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T09:57:39.016Z",
+    "at": "2026-12-26T10:10:54.588Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T10:09:27.575Z",
-      "remainingMs": 731880,
+      "nextAllowedAt": "2026-12-26T10:49:56.588Z",
+      "remainingMs": 2364752,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T09:29:27.575Z",
-        "nextAllowedAt": "2026-12-26T10:09:27.575Z",
-        "remainingMs": 731880
+        "lastOperationAt": "2026-12-26T10:09:56.588Z",
+        "nextAllowedAt": "2026-12-26T10:49:56.588Z",
+        "remainingMs": 2364752
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "nDJNkfM",
+      "title": "خاطرات خاطره انگیز کارتون گوش مروارید",
+      "playlist": "نوستالژی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
