@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-26T20:14:42.508Z",
-  "trendsFetchedAt": "2026-12-26T20:14:06.077Z",
+  "updatedAt": "2026-12-26T20:34:42.874Z",
+  "trendsFetchedAt": "2026-12-26T20:34:06.630Z",
   "trends": [
     {
       "title": "طلای ۱۸ عیار",
@@ -13,7 +13,7 @@
       ],
       "traffic": 5000,
       "publishedAt": "Sat, 26 Dec 2026 11:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "لیورپول",
@@ -22,7 +22,16 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sat, 26 Dec 2026 10:40:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
+    },
+    {
+      "title": "کشتی",
+      "keywords": [
+        "کشتی"
+      ],
+      "traffic": 2000,
+      "publishedAt": "Sat, 26 Dec 2026 10:10:00 -0800",
+      "ageHours": 2.4
     },
     {
       "title": "نیوکاسل مقابل منچستر سیتی",
@@ -34,7 +43,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Sat, 26 Dec 2026 11:20:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
     },
     {
       "title": "نیکی کریمی",
@@ -44,16 +53,19 @@
       ],
       "traffic": 1000,
       "publishedAt": "Sat, 26 Dec 2026 10:20:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.2
     },
     {
-      "title": "کشتی",
+      "title": "newcastle vs man city",
       "keywords": [
-        "کشتی"
+        "newcastle",
+        "vs",
+        "man",
+        "city"
       ],
-      "traffic": 1000,
-      "publishedAt": "Sat, 26 Dec 2026 10:10:00 -0800",
-      "ageHours": 2.1
+      "traffic": 500,
+      "publishedAt": "Sat, 26 Dec 2026 11:30:00 -0800",
+      "ageHours": 1.1
     },
     {
       "title": "مارادونا",
@@ -62,7 +74,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sat, 26 Dec 2026 09:40:00 -0800",
-      "ageHours": 2.6
+      "ageHours": 2.9
     },
     {
       "title": "گوشی سامسونگ s27 اولترا",
@@ -74,19 +86,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sat, 26 Dec 2026 09:30:00 -0800",
-      "ageHours": 2.7
-    },
-    {
-      "title": "newcastle vs man city",
-      "keywords": [
-        "newcastle",
-        "vs",
-        "man",
-        "city"
-      ],
-      "traffic": 200,
-      "publishedAt": "Sat, 26 Dec 2026 11:30:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 3.1
     },
     {
       "title": "سینمایی لنگرگاه",
@@ -96,7 +96,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 26 Dec 2026 10:10:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "برزو ارجمند",
@@ -106,7 +106,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 26 Dec 2026 09:20:00 -0800",
-      "ageHours": 2.9
+      "ageHours": 3.2
     }
   ],
   "queries": {
@@ -1671,28 +1671,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-24T05:32:32.451Z"
     },
-    "پرواز ادامه دار عقاب ها شروع فصل فتح جام": {
-      "query": "پرواز ادامه‌دار عقاب‌ها؛ شروع فصل فتح جام",
-      "normalized": "پرواز ادامه دار عقاب ها شروع فصل فتح جام",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T20:14:12.087Z",
-      "lastAttemptAt": "2026-12-23T20:14:43.782Z",
-      "lastError": null,
-      "trendTitle": "جنارو گتوزو",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Wed, 23 Dec 2026 10:40:00 -0800",
-      "trendKeywords": [
-        "جنارو",
-        "گتوزو"
-      ],
-      "lastTrendSeenAt": "2026-12-23T20:14:12.087Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T20:14:43.782Z"
-    },
     "آموزش مجازی مدارس ایران کاهش نگرانی خانواده ها یا باری مضاعف بر دوش مادران": {
       "query": "آموزش مجازی مدارس ایران؛ کاهش نگرانی خانواده‌ها یا باری مضاعف بر دوش مادران؟",
       "normalized": "آموزش مجازی مدارس ایران کاهش نگرانی خانواده ها یا باری مضاعف بر دوش مادران",
@@ -1715,27 +1693,6 @@
       "completedAt": "2026-12-24T03:54:39.191Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-24T03:54:39.191Z"
-    },
-    "زنگ خطر افت تحصیلی یک نسل وقتی خانه جای مدرسه را می گیرد": {
-      "query": "زنگ خطر افت تحصیلی یک نسل؛ وقتی خانه جای مدرسه را می‌گیرد",
-      "normalized": "زنگ خطر افت تحصیلی یک نسل وقتی خانه جای مدرسه را می گیرد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T20:14:12.087Z",
-      "lastAttemptAt": "2026-12-23T20:14:43.782Z",
-      "lastError": null,
-      "trendTitle": "آموزش",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 23 Dec 2026 11:10:00 -0800",
-      "trendKeywords": [
-        "آموزش"
-      ],
-      "lastTrendSeenAt": "2026-12-23T20:14:12.087Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T20:14:43.782Z"
     },
     "برگزاری ۳۲ دوره آموزش خانواده در سرچهان": {
       "query": "برگزاری ۳۲ دوره آموزش خانواده در سرچهان",
@@ -14031,10 +13988,10 @@
       "normalized": "سامسونگ می خواهد با گوشی جدیدش فیلم برداری زیر آب را متحول کند",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 6,
+      "pagesFetched": 7,
       "videosSeen": 0,
       "createdAt": "2026-12-25T17:14:04.268Z",
-      "lastAttemptAt": "2026-12-26T19:15:17.058Z",
+      "lastAttemptAt": "2026-12-26T20:34:41.417Z",
       "lastError": null,
       "trendTitle": "گوشی سامسونگ s27 اولترا",
       "trendTraffic": 500,
@@ -14045,12 +14002,12 @@
         "s27",
         "اولترا"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T19:15:17.058Z",
+      "completedAt": "2026-12-26T20:34:41.417Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T19:15:17.058Z"
+      "lastRefreshAt": "2026-12-26T20:34:41.417Z"
     },
     "مشخصات سری گلکسی s27 سامسونگ فاش شد از مدل جدید پرو تا دوربین 200 مگاپیکسلی اولترا": {
       "query": "مشخصات سری گلکسی S27 سامسونگ فاش شد؛ از مدل جدید پرو تا دوربین 200 مگاپیکسلی اولترا",
@@ -17865,10 +17822,10 @@
       "normalized": "مشخصات هر چهار مدل خانواده ی گلکسی s27 فاش شد دیجی کالا مگ",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
+      "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-26T09:34:05.478Z",
-      "lastAttemptAt": "2026-12-26T19:15:17.058Z",
+      "lastAttemptAt": "2026-12-26T20:34:41.417Z",
       "lastError": null,
       "trendTitle": "گوشی سامسونگ s27 اولترا",
       "trendTraffic": 500,
@@ -17879,12 +17836,12 @@
         "s27",
         "اولترا"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T19:15:17.058Z",
+      "completedAt": "2026-12-26T20:34:41.417Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T19:15:17.058Z"
+      "lastRefreshAt": "2026-12-26T20:34:41.417Z"
     },
     "قیمت لیر ترکیه امروز شنبه ۵ دی ۱۴۰۵ کاهش قیمت لیر": {
       "query": "قیمت لیر ترکیه امروز شنبه ۵ دی ۱۴۰۵/ کاهش قیمت لیر",
@@ -21383,10 +21340,10 @@
       "normalized": "گوشی سامسونگ s27 اولترا",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 8,
-      "videosSeen": 83,
+      "pagesFetched": 12,
+      "videosSeen": 126,
       "createdAt": "2026-12-26T17:54:10.714Z",
-      "lastAttemptAt": "2026-12-26T19:15:17.061Z",
+      "lastAttemptAt": "2026-12-26T20:34:41.420Z",
       "lastError": null,
       "trendTitle": "گوشی سامسونگ s27 اولترا",
       "trendTraffic": 500,
@@ -21397,12 +21354,12 @@
         "s27",
         "اولترا"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T19:15:17.061Z",
+      "completedAt": "2026-12-26T20:34:41.420Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T19:15:17.061Z"
+      "lastRefreshAt": "2026-12-26T20:34:41.420Z"
     },
     "live epl hull city vs liverpool live streams on tv": {
       "query": "[(LIVE.EPL)] Hull City vs Liverpool LIVE STREAMS On TV",
@@ -21477,10 +21434,10 @@
       "normalized": "برزو ارجمند",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 20,
-      "videosSeen": 324,
+      "pagesFetched": 25,
+      "videosSeen": 417,
       "createdAt": "2026-12-26T17:54:10.714Z",
-      "lastAttemptAt": "2026-12-26T19:15:17.064Z",
+      "lastAttemptAt": "2026-12-26T20:34:41.424Z",
       "lastError": null,
       "trendTitle": "برزو ارجمند",
       "trendTraffic": 100,
@@ -21489,22 +21446,22 @@
         "برزو",
         "ارجمند"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T19:15:17.064Z",
+      "completedAt": "2026-12-26T20:34:41.424Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T19:15:17.064Z"
+      "lastRefreshAt": "2026-12-26T20:34:41.424Z"
     },
     "احسان کرمی هفت خط برزو ارجمند ترسو نقاب دوگانه مهاجرت افتاد": {
       "query": "احسان کرمی هفت‌خط، برزو ارجمند ترسو؛ نقاب دوگانه مهاجرت افتاد!",
       "normalized": "احسان کرمی هفت خط برزو ارجمند ترسو نقاب دوگانه مهاجرت افتاد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-26T17:54:10.714Z",
-      "lastAttemptAt": "2026-12-26T19:15:17.064Z",
+      "lastAttemptAt": "2026-12-26T20:34:41.424Z",
       "lastError": null,
       "trendTitle": "برزو ارجمند",
       "trendTraffic": 100,
@@ -21513,22 +21470,22 @@
         "برزو",
         "ارجمند"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T19:15:17.064Z",
+      "completedAt": "2026-12-26T20:34:41.424Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T19:15:17.064Z"
+      "lastRefreshAt": "2026-12-26T20:34:41.424Z"
     },
     "مهمانی عجیب و غریب احسان کرمی و دوستان در آمریکا عکس": {
       "query": "مهمانی عجیب و غریب احسان کرمی و دوستان در آمریکا+عکس",
       "normalized": "مهمانی عجیب و غریب احسان کرمی و دوستان در آمریکا عکس",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-26T17:54:10.714Z",
-      "lastAttemptAt": "2026-12-26T19:15:17.064Z",
+      "lastAttemptAt": "2026-12-26T20:34:41.424Z",
       "lastError": null,
       "trendTitle": "برزو ارجمند",
       "trendTraffic": 100,
@@ -21537,12 +21494,12 @@
         "برزو",
         "ارجمند"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T19:15:17.064Z",
+      "completedAt": "2026-12-26T20:34:41.424Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T19:15:17.064Z"
+      "lastRefreshAt": "2026-12-26T20:34:41.424Z"
     },
     "ابلاغیه افزایش بن کارگری": {
       "query": "ابلاغیه افزایش بن کارگری",
@@ -21584,7 +21541,7 @@
       "trendKeywords": [
         "مارادونا"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T19:34:47.301Z",
@@ -21607,7 +21564,7 @@
       "trendKeywords": [
         "مارادونا"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T19:34:47.301Z",
@@ -21630,7 +21587,7 @@
       "trendKeywords": [
         "مارادونا"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T19:34:47.301Z",
@@ -21717,12 +21674,12 @@
       "lastAttemptAt": "2026-12-26T20:14:41.359Z",
       "lastError": null,
       "trendTitle": "کشتی",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sat, 26 Dec 2026 10:10:00 -0800",
       "trendKeywords": [
         "کشتی"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T20:14:41.359Z",
@@ -21740,12 +21697,12 @@
       "lastAttemptAt": "2026-12-26T20:14:41.359Z",
       "lastError": null,
       "trendTitle": "کشتی",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sat, 26 Dec 2026 10:10:00 -0800",
       "trendKeywords": [
         "کشتی"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T20:14:41.359Z",
@@ -21790,7 +21747,7 @@
         "سینمایی",
         "لنگرگاه"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T20:14:41.361Z",
@@ -21814,7 +21771,7 @@
         "سینمایی",
         "لنگرگاه"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T20:14:41.361Z",
@@ -21838,7 +21795,7 @@
         "سینمایی",
         "لنگرگاه"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T19:55:35.668Z",
@@ -21914,25 +21871,28 @@
     "4k epl streams premier league soccer live stream from anywhere": {
       "query": "4k^EPL Streams: Premier League Soccer Live Stream From Anywhere",
       "normalized": "4k epl streams premier league soccer live stream from anywhere",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-26T18:53:38.765Z",
-      "lastAttemptAt": "2026-12-26T18:54:28.065Z",
+      "lastAttemptAt": "2026-12-26T20:34:41.424Z",
       "lastError": null,
-      "trendTitle": "hull vs liverpool",
+      "trendTitle": "newcastle vs man city",
       "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 26 Dec 2026 09:00:00 -0800",
+      "trendPublishedAt": "Sat, 26 Dec 2026 11:30:00 -0800",
       "trendKeywords": [
-        "hull",
+        "newcastle",
         "vs",
-        "liverpool"
+        "man",
+        "city"
       ],
-      "lastTrendSeenAt": "2026-12-26T19:34:02.711Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T18:54:28.065Z"
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T20:34:41.424Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T20:34:41.424Z"
     },
     "نیکی کریمی": {
       "query": "نیکی کریمی",
@@ -21951,7 +21911,7 @@
         "نیکی",
         "کریمی"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T20:14:41.358Z",
@@ -21961,23 +21921,25 @@
     "نقی معمولی": {
       "query": "نقی معمولی",
       "normalized": "نقی معمولی",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 261,
+      "pagesFetched": 21,
+      "videosSeen": 349,
       "createdAt": "2026-12-26T19:14:10.153Z",
-      "lastAttemptAt": "2026-12-26T19:15:17.076Z",
+      "lastAttemptAt": "2026-12-26T20:34:41.427Z",
       "lastError": null,
       "trendTitle": "کشتی",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sat, 26 Dec 2026 10:10:00 -0800",
       "trendKeywords": [
         "کشتی"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T19:15:17.076Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T20:34:41.427Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T20:34:41.427Z"
     },
     "gooool hull city vs liverpool llive free tv": {
       "query": "Gooool++Hull City vs Liverpool Llive free tv",
@@ -22005,12 +21967,12 @@
     "لیورپول": {
       "query": "لیورپول",
       "normalized": "لیورپول",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 281,
+      "pagesFetched": 21,
+      "videosSeen": 370,
       "createdAt": "2026-12-26T19:14:10.154Z",
-      "lastAttemptAt": "2026-12-26T19:15:17.084Z",
+      "lastAttemptAt": "2026-12-26T20:34:41.431Z",
       "lastError": null,
       "trendTitle": "لیورپول",
       "trendTraffic": 2000,
@@ -22018,20 +21980,22 @@
       "trendKeywords": [
         "لیورپول"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T19:15:17.084Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T20:34:41.431Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T20:34:41.431Z"
     },
     "هال سیتی مرموزترین تیم لیگ برتر 49 کارت زرد بدون اخراج": {
       "query": "هال سیتی، مرموزترین تیم لیگ برتر؛ 49 کارت زرد، بدون اخراج",
       "normalized": "هال سیتی مرموزترین تیم لیگ برتر 49 کارت زرد بدون اخراج",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-26T19:14:10.154Z",
-      "lastAttemptAt": "2026-12-26T19:15:17.084Z",
+      "lastAttemptAt": "2026-12-26T20:34:41.431Z",
       "lastError": null,
       "trendTitle": "لیورپول",
       "trendTraffic": 2000,
@@ -22039,10 +22003,12 @@
       "trendKeywords": [
         "لیورپول"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T19:15:17.084Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T20:34:41.431Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T20:34:41.431Z"
     },
     "ترکیب احتمالی هال و لیورپول ببرها علیه ایرائولا": {
       "query": "ترکیب احتمالی هال و لیورپول | ببرها علیه ایرائولا",
@@ -22084,7 +22050,7 @@
         "منچستر",
         "سیتی"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T19:55:35.671Z"
@@ -22108,7 +22074,7 @@
         "منچستر",
         "سیتی"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T19:55:35.671Z"
@@ -22132,7 +22098,7 @@
         "منچستر",
         "سیتی"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T19:55:35.671Z"
@@ -22169,7 +22135,7 @@
       "lastAttemptAt": "2026-12-26T20:14:41.361Z",
       "lastError": null,
       "trendTitle": "newcastle vs man city",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sat, 26 Dec 2026 11:30:00 -0800",
       "trendKeywords": [
         "newcastle",
@@ -22177,7 +22143,7 @@
         "man",
         "city"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T20:14:41.361Z"
@@ -22248,7 +22214,7 @@
         "۱۸",
         "عیار"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T20:14:41.363Z"
@@ -22271,7 +22237,7 @@
         "۱۸",
         "عیار"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T20:14:41.363Z"
@@ -22294,7 +22260,7 @@
         "۱۸",
         "عیار"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T20:14:41.363Z"
@@ -22315,7 +22281,7 @@
       "trendKeywords": [
         "لیورپول"
       ],
-      "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T20:14:41.363Z"
@@ -22340,7 +22306,7 @@
         "city"
       ],
       "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-26T20:14:41.363Z"
     },
@@ -22364,9 +22330,33 @@
         "city"
       ],
       "lastTrendSeenAt": "2026-12-26T20:14:06.568Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-26T20:14:41.363Z"
+    },
+    "livestreaming newcastle vs man city live free premier league match on 26 december 2026": {
+      "query": "LIVESTREAMING:Newcastle vs. Man City LIVE Free (Premier League) Match On 26. December. 2026",
+      "normalized": "livestreaming newcastle vs man city live free premier league match on 26 december 2026",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T20:34:07.011Z",
+      "lastAttemptAt": "2026-12-26T20:34:41.431Z",
+      "lastError": null,
+      "trendTitle": "newcastle vs man city",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sat, 26 Dec 2026 11:30:00 -0800",
+      "trendKeywords": [
+        "newcastle",
+        "vs",
+        "man",
+        "city"
+      ],
+      "lastTrendSeenAt": "2026-12-26T20:34:07.011Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T20:34:41.431Z"
     }
   },
   "items": {
@@ -59867,78 +59857,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-10T04:06:05.992Z"
     },
-    "AISz4j7": {
-      "video_code": "AISz4j7",
-      "title": "گیم پلی / فوتبال / لیورپول / نیما تکیدو / سریال هندی / سریال پاکستانی",
-      "sender_name": "مهدی ۱۲",
-      "category_id": 3,
-      "duration": 16,
-      "visit_count": 55,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-26T19:14:56.267Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-10T03:05:53.442Z",
-          "value": 47
-        },
-        {
-          "at": "2026-12-12T17:06:09.277Z",
-          "value": 49
-        },
-        {
-          "at": "2026-12-17T15:05:39.027Z",
-          "value": 50
-        },
-        {
-          "at": "2026-12-26T19:14:56.267Z",
-          "value": 55
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "باشگاه فوتبال لیورپول",
-          "trendTitle": "باشگاه فوتبال لیورپول",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 9 Dec 2026 13:50:00 -0800",
-          "trendKeywords": [
-            "باشگاه",
-            "فوتبال",
-            "لیورپول"
-          ],
-          "page": 1
-        },
-        {
-          "query": "لیورپول",
-          "trendTitle": "لیورپول",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sat, 12 Dec 2026 08:40:00 -0800",
-          "trendKeywords": [
-            "لیورپول"
-          ],
-          "page": 1
-        },
-        {
-          "query": "فوتبال",
-          "trendTitle": "فوتبال",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Thu, 17 Dec 2026 06:40:00 -0800",
-          "trendKeywords": [
-            "فوتبال"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-26T19:15:17.077Z",
-      "commentMetricHistory": []
-    },
     "CMuUNmE": {
       "video_code": "CMuUNmE",
       "title": "ایام فاطمیه تسلیت و تعزیت باد…",
@@ -86701,74 +86619,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-18T02:45:18.934Z",
-      "commentMetricHistory": []
-    },
-    "odxSJFk": {
-      "video_code": "odxSJFk",
-      "title": "فیلم/ خلاصه بازی اورتون ۱ - ۱ لیورپول",
-      "sender_name": "امیرسالم",
-      "category_id": 11,
-      "duration": 296,
-      "visit_count": 55,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-26T19:14:56.267Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T03:17:16.987Z",
-          "value": 38
-        },
-        {
-          "at": "2026-12-18T01:25:14.782Z",
-          "value": 49
-        },
-        {
-          "at": "2026-12-26T19:14:56.267Z",
-          "value": 55
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بازی injustice",
-          "trendTitle": "بازی injustice 3",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 12 Dec 2026 12:00:00 -0800",
-          "trendKeywords": [
-            "بازی",
-            "injustice"
-          ],
-          "page": 2
-        },
-        {
-          "query": "بازی امشب",
-          "trendTitle": "بازی امشب",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Thu, 17 Dec 2026 12:00:00 -0800",
-          "trendKeywords": [
-            "بازی",
-            "امشب"
-          ],
-          "page": 5
-        },
-        {
-          "query": "لیورپول",
-          "trendTitle": "لیورپول",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sat, 26 Dec 2026 10:40:00 -0800",
-          "trendKeywords": [
-            "لیورپول"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-26T19:15:17.077Z",
       "commentMetricHistory": []
     },
     "oFXeOzh": {
@@ -265040,8 +264890,84 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-26T20:14:41.360Z"
+    },
+    "BuDggj4": {
+      "video_code": "BuDggj4",
+      "title": "گدابازی حاج نقی معمولی درآوردن سوغاتی",
+      "sender_name": "Jamahid Edalat",
+      "category_id": 6,
+      "duration": 58,
+      "visit_count": 119,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-26T20:34:34.312Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-26T20:34:34.312Z",
+          "value": 119
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "نقی معمولی",
+          "trendTitle": "کشتی",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Sat, 26 Dec 2026 10:10:00 -0800",
+          "trendKeywords": [
+            "کشتی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-26T20:34:41.424Z"
+    },
+    "AncrgUs": {
+      "video_code": "AncrgUs",
+      "title": "گل اول هال سیتی به لیورپول توسط ایگان",
+      "sender_name": "شیرزاد TV",
+      "category_id": 11,
+      "duration": 37,
+      "visit_count": 1,
+      "create_date": " نیم ساعت پیش",
+      "styled_create_date": " نیم ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-26T20:34:35.183Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-26T20:34:35.183Z",
+          "value": 1
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "لیورپول",
+          "trendTitle": "لیورپول",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Sat, 26 Dec 2026 10:40:00 -0800",
+          "trendKeywords": [
+            "لیورپول"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-26T20:34:41.427Z"
     }
   },
-  "totalPagesFetched": 79099,
-  "totalVideosSeen": 973400
+  "totalPagesFetched": 79126,
+  "totalVideosSeen": 973713
 }
