@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T12:58:29.221Z",
+  "updatedAt": "2026-12-26T13:06:30.280Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27474,12 +27474,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 20,
-      "nextAttemptAt": "2026-12-26T12:49:34.280Z",
+      "attempts": 22,
+      "nextAttemptAt": "2026-12-26T19:06:30.280Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T06:49:34.280Z"
+      "processedAt": "2026-12-26T13:06:30.280Z"
     },
     {
       "code": "24GZqX2",
@@ -32460,41 +32460,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T12:58:29.221Z",
+    "at": "2026-12-26T13:06:30.280Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T13:37:13.485Z",
-      "remainingMs": 2348542,
+      "remainingMs": 1864215,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T12:57:13.485Z",
         "nextAllowedAt": "2026-12-26T13:37:13.485Z",
-        "remainingMs": 2348542
+        "remainingMs": 1864215
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "JAuSFzP",
-      "title": "بنیامین گیمینگ قسمت جدید چالش بازی سرگرمی مسابقه",
-      "playlist": "بازی بازی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
