@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T19:00:51.788Z",
+  "updatedAt": "2026-12-26T19:07:52.640Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27474,12 +27474,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 22,
-      "nextAttemptAt": "2026-12-26T19:06:30.280Z",
+      "attempts": 24,
+      "nextAttemptAt": "2026-12-27T01:07:52.640Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T13:06:30.280Z"
+      "processedAt": "2026-12-26T19:07:52.640Z"
     },
     {
       "code": "24GZqX2",
@@ -32611,37 +32611,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-26T18:22:46.987Z"
+    },
+    {
+      "code": "EKwPFrY",
+      "title": "آماده سازی خوراک های سنتی با موسیقی لری",
+      "description": "در این ویدئو می‌توانید تماشای فرآیند آماده‌سازی یک لقمه خوشمزه و اصیل را به همراه آهنگ‌های زیبای لری مشاهده کنید که تجربه‌ای متفاوت از لذت غذا و موسیقی را به شما هدیه می‌دهد\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آماده سازی خوراک های سنتی با موسیقی لری",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T19:06:54.778Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798312014778,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-26T19:07:50.506Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T19:00:51.788Z",
+    "at": "2026-12-26T19:07:52.640Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T19:01:53.736Z",
-      "remainingMs": 84468,
+      "nextAllowedAt": "2026-12-26T19:46:54.778Z",
+      "remainingMs": 2365993,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T18:21:53.736Z",
-        "nextAllowedAt": "2026-12-26T19:01:53.736Z",
-        "remainingMs": 84468
+        "lastOperationAt": "2026-12-26T19:06:54.778Z",
+        "nextAllowedAt": "2026-12-26T19:46:54.778Z",
+        "remainingMs": 2365993
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "EKwPFrY",
+      "title": "آماده سازی خوراک های سنتی با موسیقی لری",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
