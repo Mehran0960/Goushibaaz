@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-25T23:46:45.444Z",
+  "updatedAt": "2026-12-26T00:00:02.671Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -32017,36 +32017,65 @@
       "playlistId": "1733398116096036",
       "lastError": null,
       "processedAt": "2026-12-25T23:19:32.676Z"
+    },
+    {
+      "code": "qAMwPhD",
+      "title": "طنز و خنده دار هوش مصنوعی خر تو هوش مصنوعی هم هی خره",
+      "description": "این ویدئو دربارهٔ «طنز و خنده دار هوش مصنوعی خر تو هوش مصنوعی هم هی خره 🤣🫢» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلیپ طنز و خنده دار هوش مصنوعی 😂🤣🤣🤣 خر تو هوش مصنوعی هم هی خره🤣🫢",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-25T23:59:05.206Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798243145206,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
+      "lastError": null,
+      "processedAt": "2026-12-26T00:00:02.670Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-25T23:46:45.444Z",
-    "result": "no_pending_video",
+    "at": "2026-12-26T00:00:02.671Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-25T23:58:36.887Z",
-      "remainingMs": 731064,
+      "nextAllowedAt": "2026-12-26T00:39:05.206Z",
+      "remainingMs": 2364044,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-25T23:18:36.887Z",
-        "nextAllowedAt": "2026-12-25T23:58:36.887Z",
-        "remainingMs": 731064
+        "lastOperationAt": "2026-12-25T23:59:05.206Z",
+        "nextAllowedAt": "2026-12-26T00:39:05.206Z",
+        "remainingMs": 2364044
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "qAMwPhD",
+      "title": "طنز و خنده دار هوش مصنوعی خر تو هوش مصنوعی هم هی خره",
+      "playlist": "طنز و سرگرمی",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
