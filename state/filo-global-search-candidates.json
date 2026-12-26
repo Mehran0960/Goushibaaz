@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-26T05:34:34.189Z",
-  "trendsFetchedAt": "2026-12-26T05:34:03.124Z",
+  "updatedAt": "2026-12-26T05:54:35.648Z",
+  "trendsFetchedAt": "2026-12-26T05:54:06.282Z",
   "trends": [
     {
       "title": "وضعیت تعطیلی مدارس فردا",
@@ -11,32 +11,18 @@
         "تعطیلی",
         "مدارس"
       ],
-      "traffic": 5000,
+      "traffic": 2000,
       "publishedAt": "Fri, 25 Dec 2026 19:10:00 -0800",
-      "ageHours": 2.4
+      "ageHours": 2.7
     },
     {
-      "title": "آلودگی هوای تهران",
+      "title": "وام",
       "keywords": [
-        "آلودگی",
-        "هوای",
-        "تهران"
+        "وام"
       ],
-      "traffic": 1000,
-      "publishedAt": "Fri, 25 Dec 2026 19:20:00 -0800",
-      "ageHours": 2.2
-    },
-    {
-      "title": "طرح زوج و فرد تهران امروز",
-      "keywords": [
-        "طرح",
-        "زوج",
-        "فرد",
-        "تهران"
-      ],
-      "traffic": 500,
-      "publishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
-      "ageHours": 0.4
+      "traffic": 2000,
+      "publishedAt": "Fri, 25 Dec 2026 17:50:00 -0800",
+      "ageHours": 4.1
     },
     {
       "title": "نتیجه مسابقه امیر علی اکبری امروز",
@@ -47,9 +33,9 @@
         "علی",
         "اکبری"
       ],
-      "traffic": 500,
+      "traffic": 1000,
       "publishedAt": "Fri, 25 Dec 2026 18:10:00 -0800",
-      "ageHours": 3.4
+      "ageHours": 3.7
     },
     {
       "title": "اوشین",
@@ -58,7 +44,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 25 Dec 2026 19:40:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.2
     },
     {
       "title": "ساعت کاری بانک ها",
@@ -69,7 +55,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 25 Dec 2026 19:40:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.2
     },
     {
       "title": "تعطیلی مدارس",
@@ -79,7 +65,19 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
-      "ageHours": 2.7
+      "ageHours": 3.1
+    },
+    {
+      "title": "طرح زوج و فرد تهران امروز",
+      "keywords": [
+        "طرح",
+        "زوج",
+        "فرد",
+        "تهران"
+      ],
+      "traffic": 100,
+      "publishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
+      "ageHours": 0.7
     },
     {
       "title": "جورجینا",
@@ -88,7 +86,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 25 Dec 2026 20:20:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     }
   ],
   "queries": {
@@ -285,7 +283,7 @@
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.581Z",
@@ -447,29 +445,6 @@
       "completedAt": "2026-12-24T04:15:03.950Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-24T04:15:03.950Z"
-    },
-    "مسکن": {
-      "query": "مسکن",
-      "normalized": "مسکن",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 26,
-      "videosSeen": 459,
-      "createdAt": "2026-12-22T04:19:13.567Z",
-      "lastAttemptAt": "2026-12-23T04:34:49.791Z",
-      "lastError": null,
-      "trendTitle": "مسکن",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 22 Dec 2026 19:50:00 -0800",
-      "trendKeywords": [
-        "مسکن"
-      ],
-      "lastTrendSeenAt": "2026-12-23T05:34:36.148Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T04:34:49.791Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T04:34:49.791Z"
     },
     "اخبار روز": {
       "query": "اخبار روز",
@@ -660,7 +635,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.587Z",
       "refreshOnly": false,
@@ -1080,27 +1055,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-23T05:54:57.792Z"
     },
-    "ایران": {
-      "query": "ایران",
-      "normalized": "ایران",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 225,
-      "createdAt": "2026-12-23T04:34:05.959Z",
-      "lastAttemptAt": "2026-12-23T04:34:49.801Z",
-      "lastError": null,
-      "trendTitle": "ایران",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Tue, 22 Dec 2026 20:00:00 -0800",
-      "trendKeywords": [
-        "ایران"
-      ],
-      "lastTrendSeenAt": "2026-12-23T05:34:36.147Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T04:34:49.801Z"
-    },
     "ترامپ در دیدار با آیزنکوت برنامه فوری برای اقدام نظامی علیه ایران نداریم": {
       "query": "ترامپ در دیدار با آیزنکوت: برنامه فوری برای اقدام نظامی علیه ایران نداریم",
       "normalized": "ترامپ در دیدار با آیزنکوت برنامه فوری برای اقدام نظامی علیه ایران نداریم",
@@ -1124,27 +1078,6 @@
       "completedAt": "2026-12-23T05:54:57.792Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-23T05:54:57.792Z"
-    },
-    "زنده ترامپ پس از دیدار با آیزنکوت درباره ایران برنامه فوری نداریم": {
-      "query": "زنده - ترامپ پس از دیدار با آیزنکوت: درباره ایران برنامه فوری نداریم",
-      "normalized": "زنده ترامپ پس از دیدار با آیزنکوت درباره ایران برنامه فوری نداریم",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T04:34:05.959Z",
-      "lastAttemptAt": "2026-12-23T04:34:49.801Z",
-      "lastError": null,
-      "trendTitle": "ایران",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Tue, 22 Dec 2026 20:00:00 -0800",
-      "trendKeywords": [
-        "ایران"
-      ],
-      "lastTrendSeenAt": "2026-12-23T05:34:36.147Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T04:34:49.801Z"
     },
     "امروز تعطیل است": {
       "query": "امروز تعطیل است",
@@ -1423,96 +1356,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-23T06:35:18.576Z"
     },
-    "ترامپ در دیدار با آیزنکوت برنامه فوری برای اقدام علیه ایران نداریم": {
-      "query": "ترامپ در دیدار با آیزنکوت: برنامه فوری برای اقدام علیه ایران نداریم",
-      "normalized": "ترامپ در دیدار با آیزنکوت برنامه فوری برای اقدام علیه ایران نداریم",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T05:34:36.147Z",
-      "lastAttemptAt": "2026-12-23T05:35:19.793Z",
-      "lastError": null,
-      "trendTitle": "ایران",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Tue, 22 Dec 2026 20:00:00 -0800",
-      "trendKeywords": [
-        "ایران"
-      ],
-      "lastTrendSeenAt": "2026-12-23T05:34:36.147Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T05:35:19.793Z"
-    },
-    "بی بی سی فارسی": {
-      "query": "بی بی سی فارسی",
-      "normalized": "بی بی سی فارسی",
-      "nextPage": 18,
-      "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 263,
-      "createdAt": "2026-12-23T05:34:36.148Z",
-      "lastAttemptAt": "2026-12-23T05:35:19.804Z",
-      "lastError": null,
-      "trendTitle": "بی بی سی فارسی",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 22 Dec 2026 20:10:00 -0800",
-      "trendKeywords": [
-        "بی",
-        "سی",
-        "فارسی"
-      ],
-      "lastTrendSeenAt": "2026-12-23T05:34:36.148Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T05:35:19.804Z"
-    },
-    "بی سی فارسی": {
-      "query": "بی سی فارسی",
-      "normalized": "بی سی فارسی",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 242,
-      "createdAt": "2026-12-23T05:34:36.148Z",
-      "lastAttemptAt": "2026-12-23T05:35:19.814Z",
-      "lastError": null,
-      "trendTitle": "بی بی سی فارسی",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 22 Dec 2026 20:10:00 -0800",
-      "trendKeywords": [
-        "بی",
-        "سی",
-        "فارسی"
-      ],
-      "lastTrendSeenAt": "2026-12-23T05:34:36.148Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T05:35:19.814Z"
-    },
-    "عامل های هوش مصنوعی چه هستند و چرا کارشناسان را نگران کرده اند": {
-      "query": "عامل‌های هوش مصنوعی چه هستند و چرا کارشناسان را نگران کرده‌اند؟",
-      "normalized": "عامل های هوش مصنوعی چه هستند و چرا کارشناسان را نگران کرده اند",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T05:34:36.148Z",
-      "lastAttemptAt": "2026-12-23T05:35:19.814Z",
-      "lastError": null,
-      "trendTitle": "بی بی سی فارسی",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 22 Dec 2026 20:10:00 -0800",
-      "trendKeywords": [
-        "بی",
-        "سی",
-        "فارسی"
-      ],
-      "lastTrendSeenAt": "2026-12-23T05:34:36.148Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T05:35:19.814Z"
-    },
     "کارگران کم درآمد با قسط ماهانه 3 میلیون تومانی خانه دار می شوند": {
       "query": "کارگران کم درآمد با قسط ماهانه 3 میلیون تومانی خانه‌دار می‌شوند",
       "normalized": "کارگران کم درآمد با قسط ماهانه 3 میلیون تومانی خانه دار می شوند",
@@ -1537,27 +1380,6 @@
       "completedAt": "2026-12-23T08:15:39.609Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-23T08:15:39.609Z"
-    },
-    "بنیاد مسکن تسهیلات مسکن روستایی به ۷۵۰ میلیون تومان افزایش می یابد": {
-      "query": "بنیاد مسکن: تسهیلات مسکن روستایی به ۷۵۰ میلیون تومان افزایش می یابد",
-      "normalized": "بنیاد مسکن تسهیلات مسکن روستایی به ۷۵۰ میلیون تومان افزایش می یابد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T05:34:36.148Z",
-      "lastAttemptAt": "2026-12-23T05:35:19.814Z",
-      "lastError": null,
-      "trendTitle": "مسکن",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Tue, 22 Dec 2026 19:50:00 -0800",
-      "trendKeywords": [
-        "مسکن"
-      ],
-      "lastTrendSeenAt": "2026-12-23T05:34:36.148Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T05:35:19.814Z"
     },
     "تقویم دی ماه": {
       "query": "تقویم دی ماه",
@@ -16205,7 +16027,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.587Z",
       "refreshOnly": false,
@@ -16230,7 +16052,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.587Z",
       "refreshOnly": false,
@@ -18624,14 +18446,14 @@
       "lastAttemptAt": "2026-12-26T05:14:37.587Z",
       "lastError": null,
       "trendTitle": "وضعیت تعطیلی مدارس فردا",
-      "trendTraffic": 5000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Fri, 25 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "وضعیت",
         "تعطیلی",
         "مدارس"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.587Z",
@@ -21174,7 +20996,7 @@
         "تعطیلی",
         "مدارس"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:34:32.746Z",
@@ -21336,7 +21158,7 @@
       "lastAttemptAt": "2026-12-26T05:34:32.747Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
-      "trendTraffic": 500,
+      "trendTraffic": 100,
       "trendPublishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
         "طرح",
@@ -21344,7 +21166,7 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:34:32.747Z",
@@ -21824,13 +21646,13 @@
       "lastAttemptAt": "2026-12-26T05:14:37.592Z",
       "lastError": null,
       "trendTitle": "وام",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Fri, 25 Dec 2026 17:50:00 -0800",
       "trendKeywords": [
         "وام"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.592Z",
       "refreshOnly": false,
@@ -21868,13 +21690,13 @@
       "lastAttemptAt": "2026-12-26T05:14:37.592Z",
       "lastError": null,
       "trendTitle": "وام",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Fri, 25 Dec 2026 17:50:00 -0800",
       "trendKeywords": [
         "وام"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.592Z",
       "refreshOnly": false,
@@ -21891,7 +21713,7 @@
       "lastAttemptAt": "2026-12-26T05:34:32.747Z",
       "lastError": null,
       "trendTitle": "نتیجه مسابقه امیر علی اکبری امروز",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Fri, 25 Dec 2026 18:10:00 -0800",
       "trendKeywords": [
         "نتیجه",
@@ -21900,7 +21722,7 @@
         "علی",
         "اکبری"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:34:32.747Z",
@@ -21918,7 +21740,7 @@
       "lastAttemptAt": "2026-12-26T05:34:32.747Z",
       "lastError": null,
       "trendTitle": "نتیجه مسابقه امیر علی اکبری امروز",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Fri, 25 Dec 2026 18:10:00 -0800",
       "trendKeywords": [
         "نتیجه",
@@ -21927,7 +21749,7 @@
         "علی",
         "اکبری"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:34:32.747Z",
@@ -21945,7 +21767,7 @@
       "lastAttemptAt": "2026-12-26T05:34:32.747Z",
       "lastError": null,
       "trendTitle": "نتیجه مسابقه امیر علی اکبری امروز",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Fri, 25 Dec 2026 18:10:00 -0800",
       "trendKeywords": [
         "نتیجه",
@@ -21954,7 +21776,7 @@
         "علی",
         "اکبری"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:34:32.747Z",
@@ -22102,13 +21924,13 @@
       "lastAttemptAt": "2026-12-26T05:14:37.592Z",
       "lastError": null,
       "trendTitle": "وام",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Fri, 25 Dec 2026 17:50:00 -0800",
       "trendKeywords": [
         "وام"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.592Z",
       "refreshOnly": false,
@@ -22117,48 +21939,52 @@
     "وضعیت تعطیلی مدارس فردا": {
       "query": "وضعیت تعطیلی مدارس فردا",
       "normalized": "وضعیت تعطیلی مدارس فردا",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 15,
+      "pagesFetched": 5,
+      "videosSeen": 30,
       "createdAt": "2026-12-26T04:34:24.352Z",
-      "lastAttemptAt": "2026-12-26T04:35:13.530Z",
+      "lastAttemptAt": "2026-12-26T05:54:33.735Z",
       "lastError": null,
       "trendTitle": "وضعیت تعطیلی مدارس فردا",
-      "trendTraffic": 5000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Fri, 25 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "وضعیت",
         "تعطیلی",
         "مدارس"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T04:35:13.530Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T05:54:33.735Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T05:54:33.735Z"
     },
     "وضعیت تعطیلی مدارس": {
       "query": "وضعیت تعطیلی مدارس",
       "normalized": "وضعیت تعطیلی مدارس",
-      "nextPage": 12,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 11,
-      "videosSeen": 168,
+      "pagesFetched": 16,
+      "videosSeen": 262,
       "createdAt": "2026-12-26T04:34:24.352Z",
-      "lastAttemptAt": "2026-12-26T04:35:13.535Z",
+      "lastAttemptAt": "2026-12-26T05:54:33.739Z",
       "lastError": null,
       "trendTitle": "وضعیت تعطیلی مدارس فردا",
-      "trendTraffic": 5000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Fri, 25 Dec 2026 19:10:00 -0800",
       "trendKeywords": [
         "وضعیت",
         "تعطیلی",
         "مدارس"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T04:35:13.535Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T05:54:33.739Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T05:54:33.739Z"
     },
     "سقف نوین انتقال پول گزارش و اعلام شد": {
       "query": "سقف نوین انتقال پول گزارش و اعلام شد",
@@ -22232,12 +22058,12 @@
     "ساعت کاری بانک ها": {
       "query": "ساعت کاری بانک ها",
       "normalized": "ساعت کاری بانک ها",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 6,
+      "pagesFetched": 5,
+      "videosSeen": 12,
       "createdAt": "2026-12-26T04:34:24.352Z",
-      "lastAttemptAt": "2026-12-26T04:35:13.535Z",
+      "lastAttemptAt": "2026-12-26T05:54:33.739Z",
       "lastError": null,
       "trendTitle": "ساعت کاری بانک ها",
       "trendTraffic": 200,
@@ -22247,20 +22073,22 @@
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T04:35:13.535Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T05:54:33.739Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T05:54:33.739Z"
     },
     "ساعت کاری بانک": {
       "query": "ساعت کاری بانک",
       "normalized": "ساعت کاری بانک",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 6,
-      "videosSeen": 94,
+      "pagesFetched": 11,
+      "videosSeen": 188,
       "createdAt": "2026-12-26T04:34:24.352Z",
-      "lastAttemptAt": "2026-12-26T04:35:13.538Z",
+      "lastAttemptAt": "2026-12-26T05:54:33.744Z",
       "lastError": null,
       "trendTitle": "ساعت کاری بانک ها",
       "trendTraffic": 200,
@@ -22270,10 +22098,12 @@
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T04:35:13.538Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T05:54:33.744Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T05:54:33.744Z"
     },
     "بازگشت به کار ۱۰۰ درصدی کارکنان دستگاه های اجرایی استان سمنان از شنبه": {
       "query": "بازگشت به‌کار ۱۰۰ درصدی کارکنان دستگاه‌های اجرایی استان سمنان از شنبه",
@@ -22301,12 +22131,12 @@
     "اوشین": {
       "query": "اوشین",
       "normalized": "اوشین",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 271,
+      "pagesFetched": 21,
+      "videosSeen": 370,
       "createdAt": "2026-12-26T04:34:24.352Z",
-      "lastAttemptAt": "2026-12-26T04:35:13.543Z",
+      "lastAttemptAt": "2026-12-26T05:54:33.747Z",
       "lastError": null,
       "trendTitle": "اوشین",
       "trendTraffic": 200,
@@ -22314,20 +22144,22 @@
       "trendKeywords": [
         "اوشین"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T04:35:13.543Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T05:54:33.747Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T05:54:33.747Z"
     },
     "پخش مجدد اوشین از نتفلیکس ژاپن از نوستالژی دهه شصتی ها تا سانسور و افسانه تغییر داستان در تلویزیون ایران": {
       "query": "پخش مجدد «اوشین» از نتفلیکس ژاپن؛ از نوستالژی دهه شصتی‌ها تا سانسور و افسانه تغییر داستان در تلویزیون ایران",
       "normalized": "پخش مجدد اوشین از نتفلیکس ژاپن از نوستالژی دهه شصتی ها تا سانسور و افسانه تغییر داستان در تلویزیون ایران",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-26T04:34:24.352Z",
-      "lastAttemptAt": "2026-12-26T04:35:13.543Z",
+      "lastAttemptAt": "2026-12-26T05:54:33.747Z",
       "lastError": null,
       "trendTitle": "اوشین",
       "trendTraffic": 200,
@@ -22335,20 +22167,22 @@
       "trendKeywords": [
         "اوشین"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T04:35:13.543Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T05:54:33.747Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T05:54:33.747Z"
     },
     "پخش جهانی سال های دور از خانه روایت بدون سانسور اوشین آغاز می شود": {
       "query": "پخش جهانی سال‌های دور از خانه؛ روایت بدون سانسور اوشین آغاز می‌شود",
       "normalized": "پخش جهانی سال های دور از خانه روایت بدون سانسور اوشین آغاز می شود",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-26T04:34:24.352Z",
-      "lastAttemptAt": "2026-12-26T04:35:13.543Z",
+      "lastAttemptAt": "2026-12-26T05:54:33.747Z",
       "lastError": null,
       "trendTitle": "اوشین",
       "trendTraffic": 200,
@@ -22356,10 +22190,12 @@
       "trendKeywords": [
         "اوشین"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T04:35:13.543Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-26T05:54:33.747Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-26T05:54:33.747Z"
     },
     "برترینها": {
       "query": "برترینها",
@@ -22420,7 +22256,7 @@
       "trendKeywords": [
         "جورجینا"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T05:14:37.601Z"
@@ -22462,7 +22298,7 @@
       "trendKeywords": [
         "جورجینا"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T05:14:37.601Z"
@@ -22478,7 +22314,7 @@
       "lastAttemptAt": "2026-12-26T05:34:32.747Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
-      "trendTraffic": 500,
+      "trendTraffic": 100,
       "trendPublishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
         "طرح",
@@ -22486,7 +22322,7 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T05:34:32.747Z"
@@ -22502,7 +22338,7 @@
       "lastAttemptAt": "2026-12-26T05:34:32.748Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
-      "trendTraffic": 500,
+      "trendTraffic": 100,
       "trendPublishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
         "طرح",
@@ -22510,7 +22346,7 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T05:34:32.748Z"
@@ -22532,7 +22368,7 @@
         "تعطیلی",
         "مدارس"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T05:34:32.748Z"
@@ -22554,7 +22390,7 @@
         "تعطیلی",
         "مدارس"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T05:34:32.748Z"
@@ -22575,7 +22411,7 @@
       "trendKeywords": [
         "جورجینا"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "lastTrendSeenAt": "2026-12-26T05:54:06.769Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T05:34:32.748Z"
@@ -247670,16 +247506,12 @@
       "visit_count": 166,
       "create_date": "پریروز",
       "styled_create_date": "پریروز",
-      "lastMetricsFetchedAt": "2026-12-26T05:34:22.690Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:54:27.012Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T23:34:31.775Z",
-          "value": 166
-        },
         {
           "at": "2026-12-26T00:34:24.373Z",
           "value": 166
@@ -247698,6 +247530,10 @@
         },
         {
           "at": "2026-12-26T05:34:22.690Z",
+          "value": 166
+        },
+        {
+          "at": "2026-12-26T05:54:27.012Z",
           "value": 166
         }
       ],
@@ -247786,7 +247622,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T05:34:32.743Z"
+      "lastTrendMatchedAt": "2026-12-26T05:54:33.735Z"
     },
     "R0E6M7r": {
       "video_code": "R0E6M7r",
@@ -247797,16 +247633,12 @@
       "visit_count": 107,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-26T05:34:22.690Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:54:27.012Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T23:34:31.775Z",
-          "value": 107
-        },
         {
           "at": "2026-12-26T00:34:24.373Z",
           "value": 107
@@ -247825,6 +247657,10 @@
         },
         {
           "at": "2026-12-26T05:34:22.690Z",
+          "value": 107
+        },
+        {
+          "at": "2026-12-26T05:54:27.012Z",
           "value": 107
         }
       ],
@@ -247913,7 +247749,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T05:34:32.743Z"
+      "lastTrendMatchedAt": "2026-12-26T05:54:33.735Z"
     },
     "0yQxeRS": {
       "video_code": "0yQxeRS",
@@ -247924,16 +247760,12 @@
       "visit_count": 122,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-26T05:34:22.690Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:54:27.012Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T23:34:31.775Z",
-          "value": 121
-        },
         {
           "at": "2026-12-26T00:34:26.775Z",
           "value": 121
@@ -247952,6 +247784,10 @@
         },
         {
           "at": "2026-12-26T05:34:22.690Z",
+          "value": 122
+        },
+        {
+          "at": "2026-12-26T05:54:27.012Z",
           "value": 122
         }
       ],
@@ -248040,7 +247876,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T05:34:32.743Z"
+      "lastTrendMatchedAt": "2026-12-26T05:54:33.735Z"
     },
     "gfRP1tY": {
       "video_code": "gfRP1tY",
@@ -248216,16 +248052,12 @@
       "visit_count": 57,
       "create_date": "2  روز پیش",
       "styled_create_date": "2  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-26T05:34:22.690Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:54:27.012Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T23:34:31.775Z",
-          "value": 57
-        },
         {
           "at": "2026-12-26T00:34:26.775Z",
           "value": 57
@@ -248244,6 +248076,10 @@
         },
         {
           "at": "2026-12-26T05:34:22.690Z",
+          "value": 57
+        },
+        {
+          "at": "2026-12-26T05:54:27.012Z",
           "value": 57
         }
       ],
@@ -248332,7 +248168,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T05:34:32.743Z"
+      "lastTrendMatchedAt": "2026-12-26T05:54:33.735Z"
     },
     "QasJpNk": {
       "video_code": "QasJpNk",
@@ -261984,7 +261820,7 @@
       "visit_count": 148,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-26T04:34:48.725Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:54:27.012Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -261996,6 +261832,10 @@
         },
         {
           "at": "2026-12-26T04:34:48.725Z",
+          "value": 148
+        },
+        {
+          "at": "2026-12-26T05:54:27.012Z",
           "value": 148
         }
       ],
@@ -262028,7 +261868,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T04:35:13.531Z"
+      "lastTrendMatchedAt": "2026-12-26T05:54:33.736Z"
     },
     "u0mUXiV": {
       "video_code": "u0mUXiV",
@@ -265509,6 +265349,6 @@
       "lastTrendMatchedAt": "2026-12-26T05:14:37.583Z"
     }
   },
-  "totalPagesFetched": 77539,
-  "totalVideosSeen": 957034
+  "totalPagesFetched": 77560,
+  "totalVideosSeen": 957342
 }
