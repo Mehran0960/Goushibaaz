@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T04:02:39.598Z",
+  "updatedAt": "2026-12-26T04:06:14.602Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29393,12 +29393,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 16,
-      "nextAttemptAt": "2026-12-26T03:58:39.169Z",
+      "attempts": 18,
+      "nextAttemptAt": "2026-12-26T10:06:14.602Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-25T21:58:39.169Z"
+      "processedAt": "2026-12-26T04:06:14.602Z"
     },
     {
       "code": "53v68cY",
@@ -32174,22 +32174,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T04:02:39.598Z",
+    "at": "2026-12-26T04:06:14.602Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T04:41:44.702Z",
-      "remainingMs": 2367511,
+      "remainingMs": 2151562,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -32198,17 +32198,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T04:01:44.702Z",
         "nextAllowedAt": "2026-12-26T04:41:44.702Z",
-        "remainingMs": 2367511
+        "remainingMs": 2151562
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "oGLDkRW",
-      "title": "طنز هوش مصنوعی از این کلیپا زیاد گذاشتم",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
