@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T11:17:12.012Z",
+  "updatedAt": "2026-12-26T11:31:46.437Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29184,12 +29184,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 18,
-      "nextAttemptAt": "2026-12-26T11:17:14.987Z",
+      "attempts": 20,
+      "nextAttemptAt": "2026-12-26T17:31:46.437Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T05:17:14.987Z"
+      "processedAt": "2026-12-26T11:31:46.437Z"
     },
     {
       "code": "P9MZt1w",
@@ -32391,36 +32391,66 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-26T10:51:22.895Z"
+    },
+    {
+      "code": "HAmvCwU",
+      "title": "نیما تکیدو و گرسنگی با برنامه آشپزی",
+      "description": "نیما تکیدو و نیواد اینونت محمد راوو یوتیوبر فارسی کام تا لام نوب سگ اتراق\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "نیما تکیدو و گرسنگی با برنامه آشپزی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T11:30:54.622Z",
+      "createdAtRaw": "لحظاتی پیش",
+      "priorityMs": 1798284654622,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "حیوانات",
+      "playlistId": "1729702540570702",
+      "lastError": null,
+      "processedAt": "2026-12-26T11:31:44.488Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T11:17:12.012Z",
-    "result": "no_pending_video",
+    "at": "2026-12-26T11:31:46.437Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T11:30:25.045Z",
-      "remainingMs": 812261,
+      "nextAllowedAt": "2026-12-26T12:10:54.622Z",
+      "remainingMs": 2370705,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T10:50:25.045Z",
-        "nextAllowedAt": "2026-12-26T11:30:25.045Z",
-        "remainingMs": 812261
+        "lastOperationAt": "2026-12-26T11:30:54.622Z",
+        "nextAllowedAt": "2026-12-26T12:10:54.622Z",
+        "remainingMs": 2370705
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "HAmvCwU",
+      "title": "نیما تکیدو و گرسنگی با برنامه آشپزی",
+      "playlist": "حیوانات",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
