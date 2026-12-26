@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T13:46:41.415Z",
+  "updatedAt": "2026-12-26T13:50:45.031Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26828,12 +26828,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 20,
-      "nextAttemptAt": "2026-12-26T13:46:16.632Z",
+      "attempts": 22,
+      "nextAttemptAt": "2026-12-26T19:50:45.031Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T07:46:16.632Z"
+      "processedAt": "2026-12-26T13:50:45.031Z"
     },
     {
       "code": "3fSa7JM",
@@ -32482,7 +32482,7 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T13:46:41.415Z",
+    "at": "2026-12-26T13:50:45.031Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
@@ -32497,7 +32497,7 @@
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T14:17:42.273Z",
-      "remainingMs": 1884317,
+      "remainingMs": 1639291,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -32506,7 +32506,7 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T13:37:42.273Z",
         "nextAllowedAt": "2026-12-26T14:17:42.273Z",
-        "remainingMs": 1884317
+        "remainingMs": 1639291
       }
     },
     "playlistCount": 30,
