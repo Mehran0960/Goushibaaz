@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T19:37:35.738Z",
+  "updatedAt": "2026-12-26T19:48:24.535Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27170,12 +27170,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 22,
-      "nextAttemptAt": "2026-12-26T19:38:40.048Z",
+      "attempts": 24,
+      "nextAttemptAt": "2026-12-27T01:48:24.534Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T13:38:40.048Z"
+      "processedAt": "2026-12-26T19:48:24.534Z"
     },
     {
       "code": "7Spvvxf",
@@ -32633,36 +32633,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-26T19:07:50.506Z"
+    },
+    {
+      "code": "XkoL5d0",
+      "title": "آموزش طرز تهیه زرشک پلو مرغ خوشمزه",
+      "description": "در این ویدئو یاد می‌گیرید چطور یک زرشک پلو مرغ اصیل و لذیذ با برنج دانه درشت و زرشک درخشان درست کنید که هر کسی امتحان کند عاشقش شود\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آموزش طرز تهیه زرشک پلو مرغ خوشمزه",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T19:47:28.134Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798314448134,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "عاشقانه",
+      "playlistId": "1732862023354366",
+      "lastError": null,
+      "processedAt": "2026-12-26T19:48:22.660Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T19:37:35.738Z",
-    "result": "no_pending_video",
+    "at": "2026-12-26T19:48:24.535Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T19:46:54.778Z",
-      "remainingMs": 578302,
+      "nextAllowedAt": "2026-12-26T20:27:28.134Z",
+      "remainingMs": 2367363,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T19:06:54.778Z",
-        "nextAllowedAt": "2026-12-26T19:46:54.778Z",
-        "remainingMs": 578302
+        "lastOperationAt": "2026-12-26T19:47:28.134Z",
+        "nextAllowedAt": "2026-12-26T20:27:28.134Z",
+        "remainingMs": 2367363
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "XkoL5d0",
+      "title": "آموزش طرز تهیه زرشک پلو مرغ خوشمزه",
+      "playlist": "عاشقانه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
