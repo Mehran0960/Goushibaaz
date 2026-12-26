@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-26T05:14:39.587Z",
-  "trendsFetchedAt": "2026-12-26T05:14:05.816Z",
+  "updatedAt": "2026-12-26T05:34:34.189Z",
+  "trendsFetchedAt": "2026-12-26T05:34:03.124Z",
   "trends": [
     {
       "title": "وضعیت تعطیلی مدارس فردا",
@@ -13,7 +13,7 @@
       ],
       "traffic": 5000,
       "publishedAt": "Fri, 25 Dec 2026 19:10:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "آلودگی هوای تهران",
@@ -24,26 +24,19 @@
       ],
       "traffic": 1000,
       "publishedAt": "Fri, 25 Dec 2026 19:20:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.2
     },
     {
-      "title": "وام",
+      "title": "طرح زوج و فرد تهران امروز",
       "keywords": [
-        "وام"
-      ],
-      "traffic": 1000,
-      "publishedAt": "Fri, 25 Dec 2026 17:50:00 -0800",
-      "ageHours": 3.4
-    },
-    {
-      "title": "تقویم ۱۴۰۵",
-      "keywords": [
-        "تقویم",
-        "۱۴۰۵"
+        "طرح",
+        "زوج",
+        "فرد",
+        "تهران"
       ],
       "traffic": 500,
-      "publishedAt": "Fri, 25 Dec 2026 20:10:00 -0800",
-      "ageHours": 1.1
+      "publishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "نتیجه مسابقه امیر علی اکبری امروز",
@@ -56,7 +49,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Fri, 25 Dec 2026 18:10:00 -0800",
-      "ageHours": 3.1
+      "ageHours": 3.4
     },
     {
       "title": "اوشین",
@@ -65,7 +58,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 25 Dec 2026 19:40:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "ساعت کاری بانک ها",
@@ -76,7 +69,17 @@
       ],
       "traffic": 200,
       "publishedAt": "Fri, 25 Dec 2026 19:40:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
+    },
+    {
+      "title": "تعطیلی مدارس",
+      "keywords": [
+        "تعطیلی",
+        "مدارس"
+      ],
+      "traffic": 200,
+      "publishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
+      "ageHours": 2.7
     },
     {
       "title": "جورجینا",
@@ -85,7 +88,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Fri, 25 Dec 2026 20:20:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
     }
   ],
   "queries": {
@@ -282,7 +285,7 @@
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.581Z",
@@ -510,7 +513,7 @@
         "۱۴۰۵"
       ],
       "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T04:54:32.392Z",
       "refreshOnly": false,
@@ -540,30 +543,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-24T07:14:43.248Z"
     },
-    "تقویم دی": {
-      "query": "تقویم دی",
-      "normalized": "تقویم دی",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 26,
-      "videosSeen": 390,
-      "createdAt": "2026-12-22T06:04:28.732Z",
-      "lastAttemptAt": "2026-12-23T05:14:51.124Z",
-      "lastError": null,
-      "trendTitle": "تقویم دی",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Tue, 22 Dec 2026 20:40:00 -0800",
-      "trendKeywords": [
-        "تقویم",
-        "دی"
-      ],
-      "lastTrendSeenAt": "2026-12-23T05:14:19.908Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-23T05:14:51.124Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-23T05:14:51.124Z"
-    },
     "تعطیلی ۴روزه قطعی شد جزئیات": {
       "query": "تعطیلی ۴روزه قطعی شد + جزئیات",
       "normalized": "تعطیلی ۴روزه قطعی شد جزئیات",
@@ -582,7 +561,7 @@
         "۱۴۰۵"
       ],
       "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T04:54:32.392Z",
       "refreshOnly": false,
@@ -680,7 +659,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.587Z",
@@ -1031,50 +1010,6 @@
       "completedAt": "2026-12-23T05:35:19.793Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-23T05:35:19.793Z"
-    },
-    "ببینید اولین دیدار آیزنکوت و ترامپ ایران موضوع اصلی": {
-      "query": "ببینید| اولین دیدار آیزنکوت و ترامپ؛ ایران، موضوع اصلی",
-      "normalized": "ببینید اولین دیدار آیزنکوت و ترامپ ایران موضوع اصلی",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T04:14:39.359Z",
-      "lastAttemptAt": "2026-12-23T04:15:26.643Z",
-      "lastError": null,
-      "trendTitle": "گادی آیزنکوت",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Tue, 22 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "گادی",
-        "آیزنکوت"
-      ],
-      "lastTrendSeenAt": "2026-12-23T05:14:19.908Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T04:15:26.643Z"
-    },
-    "ترامپ در آستانه دیدار با آیزنکوت تغییر رژیم در ایران دشوار است": {
-      "query": "ترامپ در آستانه دیدار با آیزنکوت: تغییر رژیم در ایران دشوار است",
-      "normalized": "ترامپ در آستانه دیدار با آیزنکوت تغییر رژیم در ایران دشوار است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T04:14:39.359Z",
-      "lastAttemptAt": "2026-12-23T04:15:26.643Z",
-      "lastError": null,
-      "trendTitle": "گادی آیزنکوت",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Tue, 22 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "گادی",
-        "آیزنکوت"
-      ],
-      "lastTrendSeenAt": "2026-12-23T05:14:19.908Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-23T04:15:26.643Z"
     },
     "تقویم امروز": {
       "query": "تقویم امروز",
@@ -16269,7 +16204,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.587Z",
@@ -16294,7 +16229,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.587Z",
@@ -18696,7 +18631,7 @@
         "تعطیلی",
         "مدارس"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.587Z",
@@ -21227,24 +21162,24 @@
       "normalized": "تعطیلی مدارس",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 332,
+      "pagesFetched": 26,
+      "videosSeen": 413,
       "createdAt": "2026-12-25T20:14:11.416Z",
-      "lastAttemptAt": "2026-12-25T23:34:40.489Z",
+      "lastAttemptAt": "2026-12-26T05:34:32.746Z",
       "lastError": null,
-      "trendTitle": "تعطيلي مدارس فردا",
-      "trendTraffic": 5000,
-      "trendPublishedAt": "Fri, 25 Dec 2026 11:50:00 -0800",
+      "trendTitle": "تعطیلی مدارس",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
       "trendKeywords": [
         "تعطیلی",
         "مدارس"
       ],
-      "lastTrendSeenAt": "2026-12-25T23:54:02.742Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T23:34:40.489Z",
+      "completedAt": "2026-12-26T05:34:32.746Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T23:34:40.489Z"
+      "lastRefreshAt": "2026-12-26T05:34:32.746Z"
     },
     "تکذیبیه عجیب دولت عراق هیچ انفجاری در جرف النصر رخ نداده است": {
       "query": "تکذیبیه عجیب دولت عراق: هیچ انفجاری در جرف‌النصر رخ نداده است",
@@ -21395,24 +21330,26 @@
       "normalized": "آلودگی هوا مدارس تهران حضوری مدارس آذربایجان شرقی غیرحضوری",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
+      "pagesFetched": 6,
       "videosSeen": 0,
       "createdAt": "2026-12-25T20:34:25.819Z",
-      "lastAttemptAt": "2026-12-26T01:54:41.479Z",
+      "lastAttemptAt": "2026-12-26T05:34:32.747Z",
       "lastError": null,
-      "trendTitle": "مدارس تهران",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Fri, 25 Dec 2026 09:40:00 -0800",
+      "trendTitle": "طرح زوج و فرد تهران امروز",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
       "trendKeywords": [
-        "مدارس",
+        "طرح",
+        "زوج",
+        "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-26T02:14:08.772Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T01:54:41.479Z",
+      "completedAt": "2026-12-26T05:34:32.747Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T01:54:41.479Z"
+      "lastRefreshAt": "2026-12-26T05:34:32.747Z"
     },
     "مدارس تهران شنبه حضوری است اجرای طرح زوج و فرد از درب منازل": {
       "query": "مدارس تهران شنبه حضوری است/ اجرای طرح زوج و فرد از درب منازل",
@@ -21893,7 +21830,7 @@
         "وام"
       ],
       "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.592Z",
       "refreshOnly": false,
@@ -21937,7 +21874,7 @@
         "وام"
       ],
       "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.592Z",
       "refreshOnly": false,
@@ -21948,10 +21885,10 @@
       "normalized": "نتیجه مسابقه امیر علی اکبری امروز",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-26T02:54:03.838Z",
-      "lastAttemptAt": "2026-12-26T04:14:44.658Z",
+      "lastAttemptAt": "2026-12-26T05:34:32.747Z",
       "lastError": null,
       "trendTitle": "نتیجه مسابقه امیر علی اکبری امروز",
       "trendTraffic": 500,
@@ -21963,22 +21900,22 @@
         "علی",
         "اکبری"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T04:14:44.658Z",
+      "completedAt": "2026-12-26T05:34:32.747Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T04:14:44.658Z"
+      "lastRefreshAt": "2026-12-26T05:34:32.747Z"
     },
     "نتیجه مسابقه امیر علی اکبری": {
       "query": "نتیجه مسابقه امیر علی اکبری",
       "normalized": "نتیجه مسابقه امیر علی اکبری",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 26,
+      "pagesFetched": 7,
+      "videosSeen": 39,
       "createdAt": "2026-12-26T02:54:03.838Z",
-      "lastAttemptAt": "2026-12-26T04:14:44.658Z",
+      "lastAttemptAt": "2026-12-26T05:34:32.747Z",
       "lastError": null,
       "trendTitle": "نتیجه مسابقه امیر علی اکبری امروز",
       "trendTraffic": 500,
@@ -21990,22 +21927,22 @@
         "علی",
         "اکبری"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T04:14:44.658Z",
+      "completedAt": "2026-12-26T05:34:32.747Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T04:14:44.658Z"
+      "lastRefreshAt": "2026-12-26T05:34:32.747Z"
     },
     "علی اکبری نفر اول رنکینگ aca را پایین کشید بازگشت به مسیر کمربند فیلم": {
       "query": "علی‌اکبری، نفر اول رنکینگ ACA را پایین کشید؛بازگشت به مسیر کمربند+فیلم",
       "normalized": "علی اکبری نفر اول رنکینگ aca را پایین کشید بازگشت به مسیر کمربند فیلم",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-26T02:54:03.838Z",
-      "lastAttemptAt": "2026-12-26T04:14:44.658Z",
+      "lastAttemptAt": "2026-12-26T05:34:32.747Z",
       "lastError": null,
       "trendTitle": "نتیجه مسابقه امیر علی اکبری امروز",
       "trendTraffic": 500,
@@ -22017,12 +21954,12 @@
         "علی",
         "اکبری"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T04:14:44.658Z",
+      "completedAt": "2026-12-26T05:34:32.747Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T04:14:44.658Z"
+      "lastRefreshAt": "2026-12-26T05:34:32.747Z"
     },
     "منصور بن زاید یعزی مبارک راشد المنصوری فی وفاة والدته": {
       "query": "منصور بن زايد يعزي مبارك راشد المنصوري في وفاة والدته",
@@ -22171,7 +22108,7 @@
         "وام"
       ],
       "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-26T05:14:37.592Z",
       "refreshOnly": false,
@@ -22195,7 +22132,7 @@
         "تعطیلی",
         "مدارس"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T04:35:13.530Z"
@@ -22218,7 +22155,7 @@
         "تعطیلی",
         "مدارس"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T04:35:13.535Z"
@@ -22310,7 +22247,7 @@
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T04:35:13.535Z"
@@ -22333,7 +22270,7 @@
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T04:35:13.538Z"
@@ -22377,7 +22314,7 @@
       "trendKeywords": [
         "اوشین"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T04:35:13.543Z"
@@ -22398,7 +22335,7 @@
       "trendKeywords": [
         "اوشین"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T04:35:13.543Z"
@@ -22419,7 +22356,7 @@
       "trendKeywords": [
         "اوشین"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T04:35:13.543Z"
@@ -22463,7 +22400,7 @@
         "۱۴۰۵"
       ],
       "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-26T04:54:32.392Z"
     },
@@ -22483,7 +22420,7 @@
       "trendKeywords": [
         "جورجینا"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T05:14:37.601Z"
@@ -22505,7 +22442,7 @@
         "جورجینا"
       ],
       "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-26T05:14:37.601Z"
     },
@@ -22525,10 +22462,123 @@
       "trendKeywords": [
         "جورجینا"
       ],
-      "lastTrendSeenAt": "2026-12-26T05:14:06.210Z",
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-26T05:14:37.601Z"
+    },
+    "طرح زوج و فرد تهران امروز": {
+      "query": "طرح زوج و فرد تهران امروز",
+      "normalized": "طرح زوج و فرد تهران امروز",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 4,
+      "createdAt": "2026-12-26T05:34:03.402Z",
+      "lastAttemptAt": "2026-12-26T05:34:32.747Z",
+      "lastError": null,
+      "trendTitle": "طرح زوج و فرد تهران امروز",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "طرح",
+        "زوج",
+        "فرد",
+        "تهران"
+      ],
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T05:34:32.747Z"
+    },
+    "طرح زوج فرد تهران": {
+      "query": "طرح زوج فرد تهران",
+      "normalized": "طرح زوج فرد تهران",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 13,
+      "createdAt": "2026-12-26T05:34:03.402Z",
+      "lastAttemptAt": "2026-12-26T05:34:32.748Z",
+      "lastError": null,
+      "trendTitle": "طرح زوج و فرد تهران امروز",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
+      "trendKeywords": [
+        "طرح",
+        "زوج",
+        "فرد",
+        "تهران"
+      ],
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T05:34:32.748Z"
+    },
+    "اعلام نحوه فعالیت مدارس آذربایجان شرقی برای فردا شنبه": {
+      "query": "اعلام نحوه فعالیت مدارس آذربایجان‌شرقی برای فردا شنبه",
+      "normalized": "اعلام نحوه فعالیت مدارس آذربایجان شرقی برای فردا شنبه",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T05:34:03.402Z",
+      "lastAttemptAt": "2026-12-26T05:34:32.748Z",
+      "lastError": null,
+      "trendTitle": "تعطیلی مدارس",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
+      "trendKeywords": [
+        "تعطیلی",
+        "مدارس"
+      ],
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T05:34:32.748Z"
+    },
+    "مدارس این استان ها تعطیل شد 5 دی 1405": {
+      "query": "مدارس این استان‌ها تعطیل شد (5 دی 1405)",
+      "normalized": "مدارس این استان ها تعطیل شد 5 دی 1405",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T05:34:03.402Z",
+      "lastAttemptAt": "2026-12-26T05:34:32.748Z",
+      "lastError": null,
+      "trendTitle": "تعطیلی مدارس",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
+      "trendKeywords": [
+        "تعطیلی",
+        "مدارس"
+      ],
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T05:34:32.748Z"
+    },
+    "رونالدو گران ترین هدیه کریسمس را به جورجینا داد": {
+      "query": "رونالدو گران‌ترین هدیه کریسمس را به جورجینا داد",
+      "normalized": "رونالدو گران ترین هدیه کریسمس را به جورجینا داد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-26T05:34:03.402Z",
+      "lastAttemptAt": "2026-12-26T05:34:32.748Z",
+      "lastError": null,
+      "trendTitle": "جورجینا",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Fri, 25 Dec 2026 20:20:00 -0800",
+      "trendKeywords": [
+        "جورجینا"
+      ],
+      "lastTrendSeenAt": "2026-12-26T05:34:03.402Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-26T05:34:32.748Z"
     }
   },
   "items": {
@@ -247620,16 +247670,12 @@
       "visit_count": 166,
       "create_date": "پریروز",
       "styled_create_date": "پریروز",
-      "lastMetricsFetchedAt": "2026-12-26T04:34:48.725Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:34:22.690Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T21:54:36.832Z",
-          "value": 165
-        },
         {
           "at": "2026-12-25T23:34:31.775Z",
           "value": 166
@@ -247648,6 +247694,10 @@
         },
         {
           "at": "2026-12-26T04:34:48.725Z",
+          "value": 166
+        },
+        {
+          "at": "2026-12-26T05:34:22.690Z",
           "value": 166
         }
       ],
@@ -247723,9 +247773,20 @@
             "مدارس"
           ],
           "page": 1
+        },
+        {
+          "query": "تعطیلی مدارس",
+          "trendTitle": "تعطیلی مدارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
+          "trendKeywords": [
+            "تعطیلی",
+            "مدارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T04:35:13.531Z"
+      "lastTrendMatchedAt": "2026-12-26T05:34:32.743Z"
     },
     "R0E6M7r": {
       "video_code": "R0E6M7r",
@@ -247736,16 +247797,12 @@
       "visit_count": 107,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-26T04:34:48.725Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:34:22.690Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T21:54:36.832Z",
-          "value": 107
-        },
         {
           "at": "2026-12-25T23:34:31.775Z",
           "value": 107
@@ -247764,6 +247821,10 @@
         },
         {
           "at": "2026-12-26T04:34:48.725Z",
+          "value": 107
+        },
+        {
+          "at": "2026-12-26T05:34:22.690Z",
           "value": 107
         }
       ],
@@ -247839,9 +247900,20 @@
             "مدارس"
           ],
           "page": 1
+        },
+        {
+          "query": "تعطیلی مدارس",
+          "trendTitle": "تعطیلی مدارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
+          "trendKeywords": [
+            "تعطیلی",
+            "مدارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T04:35:13.531Z"
+      "lastTrendMatchedAt": "2026-12-26T05:34:32.743Z"
     },
     "0yQxeRS": {
       "video_code": "0yQxeRS",
@@ -247852,16 +247924,12 @@
       "visit_count": 122,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-26T04:34:48.725Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:34:22.690Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T20:34:55.082Z",
-          "value": 121
-        },
         {
           "at": "2026-12-25T23:34:31.775Z",
           "value": 121
@@ -247880,6 +247948,10 @@
         },
         {
           "at": "2026-12-26T04:34:48.725Z",
+          "value": 122
+        },
+        {
+          "at": "2026-12-26T05:34:22.690Z",
           "value": 122
         }
       ],
@@ -247955,9 +248027,20 @@
             "مدارس"
           ],
           "page": 1
+        },
+        {
+          "query": "تعطیلی مدارس",
+          "trendTitle": "تعطیلی مدارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
+          "trendKeywords": [
+            "تعطیلی",
+            "مدارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T04:35:13.531Z"
+      "lastTrendMatchedAt": "2026-12-26T05:34:32.743Z"
     },
     "gfRP1tY": {
       "video_code": "gfRP1tY",
@@ -247968,16 +248051,12 @@
       "visit_count": 1066,
       "create_date": " ۴ هفته پیش",
       "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-26T01:54:37.926Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:34:22.690Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T14:34:32.821Z",
-          "value": 1061
-        },
         {
           "at": "2026-12-25T20:14:37.639Z",
           "value": 1066
@@ -247996,6 +248075,10 @@
         },
         {
           "at": "2026-12-26T01:54:37.926Z",
+          "value": 1066
+        },
+        {
+          "at": "2026-12-26T05:34:22.690Z",
           "value": 1066
         }
       ],
@@ -248036,9 +248119,20 @@
             "تهران"
           ],
           "page": 5
+        },
+        {
+          "query": "تعطیلی مدارس",
+          "trendTitle": "تعطیلی مدارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
+          "trendKeywords": [
+            "تعطیلی",
+            "مدارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T01:54:41.479Z"
+      "lastTrendMatchedAt": "2026-12-26T05:34:32.744Z"
     },
     "cto0HJx": {
       "video_code": "cto0HJx",
@@ -248046,10 +248140,10 @@
       "sender_name": "خدیجه",
       "category_id": 6,
       "duration": 1230,
-      "visit_count": 1026,
+      "visit_count": 1027,
       "create_date": " ۴ هفته پیش",
       "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-25T23:34:35.866Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:34:22.690Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -248066,6 +248160,10 @@
         {
           "at": "2026-12-25T23:34:35.866Z",
           "value": 1026
+        },
+        {
+          "at": "2026-12-26T05:34:22.690Z",
+          "value": 1027
         }
       ],
       "playMetricHistory": [],
@@ -248094,9 +248192,20 @@
             "مدارس"
           ],
           "page": 1
+        },
+        {
+          "query": "تعطیلی مدارس",
+          "trendTitle": "تعطیلی مدارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
+          "trendKeywords": [
+            "تعطیلی",
+            "مدارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-25T23:34:40.487Z"
+      "lastTrendMatchedAt": "2026-12-26T05:34:32.744Z"
     },
     "cgNwrFl": {
       "video_code": "cgNwrFl",
@@ -248107,16 +248216,12 @@
       "visit_count": 57,
       "create_date": "2  روز پیش",
       "styled_create_date": "2  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-26T04:34:48.725Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:34:22.690Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T20:34:55.082Z",
-          "value": 57
-        },
         {
           "at": "2026-12-25T23:34:31.775Z",
           "value": 57
@@ -248135,6 +248240,10 @@
         },
         {
           "at": "2026-12-26T04:34:48.725Z",
+          "value": 57
+        },
+        {
+          "at": "2026-12-26T05:34:22.690Z",
           "value": 57
         }
       ],
@@ -248210,9 +248319,20 @@
             "مدارس"
           ],
           "page": 1
+        },
+        {
+          "query": "تعطیلی مدارس",
+          "trendTitle": "تعطیلی مدارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
+          "trendKeywords": [
+            "تعطیلی",
+            "مدارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T04:35:13.531Z"
+      "lastTrendMatchedAt": "2026-12-26T05:34:32.743Z"
     },
     "QasJpNk": {
       "video_code": "QasJpNk",
@@ -248223,16 +248343,12 @@
       "visit_count": 91,
       "create_date": "پریروز",
       "styled_create_date": "پریروز",
-      "lastMetricsFetchedAt": "2026-12-26T01:54:33.036Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:34:22.690Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T20:14:37.639Z",
-          "value": 91
-        },
         {
           "at": "2026-12-25T20:34:51.712Z",
           "value": 91
@@ -248251,6 +248367,10 @@
         },
         {
           "at": "2026-12-26T01:54:33.036Z",
+          "value": 91
+        },
+        {
+          "at": "2026-12-26T05:34:22.690Z",
           "value": 91
         }
       ],
@@ -248301,9 +248421,20 @@
             "تهران"
           ],
           "page": 1
+        },
+        {
+          "query": "تعطیلی مدارس",
+          "trendTitle": "تعطیلی مدارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
+          "trendKeywords": [
+            "تعطیلی",
+            "مدارس"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T01:54:41.476Z"
+      "lastTrendMatchedAt": "2026-12-26T05:34:32.744Z"
     },
     "77qE5AS": {
       "video_code": "77qE5AS",
@@ -248353,16 +248484,12 @@
       "visit_count": 107,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-26T01:54:34.279Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:34:23.978Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T14:34:33.993Z",
-          "value": 107
-        },
         {
           "at": "2026-12-25T20:14:39.129Z",
           "value": 107
@@ -248381,6 +248508,10 @@
         },
         {
           "at": "2026-12-26T01:54:34.279Z",
+          "value": 107
+        },
+        {
+          "at": "2026-12-26T05:34:23.978Z",
           "value": 107
         }
       ],
@@ -248421,9 +248552,20 @@
             "تهران"
           ],
           "page": 2
+        },
+        {
+          "query": "تعطیلی مدارس",
+          "trendTitle": "تعطیلی مدارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
+          "trendKeywords": [
+            "تعطیلی",
+            "مدارس"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T01:54:41.476Z"
+      "lastTrendMatchedAt": "2026-12-26T05:34:32.744Z"
     },
     "Z1FJ3qx": {
       "video_code": "Z1FJ3qx",
@@ -248509,10 +248651,10 @@
       "sender_name": "🍿فری تایم | freetime 🎬🎧",
       "category_id": 6,
       "duration": 1230,
-      "visit_count": 786,
+      "visit_count": 788,
       "create_date": " ۴ هفته پیش",
       "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-25T23:34:37.183Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:34:23.978Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -248533,6 +248675,10 @@
         {
           "at": "2026-12-25T23:34:37.183Z",
           "value": 786
+        },
+        {
+          "at": "2026-12-26T05:34:23.978Z",
+          "value": 788
         }
       ],
       "playMetricHistory": [],
@@ -248572,9 +248718,20 @@
             "تهران"
           ],
           "page": 4
+        },
+        {
+          "query": "تعطیلی مدارس",
+          "trendTitle": "تعطیلی مدارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
+          "trendKeywords": [
+            "تعطیلی",
+            "مدارس"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-25T23:34:40.488Z"
+      "lastTrendMatchedAt": "2026-12-26T05:34:32.744Z"
     },
     "5RqTlzH": {
       "video_code": "5RqTlzH",
@@ -248585,7 +248742,7 @@
       "visit_count": 374,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-25T23:34:40.474Z",
+      "lastMetricsFetchedAt": "2026-12-26T05:34:27.368Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -248601,6 +248758,10 @@
         },
         {
           "at": "2026-12-25T23:34:40.474Z",
+          "value": 374
+        },
+        {
+          "at": "2026-12-26T05:34:27.368Z",
           "value": 374
         }
       ],
@@ -248630,9 +248791,20 @@
             "مدارس"
           ],
           "page": 5
+        },
+        {
+          "query": "تعطیلی مدارس",
+          "trendTitle": "تعطیلی مدارس",
+          "trendTraffic": 200,
+          "trendPublishedAt": "Fri, 25 Dec 2026 18:50:00 -0800",
+          "trendKeywords": [
+            "تعطیلی",
+            "مدارس"
+          ],
+          "page": 5
         }
       ],
-      "lastTrendMatchedAt": "2026-12-25T23:34:40.489Z"
+      "lastTrendMatchedAt": "2026-12-26T05:34:32.746Z"
     },
     "LnkDAqL": {
       "video_code": "LnkDAqL",
@@ -265337,6 +265509,6 @@
       "lastTrendMatchedAt": "2026-12-26T05:14:37.583Z"
     }
   },
-  "totalPagesFetched": 77517,
-  "totalVideosSeen": 956923
+  "totalPagesFetched": 77539,
+  "totalVideosSeen": 957034
 }
