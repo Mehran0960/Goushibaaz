@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T14:06:30.632Z",
+  "updatedAt": "2026-12-26T14:26:20.021Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26714,12 +26714,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 20,
-      "nextAttemptAt": "2026-12-26T14:09:42.241Z",
+      "attempts": 22,
+      "nextAttemptAt": "2026-12-26T20:26:20.020Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T08:09:42.241Z"
+      "processedAt": "2026-12-26T14:26:20.020Z"
     },
     {
       "code": "rBiluiw",
@@ -32479,36 +32479,66 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-26T13:38:38.286Z"
+    },
+    {
+      "code": "0q1oEml",
+      "title": "«مهدی جهان»؛ فروشنده کارت هر کی رو برداره،اون حساب میکنه",
+      "description": "مهدی جهان/قسمت جدید/چالش/بازی/سرگرمی/مسابقه\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "مهدی جهان/قسمت جدید/فروشنده کارت هر کی رو برداره،اون حساب میکنه",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-26T14:18:12.824Z",
+      "createdAtRaw": "8 دقیقه پیش",
+      "priorityMs": 1798294692824,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-26T14:26:17.707Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T14:06:30.632Z",
-    "result": "no_pending_video",
+    "at": "2026-12-26T14:26:20.021Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-26T14:17:42.273Z",
-      "remainingMs": 691976,
+      "nextAllowedAt": "2026-12-26T14:58:12.824Z",
+      "remainingMs": 1936171,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T13:37:42.273Z",
-        "nextAllowedAt": "2026-12-26T14:17:42.273Z",
-        "remainingMs": 691976
+        "lastOperationAt": "2026-12-26T14:18:12.824Z",
+        "nextAllowedAt": "2026-12-26T14:58:12.824Z",
+        "remainingMs": 1936171
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "0q1oEml",
+      "title": "«مهدی جهان»؛ فروشنده کارت هر کی رو برداره،اون حساب میکنه",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
