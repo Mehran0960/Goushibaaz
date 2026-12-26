@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T10:10:54.588Z",
+  "updatedAt": "2026-12-26T10:17:33.799Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29393,12 +29393,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 18,
-      "nextAttemptAt": "2026-12-26T10:06:14.602Z",
+      "attempts": 20,
+      "nextAttemptAt": "2026-12-26T16:17:33.799Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T04:06:14.602Z"
+      "processedAt": "2026-12-26T10:17:33.799Z"
     },
     {
       "code": "53v68cY",
@@ -32372,22 +32372,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T10:10:54.588Z",
+    "at": "2026-12-26T10:17:33.799Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T10:49:56.588Z",
-      "remainingMs": 2364752,
+      "remainingMs": 1965237,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -32396,17 +32396,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T10:09:56.588Z",
         "nextAllowedAt": "2026-12-26T10:49:56.588Z",
-        "remainingMs": 2364752
+        "remainingMs": 1965237
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "nDJNkfM",
-      "title": "خاطرات خاطره انگیز کارتون گوش مروارید",
-      "playlist": "نوستالژی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
