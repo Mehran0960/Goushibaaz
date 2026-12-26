@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T21:50:40.294Z",
+  "updatedAt": "2026-12-26T21:57:41.181Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30381,12 +30381,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 22,
-      "nextAttemptAt": "2026-12-26T21:40:09.699Z",
+      "attempts": 24,
+      "nextAttemptAt": "2026-12-27T03:57:41.180Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T15:40:09.699Z"
+      "processedAt": "2026-12-26T21:57:41.181Z"
     },
     {
       "code": "GzVK0hM",
@@ -32707,38 +32707,39 @@
       "sourceTitle": "☑️ آهنگ زیبای رضا بهرام بنام بیمار",
       "sourceDescription": "",
       "submittedAt": "2026-12-26T21:49:33.375Z",
-      "createdAtRaw": "",
+      "createdAtRaw": "8 دقیقه پیش",
       "priorityMs": 1798321773375,
       "sourceOrder": null,
       "sources": [
-        "native-ledger"
+        "native-ledger",
+        "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-26T21:57:39.097Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T21:50:40.294Z",
+    "at": "2026-12-26T21:57:41.181Z",
     "result": "failed_open_for_publication",
-    "inventoryComplete": false,
-    "accountPagesScanned": 0,
-    "accountRowsSeen": 0,
+    "inventoryComplete": true,
+    "accountPagesScanned": 1,
+    "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 23,
-    "queuedAfter": 23,
-    "assignedThisRun": 0,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T22:29:33.375Z",
-      "remainingMs": 2364259,
+      "remainingMs": 1934452,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -32747,9 +32748,17 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T21:49:33.375Z",
         "nextAllowedAt": "2026-12-26T22:29:33.375Z",
-        "remainingMs": 2364259
+        "remainingMs": 1934452
       }
     },
-    "error": "filo_login_submit_stayed_disabled:{\"fieldState\":[{\"type\":\"text\",\"placeholder\":\"شماره موبایل یا ایمیل\",\"required\":true,\"disabled\":false,\"valid\":true,\"valueLength\":11,\"validationMessage\":\"\"},{\"type\":\"password\",\"placeholder\":\"رمز عبور\",\"required\":true,\"disabled\":false,\"valid\":true,\"valueLength\":10,\"validationMessage\":\"\"}],\"ordinaryTypingRetry\":true}"
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "gVAMRX7",
+      "title": "آهنگ زیبای رضا بهرام بنام بیمار",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
