@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-26T22:37:22.111Z",
+  "updatedAt": "2026-12-26T22:40:13.346Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29260,12 +29260,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 22,
-      "nextAttemptAt": "2026-12-26T22:37:25.172Z",
+      "attempts": 24,
+      "nextAttemptAt": "2026-12-27T04:40:13.346Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T16:37:25.172Z"
+      "processedAt": "2026-12-26T22:40:13.346Z"
     },
     {
       "code": "uXldMtn",
@@ -32746,7 +32746,7 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-26T22:37:22.111Z",
+    "at": "2026-12-26T22:40:13.346Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
@@ -32761,16 +32761,16 @@
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-26T23:10:01.188Z",
-      "remainingMs": 1979416,
+      "remainingMs": 1809551,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-26T22:30:01.188Z",
         "nextAllowedAt": "2026-12-26T23:10:01.188Z",
-        "remainingMs": 1979416
+        "remainingMs": 1809551
       }
     },
     "playlistCount": 30,
