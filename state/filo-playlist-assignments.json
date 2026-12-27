@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T02:26:14.566Z",
+  "updatedAt": "2026-12-27T02:39:40.962Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26714,12 +26714,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 24,
-      "nextAttemptAt": "2026-12-27T02:29:46.379Z",
+      "attempts": 26,
+      "nextAttemptAt": "2026-12-27T08:39:40.961Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T20:29:46.379Z"
+      "processedAt": "2026-12-27T02:39:40.961Z"
     },
     {
       "code": "rBiluiw",
@@ -32853,37 +32853,66 @@
       "playlistId": "1737143251985554",
       "lastError": null,
       "processedAt": "2026-12-27T02:06:12.850Z"
+    },
+    {
+      "code": "27FGaaG",
+      "title": "سفر به قلب بیابان لوت در تنگه رتیل",
+      "description": "تجربه‌ای هیجان‌انگیز و وحشیانه در جول رود، طولانی‌ترین تنگه بیابان لوت که با نام تنگه رتیل نیز شناخته می‌شود. این مسیر ۱۸ کیلومتری با مناظری بکر و دست‌نخورده، شما را به دنیای مد مکس می‌برد\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "سفر به قلب بیابان لوت در تنگه رتیل",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T02:38:44.911Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798339124911,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-27T02:39:38.966Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T02:26:14.566Z",
+    "at": "2026-12-27T02:39:40.962Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T02:38:16.507Z",
-      "remainingMs": 743368,
+      "nextAllowedAt": "2026-12-27T03:18:44.911Z",
+      "remainingMs": 2367745,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T01:58:16.507Z",
-        "nextAllowedAt": "2026-12-27T02:38:16.507Z",
-        "remainingMs": 743368
+        "lastOperationAt": "2026-12-27T02:38:44.911Z",
+        "nextAllowedAt": "2026-12-27T03:18:44.911Z",
+        "remainingMs": 2367745
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "27FGaaG",
+      "title": "سفر به قلب بیابان لوت در تنگه رتیل",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
