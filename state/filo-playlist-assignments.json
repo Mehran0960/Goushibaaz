@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T10:09:58.860Z",
+  "updatedAt": "2026-12-27T10:17:45.345Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29792,12 +29792,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 26,
-      "nextAttemptAt": "2026-12-27T10:06:36.823Z",
+      "attempts": 28,
+      "nextAttemptAt": "2026-12-27T16:17:45.345Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T04:06:36.823Z"
+      "processedAt": "2026-12-27T10:17:45.345Z"
     },
     {
       "code": "gn3pIzn",
@@ -33120,41 +33120,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T10:09:58.860Z",
+    "at": "2026-12-27T10:17:45.345Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T10:49:03.096Z",
-      "remainingMs": 2367879,
+      "remainingMs": 1898367,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T10:09:03.096Z",
         "nextAllowedAt": "2026-12-27T10:49:03.096Z",
-        "remainingMs": 2367879
+        "remainingMs": 1898367
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "hlcfTtT",
-      "title": "یه آهنگ زبیا پرمعنا خوب",
-      "playlist": "موسیقی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
