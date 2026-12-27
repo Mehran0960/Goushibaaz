@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T17:26:35.246Z",
+  "updatedAt": "2026-12-27T17:41:04.194Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29203,12 +29203,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 28,
-      "nextAttemptAt": "2026-12-27T17:31:01.271Z",
+      "attempts": 30,
+      "nextAttemptAt": "2026-12-27T23:41:04.194Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T11:31:01.271Z"
+      "processedAt": "2026-12-27T17:41:04.194Z"
     },
     {
       "code": "CRYszU4",
@@ -33337,36 +33337,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-27T17:00:36.825Z"
+    },
+    {
+      "code": "qCwExEG",
+      "title": "آشپزی طرز تهیه رولت کیک",
+      "description": "طرز تهیه رولت ‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌ ◝ ݂ ׄ ׄ\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آشپزی طرز تهیه رولت کیک",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T17:40:05.844Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798393205844,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-27T17:41:01.898Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T17:26:35.246Z",
-    "result": "no_pending_video",
+    "at": "2026-12-27T17:41:04.194Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T17:39:36.324Z",
-      "remainingMs": 799231,
+      "nextAllowedAt": "2026-12-27T18:20:05.844Z",
+      "remainingMs": 2365843,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T16:59:36.324Z",
-        "nextAllowedAt": "2026-12-27T17:39:36.324Z",
-        "remainingMs": 799231
+        "lastOperationAt": "2026-12-27T17:40:05.844Z",
+        "nextAllowedAt": "2026-12-27T18:20:05.844Z",
+        "remainingMs": 2365843
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "qCwExEG",
+      "title": "آشپزی طرز تهیه رولت کیک",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
