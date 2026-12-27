@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T03:46:46.030Z",
+  "updatedAt": "2026-12-27T04:00:50.222Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30381,12 +30381,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 24,
-      "nextAttemptAt": "2026-12-27T03:57:41.180Z",
+      "attempts": 26,
+      "nextAttemptAt": "2026-12-27T10:00:50.221Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T21:57:41.181Z"
+      "processedAt": "2026-12-27T04:00:50.221Z"
     },
     {
       "code": "GzVK0hM",
@@ -32897,37 +32897,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-27T03:20:04.480Z"
+    },
+    {
+      "code": "ae2szvu",
+      "title": "سفر خیره کننده قوها از سیبری به مازندران",
+      "description": "با رسیدن فصل زمستان، تالاب‌های سرخرود میزبان مهمانان سپیدپوشی از سرزمین‌های دوردست سیبری هستند. تماشای پرواز این پرندگان مهاجر که هزاران کیلومتر را برای رسیدن به این مقصد امن طی می‌کنند، تجربه‌ای بی‌نظیر از شکوه طبیعت است\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "سفر خیره کننده قوها از سیبری به مازندران",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T03:59:37.644Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798343977644,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-27T04:00:48.147Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T03:46:46.030Z",
+    "at": "2026-12-27T04:00:50.222Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T03:59:09.032Z",
-      "remainingMs": 764529,
+      "nextAllowedAt": "2026-12-27T04:39:37.644Z",
+      "remainingMs": 2351492,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T03:19:09.032Z",
-        "nextAllowedAt": "2026-12-27T03:59:09.032Z",
-        "remainingMs": 764529
+        "lastOperationAt": "2026-12-27T03:59:37.644Z",
+        "nextAllowedAt": "2026-12-27T04:39:37.644Z",
+        "remainingMs": 2351492
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "ae2szvu",
+      "title": "سفر خیره کننده قوها از سیبری به مازندران",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
