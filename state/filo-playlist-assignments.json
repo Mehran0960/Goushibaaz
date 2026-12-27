@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T01:18:55.806Z",
+  "updatedAt": "2026-12-27T01:26:22.078Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -32834,41 +32834,33 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T01:18:55.806Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-27T01:26:22.078Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T01:57:51.436Z",
-      "remainingMs": 2360983,
+      "remainingMs": 1909611,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T01:17:51.436Z",
         "nextAllowedAt": "2026-12-27T01:57:51.436Z",
-        "remainingMs": 2360983
+        "remainingMs": 1909611
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "jLqbtn3",
-      "title": "کمی آهسته تر به کجا می روی",
-      "playlist": "سلامت و زیبایی",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
