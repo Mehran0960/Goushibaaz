@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T15:39:44.362Z",
+  "updatedAt": "2026-12-27T15:46:30.586Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26733,12 +26733,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 28,
-      "nextAttemptAt": "2026-12-27T15:37:30.083Z",
+      "attempts": 30,
+      "nextAttemptAt": "2026-12-27T21:46:30.586Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T09:37:30.083Z"
+      "processedAt": "2026-12-27T15:46:30.586Z"
     },
     {
       "code": "IstqGi7",
@@ -33296,22 +33296,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T15:39:44.362Z",
+    "at": "2026-12-27T15:46:30.586Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T16:18:42.235Z",
-      "remainingMs": 2363432,
+      "remainingMs": 1953118,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -33320,17 +33320,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T15:38:42.235Z",
         "nextAllowedAt": "2026-12-27T16:18:42.235Z",
-        "remainingMs": 2363432
+        "remainingMs": 1953118
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "U4qYM7u",
-      "title": "هوش مصنوعی طنز واکنش زن وقتی شوهرش دیر میاد خونه",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
