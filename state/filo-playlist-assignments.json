@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T03:06:52.022Z",
+  "updatedAt": "2026-12-27T03:20:06.342Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26676,12 +26676,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 24,
-      "nextAttemptAt": "2026-12-27T03:10:19.587Z",
+      "attempts": 26,
+      "nextAttemptAt": "2026-12-27T09:20:06.342Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T21:10:19.587Z"
+      "processedAt": "2026-12-27T03:20:06.342Z"
     },
     {
       "code": "g3Mu4SU",
@@ -32875,36 +32875,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-27T02:39:38.966Z"
+    },
+    {
+      "code": "ZSBbVzP",
+      "title": "این موسیقی محشره واقعاً میشه با این موسیقی محشر لذت",
+      "description": "واسه دانلود موسیقی های پیچ بهمون پیام بدید\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "این موسیقی محشره واقعاً میشه با این موسیقی محشر لذت نبرد",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T03:19:09.032Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798341549032,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-27T03:20:04.480Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T03:06:52.022Z",
-    "result": "no_pending_video",
+    "at": "2026-12-27T03:20:06.342Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T03:18:44.911Z",
-      "remainingMs": 730969,
+      "nextAllowedAt": "2026-12-27T03:59:09.032Z",
+      "remainingMs": 2365291,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T02:38:44.911Z",
-        "nextAllowedAt": "2026-12-27T03:18:44.911Z",
-        "remainingMs": 730969
+        "lastOperationAt": "2026-12-27T03:19:09.032Z",
+        "nextAllowedAt": "2026-12-27T03:59:09.032Z",
+        "remainingMs": 2365291
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "ZSBbVzP",
+      "title": "این موسیقی محشره واقعاً میشه با این موسیقی محشر لذت",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
