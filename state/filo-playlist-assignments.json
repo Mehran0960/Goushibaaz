@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T22:29:45.936Z",
+  "updatedAt": "2026-12-27T22:36:54.564Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29792,12 +29792,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 30,
-      "nextAttemptAt": "2026-12-27T22:26:59.416Z",
+      "attempts": 32,
+      "nextAttemptAt": "2026-12-28T04:36:54.564Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T16:26:59.416Z"
+      "processedAt": "2026-12-27T22:36:54.564Z"
     },
     {
       "code": "gn3pIzn",
@@ -33516,41 +33516,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T22:29:45.936Z",
+    "at": "2026-12-27T22:36:54.564Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T23:08:39.031Z",
-      "remainingMs": 2358012,
+      "remainingMs": 1925781,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T22:28:39.031Z",
         "nextAllowedAt": "2026-12-27T23:08:39.031Z",
-        "remainingMs": 2358012
+        "remainingMs": 1925781
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "1WlosGT",
-      "title": "آهنگ جدید از جونگ کوک عضو بی تی اس",
-      "playlist": "موسیقی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
