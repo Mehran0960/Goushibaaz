@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T16:46:17.409Z",
+  "updatedAt": "2026-12-27T17:00:39.018Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29602,12 +29602,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 28,
-      "nextAttemptAt": "2026-12-27T16:50:41.022Z",
+      "attempts": 30,
+      "nextAttemptAt": "2026-12-27T23:00:39.018Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T10:50:41.022Z"
+      "processedAt": "2026-12-27T17:00:39.018Z"
     },
     {
       "code": "Mjwx3XA",
@@ -33315,36 +33315,66 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-27T16:20:05.307Z"
+    },
+    {
+      "code": "4jCd6p0",
+      "title": "باب اسفنجی این قسمت کله پوک ها",
+      "description": "این ویدئو دربارهٔ «باب اسفنجی این قسمت کله پوک ها» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "باب اسفنجی این قسمت کله پوک ها",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T16:59:36.324Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798390776324,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-27T17:00:36.825Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T16:46:17.409Z",
-    "result": "no_pending_video",
+    "at": "2026-12-27T17:00:39.018Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T16:59:09.238Z",
-      "remainingMs": 793406,
+      "nextAllowedAt": "2026-12-27T17:39:36.324Z",
+      "remainingMs": 2363546,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T16:19:09.238Z",
-        "nextAllowedAt": "2026-12-27T16:59:09.238Z",
-        "remainingMs": 793406
+        "lastOperationAt": "2026-12-27T16:59:36.324Z",
+        "nextAllowedAt": "2026-12-27T17:39:36.324Z",
+        "remainingMs": 2363546
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "4jCd6p0",
+      "title": "باب اسفنجی این قسمت کله پوک ها",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
