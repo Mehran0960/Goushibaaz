@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T11:57:32.337Z",
+  "updatedAt": "2026-12-27T12:11:26.254Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28082,12 +28082,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 26,
-      "nextAttemptAt": "2026-12-27T12:01:57.549Z",
+      "attempts": 28,
+      "nextAttemptAt": "2026-12-27T18:11:26.254Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T06:01:57.549Z"
+      "processedAt": "2026-12-27T12:11:26.254Z"
     },
     {
       "code": "n2Bqjaa",
@@ -33161,37 +33161,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-27T11:30:58.974Z"
+    },
+    {
+      "code": "xqymHeh",
+      "title": "هنر درست کردن یک پیتزای لذیذ و خوشمزه",
+      "description": "همه چیز از انتخاب مواد تازه و خمیر ترد شروع می‌شود تا زمانی که پنیر ذوب شده روی پیتزا آماده سرو شود. تماشای فرآیند آماده‌سازی این غذا لذت‌بخش است\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "هنر درست کردن یک پیتزای لذیذ و خوشمزه",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T12:10:30.100Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798373430100,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "آموزشی",
+      "playlistId": "1732908105412314",
+      "lastError": null,
+      "processedAt": "2026-12-27T12:11:24.230Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T11:57:32.337Z",
+    "at": "2026-12-27T12:11:26.254Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T12:09:58.384Z",
-      "remainingMs": 768312,
+      "nextAllowedAt": "2026-12-27T12:50:30.100Z",
+      "remainingMs": 2366998,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T11:29:58.384Z",
-        "nextAllowedAt": "2026-12-27T12:09:58.384Z",
-        "remainingMs": 768312
+        "lastOperationAt": "2026-12-27T12:10:30.100Z",
+        "nextAllowedAt": "2026-12-27T12:50:30.100Z",
+        "remainingMs": 2366998
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "xqymHeh",
+      "title": "هنر درست کردن یک پیتزای لذیذ و خوشمزه",
+      "playlist": "آموزشی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
