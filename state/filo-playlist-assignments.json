@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T03:20:06.342Z",
+  "updatedAt": "2026-12-27T03:26:29.247Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26733,12 +26733,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 24,
-      "nextAttemptAt": "2026-12-27T03:17:39.422Z",
+      "attempts": 26,
+      "nextAttemptAt": "2026-12-27T09:26:29.246Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T21:17:39.423Z"
+      "processedAt": "2026-12-27T03:26:29.246Z"
     },
     {
       "code": "IstqGi7",
@@ -32900,41 +32900,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T03:20:06.342Z",
+    "at": "2026-12-27T03:26:29.247Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T03:59:09.032Z",
-      "remainingMs": 2365291,
+      "remainingMs": 1980102,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T03:19:09.032Z",
         "nextAllowedAt": "2026-12-27T03:59:09.032Z",
-        "remainingMs": 2365291
+        "remainingMs": 1980102
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "ZSBbVzP",
-      "title": "این موسیقی محشره واقعاً میشه با این موسیقی محشر لذت",
-      "playlist": "موسیقی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
