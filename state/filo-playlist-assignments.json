@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T10:37:01.320Z",
+  "updatedAt": "2026-12-27T10:50:41.023Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29602,12 +29602,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 26,
-      "nextAttemptAt": "2026-12-27T10:41:05.535Z",
+      "attempts": 28,
+      "nextAttemptAt": "2026-12-27T16:50:41.022Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T04:41:05.535Z"
+      "processedAt": "2026-12-27T10:50:41.022Z"
     },
     {
       "code": "Mjwx3XA",
@@ -33117,36 +33117,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-27T10:09:56.531Z"
+    },
+    {
+      "code": "2YQrQOz",
+      "title": "کوتاه آهنگ پنج اردک کوچولو برای بچه ها",
+      "description": "نوع: ویدیو کوتاه | پنج اردک کوچولو آواز می خونن و بازی می کنن | آهنگ و انیمیشن کودک | اردک کوچولو، آهنگ کودک، پنج اردک، five little ducks song\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "ویدیو کوتاه آهنگ پنج اردک کوچولو برای بچه ها",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T10:49:30.741Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798368570741,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-27T10:50:39.130Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T10:37:01.320Z",
-    "result": "no_pending_video",
+    "at": "2026-12-27T10:50:41.023Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T10:49:03.096Z",
-      "remainingMs": 741641,
+      "nextAllowedAt": "2026-12-27T11:29:30.741Z",
+      "remainingMs": 2352107,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T10:09:03.096Z",
-        "nextAllowedAt": "2026-12-27T10:49:03.096Z",
-        "remainingMs": 741641
+        "lastOperationAt": "2026-12-27T10:49:30.741Z",
+        "nextAllowedAt": "2026-12-27T11:29:30.741Z",
+        "remainingMs": 2352107
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "2YQrQOz",
+      "title": "کوتاه آهنگ پنج اردک کوچولو برای بچه ها",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
