@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T08:37:25.644Z",
+  "updatedAt": "2026-12-27T08:48:57.577Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26714,12 +26714,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 26,
-      "nextAttemptAt": "2026-12-27T08:39:40.961Z",
+      "attempts": 28,
+      "nextAttemptAt": "2026-12-27T14:48:57.576Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T02:39:40.961Z"
+      "processedAt": "2026-12-27T08:48:57.577Z"
     },
     {
       "code": "rBiluiw",
@@ -33054,33 +33054,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T08:37:25.644Z",
-    "result": "no_pending_video",
+    "at": "2026-12-27T08:48:57.577Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 22,
-    "queuedAfter": 0,
+    "queuedAfter": 22,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T08:47:10.968Z",
-      "remainingMs": 605038,
+      "nextAllowedAt": "2026-12-27T09:28:04.468Z",
+      "remainingMs": 2368167,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T08:07:10.968Z",
-        "nextAllowedAt": "2026-12-27T08:47:10.968Z",
-        "remainingMs": 605038
+        "lastOperationAt": "2026-12-27T08:48:04.468Z",
+        "nextAllowedAt": "2026-12-27T09:28:04.468Z",
+        "remainingMs": 2368167
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
