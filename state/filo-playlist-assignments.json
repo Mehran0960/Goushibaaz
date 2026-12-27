@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T01:06:13.599Z",
+  "updatedAt": "2026-12-27T01:18:55.806Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27474,12 +27474,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 24,
-      "nextAttemptAt": "2026-12-27T01:07:52.640Z",
+      "attempts": 26,
+      "nextAttemptAt": "2026-12-27T07:18:55.806Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T19:07:52.640Z"
+      "processedAt": "2026-12-27T01:18:55.806Z"
     },
     {
       "code": "24GZqX2",
@@ -32809,37 +32809,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-27T00:38:20.146Z"
+    },
+    {
+      "code": "jLqbtn3",
+      "title": "کمی آهسته تر به کجا می روی",
+      "description": "این ویدئو دربارهٔ «کمی آهسته تر به کجا می روی / طنز تلخ / فیلم / کلیپ طنز» است. میکاپ\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کمی آهسته تر به کجا می روی🥲😂 / طنز تلخ / فیلم / کلیپ طنز",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T01:17:51.436Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798334271436,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "سلامت و زیبایی",
+      "playlistId": "1737143251985554",
+      "lastError": null,
+      "processedAt": "2026-12-27T01:18:52.934Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T01:06:13.599Z",
+    "at": "2026-12-27T01:18:55.806Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T01:17:25.805Z",
-      "remainingMs": 694407,
+      "nextAllowedAt": "2026-12-27T01:57:51.436Z",
+      "remainingMs": 2360983,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T00:37:25.805Z",
-        "nextAllowedAt": "2026-12-27T01:17:25.805Z",
-        "remainingMs": 694407
+        "lastOperationAt": "2026-12-27T01:17:51.436Z",
+        "nextAllowedAt": "2026-12-27T01:57:51.436Z",
+        "remainingMs": 2360983
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "jLqbtn3",
+      "title": "کمی آهسته تر به کجا می روی",
+      "playlist": "سلامت و زیبایی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
