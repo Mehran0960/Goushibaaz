@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T10:58:07.313Z",
+  "updatedAt": "2026-12-27T11:06:03.477Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -33142,11 +33142,11 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T10:58:07.313Z",
+    "at": "2026-12-27T11:06:03.477Z",
     "result": "failed_open_for_publication",
-    "inventoryComplete": true,
-    "accountPagesScanned": 1,
-    "accountRowsSeen": 24,
+    "inventoryComplete": false,
+    "accountPagesScanned": 0,
+    "accountRowsSeen": 0,
     "discoveredCandidates": 0,
     "queuedBefore": 22,
     "queuedAfter": 22,
@@ -33157,7 +33157,7 @@
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T11:29:30.741Z",
-      "remainingMs": 1902974,
+      "remainingMs": 1425574,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -33166,10 +33166,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T10:49:30.741Z",
         "nextAllowedAt": "2026-12-27T11:29:30.741Z",
-        "remainingMs": 1902974
+        "remainingMs": 1425574
       }
     },
-    "playlistCount": 30,
-    "error": "filo_edit_write_rejected_http_200"
+    "error": "filo_upload_route_access_denied:{\"loginPageHttpStatus\":200,\"loginApiHttpStatus\":200,\"uploadRouteHttpStatus\":502,\"pageTitle\":\"در حال بارگذاری...\"}"
   }
 }
