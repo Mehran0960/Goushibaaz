@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T21:37:55.241Z",
+  "updatedAt": "2026-12-27T21:49:11.860Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26676,12 +26676,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 30,
-      "nextAttemptAt": "2026-12-27T21:39:44.362Z",
+      "attempts": 32,
+      "nextAttemptAt": "2026-12-28T03:49:11.859Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T15:39:44.362Z"
+      "processedAt": "2026-12-27T21:49:11.859Z"
     },
     {
       "code": "g3Mu4SU",
@@ -33469,37 +33469,66 @@
       "playlistId": "1729702540570702",
       "lastError": null,
       "processedAt": "2026-12-27T21:08:37.645Z"
+    },
+    {
+      "code": "wFuEXyj",
+      "title": "ماسک های خنده دار حیوانات خانگی",
+      "description": "برای کسب درآمد از فیلو وارد لینک زیر شوید.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "ماسک های خنده دار حیوانات خانگی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T21:48:13.164Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798408093164,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "حیوانات",
+      "playlistId": "1729702540570702",
+      "lastError": null,
+      "processedAt": "2026-12-27T21:49:09.690Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T21:37:55.241Z",
+    "at": "2026-12-27T21:49:11.860Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T21:47:34.504Z",
-      "remainingMs": 604096,
+      "nextAllowedAt": "2026-12-27T22:28:13.164Z",
+      "remainingMs": 2364979,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T21:07:34.504Z",
-        "nextAllowedAt": "2026-12-27T21:47:34.504Z",
-        "remainingMs": 604096
+        "lastOperationAt": "2026-12-27T21:48:13.164Z",
+        "nextAllowedAt": "2026-12-27T22:28:13.164Z",
+        "remainingMs": 2364979
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "wFuEXyj",
+      "title": "ماسک های خنده دار حیوانات خانگی",
+      "playlist": "حیوانات",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
