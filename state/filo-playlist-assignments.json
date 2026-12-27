@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T23:10:04.532Z",
+  "updatedAt": "2026-12-27T23:17:12.031Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29393,12 +29393,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 30,
-      "nextAttemptAt": "2026-12-27T23:06:33.685Z",
+      "attempts": 32,
+      "nextAttemptAt": "2026-12-28T05:17:12.031Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T17:06:33.685Z"
+      "processedAt": "2026-12-27T23:17:12.031Z"
     },
     {
       "code": "53v68cY",
@@ -33538,41 +33538,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T23:10:04.532Z",
+    "at": "2026-12-27T23:17:12.031Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T23:49:04.665Z",
-      "remainingMs": 2364564,
+      "remainingMs": 1934579,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T23:09:04.665Z",
         "nextAllowedAt": "2026-12-27T23:49:04.665Z",
-        "remainingMs": 2364564
+        "remainingMs": 1934579
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "tqFZczv",
-      "title": "اهنگ جدید رضا کرمی عالیه",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
