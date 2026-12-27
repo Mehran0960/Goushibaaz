@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-27T05:54:54.095Z",
-  "trendsFetchedAt": "2026-12-27T05:54:08.031Z",
+  "updatedAt": "2026-12-27T06:14:29.774Z",
+  "trendsFetchedAt": "2026-12-27T06:14:03.976Z",
   "trends": [
     {
       "title": "مسکن",
@@ -11,7 +11,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sat, 26 Dec 2026 21:20:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "کارشناسی ارشد",
@@ -21,7 +21,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sat, 26 Dec 2026 19:50:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "تیم ملی فوتبال ژاپن",
@@ -33,7 +33,28 @@
       ],
       "traffic": 500,
       "publishedAt": "Sat, 26 Dec 2026 19:40:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.6
+    },
+    {
+      "title": "صندوق بازنشستگی کشوری",
+      "keywords": [
+        "صندوق",
+        "بازنشستگی",
+        "کشوری"
+      ],
+      "traffic": 500,
+      "publishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
+      "ageHours": 3.2
+    },
+    {
+      "title": "مارکو باکیچ",
+      "keywords": [
+        "مارکو",
+        "باکیچ"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sat, 26 Dec 2026 20:40:00 -0800",
+      "ageHours": 1.6
     },
     {
       "title": "مذاکرات ایران و آمریکا",
@@ -44,7 +65,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 26 Dec 2026 21:20:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "راکاستار گیمز",
@@ -54,17 +75,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 26 Dec 2026 21:10:00 -0800",
-      "ageHours": 0.7
-    },
-    {
-      "title": "مارکو باکیچ",
-      "keywords": [
-        "مارکو",
-        "باکیچ"
-      ],
-      "traffic": 100,
-      "publishedAt": "Sat, 26 Dec 2026 20:40:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.1
     },
     {
       "title": "ساعت کاری بانک ها",
@@ -75,7 +86,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 26 Dec 2026 19:30:00 -0800",
-      "ageHours": 2.4
+      "ageHours": 2.7
     },
     {
       "title": "بهرام بیضایی",
@@ -85,17 +96,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 26 Dec 2026 19:20:00 -0800",
-      "ageHours": 2.6
-    },
-    {
-      "title": "منچستر سیتی",
-      "keywords": [
-        "منچستر",
-        "سیتی"
-      ],
-      "traffic": 100,
-      "publishedAt": "Sat, 26 Dec 2026 19:20:00 -0800",
-      "ageHours": 2.6
+      "ageHours": 2.9
     }
   ],
   "queries": {
@@ -164,7 +165,7 @@
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:14:42.779Z",
@@ -927,29 +928,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-26T14:35:05.653Z"
     },
-    "حقوق": {
-      "query": "حقوق",
-      "normalized": "حقوق",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 369,
-      "createdAt": "2026-12-24T03:54:05.410Z",
-      "lastAttemptAt": "2026-12-24T05:14:29.252Z",
-      "lastError": null,
-      "trendTitle": "حقوق",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Wed, 23 Dec 2026 19:20:00 -0800",
-      "trendKeywords": [
-        "حقوق"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:54:09.661Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-24T05:14:29.252Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-24T05:14:29.252Z"
-    },
     "مجلس به دنبال جبران عقب ماندگی حقوق ها با افزایش 70 درصدی در بودجه است": {
       "query": "مجلس به دنبال جبران عقب‌ماندگی حقوق‌ها با افزایش 70 درصدی در بودجه است",
       "normalized": "مجلس به دنبال جبران عقب ماندگی حقوق ها با افزایش 70 درصدی در بودجه است",
@@ -972,52 +950,6 @@
       "completedAt": "2026-12-25T05:55:02.440Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T05:55:02.440Z"
-    },
-    "اسرائیل": {
-      "query": "اسرائیل",
-      "normalized": "اسرائیل",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 397,
-      "createdAt": "2026-12-24T04:14:21.278Z",
-      "lastAttemptAt": "2026-12-24T05:32:32.458Z",
-      "lastError": null,
-      "trendTitle": "اسرائیل",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 23 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "اسرائیل"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:54:09.661Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-24T05:32:32.458Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-24T05:32:32.458Z"
-    },
-    "ترامپ آیزنکوت درباره ایران مثل نتانیاهو فکر می کند": {
-      "query": "ترامپ: آیزنکوت درباره ایران مثل نتانیاهو فکر می‌کند",
-      "normalized": "ترامپ آیزنکوت درباره ایران مثل نتانیاهو فکر می کند",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T04:14:21.278Z",
-      "lastAttemptAt": "2026-12-24T05:32:32.458Z",
-      "lastError": null,
-      "trendTitle": "اسرائیل",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 23 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "اسرائیل"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:54:09.661Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-24T05:32:32.458Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-24T05:32:32.458Z"
     },
     "خبر مهم برای فرهنگیان درباره پرداخت رفاهیات ۵ میلیون تومانی": {
       "query": "خبر مهم برای فرهنگیان درباره پرداخت رفاهیات ۵ میلیون تومانی",
@@ -1068,90 +1000,6 @@
       "completedAt": "2026-12-26T02:54:33.328Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-26T02:54:33.328Z"
-    },
-    "ابلاغ مصوبه افزایش سه میلیون تومانی بن کارگری": {
-      "query": "ابلاغ مصوبه افزایش سه میلیون تومانی بن کارگری",
-      "normalized": "ابلاغ مصوبه افزایش سه میلیون تومانی بن کارگری",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T05:14:04.891Z",
-      "lastAttemptAt": "2026-12-24T05:14:29.253Z",
-      "lastError": null,
-      "trendTitle": "ابلاغ مصوبه افزایش سه میلیون تومانی بن کارگری",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Wed, 23 Dec 2026 20:40:00 -0800",
-      "trendKeywords": [
-        "ابلاغ",
-        "مصوبه",
-        "افزایش",
-        "سه",
-        "میلیون",
-        "تومانی",
-        "بن",
-        "کارگری"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:54:09.661Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-24T05:14:29.253Z"
-    },
-    "ابلاغ مصوبه افزایش سه میلیون": {
-      "query": "ابلاغ مصوبه افزایش سه میلیون",
-      "normalized": "ابلاغ مصوبه افزایش سه میلیون",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T05:14:04.891Z",
-      "lastAttemptAt": "2026-12-24T05:14:29.253Z",
-      "lastError": null,
-      "trendTitle": "ابلاغ مصوبه افزایش سه میلیون تومانی بن کارگری",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Wed, 23 Dec 2026 20:40:00 -0800",
-      "trendKeywords": [
-        "ابلاغ",
-        "مصوبه",
-        "افزایش",
-        "سه",
-        "میلیون",
-        "تومانی",
-        "بن",
-        "کارگری"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:54:09.661Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-24T05:14:29.253Z"
-    },
-    "افزایش 3میلیون تومانی حقوق کارگران از مهرماه": {
-      "query": "افزایش 3میلیون‌تومانی حقوق کارگران از مهرماه",
-      "normalized": "افزایش 3میلیون تومانی حقوق کارگران از مهرماه",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T05:14:04.891Z",
-      "lastAttemptAt": "2026-12-24T05:14:29.253Z",
-      "lastError": null,
-      "trendTitle": "ابلاغ مصوبه افزایش سه میلیون تومانی بن کارگری",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Wed, 23 Dec 2026 20:40:00 -0800",
-      "trendKeywords": [
-        "ابلاغ",
-        "مصوبه",
-        "افزایش",
-        "سه",
-        "میلیون",
-        "تومانی",
-        "بن",
-        "کارگری"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:54:09.661Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-24T05:14:29.253Z"
     },
     "گزارشگر": {
       "query": "گزارشگر",
@@ -1323,81 +1171,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-24T17:54:43.854Z"
     },
-    "ثبتنام مسکن استیجاری طرح آشیان": {
-      "query": "ثبتنام مسکن استیجاری طرح آشیان",
-      "normalized": "ثبتنام مسکن استیجاری طرح آشیان",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T05:54:09.661Z",
-      "lastAttemptAt": "2026-12-24T05:54:51.266Z",
-      "lastError": null,
-      "trendTitle": "ثبتنام مسکن استیجاری طرح آشیان",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Wed, 23 Dec 2026 20:00:00 -0800",
-      "trendKeywords": [
-        "ثبتنام",
-        "مسکن",
-        "استیجاری",
-        "طرح",
-        "آشیان"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:54:09.661Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-24T05:54:51.266Z"
-    },
-    "ببینید افتتاح طرح های حمایتی مسکن و آغاز ثبت نام زمین و مسکن روستایی در سراسر کشور": {
-      "query": "ببینید | افتتاح طرح‌های حمایتی مسکن و آغاز ثبت‌نام زمین و مسکن روستایی در سراسر کشور",
-      "normalized": "ببینید افتتاح طرح های حمایتی مسکن و آغاز ثبت نام زمین و مسکن روستایی در سراسر کشور",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T05:54:09.661Z",
-      "lastAttemptAt": "2026-12-24T05:54:51.266Z",
-      "lastError": null,
-      "trendTitle": "ثبتنام مسکن استیجاری طرح آشیان",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Wed, 23 Dec 2026 20:00:00 -0800",
-      "trendKeywords": [
-        "ثبتنام",
-        "مسکن",
-        "استیجاری",
-        "طرح",
-        "آشیان"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:54:09.661Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-24T05:54:51.266Z"
-    },
-    "خانه دار شدن بدون خرید خانه طرح آشیان به کمک زوج های جوان می آید": {
-      "query": "خانه‌دار شدن بدون خرید خانه؛ طرح آشیان به کمک زوج‌های جوان می‌آید",
-      "normalized": "خانه دار شدن بدون خرید خانه طرح آشیان به کمک زوج های جوان می آید",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T05:54:09.661Z",
-      "lastAttemptAt": "2026-12-24T05:54:51.266Z",
-      "lastError": null,
-      "trendTitle": "ثبتنام مسکن استیجاری طرح آشیان",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Wed, 23 Dec 2026 20:00:00 -0800",
-      "trendKeywords": [
-        "ثبتنام",
-        "مسکن",
-        "استیجاری",
-        "طرح",
-        "آشیان"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:54:09.661Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-24T05:54:51.266Z"
-    },
     "دستمزد": {
       "query": "دستمزد",
       "normalized": "دستمزد",
@@ -1438,27 +1211,6 @@
         "دستمزد"
       ],
       "lastTrendSeenAt": "2026-12-24T06:34:09.630Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-24T05:54:51.278Z"
-    },
-    "ترامپ از سرگیری حملات گسترده به جمهوری اسلامی مد نظرم است رویکرد آیزنکوت و بی بی در مورد ایران مثل یک دوقلو است": {
-      "query": "ترامپ: از سرگیری حملات گسترده به جمهوری اسلامی مد نظرم است؛ رویکرد آیزنکوت و بی‌بی در مورد ایران مثل یک دوقلو است",
-      "normalized": "ترامپ از سرگیری حملات گسترده به جمهوری اسلامی مد نظرم است رویکرد آیزنکوت و بی بی در مورد ایران مثل یک دوقلو است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T05:54:09.661Z",
-      "lastAttemptAt": "2026-12-24T05:54:51.278Z",
-      "lastError": null,
-      "trendTitle": "اسرائیل",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 23 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "اسرائیل"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:54:09.661Z",
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-24T05:54:51.278Z"
@@ -13634,10 +13386,10 @@
       "normalized": "بلاتکلیفی معوقات ۹ میلیونی کارگران و محرومیت بازنشستگان تامین اجتماعی از کمک معیشتی دولت",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-25T21:14:36.907Z",
-      "lastAttemptAt": "2026-12-27T04:54:48.092Z",
+      "lastAttemptAt": "2026-12-27T06:14:28.363Z",
       "lastError": null,
       "trendTitle": "صندوق بازنشستگی کشوری",
       "trendTraffic": 500,
@@ -13647,12 +13399,12 @@
         "بازنشستگی",
         "کشوری"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-27T04:54:48.092Z",
+      "completedAt": "2026-12-27T06:14:28.363Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-27T04:54:48.091Z"
+      "lastRefreshAt": "2026-12-27T06:14:28.363Z"
     },
     "یحیی سریع بن سلمان در زیر زمین مخفی شده است": {
       "query": "یحیی سریع: بن سلمان در زیر زمین مخفی شده است",
@@ -14291,7 +14043,7 @@
       "trendKeywords": [
         "مسکن"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:54:52.627Z",
@@ -14337,7 +14089,7 @@
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:14:42.780Z",
@@ -14362,7 +14114,7 @@
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:14:42.784Z",
@@ -15413,7 +15165,7 @@
         "کارشناسی",
         "ارشد"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:34:35.048Z",
@@ -15573,7 +15325,7 @@
         "کارشناسی",
         "ارشد"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:34:35.048Z",
@@ -22067,10 +21819,10 @@
       "normalized": "صندوق بازنشستگی کشوری",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 7,
-      "videosSeen": 62,
+      "pagesFetched": 10,
+      "videosSeen": 93,
       "createdAt": "2026-12-27T03:34:05.907Z",
-      "lastAttemptAt": "2026-12-27T04:54:48.095Z",
+      "lastAttemptAt": "2026-12-27T06:14:28.365Z",
       "lastError": null,
       "trendTitle": "صندوق بازنشستگی کشوری",
       "trendTraffic": 500,
@@ -22080,12 +21832,12 @@
         "بازنشستگی",
         "کشوری"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-27T04:54:48.095Z",
+      "completedAt": "2026-12-27T06:14:28.365Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-27T04:54:48.095Z"
+      "lastRefreshAt": "2026-12-27T06:14:28.365Z"
     },
     "واریز وام ۷۵ میلیونی به حساب ۳۲ هزار بازنشسته کشوری": {
       "query": "واریز وام ۷۵ میلیونی به حساب ۳۲ هزار بازنشسته کشوری",
@@ -22151,7 +21903,7 @@
         "سیتی"
       ],
       "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:54:52.628Z",
       "refreshOnly": false,
@@ -22196,7 +21948,7 @@
         "سیتی"
       ],
       "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:54:52.632Z",
       "refreshOnly": false,
@@ -22304,7 +22056,7 @@
         "کارشناسی",
         "ارشد"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:34:35.054Z",
@@ -22330,7 +22082,7 @@
         "فوتبال",
         "ژاپن"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:34:35.059Z",
@@ -22356,7 +22108,7 @@
         "فوتبال",
         "ژاپن"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:34:35.059Z",
@@ -22382,7 +22134,7 @@
         "فوتبال",
         "ژاپن"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:34:35.059Z",
@@ -22502,12 +22254,12 @@
     "واریزی ۳ میلیون تومانی بازنشستگان تأمین اجتماعی به کجا رسید": {
       "query": "واریزی ۳ میلیون تومانی بازنشستگان تأمین اجتماعی به کجا رسید؟",
       "normalized": "واریزی ۳ میلیون تومانی بازنشستگان تأمین اجتماعی به کجا رسید",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-27T04:54:08.580Z",
-      "lastAttemptAt": "2026-12-27T04:54:48.095Z",
+      "lastAttemptAt": "2026-12-27T06:14:28.365Z",
       "lastError": null,
       "trendTitle": "صندوق بازنشستگی کشوری",
       "trendTraffic": 500,
@@ -22517,20 +22269,22 @@
         "بازنشستگی",
         "کشوری"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-27T04:54:48.095Z"
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-27T06:14:28.365Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-27T06:14:28.365Z"
     },
     "بهرام بیضایی": {
       "query": "بهرام بیضایی",
       "normalized": "بهرام بیضایی",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 265,
+      "pagesFetched": 21,
+      "videosSeen": 357,
       "createdAt": "2026-12-27T04:54:08.580Z",
-      "lastAttemptAt": "2026-12-27T04:54:48.106Z",
+      "lastAttemptAt": "2026-12-27T06:14:28.369Z",
       "lastError": null,
       "trendTitle": "بهرام بیضایی",
       "trendTraffic": 100,
@@ -22539,20 +22293,22 @@
         "بهرام",
         "بیضایی"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-27T04:54:48.106Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-27T06:14:28.369Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-27T06:14:28.369Z"
     },
     "احمد طالبی نژاد به یورونیوز بیضایی شکسپیر ایران است": {
       "query": "احمد طالبی‌نژاد به یورونیوز: بیضایی شکسپیر ایران است",
       "normalized": "احمد طالبی نژاد به یورونیوز بیضایی شکسپیر ایران است",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-27T04:54:08.580Z",
-      "lastAttemptAt": "2026-12-27T04:54:48.106Z",
+      "lastAttemptAt": "2026-12-27T06:14:28.369Z",
       "lastError": null,
       "trendTitle": "بهرام بیضایی",
       "trendTraffic": 100,
@@ -22561,20 +22317,22 @@
         "بهرام",
         "بیضایی"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-27T04:54:48.106Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-27T06:14:28.369Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-27T06:14:28.369Z"
     },
     "طرب نامه خنده ای که در ایران اجازه نگرفت": {
       "query": "«طرب‌نامه»؛ خنده‌ای که در ایران اجازه نگرفت",
       "normalized": "طرب نامه خنده ای که در ایران اجازه نگرفت",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-27T04:54:08.580Z",
-      "lastAttemptAt": "2026-12-27T04:54:48.106Z",
+      "lastAttemptAt": "2026-12-27T06:14:28.369Z",
       "lastError": null,
       "trendTitle": "بهرام بیضایی",
       "trendTraffic": 100,
@@ -22583,10 +22341,12 @@
         "بهرام",
         "بیضایی"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-27T04:54:48.106Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-27T06:14:28.369Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-27T06:14:28.369Z"
     },
     "مارکو باکیچ": {
       "query": "مارکو باکیچ",
@@ -22599,13 +22359,13 @@
       "lastAttemptAt": "2026-12-27T05:14:42.792Z",
       "lastError": null,
       "trendTitle": "مارکو باکیچ",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sat, 26 Dec 2026 20:40:00 -0800",
       "trendKeywords": [
         "مارکو",
         "باکیچ"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:14:42.792Z"
@@ -22621,13 +22381,13 @@
       "lastAttemptAt": "2026-12-27T05:14:42.792Z",
       "lastError": null,
       "trendTitle": "مارکو باکیچ",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sat, 26 Dec 2026 20:40:00 -0800",
       "trendKeywords": [
         "مارکو",
         "باکیچ"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:14:42.792Z"
@@ -22643,13 +22403,13 @@
       "lastAttemptAt": "2026-12-27T05:14:42.792Z",
       "lastError": null,
       "trendTitle": "مارکو باکیچ",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sat, 26 Dec 2026 20:40:00 -0800",
       "trendKeywords": [
         "مارکو",
         "باکیچ"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:14:42.792Z"
@@ -22670,7 +22430,7 @@
       "trendKeywords": [
         "مسکن"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:54:52.643Z"
@@ -22691,7 +22451,7 @@
       "trendKeywords": [
         "مسکن"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:54:52.643Z"
@@ -22714,7 +22474,7 @@
         "ایران",
         "آمریکا"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:54:52.649Z"
@@ -22737,7 +22497,7 @@
         "ایران",
         "آمریکا"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:54:52.656Z"
@@ -22760,7 +22520,7 @@
         "ایران",
         "آمریکا"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:54:52.656Z"
@@ -22782,7 +22542,7 @@
         "راکاستار",
         "گیمز"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:54:52.658Z"
@@ -22804,7 +22564,7 @@
         "راکاستار",
         "گیمز"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:54:52.658Z"
@@ -22826,7 +22586,7 @@
         "راکاستار",
         "گیمز"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
+      "lastTrendSeenAt": "2026-12-27T06:14:04.403Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:54:52.658Z"
@@ -22849,7 +22609,7 @@
         "سیتی"
       ],
       "lastTrendSeenAt": "2026-12-27T05:54:08.406Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:54:52.658Z"
     }
@@ -207379,7 +207139,7 @@
       "visit_count": 79,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:32.183Z",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:23.630Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207399,6 +207159,10 @@
         },
         {
           "at": "2026-12-27T04:54:32.183Z",
+          "value": 79
+        },
+        {
+          "at": "2026-12-27T06:14:23.630Z",
           "value": 79
         }
       ],
@@ -207430,7 +207194,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.095Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
     },
     "Oh81g0L": {
       "video_code": "Oh81g0L",
@@ -207441,7 +207205,7 @@
       "visit_count": 28,
       "create_date": "2  روز پیش",
       "styled_create_date": "2  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:32.183Z",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:23.630Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207461,6 +207225,10 @@
         },
         {
           "at": "2026-12-27T04:54:32.183Z",
+          "value": 28
+        },
+        {
+          "at": "2026-12-27T06:14:23.630Z",
           "value": 28
         }
       ],
@@ -207492,7 +207260,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.095Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
     },
     "cAq4MfA": {
       "video_code": "cAq4MfA",
@@ -207503,7 +207271,7 @@
       "visit_count": 83,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:32.183Z",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:23.630Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207523,6 +207291,10 @@
         },
         {
           "at": "2026-12-27T04:54:32.183Z",
+          "value": 83
+        },
+        {
+          "at": "2026-12-27T06:14:23.630Z",
           "value": 83
         }
       ],
@@ -207554,7 +207326,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.096Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
     },
     "yNvjcK5": {
       "video_code": "yNvjcK5",
@@ -207565,7 +207337,7 @@
       "visit_count": 153,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:32.183Z",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:23.630Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -207585,6 +207357,10 @@
         },
         {
           "at": "2026-12-27T04:54:32.183Z",
+          "value": 153
+        },
+        {
+          "at": "2026-12-27T06:14:23.630Z",
           "value": 153
         }
       ],
@@ -207616,7 +207392,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.096Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
     },
     "ltAjjJU": {
       "video_code": "ltAjjJU",
@@ -207625,18 +207401,14 @@
       "category_id": 3,
       "duration": 28,
       "visit_count": 165,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:32.183Z",
+      "create_date": " ۲ هفته پیش",
+      "styled_create_date": " ۲ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:23.630Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-24T10:54:31.197Z",
-          "value": 157
-        },
         {
           "at": "2026-12-24T12:14:32.056Z",
           "value": 157
@@ -207655,6 +207427,10 @@
         },
         {
           "at": "2026-12-27T04:54:32.183Z",
+          "value": 165
+        },
+        {
+          "at": "2026-12-27T06:14:23.630Z",
           "value": 165
         }
       ],
@@ -207697,7 +207473,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.096Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
     },
     "hiYudfW": {
       "video_code": "hiYudfW",
@@ -207708,7 +207484,7 @@
       "visit_count": 12,
       "create_date": "2  روز پیش",
       "styled_create_date": "2  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:32.183Z",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:23.630Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -207728,6 +207504,10 @@
         },
         {
           "at": "2026-12-27T04:54:32.183Z",
+          "value": 12
+        },
+        {
+          "at": "2026-12-27T06:14:23.630Z",
           "value": 12
         }
       ],
@@ -207759,7 +207539,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.096Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
     },
     "vJLj1OB": {
       "video_code": "vJLj1OB",
@@ -207770,7 +207550,7 @@
       "visit_count": 203,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:32.183Z",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:23.630Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -207790,6 +207570,10 @@
         },
         {
           "at": "2026-12-27T04:54:32.183Z",
+          "value": 203
+        },
+        {
+          "at": "2026-12-27T06:14:23.630Z",
           "value": 203
         }
       ],
@@ -207821,7 +207605,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.096Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
     },
     "Hh2Ecap": {
       "video_code": "Hh2Ecap",
@@ -207832,7 +207616,7 @@
       "visit_count": 71,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:33.416Z",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:23.630Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -207852,6 +207636,10 @@
         },
         {
           "at": "2026-12-27T04:54:33.416Z",
+          "value": 71
+        },
+        {
+          "at": "2026-12-27T06:14:23.630Z",
           "value": 71
         }
       ],
@@ -207883,7 +207671,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.096Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
     },
     "ZSOMK9E": {
       "video_code": "ZSOMK9E",
@@ -207894,7 +207682,7 @@
       "visit_count": 39,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:32.183Z",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:23.630Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -207914,6 +207702,10 @@
         },
         {
           "at": "2026-12-27T04:54:32.183Z",
+          "value": 39
+        },
+        {
+          "at": "2026-12-27T06:14:23.630Z",
           "value": 39
         }
       ],
@@ -207945,69 +207737,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.096Z"
-    },
-    "kJIoBa4": {
-      "video_code": "kJIoBa4",
-      "title": "خانواده بهرام رادان با این پست به استقبال شب چله رفتند.mp4",
-      "sender_name": "محمد",
-      "category_id": 2,
-      "duration": 28,
-      "visit_count": 14,
-      "create_date": "3  روز پیش",
-      "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:33.416Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-24T10:54:32.361Z",
-          "value": 11
-        },
-        {
-          "at": "2026-12-24T12:14:33.405Z",
-          "value": 11
-        },
-        {
-          "at": "2026-12-24T13:34:31.269Z",
-          "value": 11
-        },
-        {
-          "at": "2026-12-27T04:54:33.416Z",
-          "value": 14
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بهرام گودرزی",
-          "trendTitle": "بهرام گودرزی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 24 Dec 2026 02:30:00 -0800",
-          "trendKeywords": [
-            "بهرام",
-            "گودرزی"
-          ],
-          "page": 2
-        },
-        {
-          "query": "بهرام بیضایی",
-          "trendTitle": "بهرام بیضایی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 26 Dec 2026 19:20:00 -0800",
-          "trendKeywords": [
-            "بهرام",
-            "بیضایی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.096Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
     },
     "0ONuAyK": {
       "video_code": "0ONuAyK",
@@ -208018,7 +207748,7 @@
       "visit_count": 160,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:33.416Z",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:24.730Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -208038,6 +207768,10 @@
         },
         {
           "at": "2026-12-27T04:54:33.416Z",
+          "value": 160
+        },
+        {
+          "at": "2026-12-27T06:14:24.730Z",
           "value": 160
         }
       ],
@@ -208069,7 +207803,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.097Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.367Z"
     },
     "o5Df6q4": {
       "video_code": "o5Df6q4",
@@ -208080,7 +207814,7 @@
       "visit_count": 75,
       "create_date": "6  روز پیش",
       "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:32.183Z",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:23.630Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -208100,6 +207834,10 @@
         },
         {
           "at": "2026-12-27T04:54:32.183Z",
+          "value": 75
+        },
+        {
+          "at": "2026-12-27T06:14:23.630Z",
           "value": 75
         }
       ],
@@ -208131,7 +207869,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.096Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
     },
     "x5NoGmJ": {
       "video_code": "x5NoGmJ",
@@ -208142,7 +207880,7 @@
       "visit_count": 164,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:33.416Z",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:24.730Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -208162,6 +207900,10 @@
         },
         {
           "at": "2026-12-27T04:54:33.416Z",
+          "value": 164
+        },
+        {
+          "at": "2026-12-27T06:14:24.730Z",
           "value": 164
         }
       ],
@@ -208193,7 +207935,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.097Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.367Z"
     },
     "DJkDmV7": {
       "video_code": "DJkDmV7",
@@ -267523,10 +267265,10 @@
       "sender_name": "کانال برتر",
       "category_id": 9,
       "duration": 47,
-      "visit_count": 107,
+      "visit_count": 108,
       "create_date": "2  روز پیش",
       "styled_create_date": "2  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:32.183Z",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:23.630Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -267535,6 +267277,10 @@
         {
           "at": "2026-12-27T04:54:32.183Z",
           "value": 107
+        },
+        {
+          "at": "2026-12-27T06:14:23.630Z",
+          "value": 108
         }
       ],
       "playMetricHistory": [],
@@ -267554,7 +267300,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.095Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
     },
     "VbU0J9K": {
       "video_code": "VbU0J9K",
@@ -267565,7 +267311,7 @@
       "visit_count": 43,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:32.183Z",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:23.630Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -267573,6 +267319,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-27T04:54:32.183Z",
+          "value": 43
+        },
+        {
+          "at": "2026-12-27T06:14:23.630Z",
           "value": 43
         }
       ],
@@ -267593,7 +267343,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.095Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
     },
     "VeWgBkE": {
       "video_code": "VeWgBkE",
@@ -267601,10 +267351,10 @@
       "sender_name": "🌺 ثـــریا 🌺",
       "category_id": 9,
       "duration": 250,
-      "visit_count": 14,
-      "create_date": "13 ساعت پیش",
-      "styled_create_date": "13 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:32.183Z",
+      "visit_count": 15,
+      "create_date": "15 ساعت پیش",
+      "styled_create_date": "15 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:23.630Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -267612,6 +267362,53 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-27T04:54:32.183Z",
+          "value": 14
+        },
+        {
+          "at": "2026-12-27T06:14:23.630Z",
+          "value": 15
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام بیضایی",
+          "trendTitle": "بهرام بیضایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 26 Dec 2026 19:20:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "بیضایی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
+    },
+    "4Hvnnu7": {
+      "video_code": "4Hvnnu7",
+      "title": "✅آهنگ زیبای رضا بهرام بنام بیمار🌹🔥",
+      "sender_name": "🌺ثریا 🌺",
+      "category_id": 9,
+      "duration": 250,
+      "visit_count": 14,
+      "create_date": "15 ساعت پیش",
+      "styled_create_date": "15 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:24.730Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-27T04:54:32.183Z",
+          "value": 12
+        },
+        {
+          "at": "2026-12-27T06:14:24.730Z",
           "value": 14
         }
       ],
@@ -267632,46 +267429,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.096Z"
-    },
-    "4Hvnnu7": {
-      "video_code": "4Hvnnu7",
-      "title": "✅آهنگ زیبای رضا بهرام بنام بیمار🌹🔥",
-      "sender_name": "🌺ثریا 🌺",
-      "category_id": 9,
-      "duration": 250,
-      "visit_count": 12,
-      "create_date": "13 ساعت پیش",
-      "styled_create_date": "13 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:32.183Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-27T04:54:32.183Z",
-          "value": 12
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بهرام بیضایی",
-          "trendTitle": "بهرام بیضایی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 26 Dec 2026 19:20:00 -0800",
-          "trendKeywords": [
-            "بهرام",
-            "بیضایی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.096Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.367Z"
     },
     "o4MIqHW": {
       "video_code": "o4MIqHW",
@@ -267679,10 +267437,10 @@
       "sender_name": "دیانا و روما ✅",
       "category_id": 9,
       "duration": 216,
-      "visit_count": 9,
-      "create_date": "8 ساعت پیش",
-      "styled_create_date": "8 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:33.416Z",
+      "visit_count": 13,
+      "create_date": "9 ساعت پیش",
+      "styled_create_date": "9 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:24.730Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -267691,6 +267449,10 @@
         {
           "at": "2026-12-27T04:54:33.416Z",
           "value": 9
+        },
+        {
+          "at": "2026-12-27T06:14:24.730Z",
+          "value": 13
         }
       ],
       "playMetricHistory": [],
@@ -267710,7 +267472,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.096Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
     },
     "9rcqXAi": {
       "video_code": "9rcqXAi",
@@ -267718,10 +267480,10 @@
       "sender_name": "دنیای متنوع",
       "category_id": 9,
       "duration": 58,
-      "visit_count": 29,
+      "visit_count": 30,
       "create_date": "دیروز",
       "styled_create_date": "دیروز",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:33.416Z",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:24.730Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -267730,6 +267492,10 @@
         {
           "at": "2026-12-27T04:54:33.416Z",
           "value": 29
+        },
+        {
+          "at": "2026-12-27T06:14:24.730Z",
+          "value": 30
         }
       ],
       "playMetricHistory": [],
@@ -267749,7 +267515,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.096Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.366Z"
     },
     "gVAMRX7": {
       "video_code": "gVAMRX7",
@@ -267757,10 +267523,10 @@
       "sender_name": "گوشی باز",
       "category_id": 9,
       "duration": 250,
-      "visit_count": 10,
-      "create_date": "7 ساعت پیش",
-      "styled_create_date": "7 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:54:33.416Z",
+      "visit_count": 11,
+      "create_date": "8 ساعت پیش",
+      "styled_create_date": "8 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:24.730Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -267769,6 +267535,10 @@
         {
           "at": "2026-12-27T04:54:33.416Z",
           "value": 10
+        },
+        {
+          "at": "2026-12-27T06:14:24.730Z",
+          "value": 11
         }
       ],
       "playMetricHistory": [],
@@ -267788,7 +267558,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:54:48.096Z"
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.367Z"
     },
     "0uODU85": {
       "video_code": "0uODU85",
@@ -267943,8 +267713,47 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-27T05:54:52.657Z"
+    },
+    "KtZp092": {
+      "video_code": "KtZp092",
+      "title": "سکانس خنده دار از بهرام افشاری..",
+      "sender_name": "احسان",
+      "category_id": 3,
+      "duration": 58,
+      "visit_count": 145,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-27T06:14:26.043Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-27T06:14:26.043Z",
+          "value": 145
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بهرام بیضایی",
+          "trendTitle": "بهرام بیضایی",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sat, 26 Dec 2026 19:20:00 -0800",
+          "trendKeywords": [
+            "بهرام",
+            "بیضایی"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-27T06:14:28.368Z"
     }
   },
-  "totalPagesFetched": 79945,
-  "totalVideosSeen": 983081
+  "totalPagesFetched": 79957,
+  "totalVideosSeen": 983204
 }
