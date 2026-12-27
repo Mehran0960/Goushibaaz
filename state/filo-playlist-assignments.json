@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T19:36:57.755Z",
+  "updatedAt": "2026-12-27T19:47:35.488Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27474,12 +27474,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 30,
-      "nextAttemptAt": "2026-12-27T19:38:11.026Z",
+      "attempts": 32,
+      "nextAttemptAt": "2026-12-28T01:47:35.488Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T13:38:11.026Z"
+      "processedAt": "2026-12-27T19:47:35.488Z"
     },
     {
       "code": "24GZqX2",
@@ -33403,36 +33403,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-27T19:02:22.721Z"
+    },
+    {
+      "code": "wjEnlT4",
+      "title": "آموزش طرز تهیه قیمه رشتی اصیل گیلانی",
+      "description": "در این ویدئو با روش تهیه یک قیمه رشتی خوش‌رنگ و لعاب و با عطر و طعم فوق‌العاده آشنا می‌شوید. اگر به دنبال تجربه‌ی یک غذای محلی و اصیل ایرانی هستید، این دستور پخت مخصوص شماست\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آموزش طرز تهیه قیمه رشتی اصیل گیلانی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T19:46:34.725Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798400794725,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "آموزشی",
+      "playlistId": "1732908105412314",
+      "lastError": null,
+      "processedAt": "2026-12-27T19:47:33.250Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T19:36:57.755Z",
-    "result": "no_pending_video",
+    "at": "2026-12-27T19:47:35.488Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T19:41:01.698Z",
-      "remainingMs": 264079,
+      "nextAllowedAt": "2026-12-27T20:26:34.725Z",
+      "remainingMs": 2363778,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T19:01:01.698Z",
-        "nextAllowedAt": "2026-12-27T19:41:01.698Z",
-        "remainingMs": 264079
+        "lastOperationAt": "2026-12-27T19:46:34.725Z",
+        "nextAllowedAt": "2026-12-27T20:26:34.725Z",
+        "remainingMs": 2363778
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "wjEnlT4",
+      "title": "آموزش طرز تهیه قیمه رشتی اصیل گیلانی",
+      "playlist": "آموزشی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
