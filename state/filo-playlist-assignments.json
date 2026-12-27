@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T15:26:20.450Z",
+  "updatedAt": "2026-12-27T15:39:44.362Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26676,12 +26676,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 28,
-      "nextAttemptAt": "2026-12-27T15:29:28.281Z",
+      "attempts": 30,
+      "nextAttemptAt": "2026-12-27T21:39:44.362Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T09:29:28.281Z"
+      "processedAt": "2026-12-27T15:39:44.362Z"
     },
     {
       "code": "g3Mu4SU",
@@ -33271,37 +33271,66 @@
       "playlistId": "1730225626473283",
       "lastError": null,
       "processedAt": "2026-12-27T14:59:08.112Z"
+    },
+    {
+      "code": "U4qYM7u",
+      "title": "هوش مصنوعی طنز واکنش زن وقتی شوهرش دیر میاد خونه",
+      "description": "این ویدئو دربارهٔ «هوش مصنوعی طنز واکنش زن وقتی شوهرش دیر میاد خونه 😍🤣🤣🤣» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلیپ هوش مصنوعی طنز🤣🤣واکنش زن وقتی شوهرش دیر میاد خونه😍🤣🤣🤣",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T15:38:42.235Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798385922235,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
+      "lastError": null,
+      "processedAt": "2026-12-27T15:39:42.276Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T15:26:20.450Z",
+    "at": "2026-12-27T15:39:44.362Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T15:38:13.313Z",
-      "remainingMs": 734808,
+      "nextAllowedAt": "2026-12-27T16:18:42.235Z",
+      "remainingMs": 2363432,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T14:58:13.313Z",
-        "nextAllowedAt": "2026-12-27T15:38:13.313Z",
-        "remainingMs": 734808
+        "lastOperationAt": "2026-12-27T15:38:42.235Z",
+        "nextAllowedAt": "2026-12-27T16:18:42.235Z",
+        "remainingMs": 2363432
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "U4qYM7u",
+      "title": "هوش مصنوعی طنز واکنش زن وقتی شوهرش دیر میاد خونه",
+      "playlist": "طنز و سرگرمی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
