@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T16:06:52.863Z",
+  "updatedAt": "2026-12-27T16:20:07.664Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30381,12 +30381,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 28,
-      "nextAttemptAt": "2026-12-27T16:09:58.860Z",
+      "attempts": 30,
+      "nextAttemptAt": "2026-12-27T22:20:07.664Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T10:09:58.860Z"
+      "processedAt": "2026-12-27T16:20:07.664Z"
     },
     {
       "code": "GzVK0hM",
@@ -33293,37 +33293,66 @@
       "playlistId": "1729629885389108",
       "lastError": null,
       "processedAt": "2026-12-27T15:39:42.276Z"
+    },
+    {
+      "code": "RFWuG8j",
+      "title": "گیمپلی بازی صورت زخمی پلی استیشن دو",
+      "description": "گیمپلی بازی صورت زخمی پلی استیشن دو\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "گیمپلی بازی صورت زخمی پلی استیشن دو",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T16:19:09.238Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798388349238,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-27T16:20:05.307Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T16:06:52.863Z",
+    "at": "2026-12-27T16:20:07.664Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T16:18:42.235Z",
-      "remainingMs": 731247,
+      "nextAllowedAt": "2026-12-27T16:59:09.238Z",
+      "remainingMs": 2366296,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T15:38:42.235Z",
-        "nextAllowedAt": "2026-12-27T16:18:42.235Z",
-        "remainingMs": 731247
+        "lastOperationAt": "2026-12-27T16:19:09.238Z",
+        "nextAllowedAt": "2026-12-27T16:59:09.238Z",
+        "remainingMs": 2366296
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "RFWuG8j",
+      "title": "گیمپلی بازی صورت زخمی پلی استیشن دو",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
