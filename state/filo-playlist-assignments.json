@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T18:46:21.202Z",
+  "updatedAt": "2026-12-27T19:02:22.721Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -33381,36 +33381,65 @@
       "playlistId": "1737143251985554",
       "lastError": null,
       "processedAt": "2026-12-27T18:21:22.321Z"
+    },
+    {
+      "code": "B8z9ezF",
+      "title": "دلم تنگ صداته. اهنگ غمگین",
+      "description": "این ویدئو دربارهٔ «دلم تنگ صداته. اهنگ غمگین ✨🖤» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "دلم تنگ صداته.....🥹🥀💔اهنگ غمگین✨🖤",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T19:01:01.698Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798398061698,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-27T19:02:22.721Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T18:46:21.202Z",
-    "result": "no_pending_video",
+    "at": "2026-12-27T19:02:22.721Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T19:00:30.638Z",
-      "remainingMs": 869447,
+      "nextAllowedAt": "2026-12-27T19:41:01.698Z",
+      "remainingMs": 2344366,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T18:20:30.638Z",
-        "nextAllowedAt": "2026-12-27T19:00:30.638Z",
-        "remainingMs": 869447
+        "lastOperationAt": "2026-12-27T19:01:01.698Z",
+        "nextAllowedAt": "2026-12-27T19:41:01.698Z",
+        "remainingMs": 2344366
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "B8z9ezF",
+      "title": "دلم تنگ صداته. اهنگ غمگین",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
