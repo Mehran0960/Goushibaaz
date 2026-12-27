@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T11:17:25.013Z",
+  "updatedAt": "2026-12-27T11:31:01.272Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29203,12 +29203,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 26,
-      "nextAttemptAt": "2026-12-27T11:06:37.645Z",
+      "attempts": 28,
+      "nextAttemptAt": "2026-12-27T17:31:01.271Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T05:06:37.645Z"
+      "processedAt": "2026-12-27T11:31:01.271Z"
     },
     {
       "code": "CRYszU4",
@@ -33139,37 +33139,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-27T10:50:39.130Z"
+    },
+    {
+      "code": "YXFG6dw",
+      "title": "سفر به جزیره و کوچه های قدیمی لافت",
+      "description": "سفر به لافت یعنی قدم زدن در کوچه‌های پر از خاطره، تماشای بادگیرهای سنتی و تماشای تماشای خیره‌کننده غروب خلیج فارس. این جزیره با خانه‌های قدیمی و جاذبه‌های شگفت‌انگیز خود، تجربه‌ای متفاوت از سفر به جنوب را برای شما رقم می‌زند.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "سفر به جزیره و کوچه های قدیمی لافت",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T11:29:58.384Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798370998384,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-27T11:30:58.974Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T11:17:25.013Z",
+    "at": "2026-12-27T11:31:01.272Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T11:29:30.741Z",
-      "remainingMs": 747009,
+      "nextAllowedAt": "2026-12-27T12:09:58.384Z",
+      "remainingMs": 2363872,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T10:49:30.741Z",
-        "nextAllowedAt": "2026-12-27T11:29:30.741Z",
-        "remainingMs": 747009
+        "lastOperationAt": "2026-12-27T11:29:58.384Z",
+        "nextAllowedAt": "2026-12-27T12:09:58.384Z",
+        "remainingMs": 2363872
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "YXFG6dw",
+      "title": "سفر به جزیره و کوچه های قدیمی لافت",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
