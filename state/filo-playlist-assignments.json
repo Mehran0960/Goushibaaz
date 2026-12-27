@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T02:06:15.014Z",
+  "updatedAt": "2026-12-27T02:17:06.895Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26847,12 +26847,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 24,
-      "nextAttemptAt": "2026-12-27T01:57:59.234Z",
+      "attempts": 26,
+      "nextAttemptAt": "2026-12-27T08:17:06.895Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T19:57:59.234Z"
+      "processedAt": "2026-12-27T02:17:06.895Z"
     },
     {
       "code": "db9Dv14",
@@ -32856,22 +32856,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T02:06:15.014Z",
+    "at": "2026-12-27T02:17:06.895Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T02:38:16.507Z",
-      "remainingMs": 1945905,
+      "remainingMs": 1290958,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -32880,17 +32880,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T01:58:16.507Z",
         "nextAllowedAt": "2026-12-27T02:38:16.507Z",
-        "remainingMs": 1945905
+        "remainingMs": 1290958
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "cNCDm3k",
-      "title": "فیلم هوش مصنوعی این قسمت سارا قسمت دوم",
-      "playlist": "سلامت و زیبایی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
