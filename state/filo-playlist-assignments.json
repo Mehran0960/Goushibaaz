@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T11:06:03.477Z",
+  "updatedAt": "2026-12-27T11:17:25.013Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29260,12 +29260,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 26,
-      "nextAttemptAt": "2026-12-27T10:57:33.432Z",
+      "attempts": 28,
+      "nextAttemptAt": "2026-12-27T17:17:25.013Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T04:57:33.432Z"
+      "processedAt": "2026-12-27T11:17:25.013Z"
     },
     {
       "code": "uXldMtn",
@@ -33142,11 +33142,11 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T11:06:03.477Z",
+    "at": "2026-12-27T11:17:25.013Z",
     "result": "failed_open_for_publication",
-    "inventoryComplete": false,
-    "accountPagesScanned": 0,
-    "accountRowsSeen": 0,
+    "inventoryComplete": true,
+    "accountPagesScanned": 1,
+    "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 22,
     "queuedAfter": 22,
@@ -33157,7 +33157,7 @@
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T11:29:30.741Z",
-      "remainingMs": 1425574,
+      "remainingMs": 747009,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -33166,9 +33166,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T10:49:30.741Z",
         "nextAllowedAt": "2026-12-27T11:29:30.741Z",
-        "remainingMs": 1425574
+        "remainingMs": 747009
       }
     },
-    "error": "filo_upload_route_access_denied:{\"loginPageHttpStatus\":200,\"loginApiHttpStatus\":200,\"uploadRouteHttpStatus\":502,\"pageTitle\":\"در حال بارگذاری...\"}"
+    "playlistCount": 30,
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
