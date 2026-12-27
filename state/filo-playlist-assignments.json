@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T04:00:50.222Z",
+  "updatedAt": "2026-12-27T04:06:36.823Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29792,12 +29792,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 24,
-      "nextAttemptAt": "2026-12-27T04:06:10.840Z",
+      "attempts": 26,
+      "nextAttemptAt": "2026-12-27T10:06:36.823Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T22:06:10.840Z"
+      "processedAt": "2026-12-27T04:06:36.823Z"
     },
     {
       "code": "gn3pIzn",
@@ -32922,41 +32922,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T04:00:50.222Z",
+    "at": "2026-12-27T04:06:36.823Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T04:39:37.644Z",
-      "remainingMs": 2351492,
+      "remainingMs": 2001717,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T03:59:37.644Z",
         "nextAllowedAt": "2026-12-27T04:39:37.644Z",
-        "remainingMs": 2351492
+        "remainingMs": 2001717
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "ae2szvu",
-      "title": "سفر خیره کننده قوها از سیبری به مازندران",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
