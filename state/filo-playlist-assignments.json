@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T04:41:05.535Z",
+  "updatedAt": "2026-12-27T04:46:38.973Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29393,12 +29393,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 24,
-      "nextAttemptAt": "2026-12-27T04:37:22.110Z",
+      "attempts": 26,
+      "nextAttemptAt": "2026-12-27T10:46:38.973Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-26T22:37:22.110Z"
+      "processedAt": "2026-12-27T04:46:38.973Z"
     },
     {
       "code": "53v68cY",
@@ -32944,22 +32944,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T04:41:05.535Z",
+    "at": "2026-12-27T04:46:38.973Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T05:20:03.307Z",
-      "remainingMs": 2361659,
+      "remainingMs": 2026248,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -32968,17 +32968,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T04:40:03.307Z",
         "nextAllowedAt": "2026-12-27T05:20:03.307Z",
-        "remainingMs": 2361659
+        "remainingMs": 2026248
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "SvcYuiM",
-      "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم",
-      "playlist": "فیلم و سریال",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
