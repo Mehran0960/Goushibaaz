@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T20:57:15.412Z",
+  "updatedAt": "2026-12-27T21:08:40.482Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26714,12 +26714,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 30,
-      "nextAttemptAt": "2026-12-27T20:59:09.932Z",
+      "attempts": 32,
+      "nextAttemptAt": "2026-12-28T03:08:40.481Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T14:59:09.932Z"
+      "processedAt": "2026-12-27T21:08:40.481Z"
     },
     {
       "code": "rBiluiw",
@@ -33447,36 +33447,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-27T20:28:04.006Z"
+    },
+    {
+      "code": "fqxdsT2",
+      "title": "کوتاه آهنگ سگ کوچولوی بینگو برای بچه ها",
+      "description": "نوع: ویدیو کوتاه | سگ کوچولوی بینگو آواز می خونه و اسمش رو یاد می گیری | آهنگ و انیمیشن کودک | سگ کوچولو، آهنگ کودک، بینگو، bingo dog song\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "ویدیو کوتاه آهنگ سگ کوچولوی بینگو برای بچه ها",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T21:07:34.504Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798405654504,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "حیوانات",
+      "playlistId": "1729702540570702",
+      "lastError": null,
+      "processedAt": "2026-12-27T21:08:37.645Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T20:57:15.412Z",
-    "result": "no_pending_video",
+    "at": "2026-12-27T21:08:40.482Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T21:07:06.257Z",
-      "remainingMs": 610577,
+      "nextAllowedAt": "2026-12-27T21:47:34.504Z",
+      "remainingMs": 2362582,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T20:27:06.257Z",
-        "nextAllowedAt": "2026-12-27T21:07:06.257Z",
-        "remainingMs": 610577
+        "lastOperationAt": "2026-12-27T21:07:34.504Z",
+        "nextAllowedAt": "2026-12-27T21:47:34.504Z",
+        "remainingMs": 2362582
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "fqxdsT2",
+      "title": "کوتاه آهنگ سگ کوچولوی بینگو برای بچه ها",
+      "playlist": "حیوانات",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
