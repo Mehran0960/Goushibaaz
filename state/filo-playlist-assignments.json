@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T10:50:41.023Z",
+  "updatedAt": "2026-12-27T10:58:07.313Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29393,12 +29393,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 26,
-      "nextAttemptAt": "2026-12-27T10:46:38.973Z",
+      "attempts": 28,
+      "nextAttemptAt": "2026-12-27T16:58:07.312Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T04:46:38.973Z"
+      "processedAt": "2026-12-27T10:58:07.312Z"
     },
     {
       "code": "53v68cY",
@@ -33142,41 +33142,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T10:50:41.023Z",
+    "at": "2026-12-27T10:58:07.313Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T11:29:30.741Z",
-      "remainingMs": 2352107,
+      "remainingMs": 1902974,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T10:49:30.741Z",
         "nextAllowedAt": "2026-12-27T11:29:30.741Z",
-        "remainingMs": 2352107
+        "remainingMs": 1902974
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "2YQrQOz",
-      "title": "کوتاه آهنگ پنج اردک کوچولو برای بچه ها",
-      "playlist": "موسیقی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
