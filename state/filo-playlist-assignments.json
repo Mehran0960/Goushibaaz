@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T12:57:37.247Z",
+  "updatedAt": "2026-12-27T13:06:19.817Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -33208,22 +33208,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T12:57:37.247Z",
-    "result": "processed_videos",
+    "at": "2026-12-27T13:06:19.817Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 0,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T13:36:41.555Z",
-      "remainingMs": 2366264,
+      "remainingMs": 1842948,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -33232,16 +33232,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T12:56:41.555Z",
         "nextAllowedAt": "2026-12-27T13:36:41.555Z",
-        "remainingMs": 2366264
+        "remainingMs": 1842948
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "2siUB0q",
-      "title": "چالش هیجان انگیز بازی گوش پاکن",
-      "playlist": "بازی بازی",
-      "status": "assigned",
-      "reason": null
-    }
+    "playlistCount": 30
   }
 }
