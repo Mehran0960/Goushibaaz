@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T14:06:29.115Z",
+  "updatedAt": "2026-12-27T14:18:37.830Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27170,12 +27170,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 28,
-      "nextAttemptAt": "2026-12-27T14:08:04.836Z",
+      "attempts": 30,
+      "nextAttemptAt": "2026-12-27T20:18:37.830Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T08:08:04.837Z"
+      "processedAt": "2026-12-27T14:18:37.830Z"
     },
     {
       "code": "7Spvvxf",
@@ -33227,36 +33227,66 @@
       "playlistId": "1737143251985554",
       "lastError": null,
       "processedAt": "2026-12-27T13:38:08.744Z"
+    },
+    {
+      "code": "Ki5RvIv",
+      "title": "روزمرگی به سبک کارتون تام و جری",
+      "description": "روزمرگی به سبک کارتون تام و جری/کارتون کوتاه ساخته شده با هوش مصنوعی\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "روزمرگی به سبک کارتون تام و جری/کارتون کوتاه ساخته شده با هوش مصنوعی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T14:17:42.312Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798381062312,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-27T14:18:36.003Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T14:06:29.115Z",
-    "result": "no_pending_video",
+    "at": "2026-12-27T14:18:37.830Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T14:17:17.070Z",
-      "remainingMs": 666900,
+      "nextAllowedAt": "2026-12-27T14:57:42.312Z",
+      "remainingMs": 2368366,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T13:37:17.070Z",
-        "nextAllowedAt": "2026-12-27T14:17:17.070Z",
-        "remainingMs": 666900
+        "lastOperationAt": "2026-12-27T14:17:42.312Z",
+        "nextAllowedAt": "2026-12-27T14:57:42.312Z",
+        "remainingMs": 2368366
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "Ki5RvIv",
+      "title": "روزمرگی به سبک کارتون تام و جری",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
