@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T13:26:49.983Z",
+  "updatedAt": "2026-12-27T13:38:11.026Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27474,12 +27474,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 28,
-      "nextAttemptAt": "2026-12-27T13:27:45.654Z",
+      "attempts": 30,
+      "nextAttemptAt": "2026-12-27T19:38:11.026Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T07:27:45.655Z"
+      "processedAt": "2026-12-27T13:38:11.026Z"
     },
     {
       "code": "24GZqX2",
@@ -33205,36 +33205,66 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-27T12:57:37.247Z"
+    },
+    {
+      "code": "uy6dEqw",
+      "title": "تخریب طبیعت در جاده تگزاس قشم",
+      "description": "برگزاری کنسرت‌ها در دل طبیعت بکر و آسیب‌پذیر جاده تگزاس قشم، پیامدهای ناگواری برای محیط زیست این منطقه دارد. تماشای اثرات مخرب فعالیت‌های انسانی بر زیبایی‌های طبیعی قشم واقعاً ناراحت‌کننده است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "تخریب طبیعت در جاده تگزاس قشم",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T13:37:17.070Z",
+      "createdAtRaw": "لحظاتی پیش",
+      "priorityMs": 1798378637070,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "سلامت و زیبایی",
+      "playlistId": "1737143251985554",
+      "lastError": null,
+      "processedAt": "2026-12-27T13:38:08.744Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T13:26:49.983Z",
-    "result": "no_pending_video",
+    "at": "2026-12-27T13:38:11.026Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T13:36:41.555Z",
-      "remainingMs": 611201,
+      "nextAllowedAt": "2026-12-27T14:17:17.070Z",
+      "remainingMs": 2371349,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T12:56:41.555Z",
-        "nextAllowedAt": "2026-12-27T13:36:41.555Z",
-        "remainingMs": 611201
+        "lastOperationAt": "2026-12-27T13:37:17.070Z",
+        "nextAllowedAt": "2026-12-27T14:17:17.070Z",
+        "remainingMs": 2371349
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "uy6dEqw",
+      "title": "تخریب طبیعت در جاده تگزاس قشم",
+      "playlist": "سلامت و زیبایی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
