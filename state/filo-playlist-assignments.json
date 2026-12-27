@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T19:02:22.721Z",
+  "updatedAt": "2026-12-27T19:06:24.428Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -33406,22 +33406,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T19:02:22.721Z",
-    "result": "processed_videos",
+    "at": "2026-12-27T19:06:24.428Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 0,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T19:41:01.698Z",
-      "remainingMs": 2344366,
+      "remainingMs": 2097086,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -33430,16 +33430,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T19:01:01.698Z",
         "nextAllowedAt": "2026-12-27T19:41:01.698Z",
-        "remainingMs": 2344366
+        "remainingMs": 2097086
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "B8z9ezF",
-      "title": "دلم تنگ صداته. اهنگ غمگین",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    }
+    "playlistCount": 30
   }
 }
