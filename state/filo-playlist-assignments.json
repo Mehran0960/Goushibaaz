@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T20:17:10.183Z",
+  "updatedAt": "2026-12-27T20:28:06.213Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27170,12 +27170,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 30,
-      "nextAttemptAt": "2026-12-27T20:18:37.830Z",
+      "attempts": 32,
+      "nextAttemptAt": "2026-12-28T02:28:06.212Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T14:18:37.830Z"
+      "processedAt": "2026-12-27T20:28:06.212Z"
     },
     {
       "code": "7Spvvxf",
@@ -33425,36 +33425,66 @@
       "playlistId": "1732908105412314",
       "lastError": null,
       "processedAt": "2026-12-27T19:47:33.250Z"
+    },
+    {
+      "code": "JXBCihl",
+      "title": "اهنگ آقای احمدی آمده با کیوک دم در هندونه زیر بغل سویچ پرکمر",
+      "description": "کلیپ اهنگ آقای احمدی آمده با کیوک دم در هندونه زیر بغل سویچ پرکمر\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلیپ اهنگ آقای احمدی آمده با کیوک دم در هندونه زیر بغل سویچ پرکمر",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T20:27:06.257Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798403226257,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-27T20:28:04.006Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T20:17:10.183Z",
-    "result": "no_pending_video",
+    "at": "2026-12-27T20:28:06.213Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T20:26:34.725Z",
-      "remainingMs": 582673,
+      "nextAllowedAt": "2026-12-27T21:07:06.257Z",
+      "remainingMs": 2363584,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T19:46:34.725Z",
-        "nextAllowedAt": "2026-12-27T20:26:34.725Z",
-        "remainingMs": 582673
+        "lastOperationAt": "2026-12-27T20:27:06.257Z",
+        "nextAllowedAt": "2026-12-27T21:07:06.257Z",
+        "remainingMs": 2363584
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "JXBCihl",
+      "title": "اهنگ آقای احمدی آمده با کیوک دم در هندونه زیر بغل سویچ پرکمر",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
