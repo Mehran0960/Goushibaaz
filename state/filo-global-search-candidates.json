@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-27T05:14:44.212Z",
-  "trendsFetchedAt": "2026-12-27T05:14:05.307Z",
+  "updatedAt": "2026-12-27T05:34:37.008Z",
+  "trendsFetchedAt": "2026-12-27T05:34:09.625Z",
   "trends": [
     {
       "title": "سایپا کوییک",
@@ -10,9 +10,9 @@
         "سایپا",
         "کوییک"
       ],
-      "traffic": 1000,
+      "traffic": 2000,
       "publishedAt": "Sat, 26 Dec 2026 18:50:00 -0800",
-      "ageHours": 2.4
+      "ageHours": 2.7
     },
     {
       "title": "کارشناسی ارشد",
@@ -22,7 +22,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sat, 26 Dec 2026 19:50:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.7
     },
     {
       "title": "تیم ملی فوتبال ژاپن",
@@ -34,7 +34,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sat, 26 Dec 2026 19:40:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "صندوق بازنشستگی کشوری",
@@ -43,21 +43,19 @@
         "بازنشستگی",
         "کشوری"
       ],
-      "traffic": 200,
+      "traffic": 500,
       "publishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.6
     },
     {
-      "title": "طرح زوج و فرد تهران امروز",
+      "title": "علی نصیریان",
       "keywords": [
-        "طرح",
-        "زوج",
-        "فرد",
-        "تهران"
+        "علی",
+        "نصیریان"
       ],
       "traffic": 200,
       "publishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.6
     },
     {
       "title": "مارکو باکیچ",
@@ -67,7 +65,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 26 Dec 2026 20:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
     },
     {
       "title": "ساعت کاری بانک ها",
@@ -78,7 +76,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 26 Dec 2026 19:30:00 -0800",
-      "ageHours": 1.7
+      "ageHours": 2.1
     },
     {
       "title": "بهرام بیضایی",
@@ -88,17 +86,19 @@
       ],
       "traffic": 100,
       "publishedAt": "Sat, 26 Dec 2026 19:20:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.2
     },
     {
-      "title": "علی نصیریان",
+      "title": "طرح زوج و فرد تهران امروز",
       "keywords": [
-        "علی",
-        "نصیریان"
+        "طرح",
+        "زوج",
+        "فرد",
+        "تهران"
       ],
       "traffic": 100,
       "publishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.6
     }
   ],
   "queries": {
@@ -167,7 +167,7 @@
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:14:42.779Z",
@@ -246,30 +246,6 @@
       "completedAt": "2026-12-27T03:14:48.404Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-27T03:14:48.404Z"
-    },
-    "اخبار روز": {
-      "query": "اخبار روز",
-      "normalized": "اخبار روز",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 26,
-      "videosSeen": 462,
-      "createdAt": "2026-12-22T04:19:13.567Z",
-      "lastAttemptAt": "2026-12-24T04:54:50.102Z",
-      "lastError": null,
-      "trendTitle": "اخبار روز",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 23 Dec 2026 20:20:00 -0800",
-      "trendKeywords": [
-        "اخبار",
-        "روز"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:31:52.884Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-24T04:54:50.102Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-24T04:54:50.102Z"
     },
     "تقویم ۱۴۰۵": {
       "query": "تقویم ۱۴۰۵",
@@ -582,30 +558,6 @@
       "completedAt": "2026-12-26T10:54:41.339Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-26T10:54:41.339Z"
-    },
-    "وضعیت هوای فردا در تهران پیش بینی هواشناسی روز پنجشنبه ۳ دی دیجی کالا مگ": {
-      "query": "وضعیت هوای فردا در تهران؛ پیش‌بینی هواشناسی روز پنجشنبه ۳ دی • دیجی‌کالا مگ",
-      "normalized": "وضعیت هوای فردا در تهران پیش بینی هواشناسی روز پنجشنبه ۳ دی دیجی کالا مگ",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T08:34:11.059Z",
-      "lastAttemptAt": "2026-12-24T04:54:50.102Z",
-      "lastError": null,
-      "trendTitle": "اخبار روز",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 23 Dec 2026 20:20:00 -0800",
-      "trendKeywords": [
-        "اخبار",
-        "روز"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:31:52.884Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-24T04:54:50.102Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-24T04:54:50.102Z"
     },
     "منبع نظامی عراقی به هنگام حمله اخیر هیچ راداری کار نمی کرد": {
       "query": "منبع نظامی عراقی: به هنگام حمله اخیر هیچ راداری کار نمی‌کرد",
@@ -954,29 +906,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-24T16:14:57.618Z"
     },
-    "یارانه آذر ۱۴۰۵ واریز شد ۱۰۰ هزار تومان هر نفر به کیف پول ایران رفت نحوه استعلام و برداشت": {
-      "query": "یارانه آذر ۱۴۰۵ واریز شد/ ۱۰۰ هزار تومان هر نفر به کیف پول ایران رفت + نحوه استعلام و برداشت",
-      "normalized": "یارانه آذر ۱۴۰۵ واریز شد ۱۰۰ هزار تومان هر نفر به کیف پول ایران رفت نحوه استعلام و برداشت",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 6,
-      "videosSeen": 0,
-      "createdAt": "2026-12-23T19:54:11.205Z",
-      "lastAttemptAt": "2026-12-24T05:32:32.451Z",
-      "lastError": null,
-      "trendTitle": "یارانه",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 23 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "یارانه"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:31:52.884Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-24T05:32:32.451Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-24T05:32:32.451Z"
-    },
     "هادی العامری": {
       "query": "هادی العامری",
       "normalized": "هادی العامری",
@@ -1093,50 +1022,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-24T05:32:32.458Z"
     },
-    "زنده والانیوز تهدید جمهوری اسلامی محور گفت وگوی نخست وزیران اسرائیل و بریتانیا بود": {
-      "query": "زنده - والانیوز: تهدید جمهوری اسلامی محور گفت‌وگوی نخست‌وزیران اسرائیل و بریتانیا بود",
-      "normalized": "زنده والانیوز تهدید جمهوری اسلامی محور گفت وگوی نخست وزیران اسرائیل و بریتانیا بود",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T04:14:21.278Z",
-      "lastAttemptAt": "2026-12-24T05:32:32.458Z",
-      "lastError": null,
-      "trendTitle": "اسرائیل",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 23 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "اسرائیل"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:31:52.884Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-24T05:32:32.458Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-24T05:32:32.458Z"
-    },
-    "یارانه": {
-      "query": "یارانه",
-      "normalized": "یارانه",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 292,
-      "createdAt": "2026-12-24T04:34:05.184Z",
-      "lastAttemptAt": "2026-12-24T04:34:39.182Z",
-      "lastError": null,
-      "trendTitle": "یارانه",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 23 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "یارانه"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:31:52.884Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-24T04:34:39.182Z"
-    },
     "خبر مهم برای فرهنگیان درباره پرداخت رفاهیات ۵ میلیون تومانی": {
       "query": "خبر مهم برای فرهنگیان درباره پرداخت رفاهیات ۵ میلیون تومانی",
       "normalized": "خبر مهم برای فرهنگیان درباره پرداخت رفاهیات ۵ میلیون تومانی",
@@ -1186,28 +1071,6 @@
       "completedAt": "2026-12-26T02:54:33.328Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-26T02:54:33.328Z"
-    },
-    "درگذشت عبدالعلی دستغیب کاشف سایه روشن های ادبیات ایران": {
-      "query": "درگذشت عبدالعلی دستغیب؛ کاشف «سایه‌روشن‌های» ادبیات ایران",
-      "normalized": "درگذشت عبدالعلی دستغیب کاشف سایه روشن های ادبیات ایران",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T04:54:15.805Z",
-      "lastAttemptAt": "2026-12-24T04:54:50.106Z",
-      "lastError": null,
-      "trendTitle": "عبدالعلی دستغیب",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Wed, 23 Dec 2026 19:20:00 -0800",
-      "trendKeywords": [
-        "عبدالعلی",
-        "دستغیب"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:31:52.884Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-24T04:54:50.106Z"
     },
     "ابلاغ مصوبه افزایش سه میلیون تومانی بن کارگری": {
       "query": "ابلاغ مصوبه افزایش سه میلیون تومانی بن کارگری",
@@ -1361,49 +1224,6 @@
       "completedAt": "2026-12-24T06:34:33.791Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-24T06:34:33.791Z"
-    },
-    "هشدار زرد آلودگی هوا در تهران و ۳ کلان شهر تا روز یکشنبه": {
-      "query": "هشدار زرد آلودگی هوا در تهران و ۳ کلان‌شهر تا روز یکشنبه",
-      "normalized": "هشدار زرد آلودگی هوا در تهران و ۳ کلان شهر تا روز یکشنبه",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T05:31:52.884Z",
-      "lastAttemptAt": "2026-12-24T05:32:32.473Z",
-      "lastError": null,
-      "trendTitle": "اخبار روز",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Wed, 23 Dec 2026 20:20:00 -0800",
-      "trendKeywords": [
-        "اخبار",
-        "روز"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:31:52.884Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-24T05:32:32.473Z"
-    },
-    "یارانه و کالابرگ دی ماه ۱۴۰۵ چه زمانی پرداخت می شود مبلغ اعتبار خانوارها و تغییرات جدید طرح حمایتی دولت": {
-      "query": "یارانه و کالابرگ دی‌ماه ۱۴۰۵ چه زمانی پرداخت می‌شود │ مبلغ اعتبار خانوارها و تغییرات جدید طرح حمایتی دولت",
-      "normalized": "یارانه و کالابرگ دی ماه ۱۴۰۵ چه زمانی پرداخت می شود مبلغ اعتبار خانوارها و تغییرات جدید طرح حمایتی دولت",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T05:31:52.884Z",
-      "lastAttemptAt": "2026-12-24T05:32:32.473Z",
-      "lastError": null,
-      "trendTitle": "یارانه",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Wed, 23 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "یارانه"
-      ],
-      "lastTrendSeenAt": "2026-12-24T05:31:52.884Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-24T05:32:32.473Z"
     },
     "تارا فیس لیفت": {
       "query": "تارا فیس لیفت",
@@ -13621,7 +13441,7 @@
       "lastAttemptAt": "2026-12-27T04:54:48.091Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
-      "trendTraffic": 200,
+      "trendTraffic": 100,
       "trendPublishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
       "trendKeywords": [
         "طرح",
@@ -13629,7 +13449,7 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T04:54:48.091Z",
@@ -13823,14 +13643,14 @@
       "lastAttemptAt": "2026-12-27T04:54:48.092Z",
       "lastError": null,
       "trendTitle": "صندوق بازنشستگی کشوری",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
       "trendKeywords": [
         "صندوق",
         "بازنشستگی",
         "کشوری"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T04:54:48.092Z",
@@ -14518,7 +14338,7 @@
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:14:42.780Z",
@@ -14543,7 +14363,7 @@
         "کاری",
         "بانک"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T05:14:42.784Z",
@@ -14765,7 +14585,7 @@
       "lastAttemptAt": "2026-12-27T04:54:48.093Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
-      "trendTraffic": 200,
+      "trendTraffic": 100,
       "trendPublishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
       "trendKeywords": [
         "طرح",
@@ -14773,7 +14593,7 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T04:54:48.093Z",
@@ -14791,7 +14611,7 @@
       "lastAttemptAt": "2026-12-27T04:54:48.094Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
-      "trendTraffic": 200,
+      "trendTraffic": 100,
       "trendPublishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
       "trendKeywords": [
         "طرح",
@@ -14799,7 +14619,7 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T04:54:48.094Z",
@@ -15582,10 +15402,10 @@
       "normalized": "فردا آخرین مهلت ثبت نام کارشناسی ارشد ۱۴۰۶",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-26T07:34:08.099Z",
-      "lastAttemptAt": "2026-12-27T04:15:01.259Z",
+      "lastAttemptAt": "2026-12-27T05:34:35.048Z",
       "lastError": null,
       "trendTitle": "کارشناسی ارشد",
       "trendTraffic": 500,
@@ -15594,12 +15414,12 @@
         "کارشناسی",
         "ارشد"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-27T04:15:01.259Z",
+      "completedAt": "2026-12-27T05:34:35.048Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-27T04:15:01.259Z"
+      "lastRefreshAt": "2026-12-27T05:34:35.048Z"
     },
     "ارائه ۴ نوع سهمیه و تسهیلات در آزمون کارشناسی ارشد یکپارچه سال ۱۴۰۶": {
       "query": "ارائه ۴ نوع سهمیه و تسهیلات در آزمون کارشناسی ارشد یکپارچه سال ۱۴۰۶",
@@ -15742,10 +15562,10 @@
       "normalized": "جزئیات سهمیه های کنکور ارشد ۱۴۰۶ ثبت نام تا ۶ دی ادامه دارد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-26T08:14:10.191Z",
-      "lastAttemptAt": "2026-12-27T04:15:01.259Z",
+      "lastAttemptAt": "2026-12-27T05:34:35.048Z",
       "lastError": null,
       "trendTitle": "کارشناسی ارشد",
       "trendTraffic": 500,
@@ -15754,12 +15574,12 @@
         "کارشناسی",
         "ارشد"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-27T04:15:01.259Z",
+      "completedAt": "2026-12-27T05:34:35.048Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-27T04:15:01.259Z"
+      "lastRefreshAt": "2026-12-27T05:34:35.048Z"
     },
     "قیمت طلا و سکه امروز شنبه ۵ دی ۱۴۰۵ افزایش قیمت طلا و سکه": {
       "query": "قیمت طلا و سکه امروز شنبه ۵ دی ۱۴۰۵ /افزایش قیمت طلا و سکه",
@@ -15893,13 +15713,13 @@
       "lastAttemptAt": "2026-12-27T04:34:46.646Z",
       "lastError": null,
       "trendTitle": "سایپا کوییک",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sat, 26 Dec 2026 18:50:00 -0800",
       "trendKeywords": [
         "سایپا",
         "کوییک"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T04:34:46.646Z",
@@ -21149,13 +20969,13 @@
       "lastAttemptAt": "2026-12-27T04:34:46.646Z",
       "lastError": null,
       "trendTitle": "علی نصیریان",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
       "trendKeywords": [
         "علی",
         "نصیریان"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T04:34:46.646Z",
@@ -21548,13 +21368,13 @@
       "lastAttemptAt": "2026-12-27T04:34:46.646Z",
       "lastError": null,
       "trendTitle": "علی نصیریان",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
       "trendKeywords": [
         "علی",
         "نصیریان"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T04:34:46.646Z",
@@ -22118,13 +21938,13 @@
       "lastAttemptAt": "2026-12-27T04:34:46.650Z",
       "lastError": null,
       "trendTitle": "سایپا کوییک",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sat, 26 Dec 2026 18:50:00 -0800",
       "trendKeywords": [
         "سایپا",
         "کوییک"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T04:34:46.650Z",
@@ -22142,13 +21962,13 @@
       "lastAttemptAt": "2026-12-27T04:34:46.650Z",
       "lastError": null,
       "trendTitle": "سایپا کوییک",
-      "trendTraffic": 1000,
+      "trendTraffic": 2000,
       "trendPublishedAt": "Sat, 26 Dec 2026 18:50:00 -0800",
       "trendKeywords": [
         "سایپا",
         "کوییک"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T04:34:46.650Z",
@@ -22254,14 +22074,14 @@
       "lastAttemptAt": "2026-12-27T04:54:48.095Z",
       "lastError": null,
       "trendTitle": "صندوق بازنشستگی کشوری",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
       "trendKeywords": [
         "صندوق",
         "بازنشستگی",
         "کشوری"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T04:54:48.095Z",
@@ -22466,12 +22286,12 @@
     "کارشناسی ارشد": {
       "query": "کارشناسی ارشد",
       "normalized": "کارشناسی ارشد",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 261,
+      "pagesFetched": 21,
+      "videosSeen": 348,
       "createdAt": "2026-12-27T04:14:17.049Z",
-      "lastAttemptAt": "2026-12-27T04:15:01.266Z",
+      "lastAttemptAt": "2026-12-27T05:34:35.054Z",
       "lastError": null,
       "trendTitle": "کارشناسی ارشد",
       "trendTraffic": 500,
@@ -22480,20 +22300,22 @@
         "کارشناسی",
         "ارشد"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-27T04:15:01.267Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-27T05:34:35.054Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-27T05:34:35.054Z"
     },
     "تیم ملی فوتبال ژاپن": {
       "query": "تیم ملی فوتبال ژاپن",
       "normalized": "تیم ملی فوتبال ژاپن",
-      "nextPage": 17,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 257,
+      "pagesFetched": 21,
+      "videosSeen": 344,
       "createdAt": "2026-12-27T04:14:17.049Z",
-      "lastAttemptAt": "2026-12-27T04:15:01.272Z",
+      "lastAttemptAt": "2026-12-27T05:34:35.059Z",
       "lastError": null,
       "trendTitle": "تیم ملی فوتبال ژاپن",
       "trendTraffic": 500,
@@ -22504,20 +22326,22 @@
         "فوتبال",
         "ژاپن"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-27T04:15:01.272Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-27T05:34:35.059Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-27T05:34:35.059Z"
     },
     "اولین واکنش afc به درخواست جدایی ژاپن از آسیا": {
       "query": "اولین واکنش AFC به درخواست جدایی ژاپن از آسیا",
       "normalized": "اولین واکنش afc به درخواست جدایی ژاپن از آسیا",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-27T04:14:17.049Z",
-      "lastAttemptAt": "2026-12-27T04:15:01.272Z",
+      "lastAttemptAt": "2026-12-27T05:34:35.059Z",
       "lastError": null,
       "trendTitle": "تیم ملی فوتبال ژاپن",
       "trendTraffic": 500,
@@ -22528,20 +22352,22 @@
         "فوتبال",
         "ژاپن"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-27T04:15:01.272Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-27T05:34:35.059Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-27T05:34:35.059Z"
     },
     "بمب خبری فوتبال آسیا ژاپن می خواهد از afc جدا شود": {
       "query": "بمب خبری فوتبال آسیا؛ ژاپن می‌خواهد از AFC جدا شود!",
       "normalized": "بمب خبری فوتبال آسیا ژاپن می خواهد از afc جدا شود",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-27T04:14:17.049Z",
-      "lastAttemptAt": "2026-12-27T04:15:01.272Z",
+      "lastAttemptAt": "2026-12-27T05:34:35.059Z",
       "lastError": null,
       "trendTitle": "تیم ملی فوتبال ژاپن",
       "trendTraffic": 500,
@@ -22552,10 +22378,12 @@
         "فوتبال",
         "ژاپن"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-27T04:15:01.272Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-27T05:34:35.059Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-27T05:34:35.059Z"
     },
     "محمود فرهمند": {
       "query": "محمود فرهمند",
@@ -22656,13 +22484,13 @@
       "lastAttemptAt": "2026-12-27T04:34:46.659Z",
       "lastError": null,
       "trendTitle": "علی نصیریان",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
       "trendKeywords": [
         "علی",
         "نصیریان"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T04:34:46.659Z"
@@ -22678,14 +22506,14 @@
       "lastAttemptAt": "2026-12-27T04:54:48.095Z",
       "lastError": null,
       "trendTitle": "صندوق بازنشستگی کشوری",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
       "trendKeywords": [
         "صندوق",
         "بازنشستگی",
         "کشوری"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T04:54:48.095Z"
@@ -22707,7 +22535,7 @@
         "بهرام",
         "بیضایی"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T04:54:48.106Z"
@@ -22729,7 +22557,7 @@
         "بهرام",
         "بیضایی"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T04:54:48.106Z"
@@ -22751,7 +22579,7 @@
         "بهرام",
         "بیضایی"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T04:54:48.106Z"
@@ -22773,7 +22601,7 @@
         "مارکو",
         "باکیچ"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:14:42.792Z"
@@ -22795,7 +22623,7 @@
         "مارکو",
         "باکیچ"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:14:42.792Z"
@@ -22817,7 +22645,7 @@
         "مارکو",
         "باکیچ"
       ],
-      "lastTrendSeenAt": "2026-12-27T05:14:05.932Z",
+      "lastTrendSeenAt": "2026-12-27T05:34:10.004Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-27T05:14:42.792Z"
@@ -266059,7 +265887,7 @@
       "visit_count": 39,
       "create_date": "5  روز پیش",
       "styled_create_date": "5  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:14:38.091Z",
+      "lastMetricsFetchedAt": "2026-12-27T05:34:30.311Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -266067,6 +265895,10 @@
       "viewMetricHistory": [
         {
           "at": "2026-12-27T04:14:38.091Z",
+          "value": 39
+        },
+        {
+          "at": "2026-12-27T05:34:30.311Z",
           "value": 39
         }
       ],
@@ -266087,7 +265919,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-27T04:15:01.260Z"
+      "lastTrendMatchedAt": "2026-12-27T05:34:35.050Z"
     },
     "E1Ogldf": {
       "video_code": "E1Ogldf",
@@ -267882,6 +267714,6 @@
       "lastTrendMatchedAt": "2026-12-27T05:14:42.784Z"
     }
   },
-  "totalPagesFetched": 79858,
-  "totalVideosSeen": 981913
+  "totalPagesFetched": 79872,
+  "totalVideosSeen": 982087
 }
