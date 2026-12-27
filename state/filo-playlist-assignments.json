@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T17:41:04.194Z",
+  "updatedAt": "2026-12-27T17:46:36.039Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29279,12 +29279,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 28,
-      "nextAttemptAt": "2026-12-27T17:37:51.863Z",
+      "attempts": 30,
+      "nextAttemptAt": "2026-12-27T23:46:36.039Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T11:37:51.863Z"
+      "processedAt": "2026-12-27T17:46:36.039Z"
     },
     {
       "code": "68uPiv6",
@@ -33362,41 +33362,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T17:41:04.194Z",
+    "at": "2026-12-27T17:46:36.039Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T18:20:05.844Z",
-      "remainingMs": 2365843,
+      "remainingMs": 2031835,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T17:40:05.844Z",
         "nextAllowedAt": "2026-12-27T18:20:05.844Z",
-        "remainingMs": 2365843
+        "remainingMs": 2031835
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "qCwExEG",
-      "title": "آشپزی طرز تهیه رولت کیک",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
