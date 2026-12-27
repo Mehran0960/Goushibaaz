@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T11:31:01.272Z",
+  "updatedAt": "2026-12-27T11:37:51.863Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29279,12 +29279,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 26,
-      "nextAttemptAt": "2026-12-27T11:21:31.558Z",
+      "attempts": 28,
+      "nextAttemptAt": "2026-12-27T17:37:51.863Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T05:21:31.558Z"
+      "processedAt": "2026-12-27T11:37:51.863Z"
     },
     {
       "code": "68uPiv6",
@@ -33164,41 +33164,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T11:31:01.272Z",
+    "at": "2026-12-27T11:37:51.863Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T12:09:58.384Z",
-      "remainingMs": 2363872,
+      "remainingMs": 1948023,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T11:29:58.384Z",
         "nextAllowedAt": "2026-12-27T12:09:58.384Z",
-        "remainingMs": 2363872
+        "remainingMs": 1948023
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "YXFG6dw",
-      "title": "سفر به جزیره و کوچه های قدیمی لافت",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
