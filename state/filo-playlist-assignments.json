@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T00:38:20.147Z",
+  "updatedAt": "2026-12-27T00:45:58.993Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -32812,40 +32812,33 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T00:38:20.147Z",
-    "result": "processed_videos",
+    "at": "2026-12-27T00:45:58.993Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 0,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T01:17:25.805Z",
-      "remainingMs": 2367022,
+      "remainingMs": 1905372,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T00:37:25.805Z",
         "nextAllowedAt": "2026-12-27T01:17:25.805Z",
-        "remainingMs": 2367022
+        "remainingMs": 1905372
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "r4L9Kv2",
-      "title": "سیبری؛ سردترین نقطه جهان هرگز به این جهنم یخ زده سفر نکنید",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    }
+    "playlistCount": 30
   }
 }
