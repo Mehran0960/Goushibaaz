@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T23:50:38.324Z",
+  "updatedAt": "2026-12-27T23:57:43.647Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29279,12 +29279,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 30,
-      "nextAttemptAt": "2026-12-27T23:46:36.039Z",
+      "attempts": 32,
+      "nextAttemptAt": "2026-12-28T05:57:43.646Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T17:46:36.039Z"
+      "processedAt": "2026-12-27T23:57:43.646Z"
     },
     {
       "code": "68uPiv6",
@@ -33560,41 +33560,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T23:50:38.324Z",
+    "at": "2026-12-27T23:57:43.647Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T00:29:33.800Z",
-      "remainingMs": 2360259,
+      "remainingMs": 1933751,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T23:49:33.800Z",
         "nextAllowedAt": "2026-12-28T00:29:33.800Z",
-        "remainingMs": 2360259
+        "remainingMs": 1933751
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "wPUgwlH",
-      "title": "خنده دار کلیپ طنز هوش مصنوعی وای از دست این خره",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
