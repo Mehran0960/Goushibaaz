@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T00:26:42.966Z",
+  "updatedAt": "2026-12-27T00:38:20.147Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -32787,36 +32787,65 @@
       "playlistId": "1730225626473283",
       "lastError": null,
       "processedAt": "2026-12-26T23:57:56.673Z"
+    },
+    {
+      "code": "r4L9Kv2",
+      "title": "سیبری؛ سردترین نقطه جهان هرگز به این جهنم یخ زده سفر نکنید",
+      "description": "در این ویدیو به یکی از خشن‌ترین و عجیب‌ترین نقاط مسکونی زمین سفر می‌کنیم؛ روستای اویمیاکون در سیبری، جایی که دمای هوا به منفی ۶۰ درجه می‌رسد و زندگی، معنایی متفاوت پیدا می‌کند. در اویمیاکون، بقا با جنگیدن با طبیعت ممکن نیست. مردم این منطقه یاد گرفته‌اند طبق قوانین سرما زندگی کنند؛ از شیوه‌ی گرم کردن خانه‌ها و تأمین آب، تا تغذیه، تحصیل کودکان، حمل‌ونقل، ماهیگیری زیر یخ و حتی حمام رفتن در سردترین زمستان‌های زمین.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "سردترین نقطه جهان | هرگز به این جهنم یخ زده سفر نکنید | روستای اویمیاکون در سیبری",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T00:37:25.805Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798331845805,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-27T00:38:20.146Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T00:26:42.966Z",
-    "result": "no_pending_video",
+    "at": "2026-12-27T00:38:20.147Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T00:36:59.983Z",
-      "remainingMs": 636449,
+      "nextAllowedAt": "2026-12-27T01:17:25.805Z",
+      "remainingMs": 2367022,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-26T23:56:59.983Z",
-        "nextAllowedAt": "2026-12-27T00:36:59.983Z",
-        "remainingMs": 636449
+        "lastOperationAt": "2026-12-27T00:37:25.805Z",
+        "nextAllowedAt": "2026-12-27T01:17:25.805Z",
+        "remainingMs": 2367022
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "r4L9Kv2",
+      "title": "سیبری؛ سردترین نقطه جهان هرگز به این جهنم یخ زده سفر نکنید",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
