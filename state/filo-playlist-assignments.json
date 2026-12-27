@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T12:46:07.561Z",
+  "updatedAt": "2026-12-27T12:57:37.247Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -33183,36 +33183,65 @@
       "playlistId": "1732908105412314",
       "lastError": null,
       "processedAt": "2026-12-27T12:11:24.230Z"
+    },
+    {
+      "code": "2siUB0q",
+      "title": "چالش هیجان انگیز بازی گوش پاکن",
+      "description": "در این ویدئو شاهد یک بازی متفاوت و پر از هیجان هستیم که تمرکز و دقت زیادی می‌طلبد. ببینید در نهایت چه اتفاقی برای شرکت‌کننده‌ها می‌افتد!\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "چالش هیجان انگیز بازی گوش پاکن",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-27T12:56:41.555Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798376201555,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-27T12:57:37.247Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T12:46:07.561Z",
-    "result": "no_pending_video",
+    "at": "2026-12-27T12:57:37.247Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-27T12:50:30.100Z",
-      "remainingMs": 281806,
+      "nextAllowedAt": "2026-12-27T13:36:41.555Z",
+      "remainingMs": 2366264,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T12:10:30.100Z",
-        "nextAllowedAt": "2026-12-27T12:50:30.100Z",
-        "remainingMs": 281806
+        "lastOperationAt": "2026-12-27T12:56:41.555Z",
+        "nextAllowedAt": "2026-12-27T13:36:41.555Z",
+        "remainingMs": 2366264
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "2siUB0q",
+      "title": "چالش هیجان انگیز بازی گوش پاکن",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
