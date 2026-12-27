@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-27T20:28:06.213Z",
+  "updatedAt": "2026-12-27T20:37:42.879Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26847,12 +26847,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 30,
-      "nextAttemptAt": "2026-12-27T20:26:12.159Z",
+      "attempts": 32,
+      "nextAttemptAt": "2026-12-28T02:37:42.879Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T14:26:12.159Z"
+      "processedAt": "2026-12-27T20:37:42.879Z"
     },
     {
       "code": "db9Dv14",
@@ -33450,41 +33450,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T20:28:06.213Z",
+    "at": "2026-12-27T20:37:42.879Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-27T21:07:06.257Z",
-      "remainingMs": 2363584,
+      "remainingMs": 1785803,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-27T20:27:06.257Z",
         "nextAllowedAt": "2026-12-27T21:07:06.257Z",
-        "remainingMs": 2363584
+        "remainingMs": 1785803
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "JXBCihl",
-      "title": "اهنگ آقای احمدی آمده با کیوک دم در هندونه زیر بغل سویچ پرکمر",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
