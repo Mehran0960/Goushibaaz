@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T13:30:05.380Z",
+  "updatedAt": "2026-12-28T13:36:42.326Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -34000,22 +34000,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T13:30:05.380Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-28T13:36:42.326Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T14:09:05.136Z",
-      "remainingMs": 2364676,
+      "remainingMs": 1961623,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -34024,17 +34024,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T13:29:05.136Z",
         "nextAllowedAt": "2026-12-28T14:09:05.136Z",
-        "remainingMs": 2364676
+        "remainingMs": 1961623
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "WvVjdnv",
-      "title": "فیلم پزشکیان: بودجه نیروهای مسلح حدود ۱۳ درصد افزایش می یابد",
-      "playlist": "سیاسی",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
