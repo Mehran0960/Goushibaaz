@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T00:17:05.796Z",
+  "updatedAt": "2026-12-28T00:30:57.347Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28082,12 +28082,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 30,
-      "nextAttemptAt": "2026-12-28T00:21:24.400Z",
+      "attempts": 32,
+      "nextAttemptAt": "2026-12-28T06:30:57.346Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T18:21:24.400Z"
+      "processedAt": "2026-12-28T00:30:57.346Z"
     },
     {
       "code": "n2Bqjaa",
@@ -33557,36 +33557,66 @@
       "playlistId": "1729629885389108",
       "lastError": null,
       "processedAt": "2026-12-27T23:50:36.008Z"
+    },
+    {
+      "code": "W9WNSYC",
+      "title": "اهنگ عاشقانه مجید رضوی",
+      "description": "این ویدئو دربارهٔ «اهنگ عاشقانه مجید رضوی 🎼✨🍻💖» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "اهنگ عاشقانه مجید رضوی🎼✨🍻💖",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T00:30:01.078Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798417801078,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "عاشقانه",
+      "playlistId": "1732862023354366",
+      "lastError": null,
+      "processedAt": "2026-12-28T00:30:55.232Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T00:17:05.796Z",
-    "result": "no_pending_video",
+    "at": "2026-12-28T00:30:57.347Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T00:29:33.800Z",
-      "remainingMs": 766637,
+      "nextAllowedAt": "2026-12-28T01:10:01.078Z",
+      "remainingMs": 2366871,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-27T23:49:33.800Z",
-        "nextAllowedAt": "2026-12-28T00:29:33.800Z",
-        "remainingMs": 766637
+        "lastOperationAt": "2026-12-28T00:30:01.078Z",
+        "nextAllowedAt": "2026-12-28T01:10:01.078Z",
+        "remainingMs": 2366871
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "W9WNSYC",
+      "title": "اهنگ عاشقانه مجید رضوی",
+      "playlist": "عاشقانه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
