@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T02:45:55.849Z",
+  "updatedAt": "2026-12-28T02:46:52.411Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26828,12 +26828,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 32,
-      "nextAttemptAt": "2026-12-28T02:46:30.138Z",
+      "attempts": 34,
+      "nextAttemptAt": "2026-12-28T08:46:52.410Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T20:46:30.138Z"
+      "processedAt": "2026-12-28T02:46:52.410Z"
     },
     {
       "code": "3fSa7JM",
@@ -33648,23 +33648,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T02:45:55.849Z",
-    "result": "skipped_publisher_active",
-    "inventoryComplete": false,
-    "accountPagesScanned": 0,
-    "accountRowsSeen": 0,
+    "at": "2026-12-28T02:46:52.411Z",
+    "result": "failed_open_for_publication",
+    "inventoryComplete": true,
+    "accountPagesScanned": 1,
+    "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 22,
     "queuedAfter": 22,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "activePublisherRuns": [
-      {
-        "id": 52211706780,
-        "status": "in_progress",
-        "createdAt": "2026-12-28T02:44:38Z"
+    "publicationWindow": {
+      "pause": false,
+      "reason": "publication_not_due_yet",
+      "nextAllowedAt": "2026-12-28T03:17:15.756Z",
+      "remainingMs": 1843755,
+      "cadence": {
+        "allowed": false,
+        "status": "publication_cooldown",
+        "todayCount": 35,
+        "maxDaily": 36,
+        "minGapMs": 2400000,
+        "lastOperationAt": "2026-12-28T02:37:15.756Z",
+        "nextAllowedAt": "2026-12-28T03:17:15.756Z",
+        "remainingMs": 1843755
       }
-    ]
+    },
+    "playlistCount": 30,
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
