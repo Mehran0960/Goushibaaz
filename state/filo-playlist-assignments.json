@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T15:17:13.414Z",
+  "updatedAt": "2026-12-28T15:31:55.214Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26714,12 +26714,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 36,
-      "nextAttemptAt": "2026-12-28T15:27:39.317Z",
+      "attempts": 38,
+      "nextAttemptAt": "2026-12-28T21:31:55.213Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T09:27:39.317Z"
+      "processedAt": "2026-12-28T15:31:55.213Z"
     },
     {
       "code": "rBiluiw",
@@ -34041,36 +34041,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-28T14:50:57.386Z"
+    },
+    {
+      "code": "YkiezHj",
+      "title": "اولین بازی که شما را گیمر کرد",
+      "description": "همه ما یک نقطه شروع داریم؛ همان بازی خاصی که اولین بار هیجان دنیای گیم را به ما چشاند و مسیر زندگی‌مان را تغییر داد. حالا وقت آن است که خاطرات قدیمی را زنده کنیم و ببینیم چه بازی‌هایی باعث شدند ما به این دنیای جذاب علاقه‌مند شویم. نام اولین بازی خود را بنویسید!\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "اولین بازی که شما را گیمر کرد",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T15:30:38.246Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798471838246,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-28T15:31:53.310Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T15:17:13.414Z",
-    "result": "no_pending_video",
+    "at": "2026-12-28T15:31:55.214Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T15:30:06.805Z",
-      "remainingMs": 792598,
+      "nextAllowedAt": "2026-12-28T16:10:38.246Z",
+      "remainingMs": 2345511,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T14:50:06.805Z",
-        "nextAllowedAt": "2026-12-28T15:30:06.805Z",
-        "remainingMs": 792598
+        "lastOperationAt": "2026-12-28T15:30:38.246Z",
+        "nextAllowedAt": "2026-12-28T16:10:38.246Z",
+        "remainingMs": 2345511
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "YkiezHj",
+      "title": "اولین بازی که شما را گیمر کرد",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
