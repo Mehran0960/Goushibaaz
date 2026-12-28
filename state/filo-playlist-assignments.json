@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T07:46:02.483Z",
+  "updatedAt": "2026-12-28T08:02:10.909Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27474,12 +27474,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 34,
-      "nextAttemptAt": "2026-12-28T07:57:39.907Z",
+      "attempts": 36,
+      "nextAttemptAt": "2026-12-28T14:02:10.909Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T01:57:39.907Z"
+      "processedAt": "2026-12-28T08:02:10.909Z"
     },
     {
       "code": "24GZqX2",
@@ -33799,36 +33799,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-28T07:21:30.227Z"
+    },
+    {
+      "code": "ZVEMDaN",
+      "title": "این اهنگ نیست حقیقته.",
+      "description": "این ویدئو دربارهٔ «این اهنگ نیست حقیقته.» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "این اهنگ نیست حقیقته🥀..",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T08:01:03.638Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798444863638,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-28T08:02:07.975Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T07:46:02.483Z",
-    "result": "no_pending_video",
+    "at": "2026-12-28T08:02:10.909Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T08:00:29.033Z",
-      "remainingMs": 885222,
+      "nextAllowedAt": "2026-12-28T08:41:03.638Z",
+      "remainingMs": 2358465,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T07:20:29.033Z",
-        "nextAllowedAt": "2026-12-28T08:00:29.033Z",
-        "remainingMs": 885222
+        "lastOperationAt": "2026-12-28T08:01:03.638Z",
+        "nextAllowedAt": "2026-12-28T08:41:03.638Z",
+        "remainingMs": 2358465
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "ZVEMDaN",
+      "title": "این اهنگ نیست حقیقته.",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
