@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T19:26:16.371Z",
+  "updatedAt": "2026-12-28T19:40:55.867Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27493,12 +27493,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 38,
-      "nextAttemptAt": "2026-12-28T19:30:05.379Z",
+      "attempts": 40,
+      "nextAttemptAt": "2026-12-29T01:40:55.867Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T13:30:05.379Z"
+      "processedAt": "2026-12-28T19:40:55.867Z"
     },
     {
       "code": "AJPichh",
@@ -34173,36 +34173,66 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-28T19:00:11.462Z"
+    },
+    {
+      "code": "ZyZ5cpm",
+      "title": "عکس های نیکی کریمی سانسورخورش ملس بود",
+      "description": "عکس‌های نیکی کریمی سانسورخورش ملس بود!.mp4\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "عکس های نیکی کریمی سانسورخورش ملس بود!.mp4",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T19:39:53.529Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798486793529,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-28T19:40:53.233Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T19:26:16.371Z",
-    "result": "no_pending_video",
+    "at": "2026-12-28T19:40:55.867Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T19:39:19.586Z",
-      "remainingMs": 807779,
+      "nextAllowedAt": "2026-12-28T20:19:53.529Z",
+      "remainingMs": 2363720,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T18:59:19.586Z",
-        "nextAllowedAt": "2026-12-28T19:39:19.586Z",
-        "remainingMs": 807779
+        "lastOperationAt": "2026-12-28T19:39:53.529Z",
+        "nextAllowedAt": "2026-12-28T20:19:53.529Z",
+        "remainingMs": 2363720
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "ZyZ5cpm",
+      "title": "عکس های نیکی کریمی سانسورخورش ملس بود",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
