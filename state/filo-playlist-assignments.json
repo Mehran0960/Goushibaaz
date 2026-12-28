@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T12:49:37.929Z",
+  "updatedAt": "2026-12-28T12:57:47.393Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -33978,41 +33978,33 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T12:49:37.929Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-28T12:57:47.393Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T13:28:40.494Z",
-      "remainingMs": 2366747,
+      "remainingMs": 1872722,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T12:48:40.494Z",
         "nextAllowedAt": "2026-12-28T13:28:40.494Z",
-        "remainingMs": 2366747
+        "remainingMs": 1872722
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "wewZgwT",
-      "title": "ببین داره چیکار میکنهه وایی! کارتون هوش مصنوعی کیک",
-      "playlist": "فیلم و سریال",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
