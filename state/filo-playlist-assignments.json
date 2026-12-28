@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T09:17:11.112Z",
+  "updatedAt": "2026-12-28T09:27:39.317Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26714,12 +26714,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 34,
-      "nextAttemptAt": "2026-12-28T09:18:41.502Z",
+      "attempts": 36,
+      "nextAttemptAt": "2026-12-28T15:27:39.317Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T03:18:41.502Z"
+      "processedAt": "2026-12-28T09:27:39.317Z"
     },
     {
       "code": "rBiluiw",
@@ -33843,36 +33843,66 @@
       "playlistId": "1729629885389108",
       "lastError": null,
       "processedAt": "2026-12-28T08:42:41.521Z"
+    },
+    {
+      "code": "vtrmbqV",
+      "title": "اهنگ جدید محسن ابراهیم زاده",
+      "description": "این ویدئو دربارهٔ «اهنگ جدید محسن ابراهیم زاده 😎» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "اهنگ جدید محسن ابراهیم زاده😎",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T09:26:13.896Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798449973896,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-28T09:27:37.057Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T09:17:11.112Z",
-    "result": "no_pending_video",
+    "at": "2026-12-28T09:27:39.317Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T09:21:33.882Z",
-      "remainingMs": 282216,
+      "nextAllowedAt": "2026-12-28T10:06:13.896Z",
+      "remainingMs": 2338520,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T08:41:33.882Z",
-        "nextAllowedAt": "2026-12-28T09:21:33.882Z",
-        "remainingMs": 282216
+        "lastOperationAt": "2026-12-28T09:26:13.896Z",
+        "nextAllowedAt": "2026-12-28T10:06:13.896Z",
+        "remainingMs": 2338520
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "vtrmbqV",
+      "title": "اهنگ جدید محسن ابراهیم زاده",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
