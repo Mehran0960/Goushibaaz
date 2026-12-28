@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T15:31:55.214Z",
+  "updatedAt": "2026-12-28T15:37:22.336Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26885,12 +26885,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 36,
-      "nextAttemptAt": "2026-12-28T15:37:13.805Z",
+      "attempts": 38,
+      "nextAttemptAt": "2026-12-28T21:37:22.336Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T09:37:13.805Z"
+      "processedAt": "2026-12-28T15:37:22.336Z"
     },
     {
       "code": "ZVxB8Iq",
@@ -34066,22 +34066,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T15:31:55.214Z",
+    "at": "2026-12-28T15:37:22.336Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T16:10:38.246Z",
-      "remainingMs": 2345511,
+      "remainingMs": 2020452,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -34090,17 +34090,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T15:30:38.246Z",
         "nextAllowedAt": "2026-12-28T16:10:38.246Z",
-        "remainingMs": 2345511
+        "remainingMs": 2020452
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "YkiezHj",
-      "title": "اولین بازی که شما را گیمر کرد",
-      "playlist": "بازی بازی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
