@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T04:39:28.067Z",
+  "updatedAt": "2026-12-28T04:46:39.867Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29792,12 +29792,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 32,
-      "nextAttemptAt": "2026-12-28T04:36:54.564Z",
+      "attempts": 34,
+      "nextAttemptAt": "2026-12-28T10:46:39.866Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T22:36:54.564Z"
+      "processedAt": "2026-12-28T04:46:39.866Z"
     },
     {
       "code": "gn3pIzn",
@@ -33714,41 +33714,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T04:39:28.067Z",
+    "at": "2026-12-28T04:46:39.867Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T05:18:33.163Z",
-      "remainingMs": 2367717,
+      "remainingMs": 1935983,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T04:38:33.163Z",
         "nextAllowedAt": "2026-12-28T05:18:33.163Z",
-        "remainingMs": 2367717
+        "remainingMs": 1935983
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "TGRCx1G",
-      "title": "خط چشم زیبا ایده ترفند میکاپ",
-      "playlist": "سلامت و زیبایی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
