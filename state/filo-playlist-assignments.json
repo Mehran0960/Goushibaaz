@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T10:17:44.816Z",
+  "updatedAt": "2026-12-28T10:26:31.385Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -33890,14 +33890,14 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T10:17:44.816Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-28T10:26:31.385Z",
+    "result": "skipped_publisher_active_before_write",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 22,
-    "queuedAfter": 22,
+    "queuedAfter": 2,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
@@ -33905,7 +33905,7 @@
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T10:46:35.579Z",
-      "remainingMs": 1754323,
+      "remainingMs": 1225829,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -33914,10 +33914,16 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T10:06:35.579Z",
         "nextAllowedAt": "2026-12-28T10:46:35.579Z",
-        "remainingMs": 1754323
+        "remainingMs": 1225829
       }
     },
     "playlistCount": 30,
-    "error": "filo_edit_write_rejected_http_200"
+    "activePublisherRuns": [
+      {
+        "id": 52275638597,
+        "status": "queued",
+        "createdAt": "2026-12-28T10:26:26Z"
+      }
+    ]
   }
 }
