@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T05:06:24.366Z",
+  "updatedAt": "2026-12-28T05:20:00.084Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29602,12 +29602,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 32,
-      "nextAttemptAt": "2026-12-28T05:10:04.532Z",
+      "attempts": 34,
+      "nextAttemptAt": "2026-12-28T11:20:00.083Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T23:10:04.532Z"
+      "processedAt": "2026-12-28T05:20:00.083Z"
     },
     {
       "code": "Mjwx3XA",
@@ -33711,36 +33711,66 @@
       "playlistId": "1737143251985554",
       "lastError": null,
       "processedAt": "2026-12-28T04:39:26.291Z"
+    },
+    {
+      "code": "ke68uf8",
+      "title": "داستان ننه پرومکس قسمت ۲ ‌‌ ݂ ׄ ׄ‌‌",
+      "description": "داستان ننه پرومکس قسمت ۲ ‌‌‌‌‌‌‌‌‌‌‌‌ ◝ ݂ ׄ ׄ‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌ ׄ\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کارتون طنز / ننه پیرزن کدو قل قله زن قسمت دوم",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T05:19:01.274Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798435141274,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
+      "lastError": null,
+      "processedAt": "2026-12-28T05:19:58.231Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T05:06:24.366Z",
-    "result": "no_pending_video",
+    "at": "2026-12-28T05:20:00.084Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T05:18:33.163Z",
-      "remainingMs": 747381,
+      "nextAllowedAt": "2026-12-28T05:59:01.274Z",
+      "remainingMs": 2363890,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T04:38:33.163Z",
-        "nextAllowedAt": "2026-12-28T05:18:33.163Z",
-        "remainingMs": 747381
+        "lastOperationAt": "2026-12-28T05:19:01.274Z",
+        "nextAllowedAt": "2026-12-28T05:59:01.274Z",
+        "remainingMs": 2363890
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "ke68uf8",
+      "title": "داستان ننه پرومکس قسمت ۲  ݂ ׄ ׄ",
+      "playlist": "طنز و سرگرمی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
