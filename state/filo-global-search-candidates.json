@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-28T09:55:05.702Z",
-  "trendsFetchedAt": "2026-12-28T09:54:18.053Z",
+  "updatedAt": "2026-12-28T10:14:58.436Z",
+  "trendsFetchedAt": "2026-12-28T10:14:12.358Z",
   "trends": [
     {
       "title": "cuba",
@@ -11,7 +11,16 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sun, 27 Dec 2026 23:20:00 -0800",
-      "ageHours": 2.6
+      "ageHours": 2.9
+    },
+    {
+      "title": "بوستان",
+      "keywords": [
+        "بوستان"
+      ],
+      "traffic": 500,
+      "publishedAt": "Mon, 28 Dec 2026 01:30:00 -0800",
+      "ageHours": 0.7
     },
     {
       "title": "اذان ظهر",
@@ -21,7 +30,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Mon, 28 Dec 2026 00:30:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.7
     },
     {
       "title": "شاخص آلودگی هوا تبریز",
@@ -33,25 +42,17 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 23:40:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.6
     },
     {
-      "title": "بوستان",
+      "title": "کتائب حزبالله",
       "keywords": [
-        "بوستان"
+        "کتائب",
+        "حزبالله"
       ],
       "traffic": 200,
-      "publishedAt": "Mon, 28 Dec 2026 01:30:00 -0800",
-      "ageHours": 0.4
-    },
-    {
-      "title": "فارس",
-      "keywords": [
-        "فارس"
-      ],
-      "traffic": 200,
-      "publishedAt": "Sun, 27 Dec 2026 23:40:00 -0800",
-      "ageHours": 2.2
+      "publishedAt": "Mon, 28 Dec 2026 01:40:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "یحیی گل محمدی",
@@ -60,18 +61,9 @@
         "گل",
         "محمدی"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Mon, 28 Dec 2026 01:20:00 -0800",
-      "ageHours": 0.6
-    },
-    {
-      "title": "كوبا",
-      "keywords": [
-        "کوبا"
-      ],
-      "traffic": 100,
-      "publishedAt": "Mon, 28 Dec 2026 00:50:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 0.9
     },
     {
       "title": "رییس جمهور کوبا",
@@ -80,9 +72,27 @@
         "جمهور",
         "کوبا"
       ],
-      "traffic": 100,
+      "traffic": 200,
       "publishedAt": "Mon, 28 Dec 2026 00:50:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
+    },
+    {
+      "title": "كوبا",
+      "keywords": [
+        "کوبا"
+      ],
+      "traffic": 200,
+      "publishedAt": "Mon, 28 Dec 2026 00:50:00 -0800",
+      "ageHours": 1.4
+    },
+    {
+      "title": "فارس",
+      "keywords": [
+        "فارس"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 27 Dec 2026 23:40:00 -0800",
+      "ageHours": 2.6
     }
   ],
   "queries": {
@@ -640,7 +650,7 @@
         "اذان",
         "ظهر"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T09:14:50.157Z",
@@ -670,30 +680,6 @@
       "completedAt": "2026-12-25T10:14:50.108Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T10:14:50.108Z"
-    },
-    "سعید سحرخیزان": {
-      "query": "سعید سحرخیزان",
-      "normalized": "سعید سحرخیزان",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 37,
-      "videosSeen": 623,
-      "createdAt": "2026-12-24T10:54:07.198Z",
-      "lastAttemptAt": "2026-12-25T09:54:44.603Z",
-      "lastError": null,
-      "trendTitle": "سعید سحرخیزان",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 25 Dec 2026 00:10:00 -0800",
-      "trendKeywords": [
-        "سعید",
-        "سحرخیزان"
-      ],
-      "lastTrendSeenAt": "2026-12-25T10:14:02.886Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T09:54:44.603Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T09:54:44.603Z"
     },
     "مراسم خاکسپاری پری امیرحمزه": {
       "query": "مراسم خاکسپاری پری امیرحمزه",
@@ -1015,30 +1001,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T13:34:41.425Z"
     },
-    "کاشته ای برای تاریخ رکوردشکنی پدیده لیگ مقابل استقلال": {
-      "query": "کاشته‌ای برای تاریخ؛ رکوردشکنی پدیده لیگ مقابل استقلال",
-      "normalized": "کاشته ای برای تاریخ رکوردشکنی پدیده لیگ مقابل استقلال",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T21:32:23.272Z",
-      "lastAttemptAt": "2026-12-25T10:14:50.108Z",
-      "lastError": null,
-      "trendTitle": "سعید سحرخیزان",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 25 Dec 2026 00:10:00 -0800",
-      "trendKeywords": [
-        "سعید",
-        "سحرخیزان"
-      ],
-      "lastTrendSeenAt": "2026-12-25T10:14:02.886Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T10:14:50.108Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T10:14:50.108Z"
-    },
     "روزهای پربار سینمایی با پخش حدود 40 فیلم در تلویزیون ویژه ایام ولادت مولای متقیان امام علی ع روز پدر و پایان هفته": {
       "query": "روزهای پربار سینمایی با پخش حدود 40 فیلم در تلویزیون، ویژه ایام ولادت مولای متقیان امام علی(ع)، روز پدر و پایان هفته",
       "normalized": "روزهای پربار سینمایی با پخش حدود 40 فیلم در تلویزیون ویژه ایام ولادت مولای متقیان امام علی ع روز پدر و پایان هفته",
@@ -1263,30 +1225,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T10:14:50.110Z"
     },
-    "expensive new harry potter series debuts on christmas day": {
-      "query": "Expensive new Harry Potter series debuts on Christmas Day",
-      "normalized": "expensive new harry potter series debuts on christmas day",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T08:54:05.438Z",
-      "lastAttemptAt": "2026-12-25T10:14:50.110Z",
-      "lastError": null,
-      "trendTitle": "harry potter",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Fri, 25 Dec 2026 00:20:00 -0800",
-      "trendKeywords": [
-        "harry",
-        "potter"
-      ],
-      "lastTrendSeenAt": "2026-12-25T10:14:02.886Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T10:14:50.110Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T10:14:50.110Z"
-    },
     "فرار از خدمت": {
       "query": "فرار از خدمت",
       "normalized": "فرار از خدمت",
@@ -1505,28 +1443,6 @@
       "termination": "empty_page",
       "completedAt": "2026-12-25T09:34:41.592Z"
     },
-    "خلاصه بازی ملوان استقلال ۱ ۳ هفته هفدهم لیگ برتر ایران": {
-      "query": "خلاصه بازی ملوان – استقلال؛ ۱ – ۳ (هفته هفدهم لیگ برتر ایران)",
-      "normalized": "خلاصه بازی ملوان استقلال ۱ ۳ هفته هفدهم لیگ برتر ایران",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 1,
-      "createdAt": "2026-12-25T09:34:03.896Z",
-      "lastAttemptAt": "2026-12-25T09:34:41.592Z",
-      "lastError": null,
-      "trendTitle": "سعید سحرخیزان",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Fri, 25 Dec 2026 00:10:00 -0800",
-      "trendKeywords": [
-        "سعید",
-        "سحرخیزان"
-      ],
-      "lastTrendSeenAt": "2026-12-25T10:14:02.886Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T09:34:41.592Z"
-    },
     "سپاه": {
       "query": "سپاه",
       "normalized": "سپاه",
@@ -1688,92 +1604,6 @@
       "completedAt": "2026-12-25T11:34:53.072Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T11:34:53.072Z"
-    },
-    "مصطفی حمدی ل النهار محمد منیر نقل الأغنیة من الغناء للحبیبة إلی قضایا المجتمع والناس": {
-      "query": "مصطفى حمدي لـ”النهار”: محمد منير نقل الأغنية من الغناء للحبيبة إلى قضايا المجتمع والناس",
-      "normalized": "مصطفی حمدی ل النهار محمد منیر نقل الأغنیة من الغناء للحبیبة إلی قضایا المجتمع والناس",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T10:14:02.886Z",
-      "lastAttemptAt": "2026-12-25T10:14:50.128Z",
-      "lastError": null,
-      "trendTitle": "حمد",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Fri, 25 Dec 2026 01:40:00 -0800",
-      "trendKeywords": [
-        "حمد"
-      ],
-      "lastTrendSeenAt": "2026-12-25T10:14:02.886Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T10:14:50.128Z"
-    },
-    "کریشندو جوهرة تستحق مزید ا من التقدیر فی ألبوم شبابیک": {
-      "query": "\"كريشندو\" جوهرة تستحق مزيدًا من التقدير في ألبوم \"شبابيك\"",
-      "normalized": "کریشندو جوهرة تستحق مزید ا من التقدیر فی ألبوم شبابیک",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T10:14:02.886Z",
-      "lastAttemptAt": "2026-12-25T10:14:50.128Z",
-      "lastError": null,
-      "trendTitle": "حمد",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Fri, 25 Dec 2026 01:40:00 -0800",
-      "trendKeywords": [
-        "حمد"
-      ],
-      "lastTrendSeenAt": "2026-12-25T10:14:02.886Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T10:14:50.128Z"
-    },
-    "خطیب نماز جمعه تهران وحدت و انسجام امت اسلامی از مهم ترین آرمان های انقلاب اسلامی است": {
-      "query": "خطیب نماز جمعه تهران: وحدت و انسجام امت اسلامی از مهم‌ترین آرمان‌های انقلاب اسلامی است",
-      "normalized": "خطیب نماز جمعه تهران وحدت و انسجام امت اسلامی از مهم ترین آرمان های انقلاب اسلامی است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T10:14:02.886Z",
-      "lastAttemptAt": "2026-12-25T10:14:50.128Z",
-      "lastError": null,
-      "trendTitle": "نماز جمعه",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Fri, 25 Dec 2026 00:40:00 -0800",
-      "trendKeywords": [
-        "نماز",
-        "جمعه"
-      ],
-      "lastTrendSeenAt": "2026-12-25T10:14:02.886Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T10:14:50.128Z"
-    },
-    "انتقاد ابوترابی از تخریب سران قوا نقد غیرمنصفانه خلاف مصالح ملی است": {
-      "query": "انتقاد ابوترابی از تخریب سران قوا؛ نقد غیرمنصفانه خلاف مصالح ملی است",
-      "normalized": "انتقاد ابوترابی از تخریب سران قوا نقد غیرمنصفانه خلاف مصالح ملی است",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T10:14:02.886Z",
-      "lastAttemptAt": "2026-12-25T10:14:50.128Z",
-      "lastError": null,
-      "trendTitle": "نماز جمعه",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Fri, 25 Dec 2026 00:40:00 -0800",
-      "trendKeywords": [
-        "نماز",
-        "جمعه"
-      ],
-      "lastTrendSeenAt": "2026-12-25T10:14:02.886Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T10:14:50.128Z"
     },
     "قالیباف مجتبی خامنه ای با شجاعت درباره زمان و شیوه جنگ یا مذاکره تصمیم می گیرد": {
       "query": "قالیباف: مجتبی خامنه‌ای با شجاعت درباره زمان و شیوه جنگ یا مذاکره تصمیم می‌گیرد",
@@ -16584,7 +16414,7 @@
         "هوا",
         "تبریز"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T09:34:44.073Z",
@@ -16610,7 +16440,7 @@
         "هوا",
         "تبریز"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T09:34:44.076Z",
@@ -20644,14 +20474,14 @@
       "lastAttemptAt": "2026-12-28T09:55:04.426Z",
       "lastError": null,
       "trendTitle": "یحیی گل محمدی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 28 Dec 2026 01:20:00 -0800",
       "trendKeywords": [
         "یحیی",
         "گل",
         "محمدی"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T09:55:04.426Z",
@@ -21713,14 +21543,14 @@
       "lastAttemptAt": "2026-12-28T09:55:04.426Z",
       "lastError": null,
       "trendTitle": "یحیی گل محمدی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 28 Dec 2026 01:20:00 -0800",
       "trendKeywords": [
         "یحیی",
         "گل",
         "محمدی"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T09:55:04.426Z",
@@ -23251,23 +23081,23 @@
       "normalized": "کوبا",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 348,
+      "pagesFetched": 26,
+      "videosSeen": 433,
       "createdAt": "2026-12-28T07:34:11.466Z",
-      "lastAttemptAt": "2026-12-28T08:54:37.733Z",
+      "lastAttemptAt": "2026-12-28T10:14:57.050Z",
       "lastError": null,
       "trendTitle": "كوبا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 28 Dec 2026 00:50:00 -0800",
       "trendKeywords": [
         "کوبا"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-28T08:54:37.733Z",
+      "completedAt": "2026-12-28T10:14:57.050Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-28T08:54:37.733Z"
+      "lastRefreshAt": "2026-12-28T10:14:57.050Z"
     },
     "از آموزش نظامی کودکان تا جنگ چریکی کوبا چگونه برای مقابله با آمریکا آماده می شود": {
       "query": "از آموزش نظامی کودکان تا جنگ چریکی؛ کوبا چگونه برای مقابله با آمریکا آماده می‌شود؟",
@@ -23531,7 +23361,7 @@
       "trendKeywords": [
         "cuba"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T09:14:50.158Z",
@@ -23642,7 +23472,7 @@
         "هوا",
         "تبریز"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T09:34:44.076Z",
@@ -23665,7 +23495,7 @@
       "trendKeywords": [
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T09:34:44.079Z",
@@ -23827,12 +23657,12 @@
     "us strikes cuba live trump announces havana port attacks": {
       "query": "US strikes Cuba live: Trump announces Havana port attacks",
       "normalized": "us strikes cuba live trump announces havana port attacks",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-28T08:54:06.834Z",
-      "lastAttemptAt": "2026-12-28T08:54:37.739Z",
+      "lastAttemptAt": "2026-12-28T10:14:57.050Z",
       "lastError": null,
       "trendTitle": "cuba",
       "trendTraffic": 2000,
@@ -23840,10 +23670,12 @@
       "trendKeywords": [
         "cuba"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-28T08:54:37.739Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-28T10:14:57.050Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-28T10:14:57.050Z"
     },
     "سرمایه گذاران به فارس آمدند ۳۲ طرح و وعده ۲۷۰ هزار میلیارد تومانی": {
       "query": "سرمایه‌گذاران به فارس آمدند/۳۲ طرح و وعده ۲۷۰ هزار میلیارد تومانی",
@@ -24054,7 +23886,7 @@
         "اذان",
         "ظهر"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T09:14:50.164Z"
@@ -24076,7 +23908,7 @@
         "اذان",
         "ظهر"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T09:14:50.164Z"
@@ -24092,14 +23924,14 @@
       "lastAttemptAt": "2026-12-28T09:14:50.169Z",
       "lastError": null,
       "trendTitle": "رییس جمهور کوبا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 28 Dec 2026 00:50:00 -0800",
       "trendKeywords": [
         "رییس",
         "جمهور",
         "کوبا"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T09:14:50.169Z"
@@ -24115,14 +23947,14 @@
       "lastAttemptAt": "2026-12-28T09:14:50.169Z",
       "lastError": null,
       "trendTitle": "رییس جمهور کوبا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 28 Dec 2026 00:50:00 -0800",
       "trendKeywords": [
         "رییس",
         "جمهور",
         "کوبا"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T09:14:50.169Z"
@@ -24138,14 +23970,14 @@
       "lastAttemptAt": "2026-12-28T09:14:50.169Z",
       "lastError": null,
       "trendTitle": "رییس جمهور کوبا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 28 Dec 2026 00:50:00 -0800",
       "trendKeywords": [
         "رییس",
         "جمهور",
         "کوبا"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T09:14:50.169Z"
@@ -24315,7 +24147,7 @@
       "trendKeywords": [
         "cuba"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T09:55:04.426Z"
@@ -24331,12 +24163,12 @@
       "lastAttemptAt": "2026-12-28T09:55:04.434Z",
       "lastError": null,
       "trendTitle": "بوستان",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Mon, 28 Dec 2026 01:30:00 -0800",
       "trendKeywords": [
         "بوستان"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T09:55:04.434Z"
@@ -24352,12 +24184,12 @@
       "lastAttemptAt": "2026-12-28T09:55:04.434Z",
       "lastError": null,
       "trendTitle": "بوستان",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Mon, 28 Dec 2026 01:30:00 -0800",
       "trendKeywords": [
         "بوستان"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T09:55:04.434Z"
@@ -24373,12 +24205,12 @@
       "lastAttemptAt": "2026-12-28T09:55:04.434Z",
       "lastError": null,
       "trendTitle": "بوستان",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Mon, 28 Dec 2026 01:30:00 -0800",
       "trendKeywords": [
         "بوستان"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T09:55:04.434Z"
@@ -24399,7 +24231,7 @@
       "trendKeywords": [
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T09:55:04.434Z"
@@ -24420,7 +24252,7 @@
       "trendKeywords": [
         "فارس"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T09:55:04.434Z"
@@ -24436,14 +24268,14 @@
       "lastAttemptAt": "2026-12-28T09:55:04.441Z",
       "lastError": null,
       "trendTitle": "یحیی گل محمدی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 28 Dec 2026 01:20:00 -0800",
       "trendKeywords": [
         "یحیی",
         "گل",
         "محمدی"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T09:55:04.441Z"
@@ -24459,12 +24291,12 @@
       "lastAttemptAt": "2026-12-28T09:55:04.441Z",
       "lastError": null,
       "trendTitle": "كوبا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 28 Dec 2026 00:50:00 -0800",
       "trendKeywords": [
         "کوبا"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T09:55:04.441Z"
@@ -24480,15 +24312,81 @@
       "lastAttemptAt": "2026-12-28T09:55:04.441Z",
       "lastError": null,
       "trendTitle": "كوبا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 28 Dec 2026 00:50:00 -0800",
       "trendKeywords": [
         "کوبا"
       ],
-      "lastTrendSeenAt": "2026-12-28T09:54:18.694Z",
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T09:55:04.441Z"
+    },
+    "کتائب حزبالله": {
+      "query": "کتائب حزبالله",
+      "normalized": "کتائب حزبالله",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 3,
+      "videosSeen": 2,
+      "createdAt": "2026-12-28T10:14:12.699Z",
+      "lastAttemptAt": "2026-12-28T10:14:57.050Z",
+      "lastError": null,
+      "trendTitle": "کتائب حزبالله",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 28 Dec 2026 01:40:00 -0800",
+      "trendKeywords": [
+        "کتائب",
+        "حزبالله"
+      ],
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-28T10:14:57.050Z"
+    },
+    "افزایش تدابیر امنیتی در بغداد عراقچی خواستار خویشتنداری شد": {
+      "query": "افزایش تدابیر امنیتی در بغداد؛ عراقچی خواستار خویشتنداری شد",
+      "normalized": "افزایش تدابیر امنیتی در بغداد عراقچی خواستار خویشتنداری شد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-28T10:14:12.699Z",
+      "lastAttemptAt": "2026-12-28T10:14:57.050Z",
+      "lastError": null,
+      "trendTitle": "کتائب حزبالله",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 28 Dec 2026 01:40:00 -0800",
+      "trendKeywords": [
+        "کتائب",
+        "حزبالله"
+      ],
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-28T10:14:57.050Z"
+    },
+    "نتایج سفر هیأت عراقی به تهران و تازه ترین تحولات امنیتی عراق تهدیدهای کتائب علیه سفارت آمریکا": {
+      "query": "نتایج سفر هیأت عراقی به تهران و تازه‌ترین تحولات امنیتی عراق؛ تهدیدهای کتائب علیه سفارت آمریکا",
+      "normalized": "نتایج سفر هیأت عراقی به تهران و تازه ترین تحولات امنیتی عراق تهدیدهای کتائب علیه سفارت آمریکا",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-28T10:14:12.699Z",
+      "lastAttemptAt": "2026-12-28T10:14:57.050Z",
+      "lastError": null,
+      "trendTitle": "کتائب حزبالله",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 28 Dec 2026 01:40:00 -0800",
+      "trendKeywords": [
+        "کتائب",
+        "حزبالله"
+      ],
+      "lastTrendSeenAt": "2026-12-28T10:14:12.699Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-28T10:14:57.050Z"
     }
   },
   "items": {
@@ -193178,16 +193076,12 @@
       "visit_count": 47,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-28T09:14:27.970Z",
+      "lastMetricsFetchedAt": "2026-12-28T10:14:50.539Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-23T23:54:32.654Z",
-          "value": 42
-        },
         {
           "at": "2026-12-24T14:55:02.577Z",
           "value": 44
@@ -193206,6 +193100,10 @@
         },
         {
           "at": "2026-12-28T09:14:27.970Z",
+          "value": 47
+        },
+        {
+          "at": "2026-12-28T10:14:50.539Z",
           "value": 47
         }
       ],
@@ -193257,7 +193155,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-28T09:14:50.158Z"
+      "lastTrendMatchedAt": "2026-12-28T10:14:57.047Z"
     },
     "KBl8qkI": {
       "video_code": "KBl8qkI",
@@ -269378,9 +269276,9 @@
       "category_id": 28,
       "duration": 29,
       "visit_count": 3,
-      "create_date": "5 ساعت پیش",
-      "styled_create_date": "5 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-28T09:14:29.284Z",
+      "create_date": "6 ساعت پیش",
+      "styled_create_date": "6 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T10:14:50.539Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -269396,6 +269294,10 @@
         },
         {
           "at": "2026-12-28T09:14:29.284Z",
+          "value": 3
+        },
+        {
+          "at": "2026-12-28T10:14:50.539Z",
           "value": 3
         }
       ],
@@ -269426,7 +269328,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-28T09:14:50.159Z"
+      "lastTrendMatchedAt": "2026-12-28T10:14:57.047Z"
     },
     "ByMSdQO": {
       "video_code": "ByMSdQO",
@@ -269434,10 +269336,10 @@
       "sender_name": "حکیمو میکس | Hakimo MIX",
       "category_id": 3,
       "duration": 23,
-      "visit_count": 32,
-      "create_date": "8 ساعت پیش",
-      "styled_create_date": "8 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-28T08:54:26.263Z",
+      "visit_count": 33,
+      "create_date": "9 ساعت پیش",
+      "styled_create_date": "9 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T10:14:50.539Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -269450,6 +269352,10 @@
         {
           "at": "2026-12-28T08:54:26.263Z",
           "value": 32
+        },
+        {
+          "at": "2026-12-28T10:14:50.539Z",
+          "value": 33
         }
       ],
       "playMetricHistory": [],
@@ -269468,7 +269374,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-28T08:54:37.729Z"
+      "lastTrendMatchedAt": "2026-12-28T10:14:57.048Z"
     },
     "e57MF7x": {
       "video_code": "e57MF7x",
@@ -270855,6 +270761,6 @@
       "lastTrendMatchedAt": "2026-12-28T09:55:04.430Z"
     }
   },
-  "totalPagesFetched": 82456,
-  "totalVideosSeen": 1008735
+  "totalPagesFetched": 82469,
+  "totalVideosSeen": 1008822
 }
