@@ -1,18 +1,9 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-28T06:34:47.651Z",
-  "trendsFetchedAt": "2026-12-28T06:34:06.243Z",
+  "updatedAt": "2026-12-28T06:54:45.181Z",
+  "trendsFetchedAt": "2026-12-28T06:54:07.692Z",
   "trends": [
-    {
-      "title": "بارش",
-      "keywords": [
-        "بارش"
-      ],
-      "traffic": 2000,
-      "publishedAt": "Sun, 27 Dec 2026 18:40:00 -0800",
-      "ageHours": 3.9
-    },
     {
       "title": "صندوق بازنشستگی کشوری",
       "keywords": [
@@ -22,7 +13,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 22:10:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "آلودگی هوای تهران",
@@ -33,7 +24,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 19:20:00 -0800",
-      "ageHours": 3.2
+      "ageHours": 3.6
     },
     {
       "title": "شهریار مغانلو",
@@ -43,7 +34,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 18:50:00 -0800",
-      "ageHours": 3.7
+      "ageHours": 4.1
     },
     {
       "title": "طرح زوج و فرد تهران امروز",
@@ -55,7 +46,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 18:40:00 -0800",
-      "ageHours": 3.9
+      "ageHours": 4.2
     },
     {
       "title": "عبدالناصر همتی",
@@ -65,7 +56,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 27 Dec 2026 20:50:00 -0800",
-      "ageHours": 1.7
+      "ageHours": 2.1
     },
     {
       "title": "پرویز پرستویی",
@@ -75,7 +66,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 27 Dec 2026 20:30:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "میتسوبیشی اوتلندر",
@@ -85,7 +76,16 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 27 Dec 2026 20:20:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.6
+    },
+    {
+      "title": "سهم",
+      "keywords": [
+        "سهم"
+      ],
+      "traffic": 100,
+      "publishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+      "ageHours": 0.6
     },
     {
       "title": "دریادار",
@@ -94,7 +94,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 27 Dec 2026 22:10:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     }
   ],
   "queries": {
@@ -261,7 +261,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:34:45.665Z",
@@ -1340,29 +1340,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T06:54:30.980Z"
     },
-    "کارمند": {
-      "query": "کارمند",
-      "normalized": "کارمند",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 26,
-      "videosSeen": 431,
-      "createdAt": "2026-12-25T03:34:01.954Z",
-      "lastAttemptAt": "2026-12-25T06:14:41.245Z",
-      "lastError": null,
-      "trendTitle": "کارمند",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "کارمند"
-      ],
-      "lastTrendSeenAt": "2026-12-25T06:54:05.947Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T06:14:41.245Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T06:14:41.245Z"
-    },
     "تغییرات تازه در کالابرگ اعتبار یک و نیم میلیونی در راه است": {
       "query": "تغییرات تازه در کالابرگ/ اعتبار یک و نیم میلیونی در راه است",
       "normalized": "تغییرات تازه در کالابرگ اعتبار یک و نیم میلیونی در راه است",
@@ -1578,27 +1555,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T08:34:44.893Z"
     },
-    "نماینده مجلس دولت برای تأمین منابع حقوق و دستمزد با مشکلی مواجه نیست": {
-      "query": "نماینده مجلس: دولت برای تأمین منابع حقوق و دستمزد با مشکلی مواجه نیست",
-      "normalized": "نماینده مجلس دولت برای تأمین منابع حقوق و دستمزد با مشکلی مواجه نیست",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T06:14:04.700Z",
-      "lastAttemptAt": "2026-12-25T06:14:41.245Z",
-      "lastError": null,
-      "trendTitle": "کارمند",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "کارمند"
-      ],
-      "lastTrendSeenAt": "2026-12-25T06:54:05.947Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T06:14:41.245Z"
-    },
     "ترامپ درباره مقامات ایران اگر درست رفتار نکنند مدت زیادی دوام نخواهند آورد": {
       "query": "ترامپ درباره مقامات ایران: اگر درست رفتار نکنند، مدت زیادی دوام نخواهند آورد",
       "normalized": "ترامپ درباره مقامات ایران اگر درست رفتار نکنند مدت زیادی دوام نخواهند آورد",
@@ -1718,27 +1674,6 @@
       "completedAt": "2026-12-25T07:35:49.028Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T07:35:49.028Z"
-    },
-    "شارژ سنگین کالابرگ برای سال بعد اقتصادی خبرگزاری فارس": {
-      "query": "شارژ سنگین کالابرگ برای سال بعد | اقتصادی | خبرگزاری فارس",
-      "normalized": "شارژ سنگین کالابرگ برای سال بعد اقتصادی خبرگزاری فارس",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T06:54:05.947Z",
-      "lastAttemptAt": "2026-12-25T06:54:30.980Z",
-      "lastError": null,
-      "trendTitle": "کالابرگ",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Thu, 24 Dec 2026 19:30:00 -0800",
-      "trendKeywords": [
-        "کالابرگ"
-      ],
-      "lastTrendSeenAt": "2026-12-25T06:54:05.947Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T06:54:30.980Z"
     },
     "تأمین اجتماعی": {
       "query": "تأمین اجتماعی",
@@ -6384,7 +6319,7 @@
         "شهریار",
         "مغانلو"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:14:56.250Z",
@@ -8278,10 +8213,10 @@
       "normalized": "طرح زوج و فرد تهران امروز",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 32,
+      "pagesFetched": 19,
+      "videosSeen": 36,
       "createdAt": "2026-12-26T05:34:03.402Z",
-      "lastAttemptAt": "2026-12-28T05:35:13.076Z",
+      "lastAttemptAt": "2026-12-28T06:54:43.475Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
       "trendTraffic": 500,
@@ -8292,22 +8227,22 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-28T05:35:13.076Z",
+      "completedAt": "2026-12-28T06:54:43.475Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-28T05:35:13.076Z"
+      "lastRefreshAt": "2026-12-28T06:54:43.475Z"
     },
     "طرح زوج فرد تهران": {
       "query": "طرح زوج فرد تهران",
       "normalized": "طرح زوج فرد تهران",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 17,
-      "videosSeen": 107,
+      "pagesFetched": 19,
+      "videosSeen": 121,
       "createdAt": "2026-12-26T05:34:03.402Z",
-      "lastAttemptAt": "2026-12-28T05:35:13.076Z",
+      "lastAttemptAt": "2026-12-28T06:54:43.476Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
       "trendTraffic": 500,
@@ -8318,12 +8253,12 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-28T05:35:13.076Z",
+      "completedAt": "2026-12-28T06:54:43.476Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-28T05:35:13.076Z"
+      "lastRefreshAt": "2026-12-28T06:54:43.476Z"
     },
     "اعلام نحوه فعالیت مدارس آذربایجان شرقی برای فردا شنبه": {
       "query": "اعلام نحوه فعالیت مدارس آذربایجان‌شرقی برای فردا شنبه",
@@ -15793,7 +15728,7 @@
         "بازنشستگی",
         "کشوری"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:34:45.667Z",
@@ -17589,7 +17524,7 @@
         "بازنشستگی",
         "کشوری"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:34:45.667Z",
@@ -17614,7 +17549,7 @@
         "بازنشستگی",
         "کشوری"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:34:45.667Z",
@@ -19235,7 +19170,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:34:45.667Z",
@@ -19260,7 +19195,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:34:45.667Z",
@@ -23716,7 +23651,7 @@
         "بارش"
       ],
       "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.084Z",
       "refreshOnly": false,
@@ -23825,7 +23760,7 @@
         "شهریار",
         "مغانلو"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:14:56.250Z",
@@ -23985,7 +23920,7 @@
         "شهریار",
         "مغانلو"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:14:56.250Z",
@@ -24009,7 +23944,7 @@
         "میتسوبیشی",
         "اوتلندر"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:14:56.253Z",
@@ -24033,7 +23968,7 @@
         "میتسوبیشی",
         "اوتلندر"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:14:56.253Z",
@@ -24057,7 +23992,7 @@
         "میتسوبیشی",
         "اوتلندر"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:14:56.253Z",
@@ -24081,7 +24016,7 @@
         "عبدالناصر",
         "همتی"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:34:45.673Z",
@@ -24105,7 +24040,7 @@
         "عبدالناصر",
         "همتی"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:34:45.673Z",
@@ -24129,7 +24064,7 @@
         "عبدالناصر",
         "همتی"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:34:45.673Z",
@@ -24153,7 +24088,7 @@
         "پرویز",
         "پرستویی"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:34:45.677Z",
@@ -24177,7 +24112,7 @@
         "پرویز",
         "پرستویی"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T06:34:45.677Z",
@@ -24223,7 +24158,7 @@
         "بارش"
       ],
       "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:54:57.114Z"
     },
@@ -24310,7 +24245,7 @@
         "بارش"
       ],
       "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-28T06:34:45.677Z"
     },
@@ -24333,7 +24268,7 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T06:34:45.677Z"
@@ -24354,7 +24289,7 @@
       "trendKeywords": [
         "دریادار"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.102Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T06:34:45.679Z"
@@ -24375,7 +24310,7 @@
       "trendKeywords": [
         "دریادار"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.102Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T06:34:45.679Z"
@@ -24396,10 +24331,73 @@
       "trendKeywords": [
         "دریادار"
       ],
-      "lastTrendSeenAt": "2026-12-28T06:34:06.682Z",
+      "lastTrendSeenAt": "2026-12-28T06:54:08.102Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T06:34:45.679Z"
+    },
+    "سهم": {
+      "query": "سهم",
+      "normalized": "سهم",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 300,
+      "createdAt": "2026-12-28T06:54:08.101Z",
+      "lastAttemptAt": "2026-12-28T06:54:43.486Z",
+      "lastError": null,
+      "trendTitle": "سهم",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+      "trendKeywords": [
+        "سهم"
+      ],
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-28T06:54:43.486Z"
+    },
+    "یادداشت رسانه ای خطاب به مدیرعامل شرکت برق منطقه ای خوزستان فولاد خوزستان از تحریم و خسارت جنگ تا کسری برق و گاز گاز نیروگاه کارون تأمین شد 100 مگاوات برق فولاد خوزستان کجاست": {
+      "query": "یادداشت رسانه ای خطاب به مدیرعامل شرکت برق منطقه ای خوزستان؛ فولاد خوزستان؛ از تحریم و خسارت جنگ تا کسری برق و گاز/گاز نیروگاه کارون تأمین شد؛ 100 مگاوات برق فولاد خوزستان کجاست؟",
+      "normalized": "یادداشت رسانه ای خطاب به مدیرعامل شرکت برق منطقه ای خوزستان فولاد خوزستان از تحریم و خسارت جنگ تا کسری برق و گاز گاز نیروگاه کارون تأمین شد 100 مگاوات برق فولاد خوزستان کجاست",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-28T06:54:08.101Z",
+      "lastAttemptAt": "2026-12-28T06:54:43.486Z",
+      "lastError": null,
+      "trendTitle": "سهم",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+      "trendKeywords": [
+        "سهم"
+      ],
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-28T06:54:43.486Z"
+    },
+    "هزینه فولادی که تولید نمی شود را چه کسی می پردازد": {
+      "query": "هزینه فولادی که تولید نمی‌شود را چه کسی می‌پردازد؟",
+      "normalized": "هزینه فولادی که تولید نمی شود را چه کسی می پردازد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-28T06:54:08.101Z",
+      "lastAttemptAt": "2026-12-28T06:54:43.486Z",
+      "lastError": null,
+      "trendTitle": "سهم",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+      "trendKeywords": [
+        "سهم"
+      ],
+      "lastTrendSeenAt": "2026-12-28T06:54:08.101Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-28T06:54:43.486Z"
     }
   },
   "items": {
@@ -33465,44 +33463,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-23T14:15:21.164Z",
       "commentMetricHistory": []
-    },
-    "E5WT0Yl": {
-      "video_code": "E5WT0Yl",
-      "title": "آهنگ قرار بود (قرار بود همه عشق بازیات سهم دلم شه) فرهاد",
-      "sender_name": "film serial۰۰۱۳",
-      "category_id": 9,
-      "duration": 187,
-      "visit_count": 164,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-08T06:56:15.765Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-08T06:56:15.765Z",
-          "value": 164
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فرهاد مجیدی",
-          "trendTitle": "فرهاد مجیدی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Mon, 7 Dec 2026 22:10:00 -0800",
-          "trendKeywords": [
-            "فرهاد",
-            "مجیدی"
-          ],
-          "page": 11
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-08T06:56:21.918Z"
     },
     "WlsTVyA": {
       "video_code": "WlsTVyA",
@@ -156125,61 +156085,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-23T20:14:43.774Z"
     },
-    "Sn2uO6p": {
-      "video_code": "Sn2uO6p",
-      "title": "ولادت امام جواد علیه السلام مبارک _ جوادالائمه، باب الحوائج _ تبریک میلاد امام محمد تقی ع",
-      "sender_name": "کهکشان سرگرمی",
-      "category_id": 8,
-      "duration": 55,
-      "visit_count": 16,
-      "create_date": "3  روز پیش",
-      "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T04:14:58.995Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-22T22:54:33.100Z",
-          "value": 15
-        },
-        {
-          "at": "2026-12-23T00:14:59.093Z",
-          "value": 15
-        },
-        {
-          "at": "2026-12-23T01:34:54.542Z",
-          "value": 15
-        },
-        {
-          "at": "2026-12-23T02:55:01.056Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-23T04:14:58.995Z",
-          "value": 16
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "میلاد محمدی",
-          "trendTitle": "میلاد محمدی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 22 Dec 2026 14:20:00 -0800",
-          "trendKeywords": [
-            "میلاد",
-            "محمدی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T04:15:26.636Z"
-    },
     "3zmOk6W": {
       "video_code": "3zmOk6W",
       "title": "تولدت مبارک | شهیده زهرا محمدی گلپایگانی | نوه آقای شهید | همراه باشهدا",
@@ -156277,65 +156182,6 @@
         {
           "at": "2026-12-23T04:14:58.902Z",
           "value": 89
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بازی جی تی ای gta",
-          "trendTitle": "بازی جی تی ای gta vi",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 22 Dec 2026 14:40:00 -0800",
-          "trendKeywords": [
-            "بازی",
-            "جی",
-            "تی",
-            "ای",
-            "gta",
-            "vi"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T04:15:26.629Z"
-    },
-    "sRIO7tY": {
-      "video_code": "sRIO7tY",
-      "title": "ادیت از انیمه به سبک بازی جی تی ای",
-      "sender_name": "امیر",
-      "category_id": 21,
-      "duration": 16,
-      "visit_count": 16,
-      "create_date": "3  روز پیش",
-      "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T04:14:58.902Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-22T23:14:43.440Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-23T00:34:28.752Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-23T01:54:23.590Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-23T02:54:52.590Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-23T04:14:58.902Z",
-          "value": 16
         }
       ],
       "playMetricHistory": [],
@@ -172937,45 +172783,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-23T07:54:57.472Z"
     },
-    "M9KGV75": {
-      "video_code": "M9KGV75",
-      "title": "ادیت از پسر کاراته باز/ادیت از انیمیشن پسر کاراته باز",
-      "sender_name": "امیر",
-      "category_id": 21,
-      "duration": 14,
-      "visit_count": 8,
-      "create_date": "دیروز",
-      "styled_create_date": "دیروز",
-      "lastMetricsFetchedAt": "2026-12-23T07:54:39.889Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-23T07:54:39.889Z",
-          "value": 8
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بانک باز",
-          "trendTitle": "امروز بانک ها باز است",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 22 Dec 2026 22:00:00 -0800",
-          "trendKeywords": [
-            "بانک",
-            "باز"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T07:54:57.472Z"
-    },
     "Vyj4uXu": {
       "video_code": "Vyj4uXu",
       "title": "انیمیشن هوش مصنوعی لطفاً با دنبال کردن کانال فیلم باز از ما حمایت کنید (718)",
@@ -178822,88 +178629,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-23T10:55:22.487Z"
-    },
-    "pnhqdRh": {
-      "video_code": "pnhqdRh",
-      "title": "سریال ترکی محمد سلطان پیروزیها قسمت ۹۳ فصل چهارم زیر نویس فارسی",
-      "sender_name": "🍿فری تایم | freetime 🎬🎧",
-      "category_id": 3,
-      "duration": 8446,
-      "visit_count": 16,
-      "create_date": "3  روز پیش",
-      "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-26T15:14:31.270Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-23T09:35:02.354Z",
-          "value": 3
-        },
-        {
-          "at": "2026-12-23T10:34:30.625Z",
-          "value": 5
-        },
-        {
-          "at": "2026-12-26T09:34:27.450Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-26T10:54:31.408Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-26T14:12:45.710Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-26T15:14:31.270Z",
-          "value": 16
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "قیمت لیر",
-          "trendTitle": "قیمت لیر",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 22 Dec 2026 23:40:00 -0800",
-          "trendKeywords": [
-            "قیمت",
-            "لیر"
-          ],
-          "page": 4
-        },
-        {
-          "query": "سلمان فارسی سریال",
-          "trendTitle": "سلمان فارسی سریال",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Wed, 23 Dec 2026 02:00:00 -0800",
-          "trendKeywords": [
-            "سلمان",
-            "فارسی",
-            "سریال"
-          ],
-          "page": 4
-        },
-        {
-          "query": "محمد قربانی",
-          "trendTitle": "محمد قربانی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 26 Dec 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "قربانی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-26T15:15:04.954Z"
     },
     "DRqXNXN": {
       "video_code": "DRqXNXN",
@@ -191396,44 +191121,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-23T20:54:35.731Z"
     },
-    "Zr69uIv": {
-      "video_code": "Zr69uIv",
-      "title": "(((((((((((((آموزش زبان ترکی استانبولی)))))))))))))",
-      "sender_name": "فیلم کده",
-      "category_id": 7,
-      "duration": 11,
-      "visit_count": 16,
-      "create_date": "3  روز پیش",
-      "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T19:34:40.373Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-23T19:34:40.373Z",
-          "value": 16
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "آموزش",
-          "trendTitle": "آموزش",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 23 Dec 2026 11:10:00 -0800",
-          "trendKeywords": [
-            "آموزش"
-          ],
-          "page": 6
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T19:34:53.253Z"
-    },
     "Uvi7wiX": {
       "video_code": "Uvi7wiX",
       "title": "آموزش میکاپ دخترونه",
@@ -192151,44 +191838,6 @@
         {
           "at": "2026-12-23T19:34:42.903Z",
           "value": 53
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "آموزش",
-          "trendTitle": "آموزش",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Wed, 23 Dec 2026 11:10:00 -0800",
-          "trendKeywords": [
-            "آموزش"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-23T19:34:53.254Z"
-    },
-    "yvNILgj": {
-      "video_code": "yvNILgj",
-      "title": "آموزش کیک یلدایی ❤",
-      "sender_name": "کلیپ اینستا و فیلم کوتاه",
-      "category_id": 7,
-      "duration": 55,
-      "visit_count": 16,
-      "create_date": "3  روز پیش",
-      "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-23T19:34:42.903Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-23T19:34:42.903Z",
-          "value": 16
         }
       ],
       "playMetricHistory": [],
@@ -222878,67 +222527,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-25T11:14:34.987Z"
     },
-    "K5QxAgm": {
-      "video_code": "K5QxAgm",
-      "title": "مشاور فرمانده کل سپاه: ۳۰ سال علیه رهبری آیت الله مجتبی خامنه ای فضاسازی می کردند + فیلم",
-      "sender_name": "امیر",
-      "category_id": 2,
-      "duration": 203,
-      "visit_count": 16,
-      "create_date": "3  روز پیش",
-      "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-25T14:34:31.453Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-25T09:54:27.339Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-25T11:14:30.374Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-25T13:14:34.191Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-25T14:34:31.453Z",
-          "value": 16
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سپاه",
-          "trendTitle": "سپاه",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Fri, 25 Dec 2026 00:30:00 -0800",
-          "trendKeywords": [
-            "سپاه"
-          ],
-          "page": 1
-        },
-        {
-          "query": "مجتبی جباری",
-          "trendTitle": "مجتبی جباری",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 25 Dec 2026 04:40:00 -0800",
-          "trendKeywords": [
-            "مجتبی",
-            "جباری"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-25T14:34:56.938Z"
-    },
     "T6ilcWi": {
       "video_code": "T6ilcWi",
       "title": "گاهی تنهایی نیازه...❤️🩹",
@@ -231688,45 +231276,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-25T14:55:22.413Z"
     },
-    "ZBeexlK": {
-      "video_code": "ZBeexlK",
-      "title": "اسمه و عادل در سریال این دریا طغیان خواهد کرد/میکس سریال های ترکی",
-      "sender_name": "Nazanin khodaei",
-      "category_id": 3,
-      "duration": 18,
-      "visit_count": 8,
-      "create_date": "دیروز",
-      "styled_create_date": "دیروز",
-      "lastMetricsFetchedAt": "2026-12-25T14:55:20.235Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-25T14:55:20.235Z",
-          "value": 8
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "سریال پیشمرگ",
-          "trendTitle": "سریال پیشمرگ",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 25 Dec 2026 06:30:00 -0800",
-          "trendKeywords": [
-            "سریال",
-            "پیشمرگ"
-          ],
-          "page": 15
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-25T14:55:22.413Z"
-    },
     "qNYMEe6": {
       "video_code": "qNYMEe6",
       "title": "ادیت از جوجوتسو کاستن شماره۱",
@@ -233695,48 +233244,6 @@
         {
           "at": "2026-12-25T18:14:36.192Z",
           "value": 6
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "ترامپ",
-          "trendTitle": "ترامپ",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 25 Dec 2026 08:00:00 -0800",
-          "trendKeywords": [
-            "ترامپ"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-25T18:14:58.632Z"
-    },
-    "2r3LRUC": {
-      "video_code": "2r3LRUC",
-      "title": "ترامپ از احتمال قطع کمک های مالی واشنگتن به تل آویو سخن گفت + فیلم",
-      "sender_name": "امیر",
-      "category_id": 1,
-      "duration": 43,
-      "visit_count": 8,
-      "create_date": "دیروز",
-      "styled_create_date": "دیروز",
-      "lastMetricsFetchedAt": "2026-12-25T18:14:36.192Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-25T16:54:40.734Z",
-          "value": 8
-        },
-        {
-          "at": "2026-12-25T18:14:36.192Z",
-          "value": 8
         }
       ],
       "playMetricHistory": [],
@@ -239963,93 +239470,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-26T04:54:32.390Z"
     },
-    "E13SjO0": {
-      "video_code": "E13SjO0",
-      "title": "عبدالناصر همتی: در شش ماه اخیر، سه دیدار با رئیس بانک مرکزی روسیه داشتم + فیلم",
-      "sender_name": "امیر",
-      "category_id": 1,
-      "duration": 137,
-      "visit_count": 5,
-      "create_date": "پریروز",
-      "styled_create_date": "پریروز",
-      "lastMetricsFetchedAt": "2026-12-28T06:34:33.527Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-26T06:14:21.583Z",
-          "value": 1
-        },
-        {
-          "at": "2026-12-26T07:34:27.648Z",
-          "value": 1
-        },
-        {
-          "at": "2026-12-26T08:54:38.829Z",
-          "value": 1
-        },
-        {
-          "at": "2026-12-28T05:14:33.438Z",
-          "value": 5
-        },
-        {
-          "at": "2026-12-28T06:34:33.527Z",
-          "value": 5
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بانک مسکن",
-          "trendTitle": "بانک مسکن",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 25 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "بانک",
-            "مسکن"
-          ],
-          "page": 1
-        },
-        {
-          "query": "بانک",
-          "trendTitle": "بانک",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 25 Dec 2026 21:50:00 -0800",
-          "trendKeywords": [
-            "بانک"
-          ],
-          "page": 1
-        },
-        {
-          "query": "تجارت بانک",
-          "trendTitle": "تجارت بانک",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Fri, 25 Dec 2026 22:50:00 -0800",
-          "trendKeywords": [
-            "تجارت",
-            "بانک"
-          ],
-          "page": 1
-        },
-        {
-          "query": "عبدالناصر همتی",
-          "trendTitle": "عبدالناصر همتی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 27 Dec 2026 20:50:00 -0800",
-          "trendKeywords": [
-            "عبدالناصر",
-            "همتی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-28T06:34:45.667Z"
-    },
     "8F5TpGv": {
       "video_code": "8F5TpGv",
       "title": "متلی/قسمت جدید/رفتم خونه یوتیوبرها ازشون دزدی کردم؛دزدی از یوتیوبرها(پارت آخر)",
@@ -241649,10 +241069,10 @@
       "sender_name": "تماشاخونه",
       "category_id": 21,
       "duration": 1394,
-      "visit_count": 4,
-      "create_date": "2 ساعت پیش",
-      "styled_create_date": "2 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-26T10:54:32.660Z",
+      "visit_count": 18,
+      "create_date": "پریروز",
+      "styled_create_date": "پریروز",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -241665,6 +241085,10 @@
         {
           "at": "2026-12-26T10:54:32.660Z",
           "value": 4
+        },
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 18
         }
       ],
       "playMetricHistory": [],
@@ -241682,9 +241106,19 @@
             "لیر"
           ],
           "page": 4
+        },
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T10:54:41.338Z"
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
     },
     "lSSL6kg": {
       "video_code": "lSSL6kg",
@@ -243688,71 +243122,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-27T02:54:32.580Z"
-    },
-    "PJV4lWB": {
-      "video_code": "PJV4lWB",
-      "title": "ترانه کودکانه ، کودکانه ، کودکانه ، ترانه شاد کودکانه ، کودکانه و پلیس",
-      "sender_name": "فیلم باز",
-      "category_id": 21,
-      "duration": 225,
-      "visit_count": 16,
-      "create_date": "3  روز پیش",
-      "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-27T13:14:23.038Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-26T09:54:38.772Z",
-          "value": 14
-        },
-        {
-          "at": "2026-12-26T11:14:33.010Z",
-          "value": 14
-        },
-        {
-          "at": "2026-12-26T12:34:32.216Z",
-          "value": 14
-        },
-        {
-          "at": "2026-12-27T11:54:38.114Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-27T13:14:23.038Z",
-          "value": 16
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "پلیس",
-          "trendTitle": "پلیس",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 26 Dec 2026 01:30:00 -0800",
-          "trendKeywords": [
-            "پلیس"
-          ],
-          "page": 4
-        },
-        {
-          "query": "ترانه علیدوستی",
-          "trendTitle": "ترانه علیدوستی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 27 Dec 2026 03:20:00 -0800",
-          "trendKeywords": [
-            "ترانه",
-            "علیدوستی"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-27T13:14:27.134Z"
     },
     "vOrUT2Y": {
       "video_code": "vOrUT2Y",
@@ -245999,49 +245368,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-26T14:54:46.049Z"
     },
-    "Yrv9SZE": {
-      "video_code": "Yrv9SZE",
-      "title": "انیمیشن جالب از آزمون زندگی",
-      "sender_name": "محمد هادی ریحانی",
-      "category_id": 21,
-      "duration": 75,
-      "visit_count": 16,
-      "create_date": "3  روز پیش",
-      "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-26T14:54:26.706Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-26T13:34:26.560Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-26T14:54:26.706Z",
-          "value": 16
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "آزمون جامع",
-          "trendTitle": "آزمون جامع",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Sat, 26 Dec 2026 05:10:00 -0800",
-          "trendKeywords": [
-            "آزمون",
-            "جامع"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-26T14:54:46.049Z"
-    },
     "PglVMM7": {
       "video_code": "PglVMM7",
       "title": "سریال خانواده یک آزمون است قسمت ۱۷",
@@ -246582,49 +245908,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-26T15:15:04.953Z"
-    },
-    "pjHXnba": {
-      "video_code": "pjHXnba",
-      "title": "نماهنگ شرف الشمس - محمد فصولی",
-      "sender_name": "آی‌آرمووی",
-      "category_id": 9,
-      "duration": 166,
-      "visit_count": 16,
-      "create_date": "3  روز پیش",
-      "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-26T15:14:34.439Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-26T14:12:47.074Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-26T15:14:34.439Z",
-          "value": 16
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "محمد قربانی",
-          "trendTitle": "محمد قربانی",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sat, 26 Dec 2026 05:50:00 -0800",
-          "trendKeywords": [
-            "محمد",
-            "قربانی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-26T15:15:04.955Z"
     },
     "mofd0Bz": {
       "video_code": "mofd0Bz",
@@ -253750,10 +253033,10 @@
       "sender_name": "d1400",
       "category_id": 6,
       "duration": 30,
-      "visit_count": 22,
-      "create_date": "3  روز پیش",
-      "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-26T18:35:10.152Z",
+      "visit_count": 23,
+      "create_date": "4  روز پیش",
+      "styled_create_date": "4  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:28.342Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -253762,6 +253045,10 @@
         {
           "at": "2026-12-26T18:35:10.152Z",
           "value": 22
+        },
+        {
+          "at": "2026-12-28T06:54:28.342Z",
+          "value": 23
         }
       ],
       "playMetricHistory": [],
@@ -253779,9 +253066,19 @@
             "لنگرگاه"
           ],
           "page": 8
+        },
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T18:35:25.518Z"
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.476Z"
     },
     "xkULTkJ": {
       "video_code": "xkULTkJ",
@@ -258335,61 +257632,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-27T02:54:32.578Z"
-    },
-    "LYczdsi": {
-      "video_code": "LYczdsi",
-      "title": "گروه موسیقی ولاد و نیکی",
-      "sender_name": "aparatgram",
-      "category_id": 21,
-      "duration": 287,
-      "visit_count": 32,
-      "create_date": "6  روز پیش",
-      "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-27T01:34:43.445Z",
-      "active": 1,
-      "can_republish": 0,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-26T18:54:10.008Z",
-          "value": 32
-        },
-        {
-          "at": "2026-12-26T21:34:33.498Z",
-          "value": 32
-        },
-        {
-          "at": "2026-12-26T22:54:34.010Z",
-          "value": 32
-        },
-        {
-          "at": "2026-12-27T00:14:29.748Z",
-          "value": 32
-        },
-        {
-          "at": "2026-12-27T01:34:43.445Z",
-          "value": 32
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "نیکی کریمی",
-          "trendTitle": "نیکی کریمی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 26 Dec 2026 10:20:00 -0800",
-          "trendKeywords": [
-            "نیکی",
-            "کریمی"
-          ],
-          "page": 3
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-27T01:34:48.073Z"
     },
     "xaL06N6": {
       "video_code": "xaL06N6",
@@ -263631,45 +262873,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-27T09:35:07.427Z"
     },
-    "vojHRit": {
-      "video_code": "vojHRit",
-      "title": "ولادت حضرت علی وروز پدر",
-      "sender_name": "امیر",
-      "category_id": 8,
-      "duration": 60,
-      "visit_count": 16,
-      "create_date": "3  روز پیش",
-      "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-27T04:34:35.240Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-27T04:34:35.240Z",
-          "value": 16
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "علی نصیریان",
-          "trendTitle": "علی نصیریان",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "نصیریان"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-27T04:34:46.652Z"
-    },
     "cd0lzKO": {
       "video_code": "cd0lzKO",
       "title": "یه کلیپ زبیا به مناسبت تولد امام علی خیلی قشنگه",
@@ -263847,60 +263050,6 @@
         {
           "at": "2026-12-27T09:34:59.124Z",
           "value": 23
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "علی نصیریان",
-          "trendTitle": "علی نصیریان",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sat, 26 Dec 2026 19:00:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "نصیریان"
-          ],
-          "page": 9
-        },
-        {
-          "query": "علی شجاعی",
-          "trendTitle": "علی شجاعی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 27 Dec 2026 01:10:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "شجاعی"
-          ],
-          "page": 8
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-27T09:35:07.427Z"
-    },
-    "oGTzFu3": {
-      "video_code": "oGTzFu3",
-      "title": "✅آهنگ پدرم گل من گل گلدون من علی براتی🎶",
-      "sender_name": "🌺ثریا 🌺",
-      "category_id": 9,
-      "duration": 250,
-      "visit_count": 16,
-      "create_date": "3  روز پیش",
-      "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-27T09:34:59.124Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-27T04:34:39.234Z",
-          "value": 16
-        },
-        {
-          "at": "2026-12-27T09:34:59.124Z",
-          "value": 16
         }
       ],
       "playMetricHistory": [],
@@ -269681,45 +268830,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-27T18:35:11.743Z"
     },
-    "6SiY5Pc": {
-      "video_code": "6SiY5Pc",
-      "title": "فیلم/ تأکید قالیباف بر ریشه های تاریخی ۲۰۰۰ ساله روابط ایران و چین",
-      "sender_name": "امیر",
-      "category_id": 3,
-      "duration": 385,
-      "visit_count": 8,
-      "create_date": "دیروز",
-      "styled_create_date": "دیروز",
-      "lastMetricsFetchedAt": "2026-12-27T17:14:44.002Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-27T17:14:44.002Z",
-          "value": 8
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "ایران کنسرت",
-          "trendTitle": "ایران کنسرت",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 27 Dec 2026 08:40:00 -0800",
-          "trendKeywords": [
-            "ایران",
-            "کنسرت"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-27T17:14:57.703Z"
-    },
     "8khZJ3G": {
       "video_code": "8khZJ3G",
       "title": "طنز میکی کلافه - زمان تحویل سال میلادی تو ایران",
@@ -270859,8 +269969,692 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-28T06:14:56.253Z"
+    },
+    "PdAIHvy": {
+      "video_code": "PdAIHvy",
+      "title": "سریال خارجی انتقام یونچو ۲۰۲۶ . قسمت ۳ زیرنویس فارسی",
+      "sender_name": "دنیای آموزش و فیلم و سریال و انیمیشن",
+      "category_id": 3,
+      "duration": 2675,
+      "visit_count": 1,
+      "create_date": "2 ساعت پیش",
+      "styled_create_date": "2 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 1
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "hXU8Bp8": {
+      "video_code": "hXU8Bp8",
+      "title": "کلاس اعتیاد قسمت سوم",
+      "sender_name": "علی بانیکس/",
+      "category_id": 7,
+      "duration": 136,
+      "visit_count": 16,
+      "create_date": "پریروز",
+      "styled_create_date": "پریروز",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 16
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "rCC3bRs": {
+      "video_code": "rCC3bRs",
+      "title": "برشی از فیلم ماموریت غیر ممکن 3",
+      "sender_name": "محمد هادی ریحانی",
+      "category_id": 3,
+      "duration": 343,
+      "visit_count": 11,
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "EBIdz7k": {
+      "video_code": "EBIdz7k",
+      "title": "اجرای موسیقی و هنر در پلان سوم",
+      "sender_name": "حکیمو میکس | Hakimo MIX",
+      "category_id": 9,
+      "duration": 68,
+      "visit_count": 62,
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 62
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "MkAFs9u": {
+      "video_code": "MkAFs9u",
+      "title": "اجرای موسیقی و هنر در پلان سوم",
+      "sender_name": "گوشی باز",
+      "category_id": 9,
+      "duration": 68,
+      "visit_count": 15,
+      "create_date": "دیروز",
+      "styled_create_date": "دیروز",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 15
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "0OvQ9VI": {
+      "video_code": "0OvQ9VI",
+      "title": "کارتون کودکان ۰۱۲۴۳",
+      "sender_name": "تلوزیون کودک",
+      "category_id": 21,
+      "duration": 18,
+      "visit_count": 9,
+      "create_date": "23 ساعت پیش",
+      "styled_create_date": "23 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 9
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "t0IZ15C": {
+      "video_code": "t0IZ15C",
+      "title": "کارتون کودکان ۰۱۲۶۳",
+      "sender_name": "تلوزیون کودک",
+      "category_id": 21,
+      "duration": 10,
+      "visit_count": 16,
+      "create_date": "23 ساعت پیش",
+      "styled_create_date": "23 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 16
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "Zu68Oha": {
+      "video_code": "Zu68Oha",
+      "title": "کارتون کودکان ۰۱۲۷۳",
+      "sender_name": "تلوزیون کودک",
+      "category_id": 21,
+      "duration": 20,
+      "visit_count": 19,
+      "create_date": "23 ساعت پیش",
+      "styled_create_date": "23 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 19
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "fcn1IXJ": {
+      "video_code": "fcn1IXJ",
+      "title": "کارتون کودکان ۰۱۲۸۳",
+      "sender_name": "تلوزیون کودک",
+      "category_id": 21,
+      "duration": 26,
+      "visit_count": 148,
+      "create_date": "23 ساعت پیش",
+      "styled_create_date": "23 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 148
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "o87sI2l": {
+      "video_code": "o87sI2l",
+      "title": "کارتون کودکان ۰۱۲۳۳",
+      "sender_name": "تلوزیون کودک",
+      "category_id": 21,
+      "duration": 40,
+      "visit_count": 16,
+      "create_date": "23 ساعت پیش",
+      "styled_create_date": "23 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 16
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "klnPTsG": {
+      "video_code": "klnPTsG",
+      "title": "کارتون کودکان ۰۱۲۵۳",
+      "sender_name": "تلوزیون کودک",
+      "category_id": 21,
+      "duration": 10,
+      "visit_count": 11,
+      "create_date": "23 ساعت پیش",
+      "styled_create_date": "23 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 11
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "lpf2XcU": {
+      "video_code": "lpf2XcU",
+      "title": "تجسم قدرت رامسس سوم در دل سنگ",
+      "sender_name": "حکیمو | Hakimo",
+      "category_id": 6,
+      "duration": 28,
+      "visit_count": 40,
+      "create_date": "22 ساعت پیش",
+      "styled_create_date": "22 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 40
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "8jPtTMY": {
+      "video_code": "8jPtTMY",
+      "title": "تجسم قدرت رامسس سوم در دل سنگ",
+      "sender_name": "فیلم کده",
+      "category_id": 1,
+      "duration": 28,
+      "visit_count": 17,
+      "create_date": "21 ساعت پیش",
+      "styled_create_date": "21 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 0,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 17
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "AwhuHsr": {
+      "video_code": "AwhuHsr",
+      "title": "سه زیر فصل ۲ قسمت ۱۱ دوبله فارسی | کارتون ماجرای تازه",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1404,
+      "visit_count": 17,
+      "create_date": "پریروز",
+      "styled_create_date": "پریروز",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 17
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "u3XOcL1": {
+      "video_code": "u3XOcL1",
+      "title": "سریال کره ای NINE TO SIX ، قسمت ۳ ، زیرنویس فارسی | درام کمدی",
+      "sender_name": "🏆فیلو_فیلو۲۹🏆",
+      "category_id": 3,
+      "duration": 3601,
+      "visit_count": 5,
+      "create_date": "9 ساعت پیش",
+      "styled_create_date": "9 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 5
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "4ZYJFac": {
+      "video_code": "4ZYJFac",
+      "title": "میکی ماوس قسمت ۶۳: ربوده شده (۱۹۳۴)",
+      "sender_name": "BMW",
+      "category_id": 28,
+      "duration": 427,
+      "visit_count": 2,
+      "create_date": "2 ساعت پیش",
+      "styled_create_date": "2 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 2
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "EUZLEkz": {
+      "video_code": "EUZLEkz",
+      "title": "انیمه نقاب سرخ | Shuiro no Kamen فصل 1 قسمت 3 زیرنویس فارسی",
+      "sender_name": "دنیای انیمه",
+      "category_id": 21,
+      "duration": 1430,
+      "visit_count": 4,
+      "create_date": "4 ساعت پیش",
+      "styled_create_date": "4 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 4
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
+    },
+    "FXbjGdV": {
+      "video_code": "FXbjGdV",
+      "title": "انیمیشن پاندای کونگ فو کار | فصل ۳ قسمت ۳ | قسمت هیجان انگیز",
+      "sender_name": "تماشاخونه",
+      "category_id": 21,
+      "duration": 1436,
+      "visit_count": 23,
+      "create_date": "پریروز",
+      "styled_create_date": "پریروز",
+      "lastMetricsFetchedAt": "2026-12-28T06:54:31.295Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:54:31.295Z",
+          "value": 23
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "سهم",
+          "trendTitle": "سهم",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Sun, 27 Dec 2026 22:20:00 -0800",
+          "trendKeywords": [
+            "سهم"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:54:43.477Z"
     }
   },
-  "totalPagesFetched": 82124,
-  "totalVideosSeen": 1005244
+  "totalPagesFetched": 82148,
+  "totalVideosSeen": 1005562
 }
