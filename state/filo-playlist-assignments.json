@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T10:06:35.807Z",
+  "updatedAt": "2026-12-28T10:07:45.224Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26676,12 +26676,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 34,
-      "nextAttemptAt": "2026-12-28T09:59:01.379Z",
+      "attempts": 36,
+      "nextAttemptAt": "2026-12-28T16:07:45.224Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T03:59:01.379Z"
+      "processedAt": "2026-12-28T10:07:45.224Z"
     },
     {
       "code": "g3Mu4SU",
@@ -33865,26 +33865,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-28T09:27:37.057Z"
+    },
+    {
+      "code": "xDeBSCy",
+      "title": "این اهنگ دیگه خیلی خفنه",
+      "description": "این ویدئو دربارهٔ «این اهنگ دیگه خیلی خفنه 🍸💥» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "🥀این اهنگ دیگه خیلی خفنه🍸💥",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T10:06:35.579Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798452395579,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-28T10:07:43.013Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T10:06:35.807Z",
-    "result": "skipped_publisher_active",
-    "inventoryComplete": false,
-    "accountPagesScanned": 0,
-    "accountRowsSeen": 0,
+    "at": "2026-12-28T10:07:45.224Z",
+    "result": "failed_open_for_publication",
+    "inventoryComplete": true,
+    "accountPagesScanned": 1,
+    "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "activePublisherRuns": [
-      {
-        "id": 52271929275,
-        "status": "in_progress",
-        "createdAt": "2026-12-28T10:03:40Z"
+    "publicationWindow": {
+      "pause": false,
+      "reason": "publication_not_due_yet",
+      "nextAllowedAt": "2026-12-28T10:46:35.579Z",
+      "remainingMs": 2356364,
+      "cadence": {
+        "allowed": false,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
+        "maxDaily": 36,
+        "minGapMs": 2400000,
+        "lastOperationAt": "2026-12-28T10:06:35.579Z",
+        "nextAllowedAt": "2026-12-28T10:46:35.579Z",
+        "remainingMs": 2356364
       }
-    ]
+    },
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "xDeBSCy",
+      "title": "این اهنگ دیگه خیلی خفنه",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
