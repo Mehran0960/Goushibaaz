@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-28T05:14:54.808Z",
-  "trendsFetchedAt": "2026-12-28T05:14:05.331Z",
+  "updatedAt": "2026-12-28T05:35:14.368Z",
+  "trendsFetchedAt": "2026-12-28T05:34:40.519Z",
   "trends": [
     {
       "title": "بارش",
@@ -11,7 +11,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sun, 27 Dec 2026 18:40:00 -0800",
-      "ageHours": 2.6
+      "ageHours": 2.9
     },
     {
       "title": "مارکو باکیچ",
@@ -21,7 +21,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Sun, 27 Dec 2026 18:10:00 -0800",
-      "ageHours": 3.1
+      "ageHours": 3.4
     },
     {
       "title": "آلودگی هوای تهران",
@@ -32,7 +32,17 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 19:20:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.2
+    },
+    {
+      "title": "شهریار مغانلو",
+      "keywords": [
+        "شهریار",
+        "مغانلو"
+      ],
+      "traffic": 500,
+      "publishedAt": "Sun, 27 Dec 2026 18:50:00 -0800",
+      "ageHours": 2.7
     },
     {
       "title": "طرح زوج و فرد تهران امروز",
@@ -44,7 +54,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 18:40:00 -0800",
-      "ageHours": 2.6
+      "ageHours": 2.9
     },
     {
       "title": "فوزیه مجد",
@@ -54,17 +64,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
-      "ageHours": 2.7
-    },
-    {
-      "title": "شهریار مغانلو",
-      "keywords": [
-        "شهریار",
-        "مغانلو"
-      ],
-      "traffic": 200,
-      "publishedAt": "Sun, 27 Dec 2026 18:50:00 -0800",
-      "ageHours": 2.4
+      "ageHours": 3.1
     },
     {
       "title": "عبدالناصر همتی",
@@ -74,7 +74,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 27 Dec 2026 20:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "پرویز پرستویی",
@@ -84,7 +84,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 27 Dec 2026 20:30:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     },
     {
       "title": "میتسوبیشی اوتلندر",
@@ -94,7 +94,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 27 Dec 2026 20:20:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
     }
   ],
   "queries": {
@@ -261,7 +261,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.412Z",
@@ -802,31 +802,6 @@
       "completedAt": "2026-12-25T10:14:50.108Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T10:14:50.108Z"
-    },
-    "تقویم روز و اوقات شرعی گیلان ۳ دی ۱۴۰۵": {
-      "query": "تقویم روز و اوقات شرعی گیلان، ۳ دی ۱۴۰۵",
-      "normalized": "تقویم روز و اوقات شرعی گیلان ۳ دی ۱۴۰۵",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T08:54:07.837Z",
-      "lastAttemptAt": "2026-12-25T04:54:32.216Z",
-      "lastError": null,
-      "trendTitle": "اوقات شرعی قم",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 24 Dec 2026 17:50:00 -0800",
-      "trendKeywords": [
-        "اوقات",
-        "شرعی",
-        "قم"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.139Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T04:54:32.216Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T04:54:32.216Z"
     },
     "سعید سحرخیزان": {
       "query": "سعید سحرخیزان",
@@ -1388,56 +1363,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T05:15:07.247Z"
     },
-    "اوقات شرعی قم": {
-      "query": "اوقات شرعی قم",
-      "normalized": "اوقات شرعی قم",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 7,
-      "videosSeen": 36,
-      "createdAt": "2026-12-25T02:34:05.834Z",
-      "lastAttemptAt": "2026-12-25T05:15:07.248Z",
-      "lastError": null,
-      "trendTitle": "اوقات شرعی قم",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 24 Dec 2026 17:50:00 -0800",
-      "trendKeywords": [
-        "اوقات",
-        "شرعی",
-        "قم"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.139Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T05:15:07.248Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T05:15:07.248Z"
-    },
-    "اوقات شرعی امروز جمعه ۴ دی ۱۴۰۵": {
-      "query": "اوقات شرعی امروز جمعه ۴ دی ۱۴۰۵",
-      "normalized": "اوقات شرعی امروز جمعه ۴ دی ۱۴۰۵",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T02:34:05.834Z",
-      "lastAttemptAt": "2026-12-25T05:15:07.248Z",
-      "lastError": null,
-      "trendTitle": "اوقات شرعی قم",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 24 Dec 2026 17:50:00 -0800",
-      "trendKeywords": [
-        "اوقات",
-        "شرعی",
-        "قم"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.139Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T05:15:07.248Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T05:15:07.248Z"
-    },
     "بودجه": {
       "query": "بودجه",
       "normalized": "بودجه",
@@ -1645,48 +1570,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T05:55:02.444Z"
     },
-    "مؤشر بورصة قطر یرتفع 0 54 خلال الأسبوع الأخبار والإحصاءات": {
-      "query": "مؤشر بورصة قطر يرتفع 0.54% خلال الأسبوع - الأخبار والإحصاءات",
-      "normalized": "مؤشر بورصة قطر یرتفع 0 54 خلال الأسبوع الأخبار والإحصاءات",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T05:14:22.138Z",
-      "lastAttemptAt": "2026-12-25T05:15:07.248Z",
-      "lastError": null,
-      "trendTitle": "قطر",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "قطر"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T05:15:07.248Z"
-    },
-    "مؤشر البورصة یعود للأداء الإیجابی ویقترب من 10500 نقطة": {
-      "query": "مؤشر البورصة يعود للأداء الإيجابي ويقترب من 10500 نقطة",
-      "normalized": "مؤشر البورصة یعود للأداء الإیجابی ویقترب من 10500 نقطة",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T05:14:22.138Z",
-      "lastAttemptAt": "2026-12-25T05:15:07.248Z",
-      "lastError": null,
-      "trendTitle": "قطر",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "قطر"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T05:15:07.248Z"
-    },
     "سردار آزمون": {
       "query": "سردار آزمون",
       "normalized": "سردار آزمون",
@@ -1736,28 +1619,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T12:55:15.181Z"
     },
-    "سهراب به جز سردار شاید یک بازیکن دیگر هم بگیریم": {
-      "query": "سهراب: به‌جز سردار، شاید یک بازیکن دیگر هم بگیریم",
-      "normalized": "سهراب به جز سردار شاید یک بازیکن دیگر هم بگیریم",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T05:14:22.138Z",
-      "lastAttemptAt": "2026-12-25T05:15:07.254Z",
-      "lastError": null,
-      "trendTitle": "سردار آزمون",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 24 Dec 2026 20:40:00 -0800",
-      "trendKeywords": [
-        "سردار",
-        "آزمون"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.138Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T05:15:07.254Z"
-    },
     "مجید مجیدی": {
       "query": "مجید مجیدی",
       "normalized": "مجید مجیدی",
@@ -1805,70 +1666,6 @@
       "completedAt": "2026-12-25T07:35:49.026Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T07:35:49.026Z"
-    },
-    "پایان انتظار مجید مجیدی در هند غذای نیمروز جشنواره کلکته را هم فتح کرد": {
-      "query": "پایان انتظار مجید مجیدی در هند؛ غذای نیمروز جشنواره کلکته را هم فتح کرد",
-      "normalized": "پایان انتظار مجید مجیدی در هند غذای نیمروز جشنواره کلکته را هم فتح کرد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T05:14:22.139Z",
-      "lastAttemptAt": "2026-12-25T05:15:07.259Z",
-      "lastError": null,
-      "trendTitle": "مجید مجیدی",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 24 Dec 2026 19:40:00 -0800",
-      "trendKeywords": [
-        "مجید",
-        "مجیدی"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:14:22.139Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T05:15:07.259Z"
-    },
-    "وزیرة التربیة والتعلیم والتعلیم العالی تجتمع مع السفیر الهندی لدی الدولة": {
-      "query": "وزيرة التربية والتعليم والتعليم العالي تجتمع مع السفير الهندي لدى الدولة",
-      "normalized": "وزیرة التربیة والتعلیم والتعلیم العالی تجتمع مع السفیر الهندی لدی الدولة",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T05:34:06.973Z",
-      "lastAttemptAt": "2026-12-25T05:34:29.219Z",
-      "lastError": null,
-      "trendTitle": "قطر",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "قطر"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T05:34:29.219Z"
-    },
-    "وزیر البلدیة یجتمع مع السفیر الهندی لدی الدولة": {
-      "query": "وزير البلدية يجتمع مع السفير الهندي لدى الدولة",
-      "normalized": "وزیر البلدیة یجتمع مع السفیر الهندی لدی الدولة",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T05:34:06.973Z",
-      "lastAttemptAt": "2026-12-25T05:34:29.219Z",
-      "lastError": null,
-      "trendTitle": "قطر",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "قطر"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:34:06.973Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T05:34:29.219Z"
     },
     "مدیرعامل تراکتور زنوزی که انصراف داد سردار آزمون هم مردد شد": {
       "query": "مدیرعامل تراکتور: زنوزی که انصراف داد، سردار آزمون هم مردد شد",
@@ -6828,13 +6625,13 @@
       "lastAttemptAt": "2026-12-28T04:54:37.666Z",
       "lastError": null,
       "trendTitle": "شهریار مغانلو",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 27 Dec 2026 18:50:00 -0800",
       "trendKeywords": [
         "شهریار",
         "مغانلو"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T04:54:37.666Z",
@@ -7571,7 +7368,7 @@
         "تهران"
       ],
       "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.412Z",
       "refreshOnly": false,
@@ -8728,10 +8525,10 @@
       "normalized": "طرح زوج و فرد تهران امروز",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 15,
-      "videosSeen": 28,
+      "pagesFetched": 17,
+      "videosSeen": 32,
       "createdAt": "2026-12-26T05:34:03.402Z",
-      "lastAttemptAt": "2026-12-28T04:34:39.147Z",
+      "lastAttemptAt": "2026-12-28T05:35:13.076Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
       "trendTraffic": 500,
@@ -8742,22 +8539,22 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-28T04:34:39.147Z",
+      "completedAt": "2026-12-28T05:35:13.076Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-28T04:34:39.147Z"
+      "lastRefreshAt": "2026-12-28T05:35:13.076Z"
     },
     "طرح زوج فرد تهران": {
       "query": "طرح زوج فرد تهران",
       "normalized": "طرح زوج فرد تهران",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 15,
-      "videosSeen": 93,
+      "pagesFetched": 17,
+      "videosSeen": 107,
       "createdAt": "2026-12-26T05:34:03.402Z",
-      "lastAttemptAt": "2026-12-28T04:34:39.148Z",
+      "lastAttemptAt": "2026-12-28T05:35:13.076Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
       "trendTraffic": 500,
@@ -8768,12 +8565,12 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-28T04:34:39.148Z",
+      "completedAt": "2026-12-28T05:35:13.076Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-28T04:34:39.148Z"
+      "lastRefreshAt": "2026-12-28T05:35:13.076Z"
     },
     "اعلام نحوه فعالیت مدارس آذربایجان شرقی برای فردا شنبه": {
       "query": "اعلام نحوه فعالیت مدارس آذربایجان‌شرقی برای فردا شنبه",
@@ -10466,10 +10263,10 @@
       "normalized": "انتقاد رئیس پلیس راهور هم زمانی فعالیت حضوری مدارس با اجرای طرح زوج و فرد تناقض در برنامه ریزی است",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 4,
+      "pagesFetched": 5,
       "videosSeen": 0,
       "createdAt": "2026-12-26T09:54:08.662Z",
-      "lastAttemptAt": "2026-12-28T04:34:39.148Z",
+      "lastAttemptAt": "2026-12-28T05:35:13.076Z",
       "lastError": null,
       "trendTitle": "طرح زوج و فرد تهران امروز",
       "trendTraffic": 500,
@@ -10480,12 +10277,12 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T04:54:02.872Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
+      "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-28T04:34:39.148Z",
+      "completedAt": "2026-12-28T05:35:13.076Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-28T04:34:39.148Z"
+      "lastRefreshAt": "2026-12-28T05:35:13.076Z"
     },
     "کانادا": {
       "query": "کانادا",
@@ -16778,7 +16575,7 @@
         "مارکو",
         "باکیچ"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
@@ -19677,7 +19474,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
@@ -19702,7 +19499,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
@@ -23994,7 +23791,7 @@
         "مارکو",
         "باکیچ"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
@@ -24018,7 +23815,7 @@
         "مارکو",
         "باکیچ"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
@@ -24074,10 +23871,10 @@
       "normalized": "فوزیه مجد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 11,
-      "videosSeen": 133,
+      "pagesFetched": 16,
+      "videosSeen": 200,
       "createdAt": "2026-12-28T02:54:12.073Z",
-      "lastAttemptAt": "2026-12-28T04:14:40.178Z",
+      "lastAttemptAt": "2026-12-28T05:35:13.079Z",
       "lastError": null,
       "trendTitle": "فوزیه مجد",
       "trendTraffic": 500,
@@ -24086,22 +23883,22 @@
         "فوزیه",
         "مجد"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-28T04:14:40.178Z",
+      "completedAt": "2026-12-28T05:35:13.079Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-28T04:14:40.178Z"
+      "lastRefreshAt": "2026-12-28T05:35:13.079Z"
     },
     "موسیقی ایران در سوگ فوزیه مجد محمود فرهمند و مسعود فردمنش": {
       "query": "موسیقی ایران در سوگ فوزیه مجد، محمود فرهمند و مسعود فردمنش",
       "normalized": "موسیقی ایران در سوگ فوزیه مجد محمود فرهمند و مسعود فردمنش",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-28T02:54:12.073Z",
-      "lastAttemptAt": "2026-12-28T04:14:40.178Z",
+      "lastAttemptAt": "2026-12-28T05:35:13.079Z",
       "lastError": null,
       "trendTitle": "فوزیه مجد",
       "trendTraffic": 500,
@@ -24110,22 +23907,22 @@
         "فوزیه",
         "مجد"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-28T04:14:40.178Z",
+      "completedAt": "2026-12-28T05:35:13.079Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-28T04:14:40.178Z"
+      "lastRefreshAt": "2026-12-28T05:35:13.079Z"
     },
     "مراسم بدرقه پیکر فوزیه مجد": {
       "query": "مراسم بدرقه پیکر فوزیه مجد",
       "normalized": "مراسم بدرقه پیکر فوزیه مجد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-28T02:54:12.073Z",
-      "lastAttemptAt": "2026-12-28T04:14:40.178Z",
+      "lastAttemptAt": "2026-12-28T05:35:13.079Z",
       "lastError": null,
       "trendTitle": "فوزیه مجد",
       "trendTraffic": 500,
@@ -24134,22 +23931,22 @@
         "فوزیه",
         "مجد"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-28T04:14:40.178Z",
+      "completedAt": "2026-12-28T05:35:13.079Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-28T04:14:40.178Z"
+      "lastRefreshAt": "2026-12-28T05:35:13.079Z"
     },
     "بارش": {
       "query": "بارش",
       "normalized": "بارش",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 379,
+      "pagesFetched": 26,
+      "videosSeen": 473,
       "createdAt": "2026-12-28T03:14:06.199Z",
-      "lastAttemptAt": "2026-12-28T04:34:39.151Z",
+      "lastAttemptAt": "2026-12-28T05:35:13.084Z",
       "lastError": null,
       "trendTitle": "بارش",
       "trendTraffic": 2000,
@@ -24157,12 +23954,12 @@
       "trendKeywords": [
         "بارش"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-28T04:34:39.151Z",
+      "completedAt": "2026-12-28T05:35:13.084Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-28T04:34:39.151Z"
+      "lastRefreshAt": "2026-12-28T05:35:13.084Z"
     },
     "بارش برف و باران در 17 استان از فردا کاهش دما در راه است": {
       "query": "بارش برف و باران در 17 استان از فردا/ کاهش دما در راه است",
@@ -24180,7 +23977,7 @@
       "trendKeywords": [
         "بارش"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T04:54:37.667Z",
@@ -24261,13 +24058,13 @@
       "lastAttemptAt": "2026-12-28T04:54:37.667Z",
       "lastError": null,
       "trendTitle": "شهریار مغانلو",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 27 Dec 2026 18:50:00 -0800",
       "trendKeywords": [
         "شهریار",
         "مغانلو"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T04:54:37.667Z",
@@ -24403,7 +24200,7 @@
       "trendKeywords": [
         "بارش"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T04:54:37.667Z"
@@ -24419,13 +24216,13 @@
       "lastAttemptAt": "2026-12-28T04:54:37.667Z",
       "lastError": null,
       "trendTitle": "شهریار مغانلو",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Sun, 27 Dec 2026 18:50:00 -0800",
       "trendKeywords": [
         "شهریار",
         "مغانلو"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T04:54:37.667Z"
@@ -24447,7 +24244,7 @@
         "میتسوبیشی",
         "اوتلندر"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T04:54:37.668Z"
@@ -24469,7 +24266,7 @@
         "میتسوبیشی",
         "اوتلندر"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T04:54:37.668Z"
@@ -24491,7 +24288,7 @@
         "میتسوبیشی",
         "اوتلندر"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T04:54:37.668Z"
@@ -24513,7 +24310,7 @@
         "عبدالناصر",
         "همتی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.422Z"
@@ -24535,7 +24332,7 @@
         "عبدالناصر",
         "همتی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.422Z"
@@ -24557,7 +24354,7 @@
         "عبدالناصر",
         "همتی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.422Z"
@@ -24579,7 +24376,7 @@
         "پرویز",
         "پرستویی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.429Z"
@@ -24601,7 +24398,7 @@
         "پرویز",
         "پرستویی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.429Z"
@@ -24623,7 +24420,7 @@
         "پرویز",
         "پرستویی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:14:05.692Z",
+      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.429Z"
@@ -95225,97 +95022,6 @@
       "lastTrendMatchedAt": "2026-12-19T02:45:57.030Z",
       "commentMetricHistory": []
     },
-    "EfXZl8x": {
-      "video_code": "EfXZl8x",
-      "title": "علی ایکس شات/بارش شهاب سنگ شهر جی تی ای رو نابود کرد",
-      "sender_name": "لیلا",
-      "category_id": 17,
-      "duration": 1467,
-      "visit_count": 97,
-      "create_date": "1 ماه پیش",
-      "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-28T03:14:36.487Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-13T19:17:32.041Z",
-          "value": 87
-        },
-        {
-          "at": "2026-12-16T02:57:38.943Z",
-          "value": 89
-        },
-        {
-          "at": "2026-12-16T04:18:13.022Z",
-          "value": 89
-        },
-        {
-          "at": "2026-12-19T18:36:11.464Z",
-          "value": 90
-        },
-        {
-          "at": "2026-12-21T19:34:44.564Z",
-          "value": 93
-        },
-        {
-          "at": "2026-12-28T03:14:36.487Z",
-          "value": 97
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "بارش شهابی",
-          "trendTitle": "بارش شهابی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Sun, 13 Dec 2026 10:40:00 -0800",
-          "trendKeywords": [
-            "بارش",
-            "شهابی"
-          ],
-          "page": 1
-        },
-        {
-          "query": "بارش",
-          "trendTitle": "بارش",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 15 Dec 2026 18:30:00 -0800",
-          "trendKeywords": [
-            "بارش"
-          ],
-          "page": 2
-        },
-        {
-          "query": "علی پروین",
-          "trendTitle": "علی پروین",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Sat, 19 Dec 2026 10:00:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "پروین"
-          ],
-          "page": 13
-        },
-        {
-          "query": "علی زارعی",
-          "trendTitle": "علی زارعی",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 21 Dec 2026 10:40:00 -0800",
-          "trendKeywords": [
-            "علی",
-            "زارعی"
-          ],
-          "page": 15
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-28T03:14:47.254Z",
-      "commentMetricHistory": []
-    },
     "q9WmC9Y": {
       "video_code": "q9WmC9Y",
       "title": "احمدرکسا/قسمت جدید/بارش شهاب سنگ شهر جی تی ای رو نابود کرد",
@@ -95325,7 +95031,7 @@
       "visit_count": 249,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-28T04:34:37.891Z",
+      "lastMetricsFetchedAt": "2026-12-28T05:35:11.768Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -95350,6 +95056,10 @@
         {
           "at": "2026-12-28T04:34:37.891Z",
           "value": 249
+        },
+        {
+          "at": "2026-12-28T05:35:11.768Z",
+          "value": 249
         }
       ],
       "playMetricHistory": [],
@@ -95378,7 +95088,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-28T04:34:39.151Z",
+      "lastTrendMatchedAt": "2026-12-28T05:35:13.083Z",
       "commentMetricHistory": []
     },
     "WShhZYB": {
@@ -245903,7 +245613,7 @@
       "visit_count": 165,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-28T04:34:35.104Z",
+      "lastMetricsFetchedAt": "2026-12-28T05:35:09.105Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -245923,6 +245633,10 @@
         },
         {
           "at": "2026-12-28T04:34:35.104Z",
+          "value": 165
+        },
+        {
+          "at": "2026-12-28T05:35:09.105Z",
           "value": 165
         }
       ],
@@ -245952,7 +245666,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-28T04:34:39.149Z"
+      "lastTrendMatchedAt": "2026-12-28T05:35:13.080Z"
     },
     "7vl4dGO": {
       "video_code": "7vl4dGO",
@@ -271003,7 +270717,7 @@
       "visit_count": 113,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-28T04:34:33.828Z",
+      "lastMetricsFetchedAt": "2026-12-28T05:35:07.781Z",
       "active": 1,
       "can_republish": 0,
       "is_publish_able": 1,
@@ -271015,6 +270729,10 @@
         },
         {
           "at": "2026-12-28T04:34:33.828Z",
+          "value": 113
+        },
+        {
+          "at": "2026-12-28T05:35:07.781Z",
           "value": 113
         }
       ],
@@ -271034,26 +270752,26 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-28T04:34:39.148Z"
+      "lastTrendMatchedAt": "2026-12-28T05:35:13.080Z"
     },
-    "YVaeLCA": {
-      "video_code": "YVaeLCA",
-      "title": "مارکو واقعا انرژی مثبت است؛ 🔴پورعلی: بابت شکست هفته پیش معذرت می خواهیم",
-      "sender_name": "فیلو باز",
-      "category_id": 30,
-      "duration": 91,
-      "visit_count": 36,
-      "create_date": " ۲ هفته پیش",
-      "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-28T05:14:26.518Z",
+    "pyu71X0": {
+      "video_code": "pyu71X0",
+      "title": "بارش سنگین برف در ژاپن ۲۰۰ پرواز را لغو کرد",
+      "sender_name": "امیر",
+      "category_id": 2,
+      "duration": 68,
+      "visit_count": 2,
+      "create_date": "1 ساعت پیش",
+      "styled_create_date": "1 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-28T05:35:09.105Z",
       "active": 1,
-      "can_republish": 0,
+      "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
         {
-          "at": "2026-12-28T05:14:26.518Z",
-          "value": 36
+          "at": "2026-12-28T05:35:09.105Z",
+          "value": 2
         }
       ],
       "playMetricHistory": [],
@@ -271062,20 +270780,57 @@
       "favoriteMetricHistory": [],
       "globalTrendSearchMatches": [
         {
-          "query": "مارکو باکیچ",
-          "trendTitle": "مارکو باکیچ",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Sun, 27 Dec 2026 18:10:00 -0800",
+          "query": "بارش",
+          "trendTitle": "بارش",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Sun, 27 Dec 2026 18:40:00 -0800",
           "trendKeywords": [
-            "مارکو",
-            "باکیچ"
+            "بارش"
           ],
-          "page": 1
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-28T05:14:53.412Z"
+      "lastTrendMatchedAt": "2026-12-28T05:35:13.080Z"
+    },
+    "Xuzx3hA": {
+      "video_code": "Xuzx3hA",
+      "title": "امروز همزمان با بارش برف، مِه درست شده بود که یه دختربچه این صحنه کیوت رو ساخت😍/ بامزه / طبیعت",
+      "sender_name": "همچی _اینجاست ۴",
+      "category_id": 22,
+      "duration": 13,
+      "visit_count": 35,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-28T05:35:09.105Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T05:35:09.105Z",
+          "value": 35
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "بارش",
+          "trendTitle": "بارش",
+          "trendTraffic": 2000,
+          "trendPublishedAt": "Sun, 27 Dec 2026 18:40:00 -0800",
+          "trendKeywords": [
+            "بارش"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T05:35:13.080Z"
     }
   },
-  "totalPagesFetched": 82029,
-  "totalVideosSeen": 1004268
+  "totalPagesFetched": 82046,
+  "totalVideosSeen": 1004447
 }
