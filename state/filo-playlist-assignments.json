@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T14:37:58.408Z",
+  "updatedAt": "2026-12-28T14:50:59.368Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27170,12 +27170,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 36,
-      "nextAttemptAt": "2026-12-28T14:42:43.823Z",
+      "attempts": 38,
+      "nextAttemptAt": "2026-12-28T20:50:59.367Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T08:42:43.823Z"
+      "processedAt": "2026-12-28T14:50:59.367Z"
     },
     {
       "code": "7Spvvxf",
@@ -34019,36 +34019,66 @@
       "playlistId": "1729832782454649",
       "lastError": null,
       "processedAt": "2026-12-28T14:10:36.204Z"
+    },
+    {
+      "code": "AWc2Vne",
+      "title": "شکم گردی آشپزی شورت ویدیو آشپزی",
+      "description": "شکم‌گردی/آشپزی/شورت ویدیو آشپزی\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "شکم گردی/آشپزی/شورت ویدیو آشپزی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T14:50:06.805Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798469406805,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-28T14:50:57.386Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T14:37:58.408Z",
-    "result": "no_pending_video",
+    "at": "2026-12-28T14:50:59.368Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T14:49:36.130Z",
-      "remainingMs": 716572,
+      "nextAllowedAt": "2026-12-28T15:30:06.805Z",
+      "remainingMs": 2370192,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T14:09:36.130Z",
-        "nextAllowedAt": "2026-12-28T14:49:36.130Z",
-        "remainingMs": 716572
+        "lastOperationAt": "2026-12-28T14:50:06.805Z",
+        "nextAllowedAt": "2026-12-28T15:30:06.805Z",
+        "remainingMs": 2370192
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "AWc2Vne",
+      "title": "شکم گردی آشپزی شورت ویدیو آشپزی",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
