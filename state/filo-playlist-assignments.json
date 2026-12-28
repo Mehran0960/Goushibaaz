@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T06:40:54.750Z",
+  "updatedAt": "2026-12-28T06:47:38.860Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -33780,41 +33780,33 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T06:40:54.750Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-28T06:47:38.860Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T07:19:57.951Z",
-      "remainingMs": 2366169,
+      "remainingMs": 1958163,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T06:39:57.951Z",
         "nextAllowedAt": "2026-12-28T07:19:57.951Z",
-        "remainingMs": 2366169
+        "remainingMs": 1958163
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "6t8oZXK",
-      "title": "طنز خنده دار ایرانی کامیار حسینی _15",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
