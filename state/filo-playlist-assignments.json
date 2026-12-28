@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T08:02:10.909Z",
+  "updatedAt": "2026-12-28T08:06:33.467Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -33824,22 +33824,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T08:02:10.909Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-28T08:06:33.467Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T08:41:03.638Z",
-      "remainingMs": 2358465,
+      "remainingMs": 2089094,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -33848,17 +33848,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T08:01:03.638Z",
         "nextAllowedAt": "2026-12-28T08:41:03.638Z",
-        "remainingMs": 2358465
+        "remainingMs": 2089094
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "ZVEMDaN",
-      "title": "این اهنگ نیست حقیقته.",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
