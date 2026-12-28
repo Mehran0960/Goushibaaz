@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T16:46:17.534Z",
+  "updatedAt": "2026-12-28T16:58:56.024Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30381,12 +30381,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 36,
-      "nextAttemptAt": "2026-12-28T16:48:01.478Z",
+      "attempts": 38,
+      "nextAttemptAt": "2026-12-28T22:58:56.024Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T10:48:01.478Z"
+      "processedAt": "2026-12-28T16:58:56.024Z"
     },
     {
       "code": "GzVK0hM",
@@ -34085,37 +34085,66 @@
       "playlistId": "1729832782454649",
       "lastError": null,
       "processedAt": "2026-12-28T16:18:43.914Z"
+    },
+    {
+      "code": "RlDMbrh",
+      "title": "کارتون گربه ها. آشپزی در طبیعت. گربه هوش مصنوعی. انیمیشن کوتاه",
+      "description": "این ویدئو دربارهٔ «کارتون گربه ها. آشپزی در طبیعت. گربه هوش مصنوعی. انیمیشن کوتاه» است. انیمیشن کوتاه\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کارتون گربه ها . آشپزی در طبیعت . گربه هوش مصنوعی . انیمیشن کوتاه",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T16:57:48.094Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798477068094,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "حیوانات",
+      "playlistId": "1729702540570702",
+      "lastError": null,
+      "processedAt": "2026-12-28T16:58:51.755Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T16:46:17.534Z",
+    "at": "2026-12-28T16:58:56.024Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T16:57:19.778Z",
-      "remainingMs": 684572,
+      "nextAllowedAt": "2026-12-28T17:37:48.094Z",
+      "remainingMs": 2365528,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T16:17:19.778Z",
-        "nextAllowedAt": "2026-12-28T16:57:19.778Z",
-        "remainingMs": 684572
+        "lastOperationAt": "2026-12-28T16:57:48.094Z",
+        "nextAllowedAt": "2026-12-28T17:37:48.094Z",
+        "remainingMs": 2365528
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "RlDMbrh",
+      "title": "کارتون گربه ها. آشپزی در طبیعت. گربه هوش مصنوعی. انیمیشن کوتاه",
+      "playlist": "حیوانات",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
