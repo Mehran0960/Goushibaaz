@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-28T05:54:57.440Z",
-  "trendsFetchedAt": "2026-12-28T05:54:35.580Z",
+  "updatedAt": "2026-12-28T06:14:58.128Z",
+  "trendsFetchedAt": "2026-12-28T06:14:11.141Z",
   "trends": [
     {
       "title": "بارش",
@@ -11,16 +11,16 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sun, 27 Dec 2026 18:40:00 -0800",
-      "ageHours": 3.2
+      "ageHours": 3.6
     },
     {
-      "title": "مارکو باکیچ",
+      "title": "فوزیه مجد",
       "keywords": [
-        "مارکو",
-        "باکیچ"
+        "فوزیه",
+        "مجد"
       ],
       "traffic": 1000,
-      "publishedAt": "Sun, 27 Dec 2026 18:10:00 -0800",
+      "publishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
       "ageHours": 3.7
     },
     {
@@ -32,7 +32,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 19:20:00 -0800",
-      "ageHours": 2.6
+      "ageHours": 2.9
     },
     {
       "title": "شهریار مغانلو",
@@ -42,7 +42,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 18:50:00 -0800",
-      "ageHours": 3.1
+      "ageHours": 3.4
     },
     {
       "title": "طرح زوج و فرد تهران امروز",
@@ -54,17 +54,37 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 18:40:00 -0800",
-      "ageHours": 3.2
+      "ageHours": 3.6
     },
     {
-      "title": "فوزیه مجد",
+      "title": "مونا فائزپور",
       "keywords": [
-        "فوزیه",
-        "مجد"
+        "مونا",
+        "فائزپور"
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
-      "ageHours": 3.4
+      "ageHours": 3.7
+    },
+    {
+      "title": "عبدالناصر همتی",
+      "keywords": [
+        "عبدالناصر",
+        "همتی"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 27 Dec 2026 20:50:00 -0800",
+      "ageHours": 1.4
+    },
+    {
+      "title": "پرویز پرستویی",
+      "keywords": [
+        "پرویز",
+        "پرستویی"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 27 Dec 2026 20:30:00 -0800",
+      "ageHours": 1.7
     },
     {
       "title": "میتسوبیشی اوتلندر",
@@ -74,27 +94,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Sun, 27 Dec 2026 20:20:00 -0800",
-      "ageHours": 1.6
-    },
-    {
-      "title": "عبدالناصر همتی",
-      "keywords": [
-        "عبدالناصر",
-        "همتی"
-      ],
-      "traffic": 100,
-      "publishedAt": "Sun, 27 Dec 2026 20:50:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "پرویز پرستویی",
-      "keywords": [
-        "پرویز",
-        "پرستویی"
-      ],
-      "traffic": 100,
-      "publishedAt": "Sun, 27 Dec 2026 20:30:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.9
     }
   ],
   "queries": {
@@ -261,7 +261,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.412Z",
@@ -1409,29 +1409,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T06:34:29.800Z"
     },
-    "قطر": {
-      "query": "قطر",
-      "normalized": "قطر",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 387,
-      "createdAt": "2026-12-25T04:34:27.100Z",
-      "lastAttemptAt": "2026-12-25T05:55:02.444Z",
-      "lastError": null,
-      "trendTitle": "قطر",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "قطر"
-      ],
-      "lastTrendSeenAt": "2026-12-25T06:14:04.700Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T05:55:02.444Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T05:55:02.444Z"
-    },
     "سردار آزمون": {
       "query": "سردار آزمون",
       "normalized": "سردار آزمون",
@@ -1529,28 +1506,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T07:35:49.026Z"
     },
-    "مدیرعامل تراکتور زنوزی که انصراف داد سردار آزمون هم مردد شد": {
-      "query": "مدیرعامل تراکتور: زنوزی که انصراف داد، سردار آزمون هم مردد شد",
-      "normalized": "مدیرعامل تراکتور زنوزی که انصراف داد سردار آزمون هم مردد شد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T05:34:06.973Z",
-      "lastAttemptAt": "2026-12-25T05:34:29.219Z",
-      "lastError": null,
-      "trendTitle": "سردار آزمون",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 24 Dec 2026 20:40:00 -0800",
-      "trendKeywords": [
-        "سردار",
-        "آزمون"
-      ],
-      "lastTrendSeenAt": "2026-12-25T06:14:04.700Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T05:34:29.219Z"
-    },
     "مجید مجیدی فیلمساز اسرائیلی را رسوا کرد": {
       "query": "مجید مجیدی فیلمساز اسرائیلی را رسوا کرد",
       "normalized": "مجید مجیدی فیلمساز اسرائیلی را رسوا کرد",
@@ -1640,48 +1595,6 @@
         "کارمند"
       ],
       "lastTrendSeenAt": "2026-12-25T06:54:05.947Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T06:14:41.245Z"
-    },
-    "مقتل شخص وإصابة ثمانیة آخرین فی هجوم بمسیرة شمال غربی باکستان": {
-      "query": "مقتل شخص وإصابة ثمانية آخرين في هجوم بمسيرة شمال غربي باكستان",
-      "normalized": "مقتل شخص وإصابة ثمانیة آخرین فی هجوم بمسیرة شمال غربی باکستان",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T06:14:04.700Z",
-      "lastAttemptAt": "2026-12-25T06:14:41.245Z",
-      "lastError": null,
-      "trendTitle": "قطر",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "قطر"
-      ],
-      "lastTrendSeenAt": "2026-12-25T06:14:04.700Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T06:14:41.245Z"
-    },
-    "مقتل 13 شخصا وإصابة آخرین فی هجوم انتحاری استهدف جنازة شمال غربی باکستان": {
-      "query": "مقتل 13 شخصاً وإصابة آخرين في هجوم انتحاري استهدف جنازة شمال غربي باكستان",
-      "normalized": "مقتل 13 شخصا وإصابة آخرین فی هجوم انتحاری استهدف جنازة شمال غربی باکستان",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T06:14:04.700Z",
-      "lastAttemptAt": "2026-12-25T06:14:41.245Z",
-      "lastError": null,
-      "trendTitle": "قطر",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "قطر"
-      ],
-      "lastTrendSeenAt": "2026-12-25T06:14:04.700Z",
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-25T06:14:41.245Z"
@@ -6459,10 +6372,10 @@
       "normalized": "شهریار مغانلو",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 31,
-      "videosSeen": 525,
+      "pagesFetched": 36,
+      "videosSeen": 610,
       "createdAt": "2026-12-25T18:14:10.175Z",
-      "lastAttemptAt": "2026-12-28T04:54:37.666Z",
+      "lastAttemptAt": "2026-12-28T06:14:56.250Z",
       "lastError": null,
       "trendTitle": "شهریار مغانلو",
       "trendTraffic": 500,
@@ -6471,12 +6384,12 @@
         "شهریار",
         "مغانلو"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-28T04:54:37.666Z",
+      "completedAt": "2026-12-28T06:14:56.250Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-28T04:54:37.666Z"
+      "lastRefreshAt": "2026-12-28T06:14:56.250Z"
     },
     "پیروز تراکتور باید با باشگاه توافق کند": {
       "query": "پیروز: تراکتور باید با باشگاه توافق کند",
@@ -8379,7 +8292,7 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.076Z",
@@ -8405,7 +8318,7 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.076Z",
@@ -10117,7 +10030,7 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.076Z",
@@ -16416,7 +16329,7 @@
         "باکیچ"
       ],
       "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
       "refreshOnly": false,
@@ -19314,7 +19227,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
@@ -19339,7 +19252,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
@@ -23632,7 +23545,7 @@
         "باکیچ"
       ],
       "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
       "refreshOnly": false,
@@ -23656,7 +23569,7 @@
         "باکیچ"
       ],
       "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
       "refreshOnly": false,
@@ -23717,13 +23630,13 @@
       "lastAttemptAt": "2026-12-28T05:35:13.079Z",
       "lastError": null,
       "trendTitle": "فوزیه مجد",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
       "trendKeywords": [
         "فوزیه",
         "مجد"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.079Z",
@@ -23741,13 +23654,13 @@
       "lastAttemptAt": "2026-12-28T05:35:13.079Z",
       "lastError": null,
       "trendTitle": "فوزیه مجد",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
       "trendKeywords": [
         "فوزیه",
         "مجد"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.079Z",
@@ -23765,13 +23678,13 @@
       "lastAttemptAt": "2026-12-28T05:35:13.079Z",
       "lastError": null,
       "trendTitle": "فوزیه مجد",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
       "trendKeywords": [
         "فوزیه",
         "مجد"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.079Z",
@@ -23794,7 +23707,7 @@
       "trendKeywords": [
         "بارش"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.084Z",
@@ -23892,10 +23805,10 @@
       "normalized": "زلزله در عمق ترکیب تراکتور شهریار و رفقا رفتنی شدند",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-28T03:34:05.766Z",
-      "lastAttemptAt": "2026-12-28T04:54:37.667Z",
+      "lastAttemptAt": "2026-12-28T06:14:56.250Z",
       "lastError": null,
       "trendTitle": "شهریار مغانلو",
       "trendTraffic": 500,
@@ -23904,12 +23817,12 @@
         "شهریار",
         "مغانلو"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-28T04:54:37.667Z",
+      "completedAt": "2026-12-28T06:14:56.250Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-28T04:54:37.667Z"
+      "lastRefreshAt": "2026-12-28T06:14:56.250Z"
     },
     "جلسه مهم در انتظار بازیکن مورد نظر تراکتور": {
       "query": "جلسه مهم در انتظار بازیکن مورد نظر تراکتور",
@@ -24027,12 +23940,12 @@
     "ورود سامانه بارشی به کشور طی امروز": {
       "query": "ورود سامانه بارشی به کشور طی امروز",
       "normalized": "ورود سامانه بارشی به کشور طی امروز",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 3,
+      "pagesFetched": 5,
+      "videosSeen": 6,
       "createdAt": "2026-12-28T04:54:02.872Z",
-      "lastAttemptAt": "2026-12-28T04:54:37.667Z",
+      "lastAttemptAt": "2026-12-28T06:14:56.250Z",
       "lastError": null,
       "trendTitle": "بارش",
       "trendTraffic": 2000,
@@ -24040,20 +23953,22 @@
       "trendKeywords": [
         "بارش"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-28T04:54:37.667Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-28T06:14:56.250Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-28T06:14:56.250Z"
     },
     "اولین خرید تراکتور قطعی شد": {
       "query": "اولین خرید تراکتور قطعی شد!",
       "normalized": "اولین خرید تراکتور قطعی شد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-28T04:54:02.872Z",
-      "lastAttemptAt": "2026-12-28T04:54:37.667Z",
+      "lastAttemptAt": "2026-12-28T06:14:56.250Z",
       "lastError": null,
       "trendTitle": "شهریار مغانلو",
       "trendTraffic": 500,
@@ -24062,20 +23977,22 @@
         "شهریار",
         "مغانلو"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-28T04:54:37.667Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-28T06:14:56.250Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-28T06:14:56.250Z"
     },
     "میتسوبیشی اوتلندر": {
       "query": "میتسوبیشی اوتلندر",
       "normalized": "میتسوبیشی اوتلندر",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 6,
-      "videosSeen": 73,
+      "pagesFetched": 11,
+      "videosSeen": 144,
       "createdAt": "2026-12-28T04:54:02.872Z",
-      "lastAttemptAt": "2026-12-28T04:54:37.668Z",
+      "lastAttemptAt": "2026-12-28T06:14:56.253Z",
       "lastError": null,
       "trendTitle": "میتسوبیشی اوتلندر",
       "trendTraffic": 200,
@@ -24084,20 +24001,22 @@
         "میتسوبیشی",
         "اوتلندر"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-28T04:54:37.668Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-28T06:14:56.253Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-28T06:14:56.253Z"
     },
     "آغاز فروش فوری و اقساطی چانگان یونی تی ۲۰۲۶ آرینا درایو عرضه در نمایندگی ۱۰۰۳ تلاش خودرو ایرانیان": {
       "query": "آغاز فروش فوری و اقساطی چانگان یونی تی ۲۰۲۶ آرینا درایو؛ عرضه در نمایندگی ۱۰۰۳ تلاش خودرو ایرانیان",
       "normalized": "آغاز فروش فوری و اقساطی چانگان یونی تی ۲۰۲۶ آرینا درایو عرضه در نمایندگی ۱۰۰۳ تلاش خودرو ایرانیان",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-28T04:54:02.872Z",
-      "lastAttemptAt": "2026-12-28T04:54:37.668Z",
+      "lastAttemptAt": "2026-12-28T06:14:56.253Z",
       "lastError": null,
       "trendTitle": "میتسوبیشی اوتلندر",
       "trendTraffic": 200,
@@ -24106,20 +24025,22 @@
         "میتسوبیشی",
         "اوتلندر"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-28T04:54:37.668Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-28T06:14:56.253Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-28T06:14:56.253Z"
     },
     "شرایط فروش فوری میتسوبیشی اوتلندر ۲۰۲۶ با قیمت قطعی اعلام شد": {
       "query": "شرایط فروش فوری میتسوبیشی اوتلندر ۲۰۲۶ با قیمت قطعی اعلام شد",
       "normalized": "شرایط فروش فوری میتسوبیشی اوتلندر ۲۰۲۶ با قیمت قطعی اعلام شد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-28T04:54:02.872Z",
-      "lastAttemptAt": "2026-12-28T04:54:37.668Z",
+      "lastAttemptAt": "2026-12-28T06:14:56.253Z",
       "lastError": null,
       "trendTitle": "میتسوبیشی اوتلندر",
       "trendTraffic": 200,
@@ -24128,10 +24049,12 @@
         "میتسوبیشی",
         "اوتلندر"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-28T04:54:37.668Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-28T06:14:56.253Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-28T06:14:56.253Z"
     },
     "عبدالناصر همتی": {
       "query": "عبدالناصر همتی",
@@ -24144,13 +24067,13 @@
       "lastAttemptAt": "2026-12-28T05:14:53.422Z",
       "lastError": null,
       "trendTitle": "عبدالناصر همتی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 27 Dec 2026 20:50:00 -0800",
       "trendKeywords": [
         "عبدالناصر",
         "همتی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.422Z"
@@ -24166,13 +24089,13 @@
       "lastAttemptAt": "2026-12-28T05:14:53.422Z",
       "lastError": null,
       "trendTitle": "عبدالناصر همتی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 27 Dec 2026 20:50:00 -0800",
       "trendKeywords": [
         "عبدالناصر",
         "همتی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.422Z"
@@ -24188,13 +24111,13 @@
       "lastAttemptAt": "2026-12-28T05:14:53.422Z",
       "lastError": null,
       "trendTitle": "عبدالناصر همتی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 27 Dec 2026 20:50:00 -0800",
       "trendKeywords": [
         "عبدالناصر",
         "همتی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.422Z"
@@ -24210,13 +24133,13 @@
       "lastAttemptAt": "2026-12-28T05:14:53.429Z",
       "lastError": null,
       "trendTitle": "پرویز پرستویی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 27 Dec 2026 20:30:00 -0800",
       "trendKeywords": [
         "پرویز",
         "پرستویی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.429Z"
@@ -24232,13 +24155,13 @@
       "lastAttemptAt": "2026-12-28T05:14:53.429Z",
       "lastError": null,
       "trendTitle": "پرویز پرستویی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 27 Dec 2026 20:30:00 -0800",
       "trendKeywords": [
         "پرویز",
         "پرستویی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.429Z"
@@ -24254,13 +24177,13 @@
       "lastAttemptAt": "2026-12-28T05:14:53.429Z",
       "lastError": null,
       "trendTitle": "پرویز پرستویی",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 27 Dec 2026 20:30:00 -0800",
       "trendKeywords": [
         "پرویز",
         "پرستویی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.429Z"
@@ -24281,10 +24204,76 @@
       "trendKeywords": [
         "بارش"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:54:57.114Z"
+    },
+    "مونا فائزپور": {
+      "query": "مونا فائزپور",
+      "normalized": "مونا فائزپور",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 275,
+      "createdAt": "2026-12-28T06:14:11.482Z",
+      "lastAttemptAt": "2026-12-28T06:14:56.265Z",
+      "lastError": null,
+      "trendTitle": "مونا فائزپور",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
+      "trendKeywords": [
+        "مونا",
+        "فائزپور"
+      ],
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-28T06:14:56.265Z"
+    },
+    "احمد مهران فر به همراه مونا فائزپور در افتتاحیه نمایش سال تحویل حضور پیدا کرد ببینید": {
+      "query": "احمد مهران‌فر به همراه مونا فائزپور در افتتاحیه نمایش «سال تحویل» حضور پیدا کرد | ببینید",
+      "normalized": "احمد مهران فر به همراه مونا فائزپور در افتتاحیه نمایش سال تحویل حضور پیدا کرد ببینید",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-28T06:14:11.482Z",
+      "lastAttemptAt": "2026-12-28T06:14:56.265Z",
+      "lastError": null,
+      "trendTitle": "مونا فائزپور",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
+      "trendKeywords": [
+        "مونا",
+        "فائزپور"
+      ],
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-28T06:14:56.265Z"
+    },
+    "قاب عاشقانه ارسطوی پایتخت و همسرش در یک نمایش": {
+      "query": "قاب عاشقانه ارسطوی پایتخت و همسرش در یک نمایش",
+      "normalized": "قاب عاشقانه ارسطوی پایتخت و همسرش در یک نمایش",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-28T06:14:11.482Z",
+      "lastAttemptAt": "2026-12-28T06:14:56.265Z",
+      "lastError": null,
+      "trendTitle": "مونا فائزپور",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
+      "trendKeywords": [
+        "مونا",
+        "فائزپور"
+      ],
+      "lastTrendSeenAt": "2026-12-28T06:14:11.482Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-28T06:14:56.265Z"
     }
   },
   "items": {
@@ -150851,10 +150840,10 @@
       "sender_name": "خدیجه",
       "category_id": 6,
       "duration": 1126,
-      "visit_count": 296,
+      "visit_count": 312,
       "create_date": "1 ماه پیش",
       "styled_create_date": "1 ماه پیش",
-      "lastMetricsFetchedAt": "2026-12-22T13:25:03.902Z",
+      "lastMetricsFetchedAt": "2026-12-28T06:14:40.776Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -150863,6 +150852,10 @@
         {
           "at": "2026-12-22T13:25:03.902Z",
           "value": 296
+        },
+        {
+          "at": "2026-12-28T06:14:40.776Z",
+          "value": 312
         }
       ],
       "playMetricHistory": [],
@@ -150880,9 +150873,20 @@
             "برومند"
           ],
           "page": 4
+        },
+        {
+          "query": "مونا فائزپور",
+          "trendTitle": "مونا فائزپور",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
+          "trendKeywords": [
+            "مونا",
+            "فائزپور"
+          ],
+          "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-22T13:25:06.221Z"
+      "lastTrendMatchedAt": "2026-12-28T06:14:56.254Z"
     },
     "Pmr3mWP": {
       "video_code": "Pmr3mWP",
@@ -172354,10 +172358,10 @@
       "sender_name": "امیر",
       "category_id": 8,
       "duration": 87,
-      "visit_count": 18,
-      "create_date": "5  روز پیش",
-      "styled_create_date": "5  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-24T12:14:38.768Z",
+      "visit_count": 19,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:14:39.334Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -172370,6 +172374,10 @@
         {
           "at": "2026-12-24T12:14:38.768Z",
           "value": 18
+        },
+        {
+          "at": "2026-12-28T06:14:39.334Z",
+          "value": 19
         }
       ],
       "playMetricHistory": [],
@@ -172398,9 +172406,20 @@
             "تارخ"
           ],
           "page": 2
+        },
+        {
+          "query": "مونا فائزپور",
+          "trendTitle": "مونا فائزپور",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
+          "trendKeywords": [
+            "مونا",
+            "فائزپور"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-24T12:14:55.032Z"
+      "lastTrendMatchedAt": "2026-12-28T06:14:56.254Z"
     },
     "yVpQCgN": {
       "video_code": "yVpQCgN",
@@ -198497,10 +198516,10 @@
       "sender_name": "محمد",
       "category_id": 3,
       "duration": 55,
-      "visit_count": 42,
-      "create_date": "6  روز پیش",
-      "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-24T05:14:24.633Z",
+      "visit_count": 51,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:14:39.334Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -198513,6 +198532,10 @@
         {
           "at": "2026-12-24T05:14:24.633Z",
           "value": 42
+        },
+        {
+          "at": "2026-12-28T06:14:39.334Z",
+          "value": 51
         }
       ],
       "playMetricHistory": [],
@@ -198529,9 +198552,20 @@
             "حقوق"
           ],
           "page": 1
+        },
+        {
+          "query": "مونا فائزپور",
+          "trendTitle": "مونا فائزپور",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
+          "trendKeywords": [
+            "مونا",
+            "فائزپور"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-24T05:14:29.249Z"
+      "lastTrendMatchedAt": "2026-12-28T06:14:56.253Z"
     },
     "cIF2vXE": {
       "video_code": "cIF2vXE",
@@ -205718,10 +205752,10 @@
       "sender_name": "محمد",
       "category_id": 2,
       "duration": 65,
-      "visit_count": 3,
-      "create_date": "11 ساعت پیش",
-      "styled_create_date": "11 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-24T12:14:38.768Z",
+      "visit_count": 4,
+      "create_date": "4  روز پیش",
+      "styled_create_date": "4  روز پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:14:39.334Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -205730,6 +205764,10 @@
         {
           "at": "2026-12-24T12:14:38.768Z",
           "value": 3
+        },
+        {
+          "at": "2026-12-28T06:14:39.334Z",
+          "value": 4
         }
       ],
       "playMetricHistory": [],
@@ -205747,9 +205785,20 @@
             "تارخ"
           ],
           "page": 2
+        },
+        {
+          "query": "مونا فائزپور",
+          "trendTitle": "مونا فائزپور",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
+          "trendKeywords": [
+            "مونا",
+            "فائزپور"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-24T12:14:55.031Z"
+      "lastTrendMatchedAt": "2026-12-28T06:14:56.254Z"
     },
     "XsGEzBh": {
       "video_code": "XsGEzBh",
@@ -206917,49 +206966,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-25T11:14:34.987Z"
-    },
-    "wYBvoLX": {
-      "video_code": "wYBvoLX",
-      "title": "گنده گویی فرمانده سابق نیروی هوایی امارات",
-      "sender_name": "محمد هادی ریحانی",
-      "category_id": 1,
-      "duration": 44,
-      "visit_count": 32,
-      "create_date": "6  روز پیش",
-      "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-24T16:14:31.000Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-24T14:55:02.577Z",
-          "value": 32
-        },
-        {
-          "at": "2026-12-24T16:14:31.000Z",
-          "value": 32
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "نیروی نظامی",
-          "trendTitle": "نیروی نظامی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Thu, 24 Dec 2026 06:30:00 -0800",
-          "trendKeywords": [
-            "نیروی",
-            "نظامی"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-24T16:14:57.618Z"
     },
     "4STdQU8": {
       "video_code": "4STdQU8",
@@ -221993,60 +221999,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-25T10:34:58.617Z"
     },
-    "6HL2CHQ": {
-      "video_code": "6HL2CHQ",
-      "title": "لیل رهزاد/قسمت جدید/هر کی تیکت بیشتری جمع کنه میتونه از شهر بازی فرار کنه",
-      "sender_name": "خدیجه",
-      "category_id": 4,
-      "duration": 914,
-      "visit_count": 112,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-25T10:34:32.754Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-25T09:14:38.055Z",
-          "value": 112
-        },
-        {
-          "at": "2026-12-25T10:34:28.958Z",
-          "value": 112
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "فرار از خدمت",
-          "trendTitle": "فرار از خدمت",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 25 Dec 2026 00:50:00 -0800",
-          "trendKeywords": [
-            "فرار",
-            "خدمت"
-          ],
-          "page": 2
-        },
-        {
-          "query": "فرار خدمت",
-          "trendTitle": "فرار از خدمت",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Fri, 25 Dec 2026 00:50:00 -0800",
-          "trendKeywords": [
-            "فرار",
-            "خدمت"
-          ],
-          "page": 4
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-25T10:34:58.618Z"
-    },
     "Rw2440q": {
       "video_code": "Rw2440q",
       "title": "فرار از زندان ب سبک جیسون استهتام (اسم فیلم:مکانیک)",
@@ -233805,48 +233757,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-25T18:14:58.633Z"
     },
-    "L4Ecf2l": {
-      "video_code": "L4Ecf2l",
-      "title": "فیلم/ انیمیشن بازی گربه ایرانی با کلاف ترامپ!",
-      "sender_name": "امیر",
-      "category_id": 21,
-      "duration": 162,
-      "visit_count": 112,
-      "create_date": " ۳ هفته پیش",
-      "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-25T18:14:40.036Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-25T16:54:44.881Z",
-          "value": 112
-        },
-        {
-          "at": "2026-12-25T18:14:40.036Z",
-          "value": 112
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "ترامپ",
-          "trendTitle": "ترامپ",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Fri, 25 Dec 2026 08:00:00 -0800",
-          "trendKeywords": [
-            "ترامپ"
-          ],
-          "page": 5
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-25T18:14:58.634Z"
-    },
     "OMJWPT6": {
       "video_code": "OMJWPT6",
       "title": "هانا وحیدی/قسمت جدید/ازدواج کردیم",
@@ -239119,19 +239029,15 @@
       "sender_name": "خدیجه",
       "category_id": 11,
       "duration": 676,
-      "visit_count": 95,
-      "create_date": "6  روز پیش",
-      "styled_create_date": "6  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-26T04:34:44.513Z",
+      "visit_count": 99,
+      "create_date": " ۱ هفته پیش",
+      "styled_create_date": " ۱ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:14:39.334Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-25T21:54:40.472Z",
-          "value": 94
-        },
         {
           "at": "2026-12-25T23:14:22.577Z",
           "value": 94
@@ -239151,6 +239057,10 @@
         {
           "at": "2026-12-26T04:34:44.513Z",
           "value": 95
+        },
+        {
+          "at": "2026-12-28T06:14:39.334Z",
+          "value": 99
         }
       ],
       "playMetricHistory": [],
@@ -239168,9 +239078,20 @@
             "روش"
           ],
           "page": 1
+        },
+        {
+          "query": "مونا فائزپور",
+          "trendTitle": "مونا فائزپور",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
+          "trendKeywords": [
+            "مونا",
+            "فائزپور"
+          ],
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-26T04:35:13.525Z"
+      "lastTrendMatchedAt": "2026-12-28T06:14:56.253Z"
     },
     "sfCLoxV": {
       "video_code": "sfCLoxV",
@@ -270653,24 +270574,24 @@
       ],
       "lastTrendMatchedAt": "2026-12-28T05:35:13.080Z"
     },
-    "Xuzx3hA": {
-      "video_code": "Xuzx3hA",
-      "title": "امروز همزمان با بارش برف، مِه درست شده بود که یه دختربچه این صحنه کیوت رو ساخت😍/ بامزه / طبیعت",
-      "sender_name": "همچی _اینجاست ۴",
-      "category_id": 22,
-      "duration": 13,
-      "visit_count": 35,
-      "create_date": " ۱ هفته پیش",
-      "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-28T05:35:09.105Z",
+    "T7Cz2GP": {
+      "video_code": "T7Cz2GP",
+      "title": "مونا/،قسمت جدید/از نسی دزدی کردم و سکته کرد😂😂",
+      "sender_name": "خدیجه",
+      "category_id": 6,
+      "duration": 1294,
+      "visit_count": 470,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:14:39.334Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
         {
-          "at": "2026-12-28T05:35:09.105Z",
-          "value": 35
+          "at": "2026-12-28T06:14:39.334Z",
+          "value": 470
         }
       ],
       "playMetricHistory": [],
@@ -270679,19 +270600,137 @@
       "favoriteMetricHistory": [],
       "globalTrendSearchMatches": [
         {
-          "query": "بارش",
-          "trendTitle": "بارش",
-          "trendTraffic": 2000,
-          "trendPublishedAt": "Sun, 27 Dec 2026 18:40:00 -0800",
+          "query": "مونا فائزپور",
+          "trendTitle": "مونا فائزپور",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
           "trendKeywords": [
-            "بارش"
+            "مونا",
+            "فائزپور"
           ],
-          "page": 2
+          "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-28T05:35:13.080Z"
+      "lastTrendMatchedAt": "2026-12-28T06:14:56.253Z"
+    },
+    "G0VfKY7": {
+      "video_code": "G0VfKY7",
+      "title": "مونا/قسمت جدید /فکر نمیکردم اینطوری سوپرایز بشم",
+      "sender_name": "خدیجه",
+      "category_id": 29,
+      "duration": 531,
+      "visit_count": 117,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:14:39.334Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:14:39.334Z",
+          "value": 117
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "مونا فائزپور",
+          "trendTitle": "مونا فائزپور",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
+          "trendKeywords": [
+            "مونا",
+            "فائزپور"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:14:56.253Z"
+    },
+    "Z4YBZBf": {
+      "video_code": "Z4YBZBf",
+      "title": "رونمایی مونا کرمی و سپند امیرسلیمانی از چهره پسرشان",
+      "sender_name": "امیرسالم",
+      "category_id": 3,
+      "duration": 21,
+      "visit_count": 281,
+      "create_date": " ۳ هفته پیش",
+      "styled_create_date": " ۳ هفته پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:14:39.334Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:14:39.334Z",
+          "value": 281
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "مونا فائزپور",
+          "trendTitle": "مونا فائزپور",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
+          "trendKeywords": [
+            "مونا",
+            "فائزپور"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:14:56.253Z"
+    },
+    "5739Gm9": {
+      "video_code": "5739Gm9",
+      "title": "مونا/قسمت جدید/مچ نسی رو با سعیده گرفتم",
+      "sender_name": "خدیجه",
+      "category_id": 3,
+      "duration": 1339,
+      "visit_count": 879,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-28T06:14:39.334Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-28T06:14:39.334Z",
+          "value": 879
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "مونا فائزپور",
+          "trendTitle": "مونا فائزپور",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
+          "trendKeywords": [
+            "مونا",
+            "فائزپور"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-28T06:14:56.253Z"
     }
   },
-  "totalPagesFetched": 82048,
-  "totalVideosSeen": 1004447
+  "totalPagesFetched": 82084,
+  "totalVideosSeen": 1004881
 }
