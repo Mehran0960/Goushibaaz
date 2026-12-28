@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T13:17:23.468Z",
+  "updatedAt": "2026-12-28T13:30:05.380Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27493,12 +27493,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 36,
-      "nextAttemptAt": "2026-12-28T13:26:33.687Z",
+      "attempts": 38,
+      "nextAttemptAt": "2026-12-28T19:30:05.379Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T07:26:33.687Z"
+      "processedAt": "2026-12-28T13:30:05.379Z"
     },
     {
       "code": "AJPichh",
@@ -33975,36 +33975,66 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-28T12:49:35.463Z"
+    },
+    {
+      "code": "WvVjdnv",
+      "title": "فیلم پزشکیان: بودجه نیروهای مسلح حدود ۱۳ درصد افزایش می یابد",
+      "description": "رئیس جمهور گفت: حقوق کارکنان و بازنشستگان نیروهای مسلح نیز ۶۰ درصد افزایش خواهد یافت و همچنین اعتبارات لازم برای بهبود معیشت کارکنان و حفظ توان عملیاتی نیروهای مسلح پیش‌بینی شده است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "فیلم/ پزشکیان: بودجه نیروهای مسلح حدود ۱۳ درصد افزایش می یابد",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T13:29:05.136Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798464545136,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "سیاسی",
+      "playlistId": "1729878755185503",
+      "lastError": null,
+      "processedAt": "2026-12-28T13:30:03.147Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T13:17:23.468Z",
-    "result": "no_pending_video",
+    "at": "2026-12-28T13:30:05.380Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T13:28:40.494Z",
-      "remainingMs": 696358,
+      "nextAllowedAt": "2026-12-28T14:09:05.136Z",
+      "remainingMs": 2364676,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T12:48:40.494Z",
-        "nextAllowedAt": "2026-12-28T13:28:40.494Z",
-        "remainingMs": 696358
+        "lastOperationAt": "2026-12-28T13:29:05.136Z",
+        "nextAllowedAt": "2026-12-28T14:09:05.136Z",
+        "remainingMs": 2364676
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "WvVjdnv",
+      "title": "فیلم پزشکیان: بودجه نیروهای مسلح حدود ۱۳ درصد افزایش می یابد",
+      "playlist": "سیاسی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
