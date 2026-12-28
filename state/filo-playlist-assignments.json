@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T17:39:30.007Z",
+  "updatedAt": "2026-12-28T17:46:19.061Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29393,12 +29393,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 36,
-      "nextAttemptAt": "2026-12-28T17:37:23.410Z",
+      "attempts": 38,
+      "nextAttemptAt": "2026-12-28T23:46:19.061Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T11:37:23.410Z"
+      "processedAt": "2026-12-28T17:46:19.061Z"
     },
     {
       "code": "53v68cY",
@@ -34132,41 +34132,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T17:39:30.007Z",
+    "at": "2026-12-28T17:46:19.061Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T18:18:22.798Z",
-      "remainingMs": 2359826,
+      "remainingMs": 1945757,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T17:38:22.798Z",
         "nextAllowedAt": "2026-12-28T18:18:22.798Z",
-        "remainingMs": 2359826
+        "remainingMs": 1945757
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "tT6Rhnc",
-      "title": "انیمیشن جدید باب اسفنجی",
-      "playlist": "فیلم و سریال",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
