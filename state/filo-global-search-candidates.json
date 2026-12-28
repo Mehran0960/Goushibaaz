@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-28T05:35:14.368Z",
-  "trendsFetchedAt": "2026-12-28T05:34:40.519Z",
+  "updatedAt": "2026-12-28T05:54:57.440Z",
+  "trendsFetchedAt": "2026-12-28T05:54:35.580Z",
   "trends": [
     {
       "title": "بارش",
@@ -11,7 +11,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Sun, 27 Dec 2026 18:40:00 -0800",
-      "ageHours": 2.9
+      "ageHours": 3.2
     },
     {
       "title": "مارکو باکیچ",
@@ -21,7 +21,7 @@
       ],
       "traffic": 1000,
       "publishedAt": "Sun, 27 Dec 2026 18:10:00 -0800",
-      "ageHours": 3.4
+      "ageHours": 3.7
     },
     {
       "title": "آلودگی هوای تهران",
@@ -32,7 +32,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 19:20:00 -0800",
-      "ageHours": 2.2
+      "ageHours": 2.6
     },
     {
       "title": "شهریار مغانلو",
@@ -42,7 +42,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 18:50:00 -0800",
-      "ageHours": 2.7
+      "ageHours": 3.1
     },
     {
       "title": "طرح زوج و فرد تهران امروز",
@@ -54,7 +54,7 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 18:40:00 -0800",
-      "ageHours": 2.9
+      "ageHours": 3.2
     },
     {
       "title": "فوزیه مجد",
@@ -64,7 +64,17 @@
       ],
       "traffic": 500,
       "publishedAt": "Sun, 27 Dec 2026 18:30:00 -0800",
-      "ageHours": 3.1
+      "ageHours": 3.4
+    },
+    {
+      "title": "میتسوبیشی اوتلندر",
+      "keywords": [
+        "میتسوبیشی",
+        "اوتلندر"
+      ],
+      "traffic": 200,
+      "publishedAt": "Sun, 27 Dec 2026 20:20:00 -0800",
+      "ageHours": 1.6
     },
     {
       "title": "عبدالناصر همتی",
@@ -74,7 +84,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 27 Dec 2026 20:50:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     },
     {
       "title": "پرویز پرستویی",
@@ -84,17 +94,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Sun, 27 Dec 2026 20:30:00 -0800",
-      "ageHours": 1.1
-    },
-    {
-      "title": "میتسوبیشی اوتلندر",
-      "keywords": [
-        "میتسوبیشی",
-        "اوتلندر"
-      ],
-      "traffic": 100,
-      "publishedAt": "Sun, 27 Dec 2026 20:20:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.4
     }
   ],
   "queries": {
@@ -261,7 +261,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.412Z",
@@ -609,29 +609,6 @@
       "completedAt": "2026-12-26T14:35:05.653Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-26T14:35:05.653Z"
-    },
-    "مجلس به دنبال جبران عقب ماندگی حقوق ها با افزایش 70 درصدی در بودجه است": {
-      "query": "مجلس به دنبال جبران عقب‌ماندگی حقوق‌ها با افزایش 70 درصدی در بودجه است",
-      "normalized": "مجلس به دنبال جبران عقب ماندگی حقوق ها با افزایش 70 درصدی در بودجه است",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 0,
-      "createdAt": "2026-12-24T04:14:21.278Z",
-      "lastAttemptAt": "2026-12-25T05:55:02.440Z",
-      "lastError": null,
-      "trendTitle": "بودجه",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "بودجه"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:54:23.445Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T05:55:02.440Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T05:55:02.440Z"
     },
     "عبدالعلی دستغیب": {
       "query": "عبدالعلی دستغیب",
@@ -1294,75 +1271,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T18:14:58.626Z"
     },
-    "داوری": {
-      "query": "داوری",
-      "normalized": "داوری",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 26,
-      "videosSeen": 473,
-      "createdAt": "2026-12-25T02:34:05.834Z",
-      "lastAttemptAt": "2026-12-25T05:15:07.247Z",
-      "lastError": null,
-      "trendTitle": "داوری",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Thu, 24 Dec 2026 18:00:00 -0800",
-      "trendKeywords": [
-        "داوری"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:54:23.445Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T05:15:07.247Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T05:15:07.247Z"
-    },
-    "قدردانی فدراسیون فوتبال استرالیا از علیرضا فغانی و داوران جام جهانی ۲۰۲۶": {
-      "query": "قدردانی فدراسیون فوتبال استرالیا از علیرضا فغانی و داوران جام جهانی ۲۰۲۶",
-      "normalized": "قدردانی فدراسیون فوتبال استرالیا از علیرضا فغانی و داوران جام جهانی ۲۰۲۶",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T02:34:05.834Z",
-      "lastAttemptAt": "2026-12-25T05:15:07.247Z",
-      "lastError": null,
-      "trendTitle": "داوری",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Thu, 24 Dec 2026 18:00:00 -0800",
-      "trendKeywords": [
-        "داوری"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:54:23.445Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T05:15:07.247Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T05:15:07.247Z"
-    },
-    "فغانی به یک عدد جذاب نزدیک شد": {
-      "query": "فغانی به یک عدد جذاب نزدیک شد!",
-      "normalized": "فغانی به یک عدد جذاب نزدیک شد",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T02:34:05.834Z",
-      "lastAttemptAt": "2026-12-25T05:15:07.247Z",
-      "lastError": null,
-      "trendTitle": "داوری",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Thu, 24 Dec 2026 18:00:00 -0800",
-      "trendKeywords": [
-        "داوری"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:54:23.445Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T05:15:07.247Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T05:15:07.247Z"
-    },
     "بودجه": {
       "query": "بودجه",
       "normalized": "بودجه",
@@ -1518,52 +1426,6 @@
         "قطر"
       ],
       "lastTrendSeenAt": "2026-12-25T06:14:04.700Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T05:55:02.444Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T05:55:02.444Z"
-    },
-    "مقتل 19 شخص ا علی الأقل جراء انفجار فی إقلیم خیبر بختونخوا بباکستان": {
-      "query": "مقتل 19 شخصًا على الأقل جراء انفجار في إقليم \"خيبر بختونخوا\" بباكستان",
-      "normalized": "مقتل 19 شخص ا علی الأقل جراء انفجار فی إقلیم خیبر بختونخوا بباکستان",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T04:34:27.100Z",
-      "lastAttemptAt": "2026-12-25T05:55:02.444Z",
-      "lastError": null,
-      "trendTitle": "قطر",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "قطر"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:54:23.445Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-25T05:55:02.444Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-25T05:55:02.444Z"
-    },
-    "27 قتیلا و52 مصابا فی تفجیر انتحاری شمال غربی باکستان": {
-      "query": "27 قتيلاً و52 مصاباً في تفجير انتحاري شمال غربي باكستان",
-      "normalized": "27 قتیلا و52 مصابا فی تفجیر انتحاری شمال غربی باکستان",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T04:34:27.100Z",
-      "lastAttemptAt": "2026-12-25T05:55:02.444Z",
-      "lastError": null,
-      "trendTitle": "قطر",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
-      "trendKeywords": [
-        "قطر"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:54:23.445Z",
       "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-25T05:55:02.444Z",
@@ -1736,28 +1598,6 @@
       "completedAt": "2026-12-25T08:34:44.893Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-25T08:34:44.893Z"
-    },
-    "ترامپ اگر جمهوری اسلامی رفتار مناسبی نداشته باشد مدت زیادی دوام نخواهد آورد": {
-      "query": "ترامپ: اگر جمهوری اسلامی «رفتار مناسبی» نداشته باشد، «مدت زیادی دوام نخواهد آورد.»",
-      "normalized": "ترامپ اگر جمهوری اسلامی رفتار مناسبی نداشته باشد مدت زیادی دوام نخواهد آورد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-25T05:54:23.445Z",
-      "lastAttemptAt": "2026-12-25T05:55:02.452Z",
-      "lastError": null,
-      "trendTitle": "دونالد ترامپ",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Thu, 24 Dec 2026 21:10:00 -0800",
-      "trendKeywords": [
-        "دونالد",
-        "ترامپ"
-      ],
-      "lastTrendSeenAt": "2026-12-25T05:54:23.445Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-25T05:55:02.452Z"
     },
     "زنده ترامپ آن هایی که حمله به ایران را اشتباه می خوانند آدم های نادانی هستند": {
       "query": "زنده - ترامپ: آن‌هایی که حمله به ایران را اشتباه می‌خوانند آدم‌های نادانی هستند",
@@ -6631,7 +6471,7 @@
         "شهریار",
         "مغانلو"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T04:54:37.666Z",
@@ -8539,7 +8379,7 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.076Z",
@@ -8565,7 +8405,7 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.076Z",
@@ -10277,7 +10117,7 @@
         "فرد",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.076Z",
@@ -16575,7 +16415,7 @@
         "مارکو",
         "باکیچ"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
@@ -19474,7 +19314,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
@@ -19499,7 +19339,7 @@
         "هوای",
         "تهران"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
@@ -23791,7 +23631,7 @@
         "مارکو",
         "باکیچ"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
@@ -23815,7 +23655,7 @@
         "مارکو",
         "باکیچ"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:14:53.415Z",
@@ -23883,7 +23723,7 @@
         "فوزیه",
         "مجد"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.079Z",
@@ -23907,7 +23747,7 @@
         "فوزیه",
         "مجد"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.079Z",
@@ -23931,7 +23771,7 @@
         "فوزیه",
         "مجد"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.079Z",
@@ -23954,7 +23794,7 @@
       "trendKeywords": [
         "بارش"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T05:35:13.084Z",
@@ -23978,7 +23818,7 @@
         "بارش"
       ],
       "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T04:54:37.667Z",
       "refreshOnly": false,
@@ -24064,7 +23904,7 @@
         "شهریار",
         "مغانلو"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T04:54:37.667Z",
@@ -24200,7 +24040,7 @@
       "trendKeywords": [
         "بارش"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T04:54:37.667Z"
@@ -24222,7 +24062,7 @@
         "شهریار",
         "مغانلو"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.885Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T04:54:37.667Z"
@@ -24238,13 +24078,13 @@
       "lastAttemptAt": "2026-12-28T04:54:37.668Z",
       "lastError": null,
       "trendTitle": "میتسوبیشی اوتلندر",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 27 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "میتسوبیشی",
         "اوتلندر"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T04:54:37.668Z"
@@ -24260,13 +24100,13 @@
       "lastAttemptAt": "2026-12-28T04:54:37.668Z",
       "lastError": null,
       "trendTitle": "میتسوبیشی اوتلندر",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 27 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "میتسوبیشی",
         "اوتلندر"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T04:54:37.668Z"
@@ -24282,13 +24122,13 @@
       "lastAttemptAt": "2026-12-28T04:54:37.668Z",
       "lastError": null,
       "trendTitle": "میتسوبیشی اوتلندر",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Sun, 27 Dec 2026 20:20:00 -0800",
       "trendKeywords": [
         "میتسوبیشی",
         "اوتلندر"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T04:54:37.668Z"
@@ -24310,7 +24150,7 @@
         "عبدالناصر",
         "همتی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.422Z"
@@ -24332,7 +24172,7 @@
         "عبدالناصر",
         "همتی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.422Z"
@@ -24354,7 +24194,7 @@
         "عبدالناصر",
         "همتی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.422Z"
@@ -24376,7 +24216,7 @@
         "پرویز",
         "پرستویی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.429Z"
@@ -24398,7 +24238,7 @@
         "پرویز",
         "پرستویی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.429Z"
@@ -24420,10 +24260,31 @@
         "پرویز",
         "پرستویی"
       ],
-      "lastTrendSeenAt": "2026-12-28T05:34:40.886Z",
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T05:14:53.429Z"
+    },
+    "هشدار نارنجی بارش برف و باران شدید در 16 استان": {
+      "query": "هشدار نارنجی بارش برف و باران شدید در 16 استان",
+      "normalized": "هشدار نارنجی بارش برف و باران شدید در 16 استان",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-28T05:54:35.921Z",
+      "lastAttemptAt": "2026-12-28T05:54:57.114Z",
+      "lastError": null,
+      "trendTitle": "بارش",
+      "trendTraffic": 2000,
+      "trendPublishedAt": "Sun, 27 Dec 2026 18:40:00 -0800",
+      "trendKeywords": [
+        "بارش"
+      ],
+      "lastTrendSeenAt": "2026-12-28T05:54:35.921Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-28T05:54:57.114Z"
     }
   },
   "items": {
@@ -270831,6 +270692,6 @@
       "lastTrendMatchedAt": "2026-12-28T05:35:13.080Z"
     }
   },
-  "totalPagesFetched": 82046,
+  "totalPagesFetched": 82048,
   "totalVideosSeen": 1004447
 }
