@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T00:30:57.347Z",
+  "updatedAt": "2026-12-28T00:37:17.554Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -33582,22 +33582,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T00:30:57.347Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-28T00:37:17.554Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T01:10:01.078Z",
-      "remainingMs": 2366871,
+      "remainingMs": 1982658,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -33606,17 +33606,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T00:30:01.078Z",
         "nextAllowedAt": "2026-12-28T01:10:01.078Z",
-        "remainingMs": 2366871
+        "remainingMs": 1982658
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "W9WNSYC",
-      "title": "اهنگ عاشقانه مجید رضوی",
-      "playlist": "عاشقانه",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
