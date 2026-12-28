@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T05:20:00.084Z",
+  "updatedAt": "2026-12-28T05:26:28.216Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29393,12 +29393,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 32,
-      "nextAttemptAt": "2026-12-28T05:17:12.031Z",
+      "attempts": 34,
+      "nextAttemptAt": "2026-12-28T11:26:28.215Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T23:17:12.031Z"
+      "processedAt": "2026-12-28T05:26:28.215Z"
     },
     {
       "code": "53v68cY",
@@ -33736,41 +33736,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T05:20:00.084Z",
+    "at": "2026-12-28T05:26:28.216Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T05:59:01.274Z",
-      "remainingMs": 2363890,
+      "remainingMs": 1976999,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T05:19:01.274Z",
         "nextAllowedAt": "2026-12-28T05:59:01.274Z",
-        "remainingMs": 2363890
+        "remainingMs": 1976999
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "ke68uf8",
-      "title": "داستان ننه پرومکس قسمت ۲  ݂ ׄ ׄ",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
