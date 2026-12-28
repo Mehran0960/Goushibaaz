@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T23:50:40.447Z",
+  "updatedAt": "2026-12-28T23:57:15.397Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29393,12 +29393,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 38,
-      "nextAttemptAt": "2026-12-28T23:46:19.061Z",
+      "attempts": 40,
+      "nextAttemptAt": "2026-12-29T05:57:15.397Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T17:46:19.061Z"
+      "processedAt": "2026-12-28T23:57:15.397Z"
     },
     {
       "code": "53v68cY",
@@ -34330,22 +34330,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T23:50:40.447Z",
+    "at": "2026-12-28T23:57:15.397Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-29T00:29:28.486Z",
-      "remainingMs": 2353896,
+      "remainingMs": 1954222,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -34354,17 +34354,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T23:49:28.486Z",
         "nextAllowedAt": "2026-12-29T00:29:28.486Z",
-        "remainingMs": 2353896
+        "remainingMs": 1954222
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "IVBRGW1",
-      "title": "فود اسمر بوکی - پای مرغ سوخاری در یک نگاه",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
