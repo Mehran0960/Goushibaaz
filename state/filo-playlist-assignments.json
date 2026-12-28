@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T01:17:12.827Z",
+  "updatedAt": "2026-12-28T01:26:15.517Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27493,12 +27493,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 32,
-      "nextAttemptAt": "2026-12-28T01:17:44.180Z",
+      "attempts": 34,
+      "nextAttemptAt": "2026-12-28T07:26:15.516Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T19:17:44.180Z"
+      "processedAt": "2026-12-28T01:26:15.517Z"
     },
     {
       "code": "AJPichh",
@@ -33604,14 +33604,14 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T01:17:12.827Z",
-    "result": "no_pending_video",
+    "at": "2026-12-28T01:26:15.517Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 22,
-    "queuedAfter": 0,
+    "queuedAfter": 22,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
@@ -33619,18 +33619,19 @@
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T01:50:27.680Z",
-      "remainingMs": 2015733,
+      "remainingMs": 1473075,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T01:10:27.680Z",
         "nextAllowedAt": "2026-12-28T01:50:27.680Z",
-        "remainingMs": 2015733
+        "remainingMs": 1473075
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
