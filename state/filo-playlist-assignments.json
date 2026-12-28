@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T02:38:30.557Z",
+  "updatedAt": "2026-12-28T02:45:55.849Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -33648,41 +33648,23 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T02:38:30.557Z",
-    "result": "failed_open_for_publication",
-    "inventoryComplete": true,
-    "accountPagesScanned": 1,
-    "accountRowsSeen": 24,
+    "at": "2026-12-28T02:45:55.849Z",
+    "result": "skipped_publisher_active",
+    "inventoryComplete": false,
+    "accountPagesScanned": 0,
+    "accountRowsSeen": 0,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "publicationWindow": {
-      "pause": false,
-      "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T03:17:15.756Z",
-      "remainingMs": 2349191,
-      "cadence": {
-        "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
-        "maxDaily": 36,
-        "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T02:37:15.756Z",
-        "nextAllowedAt": "2026-12-28T03:17:15.756Z",
-        "remainingMs": 2349191
+    "activePublisherRuns": [
+      {
+        "id": 52211706780,
+        "status": "in_progress",
+        "createdAt": "2026-12-28T02:44:38Z"
       }
-    },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "JDDoHt6",
-      "title": "ترفندهای کاربردی برای سلامت و رویش مو",
-      "playlist": "سلامت و زیبایی",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    ]
   }
 }
