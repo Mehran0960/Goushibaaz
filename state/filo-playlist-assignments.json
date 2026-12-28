@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T18:07:08.244Z",
+  "updatedAt": "2026-12-28T18:19:46.601Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29203,12 +29203,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 36,
-      "nextAttemptAt": "2026-12-28T18:09:01.348Z",
+      "attempts": 38,
+      "nextAttemptAt": "2026-12-29T00:19:46.600Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T12:09:01.348Z"
+      "processedAt": "2026-12-28T18:19:46.600Z"
     },
     {
       "code": "CRYszU4",
@@ -34129,36 +34129,66 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-28T17:39:27.614Z"
+    },
+    {
+      "code": "8ySpwRY",
+      "title": "کاوش در شکاف عمیق دره سومیدرو در مکزیک",
+      "description": "سفری به قلب طبیعت بکر و خیره‌کننده در دره سومیدرو در ایالت چیاپاس مکزیک، جایی که دیواره‌های سنگی بلند و رودخانه‌های آرام چشم هر بیننده‌ای را نوازش می‌کنند\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کاوش در شکاف عمیق دره سومیدرو در مکزیک",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T18:18:50.918Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798481930918,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-28T18:19:44.228Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T18:07:08.244Z",
-    "result": "no_pending_video",
+    "at": "2026-12-28T18:19:46.601Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T18:18:22.798Z",
-      "remainingMs": 694473,
+      "nextAllowedAt": "2026-12-28T18:58:50.918Z",
+      "remainingMs": 2367965,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T17:38:22.798Z",
-        "nextAllowedAt": "2026-12-28T18:18:22.798Z",
-        "remainingMs": 694473
+        "lastOperationAt": "2026-12-28T18:18:50.918Z",
+        "nextAllowedAt": "2026-12-28T18:58:50.918Z",
+        "remainingMs": 2367965
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "8ySpwRY",
+      "title": "کاوش در شکاف عمیق دره سومیدرو در مکزیک",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
