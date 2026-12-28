@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T20:45:25.952Z",
+  "updatedAt": "2026-12-28T20:46:08.496Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -34220,8 +34220,8 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T20:45:25.952Z",
-    "result": "skipped_publisher_active",
+    "at": "2026-12-28T20:46:08.496Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": false,
     "accountPagesScanned": 0,
     "accountRowsSeen": 0,
@@ -34231,12 +34231,22 @@
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "activePublisherRuns": [
-      {
-        "id": 52381757324,
-        "status": "in_progress",
-        "createdAt": "2026-12-28T20:43:40Z"
+    "publicationWindow": {
+      "pause": false,
+      "reason": "publication_not_due_yet",
+      "nextAllowedAt": "2026-12-28T21:00:23.909Z",
+      "remainingMs": 856756,
+      "cadence": {
+        "allowed": false,
+        "status": "publication_cooldown",
+        "todayCount": 35,
+        "maxDaily": 36,
+        "minGapMs": 2400000,
+        "lastOperationAt": "2026-12-28T20:20:23.909Z",
+        "nextAllowedAt": "2026-12-28T21:00:23.909Z",
+        "remainingMs": 856756
       }
-    ]
+    },
+    "error": "filo_login_page_http_502"
   }
 }
