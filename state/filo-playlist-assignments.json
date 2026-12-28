@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T22:57:34.168Z",
+  "updatedAt": "2026-12-28T23:10:10.401Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30381,12 +30381,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 38,
-      "nextAttemptAt": "2026-12-28T22:58:56.024Z",
+      "attempts": 40,
+      "nextAttemptAt": "2026-12-29T05:10:10.401Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T16:58:56.024Z"
+      "processedAt": "2026-12-28T23:10:10.401Z"
     },
     {
       "code": "GzVK0hM",
@@ -34283,37 +34283,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-28T22:29:34.594Z"
+    },
+    {
+      "code": "hvJabZ6",
+      "title": "این اهنگ روحتو نوازش میکنه",
+      "description": "این ویدئو دربارهٔ «این اهنگ روحتو نوازش میکنه 🩻💙» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "این اهنگ روحتو نوازش میکنه🩻💙",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T23:08:58.629Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798499338629,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-28T23:10:08.552Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T22:57:34.168Z",
+    "at": "2026-12-28T23:10:10.401Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T23:08:30.115Z",
-      "remainingMs": 677923,
+      "nextAllowedAt": "2026-12-28T23:48:58.629Z",
+      "remainingMs": 2349758,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T22:28:30.115Z",
-        "nextAllowedAt": "2026-12-28T23:08:30.115Z",
-        "remainingMs": 677923
+        "lastOperationAt": "2026-12-28T23:08:58.629Z",
+        "nextAllowedAt": "2026-12-28T23:48:58.629Z",
+        "remainingMs": 2349758
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "hvJabZ6",
+      "title": "این اهنگ روحتو نوازش میکنه",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
