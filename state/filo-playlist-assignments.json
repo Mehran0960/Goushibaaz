@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T20:46:08.496Z",
+  "updatedAt": "2026-12-28T21:01:22.433Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -34217,36 +34217,47 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-28T20:21:16.109Z"
+    },
+    {
+      "code": "RubZ9qW",
+      "title": "این اهنگ یاد خاطراتت میندازه",
+      "description": "این ویدئو دربارهٔ «این اهنگ یاد خاطراتت میندازه ✨🤍» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "این اهنگ یاد خاطراتت میندازه ✨🤍",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T21:00:49.249Z",
+      "createdAtRaw": "",
+      "priorityMs": 1798491649249,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "nextAttemptAt": null,
+      "playlistName": null,
+      "playlistId": null,
+      "lastError": null,
+      "processedAt": null
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T20:46:08.496Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-28T21:01:22.433Z",
+    "result": "skipped_publisher_active",
     "inventoryComplete": false,
     "accountPagesScanned": 0,
     "accountRowsSeen": 0,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 22,
+    "queuedBefore": 23,
+    "queuedAfter": 23,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "publicationWindow": {
-      "pause": false,
-      "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T21:00:23.909Z",
-      "remainingMs": 856756,
-      "cadence": {
-        "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
-        "maxDaily": 36,
-        "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T20:20:23.909Z",
-        "nextAllowedAt": "2026-12-28T21:00:23.909Z",
-        "remainingMs": 856756
+    "activePublisherRuns": [
+      {
+        "id": 52384381511,
+        "status": "in_progress",
+        "createdAt": "2026-12-28T20:59:24Z"
       }
-    },
-    "error": "filo_login_page_http_502"
+    ]
   }
 }
