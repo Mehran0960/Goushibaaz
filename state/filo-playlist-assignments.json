@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T01:11:22.389Z",
+  "updatedAt": "2026-12-28T01:17:12.827Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -33604,22 +33604,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T01:11:22.389Z",
-    "result": "processed_videos",
+    "at": "2026-12-28T01:17:12.827Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 0,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T01:50:27.680Z",
-      "remainingMs": 2366691,
+      "remainingMs": 2015733,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -33628,16 +33628,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T01:10:27.680Z",
         "nextAllowedAt": "2026-12-28T01:50:27.680Z",
-        "remainingMs": 2366691
+        "remainingMs": 2015733
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "IRCJ4sJ",
-      "title": "طنز __ فان ___ خنده دار",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    }
+    "playlistCount": 30
   }
 }
