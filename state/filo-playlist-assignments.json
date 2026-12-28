@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T14:10:37.972Z",
+  "updatedAt": "2026-12-28T14:17:16.514Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -34022,22 +34022,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T14:10:37.972Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-28T14:17:16.514Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T14:49:36.130Z",
-      "remainingMs": 2361806,
+      "remainingMs": 1959121,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -34046,17 +34046,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T14:09:36.130Z",
         "nextAllowedAt": "2026-12-28T14:49:36.130Z",
-        "remainingMs": 2361806
+        "remainingMs": 1959121
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "klRgCWe",
-      "title": "تام و جری ساخته شده با هوش مصنوعی",
-      "playlist": "علم و فناوری",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
