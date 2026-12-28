@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T12:09:01.348Z",
+  "updatedAt": "2026-12-28T12:17:21.228Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29279,12 +29279,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 34,
-      "nextAttemptAt": "2026-12-28T12:06:37.693Z",
+      "attempts": 36,
+      "nextAttemptAt": "2026-12-28T18:17:21.228Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T06:06:37.693Z"
+      "processedAt": "2026-12-28T12:17:21.228Z"
     },
     {
       "code": "68uPiv6",
@@ -33956,41 +33956,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T12:09:01.348Z",
+    "at": "2026-12-28T12:17:21.228Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T12:48:04.567Z",
-      "remainingMs": 2368324,
+      "remainingMs": 1865161,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T12:08:04.567Z",
         "nextAllowedAt": "2026-12-28T12:48:04.567Z",
-        "remainingMs": 2368324
+        "remainingMs": 1865161
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "k8nJVbO",
-      "title": "طنز و خنده دار هوش مصنوعی بازم این خره",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
