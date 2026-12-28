@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T23:10:10.401Z",
+  "updatedAt": "2026-12-28T23:17:05.024Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29792,12 +29792,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 38,
-      "nextAttemptAt": "2026-12-28T23:06:46.978Z",
+      "attempts": 40,
+      "nextAttemptAt": "2026-12-29T05:17:05.024Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T17:06:46.978Z"
+      "processedAt": "2026-12-28T23:17:05.024Z"
     },
     {
       "code": "gn3pIzn",
@@ -34308,22 +34308,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T23:10:10.401Z",
+    "at": "2026-12-28T23:17:05.024Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T23:48:58.629Z",
-      "remainingMs": 2349758,
+      "remainingMs": 1934831,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -34332,17 +34332,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T23:08:58.629Z",
         "nextAllowedAt": "2026-12-28T23:48:58.629Z",
-        "remainingMs": 2349758
+        "remainingMs": 1934831
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "hvJabZ6",
-      "title": "این اهنگ روحتو نوازش میکنه",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
