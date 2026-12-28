@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T04:26:19.002Z",
+  "updatedAt": "2026-12-28T04:39:28.067Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30381,12 +30381,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 32,
-      "nextAttemptAt": "2026-12-28T04:29:45.935Z",
+      "attempts": 34,
+      "nextAttemptAt": "2026-12-28T10:39:28.067Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T22:29:45.935Z"
+      "processedAt": "2026-12-28T04:39:28.067Z"
     },
     {
       "code": "GzVK0hM",
@@ -33689,37 +33689,66 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-28T03:58:59.456Z"
+    },
+    {
+      "code": "TGRCx1G",
+      "title": "خط چشم زیبا ایده ترفند میکاپ",
+      "description": "این ویدئو دربارهٔ «آموزش خط چشم زیبا / ایده / ترفند / میکاپ» است. میکاپ\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آموزش خط چشم زیبا / ایده / ترفند / میکاپ",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T04:38:33.163Z",
+      "createdAtRaw": "لحظاتی پیش",
+      "priorityMs": 1798432713163,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "سلامت و زیبایی",
+      "playlistId": "1737143251985554",
+      "lastError": null,
+      "processedAt": "2026-12-28T04:39:26.291Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T04:26:19.002Z",
+    "at": "2026-12-28T04:39:28.067Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T04:38:06.229Z",
-      "remainingMs": 727835,
+      "nextAllowedAt": "2026-12-28T05:18:33.163Z",
+      "remainingMs": 2367717,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T03:58:06.229Z",
-        "nextAllowedAt": "2026-12-28T04:38:06.229Z",
-        "remainingMs": 727835
+        "lastOperationAt": "2026-12-28T04:38:33.163Z",
+        "nextAllowedAt": "2026-12-28T05:18:33.163Z",
+        "remainingMs": 2367717
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "TGRCx1G",
+      "title": "خط چشم زیبا ایده ترفند میکاپ",
+      "playlist": "سلامت و زیبایی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
