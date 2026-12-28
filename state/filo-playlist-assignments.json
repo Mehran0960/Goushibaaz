@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T03:18:41.502Z",
+  "updatedAt": "2026-12-28T03:26:19.567Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26885,12 +26885,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 32,
-      "nextAttemptAt": "2026-12-28T03:17:36.128Z",
+      "attempts": 34,
+      "nextAttemptAt": "2026-12-28T09:26:19.566Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T21:17:36.129Z"
+      "processedAt": "2026-12-28T03:26:19.566Z"
     },
     {
       "code": "ZVxB8Iq",
@@ -33670,41 +33670,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T03:18:41.502Z",
+    "at": "2026-12-28T03:26:19.567Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T03:57:39.792Z",
-      "remainingMs": 2363313,
+      "remainingMs": 1901997,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T03:17:39.792Z",
         "nextAllowedAt": "2026-12-28T03:57:39.792Z",
-        "remainingMs": 2363313
+        "remainingMs": 1901997
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "zZFszp9",
-      "title": "طنز و لحظات خنده دار و غیرمنتظره",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
