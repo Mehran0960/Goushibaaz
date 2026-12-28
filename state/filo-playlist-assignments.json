@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T11:28:28.736Z",
+  "updatedAt": "2026-12-28T11:37:23.411Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29393,12 +29393,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 34,
-      "nextAttemptAt": "2026-12-28T11:26:28.215Z",
+      "attempts": 36,
+      "nextAttemptAt": "2026-12-28T17:37:23.410Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T05:26:28.215Z"
+      "processedAt": "2026-12-28T11:37:23.410Z"
     },
     {
       "code": "53v68cY",
@@ -33934,41 +33934,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T11:28:28.736Z",
+    "at": "2026-12-28T11:37:23.411Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T12:07:32.249Z",
-      "remainingMs": 2366965,
+      "remainingMs": 1830976,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T11:27:32.249Z",
         "nextAllowedAt": "2026-12-28T12:07:32.249Z",
-        "remainingMs": 2366965
+        "remainingMs": 1830976
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "QZ0oFHB",
-      "title": "کارتون گربه های بازیگوش",
-      "playlist": "حیوانات",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
