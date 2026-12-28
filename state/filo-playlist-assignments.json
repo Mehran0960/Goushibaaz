@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T11:17:40.218Z",
+  "updatedAt": "2026-12-28T11:28:28.736Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29602,12 +29602,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 34,
-      "nextAttemptAt": "2026-12-28T11:20:00.083Z",
+      "attempts": 36,
+      "nextAttemptAt": "2026-12-28T17:28:28.736Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T05:20:00.083Z"
+      "processedAt": "2026-12-28T11:28:28.736Z"
     },
     {
       "code": "Mjwx3XA",
@@ -33909,36 +33909,66 @@
       "playlistId": "1733772976070945",
       "lastError": null,
       "processedAt": "2026-12-28T10:47:59.504Z"
+    },
+    {
+      "code": "QZ0oFHB",
+      "title": "کارتون گربه های بازیگوش",
+      "description": "کارتون گربه های بازیگوش. گربه آشپز. انیمیشن کوتاه. گربه هوش مصنوعی. برنامه کودک آموزش آشپزی __ گربه آشپز _ گربه نارنجی، گربه هوش مصنوعی. سرگرمی. برنامه کودک\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کارتون گربه های بازیگوش . گربه آشپز . انیمیشن کوتاه . گربه هوش مصنوعی . برنامه کودک ، شاد",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T11:27:32.249Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798457252249,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "حیوانات",
+      "playlistId": "1729702540570702",
+      "lastError": null,
+      "processedAt": "2026-12-28T11:28:26.684Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T11:17:40.218Z",
-    "result": "no_pending_video",
+    "at": "2026-12-28T11:28:28.736Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T11:27:02.126Z",
-      "remainingMs": 581312,
+      "nextAllowedAt": "2026-12-28T12:07:32.249Z",
+      "remainingMs": 2366965,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T10:47:02.126Z",
-        "nextAllowedAt": "2026-12-28T11:27:02.126Z",
-        "remainingMs": 581312
+        "lastOperationAt": "2026-12-28T11:27:32.249Z",
+        "nextAllowedAt": "2026-12-28T12:07:32.249Z",
+        "remainingMs": 2366965
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "QZ0oFHB",
+      "title": "کارتون گربه های بازیگوش",
+      "playlist": "حیوانات",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
