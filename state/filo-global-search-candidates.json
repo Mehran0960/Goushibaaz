@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-28T18:14:43.664Z",
-  "trendsFetchedAt": "2026-12-28T18:14:11.642Z",
+  "updatedAt": "2026-12-28T18:34:38.226Z",
+  "trendsFetchedAt": "2026-12-28T18:34:05.141Z",
   "trends": [
     {
       "title": "تسلیت",
@@ -11,7 +11,7 @@
       ],
       "traffic": 5000,
       "publishedAt": "Mon, 28 Dec 2026 08:10:00 -0800",
-      "ageHours": 2.1
+      "ageHours": 2.4
     },
     {
       "title": "حسین مرعشی",
@@ -21,16 +21,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Mon, 28 Dec 2026 08:40:00 -0800",
-      "ageHours": 1.6
-    },
-    {
-      "title": "گازوئیل",
-      "keywords": [
-        "گازوئیل"
-      ],
-      "traffic": 500,
-      "publishedAt": "Mon, 28 Dec 2026 07:50:00 -0800",
-      "ageHours": 2.4
+      "ageHours": 1.9
     },
     {
       "title": "آیدا پناهنده",
@@ -40,7 +31,17 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 28 Dec 2026 09:30:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
+    },
+    {
+      "title": "هوای ارومیه",
+      "keywords": [
+        "هوای",
+        "ارومیه"
+      ],
+      "traffic": 200,
+      "publishedAt": "Mon, 28 Dec 2026 09:10:00 -0800",
+      "ageHours": 1.4
     },
     {
       "title": "مبلغ وام ازدواج ۱۴۰۶",
@@ -52,7 +53,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 28 Dec 2026 08:40:00 -0800",
-      "ageHours": 1.6
+      "ageHours": 1.9
     },
     {
       "title": "گلوب ساکر",
@@ -62,7 +63,16 @@
       ],
       "traffic": 200,
       "publishedAt": "Mon, 28 Dec 2026 08:20:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.2
+    },
+    {
+      "title": "فرعباسی",
+      "keywords": [
+        "فرعباسی"
+      ],
+      "traffic": 100,
+      "publishedAt": "Mon, 28 Dec 2026 10:10:00 -0800",
+      "ageHours": 0.4
     },
     {
       "title": "ناصر حجازی",
@@ -72,16 +82,6 @@
       ],
       "traffic": 100,
       "publishedAt": "Mon, 28 Dec 2026 09:30:00 -0800",
-      "ageHours": 0.7
-    },
-    {
-      "title": "هوای ارومیه",
-      "keywords": [
-        "هوای",
-        "ارومیه"
-      ],
-      "traffic": 100,
-      "publishedAt": "Mon, 28 Dec 2026 09:10:00 -0800",
       "ageHours": 1.1
     },
     {
@@ -92,7 +92,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Mon, 28 Dec 2026 09:00:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
       "title": "نیروگاه",
@@ -101,7 +101,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Mon, 28 Dec 2026 08:20:00 -0800",
-      "ageHours": 1.9
+      "ageHours": 2.2
     }
   ],
   "queries": {
@@ -18053,23 +18053,24 @@
     "پیام تسلیت فدراسیون": {
       "query": "پیام تسلیت فدراسیون",
       "normalized": "پیام تسلیت فدراسیون",
-      "nextPage": 7,
-      "complete": true,
+      "nextPage": 1,
+      "complete": false,
       "pagesFetched": 5,
       "videosSeen": 51,
       "createdAt": "2026-12-27T22:54:19.974Z",
-      "lastAttemptAt": "2026-12-27T22:54:48.806Z",
+      "lastAttemptAt": null,
       "lastError": null,
-      "trendTitle": "فدراسیون",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sun, 27 Dec 2026 11:00:00 -0800",
+      "trendTitle": "تسلیت",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Mon, 28 Dec 2026 08:10:00 -0800",
       "trendKeywords": [
-        "فدراسیون"
+        "تسلیت"
       ],
-      "lastTrendSeenAt": "2026-12-27T22:54:19.974Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
-      "completedAt": "2026-12-27T22:54:48.806Z"
+      "completedAt": "2026-12-27T22:54:48.806Z",
+      "refreshOnly": true
     },
     "ریاست شعبانی بهار در تیروکمان تمدید شد": {
       "query": "ریاست شعبانی‌بهار در تیروکمان تمدید شد",
@@ -22973,7 +22974,7 @@
         "گازوئیل"
       ],
       "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T17:35:41.679Z",
       "refreshOnly": false,
@@ -23037,7 +23038,7 @@
       "trendKeywords": [
         "تسلیت"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T17:55:01.892Z",
@@ -23061,7 +23062,7 @@
         "تسلیت"
       ],
       "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T17:55:01.892Z",
       "refreshOnly": false,
@@ -23084,7 +23085,7 @@
         "تسلیت"
       ],
       "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T17:55:01.892Z",
       "refreshOnly": false,
@@ -23135,7 +23136,7 @@
         "گازوئیل"
       ],
       "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T18:14:42.059Z",
       "refreshOnly": false,
@@ -23205,7 +23206,7 @@
       "trendKeywords": [
         "نیروگاه"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T18:14:42.063Z",
@@ -23229,7 +23230,7 @@
         "نیروگاه"
       ],
       "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T18:14:42.063Z",
       "refreshOnly": false,
@@ -23252,7 +23253,7 @@
         "نیروگاه"
       ],
       "lastTrendSeenAt": "2026-12-28T18:14:12.002Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T18:14:42.063Z",
       "refreshOnly": false,
@@ -23275,7 +23276,7 @@
         "گلوب",
         "ساکر"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T18:14:42.065Z",
@@ -23300,7 +23301,7 @@
         "ساکر"
       ],
       "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-28T18:14:42.065Z",
       "refreshOnly": false,
@@ -23373,12 +23374,12 @@
     "مبلغ وام ازدواج ۱۴۰۶": {
       "query": "مبلغ وام ازدواج ۱۴۰۶",
       "normalized": "مبلغ وام ازدواج ۱۴۰۶",
-      "nextPage": 7,
-      "complete": true,
+      "nextPage": 1,
+      "complete": false,
       "pagesFetched": 3,
       "videosSeen": 5,
       "createdAt": "2026-12-28T17:14:09.178Z",
-      "lastAttemptAt": "2026-12-28T17:14:41.279Z",
+      "lastAttemptAt": null,
       "lastError": null,
       "trendTitle": "مبلغ وام ازدواج ۱۴۰۶",
       "trendTraffic": 200,
@@ -23389,10 +23390,11 @@
         "ازدواج",
         "۱۴۰۶"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
-      "completedAt": "2026-12-28T17:14:41.279Z"
+      "completedAt": "2026-12-28T17:14:41.279Z",
+      "refreshOnly": true
     },
     "وام ازدواج در سال 1406 چقدر می شود": {
       "query": "وام ازدواج در سال 1406 چقدر می‌شود؟",
@@ -23414,19 +23416,19 @@
         "۱۴۰۶"
       ],
       "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-28T17:14:41.279Z"
     },
     "بانک مسکن صف انتظار وام ازدواج در بانک مسکن صفر شد": {
       "query": "بانک مسکن: صف انتظار وام ازدواج در بانک مسکن صفر شد",
       "normalized": "بانک مسکن صف انتظار وام ازدواج در بانک مسکن صفر شد",
-      "nextPage": 7,
-      "complete": true,
+      "nextPage": 1,
+      "complete": false,
       "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-28T17:14:09.178Z",
-      "lastAttemptAt": "2026-12-28T17:14:41.279Z",
+      "lastAttemptAt": null,
       "lastError": null,
       "trendTitle": "مبلغ وام ازدواج ۱۴۰۶",
       "trendTraffic": 200,
@@ -23437,32 +23439,34 @@
         "ازدواج",
         "۱۴۰۶"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
-      "completedAt": "2026-12-28T17:14:41.279Z"
+      "completedAt": "2026-12-28T17:14:41.279Z",
+      "refreshOnly": true
     },
     "رونالدو در گلوب ساکر امباپه بازیکن محبوب پسرم است به زودی من را در فیلم ها خواهید دید": {
       "query": "رونالدو در گلوب ساکر: امباپه بازیکن محبوب پسرم است، به‌زودی من را در فیلم‌ها خواهید دید",
       "normalized": "رونالدو در گلوب ساکر امباپه بازیکن محبوب پسرم است به زودی من را در فیلم ها خواهید دید",
-      "nextPage": 7,
-      "complete": true,
+      "nextPage": 1,
+      "complete": false,
       "pagesFetched": 2,
       "videosSeen": 0,
       "createdAt": "2026-12-28T17:14:09.178Z",
-      "lastAttemptAt": "2026-12-28T17:14:41.279Z",
+      "lastAttemptAt": null,
       "lastError": null,
       "trendTitle": "گلوب ساکر",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 28 Dec 2026 08:20:00 -0800",
       "trendKeywords": [
         "گلوب",
         "ساکر"
       ],
-      "lastTrendSeenAt": "2026-12-28T17:14:09.178Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
-      "completedAt": "2026-12-28T17:14:41.279Z"
+      "completedAt": "2026-12-28T17:14:41.279Z",
+      "refreshOnly": true
     },
     "حسین مرعشی": {
       "query": "حسین مرعشی",
@@ -23481,7 +23485,7 @@
         "حسین",
         "مرعشی"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T17:35:41.686Z"
@@ -23503,7 +23507,7 @@
         "حسین",
         "مرعشی"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T17:35:41.686Z"
@@ -23541,13 +23545,13 @@
       "lastAttemptAt": "2026-12-28T17:35:41.694Z",
       "lastError": null,
       "trendTitle": "هوای ارومیه",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 28 Dec 2026 09:10:00 -0800",
       "trendKeywords": [
         "هوای",
         "ارومیه"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T17:35:41.694Z"
@@ -23563,13 +23567,13 @@
       "lastAttemptAt": "2026-12-28T17:35:41.694Z",
       "lastError": null,
       "trendTitle": "هوای ارومیه",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 28 Dec 2026 09:10:00 -0800",
       "trendKeywords": [
         "هوای",
         "ارومیه"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T17:35:41.694Z"
@@ -23585,13 +23589,13 @@
       "lastAttemptAt": "2026-12-28T17:35:41.694Z",
       "lastError": null,
       "trendTitle": "هوای ارومیه",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Mon, 28 Dec 2026 09:10:00 -0800",
       "trendKeywords": [
         "هوای",
         "ارومیه"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T17:35:41.694Z"
@@ -23657,7 +23661,7 @@
         "حسین",
         "مرعشی"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T17:55:01.892Z"
@@ -23679,7 +23683,7 @@
         "آیدا",
         "پناهنده"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T17:55:01.900Z"
@@ -23745,7 +23749,7 @@
         "ناصر",
         "حجازی"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T17:55:01.909Z"
@@ -23767,7 +23771,7 @@
         "ناصر",
         "حجازی"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T17:55:01.909Z"
@@ -23789,7 +23793,7 @@
         "ناصر",
         "حجازی"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T17:55:01.909Z"
@@ -23811,7 +23815,7 @@
         "کوه",
         "کلنگ"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T17:55:01.914Z"
@@ -23855,7 +23859,7 @@
         "کوه",
         "کلنگ"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T17:55:01.914Z"
@@ -23877,7 +23881,7 @@
         "گازوئیل"
       ],
       "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-28T18:14:42.065Z"
     },
@@ -23898,7 +23902,7 @@
         "آیدا",
         "پناهنده"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T18:14:42.065Z"
@@ -23920,7 +23924,7 @@
         "آیدا",
         "پناهنده"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T18:14:42.066Z"
@@ -23942,7 +23946,7 @@
         "گلوب",
         "ساکر"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T18:14:42.066Z"
@@ -23964,10 +23968,146 @@
         "کوه",
         "کلنگ"
       ],
-      "lastTrendSeenAt": "2026-12-28T18:14:12.001Z",
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-28T18:14:42.066Z"
+    },
+    "مادر شهیدان خنکدار آسمانی شد": {
+      "query": "مادر شهیدان «خنکدار» آسمانی شد",
+      "normalized": "مادر شهیدان خنکدار آسمانی شد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-28T18:34:05.380Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "تسلیت",
+      "trendTraffic": 5000,
+      "trendPublishedAt": "Mon, 28 Dec 2026 08:10:00 -0800",
+      "trendKeywords": [
+        "تسلیت"
+      ],
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
+      "activeInLatestFeed": true
+    },
+    "تکلیف وام ازدواج ۱۴۰۶ چه شد متقاضیان در انتظار تصمیم مجلس": {
+      "query": "تکلیف وام ازدواج ۱۴۰۶ چه شد؟ متقاضیان در انتظار تصمیم مجلس",
+      "normalized": "تکلیف وام ازدواج ۱۴۰۶ چه شد متقاضیان در انتظار تصمیم مجلس",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-28T18:34:05.380Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "مبلغ وام ازدواج ۱۴۰۶",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Mon, 28 Dec 2026 08:40:00 -0800",
+      "trendKeywords": [
+        "مبلغ",
+        "وام",
+        "ازدواج",
+        "۱۴۰۶"
+      ],
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
+      "activeInLatestFeed": true
+    },
+    "فرعباسی": {
+      "query": "فرعباسی",
+      "normalized": "فرعباسی",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-28T18:34:05.380Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "فرعباسی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 28 Dec 2026 10:10:00 -0800",
+      "trendKeywords": [
+        "فرعباسی"
+      ],
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
+      "activeInLatestFeed": true
+    },
+    "نیکفر سپاهان در دو پست به دنبال بازیکن است": {
+      "query": "نیکفر: سپاهان در دو پست به دنبال بازیکن است",
+      "normalized": "نیکفر سپاهان در دو پست به دنبال بازیکن است",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-28T18:34:05.380Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "فرعباسی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 28 Dec 2026 10:10:00 -0800",
+      "trendKeywords": [
+        "فرعباسی"
+      ],
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
+      "activeInLatestFeed": true
+    },
+    "مدیرعامل سپاهان دروازه تیمش را قفل زد": {
+      "query": "مدیرعامل سپاهان، دروازه تیمش را قفل زد!",
+      "normalized": "مدیرعامل سپاهان دروازه تیمش را قفل زد",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-28T18:34:05.380Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "فرعباسی",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 28 Dec 2026 10:10:00 -0800",
+      "trendKeywords": [
+        "فرعباسی"
+      ],
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
+      "activeInLatestFeed": true
+    },
+    "مهار آتش سوزی در سوله متروکه نیروگاه برق بعثت": {
+      "query": "مهار آتش‌سوزی در سوله متروکه نیروگاه برق بعثت",
+      "normalized": "مهار آتش سوزی در سوله متروکه نیروگاه برق بعثت",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-28T18:34:05.380Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "نیروگاه",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 28 Dec 2026 08:20:00 -0800",
+      "trendKeywords": [
+        "نیروگاه"
+      ],
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
+      "activeInLatestFeed": true
+    },
+    "آتش سوزی در نیروگاه بعثت تهران جزئیات": {
+      "query": "آتش‌سوزی در نیروگاه بعثت تهران+ جزئیات",
+      "normalized": "آتش سوزی در نیروگاه بعثت تهران جزئیات",
+      "nextPage": 1,
+      "complete": false,
+      "pagesFetched": 0,
+      "videosSeen": 0,
+      "createdAt": "2026-12-28T18:34:05.380Z",
+      "lastAttemptAt": null,
+      "lastError": null,
+      "trendTitle": "نیروگاه",
+      "trendTraffic": 100,
+      "trendPublishedAt": "Mon, 28 Dec 2026 08:20:00 -0800",
+      "trendKeywords": [
+        "نیروگاه"
+      ],
+      "lastTrendSeenAt": "2026-12-28T18:34:05.380Z",
+      "activeInLatestFeed": true
     }
   },
   "items": {
