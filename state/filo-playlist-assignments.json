@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T10:37:27.890Z",
+  "updatedAt": "2026-12-28T10:48:01.478Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30381,12 +30381,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 34,
-      "nextAttemptAt": "2026-12-28T10:39:28.067Z",
+      "attempts": 36,
+      "nextAttemptAt": "2026-12-28T16:48:01.478Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T04:39:28.067Z"
+      "processedAt": "2026-12-28T10:48:01.478Z"
     },
     {
       "code": "GzVK0hM",
@@ -33887,37 +33887,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-28T10:07:43.013Z"
+    },
+    {
+      "code": "T4DswRL",
+      "title": "پایان بازی ترسناک در را قفل کن",
+      "description": "در این ویدئو با قسمت هیجان‌انگیز و پایانی بازی ترسناک در را قفل کن همراه محمد زیرو هستیم تا با تمام رازهای این بازی روبرو شویم\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "پایان بازی ترسناک در را قفل کن",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T10:47:02.126Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798454822126,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "ترسناک",
+      "playlistId": "1733772976070945",
+      "lastError": null,
+      "processedAt": "2026-12-28T10:47:59.504Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T10:37:27.890Z",
+    "at": "2026-12-28T10:48:01.478Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T10:46:35.579Z",
-      "remainingMs": 569835,
+      "nextAllowedAt": "2026-12-28T11:27:02.126Z",
+      "remainingMs": 2363460,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T10:06:35.579Z",
-        "nextAllowedAt": "2026-12-28T10:46:35.579Z",
-        "remainingMs": 569835
+        "lastOperationAt": "2026-12-28T10:47:02.126Z",
+        "nextAllowedAt": "2026-12-28T11:27:02.126Z",
+        "remainingMs": 2363460
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "T4DswRL",
+      "title": "پایان بازی ترسناک در را قفل کن",
+      "playlist": "ترسناک",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
