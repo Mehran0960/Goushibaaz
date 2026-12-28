@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T14:50:59.368Z",
+  "updatedAt": "2026-12-28T14:57:23.067Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26847,12 +26847,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 36,
-      "nextAttemptAt": "2026-12-28T14:46:45.623Z",
+      "attempts": 38,
+      "nextAttemptAt": "2026-12-28T20:57:23.067Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T08:46:45.623Z"
+      "processedAt": "2026-12-28T14:57:23.067Z"
     },
     {
       "code": "db9Dv14",
@@ -34044,22 +34044,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T14:50:59.368Z",
+    "at": "2026-12-28T14:57:23.067Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T15:30:06.805Z",
-      "remainingMs": 2370192,
+      "remainingMs": 1985806,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -34068,17 +34068,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T14:50:06.805Z",
         "nextAllowedAt": "2026-12-28T15:30:06.805Z",
-        "remainingMs": 2370192
+        "remainingMs": 1985806
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "AWc2Vne",
-      "title": "شکم گردی آشپزی شورت ویدیو آشپزی",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
