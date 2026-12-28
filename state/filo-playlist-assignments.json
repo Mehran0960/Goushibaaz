@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T08:42:43.823Z",
+  "updatedAt": "2026-12-28T08:46:45.623Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26847,12 +26847,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 34,
-      "nextAttemptAt": "2026-12-28T08:38:30.557Z",
+      "attempts": 36,
+      "nextAttemptAt": "2026-12-28T14:46:45.623Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T02:38:30.557Z"
+      "processedAt": "2026-12-28T08:46:45.623Z"
     },
     {
       "code": "db9Dv14",
@@ -33846,22 +33846,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T08:42:43.823Z",
+    "at": "2026-12-28T08:46:45.623Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-28T09:21:33.882Z",
-      "remainingMs": 2354529,
+      "remainingMs": 2108749,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -33870,17 +33870,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-28T08:41:33.882Z",
         "nextAllowedAt": "2026-12-28T09:21:33.882Z",
-        "remainingMs": 2354529
+        "remainingMs": 2108749
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "mzEv4T4",
-      "title": "کارتون طنز ننه پیرزن کدوی قل قله زن قسمت اول",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
