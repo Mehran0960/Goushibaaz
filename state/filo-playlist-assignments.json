@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T12:37:46.482Z",
+  "updatedAt": "2026-12-28T12:49:37.929Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28082,12 +28082,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 34,
-      "nextAttemptAt": "2026-12-28T12:40:54.749Z",
+      "attempts": 36,
+      "nextAttemptAt": "2026-12-28T18:49:37.928Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T06:40:54.749Z"
+      "processedAt": "2026-12-28T12:49:37.928Z"
     },
     {
       "code": "n2Bqjaa",
@@ -33953,36 +33953,66 @@
       "playlistId": "1729629885389108",
       "lastError": null,
       "processedAt": "2026-12-28T12:08:58.899Z"
+    },
+    {
+      "code": "wewZgwT",
+      "title": "ببین داره چیکار میکنهه وایی! کارتون هوش مصنوعی کیک",
+      "description": "انیمیشن های داستانی کارتون انیمیشن بچه رئیس کودک\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "ببین داره چیکار میکنهه وایی ! کارتون هوش مصنوعی کیک خامه ای",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T12:48:40.494Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798462120494,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-28T12:49:35.463Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T12:37:46.482Z",
-    "result": "no_pending_video",
+    "at": "2026-12-28T12:49:37.929Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T12:48:04.567Z",
-      "remainingMs": 636930,
+      "nextAllowedAt": "2026-12-28T13:28:40.494Z",
+      "remainingMs": 2366747,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T12:08:04.567Z",
-        "nextAllowedAt": "2026-12-28T12:48:04.567Z",
-        "remainingMs": 636930
+        "lastOperationAt": "2026-12-28T12:48:40.494Z",
+        "nextAllowedAt": "2026-12-28T13:28:40.494Z",
+        "remainingMs": 2366747
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "wewZgwT",
+      "title": "ببین داره چیکار میکنهه وایی! کارتون هوش مصنوعی کیک",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
