@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T03:46:22.402Z",
+  "updatedAt": "2026-12-28T03:59:01.379Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26676,12 +26676,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 32,
-      "nextAttemptAt": "2026-12-28T03:49:11.859Z",
+      "attempts": 34,
+      "nextAttemptAt": "2026-12-28T09:59:01.379Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-27T21:49:11.859Z"
+      "processedAt": "2026-12-28T03:59:01.379Z"
     },
     {
       "code": "g3Mu4SU",
@@ -33667,37 +33667,66 @@
       "playlistId": "1729629885389108",
       "lastError": null,
       "processedAt": "2026-12-28T03:18:39.362Z"
+    },
+    {
+      "code": "vrS7047",
+      "title": "چالش هیجان انگیز و مسابقه ای در بازی جی تی ای شش",
+      "description": "یه مسابقه نفس‌گیر و پر از هیجان که توی اون هر کی دیرتر به مقصد برسه واقعاً بازنده است! تماشای این چالش گیم‌پلی پر از استرس و خنده رو از دست نده پلی\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "چالش هیجان انگیز و مسابقه ای در بازی جی تی ای شش",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T03:58:06.229Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798430286229,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-28T03:58:59.456Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T03:46:22.402Z",
+    "at": "2026-12-28T03:59:01.379Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T03:57:39.792Z",
-      "remainingMs": 698510,
+      "nextAllowedAt": "2026-12-28T04:38:06.229Z",
+      "remainingMs": 2366729,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T03:17:39.792Z",
-        "nextAllowedAt": "2026-12-28T03:57:39.792Z",
-        "remainingMs": 698510
+        "lastOperationAt": "2026-12-28T03:58:06.229Z",
+        "nextAllowedAt": "2026-12-28T04:38:06.229Z",
+        "remainingMs": 2366729
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "vrS7047",
+      "title": "چالش هیجان انگیز و مسابقه ای در بازی جی تی ای شش",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
