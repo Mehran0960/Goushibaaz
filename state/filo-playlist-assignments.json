@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T16:06:28.216Z",
+  "updatedAt": "2026-12-28T16:18:46.485Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26676,12 +26676,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 36,
-      "nextAttemptAt": "2026-12-28T16:07:45.224Z",
+      "attempts": 38,
+      "nextAttemptAt": "2026-12-28T22:18:46.485Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T10:07:45.224Z"
+      "processedAt": "2026-12-28T16:18:46.485Z"
     },
     {
       "code": "g3Mu4SU",
@@ -34063,36 +34063,66 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-28T15:31:53.310Z"
+    },
+    {
+      "code": "doaA6x0",
+      "title": "تکنولوژی در خدمت سالمندان",
+      "description": "این بزرگواران خیلی ساده و راحت مشکلشان را حل کردند\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "تکنولوژی در خدمت سالمندان",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T16:17:19.778Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798474639778,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "علم و فناوری",
+      "playlistId": "1729832782454649",
+      "lastError": null,
+      "processedAt": "2026-12-28T16:18:43.914Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T16:06:28.216Z",
-    "result": "no_pending_video",
+    "at": "2026-12-28T16:18:46.485Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T16:10:38.246Z",
-      "remainingMs": 268535,
+      "nextAllowedAt": "2026-12-28T16:57:19.778Z",
+      "remainingMs": 2338509,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T15:30:38.246Z",
-        "nextAllowedAt": "2026-12-28T16:10:38.246Z",
-        "remainingMs": 268535
+        "lastOperationAt": "2026-12-28T16:17:19.778Z",
+        "nextAllowedAt": "2026-12-28T16:57:19.778Z",
+        "remainingMs": 2338509
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "doaA6x0",
+      "title": "تکنولوژی در خدمت سالمندان",
+      "playlist": "علم و فناوری",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
