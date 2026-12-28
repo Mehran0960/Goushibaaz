@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-28T18:46:48.083Z",
+  "updatedAt": "2026-12-28T19:00:13.703Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28082,12 +28082,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 36,
-      "nextAttemptAt": "2026-12-28T18:49:37.928Z",
+      "attempts": 38,
+      "nextAttemptAt": "2026-12-29T01:00:13.703Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T12:49:37.928Z"
+      "processedAt": "2026-12-28T19:00:13.703Z"
     },
     {
       "code": "n2Bqjaa",
@@ -34151,37 +34151,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-28T18:19:44.228Z"
+    },
+    {
+      "code": "6Xu9K9B",
+      "title": "فیلم ساب کن فیلم ساب کن",
+      "description": "فیلم ساب کن فیلم ساب کن فیلم ساب کن\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "فیلم ساب کن😉😉😉فیلم ساب کن😉😉😉",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-28T18:59:19.586Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798484359586,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-28T19:00:11.462Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T18:46:48.083Z",
+    "at": "2026-12-28T19:00:13.703Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-28T18:58:50.918Z",
-      "remainingMs": 746563,
+      "nextAllowedAt": "2026-12-28T19:39:19.586Z",
+      "remainingMs": 2370535,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T18:18:50.918Z",
-        "nextAllowedAt": "2026-12-28T18:58:50.918Z",
-        "remainingMs": 746563
+        "lastOperationAt": "2026-12-28T18:59:19.586Z",
+        "nextAllowedAt": "2026-12-28T19:39:19.586Z",
+        "remainingMs": 2370535
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "6Xu9K9B",
+      "title": "فیلم ساب کن فیلم ساب کن",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
