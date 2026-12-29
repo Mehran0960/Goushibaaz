@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T12:20:41.801Z",
+  "updatedAt": "2026-12-29T12:26:12.765Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26638,12 +26638,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 42,
-      "nextAttemptAt": "2026-12-29T12:23:35.955Z",
+      "attempts": 44,
+      "nextAttemptAt": "2026-12-29T18:26:12.764Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T06:23:35.955Z"
+      "processedAt": "2026-12-29T12:26:12.764Z"
     },
     {
       "code": "zHgCBo4",
@@ -34726,22 +34726,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T12:20:41.801Z",
-    "result": "processed_videos",
+    "at": "2026-12-29T12:26:12.765Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 0,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 22,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-29T12:59:34.349Z",
-      "remainingMs": 2358642,
+      "remainingMs": 2022939,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -34750,16 +34750,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-29T12:19:34.349Z",
         "nextAllowedAt": "2026-12-29T12:59:34.349Z",
-        "remainingMs": 2358642
+        "remainingMs": 2022939
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "gFT6j9F",
-      "title": "هنر کباب پزی و مهارت در آشپزی ترکی",
-      "playlist": "متفرقه",
-      "status": "assigned",
-      "reason": null
-    }
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
