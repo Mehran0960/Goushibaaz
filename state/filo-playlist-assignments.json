@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T10:46:10.769Z",
+  "updatedAt": "2026-12-29T10:59:36.940Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26733,12 +26733,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 42,
-      "nextAttemptAt": "2026-12-29T10:46:19.886Z",
+      "attempts": 44,
+      "nextAttemptAt": "2026-12-29T16:59:36.940Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T04:46:19.887Z"
+      "processedAt": "2026-12-29T10:59:36.940Z"
     },
     {
       "code": "IstqGi7",
@@ -34657,37 +34657,66 @@
       "playlistId": "1732908105412314",
       "lastError": null,
       "processedAt": "2026-12-29T10:18:58.184Z"
+    },
+    {
+      "code": "IJSY7rp",
+      "title": "طنز خنده دار شوخی هوش مصنوعی با رپر ها",
+      "description": "این ویدئو دربارهٔ «طنز خنده دار شوخی هوش مصنوعی با رپر ها 😂💫» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلیپ طنز خنده دار😂🤣شوخی هوش مصنوعی با رپر ها😂💫",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T10:58:29.667Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798541909667,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
+      "lastError": null,
+      "processedAt": "2026-12-29T10:59:34.024Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T10:46:10.769Z",
+    "at": "2026-12-29T10:59:36.940Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T10:57:58.983Z",
-      "remainingMs": 731433,
+      "nextAllowedAt": "2026-12-29T11:38:29.667Z",
+      "remainingMs": 2361444,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T10:17:58.983Z",
-        "nextAllowedAt": "2026-12-29T10:57:58.983Z",
-        "remainingMs": 731433
+        "lastOperationAt": "2026-12-29T10:58:29.667Z",
+        "nextAllowedAt": "2026-12-29T11:38:29.667Z",
+        "remainingMs": 2361444
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "IJSY7rp",
+      "title": "طنز خنده دار شوخی هوش مصنوعی با رپر ها",
+      "playlist": "طنز و سرگرمی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
