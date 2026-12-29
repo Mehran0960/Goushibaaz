@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T03:17:46.850Z",
+  "updatedAt": "2026-12-29T03:22:42.903Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27170,12 +27170,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 40,
-      "nextAttemptAt": "2026-12-29T03:04:58.326Z",
+      "attempts": 42,
+      "nextAttemptAt": "2026-12-29T09:22:42.903Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T21:04:58.326Z"
+      "processedAt": "2026-12-29T03:22:42.903Z"
     },
     {
       "code": "7Spvvxf",
@@ -34423,39 +34423,58 @@
       "sourceTitle": "آموزش ساده اصلاح و کوتاه کردن چتری مو",
       "sourceDescription": "",
       "submittedAt": "2026-12-29T03:17:06.455Z",
-      "createdAtRaw": "",
+      "createdAtRaw": "5 دقیقه پیش",
       "priorityMs": 1798514226455,
       "sourceOrder": null,
       "sources": [
-        "native-ledger"
+        "native-ledger",
+        "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "آموزشی",
+      "playlistId": "1732908105412314",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-29T03:22:41.065Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T03:17:46.850Z",
-    "result": "skipped_publisher_active",
-    "inventoryComplete": false,
-    "accountPagesScanned": 0,
-    "accountRowsSeen": 0,
+    "at": "2026-12-29T03:22:42.903Z",
+    "result": "failed_open_for_publication",
+    "inventoryComplete": true,
+    "accountPagesScanned": 1,
+    "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 23,
-    "queuedAfter": 23,
-    "assignedThisRun": 0,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "activePublisherRuns": [
-      {
-        "id": 52436613138,
-        "status": "queued",
-        "createdAt": "2026-12-29T02:53:40Z"
+    "publicationWindow": {
+      "pause": false,
+      "reason": "publication_not_due_yet",
+      "nextAllowedAt": "2026-12-29T03:57:06.455Z",
+      "remainingMs": 2085868,
+      "cadence": {
+        "allowed": false,
+        "status": "publication_cooldown",
+        "todayCount": 35,
+        "maxDaily": 36,
+        "minGapMs": 2400000,
+        "lastOperationAt": "2026-12-29T03:17:06.455Z",
+        "nextAllowedAt": "2026-12-29T03:57:06.455Z",
+        "remainingMs": 2085868
       }
-    ]
+    },
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "8smuFwb",
+      "title": "آموزش ساده اصلاح و کوتاه کردن چتری مو",
+      "playlist": "آموزشی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
