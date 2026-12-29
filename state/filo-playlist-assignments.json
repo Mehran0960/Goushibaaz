@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T13:41:30.199Z",
+  "updatedAt": "2026-12-29T13:46:29.351Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29279,12 +29279,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 42,
-      "nextAttemptAt": "2026-12-29T13:36:42.206Z",
+      "attempts": 44,
+      "nextAttemptAt": "2026-12-29T19:46:29.351Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T07:36:42.207Z"
+      "processedAt": "2026-12-29T13:46:29.351Z"
     },
     {
       "code": "68uPiv6",
@@ -34770,22 +34770,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T13:41:30.199Z",
+    "at": "2026-12-29T13:46:29.351Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-29T14:20:32.366Z",
-      "remainingMs": 2366680,
+      "remainingMs": 2064759,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -34794,17 +34794,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-29T13:40:32.366Z",
         "nextAllowedAt": "2026-12-29T14:20:32.366Z",
-        "remainingMs": 2366680
+        "remainingMs": 2064759
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "Ay0YzHz",
-      "title": "مستربیسا قسمت،جدید چالش بازی سرگرمی مسابقه",
-      "playlist": "بازی بازی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
