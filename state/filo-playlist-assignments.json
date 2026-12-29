@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T06:16:10.113Z",
+  "updatedAt": "2026-12-29T06:23:35.955Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26638,12 +26638,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 40,
-      "nextAttemptAt": "2026-12-29T04:57:34.168Z",
+      "attempts": 42,
+      "nextAttemptAt": "2026-12-29T12:23:35.955Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T22:57:34.168Z"
+      "processedAt": "2026-12-29T06:23:35.955Z"
     },
     {
       "code": "zHgCBo4",
@@ -34489,19 +34489,20 @@
       "sourceTitle": "آموزش مهارت های کاربردی و جذاب",
       "sourceDescription": "",
       "submittedAt": "2026-12-29T05:27:32.460Z",
-      "createdAtRaw": "",
+      "createdAtRaw": "نیم ساعت پیش",
       "priorityMs": 1798522052460,
       "sourceOrder": null,
       "sources": [
-        "native-ledger"
+        "native-ledger",
+        "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "آموزشی",
+      "playlistId": "1732908105412314",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-29T06:23:33.754Z"
     },
     {
       "code": "ry0MEHh",
@@ -34510,39 +34511,58 @@
       "sourceTitle": "سه روش کسب درآمد از بازی ایفوتبال",
       "sourceDescription": "",
       "submittedAt": "2026-12-29T06:08:04.789Z",
-      "createdAtRaw": "",
+      "createdAtRaw": "یک ربع پیش",
       "priorityMs": 1798524484789,
       "sourceOrder": null,
       "sources": [
-        "native-ledger"
+        "native-ledger",
+        "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "ورزشی",
+      "playlistId": "1730225626473283",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-29T06:23:31.054Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T06:16:10.113Z",
-    "result": "skipped_publisher_active",
-    "inventoryComplete": false,
-    "accountPagesScanned": 0,
-    "accountRowsSeen": 0,
+    "at": "2026-12-29T06:23:35.955Z",
+    "result": "failed_open_for_publication",
+    "inventoryComplete": true,
+    "accountPagesScanned": 1,
+    "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 24,
-    "queuedAfter": 24,
-    "assignedThisRun": 0,
+    "queuedAfter": 22,
+    "assignedThisRun": 2,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "activePublisherRuns": [
-      {
-        "id": 52457367779,
-        "status": "queued",
-        "createdAt": "2026-12-29T05:33:40Z"
+    "publicationWindow": {
+      "pause": false,
+      "reason": "publication_not_due_yet",
+      "nextAllowedAt": "2026-12-29T06:48:04.789Z",
+      "remainingMs": 1496560,
+      "cadence": {
+        "allowed": false,
+        "status": "publication_cooldown",
+        "todayCount": 35,
+        "maxDaily": 36,
+        "minGapMs": 2400000,
+        "lastOperationAt": "2026-12-29T06:08:04.789Z",
+        "nextAllowedAt": "2026-12-29T06:48:04.789Z",
+        "remainingMs": 1496560
       }
-    ]
+    },
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "rJFXbpm",
+      "title": "آموزش مهارت های کاربردی و جذاب",
+      "playlist": "آموزشی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
