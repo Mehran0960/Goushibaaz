@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T13:26:26.353Z",
+  "updatedAt": "2026-12-29T13:41:30.199Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29203,12 +29203,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 42,
-      "nextAttemptAt": "2026-12-29T13:30:01.831Z",
+      "attempts": 44,
+      "nextAttemptAt": "2026-12-29T19:41:30.199Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T07:30:01.831Z"
+      "processedAt": "2026-12-29T13:41:30.199Z"
     },
     {
       "code": "CRYszU4",
@@ -34745,37 +34745,66 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-29T13:01:03.510Z"
+    },
+    {
+      "code": "Ay0YzHz",
+      "title": "مستربیسا قسمت،جدید چالش بازی سرگرمی مسابقه",
+      "description": "مستربیسا/قسمت،جدید/چالش/بازی/سرگرمی/مسابقه\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "مستربیست(قسمت جدید)/دوبله فارسی/فصل ۳ مسابقات بیست گیمز؛قهرمانان جهان(قسمت ۳)",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T13:40:32.366Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798551632366,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-29T13:41:27.906Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T13:26:26.353Z",
+    "at": "2026-12-29T13:41:30.199Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T13:40:04.203Z",
-      "remainingMs": 839874,
+      "nextAllowedAt": "2026-12-29T14:20:32.366Z",
+      "remainingMs": 2366680,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T13:00:04.203Z",
-        "nextAllowedAt": "2026-12-29T13:40:04.203Z",
-        "remainingMs": 839874
+        "lastOperationAt": "2026-12-29T13:40:32.366Z",
+        "nextAllowedAt": "2026-12-29T14:20:32.366Z",
+        "remainingMs": 2366680
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "Ay0YzHz",
+      "title": "مستربیسا قسمت،جدید چالش بازی سرگرمی مسابقه",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
