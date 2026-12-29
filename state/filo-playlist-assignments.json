@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T09:26:15.905Z",
+  "updatedAt": "2026-12-29T09:38:44.140Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26847,12 +26847,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 42,
-      "nextAttemptAt": "2026-12-29T09:24:57.180Z",
+      "attempts": 44,
+      "nextAttemptAt": "2026-12-29T15:38:44.139Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T03:24:57.180Z"
+      "processedAt": "2026-12-29T09:38:44.139Z"
     },
     {
       "code": "db9Dv14",
@@ -34613,37 +34613,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-29T08:58:51.745Z"
+    },
+    {
+      "code": "3X5w8I7",
+      "title": "موسیقی عشق اینستاگرام معشوق",
+      "description": "موسیقی • عشق • اینستاگرام • معشوق موسیقی • عشق • اینستاگرام • معشوق\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "موسیقی • عشق • اینستاگرام • معشوق",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T09:37:37.204Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798537057204,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-29T09:38:42.041Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T09:26:15.905Z",
+    "at": "2026-12-29T09:38:44.140Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T09:37:11.171Z",
-      "remainingMs": 676799,
+      "nextAllowedAt": "2026-12-29T10:17:37.204Z",
+      "remainingMs": 2357906,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T08:57:11.171Z",
-        "nextAllowedAt": "2026-12-29T09:37:11.171Z",
-        "remainingMs": 676799
+        "lastOperationAt": "2026-12-29T09:37:37.204Z",
+        "nextAllowedAt": "2026-12-29T10:17:37.204Z",
+        "remainingMs": 2357906
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "3X5w8I7",
+      "title": "موسیقی عشق اینستاگرام معشوق",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
