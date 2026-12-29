@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T03:58:37.270Z",
+  "updatedAt": "2026-12-29T04:06:26.988Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26885,12 +26885,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 40,
-      "nextAttemptAt": "2026-12-29T03:46:13.372Z",
+      "attempts": 42,
+      "nextAttemptAt": "2026-12-29T10:06:26.988Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T21:46:13.372Z"
+      "processedAt": "2026-12-29T04:06:26.988Z"
     },
     {
       "code": "ZVxB8Iq",
@@ -34452,32 +34452,32 @@
         "native-ledger",
         "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "آموزشی",
+      "playlistId": "1732908105412314",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-29T04:06:24.979Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T03:58:37.270Z",
-    "result": "skipped_publisher_active_before_write",
+    "at": "2026-12-29T04:06:26.988Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 23,
-    "queuedAfter": 2,
-    "assignedThisRun": 0,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-29T04:37:37.991Z",
-      "remainingMs": 2361182,
+      "remainingMs": 1893978,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -34486,16 +34486,17 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-29T03:57:37.991Z",
         "nextAllowedAt": "2026-12-29T04:37:37.991Z",
-        "remainingMs": 2361182
+        "remainingMs": 1893978
       }
     },
     "playlistCount": 30,
-    "activePublisherRuns": [
-      {
-        "id": 52445052107,
-        "status": "in_progress",
-        "createdAt": "2026-12-29T03:58:16Z"
-      }
-    ]
+    "lastVideo": {
+      "code": "CiKa2KX",
+      "title": "شما می توان یک آشپزی خوب باشید",
+      "playlist": "آموزشی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
