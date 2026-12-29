@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T21:52:04.101Z",
+  "updatedAt": "2026-12-29T21:57:43.548Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26847,12 +26847,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 46,
-      "nextAttemptAt": "2026-12-29T21:43:07.216Z",
+      "attempts": 48,
+      "nextAttemptAt": "2026-12-30T03:57:43.547Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T15:43:07.216Z"
+      "processedAt": "2026-12-29T21:57:43.548Z"
     },
     {
       "code": "db9Dv14",
@@ -35034,13 +35034,13 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T21:52:04.101Z",
+    "at": "2026-12-29T21:57:43.548Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
@@ -35049,7 +35049,7 @@
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-29T22:30:51.959Z",
-      "remainingMs": 2350788,
+      "remainingMs": 2009078,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -35058,10 +35058,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-29T21:50:51.959Z",
         "nextAllowedAt": "2026-12-29T22:30:51.959Z",
-        "remainingMs": 2350788
+        "remainingMs": 2009078
       }
     },
     "playlistCount": 30,
-    "error": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    allow_download: false,\n    can_republish: false,\n+   category_id: '9',\n-   category_id: '0',\n    description: 'آهنگ ایچرم آرکا داش با اجرای بی‌نظیر عدنان شانسس\\n' +\n      '\\n' +\n      '👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.',\n    has_comment: true,\n    id: '1746629036760975',\n"
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
