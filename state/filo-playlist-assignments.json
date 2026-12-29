@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T07:56:42.889Z",
+  "updatedAt": "2026-12-29T08:10:28.836Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28082,12 +28082,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 40,
-      "nextAttemptAt": "2026-12-29T07:11:26.319Z",
+      "attempts": 42,
+      "nextAttemptAt": "2026-12-29T14:10:28.836Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T01:11:26.319Z"
+      "processedAt": "2026-12-29T08:10:28.836Z"
     },
     {
       "code": "n2Bqjaa",
@@ -34569,37 +34569,66 @@
       "playlistId": "1735667096486224",
       "lastError": null,
       "processedAt": "2026-12-29T07:29:59.647Z"
+    },
+    {
+      "code": "E4Lrl5F",
+      "title": "کلیپ کودکانه آموزش حرف خوب زدن",
+      "description": "کلیپ بسیار بسیار بسیار بسیار بسیار بسیار بسیار بسیار جذاب و دیدنی و خفن و پر مخاطب از کلیپ کودکانه آموزش حرف خوب زدن\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلیپ کودکانه آموزش حرف خوب زدن",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T08:09:30.010Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798531770010,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "آموزشی",
+      "playlistId": "1732908105412314",
+      "lastError": null,
+      "processedAt": "2026-12-29T08:10:26.546Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T07:56:42.889Z",
+    "at": "2026-12-29T08:10:28.836Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T08:09:01.189Z",
-      "remainingMs": 760516,
+      "nextAllowedAt": "2026-12-29T08:49:30.010Z",
+      "remainingMs": 2365873,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T07:29:01.189Z",
-        "nextAllowedAt": "2026-12-29T08:09:01.189Z",
-        "remainingMs": 760516
+        "lastOperationAt": "2026-12-29T08:09:30.010Z",
+        "nextAllowedAt": "2026-12-29T08:49:30.010Z",
+        "remainingMs": 2365873
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "E4Lrl5F",
+      "title": "کلیپ کودکانه آموزش حرف خوب زدن",
+      "playlist": "آموزشی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
