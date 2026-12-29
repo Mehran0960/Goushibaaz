@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T07:16:35.939Z",
+  "updatedAt": "2026-12-29T07:30:01.831Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29203,12 +29203,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 40,
-      "nextAttemptAt": "2026-12-29T06:30:53.051Z",
+      "attempts": 42,
+      "nextAttemptAt": "2026-12-29T13:30:01.831Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T00:30:53.051Z"
+      "processedAt": "2026-12-29T07:30:01.831Z"
     },
     {
       "code": "CRYszU4",
@@ -34547,37 +34547,66 @@
       "playlistId": "1732862023354366",
       "lastError": null,
       "processedAt": "2026-12-29T06:49:32.915Z"
+    },
+    {
+      "code": "PtqppPx",
+      "title": "حمله به خودروی حامل چند شهروند ایرانی در عراق",
+      "description": "فیلم حمله به خودروی حامل چند شهروند ایرانی در عراق.mp4\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "فیلم حمله به خودروی حامل چند شهروند ایرانی در عراق.mp4",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T07:29:01.189Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798529341189,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "وسیله نقلیه",
+      "playlistId": "1735667096486224",
+      "lastError": null,
+      "processedAt": "2026-12-29T07:29:59.647Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T07:16:35.939Z",
+    "at": "2026-12-29T07:30:01.831Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T07:28:34.606Z",
-      "remainingMs": 738200,
+      "nextAllowedAt": "2026-12-29T08:09:01.189Z",
+      "remainingMs": 2363454,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T06:48:34.606Z",
-        "nextAllowedAt": "2026-12-29T07:28:34.606Z",
-        "remainingMs": 738200
+        "lastOperationAt": "2026-12-29T07:29:01.189Z",
+        "nextAllowedAt": "2026-12-29T08:09:01.189Z",
+        "remainingMs": 2363454
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "PtqppPx",
+      "title": "حمله به خودروی حامل چند شهروند ایرانی در عراق",
+      "playlist": "وسیله نقلیه",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
