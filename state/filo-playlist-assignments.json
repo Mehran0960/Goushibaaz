@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T20:30:57.936Z",
+  "updatedAt": "2026-12-29T20:35:40.996Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28082,12 +28082,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 44,
-      "nextAttemptAt": "2026-12-29T20:22:08.064Z",
+      "attempts": 46,
+      "nextAttemptAt": "2026-12-30T02:35:40.995Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T14:22:08.064Z"
+      "processedAt": "2026-12-29T20:35:40.995Z"
     },
     {
       "code": "n2Bqjaa",
@@ -34990,22 +34990,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T20:30:57.936Z",
+    "at": "2026-12-29T20:35:40.996Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-29T21:09:55.603Z",
-      "remainingMs": 2362911,
+      "remainingMs": 2075339,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -35014,17 +35014,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-29T20:29:55.603Z",
         "nextAllowedAt": "2026-12-29T21:09:55.603Z",
-        "remainingMs": 2362911
+        "remainingMs": 2075339
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "IMcDiUf",
-      "title": "«نازنین بیوتی»؛ مسابقه آشپزی،با دهن بسته؛دخترها،vs پسرها",
-      "playlist": "بازی بازی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
