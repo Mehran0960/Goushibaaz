@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T14:46:23.337Z",
+  "updatedAt": "2026-12-29T15:02:38.151Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27474,12 +27474,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 44,
-      "nextAttemptAt": "2026-12-29T14:58:53.795Z",
+      "attempts": 46,
+      "nextAttemptAt": "2026-12-29T21:02:38.151Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T08:58:53.796Z"
+      "processedAt": "2026-12-29T15:02:38.151Z"
     },
     {
       "code": "24GZqX2",
@@ -34789,36 +34789,66 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-29T14:22:05.500Z"
+    },
+    {
+      "code": "beZfEn1",
+      "title": "«میلاد وان اس تی»؛ چاقوهای نظامی کشورهای جهان؛کدوم بهتره؟",
+      "description": "میلاد وان اس تی/قسمت جدید/چالش/بازی/سرگرمی/مسابقه\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "میلاد وان اس تی/قسمت جدید/چاقوهای نظامی کشورهای جهان؛کدوم بهتره؟؟",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T15:01:34.845Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798556494845,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-29T15:02:35.909Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T14:46:23.337Z",
-    "result": "no_pending_video",
+    "at": "2026-12-29T15:02:38.151Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T15:01:03.253Z",
-      "remainingMs": 898725,
+      "nextAllowedAt": "2026-12-29T15:41:34.845Z",
+      "remainingMs": 2361451,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T14:21:03.253Z",
-        "nextAllowedAt": "2026-12-29T15:01:03.253Z",
-        "remainingMs": 898725
+        "lastOperationAt": "2026-12-29T15:01:34.845Z",
+        "nextAllowedAt": "2026-12-29T15:41:34.845Z",
+        "remainingMs": 2361451
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "beZfEn1",
+      "title": "«میلاد وان اس تی»؛ چاقوهای نظامی کشورهای جهان؛کدوم بهتره؟",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
