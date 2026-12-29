@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T04:26:31.449Z",
+  "updatedAt": "2026-12-29T04:39:13.950Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26676,12 +26676,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 40,
-      "nextAttemptAt": "2026-12-29T04:29:37.077Z",
+      "attempts": 42,
+      "nextAttemptAt": "2026-12-29T10:39:13.950Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T22:29:37.077Z"
+      "processedAt": "2026-12-29T04:39:13.950Z"
     },
     {
       "code": "g3Mu4SU",
@@ -34459,36 +34459,66 @@
       "playlistId": "1732908105412314",
       "lastError": null,
       "processedAt": "2026-12-29T04:06:24.979Z"
+    },
+    {
+      "code": "BB2AsAB",
+      "title": "آموزش ساخت اسلایم جدیداسلایم بازی اسلایم کودکانه کالرفول سرگرمی",
+      "description": "آموزش ساخت اسلایم جدیداسلایم بازی اسلایم کودکانه کالرفول سرگرمی اسلایم پمپی کودک اسلایم طولانی\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آموزش ساخت اسلایم جدیداسلایم بازی اسلایم کودکانه کالرفول سرگرمی اسلایم پمپی کودک اسلایم طولانی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T04:38:12.994Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798519092994,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-29T04:39:11.156Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T04:26:31.449Z",
-    "result": "no_pending_video",
+    "at": "2026-12-29T04:39:13.950Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T04:37:37.991Z",
-      "remainingMs": 686320,
+      "nextAllowedAt": "2026-12-29T05:18:12.994Z",
+      "remainingMs": 2364820,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T03:57:37.991Z",
-        "nextAllowedAt": "2026-12-29T04:37:37.991Z",
-        "remainingMs": 686320
+        "lastOperationAt": "2026-12-29T04:38:12.994Z",
+        "nextAllowedAt": "2026-12-29T05:18:12.994Z",
+        "remainingMs": 2364820
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "BB2AsAB",
+      "title": "آموزش ساخت اسلایم جدیداسلایم بازی اسلایم کودکانه کالرفول سرگرمی",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
