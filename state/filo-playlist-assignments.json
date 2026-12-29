@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T11:26:16.169Z",
+  "updatedAt": "2026-12-29T11:39:36.609Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -34679,36 +34679,47 @@
       "playlistId": "1729629885389108",
       "lastError": null,
       "processedAt": "2026-12-29T10:59:34.024Z"
+    },
+    {
+      "code": "BXRzIHO",
+      "title": "طنز و خنده دار هوش مصنوعی",
+      "description": "این ویدئو دربارهٔ «طنز و خنده دار هوش مصنوعی 🤣🤣🤣» است.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلیپ طنز و خنده دار هوش مصنوعی 🤣🤣🤣",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T11:39:05.358Z",
+      "createdAtRaw": "",
+      "priorityMs": 1798544345358,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "nextAttemptAt": null,
+      "playlistName": null,
+      "playlistId": null,
+      "lastError": null,
+      "processedAt": null
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T11:26:16.169Z",
-    "result": "no_pending_video",
-    "inventoryComplete": true,
-    "accountPagesScanned": 1,
-    "accountRowsSeen": 24,
+    "at": "2026-12-29T11:39:36.609Z",
+    "result": "skipped_publisher_active",
+    "inventoryComplete": false,
+    "accountPagesScanned": 0,
+    "accountRowsSeen": 0,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 23,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "publicationWindow": {
-      "pause": false,
-      "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T11:38:29.667Z",
-      "remainingMs": 752660,
-      "cadence": {
-        "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
-        "maxDaily": 36,
-        "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T10:58:29.667Z",
-        "nextAllowedAt": "2026-12-29T11:38:29.667Z",
-        "remainingMs": 752660
+    "activePublisherRuns": [
+      {
+        "id": 52512076974,
+        "status": "in_progress",
+        "createdAt": "2026-12-29T11:35:42Z"
       }
-    },
-    "playlistCount": 30
+    ]
   }
 }
