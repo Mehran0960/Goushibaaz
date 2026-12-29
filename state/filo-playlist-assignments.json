@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T21:11:21.971Z",
+  "updatedAt": "2026-12-29T21:17:41.784Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -35012,22 +35012,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T21:11:21.971Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-29T21:17:41.784Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-29T21:50:20.938Z",
-      "remainingMs": 2362988,
+      "remainingMs": 1983716,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -35036,17 +35036,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-29T21:10:20.938Z",
         "nextAllowedAt": "2026-12-29T21:50:20.938Z",
-        "remainingMs": 2362988
+        "remainingMs": 1983716
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "yU2cJVE",
-      "title": "آرمان گرشاسبی موسیقی آهنگ عشق",
-      "playlist": "حیوانات",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
