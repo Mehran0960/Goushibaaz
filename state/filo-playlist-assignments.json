@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T18:17:53.734Z",
+  "updatedAt": "2026-12-29T18:28:54.994Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26638,12 +26638,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 44,
-      "nextAttemptAt": "2026-12-29T18:26:12.764Z",
+      "attempts": 46,
+      "nextAttemptAt": "2026-12-30T00:28:54.994Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T12:26:12.764Z"
+      "processedAt": "2026-12-29T18:28:54.994Z"
     },
     {
       "code": "zHgCBo4",
@@ -34899,36 +34899,66 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-29T17:48:16.127Z"
+    },
+    {
+      "code": "ZJT4MhZ",
+      "title": "موزیک عاشقانه از سریال تهران کنارت",
+      "description": "کلیپ موزیک عاشقانه از سریال تهران کنارت\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلیپ موزیک عاشقانه از سریال تهران کنارت❤",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T18:27:47.549Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798568867549,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-29T18:28:51.054Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T18:17:53.734Z",
-    "result": "no_pending_video",
+    "at": "2026-12-29T18:28:54.994Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T18:27:19.439Z",
-      "remainingMs": 585276,
+      "nextAllowedAt": "2026-12-29T19:07:47.549Z",
+      "remainingMs": 2364649,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T17:47:19.439Z",
-        "nextAllowedAt": "2026-12-29T18:27:19.439Z",
-        "remainingMs": 585276
+        "lastOperationAt": "2026-12-29T18:27:47.549Z",
+        "nextAllowedAt": "2026-12-29T19:07:47.549Z",
+        "remainingMs": 2364649
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "ZJT4MhZ",
+      "title": "موزیک عاشقانه از سریال تهران کنارت",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
