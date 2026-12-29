@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-29T14:15:11.652Z",
-  "trendsFetchedAt": "2026-12-29T14:14:07.988Z",
+  "updatedAt": "2026-12-29T14:34:51.754Z",
+  "trendsFetchedAt": "2026-12-29T14:34:10.344Z",
   "trends": [
     {
       "title": "جدول لیگ برتر",
@@ -11,9 +11,29 @@
         "لیگ",
         "برتر"
       ],
-      "traffic": 5000,
+      "traffic": 10000,
       "publishedAt": "Tue, 29 Dec 2026 05:40:00 -0800",
-      "ageHours": 0.6
+      "ageHours": 0.9
+    },
+    {
+      "title": "شبکه ورزش",
+      "keywords": [
+        "شبکه",
+        "ورزش"
+      ],
+      "traffic": 1000,
+      "publishedAt": "Tue, 29 Dec 2026 05:10:00 -0800",
+      "ageHours": 1.4
+    },
+    {
+      "title": "تریتا پارسی",
+      "keywords": [
+        "تریتا",
+        "پارسی"
+      ],
+      "traffic": 500,
+      "publishedAt": "Tue, 29 Dec 2026 05:40:00 -0800",
+      "ageHours": 0.9
     },
     {
       "title": "آلودگی هوا",
@@ -21,40 +41,9 @@
         "آلودگی",
         "هوا"
       ],
-      "traffic": 1000,
-      "publishedAt": "Tue, 29 Dec 2026 05:50:00 -0800",
-      "ageHours": 0.4
-    },
-    {
-      "title": "esteghlal",
-      "keywords": [
-        "esteghlal"
-      ],
-      "traffic": 500,
-      "publishedAt": "Tue, 29 Dec 2026 05:50:00 -0800",
-      "ageHours": 0.4
-    },
-    {
-      "title": "شبکه ورزش زنده",
-      "keywords": [
-        "شبکه",
-        "ورزش",
-        "زنده"
-      ],
-      "traffic": 500,
-      "publishedAt": "Tue, 29 Dec 2026 05:20:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "نتایج لیگ برتر",
-      "keywords": [
-        "نتایج",
-        "لیگ",
-        "برتر"
-      ],
       "traffic": 200,
-      "publishedAt": "Tue, 29 Dec 2026 05:40:00 -0800",
-      "ageHours": 0.6
+      "publishedAt": "Tue, 29 Dec 2026 05:50:00 -0800",
+      "ageHours": 0.7
     },
     {
       "title": "قیمت تتر",
@@ -64,7 +53,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 29 Dec 2026 05:30:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     },
     {
       "title": "مربی خیبر",
@@ -74,7 +63,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 29 Dec 2026 05:20:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
     },
     {
       "title": "کنکور در ایران",
@@ -84,7 +73,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 29 Dec 2026 05:10:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     },
     {
       "title": "باشگاه فوتبال منچستر سیتی",
@@ -96,7 +85,16 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 29 Dec 2026 05:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
+    },
+    {
+      "title": "esteghlal",
+      "keywords": [
+        "esteghlal"
+      ],
+      "traffic": 100,
+      "publishedAt": "Tue, 29 Dec 2026 05:50:00 -0800",
+      "ageHours": 0.7
     },
     {
       "title": "نتایج",
@@ -105,7 +103,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 29 Dec 2026 05:30:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
     }
   ],
   "queries": {
@@ -978,29 +976,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-28T14:35:26.182Z"
     },
-    "صرافی": {
-      "query": "صرافی",
-      "normalized": "صرافی",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 21,
-      "videosSeen": 375,
-      "createdAt": "2026-12-26T12:34:08.761Z",
-      "lastAttemptAt": "2026-12-26T13:54:49.388Z",
-      "lastError": null,
-      "trendTitle": "صرافی",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 26 Dec 2026 04:10:00 -0800",
-      "trendKeywords": [
-        "صرافی"
-      ],
-      "lastTrendSeenAt": "2026-12-26T14:34:08.776Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-26T13:54:49.388Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-26T13:54:49.388Z"
-    },
     "الزیدی": {
       "query": "الزیدی",
       "normalized": "الزیدی",
@@ -1387,48 +1362,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-26T15:15:04.957Z"
     },
-    "سرقت ۸۴ میلیون دلار رمزارز از صرافی کوین بیس در روز کریسمس تأیید شد": {
-      "query": "سرقت ۸۴ میلیون دلار رمزارز از صرافی کوین‌بیس در روز کریسمس تأیید شد",
-      "normalized": "سرقت ۸۴ میلیون دلار رمزارز از صرافی کوین بیس در روز کریسمس تأیید شد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-26T14:12:20.862Z",
-      "lastAttemptAt": "2026-12-26T14:13:05.877Z",
-      "lastError": null,
-      "trendTitle": "صرافی",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 26 Dec 2026 04:10:00 -0800",
-      "trendKeywords": [
-        "صرافی"
-      ],
-      "lastTrendSeenAt": "2026-12-26T14:34:08.776Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T14:13:05.877Z"
-    },
-    "بیت کوین زیر ۵۰ هزار دلار ماند کوین بیس نقص امنیتی را تأیید کرد": {
-      "query": "بیت‌کوین زیر ۵۰ هزار دلار ماند؛ کوین‌بیس نقص امنیتی را تأیید کرد",
-      "normalized": "بیت کوین زیر ۵۰ هزار دلار ماند کوین بیس نقص امنیتی را تأیید کرد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-26T14:12:20.862Z",
-      "lastAttemptAt": "2026-12-26T14:13:05.877Z",
-      "lastError": null,
-      "trendTitle": "صرافی",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 26 Dec 2026 04:10:00 -0800",
-      "trendKeywords": [
-        "صرافی"
-      ],
-      "lastTrendSeenAt": "2026-12-26T14:34:08.776Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T14:13:05.877Z"
-    },
     "سرلشکر": {
       "query": "سرلشکر",
       "normalized": "سرلشکر",
@@ -1498,29 +1431,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-26T15:15:04.961Z"
     },
-    "کتائب حزب الله": {
-      "query": "کتائب حزب الله",
-      "normalized": "کتائب حزب الله",
-      "nextPage": 17,
-      "complete": true,
-      "pagesFetched": 16,
-      "videosSeen": 270,
-      "createdAt": "2026-12-26T14:34:08.776Z",
-      "lastAttemptAt": "2026-12-26T14:35:05.672Z",
-      "lastError": null,
-      "trendTitle": "کتائب حزب الله",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 26 Dec 2026 04:50:00 -0800",
-      "trendKeywords": [
-        "کتائب",
-        "حزب",
-        "الله"
-      ],
-      "lastTrendSeenAt": "2026-12-26T14:34:08.776Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T14:35:05.672Z"
-    },
     "استیضاح": {
       "query": "استیضاح",
       "normalized": "استیضاح",
@@ -1584,50 +1494,6 @@
         "استیضاح"
       ],
       "lastTrendSeenAt": "2026-12-26T15:34:08.504Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T14:35:05.679Z"
-    },
-    "تنش ایران و عراق گزارش ها از سفر نیمه کاره هیئت بلندپایه عراقی به تهران": {
-      "query": "تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران",
-      "normalized": "تنش ایران و عراق گزارش ها از سفر نیمه کاره هیئت بلندپایه عراقی به تهران",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-26T14:34:08.777Z",
-      "lastAttemptAt": "2026-12-26T14:35:05.679Z",
-      "lastError": null,
-      "trendTitle": "هادی العامری",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 26 Dec 2026 04:40:00 -0800",
-      "trendKeywords": [
-        "هادی",
-        "العامری"
-      ],
-      "lastTrendSeenAt": "2026-12-26T14:34:08.777Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-26T14:35:05.679Z"
-    },
-    "دستور آماده باش امنیتی در بغداد صادر شد فارس از بازگشت ناگهانی رئیس هیئت عراقی از تهران خبر داد": {
-      "query": "دستور آماده‌باش امنیتی در بغداد صادر شد؛ فارس از بازگشت ناگهانی رئیس هیئت عراقی از تهران خبر داد",
-      "normalized": "دستور آماده باش امنیتی در بغداد صادر شد فارس از بازگشت ناگهانی رئیس هیئت عراقی از تهران خبر داد",
-      "nextPage": 7,
-      "complete": true,
-      "pagesFetched": 2,
-      "videosSeen": 0,
-      "createdAt": "2026-12-26T14:34:08.777Z",
-      "lastAttemptAt": "2026-12-26T14:35:05.679Z",
-      "lastError": null,
-      "trendTitle": "هادی العامری",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 26 Dec 2026 04:40:00 -0800",
-      "trendKeywords": [
-        "هادی",
-        "العامری"
-      ],
-      "lastTrendSeenAt": "2026-12-26T14:34:08.777Z",
       "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-26T14:35:05.679Z"
@@ -8931,13 +8797,13 @@
       "lastAttemptAt": "2026-12-29T14:15:10.170Z",
       "lastError": null,
       "trendTitle": "آلودگی هوا",
-      "trendTraffic": 1000,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 29 Dec 2026 05:50:00 -0800",
       "trendKeywords": [
         "آلودگی",
         "هوا"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.263Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-29T14:15:10.170Z",
@@ -14492,10 +14358,10 @@
       "normalized": "خداحافظی مهرداد قنبری کاپیتان خیبر در بازی با استقلال",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 5,
+      "pagesFetched": 6,
       "videosSeen": 0,
       "createdAt": "2026-12-28T07:34:11.466Z",
-      "lastAttemptAt": "2026-12-29T13:14:55.922Z",
+      "lastAttemptAt": "2026-12-29T14:34:49.929Z",
       "lastError": null,
       "trendTitle": "مربی خیبر",
       "trendTraffic": 200,
@@ -14504,12 +14370,12 @@
         "مربی",
         "خیبر"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-29T13:14:55.922Z",
+      "completedAt": "2026-12-29T14:34:49.929Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-29T13:14:55.922Z"
+      "lastRefreshAt": "2026-12-29T14:34:49.929Z"
     },
     "زنده ترامپ از حمله به یک پایگاه نظامی در هاوانا خبر داد": {
       "query": "زنده ترامپ از حمله به یک پایگاه نظامی در هاوانا خبر داد",
@@ -22554,24 +22420,26 @@
     "درخواست دو مقام دولت آمریکا برای مذاکره مستقیم با ایران گفت وگو با امید معماریان": {
       "query": "درخواست دو مقام دولت آمریکا برای مذاکره مستقیم با ایران؛ گفت‌وگو با امید معماریان",
       "normalized": "درخواست دو مقام دولت آمریکا برای مذاکره مستقیم با ایران گفت وگو با امید معماریان",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-29T11:14:03.388Z",
-      "lastAttemptAt": "2026-12-29T11:14:56.850Z",
+      "lastAttemptAt": "2026-12-29T14:34:49.929Z",
       "lastError": null,
-      "trendTitle": "اسکات بسنت",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Tue, 29 Dec 2026 02:50:00 -0800",
+      "trendTitle": "تریتا پارسی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 29 Dec 2026 05:40:00 -0800",
       "trendKeywords": [
-        "اسکات",
-        "بسنت"
+        "تریتا",
+        "پارسی"
       ],
-      "lastTrendSeenAt": "2026-12-29T12:14:06.835Z",
-      "activeInLatestFeed": false,
-      "termination": "empty_page",
-      "completedAt": "2026-12-29T11:14:56.850Z"
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
+      "activeInLatestFeed": true,
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-29T14:34:49.929Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-29T14:34:49.929Z"
     },
     "چشم انداز چهره مورد نظر ترامپ در جمهوری اسلامی کیست": {
       "query": "چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟",
@@ -23160,15 +23028,14 @@
       "createdAt": "2026-12-29T12:34:06.440Z",
       "lastAttemptAt": "2026-12-29T13:54:58.613Z",
       "lastError": null,
-      "trendTitle": "شبکه ورزش زنده",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Tue, 29 Dec 2026 05:20:00 -0800",
+      "trendTitle": "شبکه ورزش",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 29 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "شبکه",
-        "ورزش",
-        "زنده"
+        "ورزش"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-29T13:54:58.613Z",
@@ -23185,15 +23052,14 @@
       "createdAt": "2026-12-29T12:34:06.440Z",
       "lastAttemptAt": "2026-12-29T13:54:58.613Z",
       "lastError": null,
-      "trendTitle": "شبکه ورزش زنده",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Tue, 29 Dec 2026 05:20:00 -0800",
+      "trendTitle": "شبکه ورزش",
+      "trendTraffic": 1000,
+      "trendPublishedAt": "Tue, 29 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "شبکه",
-        "ورزش",
-        "زنده"
+        "ورزش"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-29T13:54:58.613Z",
@@ -23602,7 +23468,7 @@
         "برتر"
       ],
       "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-29T14:15:10.170Z",
       "refreshOnly": false,
@@ -24019,14 +23885,14 @@
       "lastAttemptAt": "2026-12-29T13:34:59.312Z",
       "lastError": null,
       "trendTitle": "شبکه ورزش",
-      "trendTraffic": 500,
+      "trendTraffic": 1000,
       "trendPublishedAt": "Tue, 29 Dec 2026 05:10:00 -0800",
       "trendKeywords": [
         "شبکه",
         "ورزش"
       ],
-      "lastTrendSeenAt": "2026-12-29T13:54:08.966Z",
-      "activeInLatestFeed": false,
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
+      "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T13:34:59.312Z"
     },
@@ -24091,7 +23957,7 @@
         "کنکور",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T13:34:59.321Z"
@@ -24113,7 +23979,7 @@
         "کنکور",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T13:34:59.329Z"
@@ -24157,7 +24023,7 @@
         "مربی",
         "خیبر"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T13:34:59.329Z"
@@ -24203,7 +24069,7 @@
         "قیمت",
         "تتر"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T13:54:58.620Z"
@@ -24225,7 +24091,7 @@
         "قیمت",
         "تتر"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T13:54:58.620Z"
@@ -24335,7 +24201,7 @@
         "کنکور",
         "ایران"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T13:54:58.625Z"
@@ -24356,7 +24222,7 @@
       "trendKeywords": [
         "نتایج"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T13:54:58.628Z"
@@ -24377,7 +24243,7 @@
       "trendKeywords": [
         "نتایج"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T13:54:58.628Z"
@@ -24398,7 +24264,7 @@
       "trendKeywords": [
         "نتایج"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T13:54:58.628Z"
@@ -24414,14 +24280,14 @@
       "lastAttemptAt": "2026-12-29T14:15:10.178Z",
       "lastError": null,
       "trendTitle": "جدول لیگ برتر",
-      "trendTraffic": 5000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Tue, 29 Dec 2026 05:40:00 -0800",
       "trendKeywords": [
         "جدول",
         "لیگ",
         "برتر"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.263Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.178Z"
@@ -24437,14 +24303,14 @@
       "lastAttemptAt": "2026-12-29T14:15:10.178Z",
       "lastError": null,
       "trendTitle": "جدول لیگ برتر",
-      "trendTraffic": 5000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Tue, 29 Dec 2026 05:40:00 -0800",
       "trendKeywords": [
         "جدول",
         "لیگ",
         "برتر"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.263Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.178Z"
@@ -24460,14 +24326,14 @@
       "lastAttemptAt": "2026-12-29T14:15:10.178Z",
       "lastError": null,
       "trendTitle": "جدول لیگ برتر",
-      "trendTraffic": 5000,
+      "trendTraffic": 10000,
       "trendPublishedAt": "Tue, 29 Dec 2026 05:40:00 -0800",
       "trendKeywords": [
         "جدول",
         "لیگ",
         "برتر"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.263Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.178Z"
@@ -24490,7 +24356,7 @@
         "هوا"
       ],
       "lastTrendSeenAt": "2026-12-29T14:14:08.263Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.178Z"
     },
@@ -24512,7 +24378,7 @@
         "هوا"
       ],
       "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.178Z"
     },
@@ -24527,12 +24393,12 @@
       "lastAttemptAt": "2026-12-29T14:15:10.178Z",
       "lastError": null,
       "trendTitle": "esteghlal",
-      "trendTraffic": 500,
+      "trendTraffic": 100,
       "trendPublishedAt": "Tue, 29 Dec 2026 05:50:00 -0800",
       "trendKeywords": [
         "esteghlal"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.178Z"
@@ -24548,12 +24414,12 @@
       "lastAttemptAt": "2026-12-29T14:15:10.178Z",
       "lastError": null,
       "trendTitle": "esteghlal",
-      "trendTraffic": 500,
+      "trendTraffic": 100,
       "trendPublishedAt": "Tue, 29 Dec 2026 05:50:00 -0800",
       "trendKeywords": [
         "esteghlal"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.178Z"
@@ -24569,12 +24435,12 @@
       "lastAttemptAt": "2026-12-29T14:15:10.178Z",
       "lastError": null,
       "trendTitle": "esteghlal",
-      "trendTraffic": 500,
+      "trendTraffic": 100,
       "trendPublishedAt": "Tue, 29 Dec 2026 05:50:00 -0800",
       "trendKeywords": [
         "esteghlal"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.178Z"
@@ -24598,7 +24464,7 @@
         "زنده"
       ],
       "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.184Z"
     },
@@ -24621,7 +24487,7 @@
         "برتر"
       ],
       "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.190Z"
     },
@@ -24644,7 +24510,7 @@
         "برتر"
       ],
       "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
-      "activeInLatestFeed": true,
+      "activeInLatestFeed": false,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.190Z"
     },
@@ -24665,7 +24531,7 @@
         "قیمت",
         "تتر"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.190Z"
@@ -24687,7 +24553,7 @@
         "مربی",
         "خیبر"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.197Z"
@@ -24711,7 +24577,7 @@
         "منچستر",
         "سیتی"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.198Z"
@@ -24735,7 +24601,7 @@
         "منچستر",
         "سیتی"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.198Z"
@@ -24759,10 +24625,98 @@
         "منچستر",
         "سیتی"
       ],
-      "lastTrendSeenAt": "2026-12-29T14:14:08.264Z",
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-29T14:15:10.198Z"
+    },
+    "تریتا پارسی": {
+      "query": "تریتا پارسی",
+      "normalized": "تریتا پارسی",
+      "nextPage": 17,
+      "complete": true,
+      "pagesFetched": 16,
+      "videosSeen": 277,
+      "createdAt": "2026-12-29T14:34:10.760Z",
+      "lastAttemptAt": "2026-12-29T14:34:49.945Z",
+      "lastError": null,
+      "trendTitle": "تریتا پارسی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 29 Dec 2026 05:40:00 -0800",
+      "trendKeywords": [
+        "تریتا",
+        "پارسی"
+      ],
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-29T14:34:49.945Z"
+    },
+    "امیر گیتی آمریکایی ها می خواهند بدانند در ایران باید با چه کسی صحبت کنند": {
+      "query": "امیر گیتی: آمریکایی‌ها می‌خواهند بدانند در ایران باید با چه کسی صحبت کنند",
+      "normalized": "امیر گیتی آمریکایی ها می خواهند بدانند در ایران باید با چه کسی صحبت کنند",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-29T14:34:10.760Z",
+      "lastAttemptAt": "2026-12-29T14:34:49.945Z",
+      "lastError": null,
+      "trendTitle": "تریتا پارسی",
+      "trendTraffic": 500,
+      "trendPublishedAt": "Tue, 29 Dec 2026 05:40:00 -0800",
+      "trendKeywords": [
+        "تریتا",
+        "پارسی"
+      ],
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-29T14:34:49.945Z"
+    },
+    "با تداوم آلودگی شدید هوا در شماری از شهرهای ایران اختلاف بر سر تعطیلی مدارس ادامه دارد": {
+      "query": "با تداوم آلودگی شدید هوا در شماری از شهرهای ایران اختلاف بر سر تعطیلی مدارس ادامه دارد",
+      "normalized": "با تداوم آلودگی شدید هوا در شماری از شهرهای ایران اختلاف بر سر تعطیلی مدارس ادامه دارد",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-29T14:34:10.760Z",
+      "lastAttemptAt": "2026-12-29T14:34:49.945Z",
+      "lastError": null,
+      "trendTitle": "آلودگی هوا",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 29 Dec 2026 05:50:00 -0800",
+      "trendKeywords": [
+        "آلودگی",
+        "هوا"
+      ],
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-29T14:34:49.945Z"
+    },
+    "گلایه والدین پردیسی از فعالیت حضوری مدارس در روز های آلوده هوا فیلم": {
+      "query": "گلایه والدین پردیسی از فعالیت حضوری مدارس در روز‌های آلوده هوا + فیلم",
+      "normalized": "گلایه والدین پردیسی از فعالیت حضوری مدارس در روز های آلوده هوا فیلم",
+      "nextPage": 7,
+      "complete": true,
+      "pagesFetched": 2,
+      "videosSeen": 0,
+      "createdAt": "2026-12-29T14:34:10.760Z",
+      "lastAttemptAt": "2026-12-29T14:34:49.945Z",
+      "lastError": null,
+      "trendTitle": "آلودگی هوا",
+      "trendTraffic": 200,
+      "trendPublishedAt": "Tue, 29 Dec 2026 05:50:00 -0800",
+      "trendKeywords": [
+        "آلودگی",
+        "هوا"
+      ],
+      "lastTrendSeenAt": "2026-12-29T14:34:10.760Z",
+      "activeInLatestFeed": true,
+      "termination": "empty_page",
+      "completedAt": "2026-12-29T14:34:49.945Z"
     }
   },
   "items": {
@@ -243329,79 +243283,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-29T13:34:59.322Z"
     },
-    "ChmhRm2": {
-      "video_code": "ChmhRm2",
-      "title": "کلیپ زیبای هوش مصنوعی شناخت اسطوره های واقعی ایران😍✨🔥",
-      "sender_name": "💥😍دنیای فیلم و سریال😍💥",
-      "category_id": 2,
-      "duration": 90,
-      "visit_count": 19,
-      "create_date": "3  روز پیش",
-      "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-29T13:34:47.775Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-27T17:14:38.212Z",
-          "value": 18
-        },
-        {
-          "at": "2026-12-27T18:34:45.767Z",
-          "value": 18
-        },
-        {
-          "at": "2026-12-29T10:14:43.629Z",
-          "value": 19
-        },
-        {
-          "at": "2026-12-29T13:34:47.775Z",
-          "value": 19
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "ایران کنسرت",
-          "trendTitle": "ایران کنسرت",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Sun, 27 Dec 2026 08:40:00 -0800",
-          "trendKeywords": [
-            "ایران",
-            "کنسرت"
-          ],
-          "page": 1
-        },
-        {
-          "query": "وقت ایران",
-          "trendTitle": "به وقت ایران",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 29 Dec 2026 01:20:00 -0800",
-          "trendKeywords": [
-            "وقت",
-            "ایران"
-          ],
-          "page": 7
-        },
-        {
-          "query": "کنکور ایران",
-          "trendTitle": "کنکور در ایران",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Tue, 29 Dec 2026 05:10:00 -0800",
-          "trendKeywords": [
-            "کنکور",
-            "ایران"
-          ],
-          "page": 6
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-29T13:34:59.322Z"
-    },
     "rdBBeQE": {
       "video_code": "rdBBeQE",
       "title": "شعر خوانی بانوی ایران زمین",
@@ -251058,74 +250939,6 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-28T15:55:00.486Z"
-    },
-    "cnKdxIc": {
-      "video_code": "cnKdxIc",
-      "title": "آشپزی نجم الدین شریعتی و علیرضا بیرانوند در ویژه برنامه یلدای شبکه سه + فیلم",
-      "sender_name": "امیر",
-      "category_id": 29,
-      "duration": 89,
-      "visit_count": 32,
-      "create_date": "5  روز پیش",
-      "styled_create_date": "5  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-29T13:34:38.321Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-28T15:54:50.177Z",
-          "value": 31
-        },
-        {
-          "at": "2026-12-29T12:14:32.739Z",
-          "value": 32
-        },
-        {
-          "at": "2026-12-29T13:34:38.321Z",
-          "value": 32
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "برنامه",
-          "trendTitle": "برنامه",
-          "trendTraffic": 200,
-          "trendPublishedAt": "Mon, 28 Dec 2026 07:30:00 -0800",
-          "trendKeywords": [
-            "برنامه"
-          ],
-          "page": 7
-        },
-        {
-          "query": "شبکه سه",
-          "trendTitle": "شبکه سه",
-          "trendTraffic": 1000,
-          "trendPublishedAt": "Tue, 29 Dec 2026 03:50:00 -0800",
-          "trendKeywords": [
-            "شبکه",
-            "سه"
-          ],
-          "page": 1
-        },
-        {
-          "query": "شبکه ورزش",
-          "trendTitle": "شبکه ورزش",
-          "trendTraffic": 500,
-          "trendPublishedAt": "Tue, 29 Dec 2026 05:10:00 -0800",
-          "trendKeywords": [
-            "شبکه",
-            "ورزش"
-          ],
-          "page": 1
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-29T13:34:59.296Z"
     },
     "YJXywLr": {
       "video_code": "YJXywLr",
@@ -272960,8 +272773,86 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-29T14:15:10.191Z"
+    },
+    "wXPkKdL": {
+      "video_code": "wXPkKdL",
+      "title": "سریال Black Doves 2026 فاخته های سیاه (کبوترهای سیاه) فصل دوم قسمت دوم دوبله پارسی",
+      "sender_name": "⭐ کلیپ آنلاین ⭐",
+      "category_id": 3,
+      "duration": 2995,
+      "visit_count": 3,
+      "create_date": "7 ساعت پیش",
+      "styled_create_date": "7 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-29T14:34:31.891Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-29T14:34:31.891Z",
+          "value": 3
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "تریتا پارسی",
+          "trendTitle": "تریتا پارسی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 29 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "تریتا",
+            "پارسی"
+          ],
+          "page": 1
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-29T14:34:49.931Z"
+    },
+    "YXONdV2": {
+      "video_code": "YXONdV2",
+      "title": "انیمه آئوشی Aoashi 2026 فصل 2 قسمت 3 : دوبله پـــارسی",
+      "sender_name": "فیلم و سریال ، انیمیشن و انیمه",
+      "category_id": 21,
+      "duration": 1475,
+      "visit_count": 745,
+      "create_date": "1 ماه پیش",
+      "styled_create_date": "1 ماه پیش",
+      "lastMetricsFetchedAt": "2026-12-29T14:34:34.743Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-29T14:34:34.743Z",
+          "value": 745
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "تریتا پارسی",
+          "trendTitle": "تریتا پارسی",
+          "trendTraffic": 500,
+          "trendPublishedAt": "Tue, 29 Dec 2026 05:40:00 -0800",
+          "trendKeywords": [
+            "تریتا",
+            "پارسی"
+          ],
+          "page": 3
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-29T14:34:49.935Z"
     }
   },
-  "totalPagesFetched": 85202,
-  "totalVideosSeen": 1037766
+  "totalPagesFetched": 85226,
+  "totalVideosSeen": 1038043
 }
