@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T19:12:00.602Z",
+  "updatedAt": "2026-12-29T19:14:56.909Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29602,12 +29602,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 44,
-      "nextAttemptAt": "2026-12-29T19:06:39.031Z",
+      "attempts": 46,
+      "nextAttemptAt": "2026-12-30T01:14:56.909Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T13:06:39.031Z"
+      "processedAt": "2026-12-29T19:14:56.909Z"
     },
     {
       "code": "Mjwx3XA",
@@ -34945,22 +34945,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T19:12:00.602Z",
+    "at": "2026-12-29T19:14:56.909Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
-    "discoveredCandidates": 1,
-    "queuedBefore": 23,
+    "discoveredCandidates": 0,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-29T19:48:51.675Z",
-      "remainingMs": 2235123,
+      "remainingMs": 2056828,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -34969,17 +34969,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-29T19:08:51.675Z",
         "nextAllowedAt": "2026-12-29T19:48:51.675Z",
-        "remainingMs": 2235123
+        "remainingMs": 2056828
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "Ey1KIDD",
-      "title": "آموزش تکنولوژی و چالش های هوش",
-      "playlist": "آموزشی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
