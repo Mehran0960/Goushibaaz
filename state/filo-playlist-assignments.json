@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T10:06:49.783Z",
+  "updatedAt": "2026-12-29T10:19:00.385Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26809,12 +26809,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 42,
-      "nextAttemptAt": "2026-12-29T10:17:02.591Z",
+      "attempts": 44,
+      "nextAttemptAt": "2026-12-29T16:19:00.385Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T04:17:02.591Z"
+      "processedAt": "2026-12-29T10:19:00.385Z"
     },
     {
       "code": "5xzRrMp",
@@ -34635,37 +34635,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-29T09:38:42.041Z"
+    },
+    {
+      "code": "cS6BNHt",
+      "title": "آموزش طراحی مدار و ساخت برد الکترونیکی",
+      "description": "در این قسمت از پودمان سوم، وارد دنیای هیجان‌انگیز طراحی مدارات الکترونیک و ساخت برد PCB می‌شویم. یاد بگیرید که چگونه طرح‌های خود را به یک برد واقعی و کاربردی تبدیل کنید.\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آموزش طراحی مدار و ساخت برد الکترونیکی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T10:17:58.983Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798539478983,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "آموزشی",
+      "playlistId": "1732908105412314",
+      "lastError": null,
+      "processedAt": "2026-12-29T10:18:58.184Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T10:06:49.783Z",
+    "at": "2026-12-29T10:19:00.385Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T10:17:37.204Z",
-      "remainingMs": 670387,
+      "nextAllowedAt": "2026-12-29T10:57:58.983Z",
+      "remainingMs": 2362588,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T09:37:37.204Z",
-        "nextAllowedAt": "2026-12-29T10:17:37.204Z",
-        "remainingMs": 670387
+        "lastOperationAt": "2026-12-29T10:17:58.983Z",
+        "nextAllowedAt": "2026-12-29T10:57:58.983Z",
+        "remainingMs": 2362588
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "cS6BNHt",
+      "title": "آموزش طراحی مدار و ساخت برد الکترونیکی",
+      "playlist": "آموزشی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
