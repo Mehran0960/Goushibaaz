@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T19:50:28.383Z",
+  "updatedAt": "2026-12-29T19:57:45.608Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -34968,22 +34968,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T19:50:28.383Z",
+    "at": "2026-12-29T19:57:45.608Z",
     "result": "failed_open_for_publication",
-    "inventoryComplete": true,
-    "accountPagesScanned": 1,
-    "accountRowsSeen": 24,
+    "inventoryComplete": false,
+    "accountPagesScanned": 0,
+    "accountRowsSeen": 0,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-29T20:29:19.478Z",
-      "remainingMs": 2355570,
+      "remainingMs": 1912442,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -34992,17 +34992,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-29T19:49:19.478Z",
         "nextAllowedAt": "2026-12-29T20:29:19.478Z",
-        "remainingMs": 2355570
+        "remainingMs": 1912442
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "VqXM5MI",
-      "title": "قدرت پول بازیگران قبل و بعد عمل فیلم میکاپ",
-      "playlist": "سلامت و زیبایی",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "error": "filo_upload_route_access_denied:{\"loginPageHttpStatus\":200,\"loginApiHttpStatus\":200,\"uploadRouteHttpStatus\":502,\"pageTitle\":\"در حال بارگذاری...\"}"
   }
 }
