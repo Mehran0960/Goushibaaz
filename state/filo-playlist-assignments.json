@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T13:01:05.446Z",
+  "updatedAt": "2026-12-29T13:06:39.031Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29602,12 +29602,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 42,
-      "nextAttemptAt": "2026-12-29T12:56:38.993Z",
+      "attempts": 44,
+      "nextAttemptAt": "2026-12-29T19:06:39.031Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T06:56:38.993Z"
+      "processedAt": "2026-12-29T13:06:39.031Z"
     },
     {
       "code": "Mjwx3XA",
@@ -34748,22 +34748,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T13:01:05.446Z",
+    "at": "2026-12-29T13:06:39.031Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-29T13:40:04.203Z",
-      "remainingMs": 2362807,
+      "remainingMs": 2025703,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -34772,17 +34772,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-29T13:00:04.203Z",
         "nextAllowedAt": "2026-12-29T13:40:04.203Z",
-        "remainingMs": 2362807
+        "remainingMs": 2025703
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "gwYp6wz",
-      "title": "کاراتر های مختلف دنیای فیلم و سینما در یک قاب",
-      "playlist": "فیلم و سریال",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
