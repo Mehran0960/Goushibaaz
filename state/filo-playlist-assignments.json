@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T19:14:56.909Z",
+  "updatedAt": "2026-12-29T19:26:46.167Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29393,12 +29393,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 44,
-      "nextAttemptAt": "2026-12-29T19:17:27.132Z",
+      "attempts": 46,
+      "nextAttemptAt": "2026-12-30T01:26:46.166Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T13:17:27.132Z"
+      "processedAt": "2026-12-29T19:26:46.166Z"
     },
     {
       "code": "53v68cY",
@@ -34925,15 +34925,16 @@
     {
       "code": "Ey1KIDD",
       "title": "آموزش تکنولوژی و چالش های هوش",
-      "description": "",
-      "sourceTitle": "",
+      "description": "در دنیای دو اسپارک، همزمان با یادگیری جدیدترین ترفندهای موبایل، ویندوز و هوش مصنوعی، ذهن خود را با معماهای جذاب و چالش‌های فکری تقویت می‌کنید نویسی\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آموزش تکنولوژی و چالش های هوش",
       "sourceDescription": "",
-      "submittedAt": "",
+      "submittedAt": "2026-12-29T19:08:51.675Z",
       "createdAtRaw": "3 دقیقه پیش",
       "priorityMs": 1798571335466,
       "sourceOrder": 0,
       "sources": [
-        "filo-account"
+        "filo-account",
+        "native-ledger"
       ],
       "status": "assigned",
       "attempts": 1,
@@ -34945,7 +34946,7 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T19:14:56.909Z",
+    "at": "2026-12-29T19:26:46.167Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
@@ -34960,7 +34961,7 @@
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-29T19:48:51.675Z",
-      "remainingMs": 2056828,
+      "remainingMs": 1350920,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -34969,7 +34970,7 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-29T19:08:51.675Z",
         "nextAllowedAt": "2026-12-29T19:48:51.675Z",
-        "remainingMs": 2056828
+        "remainingMs": 1350920
       }
     },
     "playlistCount": 30,
