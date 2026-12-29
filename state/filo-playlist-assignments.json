@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T02:27:14.851Z",
+  "updatedAt": "2026-12-29T02:37:40.185Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -34393,37 +34393,65 @@
       "playlistId": "1737143251985554",
       "lastError": null,
       "processedAt": "2026-12-29T01:57:14.211Z"
+    },
+    {
+      "code": "Cqp0GMh",
+      "title": "«کلوا»؛ میستری باکس حیوانات:دخترهاvsپسرها",
+      "description": "کلوا/قسمت جدید/چالش/بازی/سرگرمی/مسابقه\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلوا/قسمت جدید/میستری باکس حیوانات:دخترهاvsپسرها",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T02:36:38.253Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798511798253,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "حیوانات",
+      "playlistId": "1729702540570702",
+      "lastError": null,
+      "processedAt": "2026-12-29T02:37:40.184Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T02:27:14.851Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-29T02:37:40.185Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T02:36:14.925Z",
-      "remainingMs": 562478,
+      "nextAllowedAt": "2026-12-29T03:16:38.253Z",
+      "remainingMs": 2360428,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T01:56:14.925Z",
-        "nextAllowedAt": "2026-12-29T02:36:14.925Z",
-        "remainingMs": 562478
+        "lastOperationAt": "2026-12-29T02:36:38.253Z",
+        "nextAllowedAt": "2026-12-29T03:16:38.253Z",
+        "remainingMs": 2360428
       }
     },
     "playlistCount": 30,
-    "error": "filo_edit_write_rejected_http_200"
+    "lastVideo": {
+      "code": "Cqp0GMh",
+      "title": "«کلوا»؛ میستری باکس حیوانات:دخترهاvsپسرها",
+      "playlist": "حیوانات",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
