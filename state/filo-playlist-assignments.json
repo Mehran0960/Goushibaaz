@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T00:56:51.504Z",
+  "updatedAt": "2026-12-29T01:11:26.319Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28082,12 +28082,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 38,
-      "nextAttemptAt": "2026-12-29T01:00:13.703Z",
+      "attempts": 40,
+      "nextAttemptAt": "2026-12-29T07:11:26.319Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T19:00:13.703Z"
+      "processedAt": "2026-12-29T01:11:26.319Z"
     },
     {
       "code": "n2Bqjaa",
@@ -34349,37 +34349,66 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-29T00:30:50.875Z"
+    },
+    {
+      "code": "OkHFG7w",
+      "title": "انصافا همه جای استان گیلان زیباست",
+      "description": "انصافا همه جای استان گیلان زیباست\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "طبیعت زیبای گیلان",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T01:10:23.421Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798506623421,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-29T01:11:24.211Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T00:56:51.504Z",
+    "at": "2026-12-29T01:11:26.319Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T01:09:55.882Z",
-      "remainingMs": 806547,
+      "nextAllowedAt": "2026-12-29T01:50:23.421Z",
+      "remainingMs": 2361185,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T00:29:55.882Z",
-        "nextAllowedAt": "2026-12-29T01:09:55.882Z",
-        "remainingMs": 806547
+        "lastOperationAt": "2026-12-29T01:10:23.421Z",
+        "nextAllowedAt": "2026-12-29T01:50:23.421Z",
+        "remainingMs": 2361185
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "OkHFG7w",
+      "title": "انصافا همه جای استان گیلان زیباست",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
