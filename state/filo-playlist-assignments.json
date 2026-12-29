@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T21:37:09.175Z",
+  "updatedAt": "2026-12-29T21:52:04.101Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -35009,36 +35009,59 @@
       "playlistId": "1729702540570702",
       "lastError": null,
       "processedAt": "2026-12-29T21:11:19.751Z"
+    },
+    {
+      "code": "fBuxAuI",
+      "title": "آهنگ ایچرم آرکا داش با اجرای عدنان شانسس",
+      "description": "آهنگ ایچرم آرکا داش با اجرای بی‌نظیر عدنان شانسس\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آهنگ ایچرم آرکا داش با اجرای عدنان شانسس",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T21:50:51.959Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798581051959,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "manual_review",
+      "attempts": 2,
+      "nextAttemptAt": null,
+      "playlistName": null,
+      "playlistId": null,
+      "lastError": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    allow_download: false,\n    can_republish: false,\n+   category_id: '9',\n-   category_id: '0',\n    description: 'آهنگ ایچرم آرکا داش با اجرای بی‌نظیر عدنان شانسس\\n' +\n      '\\n' +\n      '👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.',\n    has_comment: true,\n    id: '1746629036760975',\n",
+      "processedAt": "2026-12-29T21:52:04.100Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T21:37:09.175Z",
-    "result": "no_pending_video",
+    "at": "2026-12-29T21:52:04.101Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T21:50:20.938Z",
-      "remainingMs": 814009,
+      "nextAllowedAt": "2026-12-29T22:30:51.959Z",
+      "remainingMs": 2350788,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T21:10:20.938Z",
-        "nextAllowedAt": "2026-12-29T21:50:20.938Z",
-        "remainingMs": 814009
+        "lastOperationAt": "2026-12-29T21:50:51.959Z",
+        "nextAllowedAt": "2026-12-29T22:30:51.959Z",
+        "remainingMs": 2350788
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "error": "CRITICAL_PLAYLIST_ROLLBACK_FAILED:Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    allow_download: false,\n    can_republish: false,\n+   category_id: '9',\n-   category_id: '0',\n    description: 'آهنگ ایچرم آرکا داش با اجرای بی‌نظیر عدنان شانسس\\n' +\n      '\\n' +\n      '👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.',\n    has_comment: true,\n    id: '1746629036760975',\n"
   }
 }
