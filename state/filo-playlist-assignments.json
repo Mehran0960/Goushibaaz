@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T19:09:28.391Z",
+  "updatedAt": "2026-12-29T19:12:00.602Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29716,12 +29716,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 44,
-      "nextAttemptAt": "2026-12-29T19:01:05.445Z",
+      "attempts": 46,
+      "nextAttemptAt": "2026-12-30T01:12:00.601Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T13:01:05.445Z"
+      "processedAt": "2026-12-29T19:12:00.601Z"
     },
     {
       "code": "xYgSSh2",
@@ -34921,26 +34921,65 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-29T18:28:51.054Z"
+    },
+    {
+      "code": "Ey1KIDD",
+      "title": "آموزش تکنولوژی و چالش های هوش",
+      "description": "",
+      "sourceTitle": "",
+      "sourceDescription": "",
+      "submittedAt": "",
+      "createdAtRaw": "3 دقیقه پیش",
+      "priorityMs": 1798571335466,
+      "sourceOrder": 0,
+      "sources": [
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "آموزشی",
+      "playlistId": "1732908105412314",
+      "lastError": null,
+      "processedAt": "2026-12-29T19:11:58.359Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T19:09:28.391Z",
-    "result": "skipped_publisher_active",
-    "inventoryComplete": false,
-    "accountPagesScanned": 0,
-    "accountRowsSeen": 0,
-    "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "at": "2026-12-29T19:12:00.602Z",
+    "result": "failed_open_for_publication",
+    "inventoryComplete": true,
+    "accountPagesScanned": 1,
+    "accountRowsSeen": 24,
+    "discoveredCandidates": 1,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "activePublisherRuns": [
-      {
-        "id": 52592458335,
-        "status": "in_progress",
-        "createdAt": "2026-12-29T19:05:02Z"
+    "publicationWindow": {
+      "pause": false,
+      "reason": "publication_not_due_yet",
+      "nextAllowedAt": "2026-12-29T19:48:51.675Z",
+      "remainingMs": 2235123,
+      "cadence": {
+        "allowed": false,
+        "status": "publication_cooldown",
+        "todayCount": 35,
+        "maxDaily": 36,
+        "minGapMs": 2400000,
+        "lastOperationAt": "2026-12-29T19:08:51.675Z",
+        "nextAllowedAt": "2026-12-29T19:48:51.675Z",
+        "remainingMs": 2235123
       }
-    ]
+    },
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "Ey1KIDD",
+      "title": "آموزش تکنولوژی و چالش های هوش",
+      "playlist": "آموزشی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
