@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T03:46:52.777Z",
+  "updatedAt": "2026-12-29T03:58:37.270Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -34437,37 +34437,65 @@
       "playlistId": "1732908105412314",
       "lastError": null,
       "processedAt": "2026-12-29T03:22:41.065Z"
+    },
+    {
+      "code": "CiKa2KX",
+      "title": "شما می توان یک آشپزی خوب باشید",
+      "description": "شما با این روش ساده می توان یک پیتزای مرغ درست کنید\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "شما می توان یک آشپزی خوب باشید",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T03:57:37.991Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798516657991,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "nextAttemptAt": null,
+      "playlistName": null,
+      "playlistId": null,
+      "lastError": null,
+      "processedAt": null
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T03:46:52.777Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-29T03:58:37.270Z",
+    "result": "skipped_publisher_active_before_write",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 22,
+    "queuedBefore": 23,
+    "queuedAfter": 2,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T03:57:06.455Z",
-      "remainingMs": 635219,
+      "nextAllowedAt": "2026-12-29T04:37:37.991Z",
+      "remainingMs": 2361182,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T03:17:06.455Z",
-        "nextAllowedAt": "2026-12-29T03:57:06.455Z",
-        "remainingMs": 635219
+        "lastOperationAt": "2026-12-29T03:57:37.991Z",
+        "nextAllowedAt": "2026-12-29T04:37:37.991Z",
+        "remainingMs": 2361182
       }
     },
     "playlistCount": 30,
-    "error": "filo_edit_write_rejected_http_200"
+    "activePublisherRuns": [
+      {
+        "id": 52445052107,
+        "status": "in_progress",
+        "createdAt": "2026-12-29T03:58:16Z"
+      }
+    ]
   }
 }
