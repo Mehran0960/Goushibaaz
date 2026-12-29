@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T20:15:09.363Z",
+  "updatedAt": "2026-12-29T20:30:57.936Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29184,12 +29184,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 44,
-      "nextAttemptAt": "2026-12-29T20:06:10.369Z",
+      "attempts": 46,
+      "nextAttemptAt": "2026-12-30T02:30:57.935Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T14:06:10.370Z"
+      "processedAt": "2026-12-29T20:30:57.935Z"
     },
     {
       "code": "P9MZt1w",
@@ -34965,37 +34965,66 @@
       "playlistId": "1737143251985554",
       "lastError": null,
       "processedAt": "2026-12-29T19:50:26.045Z"
+    },
+    {
+      "code": "IMcDiUf",
+      "title": "«نازنین بیوتی»؛ مسابقه آشپزی،با دهن بسته؛دخترها،vs پسرها",
+      "description": "نازنین بیوتی/قسمت جدید/چالش/بازی/سرگرمی/مسابقه\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "نازنین بیوتی/قسمت جدید/مسابقه آشپزی،با دهن بسته؛دخترها،،vs پسرها",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T20:29:55.603Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798576195603,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-29T20:30:55.386Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T20:15:09.363Z",
+    "at": "2026-12-29T20:30:57.936Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T20:29:19.478Z",
-      "remainingMs": 871195,
+      "nextAllowedAt": "2026-12-29T21:09:55.603Z",
+      "remainingMs": 2362911,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T19:49:19.478Z",
-        "nextAllowedAt": "2026-12-29T20:29:19.478Z",
-        "remainingMs": 871195
+        "lastOperationAt": "2026-12-29T20:29:55.603Z",
+        "nextAllowedAt": "2026-12-29T21:09:55.603Z",
+        "remainingMs": 2362911
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "IMcDiUf",
+      "title": "«نازنین بیوتی»؛ مسابقه آشپزی،با دهن بسته؛دخترها،vs پسرها",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
