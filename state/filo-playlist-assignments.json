@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T19:38:05.912Z",
+  "updatedAt": "2026-12-29T19:50:28.383Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29203,12 +29203,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 44,
-      "nextAttemptAt": "2026-12-29T19:41:30.199Z",
+      "attempts": 46,
+      "nextAttemptAt": "2026-12-30T01:50:28.382Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T13:41:30.199Z"
+      "processedAt": "2026-12-29T19:50:28.382Z"
     },
     {
       "code": "CRYszU4",
@@ -34943,37 +34943,66 @@
       "playlistId": "1732908105412314",
       "lastError": null,
       "processedAt": "2026-12-29T19:11:58.359Z"
+    },
+    {
+      "code": "VqXM5MI",
+      "title": "قدرت پول بازیگران قبل و بعد عمل فیلم میکاپ",
+      "description": "این ویدئو دربارهٔ «قدرت پول / بازیگران قبل و بعد عمل / فیلم / میکاپ» است. میکاپ\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "قدرت پول 💵 / بازیگران قبل و بعد عمل / فیلم / میکاپ",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T19:49:19.478Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798573759478,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "سلامت و زیبایی",
+      "playlistId": "1737143251985554",
+      "lastError": null,
+      "processedAt": "2026-12-29T19:50:26.045Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T19:38:05.912Z",
+    "at": "2026-12-29T19:50:28.383Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T19:48:51.675Z",
-      "remainingMs": 668778,
+      "nextAllowedAt": "2026-12-29T20:29:19.478Z",
+      "remainingMs": 2355570,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T19:08:51.675Z",
-        "nextAllowedAt": "2026-12-29T19:48:51.675Z",
-        "remainingMs": 668778
+        "lastOperationAt": "2026-12-29T19:49:19.478Z",
+        "nextAllowedAt": "2026-12-29T20:29:19.478Z",
+        "remainingMs": 2355570
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "VqXM5MI",
+      "title": "قدرت پول بازیگران قبل و بعد عمل فیلم میکاپ",
+      "playlist": "سلامت و زیبایی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
