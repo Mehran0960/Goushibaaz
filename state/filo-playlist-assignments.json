@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T00:17:18.025Z",
+  "updatedAt": "2026-12-29T00:30:53.051Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29203,12 +29203,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 38,
-      "nextAttemptAt": "2026-12-29T00:19:46.600Z",
+      "attempts": 40,
+      "nextAttemptAt": "2026-12-29T06:30:53.051Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T18:19:46.600Z"
+      "processedAt": "2026-12-29T00:30:53.051Z"
     },
     {
       "code": "CRYszU4",
@@ -34327,36 +34327,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-28T23:50:38.229Z"
+    },
+    {
+      "code": "xlf7CoA",
+      "title": "امیرجی زد قسمت جدید چالش بازی سرگرمی مسابقه",
+      "description": "امیرجی زد/قسمت جدید/چالش/بازی/سرگرمی/مسابقه\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "امیرجی زد/قسمت،جدید/ویژه برنامه رپ فارسی در برابر دوبله فارسی با علی اردوان و حسن بابا",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T00:29:55.882Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798504195882,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-29T00:30:50.875Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T00:17:18.025Z",
-    "result": "no_pending_video",
+    "at": "2026-12-29T00:30:53.051Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T00:29:28.486Z",
-      "remainingMs": 748846,
+      "nextAllowedAt": "2026-12-29T01:09:55.882Z",
+      "remainingMs": 2365973,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-28T23:49:28.486Z",
-        "nextAllowedAt": "2026-12-29T00:29:28.486Z",
-        "remainingMs": 748846
+        "lastOperationAt": "2026-12-29T00:29:55.882Z",
+        "nextAllowedAt": "2026-12-29T01:09:55.882Z",
+        "remainingMs": 2365973
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "xlf7CoA",
+      "title": "امیرجی زد قسمت جدید چالش بازی سرگرمی مسابقه",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
