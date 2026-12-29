@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T10:59:36.940Z",
+  "updatedAt": "2026-12-29T11:01:15.541Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26790,12 +26790,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 42,
-      "nextAttemptAt": "2026-12-29T10:57:14.255Z",
+      "attempts": 44,
+      "nextAttemptAt": "2026-12-29T17:01:15.541Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T04:57:14.255Z"
+      "processedAt": "2026-12-29T11:01:15.541Z"
     },
     {
       "code": "g91pkaC",
@@ -34682,22 +34682,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T10:59:36.940Z",
+    "at": "2026-12-29T11:01:15.541Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-29T11:38:29.667Z",
-      "remainingMs": 2361444,
+      "remainingMs": 2254372,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -34706,17 +34706,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-29T10:58:29.667Z",
         "nextAllowedAt": "2026-12-29T11:38:29.667Z",
-        "remainingMs": 2361444
+        "remainingMs": 2254372
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "IJSY7rp",
-      "title": "طنز خنده دار شوخی هوش مصنوعی با رپر ها",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
