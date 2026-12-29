@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T14:06:10.370Z",
+  "updatedAt": "2026-12-29T14:22:08.064Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -28082,12 +28082,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 42,
-      "nextAttemptAt": "2026-12-29T14:10:28.836Z",
+      "attempts": 44,
+      "nextAttemptAt": "2026-12-29T20:22:08.064Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T08:10:28.836Z"
+      "processedAt": "2026-12-29T14:22:08.064Z"
     },
     {
       "code": "n2Bqjaa",
@@ -34767,37 +34767,66 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-29T13:41:27.906Z"
+    },
+    {
+      "code": "p87aDxe",
+      "title": "اتفاقات خنده دار و عجیب در دنیای بازی جی تی ای",
+      "description": "وقتی هوش مصنوعی وارد دنیای بازی‌های ویدئویی می‌شود، اتفاقات غیرمنتظره و خنده‌داری رقم می‌خورد که تماشای آن‌ها واقعاً سرگرم‌کننده است! دار\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "اتفاقات خنده دار و عجیب در دنیای بازی جی تی ای",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T14:21:03.253Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798554063253,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-29T14:22:05.500Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T14:06:10.370Z",
+    "at": "2026-12-29T14:22:08.064Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T14:20:32.366Z",
-      "remainingMs": 884013,
+      "nextAllowedAt": "2026-12-29T15:01:03.253Z",
+      "remainingMs": 2360873,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T13:40:32.366Z",
-        "nextAllowedAt": "2026-12-29T14:20:32.366Z",
-        "remainingMs": 884013
+        "lastOperationAt": "2026-12-29T14:21:03.253Z",
+        "nextAllowedAt": "2026-12-29T15:01:03.253Z",
+        "remainingMs": 2360873
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "p87aDxe",
+      "title": "اتفاقات خنده دار و عجیب در دنیای بازی جی تی ای",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
