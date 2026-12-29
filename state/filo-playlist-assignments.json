@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T08:58:53.796Z",
+  "updatedAt": "2026-12-29T09:07:01.507Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -34616,22 +34616,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T08:58:53.796Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-29T09:07:01.507Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-29T09:37:11.171Z",
-      "remainingMs": 2320386,
+      "remainingMs": 1828921,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -34640,17 +34640,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-29T08:57:11.171Z",
         "nextAllowedAt": "2026-12-29T09:37:11.171Z",
-        "remainingMs": 2320386
+        "remainingMs": 1828921
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "Xm8m0Ok",
-      "title": "موسیقی جدید فیلم تهران کنارت",
-      "playlist": "موسیقی",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
