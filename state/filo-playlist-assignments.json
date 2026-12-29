@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T01:44:56.773Z",
+  "updatedAt": "2026-12-29T01:57:14.211Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -34371,36 +34371,65 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-29T01:11:24.211Z"
+    },
+    {
+      "code": "tiR5jS6",
+      "title": "سریال شفرونی جدید مسابقه کلیپ طنز معرفی",
+      "description": "این ویدئو دربارهٔ «سریال شفرونی جدید / مسابقه / کلیپ / طنز / معرفی» است. میکاپ\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "سریال شفرونی جدید / مسابقه / کلیپ / طنز / معرفی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T01:56:14.925Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798509374925,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "سلامت و زیبایی",
+      "playlistId": "1737143251985554",
+      "lastError": null,
+      "processedAt": "2026-12-29T01:57:14.211Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T01:44:56.773Z",
-    "result": "no_pending_video",
+    "at": "2026-12-29T01:57:14.211Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T01:50:23.421Z",
-      "remainingMs": 345249,
+      "nextAllowedAt": "2026-12-29T02:36:14.925Z",
+      "remainingMs": 2361871,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T01:10:23.421Z",
-        "nextAllowedAt": "2026-12-29T01:50:23.421Z",
-        "remainingMs": 345249
+        "lastOperationAt": "2026-12-29T01:56:14.925Z",
+        "nextAllowedAt": "2026-12-29T02:36:14.925Z",
+        "remainingMs": 2361871
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "tiR5jS6",
+      "title": "سریال شفرونی جدید مسابقه کلیپ طنز معرفی",
+      "playlist": "سلامت و زیبایی",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
