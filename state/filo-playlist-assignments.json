@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T12:46:13.291Z",
+  "updatedAt": "2026-12-29T13:01:05.446Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29716,12 +29716,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 42,
-      "nextAttemptAt": "2026-12-29T12:49:35.071Z",
+      "attempts": 44,
+      "nextAttemptAt": "2026-12-29T19:01:05.445Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T06:49:35.071Z"
+      "processedAt": "2026-12-29T13:01:05.445Z"
     },
     {
       "code": "xYgSSh2",
@@ -34723,37 +34723,66 @@
       "playlistId": "1735234440704120",
       "lastError": null,
       "processedAt": "2026-12-29T12:20:41.801Z"
+    },
+    {
+      "code": "gwYp6wz",
+      "title": "کاراتر های مختلف دنیای فیلم و سینما در یک قاب",
+      "description": "کاراتر های مختلف دنیای فیلم و سینما در یک قاب\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کاراتر های مختلف دنیای فیلم و سینما در یک قاب",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T13:00:04.203Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798549204203,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-29T13:01:03.510Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T12:46:13.291Z",
+    "at": "2026-12-29T13:01:05.446Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T12:59:34.349Z",
-      "remainingMs": 822237,
+      "nextAllowedAt": "2026-12-29T13:40:04.203Z",
+      "remainingMs": 2362807,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T12:19:34.349Z",
-        "nextAllowedAt": "2026-12-29T12:59:34.349Z",
-        "remainingMs": 822237
+        "lastOperationAt": "2026-12-29T13:00:04.203Z",
+        "nextAllowedAt": "2026-12-29T13:40:04.203Z",
+        "remainingMs": 2362807
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "gwYp6wz",
+      "title": "کاراتر های مختلف دنیای فیلم و سینما در یک قاب",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
