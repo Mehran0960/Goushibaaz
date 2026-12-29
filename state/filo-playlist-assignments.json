@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T06:36:08.678Z",
+  "updatedAt": "2026-12-29T06:49:35.071Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29716,12 +29716,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 40,
-      "nextAttemptAt": "2026-12-29T05:26:26.155Z",
+      "attempts": 42,
+      "nextAttemptAt": "2026-12-29T12:49:35.071Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-28T23:26:26.155Z"
+      "processedAt": "2026-12-29T06:49:35.071Z"
     },
     {
       "code": "xYgSSh2",
@@ -34525,37 +34525,66 @@
       "playlistId": "1730225626473283",
       "lastError": null,
       "processedAt": "2026-12-29T06:23:31.054Z"
+    },
+    {
+      "code": "ORampgb",
+      "title": "هنر آشپزی با عشق و اشتیاق",
+      "description": "وقتی آشپزی از ته دل انجام بشه، نتیجه‌اش همیشه یه غذای بی‌نظیر و پر از حس خوبه. تماشای این دقت و عشق در درست کردن غذا واقعا لذت‌بخش و خنده‌داره!\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "هنر آشپزی با عشق و اشتیاق",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T06:48:34.606Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798526914606,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "عاشقانه",
+      "playlistId": "1732862023354366",
+      "lastError": null,
+      "processedAt": "2026-12-29T06:49:32.915Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T06:36:08.678Z",
+    "at": "2026-12-29T06:49:35.071Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T06:48:04.789Z",
-      "remainingMs": 737150,
+      "nextAllowedAt": "2026-12-29T07:28:34.606Z",
+      "remainingMs": 2362872,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T06:08:04.789Z",
-        "nextAllowedAt": "2026-12-29T06:48:04.789Z",
-        "remainingMs": 737150
+        "lastOperationAt": "2026-12-29T06:48:34.606Z",
+        "nextAllowedAt": "2026-12-29T07:28:34.606Z",
+        "remainingMs": 2362872
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "ORampgb",
+      "title": "هنر آشپزی با عشق و اشتیاق",
+      "playlist": "عاشقانه",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
