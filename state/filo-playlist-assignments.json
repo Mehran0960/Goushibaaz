@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-29T17:37:18.217Z",
+  "updatedAt": "2026-12-29T17:48:16.127Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -34877,36 +34877,65 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-29T17:07:42.633Z"
+    },
+    {
+      "code": "VtCPaV9",
+      "title": "سیسترلی وارد دنیای جی تی ای 6 شدیم",
+      "description": "بازی بسیار بسیار بسیار بسیار بسیار بسیار بسیار بسیار جذاب و دیدنی و خفن و پر مخاطب از سیسترلی که در این چالش قراره باهم بازی کامپیوتری جی تی ای 6 را در دنیای واقعی اجرا کنیم\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "سیسترلی/وارد دنیای جی تی ای 6 شدیم",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-29T17:47:19.439Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798566439439,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-29T17:48:16.127Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T17:37:18.217Z",
-    "result": "no_pending_video",
+    "at": "2026-12-29T17:48:16.127Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-29T17:46:48.349Z",
-      "remainingMs": 590206,
+      "nextAllowedAt": "2026-12-29T18:27:19.439Z",
+      "remainingMs": 2364748,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-29T17:06:48.349Z",
-        "nextAllowedAt": "2026-12-29T17:46:48.349Z",
-        "remainingMs": 590206
+        "lastOperationAt": "2026-12-29T17:47:19.439Z",
+        "nextAllowedAt": "2026-12-29T18:27:19.439Z",
+        "remainingMs": 2364748
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "VtCPaV9",
+      "title": "سیسترلی وارد دنیای جی تی ای 6 شدیم",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
