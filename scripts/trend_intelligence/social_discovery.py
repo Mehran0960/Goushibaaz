@@ -839,6 +839,14 @@ def select_language_weighted_queries(query_pool, now, count, window_seconds=3600
     if not international:
         return [persian[(slot * amount + offset) % len(persian)] for offset in range(amount)]
 
+    # With one query per five-minute scan, keep the same 2:1 Persian/international
+    # balance as three queries per fifteen minutes, while advancing both rotations.
+    if amount == 1:
+        if slot % 3 == 2:
+            return [international[(slot // 3) % len(international)]]
+        persian_slot = slot - (slot // 3)
+        return [persian[persian_slot % len(persian)]]
+
     international_count = min(len(international), (amount + 1) // 3)
     persian_count = min(len(persian), amount - international_count)
     international_count = amount - persian_count
