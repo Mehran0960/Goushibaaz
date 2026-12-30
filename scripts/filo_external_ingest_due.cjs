@@ -16,7 +16,7 @@ const SCHEDULE_STATE_PATH = path.join('state', 'filo-external-ingest-schedule.js
 const GLOBAL_DISCOVERY_SCHEDULE_STATE_PATH = path.join('state', 'filo-global-discovery-schedule.json');
 const EXTERNAL_SCAN_INTERVAL_MS = 5 * 60 * 1000;
 const EXTERNAL_MIN_PUBLICATION_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
-const GLOBAL_DISCOVERY_INTERVAL_MS = 15 * 60 * 1000;
+const GLOBAL_DISCOVERY_INTERVAL_MS = 5 * 60 * 1000;
 const ORIGINAL_FALLBACK_NATIVE_STATUSES = new Set([
   'no_candidate_passed_measured_velocity_gate',
   'no_recent_feed_candidates',
