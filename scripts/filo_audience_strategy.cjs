@@ -37,7 +37,9 @@ function buildCoreTopicProfile(profile, now = Date.now()) {
       sampleCount: Number(metrics.sampleCount),
       score: Number.isFinite(Number(metrics.score)) ? Number(metrics.score) : 0,
       playsPerHour: finiteNonNegative(metrics.medianPlaysPerHour)
-        ? metrics.medianPlaysPerHour : null
+        ? metrics.medianPlaysPerHour : null,
+      viewsPerHour: finiteNonNegative(metrics.medianViewsPerHour)
+        ? metrics.medianViewsPerHour : null
     }));
 
   if (!eligible.length) {
@@ -53,13 +55,17 @@ function buildCoreTopicProfile(profile, now = Date.now()) {
   // Older aggregate-only profiles remain usable through their existing score,
   // whose largest weight was already assigned to Plays.
   const hasPlayRates = eligible.some(topic => topic.playsPerHour !== null && topic.playsPerHour > 0);
-  const metric = hasPlayRates ? 'median_plays_per_hour' : 'legacy_composite_score';
+  const hasViewRates = eligible.some(topic => topic.viewsPerHour !== null && topic.viewsPerHour > 0);
+  const metric = hasPlayRates ? 'median_plays_per_hour'
+    : hasViewRates ? 'median_views_per_hour' : 'legacy_composite_score';
   const ranked = eligible
     .map(topic => ({
       ...topic,
       primaryValue: hasPlayRates
         ? (topic.playsPerHour === null ? -1 : topic.playsPerHour)
-        : topic.score
+        : hasViewRates
+          ? (topic.viewsPerHour === null ? -1 : topic.viewsPerHour)
+          : topic.score
     }))
     .filter(topic => topic.primaryValue > 0)
     .sort((a, b) =>
@@ -72,7 +78,7 @@ function buildCoreTopicProfile(profile, now = Date.now()) {
   if (!ranked.length) {
     return {
       enabled: false,
-      reason: 'no_positive_historical_play_signal',
+      reason: 'no_positive_historical_audience_signal',
       coreTopics: [],
       profileGeneratedAt: new Date(generatedAtMs).toISOString(),
       metric
