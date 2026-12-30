@@ -22,12 +22,12 @@ const STATE_PATH = path.join('state', 'filo-global-search-candidates.json');
 const REPORT_PATH = path.join('out', 'filo-global-search-worker.json');
 const MAX_TOPICS = 40;
 const MAX_QUERIES_PER_TOPIC = 3;
-const MAX_QUERIES_PER_RUN = 24;
-const PAGES_PER_QUERY_PER_RUN = 20;
+const MAX_QUERIES_PER_RUN = 12;
+const PAGES_PER_QUERY_PER_RUN = 12;
 const SEARCH_CONCURRENCY = 4;
 const MAX_CACHED_CANDIDATES = 5000;
 const MAX_CACHED_CANDIDATE_AGE_HOURS = 30 * 24;
-const MIN_METRIC_SAMPLE_INTERVAL_MS = 15 * 60 * 1000;
+const MIN_METRIC_SAMPLE_INTERVAL_MS = 5 * 60 * 1000;
 const MAX_METRIC_HISTORY_SAMPLES = 6;
 const QUERY_RETRY_COOLDOWN_MS = 4 * 60 * 1000;
 const COMPLETED_QUERY_REFRESH_MS = 60 * 60 * 1000;
@@ -399,7 +399,7 @@ function selectQueriesForRun(state, now = Date.now()) {
   const current = eligible.filter(query => query.activeInLatestFeed !== false).sort(byOldestAttempt);
   const backlog = eligible.filter(query => query.activeInLatestFeed === false).sort(byOldestAttempt);
 
-  // Reserve two of twenty-four slots for recently trending topics that have since
+  // Reserve two of twelve slots for recently trending topics that have since
   // left the live RSS feed. This prevents incomplete global searches from
   // being abandoned while still giving current topics scheduling priority.
   const backlogSlots = Math.min(2, backlog.length, MAX_QUERIES_PER_RUN);
@@ -660,5 +660,8 @@ module.exports = {
   pruneCandidates,
   refreshQueryDefinitions,
   selectQueriesForRun,
-  applyQueryResult
+  applyQueryResult,
+  MAX_QUERIES_PER_RUN,
+  PAGES_PER_QUERY_PER_RUN,
+  MIN_METRIC_SAMPLE_INTERVAL_MS
 };
