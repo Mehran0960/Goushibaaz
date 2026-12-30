@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T13:39:31.282Z",
+  "updatedAt": "2026-12-30T13:46:26.356Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29602,12 +29602,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 50,
-      "nextAttemptAt": "2026-12-30T13:37:18.888Z",
+      "attempts": 52,
+      "nextAttemptAt": "2026-12-30T19:46:26.356Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-30T07:37:18.888Z"
+      "processedAt": "2026-12-30T13:46:26.356Z"
     },
     {
       "code": "Mjwx3XA",
@@ -35540,41 +35540,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T13:39:31.282Z",
+    "at": "2026-12-30T13:46:26.356Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-30T14:18:34.605Z",
-      "remainingMs": 2368088,
+      "remainingMs": 1950521,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-30T13:38:34.605Z",
         "nextAllowedAt": "2026-12-30T14:18:34.605Z",
-        "remainingMs": 2368088
+        "remainingMs": 1950521
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "CPryCCI",
-      "title": "فیلم لحظه ربودن۴کودک چابهاری",
-      "playlist": "فیلم و سریال",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
