@@ -7008,7 +7008,7 @@ async function main() {
       state.posts = state.posts.slice(-1200);
       state.updatedAt = new Date().toISOString();
       fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n', 'utf8');
-    } else if (result.status === 'rejected_by_filo') {
+    } else if (result.status === 'rejected_by_filo' || result.status === 'retryable_filo_failure') {
       state.posts.push({
         ...buildFiloRejectionAuditRecord({
           sourceCode:selected.video_code,
@@ -7017,7 +7017,7 @@ async function main() {
           attemptResult:result,
           attemptedAt:new Date().toISOString()
         }),
-        status:'rejected_by_filo',
+        status:result.status,
         categoryId:selected.detail.video.category_id || selected.category_id || null
       });
       state.posts = state.posts.slice(-1200);
