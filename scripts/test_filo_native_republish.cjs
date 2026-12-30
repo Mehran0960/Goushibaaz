@@ -1683,7 +1683,8 @@ const detailEnrichedRates = updateCandidateMomentum(detailEnrichmentState, [{
   visit_count: 100,
   play_count: 0,
   share_count: 18,
-  favorite_count: 42
+  favorite_count: 42,
+  comment_count: 17
 }], detailEnrichmentNow);
 assert.equal(detailEnrichmentState.candidateMomentum.DetailEnrich01.samples.length, 1,
   'detail counters enrich the same cycle sample and must not manufacture a second observation');
