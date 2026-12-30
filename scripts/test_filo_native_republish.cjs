@@ -2077,5 +2077,10 @@ assert.equal(
   null,
   'a specific subject and action must remain valid even when they mention AI'
 );
+assert.equal(
+  editorialTitleQualityReason('چالش بازی شطرنج'),
+  null,
+  'two concise topic words can still identify a specific activity and must not be over-filtered'
+);
 
 console.log('FILO_NATIVE_REPUBLISH_TESTS_PASSED');
