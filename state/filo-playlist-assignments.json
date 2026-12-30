@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T11:17:41.963Z",
+  "updatedAt": "2026-12-30T11:31:40.756Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26733,12 +26733,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 50,
-      "nextAttemptAt": "2026-12-30T11:22:45.149Z",
+      "attempts": 52,
+      "nextAttemptAt": "2026-12-30T17:31:40.755Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-30T05:22:45.149Z"
+      "processedAt": "2026-12-30T11:31:40.755Z"
     },
     {
       "code": "IstqGi7",
@@ -35449,37 +35449,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-30T10:51:06.441Z"
+    },
+    {
+      "code": "hjQ5nvE",
+      "title": "«عموتئوری»؛ ما الان در چه سالی هستیم؟تئوری تاریخ جعلی",
+      "description": "xpires=1798704165قسمت جدید/چالش/بازی/سرگرمی/مساب\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "عموتئوری/قسمت جدید/ما الان در چه سالی هستیم؟تئوری تاریخ جعلی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-30T11:30:35.868Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798630235868,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-30T11:31:38.581Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T11:17:41.963Z",
+    "at": "2026-12-30T11:31:40.756Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-30T11:30:09.628Z",
-      "remainingMs": 769952,
+      "nextAllowedAt": "2026-12-30T12:10:35.868Z",
+      "remainingMs": 2359767,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-30T10:50:09.628Z",
-        "nextAllowedAt": "2026-12-30T11:30:09.628Z",
-        "remainingMs": 769952
+        "lastOperationAt": "2026-12-30T11:30:35.868Z",
+        "nextAllowedAt": "2026-12-30T12:10:35.868Z",
+        "remainingMs": 2359767
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "hjQ5nvE",
+      "title": "«عموتئوری»؛ ما الان در چه سالی هستیم؟تئوری تاریخ جعلی",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
