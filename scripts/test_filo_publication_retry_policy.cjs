@@ -54,8 +54,8 @@ assert.equal(
   10,
   'platform authentication, quota or rate-limit responses must not be bypassed'
 );
-assert.equal(evaluatePublicationRetry({ status: 'filo_publication_pacing_deferred' }).code, 11);
-assert.equal(evaluatePublicationRetry({ status: 'filo_global_publish_gate_blocked' }).code, 11);
+assert.equal(evaluatePublicationRetry({ status: 'filo_publication_pacing_deferred' }).code, 20);
+assert.equal(evaluatePublicationRetry({ status: 'filo_global_publish_gate_blocked' }).code, 20);
 
 for (const status of ['public_verified', 'published']) {
   const decision = evaluatePublicationRetry({ status });
