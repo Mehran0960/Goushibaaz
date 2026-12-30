@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T00:26:28.031Z",
+  "updatedAt": "2026-12-30T00:31:23.256Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26638,12 +26638,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 46,
-      "nextAttemptAt": "2026-12-30T00:28:54.994Z",
+      "attempts": 48,
+      "nextAttemptAt": "2026-12-30T06:31:23.255Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T18:28:54.994Z"
+      "processedAt": "2026-12-30T00:31:23.255Z"
     },
     {
       "code": "zHgCBo4",
@@ -35100,14 +35100,14 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T00:26:28.031Z",
-    "result": "no_pending_video",
+    "at": "2026-12-30T00:31:23.256Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 22,
-    "queuedAfter": 0,
+    "queuedAfter": 22,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
@@ -35115,18 +35115,19 @@
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-30T00:38:05.548Z",
-      "remainingMs": 716800,
+      "remainingMs": 424282,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
-        "todayCount": 35,
+        "todayCount": 34,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-29T23:58:05.548Z",
         "nextAllowedAt": "2026-12-30T00:38:05.548Z",
-        "remainingMs": 716800
+        "remainingMs": 424282
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
