@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T14:06:18.187Z",
+  "updatedAt": "2026-12-30T14:20:01.504Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -27493,12 +27493,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 52,
-      "nextAttemptAt": "2026-12-30T14:17:20.655Z",
+      "attempts": 54,
+      "nextAttemptAt": "2026-12-30T20:20:01.504Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-30T08:17:20.655Z"
+      "processedAt": "2026-12-30T14:20:01.504Z"
     },
     {
       "code": "AJPichh",
@@ -35537,36 +35537,66 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-30T13:39:28.869Z"
+    },
+    {
+      "code": "6V5fBKI",
+      "title": "فراگمان اول قسمت اول سریال «جواهر» با بازی الچین سانگو و ارتان",
+      "description": "فراگمان اول قسمت اول سریال «جواهر» با بازی الچین سانگو و ارتان سابان\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "فراگمان اول قسمت اول سریال «جواهر» با بازی الچین سانگو و ارتان سابان",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-30T14:19:01.644Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798640341644,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "بازی بازی",
+      "playlistId": "1735254965299124",
+      "lastError": null,
+      "processedAt": "2026-12-30T14:19:59.250Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T14:06:18.187Z",
-    "result": "no_pending_video",
+    "at": "2026-12-30T14:20:01.504Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-30T14:18:34.605Z",
-      "remainingMs": 755160,
+      "nextAllowedAt": "2026-12-30T14:59:01.644Z",
+      "remainingMs": 2364080,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-30T13:38:34.605Z",
-        "nextAllowedAt": "2026-12-30T14:18:34.605Z",
-        "remainingMs": 755160
+        "lastOperationAt": "2026-12-30T14:19:01.644Z",
+        "nextAllowedAt": "2026-12-30T14:59:01.644Z",
+        "remainingMs": 2364080
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "6V5fBKI",
+      "title": "فراگمان اول قسمت اول سریال «جواهر» با بازی الچین سانگو و ارتان",
+      "playlist": "بازی بازی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
