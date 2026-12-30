@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T02:00:23.353Z",
+  "updatedAt": "2026-12-30T02:06:19.009Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29203,12 +29203,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 46,
-      "nextAttemptAt": "2026-12-30T01:50:28.382Z",
+      "attempts": 48,
+      "nextAttemptAt": "2026-12-30T08:06:19.008Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T19:50:28.382Z"
+      "processedAt": "2026-12-30T02:06:19.008Z"
     },
     {
       "code": "CRYszU4",
@@ -35166,22 +35166,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T02:00:23.353Z",
+    "at": "2026-12-30T02:06:19.009Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-30T02:39:22.597Z",
-      "remainingMs": 2364396,
+      "remainingMs": 2005644,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -35190,17 +35190,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-30T01:59:22.597Z",
         "nextAllowedAt": "2026-12-30T02:39:22.597Z",
-        "remainingMs": 2364396
+        "remainingMs": 2005644
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "Mg422BJ",
-      "title": "بخشی از موزیک «تاپ هیت 6» با اجرای دی جی هورنت",
-      "playlist": "موسیقی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
