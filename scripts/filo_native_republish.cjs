@@ -83,7 +83,8 @@ const CATEGORY_TREND_BACKFILL_HOURS = 30 * 24;
 const MAX_CANDIDATE_RESERVE_ITEMS = 200;
 const CANDIDATE_RESERVE_TTL_MS = 24 * 60 * 60 * 1000;
 // Suppress overlapping starts while keeping the five-minute discovery cadence.
-const MIN_CYCLE_INTERVAL_MS = 4 * 60 * 1000;
+// The publisher workflow serializes runs; keep this short enough for safe in-run recovery attempts.
+const MIN_CYCLE_INTERVAL_MS = 2 * 60 * 1000;
 const NATIVE_LAST_RESORT_FALLBACK = /^(1|true|yes)$/i.test(process.env.FILO_NATIVE_LAST_RESORT_FALLBACK || '');
 const MAX_LAST_RESORT_NATIVE_DETAIL_CHECKS = 12;
 // 64 first pages + 57 categories x 2 rotating depth pages = 178/180; keep two requests in reserve.
@@ -173,6 +174,8 @@ const FEED_DATE_FIELDS = [
   'created_on', 'createdOn', 'upload_date', 'uploadDate', 'uploaded_at', 'uploadedAt',
   'date', 'timestamp', 'ts', 'time', 'ctime', 'cd'
 ];
+
+let LAST_PUBLISH_SUBMISSION_STARTED_AT = null;
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
@@ -5430,6 +5433,7 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     delete outgoingHeaders['transfer-encoding'];
     // Record the actual network submission instant, not the later response or public-verification time.
     publishPayload.submissionStartedAt = new Date().toISOString();
+    LAST_PUBLISH_SUBMISSION_STARTED_AT = publishPayload.submissionStartedAt;
     await route.continue({ postData: outgoingBody, headers: outgoingHeaders });
   });
 
@@ -5709,6 +5713,7 @@ async function reconcilePreviouslySubmitted(page, state) {
 
 
 async function main() {
+  LAST_PUBLISH_SUBMISSION_STARTED_AT = null;
   fs.mkdirSync(path.dirname(REPORT_PATH), { recursive: true });
   fs.mkdirSync(path.dirname(STATE_PATH), { recursive: true });
   const state = loadState();
@@ -7008,9 +7013,15 @@ async function main() {
       fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n', 'utf8');
     }
   } catch (error) {
+    if (LAST_PUBLISH_SUBMISSION_STARTED_AT) {
+      report.publicationSubmissionStartedAt = LAST_PUBLISH_SUBMISSION_STARTED_AT;
+    }
     report.status = 'failed';
     report.error = String(error && error.message || error).replace(/[\r\n]+/g, ' ').slice(0, 900);
   } finally {
+    if (LAST_PUBLISH_SUBMISSION_STARTED_AT) {
+      report.publicationSubmissionStartedAt = report.publicationSubmissionStartedAt || LAST_PUBLISH_SUBMISSION_STARTED_AT;
+    }
     if (browser) await browser.close().catch(() => {});
     fs.writeFileSync(REPORT_PATH, JSON.stringify(report, null, 2) + '\n', 'utf8');
     console.log('FILO_NATIVE_REPUBLISH_RESULT ' + JSON.stringify({
