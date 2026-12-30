@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T06:37:15.495Z",
+  "updatedAt": "2026-12-30T06:48:01.844Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -30381,12 +30381,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 48,
-      "nextAttemptAt": "2026-12-30T06:39:39.051Z",
+      "attempts": 50,
+      "nextAttemptAt": "2026-12-30T12:48:01.844Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-30T00:39:39.051Z"
+      "processedAt": "2026-12-30T06:48:01.844Z"
     },
     {
       "code": "GzVK0hM",
@@ -35295,37 +35295,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-30T06:07:24.223Z"
+    },
+    {
+      "code": "sANxzlP",
+      "title": "بعضی آهنگ‌ها فقط شنیده نمی‌شن، بلکه با تک‌تک کلماتشون به دل آدم",
+      "description": "بعضی آهنگ‌ها فقط شنیده نمی‌شن، بلکه با تک‌تک کلماتشون به دل آدم می‌شینن...\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "این آهنگ عالیه 🥰",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-30T06:46:57.451Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798613217451,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-30T06:47:59.495Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T06:37:15.495Z",
+    "at": "2026-12-30T06:48:01.844Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-30T06:46:28.134Z",
-      "remainingMs": 573970,
+      "nextAllowedAt": "2026-12-30T07:26:57.451Z",
+      "remainingMs": 2361149,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-30T06:06:28.134Z",
-        "nextAllowedAt": "2026-12-30T06:46:28.134Z",
-        "remainingMs": 573970
+        "lastOperationAt": "2026-12-30T06:46:57.451Z",
+        "nextAllowedAt": "2026-12-30T07:26:57.451Z",
+        "remainingMs": 2361149
       }
     },
     "playlistCount": 30,
+    "lastVideo": {
+      "code": "sANxzlP",
+      "title": "بعضی آهنگ ها فقط شنیده نمی شن، بلکه با تک تک کلماتشون به دل آدم",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
