@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const {
   RETRY_DELAYS_SECONDS,
   MAX_ATTEMPTS,
+  DISCOVERY_RETRY_DELAY_SECONDS,
   evaluatePublicationRetry
 } = require('./filo_publication_retry_policy.cjs');
 
@@ -21,14 +22,21 @@ assert.deepEqual(
   }
 );
 
-assert.equal(
-  evaluatePublicationRetry({ status: 'no_candidate_passed_measured_velocity_gate' }).action,
-  'retry'
-);
-assert.equal(
-  evaluatePublicationRetry({ status: 'no_candidate_published_this_cycle' }).action,
-  'retry'
-);
+for (const status of [
+  'no_recent_feed_candidates',
+  'no_feed_candidates_after_safety_filters',
+  'no_candidate_passed_measured_velocity_gate',
+  'no_candidate_published_this_cycle'
+]) {
+  const decision = evaluatePublicationRetry({ status });
+  assert.equal(decision.action, 'continue_discovery', status + ' must keep searching');
+  assert.equal(decision.code, 20, status + ' must signal the active continuous loop');
+  assert.equal(decision.retryDelaySeconds, DISCOVERY_RETRY_DELAY_SECONDS);
+  assert.equal(decision.unboundedWithinActiveSession, true);
+}
+
+assert.equal(DISCOVERY_RETRY_DELAY_SECONDS, 120,
+  'content discovery should resume after the shortest two-minute interval');
 
 assert.equal(
   evaluatePublicationRetry({
