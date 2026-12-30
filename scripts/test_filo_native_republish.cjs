@@ -2050,11 +2050,15 @@ assert.equal(
   null,
   'generic entertainment tags must not override a named program and episode'
 );
-assert.equal(
-  createDistinctRepostTitle(mrBeastSourceTitle, mrBeastGenericTags, 'MrBeastEpisode03'),
-  '',
-  'a generic description may not replace a specific source title with a title lacking a real episode subject'
+const mrBeastFallbackTitle = createDistinctRepostTitle(
+  mrBeastSourceTitle,
+  mrBeastGenericTags,
+  'MrBeastEpisode03'
 );
+assert.ok(mrBeastFallbackTitle.includes('مستربیست'),
+  'when the description is only generic tags, keep the specific source program title');
+assert.ok(!/(?:چالش|سرگرمی|بازی)/u.test(mrBeastFallbackTitle),
+  'generic description tags must not be stitched onto the specific source headline');
 
 const mixedTopicKeywordStack = 'كليپ و داستان هوش مصنوعی/ دابسمش خفن و ترند /کلیپ کودکانه / آرایشگری / بازی ۴';
 assert.equal(
