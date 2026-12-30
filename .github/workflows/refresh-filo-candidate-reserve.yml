@@ -1,8 +1,6 @@
 name: Refresh Persian Filo candidate reserve
 
 on:
-  schedule:
-    - cron: "*/5 * * * *"
   push:
     branches: [main]
     paths:
@@ -18,6 +16,7 @@ on:
       - "Goushibaaz Multi-Source Trend Intelligence"
       - "Goushibaaz Firecrawl-powered trend discovery"
       - "Persian-first Filo trend scout"
+      - "Filo global catalog read-only monitor"
       - "Filo native authorized republisher"
     types: [completed]
     branches: [main]
