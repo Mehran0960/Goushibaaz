@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T01:06:38.403Z",
+  "updatedAt": "2026-12-30T01:20:12.785Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -35119,36 +35119,72 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-30T00:39:36.903Z"
+    },
+    {
+      "code": "BFD269F",
+      "title": "آهنگ ترکی قلبیم با صدای برهان چاچان",
+      "description": "آهنگ ترکی قلبیم با صدای برهان چاچان هنرمند ترکیه\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آهنگ ترکی قلبیم با صدای برهان چاچان",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-30T01:18:58.038Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798593538038,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-30T01:20:11.326Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T01:06:38.403Z",
-    "result": "no_pending_video",
+    "at": "2026-12-30T01:20:12.785Z",
+    "result": "skipped_publisher_active_before_write",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 2,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-30T01:18:31.780Z",
-      "remainingMs": 732285,
+      "nextAllowedAt": "2026-12-30T01:58:58.038Z",
+      "remainingMs": 2349365,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
         "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-30T00:38:31.780Z",
-        "nextAllowedAt": "2026-12-30T01:18:31.780Z",
-        "remainingMs": 732285
+        "lastOperationAt": "2026-12-30T01:18:58.038Z",
+        "nextAllowedAt": "2026-12-30T01:58:58.038Z",
+        "remainingMs": 2349365
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "BFD269F",
+      "title": "آهنگ ترکی قلبیم با صدای برهان چاچان",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
+    "activePublisherRuns": [
+      {
+        "id": 52653615218,
+        "status": "queued",
+        "createdAt": "2026-12-30T01:20:09Z"
+      }
+    ]
   }
 }
