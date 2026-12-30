@@ -2,6 +2,15 @@
 
 const RETRY_DELAYS_SECONDS = Object.freeze([120, 300, 600]);
 const MAX_ATTEMPTS = RETRY_DELAYS_SECONDS.length + 1;
+const DISCOVERY_RETRY_DELAY_SECONDS = 120;
+
+// Keep looking for eligible content in the active publishing session.
+const CONTINUOUS_DISCOVERY_STATUSES = new Set([
+  'no_recent_feed_candidates',
+  'no_feed_candidates_after_safety_filters',
+  'no_candidate_passed_measured_velocity_gate',
+  'no_candidate_published_this_cycle'
+]);
 
 const SUCCESS_STATUSES = new Set([
   'submitted_pending_approval',
@@ -16,13 +25,7 @@ const NON_RETRYABLE_GATE_STATUSES = new Set([
   'last_resort_fallback_throttled'
 ]);
 
-const RETRYABLE_PRE_SUBMISSION_STATUSES = new Set([
-  'failed',
-  'no_recent_feed_candidates',
-  'no_feed_candidates_after_safety_filters',
-  'no_candidate_passed_measured_velocity_gate',
-  'no_candidate_published_this_cycle'
-]);
+const RETRYABLE_PRE_SUBMISSION_STATUSES = new Set(['failed']);
 
 function hasSubmissionEvidence(report) {
   if (!report || typeof report !== 'object') return false;
@@ -62,11 +65,21 @@ function evaluatePublicationRetry(report) {
     return { action: 'stop', code: 11, reason: 'publication_gate_blocks_retry' };
   }
 
+  if (CONTINUOUS_DISCOVERY_STATUSES.has(status)) {
+    return {
+      action: 'continue_discovery',
+      code: 20,
+      reason: 'no_eligible_content_keep_scanning_until_found',
+      retryDelaySeconds: DISCOVERY_RETRY_DELAY_SECONDS,
+      unboundedWithinActiveSession: true
+    };
+  }
+
   if (RETRYABLE_PRE_SUBMISSION_STATUSES.has(status)) {
     return {
       action: 'retry',
       code: 0,
-      reason: status === 'failed' ? 'failure_before_any_publish_submission' : 'no_publication_without_submission',
+      reason: 'failure_before_any_publish_submission',
       delaysSeconds: RETRY_DELAYS_SECONDS,
       maxAttempts: MAX_ATTEMPTS
     };
@@ -107,6 +120,8 @@ if (require.main === module) main();
 module.exports = {
   RETRY_DELAYS_SECONDS,
   MAX_ATTEMPTS,
+  DISCOVERY_RETRY_DELAY_SECONDS,
+  CONTINUOUS_DISCOVERY_STATUSES,
   hasSubmissionEvidence,
   evaluatePublicationRetry
 };
