@@ -39,6 +39,20 @@ assert.equal(dueDecision.shouldDispatch, true);
 assert.equal(dueDecision.reason, 'native_cycle_is_overdue');
 assert.equal(dueDecision.elapsedMs, 5 * 60 * 1000);
 
+const failedSessionCompletion = evaluateWatchdogDecision({
+  nowMs: now,
+  workflowRuns: [
+    {
+      id: 61,
+      status: 'completed',
+      conclusion: 'failure',
+      created_at: '2026-12-07T05:55:00.000Z'
+    }
+  ]
+});
+assert.equal(failedSessionCompletion.shouldDispatch, true,
+  'a failed publisher session should be restarted once no active run remains');
+
 const noRunDecision = evaluateWatchdogDecision({ nowMs: now, workflowRuns: [] });
 assert.equal(noRunDecision.shouldDispatch, true);
 assert.equal(noRunDecision.reason, 'no_native_run_found');
