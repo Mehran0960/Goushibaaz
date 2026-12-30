@@ -6253,7 +6253,27 @@ async function main() {
       complete24HourCoverage:null
     };
 
-    const cycleAt = Date.parse(report.createdAt);
+    // Refresh once after the native category scan as well: the independent Filo
+    // monitor may have finished another five-minute sample while this scan ran.
+    report.discovery.monitorSnapshotRefreshBeforeRanking = refreshSharedMonitorSnapshotsFromMain();
+    externalPublicationPosts = loadExternalPublicationPosts();
+    publicationPacing = getPublicationPacingGate(state, Date.now(), externalPublicationPosts);
+    report.discovery.publicationPacingBeforeRanking = publicationPacing;
+    if (publicationPacing.blocked) {
+      report.status = 'filo_publication_pacing_deferred';
+      report.result = {
+        status: report.status,
+        reason: publicationPacing.reasons.join(','),
+        retryAfterAt: publicationPacing.nextEligibleAt,
+        retryOnNextScheduledRun: true,
+        discoveryContinues: true,
+        monitoringContinuesIndependently: true
+      };
+      return;
+    }
+    refreshPlatformTrendSignals();
+
+    const cycleAt = Date.now();
     let globalSearchState = null;
     let globalSearchStateError = null;
     try {
