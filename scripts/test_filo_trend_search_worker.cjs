@@ -217,9 +217,9 @@ mergeCandidate(measuredState, metricItem(1000, 100, 0));
 assert.equal(candidateGrowthEvidence(measuredState.Speed01, cacheNow).metric, 'cumulative_plays',
   'before two independent snapshots, the cumulative play count is used only after social engagement counters are unavailable');
 assert.equal(candidateGrowthEvidence(measuredState.Speed01, cacheNow).tier, 2);
-mergeCandidate(measuredState, metricItem(1500, 180, 5));
+mergeCandidate(measuredState, metricItem(1500, 180, 4));
 assert.equal(measuredState.Speed01.viewMetricHistory.length, 1,
-  'overlapping query results inside 15 minutes must not become independent metric samples');
+  'overlapping query results inside five minutes must not become independent metric samples');
 mergeCandidate(measuredState, metricItem(1600, 200, 60));
 assert.equal(measuredState.Speed01.viewMetricHistory.length, 2);
 assert.equal(measuredState.Speed01.playMetricHistory.length, 2);
