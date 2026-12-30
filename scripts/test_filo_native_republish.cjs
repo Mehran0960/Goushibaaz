@@ -178,12 +178,19 @@ const externalRecentOperation = [{
 }];
 const externalRecentGate = getPublicationPacingGate({ posts: [] }, cadenceNow, externalRecentOperation);
 assert.equal(externalRecentGate.blocked, true);
-assert.ok(externalRecentGate.reasons.includes('minimum_gap_between_republish_operations'));
+assert.ok(externalRecentGate.reasons.includes('minimum_gap_since_last_successful_publication'));
 assert.equal(
   externalRecentGate.nextEligibleAt,
   new Date(cadenceNow + 20 * 60 * 1000).toISOString(),
-  'licensed posts must also enforce the shared account-wide 40-minute minimum publication gap'
+  'licensed successful publications must also enforce the shared account-wide 40-minute minimum'
 );
+const recentRejectedOperationGate = getPublicationPacingGate({
+  posts: [{ status: 'rejected_by_filo', submissionStartedAt: new Date(cadenceNow - 20 * 60 * 1000).toISOString() }]
+}, cadenceNow, []);
+assert.equal(recentRejectedOperationGate.blocked, false,
+  'a failed attempt does not start or reset the 40-minute timer');
+assert.equal(recentRejectedOperationGate.rolling24hOperations, 1,
+  'a failed submission still counts toward the rolling daily operation cap');
 assert.equal(
   getPublicationPacingGate({
     posts: Array.from({ length: 36 }, (_, index) => ({
@@ -2085,6 +2092,7 @@ async function testPublicationWaitUsesTheActiveFortyMinuteSlot() {
     posts: [{
       status: 'public_verified',
       submissionStartedAt: new Date(twentyMinutesAgo).toISOString(),
+      publicVerifiedAt: new Date(twentyMinutesAgo).toISOString(),
       submittedAt: new Date(cadenceNow - 19 * 60 * 1000).toISOString()
     }]
   };
@@ -2099,7 +2107,7 @@ async function testPublicationWaitUsesTheActiveFortyMinuteSlot() {
   assert.equal(waitResult.waitSkipped, false,
     'a publication blocked only by the 40-minute gap must wait in the active run');
   assert.equal(waitResult.requiredWaitMs, 20 * 60 * 1000,
-    'the wait must target the exact 40-minute boundary from the prior request start');
+    'the wait must target the exact 40-minute boundary from the prior confirmed-public publication');
   assert.deepEqual(sleepCalls, [20 * 60 * 1000]);
   assert.equal(waitResult.gate.blocked, false);
   assert.equal(simulatedNow, twentyMinutesAgo + 40 * 60 * 1000);
