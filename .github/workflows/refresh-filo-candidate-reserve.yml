@@ -2,7 +2,7 @@ name: Refresh Persian Filo candidate reserve
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "*/5 * * * *"
   push:
     branches: [main]
     paths:
