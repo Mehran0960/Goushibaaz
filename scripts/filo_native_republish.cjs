@@ -3716,6 +3716,7 @@ function buildFiloRejectionAuditRecord({
     reason: String(attemptResult && attemptResult.reason || 'filo_publish_not_accepted').slice(0, 500),
     httpStatus: Number.isFinite(numericStatus) ? numericStatus : null,
     responseDiagnostics: diagnostics,
+    submissionStartedAt: publishPayload.submissionStartedAt || null,
     attemptedAt: String(attemptedAt || new Date().toISOString())
   };
 }
@@ -5426,6 +5427,8 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     const outgoingLength = Buffer.isBuffer(outgoingBody) ? outgoingBody.length : Buffer.byteLength(String(outgoingBody));
     const outgoingHeaders = { ...requestHeaders, 'content-length': String(outgoingLength) };
     delete outgoingHeaders['transfer-encoding'];
+    // Record the actual network submission instant, not the later response or public-verification time.
+    publishPayload.submissionStartedAt = new Date().toISOString();
     await route.continue({ postData: outgoingBody, headers: outgoingHeaders });
   });
 
@@ -6981,6 +6984,7 @@ async function main() {
         emergencyAudienceRepair: result.emergencyAudienceRepair || null,
         status: result.status,
         score: selected.editorialScore,
+        submissionStartedAt: result.publishPayload && result.publishPayload.submissionStartedAt || null,
         submittedAt: new Date().toISOString()
       });
       state.posts = state.posts.slice(-1200);
