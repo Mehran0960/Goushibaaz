@@ -127,7 +127,7 @@ const MAX_CONFIRMED_FILO_REJECTIONS_PER_CYCLE = 1;
 const MAX_PERMISSION_HINT_METRIC_PROBES = 4;
 const MIN_DURATION_SECONDS = 10;
 const CAPTION_POLICY_VERSION = 9;
-const TITLE_REWRITE_POLICY_VERSION = 27;
+const TITLE_REWRITE_POLICY_VERSION = 28;
 const FILO_TITLE_MIN_CHARS = 20;
 const FILO_TITLE_MAX_CHARS = 80;
 const FILO_DESCRIPTION_MIN_CHARS = 30;
@@ -2940,6 +2940,24 @@ function editorialTitleTokens(value) {
     .filter(token => token.length > 1 && !EDITORIAL_TITLE_STOPWORDS.has(token)))];
 }
 
+const VIEWER_DIRECTED_PROMO_PATTERNS = [
+  /(?:حتما|حتماً)\s*(?:این\s*)?(?:آهنگ|موزیک|ترانه|موسیقی|ویدئو|ویدیو|کلیپ|فیلم)?\s*(?:(?:رو|را)\s*)?(?:گوش\s*(?:کنید|کنین|کن|بدید|بدین)|ببینید|تماشا\s*کنید|مشاهده\s*کنید)/iu,
+  /(?:عاشقش|دوستش)\s*(?:می[\s‌]*ش(?:ید|ی|ن|ود|وی)|خواهید\s*شد|خواهی\s*داشت)/iu,
+  /(?:خوشتون|خوشتان|خوشت)\s*(?:می[\s‌]*آد|می[\s‌]*اد)/iu,
+  /(?:سلام\s*[,،]?\s*)?(?:ممنونم|مرسی|سپاس(?:گزارم)?|تشکر(?:\s*می[\s‌]*کنم)?)[^]{0,100}(?:حمایت|همایت|همایتم|کانال|پیج)/iu,
+  /(?:حمایتم|همایتم|حمایت(?:م)?|همایت(?:م)?)[^]{0,60}(?:کانال|پیج|بازدید|سر\s*بزن)/iu,
+  /(?:یه|یک)?\s*سر\s*به\s*(?:کانال|پیج)(?:م|ِم|من)?\s*(?:من)?\s*(?:بزن|سر\s*بزن)/iu,
+  /(?:کانال|پیج)(?:م|ِم|من)\s*(?:رو|را)?\s*(?:دنبال|بازدید|ببین)/iu,
+  /از\s+دست\s+(?:ندید|ندهید|ندین)/iu
+];
+
+function isPromotionalEditorialTitle(value) {
+  const title = normalizeCaptionEditorialText(value)
+    .replace(/[يى]/gu, 'ی')
+    .replace(/ك/gu, 'ک');
+  return VIEWER_DIRECTED_PROMO_PATTERNS.some(pattern => pattern.test(title));
+}
+
 function editorialTitleQualityReason(value) {
   const title = normalizeCaptionEditorialText(value);
   if (!title) return 'title_without_safe_editorial_rewrite';
@@ -2950,7 +2968,8 @@ function editorialTitleQualityReason(value) {
   if (/^(?:این\s+)?(?:ویدئو|ویدیو|کلیپ|فیلم)\s+(?:رو|را)\s+دوست\s+داشت(?:ی|ید|ین)\s*[!؟.]*$/iu.test(title)) {
     return 'title_engagement_bait_without_subject';
   }
-  if (/(?:لایک|لایك|فالو|فالوو|حمایت(?:\s*کنید|\s*کنین)?|یادتون\s+نره|دنبال(?:\s*کنید|\s*کنین)|عضو\s*(?:شوید|بشید)|عضویت|سابسکرایب|زنگوله|برای\s+کلیپ(?:های)?\s+بیشتر|کانال\s*(?:ما|مارا|رو|را)|نظر\s*(?:خود\s+را\s+بنویسید|شما\s*چیه|شمامهم|بدید)|نظرت(?:ان|ون)\s*(?:را?\s*بنویسید|رو\s*بگید|چیه)|کامنت\s*بگذارید|تا\s+(?:انتهای|آخر)\s+(?:ویدئو|ویدیو|کلیپ)|از\s+دست\s+(?:ندید|ندهید))/iu.test(title)) {
+  if (isPromotionalEditorialTitle(title) ||
+      /(?:لایک|لایك|فالو|فالوو|حمایت(?:\s*کنید|\s*کنین)?|یادتون\s+نره|دنبال(?:\s*کنید|\s*کنین)|عضو\s*(?:شوید|بشید)|عضویت|سابسکرایب|زنگوله|برای\s+کلیپ(?:های)?\s+بیشتر|کانال\s*(?:ما|مارا|رو|را)|نظر\s*(?:خود\s+را\s+بنویسید|شما\s*چیه|شمامهم|بدید)|نظرت(?:ان|ون)\s*(?:را?\s*بنویسید|رو\s*بگید|چیه)|کامنت\s*بگذارید|تا\s+(?:انتهای|آخر)\s+(?:ویدئو|ویدیو|کلیپ)|از\s+دست\s+(?:ندید|ندهید))/iu.test(title)) {
     return 'title_promotional_or_call_to_action';
   }
   if (hasIncompleteEditorialTitle(title)) return 'title_incomplete_sentence';
@@ -2973,14 +2992,23 @@ function editorialTitleQualityReason(value) {
     'جذاب','عاشقانه','احساسی','رمانتیک','باورنکردنی','باور','نکردنی','فوق','العاده',
     'زیبا','قشنگ','بسیار','خیلی','دیدنی','جالب','بامزه','خنده','دار','طنز','عالی','خاص','دلنشین','هیجان',
     'انگیز','سرگرم','کننده','چشم','نواز','محشر','دوست','داشتنی','داشتین','داشتید','باحال','خوب',
-    'آموزش','آشپزی','ترفند','ایده','خلاقیت','نمونه','شماره','جدید','ویدئو','ویدیو','کلیپ','فیلم','صددرصد','صد','درصد','سبک','ترانه‌ای',
-    'کمدی','قسمت','پارت','موسیقی','آهنگ','راهنمای','روش','طرز','تهیه','پخت','ساخت','درست','کردن',
-    'غذای','خوراک','خوشمزه','کاربردی'
+    'آموزش','آشپزی','ترفند','ایده','خلاقیت','نمونه','شماره','جدید','تازه','ویدئو','ویدیو','کلیپ','فیلم','صددرصد','صد','درصد','سبک','ترانه‌ای',
+    'کمدی','قسمت','پارت','موسیقی','موزیک','آهنگ','راهنمای','روش','طرز','تهیه','پخت','ساخت','درست','کردن',
+    'غذای','خوراک','خوشمزه','کاربردی','کوتاه','هست','ناب','ترند','وایرال','دابسمش','کودکانه',
+    'معرفی','اینستاگرام','عشق','معشوق','هوش','مصنوعی','داستان','مختلف','دنیای','قاب'
   ]);
+  const genericTopicTags = new Set([
+    'چالش','مسابقه','سرگرمی','ترند','وایرال','دابسمش','کودکانه','معرفی',
+    'بازی','هوش','مصنوعی','داستان','مختلف','دنیای','قاب','آرایشگری',
+    'جدید','تازه','قسمت','پارت','دوبله','فارسی','فصل','اینستاگرام','عشق','معشوق'
+  ]);
+  const genericTopicTagCount = tokens.filter(token => genericTopicTags.has(token)).length;
   const meaningfulTokens = tokens.filter(token =>
-    !lowInformationWords.has(token) && !/^\d+$/u.test(token)
+    !lowInformationWords.has(token) &&
+    !(genericTopicTagCount >= 2 && genericTopicTags.has(token)) &&
+    !/^\d+$/u.test(token)
   );
-  if (tokens.length && meaningfulTokens.length === 0) return 'title_generic_without_subject';
+  if (tokens.length && meaningfulTokens.length < 2) return 'title_generic_without_subject';
 
   if (tokens.length < 2) {
     return 'title_not_distinct_or_editorially_clean';
@@ -3103,6 +3131,8 @@ function descriptionBasedTitleCandidate(sourceDescription, sourceTitle = '') {
   // A short/generic caption must not override a more specific source headline.
   // Only descriptions meeting Filo's safe minimum can contribute an alternate title.
   if (!raw || raw.length < FILO_DESCRIPTION_MIN_CHARS) return null;
+  // Metadata stacks are not natural-language descriptions and must never become titles.
+  if (isKeywordStackedMetadata(raw)) return null;
   const sentences = raw.split(/(?<=[.!؟])\s+|[\n\r]+/u);
   for (const rawSentence of sentences) {
     const sentence = rawSentence
@@ -3277,7 +3307,7 @@ function isKeywordStackedMetadata(value) {
     .replace(/https?:\/\/\S+|www\.\S+/giu, ' ')
     .replace(/#[^\s#]+|@[\p{L}\p{N}_.-]+/gu, ' ')
     .replace(/\p{Extended_Pictographic}|[\uFE0E\uFE0F]/gu, ' ')
-    .replace(/[،,؛:|/]+/gu, ' ')
+    .replace(/[،,؛:|/•·]+/gu, ' ')
     .replace(/\s+/gu, ' ')
     .trim();
   const words = text.split(/\s+/u).filter(Boolean);
@@ -3285,6 +3315,9 @@ function isKeywordStackedMetadata(value) {
   const filler = new Set([
     'جدید','تازه','زیبا','قشنگ','جذاب','بامزه','عالی','خاص','عاشق','عشق',
     'موزیک','موسیقی','هنر','زندگی','زن','دختر','ژاپن','انیمه','ساز','بازی',
+    'چالش','مسابقه','سرگرمی','داستان','هوش','مصنوعی','دابسمش','خفن','ترند',
+    'وایرال','کلیپ','کودکانه','آرایشگری','معرفی','دوبله','فارسی','فصل',
+    'قسمت','قهرمانان','اینستاگرام','معشوق','مختلف','دنیای','قاب',
     'new','beautiful','pretty','love','girl','woman','japan','music','song','art','life'
   ]);
   const fillerCount = words.filter(word => filler.has(word.toLocaleLowerCase('fa-IR'))).length;
