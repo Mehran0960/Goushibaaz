@@ -3,7 +3,7 @@ name: YouTube trend scout ingestion
 on:
   workflow_dispatch:
   schedule:
-    - cron: "2,32 * * * *"
+    - cron: "2,17,32,47 * * * *"
   push:
     branches:
       - main
@@ -16,7 +16,7 @@ permissions:
 
 concurrency:
   group: goushibaaz-youtube-trend-scan
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   scan-and-ingest:
@@ -67,7 +67,7 @@ jobs:
               if (item?.id && isRecentVideo(item)) itemsById.set(String(item.id), item);
             }
 
-            // Search API costs more quota; the scheduler runs one rotating query every 30 minutes.
+            // Search API costs more quota; the 30-minute query throttle remains authoritative while chart reads refresh on each 15-minute scan.
             const minute = new Date().getUTCMinutes();
             if (minute % 30 < 10) {
               const queries = [
