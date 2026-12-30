@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T03:58:27.628Z",
+  "updatedAt": "2026-12-30T04:01:44.572Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26847,12 +26847,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 48,
-      "nextAttemptAt": "2026-12-30T03:57:43.547Z",
+      "attempts": 50,
+      "nextAttemptAt": "2026-12-30T10:01:44.571Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T21:57:43.548Z"
+      "processedAt": "2026-12-30T04:01:44.571Z"
     },
     {
       "code": "db9Dv14",
@@ -35207,26 +35207,66 @@
       "playlistId": "1732313324655997",
       "lastError": null,
       "processedAt": "2026-12-30T03:21:09.470Z"
+    },
+    {
+      "code": "oorxWKf",
+      "title": "نماهنگ زیبای شکراً حزب الله (فارسی_ عربی)",
+      "description": "شیپور جنگ نواخته شد، مرد از نامرد شناخته شد نماهنگ بسیار زیبای شکراً حزب‌الله (فارسی_ عربی) تقدیم به رزمندگان جبهه‌ی مقاومت، دلیرمردان حزب‌الله لبنان، علی‌الخصوص امیر قهرمان عرب، شهید سید حسن نصرالله با نوای حاج علی بصاری تنظیم‌کننده و میکس آرمین بیانی‌فر شاعر حاج علی بصاری تدوین محمدحسین فتحی مدیر تولید حاج سید ابراهیم حسینی تهیه شده در سازمان تبلیغات اسلامی شهرستان رودبار هیئت سائلین حضرت زینب سلام الله علیها لوشان\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "نماهنگ بسیار زیبای شکراً حزب الله (فارسی_ عربی)",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-30T04:00:40.531Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798603240531,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-30T04:01:42.286Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T03:58:27.628Z",
-    "result": "skipped_publisher_active",
-    "inventoryComplete": false,
-    "accountPagesScanned": 0,
-    "accountRowsSeen": 0,
+    "at": "2026-12-30T04:01:44.572Z",
+    "result": "failed_open_for_publication",
+    "inventoryComplete": true,
+    "accountPagesScanned": 1,
+    "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 22,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "activePublisherRuns": [
-      {
-        "id": 52674584400,
-        "status": "in_progress",
-        "createdAt": "2026-12-30T03:53:40Z"
+    "publicationWindow": {
+      "pause": false,
+      "reason": "publication_not_due_yet",
+      "nextAllowedAt": "2026-12-30T04:40:40.531Z",
+      "remainingMs": 2360715,
+      "cadence": {
+        "allowed": false,
+        "status": "publication_cooldown",
+        "todayCount": 35,
+        "maxDaily": 36,
+        "minGapMs": 2400000,
+        "lastOperationAt": "2026-12-30T04:00:40.531Z",
+        "nextAllowedAt": "2026-12-30T04:40:40.531Z",
+        "remainingMs": 2360715
       }
-    ]
+    },
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "oorxWKf",
+      "title": "نماهنگ زیبای شکراً حزب الله (فارسی_ عربی)",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
