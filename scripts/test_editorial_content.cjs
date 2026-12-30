@@ -165,6 +165,17 @@ assert.equal(
   '',
   'a fallback with invented subject facts must be rejected when neither the source title nor description supports it'
 );
+
+assert.equal(
+  buildFiloSourceTitle(
+    'آموزش کامل تنظیم موتور خودرو و بررسی سیستم سوخت رسانی در شرایط رانندگی شهری و جاده ای با نکات نگهداری پیشگیرانه برای طول عمر خودرو',
+    'conflicting-long-source',
+    'این ویدئو یک شوت مهارتی در فوتبال را نشان می‌دهد',
+    'شوت مهارتی در فوتبال'
+  ),
+  '',
+  'a conflicting description must not replace a specific source subject merely because the source title is too long'
+);
 assert.equal(buildFiloSourceTitle(
   'این ویدیو رو دوست داشتین',
   'engagement-bait-01',
