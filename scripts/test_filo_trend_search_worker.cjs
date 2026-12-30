@@ -12,13 +12,19 @@ const {
   pruneCandidates,
   refreshQueryDefinitions,
   selectQueriesForRun,
-  applyQueryResult
+  applyQueryResult,
+  MAX_QUERIES_PER_RUN,
+  PAGES_PER_QUERY_PER_RUN,
+  MIN_METRIC_SAMPLE_INTERVAL_MS
 } = require('./filo_trend_search_worker.cjs');
 
 const metricAliases = compactVideo({
   videoCode: 'Metric01', title: 'رشد بازدید و پخش', visit_count: 100,
   plays: 75, shares: 5, favorites: 3
 });
+assert.equal(MAX_QUERIES_PER_RUN, 12);
+assert.equal(PAGES_PER_QUERY_PER_RUN, 12);
+assert.equal(MIN_METRIC_SAMPLE_INTERVAL_MS, 5 * 60 * 1000);
 assert.equal(metricAliases.video_code, 'Metric01');
 const compactFiloAliases = compactVideo({
   v: 'Compact01', t: 'عنوان نتیجه جست‌وجوی فیلو', c: 6, du: 32,
@@ -115,7 +121,7 @@ assert.equal(selected.some(item => item.normalized === 'موضوعقدیمی'), 
   'recently trending incomplete queries must continue in the backlog after leaving the live RSS feed');
 assert.equal(selected.some(item => item.normalized === 'موضوعمنقضی'), false,
   'expired historical queries must not consume search capacity');
-assert.ok(selected.length <= 24);
+assert.ok(selected.length <= 12);
 const backlogIndex = selected.findIndex(item => item.normalized === 'موضوعقدیمی');
 const currentIndex = selected.findIndex(item => item.activeInLatestFeed !== false);
 assert.ok(currentIndex >= 0 && currentIndex < backlogIndex,
