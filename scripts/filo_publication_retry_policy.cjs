@@ -11,17 +11,16 @@ const CONTINUOUS_DISCOVERY_STATUSES = new Set([
   'filo_rejected_candidates_no_success',
   'rejected_by_filo',
   'submitted_pending_approval',
-  'submitted_unconfirmed'
-]);
-
-const SUCCESS_STATUSES = new Set(['public_verified', 'published']);
-
-const NON_RETRYABLE_GATE_STATUSES = new Set([
+  'submitted_unconfirmed',
   'cycle_throttled',
   'filo_publication_pacing_deferred',
   'filo_global_publish_gate_blocked',
   'last_resort_fallback_throttled'
 ]);
+
+const SUCCESS_STATUSES = new Set(['public_verified', 'published']);
+
+const NON_RETRYABLE_GATE_STATUSES = new Set([]);
 
 const RETRYABLE_PRE_SUBMISSION_STATUSES = new Set(['failed']);
 
@@ -66,7 +65,9 @@ function evaluatePublicationRetry(report) {
       code: 20,
       reason: status === 'submitted_pending_approval' || status === 'submitted_unconfirmed'
         ? 'submission_not_public_yet_keep_reconciling_and_searching'
-        : 'no_successful_publication_keep_scanning_until_found',
+        : ['filo_publication_pacing_deferred', 'filo_global_publish_gate_blocked'].includes(status)
+          ? 'account_cooldown_or_rolling_cap_active_keep_read_only_discovery_until_submission_is_allowed'
+          : 'no_successful_publication_keep_scanning_until_found',
       retryDelaySeconds: DISCOVERY_RETRY_DELAY_SECONDS,
       unboundedWithinActiveSession: true
     };
