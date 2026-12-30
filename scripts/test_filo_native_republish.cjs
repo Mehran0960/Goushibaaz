@@ -1764,14 +1764,8 @@ assert.equal(ageDiagnostic.sourceFieldCounts.cd,2);
 assert.equal(shouldStartPublishingCycle(null, Date.parse('2026-11-05T04:20:00.000Z')), true,
   'the first publishing cycle should start immediately');
 assert.equal(shouldStartPublishingCycle('2026-11-05T04:17:00.000Z',
-  Date.parse('2026-11-05T04:17:01.000Z')), false,
-  'a duplicate dispatch one second later must not start another expensive discovery cycle');
-assert.equal(shouldStartPublishingCycle('2026-11-05T04:17:00.000Z',
-  Date.parse('2026-11-05T04:18:59.999Z')), false,
-  'the duplicate-start gate remains closed immediately before the 2-minute retry boundary');
-assert.equal(shouldStartPublishingCycle('2026-11-05T04:17:00.000Z',
-  Date.parse('2026-11-05T04:19:00.000Z')), true,
-  'a safe in-run recovery scan is eligible after the 2-minute boundary');
+  Date.parse('2026-11-05T04:17:01.000Z')), true,
+  'serialized retry/watchdog sessions must not be delayed by an internal start throttle');
 assert.equal(shouldStartPublishingCycle('2026-11-05T04:18:00.000Z',
   Date.parse('2026-11-05T04:17:59.000Z')), false,
   'a future prior-cycle timestamp is rejected to guard against clock skew');
