@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T06:07:24.224Z",
+  "updatedAt": "2026-12-30T06:17:27.133Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -35298,40 +35298,33 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T06:07:24.224Z",
-    "result": "processed_videos",
+    "at": "2026-12-30T06:17:27.133Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 0,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-30T06:46:28.134Z",
-      "remainingMs": 2365182,
+      "remainingMs": 1761204,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-30T06:06:28.134Z",
         "nextAllowedAt": "2026-12-30T06:46:28.134Z",
-        "remainingMs": 2365182
+        "remainingMs": 1761204
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "zl0wIsg",
-      "title": "آهنگ جدید بهتر از این نمیتونه باشه",
-      "playlist": "موسیقی",
-      "status": "assigned",
-      "reason": null
-    }
+    "playlistCount": 30
   }
 }
