@@ -3,6 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
+const { execFileSync } = require('node:child_process');
 const { chromium } = require('playwright');
 const { buildTrendWeights, categoryFor } = require('./quality_rank.cjs');
 const { applyFiloEditorialThumbnailOverlay } = require('./filo_thumbnail_overlay.cjs');
@@ -4300,6 +4301,71 @@ function loadExternalPublicationPosts() {
   }
 }
 
+// Read-only discovery workflows may update these files while the publisher job is
+// waiting for the next eligible slot. Fetch only monitoring snapshots and the
+// external publication ledger; never overwrite this run's native idempotency ledger.
+const SHARED_MONITOR_SNAPSHOT_PATHS = Object.freeze([
+  'state/filo-global-search-candidates.json',
+  'state/platform-trends.json',
+  'state/trend-intelligence.json',
+  'state/filo-account-performance-profile.json',
+  'state/shorts-priority.json',
+  'state/filo-candidate-reserve.json',
+  'state/filo-published.json'
+]);
+
+function refreshSharedMonitorSnapshotsFromMain(paths = SHARED_MONITOR_SNAPSHOT_PATHS) {
+  if (process.env.GITHUB_ACTIONS !== 'true') {
+    return { attempted: false, refreshed: [], errors: [], reason: 'not_running_in_github_actions' };
+  }
+
+  try {
+    execFileSync('git', ['fetch', 'origin', 'main', '--quiet'], {
+      stdio: 'ignore',
+      timeout: 30000
+    });
+  } catch (error) {
+    return {
+      attempted: true,
+      refreshed: [],
+      errors: ['git_fetch_failed:' + String(error && error.message || error).slice(0, 180)]
+    };
+  }
+
+  const refreshed = [];
+  const errors = [];
+  for (const relativePath of paths) {
+    try {
+      const content = execFileSync('git', ['show', 'origin/main:' + relativePath], {
+        encoding: 'utf8',
+        stdio: ['ignore', 'pipe', 'ignore'],
+        timeout: 10000
+      });
+      const parsed = JSON.parse(content);
+      if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+        throw new Error('snapshot_root_not_object');
+      }
+      fs.mkdirSync(path.dirname(relativePath), { recursive: true });
+      fs.writeFileSync(relativePath, content.endsWith('\n') ? content : content + '\n', 'utf8');
+      refreshed.push(relativePath);
+    } catch (error) {
+      // A file that has not been generated yet is not a failure; retain the local
+      // cached copy so a missing optional source never blocks the publisher.
+      const message = String(error && error.message || error);
+      if (!/does not exist in|path .* does not exist|not a valid object/i.test(message)) {
+        errors.push(relativePath + ':' + message.replace(/[\r\n]+/g, ' ').slice(0, 160));
+      }
+    }
+  }
+
+  return {
+    attempted: true,
+    refreshed,
+    errors: errors.slice(0, 12),
+    refreshedAt: new Date().toISOString()
+  };
+}
+
 function publicationOperationTimestamp(post) {
   return sharedPublicationTimestamp(post);
 }
@@ -5772,26 +5838,31 @@ async function main() {
       postSubmitAudienceEditAllowedOnlyWhenControlsAndRequestRewriteAreUnavailable: true
     }
   };
-  const platformTrendSnapshot = loadPlatformTrendSnapshot();
-  const platformTopicWeights = buildFreshPlatformTrendWeights(
-    platformTrendSnapshot, Date.parse(report.createdAt)
-  );
-  const platformTrendUpdatedAt = Date.parse(
-    platformTrendSnapshot && (platformTrendSnapshot.updated_at || platformTrendSnapshot.updatedAt) || ''
-  );
-  report.discovery.crossPlatformTrendSignals = {
-    source: PLATFORM_TRENDS_PATH,
-    snapshotAvailable: Boolean(platformTrendSnapshot),
-    snapshotUpdatedAt: Number.isFinite(platformTrendUpdatedAt)
-      ? new Date(platformTrendUpdatedAt).toISOString() : null,
-    snapshotAgeMinutes: Number.isFinite(platformTrendUpdatedAt)
-      ? Math.round((Date.parse(report.createdAt) - platformTrendUpdatedAt) / 60000) : null,
-    weightsAvailable: Object.keys(platformTopicWeights).length > 0,
-    activeTopicCount: Object.keys(platformTopicWeights).length,
-    topTopics: Object.entries(platformTopicWeights)
-      .sort((a, b) => Number(b[1]) - Number(a[1]))
-      .slice(0, 8)
-      .map(([topic, score]) => ({ topic, score }))
+  let platformTrendSnapshot = null;
+  let platformTopicWeights = {};
+  let platformTrendUpdatedAt = NaN;
+  const refreshPlatformTrendSignals = () => {
+    platformTrendSnapshot = loadPlatformTrendSnapshot();
+    platformTopicWeights = buildFreshPlatformTrendWeights(
+      platformTrendSnapshot, Date.parse(report.createdAt)
+    );
+    platformTrendUpdatedAt = Date.parse(
+      platformTrendSnapshot && (platformTrendSnapshot.updated_at || platformTrendSnapshot.updatedAt) || ''
+    );
+    report.discovery.crossPlatformTrendSignals = {
+      source: PLATFORM_TRENDS_PATH,
+      snapshotAvailable: Boolean(platformTrendSnapshot),
+      snapshotUpdatedAt: Number.isFinite(platformTrendUpdatedAt)
+        ? new Date(platformTrendUpdatedAt).toISOString() : null,
+      snapshotAgeMinutes: Number.isFinite(platformTrendUpdatedAt)
+        ? Math.round((Date.parse(report.createdAt) - platformTrendUpdatedAt) / 60000) : null,
+      weightsAvailable: Object.keys(platformTopicWeights).length > 0,
+      activeTopicCount: Object.keys(platformTopicWeights).length,
+      topTopics: Object.entries(platformTopicWeights)
+        .sort((a, b) => Number(b[1]) - Number(a[1]))
+        .slice(0, 8)
+        .map(([topic, score]) => ({ topic, score }))
+    };
   };
   let browser;
 
@@ -5853,6 +5924,106 @@ async function main() {
     if (report.reconciliation.changed) {
       fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n', 'utf8');
     }
+
+    // Do not rank a stale candidate list and then wait for its publication slot.
+    // Wait first; while this run sleeps, the independent five-minute monitors keep
+    // refreshing Filo/global and social-source snapshots in main.
+    const monitorRefreshBeforeGate = refreshSharedMonitorSnapshotsFromMain();
+    report.discovery.monitorSnapshotRefreshBeforeGate = monitorRefreshBeforeGate;
+    let externalPublicationPosts = loadExternalPublicationPosts();
+    const pacingWait = await waitForPublicationWindow(state, {
+      externalPosts: externalPublicationPosts
+    });
+    let publicationPacing = pacingWait.gate;
+    report.discovery.publicationPacing = {
+      ...publicationPacing,
+      waitStartedAt: new Date(Date.parse(pacingWait.checkedAt) - pacingWait.waitedMs).toISOString(),
+      waitCheckedAt: pacingWait.checkedAt,
+      waitedMs: pacingWait.waitedMs,
+      requiredWaitMs: pacingWait.requiredWaitMs,
+      waitSkipped: pacingWait.waitSkipped
+    };
+    report.discovery.dailyPublicationOperationCount = dailyCount(
+      state, Date.parse(pacingWait.checkedAt), externalPublicationPosts
+    );
+    if (publicationPacing.blocked) {
+      report.status = 'filo_publication_pacing_deferred';
+      report.result = {
+        status: report.status,
+        reason: publicationPacing.reasons.join(','),
+        retryAfterAt: publicationPacing.nextEligibleAt,
+        retryOnNextScheduledRun: true,
+        discoveryContinues: true,
+        monitoringContinuesIndependently: true,
+        internalOperationCaps: 'disabled',
+        waitSkippedBecauseOutsideSchedulerWindow: pacingWait.waitSkipped
+      };
+      return;
+    }
+
+    // Data observed during the cooldown must be in the actual selection pool.
+    const monitorRefreshAfterWait = pacingWait.waitedMs > 0
+      ? refreshSharedMonitorSnapshotsFromMain()
+      : monitorRefreshBeforeGate;
+    report.discovery.monitorSnapshotRefreshAtPublicationSlot = monitorRefreshAfterWait;
+
+    if (pacingWait.waitedMs > 0) {
+      const uploadResponse = await page.goto(BASE + '/upload', {
+        waitUntil: 'domcontentloaded',
+        timeout: 20000
+      }).catch(() => null);
+      const sessionEvidence = await page.evaluate(() => {
+        const text = (document.body && document.body.innerText || '').replace(/\\s+/g, ' ');
+        const hasPassword = Array.from(document.querySelectorAll('input[type="password"]'))
+          .some(input => input.offsetParent !== null);
+        const loginPrompt = /ورود به حساب|وارد حساب شوید|لطفا وارد شوید|رمز عبور|sign in to|please log in|login required/i.test(text);
+        return {
+          path: location.pathname,
+          hasPassword,
+          loginPrompt,
+          hasLogoutLink: Array.from(document.querySelectorAll('a')).some(a =>
+            /خروج|logout|sign.?out/i.test((a.innerText || '') + ' ' + (a.getAttribute('href') || ''))
+          )
+        };
+      }).catch(() => ({ path: '', hasPassword: true, loginPrompt: true, hasLogoutLink: false }));
+      report.discovery.sessionAfterCooldown = {
+        uploadHttpStatus: uploadResponse ? uploadResponse.status() : null,
+        ...sessionEvidence
+      };
+      if (sessionEvidence.hasPassword || sessionEvidence.loginPrompt ||
+          /\\/login(?:\\/|$)/i.test(sessionEvidence.path)) {
+        report.loginAfterCooldown = await login(page);
+      }
+      const reconciliationAfterCooldown = await reconcilePreviouslySubmitted(page, state);
+      report.reconciliationAfterCooldown = reconciliationAfterCooldown;
+      if (reconciliationAfterCooldown.changed) {
+        fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n', 'utf8');
+      }
+    }
+
+    externalPublicationPosts = loadExternalPublicationPosts();
+    const freshPacingGate = getPublicationPacingGate(state, Date.now(), externalPublicationPosts);
+    report.discovery.publicationPacingAfterMonitorRefresh = freshPacingGate;
+    report.discovery.dailyPublicationOperationCount = dailyCount(state, Date.now(), externalPublicationPosts);
+    if (freshPacingGate.blocked) {
+      report.status = 'filo_publication_pacing_deferred';
+      report.result = {
+        status: report.status,
+        reason: freshPacingGate.reasons.join(','),
+        retryAfterAt: freshPacingGate.nextEligibleAt,
+        retryOnNextScheduledRun: true,
+        discoveryContinues: true,
+        monitoringContinuesIndependently: true,
+        refreshDetectedNewAccountActivity: true
+      };
+      return;
+    }
+
+    report.startedAt = report.createdAt;
+    report.createdAt = new Date().toISOString();
+    report.discovery.selectionSnapshotAt = report.createdAt;
+    refreshPlatformTrendSignals();
+
     const categoryCatalog = await discoverVideoTagFeeds(page);
     const tagByKey = new Map(categoryCatalog.feeds.map(feed => [feed.key, feed]));
     report.discovery.categories = categoryCatalog.feeds.map(feed => feed.key);
@@ -6567,19 +6738,11 @@ async function main() {
       return;
     }
 
-    const externalPublicationPosts = loadExternalPublicationPosts();
-    const pacingWait = await waitForPublicationWindow(state, { externalPosts: externalPublicationPosts });
-    const publicationPacing = pacingWait.gate;
-    report.discovery.publicationPacing = {
-      ...publicationPacing,
-      waitStartedAt: new Date(Date.parse(pacingWait.checkedAt) - pacingWait.waitedMs).toISOString(),
-      waitCheckedAt: pacingWait.checkedAt,
-      waitedMs: pacingWait.waitedMs,
-      requiredWaitMs: pacingWait.requiredWaitMs,
-      waitSkipped: pacingWait.waitSkipped
-    };
-    const pacingCheckedAt = Date.parse(pacingWait.checkedAt);
-    report.discovery.dailyPublicationOperationCount = dailyCount(state, pacingCheckedAt, externalPublicationPosts);
+    // The full discovery/ranking pass was done only after the cooldown. Recheck
+    // account-wide activity once more before the live detail-check queue is used.
+    externalPublicationPosts = loadExternalPublicationPosts();
+    publicationPacing = getPublicationPacingGate(state, Date.now(), externalPublicationPosts);
+    report.discovery.publicationPacingBeforeDetailCheck = publicationPacing;
     if (publicationPacing.blocked) {
       report.status = 'filo_publication_pacing_deferred';
       report.result = {
@@ -6588,8 +6751,8 @@ async function main() {
         retryAfterAt: publicationPacing.nextEligibleAt,
         retryOnNextScheduledRun: true,
         discoveryContinues: true,
-        internalOperationCaps: 'disabled',
-        waitSkippedBecauseOutsideSchedulerWindow: pacingWait.waitSkipped
+        monitoringContinuesIndependently: true,
+        internalOperationCaps: 'disabled'
       };
       return;
     }
@@ -6841,6 +7004,21 @@ async function main() {
           if (!latestGate.eligible) {
             throw new Error('filo_permission_gate_changed_before_submission:' + latestGate.reason);
           }
+
+          // A separate licensed-upload lane may finish during this discovery pass.
+          // Refresh its ledger immediately before submit and never use an expired slot.
+          const submitLedgerRefresh = refreshSharedMonitorSnapshotsFromMain(['state/filo-published.json']);
+          report.discovery.submitLedgerRefresh = submitLedgerRefresh;
+          const submitPacingGate = getPublicationPacingGate(
+            state, Date.now(), loadExternalPublicationPosts()
+          );
+          if (submitPacingGate.blocked) {
+            throw new Error(
+              'filo_publication_pacing_changed_before_submission:' +
+              submitPacingGate.reasons.join(',') + ':' + submitPacingGate.nextEligibleAt
+            );
+          }
+
           const latestMetadata = createRepostMetadata(latestDetail.video, candidate.video_code);
           const selectedMetadata = createRepostMetadata(candidate.detail.video, candidate.video_code);
           if (normalizeComparable(latestMetadata.title) !== normalizeComparable(selectedMetadata.title) ||
@@ -6851,6 +7029,26 @@ async function main() {
       } catch (error) {
         const reason = String(error && error.message || error).slice(0, 220);
         check.publishError = reason;
+        if (reason.startsWith('filo_publication_pacing_changed_before_submission:')) {
+          const parts = reason.split(':');
+          report.status = 'filo_publication_pacing_deferred';
+          report.discovery.publicationPacingBeforeSubmission = {
+            blocked: true,
+            reasons: parts[1] ? parts[1].split(',') : ['shared_account_publication_gate_changed'],
+            nextEligibleAt: parts[2] || null,
+            detectedAt: new Date().toISOString()
+          };
+          report.result = {
+            status: report.status,
+            reason: report.discovery.publicationPacingBeforeSubmission.reasons.join(','),
+            retryAfterAt: report.discovery.publicationPacingBeforeSubmission.nextEligibleAt,
+            retryOnNextScheduledRun: true,
+            discoveryContinues: true,
+            monitoringContinuesIndependently: true,
+            submitWasBlockedBeforeNetworkRequest: true
+          };
+          return;
+        }
         const retryGate = candidateRetryGateForPublishError(reason);
         if (retryGate) {
           check.gate = retryGate;
