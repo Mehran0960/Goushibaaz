@@ -116,9 +116,10 @@ const ACCOUNT_REPUBLISH_QUOTA_COOLDOWN_MS = 24 * 60 * 60 * 1000;
 // account-wide quota from genuinely video-specific access denials.
 const ACCOUNT_QUOTA_403_PROBE_INTERVAL_MS = 12 * 60 * 60 * 1000;
 const MIN_PUBLISH_GAP_MS = DEFAULT_MIN_PUBLICATION_GAP_MS;
-// A five-minute poll can finish its discovery pass just before a due publication slot.
-// Wait through the full polling window for that imminent slot; longer waits defer to the next poll.
-const MAX_PACING_WAIT_MS = 5 * 60 * 1000;
+// Keep the active publisher run alive through one complete minimum-gap window.
+// A 40-minute-only cooldown is waited out in this same run; it must not be deferred to the next cron tick.
+// Longer waits are reserved for the independent rolling-24-hour account cap.
+const MAX_PACING_WAIT_MS = MIN_PUBLISH_GAP_MS;
 const MAX_DETAIL_CHECKS = 90;
 // One actual Filo submission per slot; even an explicit rejection consumes an operation.
 const MAX_CONFIRMED_FILO_REJECTIONS_PER_CYCLE = 1;
