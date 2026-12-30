@@ -132,7 +132,7 @@ const snapshots = [
 ];
 
 const profile = buildAccountPerformanceProfile(snapshots, new Date(currentAt));
-assert.equal(profile.schemaVersion, 2);
+assert.equal(profile.schemaVersion, 3);
 assert.equal(profile.summary.snapshotsUsed, 3);
 assert.equal(profile.summary.measuredVideos, 4);
 assert.equal(profile.summary.measuredShareVideos, 3);
@@ -144,6 +144,13 @@ assert.ok(musicTopic);
 assert.equal(musicTopic.sampleCount, 3);
 assert.ok(musicTopic.medianPlaysPerHour > 0,
   'the aggregate profile must expose median measured plays per hour for topic selection');
+assert.ok(musicTopic.medianViewsPerHour > 0,
+  'the aggregate profile must expose median measured views per hour when play counters are unavailable');
+assert.equal(musicTopic.viewSampleCount, 3);
+assert.equal(musicTopic.playSampleCount, 3);
+assert.ok(musicTopic.medianFavoritesPerThousandViews > 0);
+assert.ok(musicTopic.medianSharesPerThousandViews > 0);
+assert.ok(musicTopic.medianCommentsPerThousandViews > 0);
 assert.equal(musicTopic.shareSampleCount, 3);
 assert.equal(musicTopic.commentSampleCount, 3);
 assert.equal(musicTopic.favoriteSampleCount, 3);
