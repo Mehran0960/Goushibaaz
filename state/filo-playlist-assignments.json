@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T15:02:54.821Z",
+  "updatedAt": "2026-12-30T15:04:55.370Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29184,12 +29184,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 50,
-      "nextAttemptAt": "2026-12-30T14:57:24.066Z",
+      "attempts": 52,
+      "nextAttemptAt": "2026-12-30T21:04:55.370Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-30T08:57:24.066Z"
+      "processedAt": "2026-12-30T15:04:55.370Z"
     },
     {
       "code": "P9MZt1w",
@@ -35584,22 +35584,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T15:02:54.821Z",
+    "at": "2026-12-30T15:04:55.370Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-30T15:39:29.686Z",
-      "remainingMs": 2218880,
+      "remainingMs": 2096390,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -35608,17 +35608,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-30T14:59:29.686Z",
         "nextAllowedAt": "2026-12-30T15:39:29.686Z",
-        "remainingMs": 2218880
+        "remainingMs": 2096390
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "JZnR1vW",
-      "title": "طنز و چالش های خنده دار و عجیب",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
