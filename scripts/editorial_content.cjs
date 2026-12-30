@@ -634,8 +634,11 @@ function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbac
 
   if (source) return source;
   // If the original headline cannot safely fit Filo's field, a fallback still
-  // needs two concrete facts supported by the source title/description.
-  if (fallback && fallbackTitleIsSourceSupported(fallback, sourceTitle, sourceContext)) {
+  // needs two concrete facts. A specific source headline takes precedence over
+  // conflicting description text even when the headline itself is too long.
+  const sourceHasSubject = meaningfulFiloTitleTokens(sourceTitle).length >= 2;
+  const fallbackEvidenceContext = sourceHasSubject ? '' : sourceContext;
+  if (fallback && fallbackTitleIsSourceSupported(fallback, sourceTitle, fallbackEvidenceContext)) {
     return fallback;
   }
   return '';
