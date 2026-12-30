@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T05:22:45.149Z",
+  "updatedAt": "2026-12-30T05:26:38.791Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -35276,22 +35276,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T05:22:45.149Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-30T05:26:38.791Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-30T06:01:34.989Z",
-      "remainingMs": 2354447,
+      "remainingMs": 2114838,
       "cadence": {
         "allowed": false,
         "status": "daily_limit_reached",
@@ -35300,17 +35300,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-30T05:21:34.989Z",
         "nextAllowedAt": "2026-12-30T06:01:34.989Z",
-        "remainingMs": 2354447
+        "remainingMs": 2114838
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "hoavnk3",
-      "title": "«ختن»؛ خریدهای کریسمسی واسه مهمونی تو استانبول؛تولد مایکل و یه سوپرایز",
-      "playlist": "مناسبتی",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
