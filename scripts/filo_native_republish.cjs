@@ -5973,7 +5973,7 @@ async function main() {
         timeout: 20000
       }).catch(() => null);
       const sessionEvidence = await page.evaluate(() => {
-        const text = (document.body && document.body.innerText || '').replace(/\\s+/g, ' ');
+        const text = (document.body && document.body.innerText || '').replace(/\s+/g, ' ');
         const hasPassword = Array.from(document.querySelectorAll('input[type="password"]'))
           .some(input => input.offsetParent !== null);
         const loginPrompt = /ورود به حساب|وارد حساب شوید|لطفا وارد شوید|رمز عبور|sign in to|please log in|login required/i.test(text);
@@ -5991,7 +5991,7 @@ async function main() {
         ...sessionEvidence
       };
       if (sessionEvidence.hasPassword || sessionEvidence.loginPrompt ||
-          /\/login(?:\/|$)/i.test(sessionEvidence.path)) {
+          sessionEvidence.path.startsWith('/login')) {
         report.loginAfterCooldown = await login(page);
       }
       const reconciliationAfterCooldown = await reconcilePreviouslySubmitted(page, state);
