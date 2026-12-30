@@ -290,7 +290,7 @@ jobs:
 
       # The licensed-upload lane has first access to the scheduled slot.
       # Native reposts run afterwards and recheck the same account-wide 40-minute minimum / 36-per-24h guard.
-      - name: Continuously discover eligible Filo content and retry safe failures
+      - name: Continuously discover until Filo confirms a public publication
         if: always() && steps.cadence.outputs.due == 'true'
         id: republish
         env:
@@ -298,32 +298,35 @@ jobs:
           FILO_PASS: ${{ secrets.FILO_PASS }}
         run: |
           set +e
-          delays=(0 120 300 600)
-          attempt=1
+          failure_attempt=0
+          next_delay=0
           last_exit=0
+          discovery_attempt=0
           discovery_session_started=$SECONDS
-          # Yield cleanly before the 60-minute job timeout so state/ledger persistence
-          # can run; the five-minute watchdog then resumes continuous discovery.
+          # Yield before the runner timeout; the workflow-run watchdog resumes the same stateful search loop.
           discovery_session_budget=2400
           while true; do
-            delay="${delays[$((attempt - 1))]:-0}"
-            if [ "$delay" -gt 0 ]; then
-              echo "FILO_RETRY_WAIT attempt=$attempt seconds=$delay"
-              sleep "$delay"
+            if [ "$next_delay" -gt 0 ]; then
+              echo "FILO_RETRY_WAIT seconds=$next_delay"
+              sleep "$next_delay"
             fi
+            next_delay=0
             rm -f out/filo-native-republish.json
-            echo "FILO_PUBLICATION_ATTEMPT attempt=$attempt"
+            echo "FILO_PUBLICATION_ATTEMPT discovery_attempt=$discovery_attempt failure_attempt=$failure_attempt"
             node scripts/filo_native_republish.cjs
             last_exit=$?
             node scripts/filo_publication_retry_policy.cjs out/filo-native-republish.json
             policy_exit=$?
             case "$policy_exit" in
               0)
-                if [ "$attempt" -ge 4 ]; then
-                  echo "FILO_RETRY_EXHAUSTED attempts=$attempt"
-                  exit "$last_exit"
-                fi
-                attempt=$((attempt + 1))
+                failure_attempt=$((failure_attempt + 1))
+                case "$failure_attempt" in
+                  1) next_delay=120 ;;
+                  2) next_delay=300 ;;
+                  *) next_delay=600 ;;
+                esac
+                echo "FILO_PRE_SUBMIT_FAILURE_RETRY failure_attempt=$failure_attempt next_delay_seconds=$next_delay"
+                continue
                 ;;
               20)
                 elapsed=$((SECONDS - discovery_session_started))
@@ -331,20 +334,25 @@ jobs:
                   echo "FILO_DISCOVERY_YIELD_FOR_CHECKPOINT elapsed_seconds=$elapsed; watchdog_will_resume"
                   exit 0
                 fi
-                echo "FILO_DISCOVERY_CONTINUES delay_seconds=120 elapsed_seconds=$elapsed"
-                sleep 120
-                attempt=$((attempt + 1))
+                discovery_attempt=$((discovery_attempt + 1))
+                next_delay=120
+                echo "FILO_DISCOVERY_CONTINUES discovery_attempt=$discovery_attempt delay_seconds=$next_delay elapsed_seconds=$elapsed"
+                continue
                 ;;
               10)
-                echo "FILO_RETRY_STOP reason=submission_already_started; respect_40_minute_account_gap"
+                echo "FILO_RETRY_STOP reason=submission_outcome_uncertain_or_platform_throttle; avoid_blind_duplicate"
                 exit "$last_exit"
                 ;;
               11)
-                echo "FILO_RETRY_STOP reason=publication_gate_or_nonretryable_result"
+                echo "FILO_RETRY_STOP reason=publication_gate_or_unknown_status"
+                exit "$last_exit"
+                ;;
+              12)
+                echo "FILO_SUCCESS_CONFIRMED next_40_minute_timer_anchored_to_public_verification"
                 exit "$last_exit"
                 ;;
               *)
-                echo "FILO_RETRY_STOP reason=report_invalid_or_unknown"
+                echo "FILO_RETRY_STOP reason=unknown_policy_exit_code"
                 exit 1
                 ;;
             esac
