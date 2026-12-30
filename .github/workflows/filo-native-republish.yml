@@ -122,7 +122,7 @@ jobs:
       - name: Gate native Filo discovery before browser setup
         id: cadence
         env:
-          MIN_CYCLE_INTERVAL_SECONDS: "240"
+          MIN_CYCLE_INTERVAL_SECONDS: "120"
         run: |
           python3 - <<'PY'
           import datetime
@@ -290,7 +290,7 @@ jobs:
 
       # The licensed-upload lane has first access to the scheduled slot.
       # Native reposts run afterwards and recheck the same account-wide 40-minute minimum / 36-per-24h guard.
-      - name: Retry Filo publication after safe pre-submission failures
+      - name: Continuously discover eligible Filo content and retry safe failures
         if: always() && steps.cadence.outputs.due == 'true'
         id: republish
         env:
