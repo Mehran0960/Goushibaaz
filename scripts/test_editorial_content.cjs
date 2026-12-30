@@ -152,9 +152,19 @@ assert.equal(
   '',
   'a source title below the 20-character platform-safe floor must not be submitted without factual expansion'
 );
-const fallbackWithEmoji = buildFiloSourceTitle('ویدئوی جدید', 'weak-source', '', 'شوت مهارتی در فوتبال');
+const fallbackWithEmoji = buildFiloSourceTitle(
+  'ویدئوی جدید',
+  'weak-source',
+  'در این ویدئو یک شوت مهارتی در فوتبال ثبت شده است',
+  'شوت مهارتی در فوتبال'
+);
 assert.equal(fallbackWithEmoji, 'شوت مهارتی در فوتبال',
-  'generic source titles must use a factual fallback without emoji');
+  'a generic source title may use a fallback only when the source description supports its subject');
+assert.equal(
+  buildFiloSourceTitle('ویدئوی جدید', 'unsupported-fallback', '', 'شوت مهارتی در فوتبال'),
+  '',
+  'a fallback with invented subject facts must be rejected when neither the source title nor description supports it'
+);
 assert.equal(buildFiloSourceTitle(
   'این ویدیو رو دوست داشتین', 'engagement-bait-01', '', 'واکنش ناگهانی گربه به صدای زنگ'
 ), 'واکنش ناگهانی گربه به صدای زنگ',
