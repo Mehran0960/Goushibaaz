@@ -625,7 +625,13 @@ function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbac
     }
   }
 
-  return source || fallback;
+  if (source) return source;
+  // If the original headline cannot safely fit Filo's field, a fallback still
+  // needs two concrete facts supported by the source title/description.
+  if (fallback && fallbackTitleIsSourceSupported(fallback, sourceTitle, sourceContext)) {
+    return fallback;
+  }
+  return '';
 }
 
 function isFiloLikeFollowCta(value) {
