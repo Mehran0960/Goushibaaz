@@ -507,6 +507,13 @@ function filoTitleScore(value) {
 
 function filoTitleTokenMatches(candidateToken, evidenceToken) {
   if (candidateToken === evidenceToken) return true;
+  // Preserve common, unambiguous English-to-Persian transliterations when
+  // a factual rewrite uses Persian script but the source names the entity in English.
+  const sourceAliases = {
+    'ساکورا': ['sakura'],
+    'انیمه': ['anime']
+  };
+  if ((sourceAliases[candidateToken] || []).includes(evidenceToken)) return true;
   if (Math.min(candidateToken.length, evidenceToken.length) < 4) return false;
   return candidateToken.startsWith(evidenceToken) || evidenceToken.startsWith(candidateToken);
 }
