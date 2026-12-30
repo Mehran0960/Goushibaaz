@@ -169,7 +169,6 @@ const TOPIC_DIVERSITY_MIN_VIEWS = 100;
 const TOPIC_DIVERSITY_MIN_SHARES = 3;
 const TOPIC_DIVERSITY_MIN_LIKES = 10;
 const TOPIC_DIVERSITY_MIN_COMMENTS = 3;
-const TOPIC_DIVERSITY_MIN_COMMENTS = 3;
 const FEED_DATE_FIELDS = [
   'create_date', 'styled_create_date', 'created_at', 'createdAt', 'created',
   'created_time', 'create_time', 'created_date', 'createdDate', 'date_created', 'dateCreated',
