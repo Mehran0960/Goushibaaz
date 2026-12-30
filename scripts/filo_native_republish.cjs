@@ -3005,7 +3005,7 @@ function editorialTitleQualityReason(value) {
   const genericTopicTagCount = tokens.filter(token => genericTopicTags.has(token)).length;
   const meaningfulTokens = tokens.filter(token =>
     !lowInformationWords.has(token) &&
-    !(genericTopicTagCount >= 2 && genericTopicTags.has(token)) &&
+    !(genericTopicTagCount >= 3 && genericTopicTags.has(token)) &&
     !/^\d+$/u.test(token)
   );
   if (tokens.length && meaningfulTokens.length < 2) return 'title_generic_without_subject';
