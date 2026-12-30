@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-30T08:34:52.813Z",
-  "trendsFetchedAt": "2026-12-30T08:34:26.633Z",
+  "updatedAt": "2026-12-30T08:54:57.980Z",
+  "trendsFetchedAt": "2026-12-30T08:54:27.136Z",
   "trends": [
     {
       "title": "باران",
@@ -11,7 +11,7 @@
       ],
       "traffic": 2000,
       "publishedAt": "Tue, 29 Dec 2026 23:30:00 -0800",
-      "ageHours": 1.1
+      "ageHours": 1.4
     },
     {
       "title": "مرعشی",
@@ -20,6 +20,26 @@
       ],
       "traffic": 500,
       "publishedAt": "Tue, 29 Dec 2026 23:00:00 -0800",
+      "ageHours": 1.9
+    },
+    {
+      "title": "ربات",
+      "keywords": [
+        "ربات"
+      ],
+      "traffic": 200,
+      "publishedAt": "Tue, 29 Dec 2026 23:50:00 -0800",
+      "ageHours": 1.1
+    },
+    {
+      "title": "لیگ قهرمانان اروپا",
+      "keywords": [
+        "لیگ",
+        "قهرمانان",
+        "اروپا"
+      ],
+      "traffic": 200,
+      "publishedAt": "Tue, 29 Dec 2026 23:20:00 -0800",
       "ageHours": 1.6
     },
     {
@@ -30,7 +50,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 29 Dec 2026 23:20:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 1.6
     },
     {
       "title": "کوین دی بروینه",
@@ -41,27 +61,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 29 Dec 2026 22:50:00 -0800",
-      "ageHours": 1.7
-    },
-    {
-      "title": "ربات",
-      "keywords": [
-        "ربات"
-      ],
-      "traffic": 100,
-      "publishedAt": "Tue, 29 Dec 2026 23:50:00 -0800",
-      "ageHours": 0.7
-    },
-    {
-      "title": "لیگ قهرمانان اروپا",
-      "keywords": [
-        "لیگ",
-        "قهرمانان",
-        "اروپا"
-      ],
-      "traffic": 100,
-      "publishedAt": "Tue, 29 Dec 2026 23:20:00 -0800",
-      "ageHours": 1.2
+      "ageHours": 2.1
     },
     {
       "title": "عرضه اولیه گلبهار",
@@ -72,7 +72,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 29 Dec 2026 21:50:00 -0800",
-      "ageHours": 2.7
+      "ageHours": 3.1
     },
     {
       "title": "هوای کرج",
@@ -82,7 +82,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 29 Dec 2026 21:50:00 -0800",
-      "ageHours": 2.7
+      "ageHours": 3.1
     }
   ],
   "queries": {
@@ -557,29 +557,6 @@
       "completedAt": "2026-12-29T07:04:45.153Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-29T07:04:45.153Z"
-    },
-    "تأمین بیش از ۹ همت تسهیلات برای کمک به سهم آورده ۲۴ هزار متقاضی کم درآمد مسکن": {
-      "query": "تأمین بیش از ۹ همت تسهیلات برای کمک به سهم آورده ۲۴ هزار متقاضی کم‌درآمد مسکن",
-      "normalized": "تأمین بیش از ۹ همت تسهیلات برای کمک به سهم آورده ۲۴ هزار متقاضی کم درآمد مسکن",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 0,
-      "createdAt": "2026-12-26T04:34:24.352Z",
-      "lastAttemptAt": "2026-12-27T08:34:57.420Z",
-      "lastError": null,
-      "trendTitle": "مسکن",
-      "trendTraffic": 2000,
-      "trendPublishedAt": "Sat, 26 Dec 2026 21:20:00 -0800",
-      "trendKeywords": [
-        "مسکن"
-      ],
-      "lastTrendSeenAt": "2026-12-27T08:54:01.680Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-27T08:34:57.420Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-27T08:34:57.420Z"
     },
     "ساعت کاری بانک ها": {
       "query": "ساعت کاری بانک ها",
@@ -1217,54 +1194,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-28T05:14:53.415Z"
     },
-    "رسمی جدایی قطعی دو بازیکن پرسپولیس": {
-      "query": "رسمی: جدایی قطعی دو بازیکن پرسپولیس!",
-      "normalized": "رسمی جدایی قطعی دو بازیکن پرسپولیس",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-27T05:14:05.932Z",
-      "lastAttemptAt": "2026-12-27T07:54:41.520Z",
-      "lastError": null,
-      "trendTitle": "مارکو باکیچ",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 26 Dec 2026 20:40:00 -0800",
-      "trendKeywords": [
-        "مارکو",
-        "باکیچ"
-      ],
-      "lastTrendSeenAt": "2026-12-27T08:54:01.680Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-27T07:54:41.520Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-27T07:54:41.520Z"
-    },
-    "اولین قربانیان نیم فصل در پرسپولیس ۲ ۱ خروجی سرخ پوشان در زمستان": {
-      "query": "اولین قربانیان نیم‌فصل در پرسپولیس/ ۲+۱ خروجی سرخ‌پوشان در زمستان",
-      "normalized": "اولین قربانیان نیم فصل در پرسپولیس ۲ ۱ خروجی سرخ پوشان در زمستان",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-27T05:14:05.932Z",
-      "lastAttemptAt": "2026-12-27T07:54:41.520Z",
-      "lastError": null,
-      "trendTitle": "مارکو باکیچ",
-      "trendTraffic": 500,
-      "trendPublishedAt": "Sat, 26 Dec 2026 20:40:00 -0800",
-      "trendKeywords": [
-        "مارکو",
-        "باکیچ"
-      ],
-      "lastTrendSeenAt": "2026-12-27T08:54:01.680Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-27T07:54:41.520Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-27T07:54:41.520Z"
-    },
     "مسکن": {
       "query": "مسکن",
       "normalized": "مسکن",
@@ -1379,30 +1308,6 @@
         "گیمز"
       ],
       "lastTrendSeenAt": "2026-12-27T09:14:02.906Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-27T08:34:57.431Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-27T08:34:57.431Z"
-    },
-    "توسعه دهنده سابق راکستار gta 6 احتمالا آخرین بازی بزرگی است که ۹۰ درصد آن را انسان ها ساخته اند": {
-      "query": "توسعه‌دهنده سابق راکستار: GTA 6 احتمالاً آخرین بازی بزرگی است که ۹۰ درصد آن را انسان‌ها ساخته‌اند",
-      "normalized": "توسعه دهنده سابق راکستار gta 6 احتمالا آخرین بازی بزرگی است که ۹۰ درصد آن را انسان ها ساخته اند",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-27T05:54:08.406Z",
-      "lastAttemptAt": "2026-12-27T08:34:57.431Z",
-      "lastError": null,
-      "trendTitle": "راکاستار گیمز",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sat, 26 Dec 2026 21:10:00 -0800",
-      "trendKeywords": [
-        "راکاستار",
-        "گیمز"
-      ],
-      "lastTrendSeenAt": "2026-12-27T08:54:01.680Z",
       "activeInLatestFeed": false,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-27T08:34:57.431Z",
@@ -14035,10 +13940,10 @@
       "normalized": "هوای کرج",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 51,
-      "videosSeen": 927,
+      "pagesFetched": 56,
+      "videosSeen": 1020,
       "createdAt": "2026-12-28T20:14:07.185Z",
-      "lastAttemptAt": "2026-12-30T07:34:50.706Z",
+      "lastAttemptAt": "2026-12-30T08:54:56.795Z",
       "lastError": null,
       "trendTitle": "هوای کرج",
       "trendTraffic": 100,
@@ -14047,22 +13952,22 @@
         "هوای",
         "کرج"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-30T07:34:50.706Z",
+      "completedAt": "2026-12-30T08:54:56.795Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-30T07:34:50.706Z"
+      "lastRefreshAt": "2026-12-30T08:54:56.795Z"
     },
     "آلودگی هوای کرج": {
       "query": "آلودگی هوای کرج",
       "normalized": "آلودگی هوای کرج",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 41,
-      "videosSeen": 692,
+      "pagesFetched": 46,
+      "videosSeen": 778,
       "createdAt": "2026-12-28T20:14:07.185Z",
-      "lastAttemptAt": "2026-12-30T07:34:50.708Z",
+      "lastAttemptAt": "2026-12-30T08:54:56.797Z",
       "lastError": null,
       "trendTitle": "هوای کرج",
       "trendTraffic": 100,
@@ -14071,12 +13976,12 @@
         "هوای",
         "کرج"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-30T07:34:50.708Z",
+      "completedAt": "2026-12-30T08:54:56.797Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-30T07:34:50.708Z"
+      "lastRefreshAt": "2026-12-30T08:54:56.797Z"
     },
     "آلودگی هوای البرز به وضعیت قرمز رسید": {
       "query": "آلودگی هوای البرز به وضعیت قرمز رسید",
@@ -14199,10 +14104,10 @@
       "normalized": "هوای استان البرز ناسالم شد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 10,
+      "pagesFetched": 11,
       "videosSeen": 0,
       "createdAt": "2026-12-28T20:34:28.453Z",
-      "lastAttemptAt": "2026-12-30T07:34:50.708Z",
+      "lastAttemptAt": "2026-12-30T08:54:56.797Z",
       "lastError": null,
       "trendTitle": "هوای کرج",
       "trendTraffic": 100,
@@ -14211,12 +14116,12 @@
         "هوای",
         "کرج"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-30T07:34:50.708Z",
+      "completedAt": "2026-12-30T08:54:56.797Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-30T07:34:50.708Z"
+      "lastRefreshAt": "2026-12-30T08:54:56.797Z"
     },
     "علیپور اولین قراردادم به پرسپولیس 80 میلیون بود": {
       "query": "علیپور: اولین قراردادم به پرسپولیس 80 میلیون بود",
@@ -15861,10 +15766,10 @@
       "normalized": "عرضه اولیه گلبهار",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 11,
-      "videosSeen": 80,
+      "pagesFetched": 13,
+      "videosSeen": 96,
       "createdAt": "2026-12-29T07:24:01.873Z",
-      "lastAttemptAt": "2026-12-30T07:34:50.708Z",
+      "lastAttemptAt": "2026-12-30T08:54:56.797Z",
       "lastError": null,
       "trendTitle": "عرضه اولیه گلبهار",
       "trendTraffic": 100,
@@ -15874,12 +15779,12 @@
         "اولیه",
         "گلبهار"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-30T07:34:50.708Z",
+      "completedAt": "2026-12-30T08:54:56.797Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-30T07:34:50.708Z"
+      "lastRefreshAt": "2026-12-30T08:54:56.797Z"
     },
     "عرضه اولیه ۹ درصد از سهام گلبهار در فرابورس ایران چهارشنبه ۹ دی ماه": {
       "query": "عرضه اولیه ۹ درصد از سهام «گلبهار» در فرابورس ایران؛ چهارشنبه ۹ دی‌ماه",
@@ -24729,10 +24634,10 @@
       "normalized": "جزئیات عرضه اولیه گلبهار در فرابورس قیمت هر سهم یک هزار و ۱۷۶ تومان",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-30T06:14:05.745Z",
-      "lastAttemptAt": "2026-12-30T07:34:50.708Z",
+      "lastAttemptAt": "2026-12-30T08:54:56.797Z",
       "lastError": null,
       "trendTitle": "عرضه اولیه گلبهار",
       "trendTraffic": 100,
@@ -24742,22 +24647,22 @@
         "اولیه",
         "گلبهار"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-30T07:34:50.708Z",
+      "completedAt": "2026-12-30T08:54:56.797Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-30T07:34:50.708Z"
+      "lastRefreshAt": "2026-12-30T08:54:56.797Z"
     },
     "اخبار مهم بورس فردا چهارشنبه ۹ دی ۱۴۰۵ از عرضه اولیه گلبهار تا افزایش سرمایه و توقف چند نماد": {
       "query": "اخبار مهم بورس فردا چهارشنبه ۹ دی ۱۴۰۵ | از عرضه اولیه گلبهار تا افزایش سرمایه و توقف چند نماد",
       "normalized": "اخبار مهم بورس فردا چهارشنبه ۹ دی ۱۴۰۵ از عرضه اولیه گلبهار تا افزایش سرمایه و توقف چند نماد",
       "nextPage": 1,
       "complete": true,
-      "pagesFetched": 3,
+      "pagesFetched": 4,
       "videosSeen": 0,
       "createdAt": "2026-12-30T06:14:05.745Z",
-      "lastAttemptAt": "2026-12-30T07:34:50.708Z",
+      "lastAttemptAt": "2026-12-30T08:54:56.797Z",
       "lastError": null,
       "trendTitle": "عرضه اولیه گلبهار",
       "trendTraffic": 100,
@@ -24767,12 +24672,12 @@
         "اولیه",
         "گلبهار"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-30T07:34:50.708Z",
+      "completedAt": "2026-12-30T08:54:56.797Z",
       "refreshOnly": false,
-      "lastRefreshAt": "2026-12-30T07:34:50.708Z"
+      "lastRefreshAt": "2026-12-30T08:54:56.797Z"
     },
     "ایرنا": {
       "query": "ایرنا",
@@ -24949,7 +24854,7 @@
         "دی",
         "بروینه"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-30T08:34:52.496Z",
@@ -24974,7 +24879,7 @@
         "دی",
         "بروینه"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-30T08:34:52.496Z",
@@ -24999,7 +24904,7 @@
         "دی",
         "بروینه"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-30T08:34:52.496Z",
@@ -25009,12 +24914,12 @@
     "مرعشی": {
       "query": "مرعشی",
       "normalized": "مرعشی",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 6,
-      "videosSeen": 88,
+      "pagesFetched": 11,
+      "videosSeen": 183,
       "createdAt": "2026-12-30T07:34:15.626Z",
-      "lastAttemptAt": "2026-12-30T07:34:50.713Z",
+      "lastAttemptAt": "2026-12-30T08:54:56.799Z",
       "lastError": null,
       "trendTitle": "مرعشی",
       "trendTraffic": 500,
@@ -25022,10 +24927,12 @@
       "trendKeywords": [
         "مرعشی"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-30T07:34:50.713Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-30T08:54:56.799Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-30T08:54:56.799Z"
     },
     "ویترین تسنیم شماره 1009 مرعشی گیت": {
       "query": "ویترین تسنیم شماره 1009/ «مرعشی گیت»",
@@ -25051,12 +24958,12 @@
     "دبیرکل حزب کارگزاران خبر رسانۀ نزدیک به سپاه دربارۀ دیدار او با ویتکاف را تکذیب کرد": {
       "query": "دبیرکل حزب کارگزاران خبر رسانۀ نزدیک به سپاه دربارۀ دیدار او با ویتکاف را تکذیب کرد",
       "normalized": "دبیرکل حزب کارگزاران خبر رسانۀ نزدیک به سپاه دربارۀ دیدار او با ویتکاف را تکذیب کرد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-30T07:34:15.626Z",
-      "lastAttemptAt": "2026-12-30T07:34:50.713Z",
+      "lastAttemptAt": "2026-12-30T08:54:56.799Z",
       "lastError": null,
       "trendTitle": "مرعشی",
       "trendTraffic": 500,
@@ -25064,10 +24971,12 @@
       "trendKeywords": [
         "مرعشی"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-30T07:34:50.713Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-30T08:54:56.799Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-30T08:54:56.799Z"
     },
     "لیگ قهرمانان اروپا": {
       "query": "لیگ قهرمانان اروپا",
@@ -25080,14 +24989,14 @@
       "lastAttemptAt": "2026-12-30T07:54:46.557Z",
       "lastError": null,
       "trendTitle": "لیگ قهرمانان اروپا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 29 Dec 2026 23:20:00 -0800",
       "trendKeywords": [
         "لیگ",
         "قهرمانان",
         "اروپا"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T07:54:46.557Z"
@@ -25197,7 +25106,7 @@
         "محمدجواد",
         "ظریف"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T07:54:46.566Z"
@@ -25219,7 +25128,7 @@
         "محمدجواد",
         "ظریف"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T07:54:46.566Z"
@@ -25241,7 +25150,7 @@
         "محمدجواد",
         "ظریف"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T07:54:46.566Z"
@@ -25262,7 +25171,7 @@
       "trendKeywords": [
         "باران"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T08:14:40.169Z"
@@ -25283,7 +25192,7 @@
       "trendKeywords": [
         "باران"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T08:14:40.169Z"
@@ -25304,7 +25213,7 @@
       "trendKeywords": [
         "باران"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T08:14:40.169Z"
@@ -25325,7 +25234,7 @@
       "trendKeywords": [
         "مرعشی"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T08:14:40.169Z"
@@ -25341,12 +25250,12 @@
       "lastAttemptAt": "2026-12-30T08:14:40.174Z",
       "lastError": null,
       "trendTitle": "ربات",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 29 Dec 2026 23:50:00 -0800",
       "trendKeywords": [
         "ربات"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T08:14:40.174Z"
@@ -25362,14 +25271,14 @@
       "lastAttemptAt": "2026-12-30T08:14:40.174Z",
       "lastError": null,
       "trendTitle": "لیگ قهرمانان اروپا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 29 Dec 2026 23:20:00 -0800",
       "trendKeywords": [
         "لیگ",
         "قهرمانان",
         "اروپا"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T08:14:40.174Z"
@@ -25385,14 +25294,14 @@
       "lastAttemptAt": "2026-12-30T08:14:40.174Z",
       "lastError": null,
       "trendTitle": "لیگ قهرمانان اروپا",
-      "trendTraffic": 100,
+      "trendTraffic": 200,
       "trendPublishedAt": "Tue, 29 Dec 2026 23:20:00 -0800",
       "trendKeywords": [
         "لیگ",
         "قهرمانان",
         "اروپا"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
+      "lastTrendSeenAt": "2026-12-30T08:54:27.350Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T08:14:40.174Z"
@@ -163262,16 +163171,12 @@
       "visit_count": 228,
       "create_date": " ۳ هفته پیش",
       "styled_create_date": " ۳ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-30T07:34:37.069Z",
+      "lastMetricsFetchedAt": "2026-12-30T08:54:49.458Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-28T22:54:51.739Z",
-          "value": 227
-        },
         {
           "at": "2026-12-29T01:40:49.932Z",
           "value": 227
@@ -163290,6 +163195,10 @@
         },
         {
           "at": "2026-12-30T07:34:37.069Z",
+          "value": 228
+        },
+        {
+          "at": "2026-12-30T08:54:49.458Z",
           "value": 228
         }
       ],
@@ -163354,7 +163263,7 @@
           "page": 2
         }
       ],
-      "lastTrendMatchedAt": "2026-12-30T07:34:50.702Z"
+      "lastTrendMatchedAt": "2026-12-30T08:54:56.794Z"
     },
     "WWmirIb": {
       "video_code": "WWmirIb",
@@ -173808,16 +173717,12 @@
       "visit_count": 186,
       "create_date": " ۲ هفته پیش",
       "styled_create_date": " ۲ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-30T07:34:37.069Z",
+      "lastMetricsFetchedAt": "2026-12-30T08:54:48.133Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-29T00:14:32.641Z",
-          "value": 186
-        },
         {
           "at": "2026-12-29T01:40:48.724Z",
           "value": 186
@@ -173836,6 +173741,10 @@
         },
         {
           "at": "2026-12-30T07:34:37.069Z",
+          "value": 186
+        },
+        {
+          "at": "2026-12-30T08:54:48.133Z",
           "value": 186
         }
       ],
@@ -173900,7 +173809,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-30T07:34:50.702Z"
+      "lastTrendMatchedAt": "2026-12-30T08:54:56.794Z"
     },
     "V4FVSiy": {
       "video_code": "V4FVSiy",
@@ -209624,16 +209533,12 @@
       "visit_count": 227,
       "create_date": " ۴ هفته پیش",
       "styled_create_date": " ۴ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-30T07:34:35.852Z",
+      "lastMetricsFetchedAt": "2026-12-30T08:54:48.133Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-29T00:14:32.641Z",
-          "value": 225
-        },
         {
           "at": "2026-12-29T01:40:48.724Z",
           "value": 225
@@ -209652,6 +209557,10 @@
         },
         {
           "at": "2026-12-30T07:34:35.852Z",
+          "value": 227
+        },
+        {
+          "at": "2026-12-30T08:54:48.133Z",
           "value": 227
         }
       ],
@@ -209705,7 +209614,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-30T07:34:50.702Z"
+      "lastTrendMatchedAt": "2026-12-30T08:54:56.793Z"
     },
     "jA4XTLM": {
       "video_code": "jA4XTLM",
@@ -209713,19 +209622,15 @@
       "sender_name": "کلیپ.موزیک.استوری.ترفند.آشپزی",
       "category_id": 9,
       "duration": 16,
-      "visit_count": 131,
+      "visit_count": 132,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-30T07:34:35.852Z",
+      "lastMetricsFetchedAt": "2026-12-30T08:54:48.133Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-29T00:14:32.641Z",
-          "value": 128
-        },
         {
           "at": "2026-12-29T01:40:48.724Z",
           "value": 128
@@ -209745,6 +209650,10 @@
         {
           "at": "2026-12-30T07:34:35.852Z",
           "value": 131
+        },
+        {
+          "at": "2026-12-30T08:54:48.133Z",
+          "value": 132
         }
       ],
       "playMetricHistory": [],
@@ -209797,7 +209706,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-30T07:34:50.702Z"
+      "lastTrendMatchedAt": "2026-12-30T08:54:56.793Z"
     },
     "AHnrclH": {
       "video_code": "AHnrclH",
@@ -243245,16 +243154,12 @@
       "visit_count": 81,
       "create_date": "3  روز پیش",
       "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-30T07:34:35.852Z",
+      "lastMetricsFetchedAt": "2026-12-30T08:54:48.133Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-29T00:14:32.641Z",
-          "value": 77
-        },
         {
           "at": "2026-12-29T01:40:48.724Z",
           "value": 77
@@ -243273,6 +243178,10 @@
         },
         {
           "at": "2026-12-30T07:34:35.852Z",
+          "value": 81
+        },
+        {
+          "at": "2026-12-30T08:54:48.133Z",
           "value": 81
         }
       ],
@@ -243315,7 +243224,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-30T07:34:50.701Z"
+      "lastTrendMatchedAt": "2026-12-30T08:54:56.793Z"
     },
     "QGMttri": {
       "video_code": "QGMttri",
@@ -243326,16 +243235,12 @@
       "visit_count": 100,
       "create_date": "3  روز پیش",
       "styled_create_date": "3  روز پیش",
-      "lastMetricsFetchedAt": "2026-12-30T07:34:35.852Z",
+      "lastMetricsFetchedAt": "2026-12-30T08:54:48.133Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-29T00:14:32.641Z",
-          "value": 98
-        },
         {
           "at": "2026-12-29T01:40:48.724Z",
           "value": 98
@@ -243355,6 +243260,10 @@
         {
           "at": "2026-12-30T07:34:35.852Z",
           "value": 100
+        },
+        {
+          "at": "2026-12-30T08:54:48.133Z",
+          "value": 100
         }
       ],
       "playMetricHistory": [],
@@ -243396,7 +243305,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-30T07:34:50.702Z"
+      "lastTrendMatchedAt": "2026-12-30T08:54:56.793Z"
     },
     "vSm8qUQ": {
       "video_code": "vSm8qUQ",
@@ -244410,16 +244319,12 @@
       "visit_count": 76,
       "create_date": " ۱ هفته پیش",
       "styled_create_date": " ۱ هفته پیش",
-      "lastMetricsFetchedAt": "2026-12-30T07:34:35.852Z",
+      "lastMetricsFetchedAt": "2026-12-30T08:54:48.133Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
       "status_id": 1,
       "viewMetricHistory": [
-        {
-          "at": "2026-12-28T22:54:53.307Z",
-          "value": 74
-        },
         {
           "at": "2026-12-29T00:14:32.641Z",
           "value": 74
@@ -244438,6 +244343,10 @@
         },
         {
           "at": "2026-12-30T07:34:35.852Z",
+          "value": 76
+        },
+        {
+          "at": "2026-12-30T08:54:48.133Z",
           "value": 76
         }
       ],
@@ -244458,7 +244367,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-30T07:34:50.702Z"
+      "lastTrendMatchedAt": "2026-12-30T08:54:56.794Z"
     },
     "DvHxTka": {
       "video_code": "DvHxTka",
@@ -269852,9 +269761,9 @@
       "category_id": 21,
       "duration": 659,
       "visit_count": 5,
-      "create_date": "15 ساعت پیش",
-      "styled_create_date": "15 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-30T07:34:35.852Z",
+      "create_date": "16 ساعت پیش",
+      "styled_create_date": "16 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-30T08:54:48.133Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -269870,6 +269779,10 @@
         },
         {
           "at": "2026-12-30T07:34:35.852Z",
+          "value": 5
+        },
+        {
+          "at": "2026-12-30T08:54:48.133Z",
           "value": 5
         }
       ],
@@ -269901,7 +269814,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-30T07:34:50.702Z"
+      "lastTrendMatchedAt": "2026-12-30T08:54:56.793Z"
     },
     "1pjnplk": {
       "video_code": "1pjnplk",
@@ -271060,49 +270973,6 @@
       ],
       "lastTrendMatchedAt": "2026-12-30T07:14:38.588Z"
     },
-    "HYPIJQG": {
-      "video_code": "HYPIJQG",
-      "title": "اسماعیل بهرامی | مداح شهرضا با ۲۸ سال سابقه مداحی",
-      "sender_name": "اسماعیل بهرامی",
-      "category_id": 8,
-      "duration": 32,
-      "visit_count": 3,
-      "create_date": "10 ساعت پیش",
-      "styled_create_date": "10 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-30T07:14:29.669Z",
-      "active": 1,
-      "can_republish": 1,
-      "is_publish_able": 1,
-      "status_id": 1,
-      "viewMetricHistory": [
-        {
-          "at": "2026-12-30T05:54:40.809Z",
-          "value": 3
-        },
-        {
-          "at": "2026-12-30T07:14:29.669Z",
-          "value": 3
-        }
-      ],
-      "playMetricHistory": [],
-      "shareMetricHistory": [],
-      "commentMetricHistory": [],
-      "favoriteMetricHistory": [],
-      "globalTrendSearchMatches": [
-        {
-          "query": "اسماعیل بابایی",
-          "trendTitle": "اسماعیل بابایی",
-          "trendTraffic": 100,
-          "trendPublishedAt": "Tue, 29 Dec 2026 21:30:00 -0800",
-          "trendKeywords": [
-            "اسماعیل",
-            "بابایی"
-          ],
-          "page": 2
-        }
-      ],
-      "lastTrendMatchedAt": "2026-12-30T07:14:38.588Z"
-    },
     "HXnaDl5": {
       "video_code": "HXnaDl5",
       "title": "ناستیا و استیسی ناستیا شو ناستیا و بابایی برنامه کودک ناستیا ناستیا ناستیا بابایی استیسی شو ناستیا",
@@ -271282,9 +271152,9 @@
       "category_id": 30,
       "duration": 68,
       "visit_count": 11,
-      "create_date": "21 ساعت پیش",
-      "styled_create_date": "21 ساعت پیش",
-      "lastMetricsFetchedAt": "2026-12-30T07:34:35.852Z",
+      "create_date": "23 ساعت پیش",
+      "styled_create_date": "23 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-30T08:54:48.133Z",
       "active": 1,
       "can_republish": 1,
       "is_publish_able": 1,
@@ -271296,6 +271166,10 @@
         },
         {
           "at": "2026-12-30T07:34:35.852Z",
+          "value": 11
+        },
+        {
+          "at": "2026-12-30T08:54:48.133Z",
           "value": 11
         }
       ],
@@ -271316,7 +271190,7 @@
           "page": 1
         }
       ],
-      "lastTrendMatchedAt": "2026-12-30T07:34:50.702Z"
+      "lastTrendMatchedAt": "2026-12-30T08:54:56.793Z"
     },
     "SoQLQk0": {
       "video_code": "SoQLQk0",
@@ -274011,8 +273885,47 @@
         }
       ],
       "lastTrendMatchedAt": "2026-12-30T08:14:40.170Z"
+    },
+    "9yE6cVs": {
+      "video_code": "9yE6cVs",
+      "title": "نی نوازی 6797_0912004 مداحی با نی کرج",
+      "sender_name": "عادل عبدالله پور",
+      "category_id": 8,
+      "duration": 125,
+      "visit_count": 1,
+      "create_date": "3 ساعت پیش",
+      "styled_create_date": "3 ساعت پیش",
+      "lastMetricsFetchedAt": "2026-12-30T08:54:49.458Z",
+      "active": 1,
+      "can_republish": 1,
+      "is_publish_able": 1,
+      "status_id": 1,
+      "viewMetricHistory": [
+        {
+          "at": "2026-12-30T08:54:49.458Z",
+          "value": 1
+        }
+      ],
+      "playMetricHistory": [],
+      "shareMetricHistory": [],
+      "commentMetricHistory": [],
+      "favoriteMetricHistory": [],
+      "globalTrendSearchMatches": [
+        {
+          "query": "هوای کرج",
+          "trendTitle": "هوای کرج",
+          "trendTraffic": 100,
+          "trendPublishedAt": "Tue, 29 Dec 2026 21:50:00 -0800",
+          "trendKeywords": [
+            "هوای",
+            "کرج"
+          ],
+          "page": 2
+        }
+      ],
+      "lastTrendMatchedAt": "2026-12-30T08:54:56.794Z"
     }
   },
-  "totalPagesFetched": 86933,
-  "totalVideosSeen": 1056722
+  "totalPagesFetched": 86954,
+  "totalVideosSeen": 1057012
 }
