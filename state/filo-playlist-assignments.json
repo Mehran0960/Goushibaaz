@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T13:26:28.977Z",
+  "updatedAt": "2026-12-30T13:39:31.282Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29716,12 +29716,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 50,
-      "nextAttemptAt": "2026-12-30T13:28:30.925Z",
+      "attempts": 52,
+      "nextAttemptAt": "2026-12-30T19:39:31.282Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-30T07:28:30.925Z"
+      "processedAt": "2026-12-30T13:39:31.282Z"
     },
     {
       "code": "xYgSSh2",
@@ -35515,36 +35515,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-30T12:59:11.651Z"
+    },
+    {
+      "code": "CPryCCI",
+      "title": "فیلم لحظه ربودن۴کودک چابهاری",
+      "description": "لحظه ربودن۴کودک در چابهاری /آدمرباها هنوز تماسی نگرفتند\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "فیلم لحظه ربودن۴کودک چابهاری",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-30T13:38:34.605Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798637914605,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "فیلم و سریال",
+      "playlistId": "1732313324655997",
+      "lastError": null,
+      "processedAt": "2026-12-30T13:39:28.869Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T13:26:28.977Z",
-    "result": "no_pending_video",
+    "at": "2026-12-30T13:39:31.282Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-30T13:38:05.915Z",
-      "remainingMs": 714854,
+      "nextAllowedAt": "2026-12-30T14:18:34.605Z",
+      "remainingMs": 2368088,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-30T12:58:05.915Z",
-        "nextAllowedAt": "2026-12-30T13:38:05.915Z",
-        "remainingMs": 714854
+        "lastOperationAt": "2026-12-30T13:38:34.605Z",
+        "nextAllowedAt": "2026-12-30T14:18:34.605Z",
+        "remainingMs": 2368088
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "CPryCCI",
+      "title": "فیلم لحظه ربودن۴کودک چابهاری",
+      "playlist": "فیلم و سریال",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
