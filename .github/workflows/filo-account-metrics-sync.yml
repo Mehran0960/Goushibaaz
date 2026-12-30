@@ -51,7 +51,7 @@ jobs:
           node scripts/test_filo_account_profile_weights.cjs
 
   sync:
-    if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
+    if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'push' }}
     permissions:
       contents: write
       id-token: write
