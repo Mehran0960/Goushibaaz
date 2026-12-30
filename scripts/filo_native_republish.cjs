@@ -149,6 +149,7 @@ const MIN_STALE_MEASURED_VELOCITY_PER_MINUTE = 0.08; // Back-catalog items (>72h
 const MIN_SHARES_VELOCITY_PER_MINUTE = 1 / 60;
 // Likes are a fourth-tier signal: lower priority than play, view and share velocity.
 const MIN_LIKES_VELOCITY_PER_MINUTE = 0.1; // 6 likes per hour.
+const MIN_COMMENTS_VELOCITY_PER_MINUTE = 1 / 60; // 1 comment/hour; lowest-priority fallback.
 // Reach-velocity bands are ranking/reporting heuristics only; they never grant publish eligibility.
 const VIRAL_EMERGING_VELOCITY_PER_MINUTE = 0.5; // 30 observed plays/views per hour.
 const VIRAL_STRONG_VELOCITY_PER_MINUTE = 2; // 120 per hour.
@@ -167,6 +168,7 @@ const TOPIC_DIVERSITY_MIN_PLAYS = 3;
 const TOPIC_DIVERSITY_MIN_VIEWS = 100;
 const TOPIC_DIVERSITY_MIN_SHARES = 3;
 const TOPIC_DIVERSITY_MIN_LIKES = 10;
+const TOPIC_DIVERSITY_MIN_COMMENTS = 3;
 const FEED_DATE_FIELDS = [
   'create_date', 'styled_create_date', 'created_at', 'createdAt', 'created',
   'created_time', 'create_time', 'created_date', 'createdDate', 'date_created', 'dateCreated',
@@ -848,7 +850,7 @@ function candidateMetricSnapshot(item, keys) {
 }
 
 function areAllEngagementMetricsUnavailable(metrics = {}) {
-  return ['playMetric', 'viewMetric', 'shareMetric', 'likeMetric'].every(key =>
+  return ['playMetric', 'viewMetric', 'shareMetric', 'likeMetric', 'commentMetric'].every(key =>
     !metrics[key] || metrics[key].available !== true
   );
 }
@@ -1087,6 +1089,10 @@ function updateCandidateMomentum(state, items, now = Date.now()) {
       'favorite_count', 'favoriteCount', 'favorites_count', 'favoritesCount',
       'like_count', 'likeCount', 'likes_count', 'likesCount', 'favorites', 'likes'
     ]);
+    const commentMetric = candidateMetricSnapshot(item, [
+      'comment_count', 'commentCount', 'comments_count', 'commentsCount',
+      'total_comments', 'totalComments', 'comments'
+    ]);
     const entry = history[code] && typeof history[code] === 'object' ? history[code] : {};
     let samples = Array.isArray(entry.samples) ? entry.samples.filter(sample => {
       const at = Date.parse(sample && sample.at || '');
@@ -1133,7 +1139,9 @@ function updateCandidateMomentum(state, items, now = Date.now()) {
         shares: shareMetric.value,
         sharesAvailable: shareMetric.available,
         likes: likeMetric.value,
-        likesAvailable: likeMetric.available
+        likesAvailable: likeMetric.available,
+        comments: commentMetric.value,
+        commentsAvailable: commentMetric.available
       });
       samples = samples.slice(-CANDIDATE_METRIC_HISTORY_SAMPLES);
     } else if (!hasSourceObservation && Number.isFinite(lastSampleAt) &&
@@ -1151,12 +1159,14 @@ function updateCandidateMomentum(state, items, now = Date.now()) {
       enrich('plays', playMetric);
       enrich('shares', shareMetric);
       enrich('likes', likeMetric);
+      enrich('comments', commentMetric);
     }
 
     const views = trailingMetricRate(samples, 'views', 'viewsAvailable');
     const plays = trailingMetricRate(samples, 'plays', 'playsAvailable');
     const shares = trailingMetricRate(samples, 'shares', 'sharesAvailable');
     const likes = trailingMetricRate(samples, 'likes', 'likesAvailable');
+    const comments = trailingMetricRate(samples, 'comments', 'commentsAvailable');
     const previousRate = entry.lastRate && typeof entry.lastRate === 'object'
       ? entry.lastRate : null;
     const viewsAccelerationAvailable = views.ratePerMinute !== null && previousRate &&
@@ -1171,6 +1181,9 @@ function updateCandidateMomentum(state, items, now = Date.now()) {
     const likesAccelerationAvailable = likes.ratePerMinute !== null && previousRate &&
       previousRate.likesPerMinute !== null && previousRate.likesPerMinute !== undefined &&
       Number.isFinite(Number(previousRate.likesPerMinute));
+    const commentsAccelerationAvailable = comments.ratePerMinute !== null && previousRate &&
+      previousRate.commentsPerMinute !== null && previousRate.commentsPerMinute !== undefined &&
+      Number.isFinite(Number(previousRate.commentsPerMinute));
     const viewsAcceleration = viewsAccelerationAvailable
       ? views.ratePerMinute - num(previousRate.viewsPerMinute) : 0;
     const playsAcceleration = playsAccelerationAvailable
@@ -1179,6 +1192,8 @@ function updateCandidateMomentum(state, items, now = Date.now()) {
       ? shares.ratePerMinute - num(previousRate.sharesPerMinute) : 0;
     const likesAcceleration = likesAccelerationAvailable
       ? likes.ratePerMinute - num(previousRate.likesPerMinute) : 0;
+    const commentsAcceleration = commentsAccelerationAvailable
+      ? comments.ratePerMinute - num(previousRate.commentsPerMinute) : 0;
 
     const rate = {
       viewsPerMinute: views.ratePerMinute === null
@@ -1189,29 +1204,36 @@ function updateCandidateMomentum(state, items, now = Date.now()) {
         ? null : Math.round(shares.ratePerMinute * 100) / 100,
       likesPerMinute: likes.ratePerMinute === null
         ? null : Math.round(likes.ratePerMinute * 100) / 100,
+      commentsPerMinute: comments.ratePerMinute === null
+        ? null : Math.round(comments.ratePerMinute * 100) / 100,
       viewsAccelerationPerMinute: Math.round(viewsAcceleration * 100) / 100,
       playsAccelerationPerMinute: Math.round(playsAcceleration * 100) / 100,
       sharesAccelerationPerMinute: Math.round(sharesAcceleration * 100) / 100,
       likesAccelerationPerMinute: Math.round(likesAcceleration * 100) / 100,
+      commentsAccelerationPerMinute: Math.round(commentsAcceleration * 100) / 100,
       viewsAccelerationAvailable: Boolean(viewsAccelerationAvailable),
       playsAccelerationAvailable: Boolean(playsAccelerationAvailable),
       sharesAccelerationAvailable: Boolean(sharesAccelerationAvailable),
       likesAccelerationAvailable: Boolean(likesAccelerationAvailable),
+      commentsAccelerationAvailable: Boolean(commentsAccelerationAvailable),
       accelerationPerMinute: Math.round(viewsAcceleration * 100) / 100,
       playsAvailable: playMetric.available,
       playCounterPresent: playMetric.available,
       viewsAvailable: viewMetric.available,
       sharesAvailable: shareMetric.available,
       likesAvailable: likeMetric.available,
+      commentsAvailable: commentMetric.available,
       playsSampleCount: plays.sampleCount,
       viewsSampleCount: views.sampleCount,
       sharesSampleCount: shares.sampleCount,
       likesSampleCount: likes.sampleCount,
+      commentsSampleCount: comments.sampleCount,
       sampleCount: samples.length,
       viewsWindowMinutes: Math.round(views.windowMinutes * 100) / 100,
       playsWindowMinutes: Math.round(plays.windowMinutes * 100) / 100,
       sharesWindowMinutes: Math.round(shares.windowMinutes * 100) / 100,
-      likesWindowMinutes: Math.round(likes.windowMinutes * 100) / 100
+      likesWindowMinutes: Math.round(likes.windowMinutes * 100) / 100,
+      commentsWindowMinutes: Math.round(comments.windowMinutes * 100) / 100
     };
 
     const nextEntry = { ...entry, samples, lastSeenAt: nowIso, lastRate: { ...rate, at: nowIso } };
@@ -1676,6 +1698,7 @@ const MIN_TREND_FALLBACK_PLAY_COUNT = 10;
 const MIN_TREND_FALLBACK_VIEW_COUNT = 500;
 const MIN_TREND_FALLBACK_SHARE_COUNT = 20;
 const MIN_TREND_FALLBACK_LIKE_COUNT = 100;
+const MIN_TREND_FALLBACK_COMMENT_COUNT = 10;
 const MIN_TREND_FALLBACK_SCORE = 35;
 
 // Popularity thresholds rise with content age: cumulative totals must not make
@@ -2559,6 +2582,10 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     const likeMetric = candidateMetricSnapshot(item, [
       'favorite_count', 'favoriteCount', 'favorites_count', 'favoritesCount',
       'like_count', 'likeCount', 'likes_count', 'likesCount', 'favorites', 'likes'
+    ]);
+    const commentMetric = candidateMetricSnapshot(item, [
+      'comment_count', 'commentCount', 'comments_count', 'commentsCount',
+      'total_comments', 'totalComments', 'comments'
     ]);
     const momentum = currentRates[code] || recentSavedRate || {
       viewsPerMinute: null,
@@ -4837,6 +4864,7 @@ function normalizeVideoFeedItem(item) {
   alias('play_count', ['plays', 'playCount', 'pd']);
   alias('share_count', ['shareCount', 'shares_count', 'sharesCount', 'forward_count', 'forwardCount', 'forwards']);
   alias('favorite_count', ['favoriteCount', 'favorites_count', 'favoritesCount', 'like_count', 'likeCount', 'likes_count', 'likesCount', 'favorites', 'likes']);
+  alias('comment_count', ['commentCount', 'comments_count', 'commentsCount', 'total_comments', 'totalComments', 'comments']);
   const dateSource = FEED_DATE_FIELDS.find(key =>
     item[key] !== undefined && item[key] !== null && item[key] !== ''
   );
