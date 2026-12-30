@@ -735,9 +735,9 @@ function mergeCandidateRecords(prior, candidate) {
   };
 }
 
-function snapshotHour(value, nowMs) {
+function snapshotTimestamp(value, nowMs) {
   const parsed = parseTimestamp(value, nowMs);
-  return parsed === null ? null : new Date(Math.floor(parsed / 3600000) * 3600000).toISOString();
+  return parsed === null ? null : new Date(parsed).toISOString();
 }
 
 function buildCandidateReserve({
@@ -751,11 +751,11 @@ function buildCandidateReserve({
 } = {}) {
   const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
   const sourceSnapshots = {
-    trendIntelligence: snapshotHour(trendIntelligence.updated_at || trendIntelligence.updatedAt, nowMs),
-    platformTrends: snapshotHour(platformTrends.updated_at || platformTrends.updatedAt, nowMs),
-    filoSearch: snapshotHour(filoSearch.updatedAt || filoSearch.updated_at, nowMs),
-    shortsPriority: snapshotHour(shortsPriority.generated_at || shortsPriority.generatedAt, nowMs),
-    nativeLedger: snapshotHour(nativeLedger.updatedAt || nativeLedger.updated_at, nowMs)
+    trendIntelligence: snapshotTimestamp(trendIntelligence.updated_at || trendIntelligence.updatedAt, nowMs),
+    platformTrends: snapshotTimestamp(platformTrends.updated_at || platformTrends.updatedAt, nowMs),
+    filoSearch: snapshotTimestamp(filoSearch.updatedAt || filoSearch.updated_at, nowMs),
+    shortsPriority: snapshotTimestamp(shortsPriority.generated_at || shortsPriority.generatedAt, nowMs),
+    nativeLedger: snapshotTimestamp(nativeLedger.updatedAt || nativeLedger.updated_at, nowMs)
   };
   const rawRecords = [];
   const trendItems = Array.isArray(trendIntelligence.items) ? trendIntelligence.items : [];
