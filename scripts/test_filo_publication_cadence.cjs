@@ -42,6 +42,19 @@ const exactBoundary = evaluatePublicationCadence({
 });
 assert.equal(exactBoundary.allowed, true, 'a new slot opens exactly 40 minutes after the previous operation');
 
+const requestStartPreferred = evaluatePublicationCadence({
+  nativePosts: [{
+    status: 'public_verified',
+    submissionStartedAt: '2026-11-17T09:20:00.000Z',
+    submittedAt: '2026-11-17T09:45:00.000Z'
+  }],
+  externalPosts: [],
+  now
+});
+assert.equal(requestStartPreferred.allowed, true,
+  'cadence uses the actual request-start timestamp, not later response/verification time');
+assert.equal(requestStartPreferred.lastOperationAt, '2026-11-17T09:20:00.000Z');
+
 const dailyCap = evaluatePublicationCadence({
   nativePosts: Array.from({ length: 3 }, (_, index) => ({
     status: 'public_verified',
