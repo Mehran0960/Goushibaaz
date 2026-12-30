@@ -13,7 +13,8 @@ const {
   DEFAULT_MAX_DAILY_PUBLICATIONS,
   isPublicationOperation: isSharedPublicationOperation,
   operationTimestamp: sharedPublicationTimestamp,
-  getCombinedPublicationOperationTimes
+  getCombinedPublicationOperationTimes,
+  getCombinedSuccessfulPublicationTimes
 } = require('./filo_publication_cadence.cjs');
 
 const { orderCandidatesForAudienceStrategy } = require('./filo_audience_strategy.cjs');
@@ -4325,15 +4326,23 @@ function dailyCount(state, now = Date.now(), externalPosts = []) {
 
 function getPublicationPacingGate(state, now = Date.now(), externalPosts = []) {
   const nowMs = Number.isFinite(Number(now)) ? Number(now) : Date.now();
-  const times = getPublicationOperationTimes(state, nowMs, externalPosts);
+  // All actual operations count toward the 36/24h cap; only confirmed-public posts
+  // start/reset the independent 40-minute interval.
+  const operationTimes = getPublicationOperationTimes(state, nowMs, externalPosts);
+  const successfulPublicationTimes = getCombinedSuccessfulPublicationTimes({
+    nativePosts: state && Array.isArray(state.posts) ? state.posts : [],
+    externalPosts: Array.isArray(externalPosts) ? externalPosts : [],
+    now: nowMs
+  });
   const hourStart = nowMs - 60 * 60 * 1000;
   const dayStart = nowMs - 24 * 60 * 60 * 1000;
-  const rollingHour = times.filter(at => at > hourStart);
-  const rolling24h = times.filter(at => at > dayStart);
-  const latestOperationAt = times.at(-1) ?? null;
-  const gapNextEligibleAt = latestOperationAt === null
+  const rollingHour = operationTimes.filter(at => at > hourStart);
+  const rolling24h = operationTimes.filter(at => at > dayStart);
+  const latestOperationAt = operationTimes.at(-1) ?? null;
+  const latestSuccessfulPublicationAt = successfulPublicationTimes.at(-1) ?? null;
+  const gapNextEligibleAt = latestSuccessfulPublicationAt === null
     ? null
-    : latestOperationAt + MIN_PUBLISH_GAP_MS;
+    : latestSuccessfulPublicationAt + MIN_PUBLISH_GAP_MS;
   const gapBlocked = gapNextEligibleAt !== null && gapNextEligibleAt > nowMs;
   const dailyLimitReached = rolling24h.length >= DEFAULT_MAX_DAILY_PUBLICATIONS;
   const dailyReleaseIndex = dailyLimitReached
@@ -4344,7 +4353,7 @@ function getPublicationPacingGate(state, now = Date.now(), externalPosts = []) {
     : null;
   const blocked = gapBlocked || dailyLimitReached;
   const reasons = [];
-  if (gapBlocked) reasons.push('minimum_gap_between_republish_operations');
+  if (gapBlocked) reasons.push('minimum_gap_since_last_successful_publication');
   if (dailyLimitReached) reasons.push('rolling_24h_publication_cap_reached');
   const nextEligibleAt = blocked
     ? Math.max(
@@ -4359,6 +4368,8 @@ function getPublicationPacingGate(state, now = Date.now(), externalPosts = []) {
     nextEligibleAt: nextEligibleAt === null ? null : new Date(nextEligibleAt).toISOString(),
     minimumGapMs: MIN_PUBLISH_GAP_MS,
     lastOperationAt: latestOperationAt === null ? null : new Date(latestOperationAt).toISOString(),
+    lastSuccessfulPublicationAt: latestSuccessfulPublicationAt === null
+      ? null : new Date(latestSuccessfulPublicationAt).toISOString(),
     rollingHourOperations: rollingHour.length,
     rolling24hOperations: rolling24h.length,
     internalHourlyCap: null,
@@ -6991,6 +7002,7 @@ async function main() {
         status: result.status,
         score: selected.editorialScore,
         submissionStartedAt: result.publishPayload && result.publishPayload.submissionStartedAt || null,
+        publicVerifiedAt: result.status === 'public_verified' ? new Date().toISOString() : null,
         submittedAt: new Date().toISOString()
       });
       state.posts = state.posts.slice(-1200);
