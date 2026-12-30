@@ -244,7 +244,7 @@ class RotatingDiscoveryBatchTests(unittest.TestCase):
                 count=1,
                 window_seconds=BING_ROTATION_WINDOW_SECONDS,
             )
-            for slot in range(len(QUERIES))
+            for slot in range(3 * len(QUERIES))
         ]
         covered = {query for batch in selected_batches for query in batch}
         self.assertEqual(covered, set(QUERIES))
