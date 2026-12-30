@@ -82,9 +82,9 @@ const CATEGORY_LOOKBACK_HOURS = 7 * 24;
 const CATEGORY_TREND_BACKFILL_HOURS = 30 * 24;
 const MAX_CANDIDATE_RESERVE_ITEMS = 200;
 const CANDIDATE_RESERVE_TTL_MS = 24 * 60 * 60 * 1000;
-// Suppress overlapping starts while keeping the five-minute discovery cadence.
+// The workflow concurrency group serializes runs; retry delays are enforced by the active session loop.
 // The publisher workflow serializes runs; keep this short enough for safe in-run recovery attempts.
-const MIN_CYCLE_INTERVAL_MS = 2 * 60 * 1000;
+const MIN_CYCLE_INTERVAL_MS = 0;
 const NATIVE_LAST_RESORT_FALLBACK = /^(1|true|yes)$/i.test(process.env.FILO_NATIVE_LAST_RESORT_FALLBACK || '');
 const MAX_LAST_RESORT_NATIVE_DETAIL_CHECKS = 12;
 // 64 first pages + 57 categories x 2 rotating depth pages = 178/180; keep two requests in reserve.
