@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T19:14:07.077Z",
+  "updatedAt": "2026-12-30T19:57:25.328Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -35589,11 +35589,12 @@
       "sourceTitle": "کارتون جالب گربه نارنجی و حیوانات . انیمیشن کوتاه . گربه هوش مصنوعی",
       "sourceDescription": "",
       "submittedAt": "2026-12-30T15:39:58.383Z",
-      "createdAtRaw": "",
+      "createdAtRaw": "4 ساعت پیش",
       "priorityMs": 1798645198383,
       "sourceOrder": null,
       "sources": [
-        "native-ledger"
+        "native-ledger",
+        "filo-account"
       ],
       "status": "pending",
       "attempts": 0,
@@ -35610,11 +35611,12 @@
       "sourceTitle": "چالش آشپزی کوچولوها با تخم مرغ غول پیکر",
       "sourceDescription": "",
       "submittedAt": "2026-12-30T16:20:19.787Z",
-      "createdAtRaw": "",
+      "createdAtRaw": "3 ساعت پیش",
       "priorityMs": 1798647619787,
       "sourceOrder": null,
       "sources": [
-        "native-ledger"
+        "native-ledger",
+        "filo-account"
       ],
       "status": "pending",
       "attempts": 0,
@@ -35631,11 +35633,12 @@
       "sourceTitle": "فیلم غریبه ها: قسمت سوم The Strangers: Chapter 3 2026 زیرنویس فارسی",
       "sourceDescription": "",
       "submittedAt": "2026-12-30T17:01:08.496Z",
-      "createdAtRaw": "",
+      "createdAtRaw": "2 ساعت پیش",
       "priorityMs": 1798650068496,
       "sourceOrder": null,
       "sources": [
-        "native-ledger"
+        "native-ledger",
+        "filo-account"
       ],
       "status": "pending",
       "attempts": 0,
@@ -35652,11 +35655,12 @@
       "sourceTitle": "ویدیو کوتاه آهنگ راسوی کوچولو برای بچه ها",
       "sourceDescription": "",
       "submittedAt": "2026-12-30T17:42:37.121Z",
-      "createdAtRaw": "",
+      "createdAtRaw": "2 ساعت پیش",
       "priorityMs": 1798652557121,
       "sourceOrder": null,
       "sources": [
-        "native-ledger"
+        "native-ledger",
+        "filo-account"
       ],
       "status": "pending",
       "attempts": 0,
@@ -35673,11 +35677,34 @@
       "sourceTitle": "ویدیو کوتاه آهنگ قایق کوچولو روی آب برای بچه ها",
       "sourceDescription": "",
       "submittedAt": "2026-12-30T18:24:21.905Z",
-      "createdAtRaw": "",
+      "createdAtRaw": "1 ساعت پیش",
       "priorityMs": 1798655061905,
       "sourceOrder": null,
       "sources": [
-        "native-ledger"
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "nextAttemptAt": null,
+      "playlistName": null,
+      "playlistId": null,
+      "lastError": null,
+      "processedAt": null
+    },
+    {
+      "code": "BSvH39k",
+      "title": "چطوری با قانون فشار در برف کمتر فرو بریم؟",
+      "description": "مگه استاد از من سبک‌تره؟! قرار بود فقط یه برف‌بازی ساده باشه... ولی من تا زانو توی برف گیر کردم! چرا فقط من؟ خودت ببین چی شد\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "چطوری با قانون فشار در برف کمتر فرو بریم ؟ | استاد سعیدفر",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-30T19:56:30.295Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798660590295,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
       ],
       "status": "pending",
       "attempts": 0,
@@ -35689,22 +35716,40 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T19:14:07.077Z",
-    "result": "skipped_publisher_active",
-    "inventoryComplete": false,
-    "accountPagesScanned": 0,
-    "accountRowsSeen": 0,
+    "at": "2026-12-30T19:57:25.328Z",
+    "result": "skipped_publisher_active_before_write",
+    "inventoryComplete": true,
+    "accountPagesScanned": 1,
+    "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 27,
-    "queuedAfter": 27,
+    "queuedBefore": 28,
+    "queuedAfter": 22,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
+    "publicationWindow": {
+      "pause": false,
+      "reason": "publication_not_due_yet",
+      "nextAllowedAt": "2026-12-30T20:36:30.295Z",
+      "remainingMs": 2366198,
+      "cadence": {
+        "allowed": false,
+        "status": "publication_cooldown",
+        "todayCount": 34,
+        "maxDaily": 36,
+        "minGapMs": 2400000,
+        "lastOperationAt": "2026-12-30T19:56:17.974Z",
+        "lastSuccessfulPublicationAt": "2026-12-30T19:56:30.295Z",
+        "nextAllowedAt": "2026-12-30T20:36:30.295Z",
+        "remainingMs": 2366198
+      }
+    },
+    "playlistCount": 30,
     "activePublisherRuns": [
       {
-        "id": 52821048505,
+        "id": 52828416201,
         "status": "in_progress",
-        "createdAt": "2026-12-30T19:13:41Z"
+        "createdAt": "2026-12-30T19:56:52Z"
       }
     ]
   }
