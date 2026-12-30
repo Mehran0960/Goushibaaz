@@ -1177,6 +1177,76 @@ assert.equal(candidateRecencyMomentumEvidence({
   ageHours:2,accelerationEvidence:likeFallbackRank[0].accelerationEvidence
 }).passed,true);
 
+// Comments are the fifth/lowest-priority measured signal, after plays, views, shares and likes.
+const commentMetricState = { candidateMomentum:{} };
+const commentMetricBase = {
+  video_code:'CommentRate01',
+  title:'ویدئوی فارسی با رشد کامنت',
+  create_date:'۲ ساعت پیش',
+  comment_count:0
+};
+for (const [minute, comments] of [[0,0],[5,5],[10,20],[15,45]]) {
+  updateCandidateMomentum(commentMetricState,[{...commentMetricBase,comment_count:comments}],shareMetricStart+minute*60000);
+}
+const commentRate = commentMetricState.candidateMomentum.CommentRate01?.lastRate;
+assert.equal(commentRate.commentsAvailable,true);
+assert.equal(commentRate.commentsSampleCount,4);
+assert.ok(commentRate.commentsPerMinute > 1/60);
+assert.equal(commentRate.playsPerMinute,null);
+assert.equal(commentRate.viewsPerMinute,null);
+assert.equal(commentRate.sharesPerMinute,null);
+const commentFallbackRank = rankCandidatesByMomentum(
+  [{...commentMetricBase,comment_count:45}],
+  commentMetricState,
+  shareMetricStart+15*60000
+);
+assert.equal(commentFallbackRank.length,1);
+assert.equal(commentFallbackRank[0].accelerationEvidence.metric,'comments');
+assert.equal(commentFallbackRank[0].growthGatePassed,true,
+  'measured comment velocity may qualify only after higher-priority counters are unavailable');
+
+const commentAccelerationFallback = candidateAccelerationEvidence({
+  playMetric:{available:false,value:null},
+  viewMetric:{available:false,value:null},
+  shareMetric:{available:false,value:null},
+  likeMetric:{available:false,value:null},
+  commentMetric:{available:true,value:45},
+  momentum:{commentsSampleCount:4,commentsPerMinute:0.1,commentsAccelerationAvailable:true,commentsAccelerationPerMinute:0.02}
+});
+assert.equal(commentAccelerationFallback.metric,'comments');
+assert.equal(commentAccelerationFallback.passed,true);
+assert.equal(candidateRecencyMomentumEvidence({
+  ageHours:2,accelerationEvidence:commentAccelerationFallback
+}).passed,true);
+
+const commentsMustNotBypassShares = candidateAccelerationEvidence({
+  playMetric:{available:false,value:null},
+  viewMetric:{available:false,value:null},
+  shareMetric:{available:true,value:45},
+  likeMetric:{available:false,value:null},
+  commentMetric:{available:true,value:45},
+  momentum:{
+    sharesSampleCount:3,sharesPerMinute:0.005,sharesAccelerationAvailable:true,sharesAccelerationPerMinute:0,
+    commentsSampleCount:4,commentsPerMinute:1,commentsAccelerationAvailable:true,commentsAccelerationPerMinute:0.5
+  }
+});
+assert.equal(commentsMustNotBypassShares.metric,'shares');
+assert.equal(commentsMustNotBypassShares.passed,false,
+  'a weak but live share counter must not be bypassed by faster comment growth');
+assert.equal(absoluteEngagementSnapshot({
+  commentMetric:{available:true,value:25}
+}).metric,'comments');
+assert.equal(qualifiedAbsoluteEngagementSnapshot({
+  commentMetric:{available:true,value:10},ageHours:2
+}).metric,'comments');
+
+const commentTopicDemand = summarizeTopicDemand([{
+  topicKey:'comment-topic',
+  accelerationEvidence:commentAccelerationFallback,
+  momentum:{commentsPerMinute:0.1,commentsAccelerationPerMinute:0.02}
+}])['comment-topic'];
+assert.equal(commentTopicDemand.averageVelocity,0.1);
+assert.equal(commentTopicDemand.averageAcceleration,0.02);
 
 const permissionProbeNow = Date.parse('2026-12-07T10:00:00.000Z');
 const probeCandidate = {
@@ -1621,6 +1691,9 @@ assert.equal(detailEnrichmentState.candidateMomentum.DetailEnrich01.samples[0].s
 assert.equal(detailEnrichmentState.candidateMomentum.DetailEnrich01.samples[0].sharesAvailable, true);
 assert.equal(detailEnrichmentState.candidateMomentum.DetailEnrich01.samples[0].likes, 42);
 assert.equal(detailEnrichmentState.candidateMomentum.DetailEnrich01.samples[0].likesAvailable, true);
+assert.equal(detailEnrichmentState.candidateMomentum.DetailEnrich01.samples[0].comments, 17);
+assert.equal(detailEnrichmentState.candidateMomentum.DetailEnrich01.samples[0].commentsAvailable, true);
+assert.equal(detailEnrichedRates.DetailEnrich01.commentsSampleCount, 1);
 assert.equal(detailEnrichedRates.DetailEnrich01.sharesSampleCount, 1);
 assert.equal(detailEnrichedRates.DetailEnrich01.likesSampleCount, 1);
 
