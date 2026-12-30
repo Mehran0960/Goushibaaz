@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T15:00:02.193Z",
+  "updatedAt": "2026-12-30T15:02:54.821Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29279,12 +29279,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 50,
-      "nextAttemptAt": "2026-12-30T14:49:34.434Z",
+      "attempts": 52,
+      "nextAttemptAt": "2026-12-30T21:02:54.820Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-30T08:49:34.434Z"
+      "processedAt": "2026-12-30T15:02:54.820Z"
     },
     {
       "code": "68uPiv6",
@@ -35567,39 +35567,58 @@
       "sourceTitle": "طنز و چالش های خنده دار و عجیب",
       "sourceDescription": "",
       "submittedAt": "2026-12-30T14:59:29.686Z",
-      "createdAtRaw": "",
+      "createdAtRaw": "3 دقیقه پیش",
       "priorityMs": 1798642769686,
       "sourceOrder": null,
       "sources": [
-        "native-ledger"
+        "native-ledger",
+        "filo-account"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "assigned",
+      "attempts": 1,
       "nextAttemptAt": null,
-      "playlistName": null,
-      "playlistId": null,
+      "playlistName": "طنز و سرگرمی",
+      "playlistId": "1729629885389108",
       "lastError": null,
-      "processedAt": null
+      "processedAt": "2026-12-30T15:02:52.894Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T15:00:02.193Z",
-    "result": "skipped_publisher_active",
-    "inventoryComplete": false,
-    "accountPagesScanned": 0,
-    "accountRowsSeen": 0,
+    "at": "2026-12-30T15:02:54.821Z",
+    "result": "failed_open_for_publication",
+    "inventoryComplete": true,
+    "accountPagesScanned": 1,
+    "accountRowsSeen": 24,
     "discoveredCandidates": 0,
     "queuedBefore": 23,
-    "queuedAfter": 23,
-    "assignedThisRun": 0,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "activePublisherRuns": [
-      {
-        "id": 52775675021,
-        "status": "queued",
-        "createdAt": "2026-12-30T14:59:57Z"
+    "publicationWindow": {
+      "pause": false,
+      "reason": "publication_not_due_yet",
+      "nextAllowedAt": "2026-12-30T15:39:29.686Z",
+      "remainingMs": 2218880,
+      "cadence": {
+        "allowed": false,
+        "status": "publication_cooldown",
+        "todayCount": 35,
+        "maxDaily": 36,
+        "minGapMs": 2400000,
+        "lastOperationAt": "2026-12-30T14:59:29.686Z",
+        "nextAllowedAt": "2026-12-30T15:39:29.686Z",
+        "remainingMs": 2218880
       }
-    ]
+    },
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "JZnR1vW",
+      "title": "طنز و چالش های خنده دار و عجیب",
+      "playlist": "طنز و سرگرمی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
