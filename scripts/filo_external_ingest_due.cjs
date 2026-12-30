@@ -82,8 +82,8 @@ function evaluateExternalIngestDue({
     };
   }
 
-  // Both publishing lanes target the same Filo account. Every actual submission
-  // shares a strict 40-minute minimum and the hard rolling 24-hour cap of 36 operations.
+  // Both publishing lanes target the same Filo account. The 40-minute interval is anchored
+  // to the last confirmed-public post; every actual submission counts toward the 36/24h cap.
   const cadence = evaluatePublicationCadence({
     nativePosts: Array.isArray(nativeState.posts) ? nativeState.posts : [],
     externalPosts: Array.isArray(externalState.posts) ? externalState.posts : [],
