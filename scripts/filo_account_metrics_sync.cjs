@@ -160,6 +160,8 @@ function buildAccountPerformanceProfile(snapshots, now = new Date()) {
     const comments = values('commentsPerThousandViews');
     raw[topic] = {
       sampleCount: samples.length,
+      viewSampleCount: views.length,
+      playSampleCount: plays.length,
       medianViewsPerHour: median(views),
       medianPlaysPerHour: median(plays),
       medianFavoritesPerThousandViews: median(favorites),
@@ -201,7 +203,13 @@ function buildAccountPerformanceProfile(snapshots, now = new Date()) {
     const score = availableWeight > 0 ? Math.round((weighted / availableWeight) * 1000) / 100 : 0;
     topicMetrics[topic] = {
       sampleCount: metrics.sampleCount,
+      viewSampleCount: metrics.viewSampleCount,
+      playSampleCount: metrics.playSampleCount,
+      medianViewsPerHour: metrics.medianViewsPerHour,
       medianPlaysPerHour: metrics.medianPlaysPerHour,
+      medianFavoritesPerThousandViews: metrics.medianFavoritesPerThousandViews,
+      medianSharesPerThousandViews: metrics.medianSharesPerThousandViews,
+      medianCommentsPerThousandViews: metrics.medianCommentsPerThousandViews,
       score,
       confidence: metrics.sampleCount >= 8 ? 'high' : metrics.sampleCount >= 3 ? 'medium' : 'low',
       eligibleForRanking: metrics.sampleCount >= 3,
@@ -217,7 +225,7 @@ function buildAccountPerformanceProfile(snapshots, now = new Date()) {
   );
 
   return {
-    schemaVersion: 2,
+    schemaVersion: 3,
     generatedAt: now.toISOString(),
     source: 'authenticated Filo creator analytics; encrypted raw snapshots; aggregate topic reach and engagement scores only',
     summary: {
