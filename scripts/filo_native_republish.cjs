@@ -4053,7 +4053,7 @@ async function setAndVerifyFiloCheckbox(page, selector, expectedChecked) {
         name: element.getAttribute('name') || '',
         checked: typeof element.checked === 'boolean' ? element.checked : null,
         ariaLabel: element.getAttribute('aria-label') || '',
-        text: String(element.innerText || element.labels && [...element.labels].map(label => label.innerText).join(' ') || element.parentElement && element.parentElement.innerText || '').replace(/\\s+/g, ' ').trim().slice(0, 120)
+        text: String(element.innerText || element.labels && [...element.labels].map(label => label.innerText).join(' ') || element.parentElement && element.parentElement.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 120)
       }));
     return {
       url: location.pathname,
@@ -5991,7 +5991,7 @@ async function main() {
         ...sessionEvidence
       };
       if (sessionEvidence.hasPassword || sessionEvidence.loginPrompt ||
-          /\\/login(?:\\/|$)/i.test(sessionEvidence.path)) {
+          /\/login(?:\/|$)/i.test(sessionEvidence.path)) {
         report.loginAfterCooldown = await login(page);
       }
       const reconciliationAfterCooldown = await reconcilePreviouslySubmitted(page, state);
