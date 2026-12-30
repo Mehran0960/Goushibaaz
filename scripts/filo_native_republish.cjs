@@ -711,7 +711,8 @@ function summarizeFeedGateSignals(items, ledger) {
       plays: { available: 0, positive: 0 },
       views: { available: 0, positive: 0 },
       shares: { available: 0, positive: 0 },
-      likes: { available: 0, positive: 0 }
+      likes: { available: 0, positive: 0 },
+      comments: { available: 0, positive: 0 }
     },
     hardPrefilter: { invalidCode: 0, duplicateOrAlreadyAttempted: 0, metadataPolicyRetryEligible: 0, sparseText: 0, policyRisk: 0, editorialQualityRejected: 0, passed: 0 }
   };
@@ -725,7 +726,8 @@ function summarizeFeedGateSignals(items, ledger) {
       likes: candidateMetricSnapshot(item, [
         'favorite_count', 'favoriteCount', 'favorites_count', 'favoritesCount',
         'like_count', 'likeCount', 'likes_count', 'likesCount', 'favorites', 'likes'
-      ])
+      ]),
+      comments: candidateMetricSnapshot(item, ['comment_count', 'commentCount', 'comments_count', 'commentsCount', 'total_comments', 'totalComments', 'comments'])
     };
     for (const [metric, snapshot] of Object.entries(currentCounters)) {
       if (snapshot.available) summary.counters[metric].available++;
@@ -1353,7 +1355,7 @@ function summarizeTopicDemand(entries) {
       return metric === 'plays' ? num(entry.momentum.playsPerMinute)
         : metric === 'views' ? num(entry.momentum.viewsPerMinute)
           : metric === 'shares' ? num(entry.momentum.sharesPerMinute)
-            : num(entry.momentum.likesPerMinute);
+            : metric === 'likes' ? num(entry.momentum.likesPerMinute) : num(entry.momentum.commentsPerMinute);
     });
     const accelerations = growing.map(entry => {
       const metric = entry.accelerationEvidence.metric;
@@ -1361,7 +1363,7 @@ function summarizeTopicDemand(entries) {
         : metric === 'views'
           ? num(entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute)
           : metric === 'shares' ? num(entry.momentum.sharesAccelerationPerMinute)
-            : num(entry.momentum.likesAccelerationPerMinute);
+            : metric === 'likes' ? num(entry.momentum.likesAccelerationPerMinute) : num(entry.momentum.commentsAccelerationPerMinute);
     });
     const averageVelocity = velocities.length
       ? velocities.reduce((sum, value) => sum + value, 0) / velocities.length : 0;
@@ -1373,16 +1375,16 @@ function summarizeTopicDemand(entries) {
       const velocity = metric === 'plays' ? num(entry.momentum.playsPerMinute)
         : metric === 'views' ? num(entry.momentum.viewsPerMinute)
           : metric === 'shares' ? num(entry.momentum.sharesPerMinute)
-            : num(entry.momentum.likesPerMinute);
+            : metric === 'likes' ? num(entry.momentum.likesPerMinute) : num(entry.momentum.commentsPerMinute);
       const acceleration = metric === 'plays' ? num(entry.momentum.playsAccelerationPerMinute)
         : metric === 'views'
           ? num(entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute)
           : metric === 'shares' ? num(entry.momentum.sharesAccelerationPerMinute)
-            : num(entry.momentum.likesAccelerationPerMinute);
+            : metric === 'likes' ? num(entry.momentum.likesAccelerationPerMinute) : num(entry.momentum.commentsAccelerationPerMinute);
       // Shares and likes have smaller natural counts than play/view counters;
       // normalize each against its own scale so a valid lower-tier signal remains visible.
-      const velocityCeiling = metric === 'shares' ? 1 : metric === 'likes' ? 10 : 20;
-      const accelerationCeiling = metric === 'shares' ? 0.25 : metric === 'likes' ? 2 : 5;
+      const velocityCeiling = metric === 'shares' || metric === 'comments' ? 1 : metric === 'likes' ? 10 : 20;
+      const accelerationCeiling = metric === 'shares' || metric === 'comments' ? 0.25 : metric === 'likes' ? 2 : 5;
       return 0.6 * logScaleScore(velocity, velocityCeiling) +
         0.4 * logScaleScore(Math.max(0, acceleration), accelerationCeiling);
     });
@@ -1742,7 +1744,6 @@ const MIN_TREND_FALLBACK_PLAY_COUNT = 10;
 const MIN_TREND_FALLBACK_VIEW_COUNT = 500;
 const MIN_TREND_FALLBACK_SHARE_COUNT = 20;
 const MIN_TREND_FALLBACK_LIKE_COUNT = 100;
-const MIN_TREND_FALLBACK_COMMENT_COUNT = 10;
 const MIN_TREND_FALLBACK_COMMENT_COUNT = 10;
 const MIN_TREND_FALLBACK_SCORE = 35;
 
@@ -2243,16 +2244,18 @@ function buildPersistedReserveFallbackCandidates(
       playMetric: { available: saved.playCount !== null && saved.playCount !== undefined, value: num(saved.playCount, 0) },
       viewMetric: { available: saved.viewCount !== null && saved.viewCount !== undefined, value: num(saved.viewCount, 0) },
       shareMetric: { available: saved.shareCount !== null && saved.shareCount !== undefined, value: num(saved.shareCount, 0) },
-      likeMetric: { available: saved.likeCount !== null && saved.likeCount !== undefined, value: num(saved.likeCount, 0) }
+      likeMetric: { available: saved.likeCount !== null && saved.likeCount !== undefined, value: num(saved.likeCount, 0) },
+      commentMetric: { available: saved.commentCount !== null && saved.commentCount !== undefined, value: num(saved.commentCount, 0) }
     };
     const absoluteEngagement = qualifiedAbsoluteEngagementSnapshot({ ...metrics, ageHours });
     const measuredQualified = status === 'measured_velocity_qualified' &&
-      ['plays', 'views', 'shares', 'likes'].includes(metric) &&
+      ['plays', 'views', 'shares', 'likes', 'comments'].includes(metric) &&
       Number.isFinite(velocity) && sampleCount >= MIN_ACCELERATION_SAMPLES &&
       velocity >= (metric === 'shares'
         ? MIN_SHARES_VELOCITY_PER_MINUTE
         : metric === 'likes' ? MIN_LIKES_VELOCITY_PER_MINUTE
-          : ageHours > 72 ? MIN_STALE_MEASURED_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE);
+          : metric === 'comments' ? MIN_COMMENTS_VELOCITY_PER_MINUTE
+            : ageHours > 72 ? MIN_STALE_MEASURED_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE);
     const noMetricsFallback = areAllEngagementMetricsUnavailable(metrics) &&
       ageHours <= NO_METRICS_FALLBACK_MAX_AGE_HOURS;
     if (!measuredQualified && !absoluteEngagement && !noMetricsFallback) continue;
@@ -2278,7 +2281,8 @@ function buildPersistedReserveFallbackCandidates(
       minimumVelocityPerMinute: metric === 'shares'
         ? MIN_SHARES_VELOCITY_PER_MINUTE
         : metric === 'likes' ? MIN_LIKES_VELOCITY_PER_MINUTE
-          : ageHours > 72 ? MIN_STALE_MEASURED_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE,
+          : metric === 'comments' ? MIN_COMMENTS_VELOCITY_PER_MINUTE
+            : ageHours > 72 ? MIN_STALE_MEASURED_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE,
       accelerationAvailable: true
     } : {
       passed: false,
@@ -2302,14 +2306,17 @@ function buildPersistedReserveFallbackCandidates(
         viewsPerMinute: measuredQualified && metric === 'views' ? velocity : null,
         sharesPerMinute: measuredQualified && metric === 'shares' ? velocity : null,
         likesPerMinute: measuredQualified && metric === 'likes' ? velocity : null,
+        commentsPerMinute: measuredQualified && metric === 'comments' ? velocity : null,
         playsAccelerationPerMinute: measuredQualified && metric === 'plays' ? num(saved.accelerationPerMinute, 0) : 0,
         viewsAccelerationPerMinute: measuredQualified && metric === 'views' ? num(saved.accelerationPerMinute, 0) : 0,
         sharesAccelerationPerMinute: measuredQualified && metric === 'shares' ? num(saved.accelerationPerMinute, 0) : 0,
         likesAccelerationPerMinute: measuredQualified && metric === 'likes' ? num(saved.accelerationPerMinute, 0) : 0,
+        commentsAccelerationPerMinute: measuredQualified && metric === 'comments' ? num(saved.accelerationPerMinute, 0) : 0,
         playsSampleCount: measuredQualified && metric === 'plays' ? sampleCount : 0,
         viewsSampleCount: measuredQualified && metric === 'views' ? sampleCount : 0,
         sharesSampleCount: measuredQualified && metric === 'shares' ? sampleCount : 0,
         likesSampleCount: measuredQualified && metric === 'likes' ? sampleCount : 0,
+        commentsSampleCount: measuredQualified && metric === 'comments' ? sampleCount : 0,
         sampleCount
       },
       accelerationEvidence,
@@ -2379,6 +2386,8 @@ function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
       Math.trunc(num(entry.momentum && entry.momentum.playsSampleCount, 0)),
       Math.trunc(num(entry.momentum && entry.momentum.viewsSampleCount, 0)),
       Math.trunc(num(entry.momentum && entry.momentum.sharesSampleCount, 0)),
+      Math.trunc(num(entry.momentum && entry.momentum.likesSampleCount, 0)),
+      Math.trunc(num(entry.momentum && entry.momentum.commentsSampleCount, 0)),
       Math.trunc(num(acceleration.sampleCount, 0))
     );
     byCode.set(code, {
@@ -2392,6 +2401,7 @@ function buildNativeCandidateReserve(state, ranked = [], now = Date.now()) {
       viewCount: entry.viewMetric && entry.viewMetric.available ? entry.viewMetric.value : null,
       shareCount: entry.shareMetric && entry.shareMetric.available ? entry.shareMetric.value : null,
       likeCount: entry.likeMetric && entry.likeMetric.available ? entry.likeMetric.value : null,
+      commentCount: entry.commentMetric && entry.commentMetric.available ? entry.commentMetric.value : null,
       measuredMetric: acceleration.metric || null,
       velocityPerMinute: acceleration.velocityPerMinute !== null &&
         acceleration.velocityPerMinute !== undefined && acceleration.velocityPerMinute !== '' &&
@@ -2691,6 +2701,8 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       isStalledCounter('shares', 'sharesAvailable'));
     const likeCounterStalled = Boolean(likeMetric.available &&
       isStalledCounter('likes', 'likesAvailable'));
+    const commentCounterStalled = Boolean(commentMetric.available &&
+      isStalledCounter('comments', 'commentsAvailable'));
     const hasPositivePlayGrowth = Boolean(momentum.playsAvailable === true &&
       momentum.playsPerMinute !== null && momentum.playsPerMinute !== undefined &&
       num(momentum.playsPerMinute) > 0);
@@ -2705,6 +2717,12 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       (!playMetric.available || playCounterZeroStalled) &&
       momentum.likesPerMinute !== null && momentum.likesPerMinute !== undefined &&
       num(momentum.likesPerMinute) > 0);
+    const hasPositiveCommentGrowth = Boolean((!viewMetric.available || viewCounterStalled) &&
+      (!shareMetric.available || shareCounterStalled) &&
+      (!likeMetric.available || likeCounterStalled) &&
+      (!playMetric.available || playCounterZeroStalled) &&
+      momentum.commentsPerMinute !== null && momentum.commentsPerMinute !== undefined &&
+      num(momentum.commentsPerMinute) > 0);
     const ageEvidence = reliableFeedAgeBounds(item, nowMs);
     const age = ageEvidence ? ageEvidence.centerHours : Number.POSITIVE_INFINITY;
     const feedHintScore = feedGateHintScore(item);
@@ -2722,6 +2740,9 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
     } else if (hasPositiveLikeGrowth) {
       rankingMetric = 'likes';
       selectionMode = 'measured_like_growth';
+    } else if (hasPositiveCommentGrowth) {
+      rankingMetric = 'comments';
+      selectionMode = 'measured_comment_growth';
     } else if (playMetric.available && playMetric.value > 0) {
       rankingMetric = 'cumulative_plays';
       selectionMode = 'cumulative_play_fallback';
@@ -2733,7 +2754,8 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       : hasPositiveViewGrowth ? 3
         : hasPositiveShareGrowth ? 2
           : hasPositiveLikeGrowth ? 1
-            : playMetric.available && playMetric.value > 0 ? 1
+            : hasPositiveCommentGrowth ? 0.5
+              : playMetric.available && playMetric.value > 0 ? 1
               : viewMetric.available && viewMetric.value > 0 ? 0 : -1;
     const entry = {
       item,
@@ -2742,16 +2764,18 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
       viewMetric,
       shareMetric,
       likeMetric,
+      commentMetric,
       playCounterZeroStalled,
       viewCounterStalled,
       shareCounterStalled,
       likeCounterStalled,
+      commentCounterStalled,
       ageHours: age,
       ageEvidence,
       hasPositivePlayGrowth,
       hasPositiveViewGrowth,
       hasMeasuredGrowth: hasPositivePlayGrowth || hasPositiveViewGrowth ||
-        hasPositiveShareGrowth || hasPositiveLikeGrowth,
+        hasPositiveShareGrowth || hasPositiveLikeGrowth || hasPositiveCommentGrowth,
       rankingMetric,
       selectionMode,
       rankingTier,
@@ -2783,17 +2807,21 @@ function rankCandidatesByMomentum(items, state, now = Date.now(), platformTopicW
           ? 'measured_share_velocity_fallback'
           : entry.accelerationEvidence.metric === 'likes'
             ? 'measured_like_velocity_fallback'
-            : 'awaiting_independent_acceleration';
+            : entry.accelerationEvidence.metric === 'comments'
+              ? 'measured_comment_velocity_fallback'
+              : 'awaiting_independent_acceleration';
     entry.hasPositiveAcceleration = num(entry.accelerationEvidence.accelerationPerMinute, 0) > 0;
     entry.hasPositivePlayAcceleration = entry.accelerationEvidence.metric === 'plays' && entry.hasPositiveAcceleration;
     entry.hasPositiveViewAcceleration = entry.accelerationEvidence.metric === 'views' && entry.hasPositiveAcceleration;
     entry.hasPositiveShareAcceleration = entry.accelerationEvidence.metric === 'shares' && entry.hasPositiveAcceleration;
     entry.hasPositiveLikeAcceleration = entry.accelerationEvidence.metric === 'likes' && entry.hasPositiveAcceleration;
+    entry.hasPositiveCommentAcceleration = entry.accelerationEvidence.metric === 'comments' && entry.hasPositiveAcceleration;
     const hasQualifiedAcceleration = entry.accelerationEvidence.passed === true;
     entry.rankingTier = hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'plays' ? 4
       : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'views' ? 3
         : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'shares' ? 2
-          : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'likes' ? 1 : 0;
+          : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'likes' ? 1
+        : hasQualifiedAcceleration && entry.accelerationEvidence.metric === 'comments' ? 0.5 : 0;
     entry.viralOpportunity = candidateViralOpportunity(entry);
     entry.momentumScore = candidateMomentumScore(entry);
     return entry;
@@ -6729,9 +6757,11 @@ async function main() {
       currentViewCounterAvailable: entry.viewMetric.available === true,
       currentShareCounterAvailable: entry.shareMetric.available === true,
       currentLikeCounterAvailable: entry.likeMetric.available === true,
+      currentCommentCounterAvailable: entry.commentMetric.available === true,
       detailProbeOnly: entry.detailProbeOnly === true,
       cumulativeShares: entry.shareMetric.value,
       cumulativeLikes: entry.likeMetric.value,
+      cumulativeComments: entry.commentMetric.value,
       ageHours: entry.ageHours,
       feedTag: entry.item.feed_tag_label || entry.item.feed_tag || null
     }));
@@ -6754,6 +6784,8 @@ async function main() {
       playAccelerationPerMinute: entry.momentum.playsAccelerationPerMinute || 0,
       viewsPerMinute: entry.momentum.viewsPerMinute,
       viewAccelerationPerMinute: entry.momentum.viewsAccelerationPerMinute ?? entry.momentum.accelerationPerMinute ?? 0,
+      commentsPerMinute: entry.momentum.commentsPerMinute,
+      commentsAccelerationPerMinute: entry.momentum.commentsAccelerationPerMinute || 0,
       audienceFit: entry.audienceFit,
       feedTag: entry.item.feed_tag || null,
       feedTagLabel: entry.item.feed_tag_label || null,
@@ -6992,13 +7024,15 @@ async function main() {
             plays: detailCounters.playMetric.available,
             views: detailCounters.viewMetric.available,
             shares: detailCounters.shareMetric.available,
-            likes: detailCounters.likeMetric.available
+            likes: detailCounters.likeMetric.available,
+            comments: detailCounters.commentMetric.available
           };
           check.detailMetricSamples = {
             plays: detailRates[code] && detailRates[code].playsSampleCount || 0,
             views: detailRates[code] && detailRates[code].viewsSampleCount || 0,
             shares: detailRates[code] && detailRates[code].sharesSampleCount || 0,
-            likes: detailRates[code] && detailRates[code].likesSampleCount || 0
+            likes: detailRates[code] && detailRates[code].likesSampleCount || 0,
+            comments: detailRates[code] && detailRates[code].commentsSampleCount || 0
           };
           continue;
         }
