@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const {
   DEFAULT_MIN_PUBLICATION_GAP_MS,
   getCombinedPublicationOperationTimes,
+  getCombinedSuccessfulPublicationTimes,
   evaluatePublicationCadence
 } = require('./filo_publication_cadence.cjs');
 
@@ -25,39 +26,63 @@ assert.deepEqual(
     Date.parse('2026-11-17T09:45:00.000Z'),
     Date.parse('2026-11-17T09:50:00.000Z')
   ],
-  'both ledgers are combined, ignored statuses are skipped and future timestamps do not count'
+  'all native and external submission operations count toward the rolling daily allowance'
+);
+assert.deepEqual(
+  getCombinedSuccessfulPublicationTimes({ nativePosts, externalPosts, now }),
+  [Date.parse('2026-11-17T09:30:00.000Z')],
+  'only confirmed-public posts start the 40-minute publishing interval'
 );
 
 const immediatelyBlocked = evaluatePublicationCadence({ nativePosts, externalPosts, now });
 assert.equal(immediatelyBlocked.allowed, false);
 assert.equal(immediatelyBlocked.status, 'publication_cooldown');
-assert.equal(immediatelyBlocked.minGapMs, 40 * 60 * 1000);
-assert.equal(immediatelyBlocked.nextAllowedAt, '2026-11-17T10:30:00.000Z',
-  'native and licensed external submissions share a strict 40-minute minimum gap');
+assert.equal(immediatelyBlocked.minGapMs, DEFAULT_MIN_PUBLICATION_GAP_MS);
+assert.equal(immediatelyBlocked.nextAllowedAt, '2026-11-17T10:10:00.000Z');
+assert.equal(immediatelyBlocked.lastSuccessfulPublicationAt, '2026-11-17T09:30:00.000Z');
 
-const exactBoundary = evaluatePublicationCadence({
-  nativePosts: [{ status: 'public_verified', submittedAt: new Date(now - DEFAULT_MIN_PUBLICATION_GAP_MS).toISOString() }],
+const rejectedOnly = evaluatePublicationCadence({
+  nativePosts: [{ status: 'rejected_by_filo', submittedAt: '2026-11-17T09:55:00.000Z' }],
   externalPosts: [],
   now
 });
-assert.equal(exactBoundary.allowed, true, 'a new slot opens exactly 40 minutes after the previous operation');
+assert.equal(rejectedOnly.allowed, true,
+  'a rejected attempt does not start or reset the 40-minute success timer');
+assert.equal(rejectedOnly.todayCount, 1,
+  'a rejected submission still counts toward the rolling daily operation cap');
+assert.equal(rejectedOnly.lastSuccessfulPublicationAt, null);
 
-const requestStartPreferred = evaluatePublicationCadence({
+const pendingOnly = evaluatePublicationCadence({
+  nativePosts: [{ status: 'submitted_pending_approval', submittedAt: '2026-11-17T09:55:00.000Z' }],
+  externalPosts: [],
+  now
+});
+assert.equal(pendingOnly.allowed, true,
+  'a pending/unverified submission does not start the 40-minute success timer');
+
+const exactBoundary = evaluatePublicationCadence({
+  nativePosts: [{ status: 'public_verified', publicVerifiedAt: new Date(now - DEFAULT_MIN_PUBLICATION_GAP_MS).toISOString() }],
+  externalPosts: [],
+  now
+});
+assert.equal(exactBoundary.allowed, true);
+
+const verificationTimestampWins = evaluatePublicationCadence({
   nativePosts: [{
     status: 'public_verified',
     submissionStartedAt: '2026-11-17T09:20:00.000Z',
-    submittedAt: '2026-11-17T09:45:00.000Z'
+    submittedAt: '2026-11-17T09:35:00.000Z',
+    verifiedAt: '2026-11-17T09:50:00.000Z'
   }],
   externalPosts: [],
   now
 });
-assert.equal(requestStartPreferred.allowed, true,
-  'cadence uses the actual request-start timestamp, not later response/verification time');
-assert.equal(requestStartPreferred.lastOperationAt, '2026-11-17T09:20:00.000Z');
+assert.equal(verificationTimestampWins.allowed, false);
+assert.equal(verificationTimestampWins.lastSuccessfulPublicationAt, '2026-11-17T09:50:00.000Z');
 
 const dailyCap = evaluatePublicationCadence({
   nativePosts: Array.from({ length: 3 }, (_, index) => ({
-    status: 'public_verified',
+    status: index === 0 ? 'rejected_by_filo' : 'public_verified',
     submittedAt: new Date(now - (index + 1) * 30 * 60 * 1000).toISOString()
   })),
   externalPosts: [],
@@ -67,6 +92,7 @@ const dailyCap = evaluatePublicationCadence({
 });
 assert.equal(dailyCap.allowed, false);
 assert.equal(dailyCap.status, 'daily_limit_reached');
+
 const sharedRollingCap = evaluatePublicationCadence({
   nativePosts: Array.from({ length: 35 }, (_, index) => ({
     status: 'public_verified',
@@ -84,7 +110,6 @@ assert.equal(sharedRollingCap.status, 'daily_limit_reached');
 assert.equal(sharedRollingCap.todayCount, 36);
 assert.equal(
   sharedRollingCap.nextAllowedAt,
-  new Date(now - 2 * 60 * 60 * 1000 + 24 * 60 * 60 * 1000).toISOString(),
-  'the oldest counted operation must expire before the next slot opens'
+  new Date(now - 2 * 60 * 60 * 1000 + 24 * 60 * 60 * 1000).toISOString()
 );
 console.log('FILO_SHARED_PUBLICATION_CADENCE_TESTS_OK');
