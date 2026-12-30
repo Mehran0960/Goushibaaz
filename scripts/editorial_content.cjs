@@ -507,6 +507,13 @@ function filoTitleScore(value) {
 
 function filoTitleTokenMatches(candidateToken, evidenceToken) {
   if (candidateToken === evidenceToken) return true;
+  // Preserve common, unambiguous English-to-Persian transliterations when
+  // a factual rewrite uses Persian script but the source names the entity in English.
+  const sourceAliases = {
+    'ساکورا': ['sakura'],
+    'انیمه': ['anime']
+  };
+  if ((sourceAliases[candidateToken] || []).includes(evidenceToken)) return true;
   if (Math.min(candidateToken.length, evidenceToken.length) < 4) return false;
   return candidateToken.startsWith(evidenceToken) || evidenceToken.startsWith(candidateToken);
 }
@@ -625,7 +632,16 @@ function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbac
     }
   }
 
-  return source || fallback;
+  if (source) return source;
+  // If the original headline cannot safely fit Filo's field, a fallback still
+  // needs two concrete facts. A specific source headline takes precedence over
+  // conflicting description text even when the headline itself is too long.
+  const sourceHasSubject = meaningfulFiloTitleTokens(sourceTitle).length >= 2;
+  const fallbackEvidenceContext = sourceHasSubject ? '' : sourceContext;
+  if (fallback && fallbackTitleIsSourceSupported(fallback, sourceTitle, fallbackEvidenceContext)) {
+    return fallback;
+  }
+  return '';
 }
 
 function isFiloLikeFollowCta(value) {

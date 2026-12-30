@@ -2015,4 +2015,72 @@ const aiPehlavanMetadata = createRepostMetadata({
 assert.equal(aiPehlavanMetadata.title, 'پهلوانان در دنیای واقعی؛ کلیپی طنز با هوش مصنوعی',
   'native publishing must remove viral keyword stuffing while preserving the AI-comedy subject');
 
+
+// Real regressions found in public-verified Filo reposts: viewer-directed promotion
+// and generic description tags must never be accepted as factual video titles.
+const promotionalAudioPitch = 'حتماًاین آهنگ روگوش کنید عاشقش میشید عالی عالی';
+const creatorSupportPitch = 'سلام ممنونم که همایتم میکنی یه سر به کانالم بزن';
+assert.equal(editorialTitleQualityReason(promotionalAudioPitch), 'title_promotional_or_call_to_action');
+assert.equal(editorialTitleQualityReason(creatorSupportPitch), 'title_promotional_or_call_to_action');
+assert.equal(
+  descriptionBasedTitleCandidate(promotionalAudioPitch, 'ویدیو کوتاه وقشنگ صددرصد هست خیلی خوب'),
+  null,
+  'a command to listen/watch followed by emotional praise must not become a title'
+);
+assert.equal(
+  descriptionBasedTitleCandidate(creatorSupportPitch, 'موزیک ویدیو ناب'),
+  null,
+  'creator self-promotion and support requests must not become titles'
+);
+assert.equal(
+  createDistinctRepostTitle('ویدیو کوتاه وقشنگ صددرصد هست خیلی خوب', promotionalAudioPitch, 'PromoAudio01'),
+  '',
+  'a promotional description cannot rescue a generic source title'
+);
+assert.equal(
+  createDistinctRepostTitle('موزیک ویدیو ناب', creatorSupportPitch, 'CreatorPromo01'),
+  '',
+  'a creator-promotion caption cannot become a replacement for a weak source title'
+);
+
+const mrBeastSourceTitle = 'مستربیست(قسمت جدید)/دوبله فارسی/فصل ۳ مسابقات بیست گیمز؛قهرمانان جهان(قسمت ۳)';
+const mrBeastGenericTags = 'مستربیسا/قسمت جدید/چالش/بازی/سرگرمی/مسابقه';
+assert.equal(
+  descriptionBasedTitleCandidate(mrBeastGenericTags, mrBeastSourceTitle),
+  null,
+  'generic entertainment tags must not override a named program and episode'
+);
+const mrBeastFallbackTitle = createDistinctRepostTitle(
+  mrBeastSourceTitle,
+  mrBeastGenericTags,
+  'MrBeastEpisode03'
+);
+assert.ok(mrBeastFallbackTitle.includes('مستربیست'),
+  'when the description is only generic tags, keep the specific source program title');
+assert.ok(!/(?:چالش|سرگرمی|بازی)/u.test(mrBeastFallbackTitle),
+  'generic description tags must not be stitched onto the specific source headline');
+
+const mixedTopicKeywordStack = 'كليپ و داستان هوش مصنوعی/ دابسمش خفن و ترند /کلیپ کودکانه / آرایشگری / بازی ۴';
+assert.equal(
+  createDistinctRepostTitle(mixedTopicKeywordStack, mixedTopicKeywordStack, 'MixedTags01'),
+  '',
+  'unrelated category/topic tags must not be stitched into a fake headline'
+);
+assert.equal(
+  editorialTitleQualityReason('موسیقی عشق اینستاگرام معشوق'),
+  'title_generic_without_subject',
+  'topic-tag lists without a concrete subject are not publishable headlines'
+);
+
+assert.equal(
+  editorialTitleQualityReason('شوخی هوش مصنوعی با رپرها'),
+  null,
+  'a specific subject and action must remain valid even when they mention AI'
+);
+assert.equal(
+  editorialTitleQualityReason('چالش بازی شطرنج'),
+  null,
+  'two concise topic words can still identify a specific activity and must not be over-filtered'
+);
+
 console.log('FILO_NATIVE_REPUBLISH_TESTS_PASSED');

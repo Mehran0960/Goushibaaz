@@ -152,13 +152,37 @@ assert.equal(
   '',
   'a source title below the 20-character platform-safe floor must not be submitted without factual expansion'
 );
-const fallbackWithEmoji = buildFiloSourceTitle('ویدئوی جدید', 'weak-source', '', 'شوت مهارتی در فوتبال');
+const fallbackWithEmoji = buildFiloSourceTitle(
+  'ویدئوی جدید',
+  'weak-source',
+  'در این ویدئو یک شوت مهارتی در فوتبال ثبت شده است',
+  'شوت مهارتی در فوتبال'
+);
 assert.equal(fallbackWithEmoji, 'شوت مهارتی در فوتبال',
-  'generic source titles must use a factual fallback without emoji');
+  'a generic source title may use a fallback only when the source description supports its subject');
+assert.equal(
+  buildFiloSourceTitle('ویدئوی جدید', 'unsupported-fallback', '', 'شوت مهارتی در فوتبال'),
+  '',
+  'a fallback with invented subject facts must be rejected when neither the source title nor description supports it'
+);
+
+assert.equal(
+  buildFiloSourceTitle(
+    'آموزش کامل تنظیم موتور خودرو و بررسی سیستم سوخت رسانی در شرایط رانندگی شهری و جاده ای با نکات نگهداری پیشگیرانه برای طول عمر خودرو',
+    'conflicting-long-source',
+    'این ویدئو یک شوت مهارتی در فوتبال را نشان می‌دهد',
+    'شوت مهارتی در فوتبال'
+  ),
+  '',
+  'a conflicting description must not replace a specific source subject merely because the source title is too long'
+);
 assert.equal(buildFiloSourceTitle(
-  'این ویدیو رو دوست داشتین', 'engagement-bait-01', '', 'واکنش ناگهانی گربه به صدای زنگ'
+  'این ویدیو رو دوست داشتین',
+  'engagement-bait-01',
+  'یک گربه پس از شنیدن صدای زنگ واکنش ناگهانی نشان می‌دهد',
+  'واکنش ناگهانی گربه به صدای زنگ'
 ), 'واکنش ناگهانی گربه به صدای زنگ',
-'a generic engagement prompt must be discarded in favor of a source-grounded subject title');
+'a generic engagement prompt may use a fallback only when the source description supports its subject');
 assert.equal(buildFiloSourceTitle(
   'آهنگ های جدید و زیبا و قشنگ و دوست داشتنی', 'generic-song-01', '', ''
 ), '', 'generic song/category/praise wording must fail closed without an identifiable song or artist');
