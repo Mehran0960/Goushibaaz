@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T14:46:29.975Z",
+  "updatedAt": "2026-12-30T15:00:02.193Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -35559,37 +35559,47 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-30T14:19:59.250Z"
+    },
+    {
+      "code": "JZnR1vW",
+      "title": "طنز و چالش های خنده دار و عجیب",
+      "description": "در این قسمت از ویدئو با موقعیت‌های خنده‌دار و غیرمنتظره‌ای روبرو می‌شویم که احتمالا تا حالا مشابهش را ندیده‌اید! تماشای این ویدئو لبخند را به لبان شما می‌آورد\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "طنز و چالش های خنده دار و عجیب",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-30T14:59:29.686Z",
+      "createdAtRaw": "",
+      "priorityMs": 1798642769686,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "nextAttemptAt": null,
+      "playlistName": null,
+      "playlistId": null,
+      "lastError": null,
+      "processedAt": null
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T14:46:29.975Z",
-    "result": "failed_open_for_publication",
-    "inventoryComplete": true,
-    "accountPagesScanned": 1,
-    "accountRowsSeen": 24,
+    "at": "2026-12-30T15:00:02.193Z",
+    "result": "skipped_publisher_active",
+    "inventoryComplete": false,
+    "accountPagesScanned": 0,
+    "accountRowsSeen": 0,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 22,
+    "queuedBefore": 23,
+    "queuedAfter": 23,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "publicationWindow": {
-      "pause": false,
-      "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-30T14:59:01.644Z",
-      "remainingMs": 774456,
-      "cadence": {
-        "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
-        "maxDaily": 36,
-        "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-30T14:19:01.644Z",
-        "nextAllowedAt": "2026-12-30T14:59:01.644Z",
-        "remainingMs": 774456
+    "activePublisherRuns": [
+      {
+        "id": 52775675021,
+        "status": "queued",
+        "createdAt": "2026-12-30T14:59:57Z"
       }
-    },
-    "playlistCount": 30,
-    "error": "filo_edit_write_rejected_http_200"
+    ]
   }
 }
