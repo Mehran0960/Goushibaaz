@@ -2083,4 +2083,54 @@ assert.equal(
   'two concise topic words can still identify a specific activity and must not be over-filtered'
 );
 
-console.log('FILO_NATIVE_REPUBLISH_TESTS_PASSED');
+async function testPublicationWaitUsesTheActiveFortyMinuteSlot() {
+  const twentyMinutesAgo = cadenceNow - 20 * 60 * 1000;
+  let simulatedNow = cadenceNow;
+  const sleepCalls = [];
+  const waitingState = {
+    posts: [{
+      status: 'public_verified',
+      submissionStartedAt: new Date(twentyMinutesAgo).toISOString(),
+      submittedAt: new Date(cadenceNow - 19 * 60 * 1000).toISOString()
+    }]
+  };
+  const waitResult = await waitForPublicationWindow(waitingState, {
+    nowFn: () => simulatedNow,
+    sleepFn: async ms => {
+      sleepCalls.push(ms);
+      simulatedNow += ms;
+    },
+    externalPosts: []
+  });
+  assert.equal(waitResult.waitSkipped, false,
+    'a publication blocked only by the 40-minute gap must wait in the active run');
+  assert.equal(waitResult.requiredWaitMs, 20 * 60 * 1000,
+    'the wait must target the exact 40-minute boundary from the prior request start');
+  assert.deepEqual(sleepCalls, [20 * 60 * 1000]);
+  assert.equal(waitResult.gate.blocked, false);
+  assert.equal(simulatedNow, twentyMinutesAgo + 40 * 60 * 1000);
+
+  // The hard rolling-day cap remains independent: when its release is beyond the
+  // 40-minute runner wait budget, the publisher must still defer rather than bypass it.
+  let capNow = cadenceNow;
+  const cappedPosts = Array.from({ length: 36 }, (_, index) => ({
+    status: 'public_verified',
+    submissionStartedAt: new Date(
+      cadenceNow - (23 * 60 * 60 * 1000) + index * 39 * 60 * 1000
+    ).toISOString()
+  }));
+  const cappedWait = await waitForPublicationWindow({ posts: cappedPosts }, {
+    nowFn: () => capNow,
+    sleepFn: async ms => { capNow += ms; },
+    externalPosts: []
+  });
+  assert.equal(cappedWait.gate.dailyLimitReached, true);
+  assert.equal(cappedWait.waitSkipped, true,
+    'a daily-cap cooldown longer than 40 minutes must not be mistaken for the minimum-gap wait');
+}
+testPublicationWaitUsesTheActiveFortyMinuteSlot()
+  .then(() => console.log('FILO_NATIVE_REPUBLISH_TESTS_PASSED'))
+  .catch(error => {
+    console.error(error);
+    process.exitCode = 1;
+  });
