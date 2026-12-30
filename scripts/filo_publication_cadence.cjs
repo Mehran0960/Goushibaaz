@@ -12,7 +12,8 @@ const OPERATION_STATUSES = new Set([
   'submitted_unconfirmed',
   'submit_result_unconfirmed',
   'upload_staged_unpublished',
-  'rejected_by_filo'
+  'rejected_by_filo',
+  'retryable_filo_failure'
 ]);
 const SUCCESSFUL_PUBLICATION_STATUSES = new Set(['public_verified', 'published']);
 
