@@ -11,7 +11,7 @@ const {
 const now = Date.parse('2026-11-17T10:00:00.000Z');
 assert.equal(EXTERNAL_SCAN_INTERVAL_MS, 5 * 60 * 1000);
 assert.equal(EXTERNAL_MIN_PUBLICATION_GAP_MS, 40 * 60 * 1000);
-assert.equal(GLOBAL_DISCOVERY_INTERVAL_MS, 15 * 60 * 1000);
+assert.equal(GLOBAL_DISCOVERY_INTERVAL_MS, 5 * 60 * 1000);
 
 // Licensed upload eligibility must not depend on the native repost report/state.
 const withoutNative = evaluateExternalIngestDue({ now });
@@ -135,14 +135,14 @@ const staleNativeReport = evaluateExternalIngestDue({
 });
 assert.equal(staleNativeReport.due, true);
 
-// Discovery keeps its own 15-minute cadence and continues during upload cooldown.
+// Read-only source discovery refreshes every five minutes and continues during upload cooldown.
 const discoveryTooSoon = evaluateExternalIngestDue({
   nativeState: { posts: [] },
   externalState: {
     posts: [{ status: 'public_verified', submittedAt: new Date(now - 2 * 60 * 1000).toISOString() }]
   },
   globalDiscoveryScheduleState: {
-    lastAttemptAt: new Date(now - 10 * 60 * 1000).toISOString()
+    lastAttemptAt: new Date(now - 2 * 60 * 1000).toISOString()
   },
   now
 });
