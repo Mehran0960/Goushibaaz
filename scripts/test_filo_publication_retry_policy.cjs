@@ -22,13 +22,20 @@ for (const status of [
   'filo_rejected_candidates_no_success',
   'rejected_by_filo',
   'submitted_pending_approval',
-  'submitted_unconfirmed'
+  'submitted_unconfirmed',
+  'cycle_throttled',
+  'filo_publication_pacing_deferred',
+  'filo_global_publish_gate_blocked',
+  'last_resort_fallback_throttled'
 ]) {
   const decision = evaluatePublicationRetry({ status });
   assert.equal(decision.action, 'continue_discovery', status + ' must keep searching until confirmed public');
   assert.equal(decision.code, 20, status + ' must signal the active continuous loop');
   assert.equal(decision.retryDelaySeconds, DISCOVERY_RETRY_DELAY_SECONDS);
   assert.equal(decision.unboundedWithinActiveSession, true);
+  if (status === 'filo_publication_pacing_deferred' || status === 'filo_global_publish_gate_blocked') {
+    assert.match(decision.reason, /read_only_discovery/);
+  }
 }
 
 assert.equal(DISCOVERY_RETRY_DELAY_SECONDS, 120);
