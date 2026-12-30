@@ -1512,6 +1512,12 @@ function candidateMomentumScore(entry) {
       acceleration: momentum.likesAccelerationPerMinute,
       velocityCeiling: 10,
       accelerationCeiling: 2
+    },
+    comments: {
+      velocity: momentum.commentsPerMinute,
+      acceleration: momentum.commentsAccelerationPerMinute,
+      velocityCeiling: 1,
+      accelerationCeiling: 0.25
     }
   }[evidence.metric];
   if (!config) return 0;
@@ -1533,7 +1539,8 @@ function isInsufficientAccelerationSampleReason(reason) {
     'insufficient_play_samples',
     'insufficient_view_samples',
     'insufficient_share_samples',
-    'insufficient_like_samples'
+    'insufficient_like_samples',
+    'insufficient_comment_samples'
   ].includes(String(reason || ''));
 }
 
@@ -1547,25 +1554,30 @@ function candidateAccelerationEvidence(entry) {
   const shareCounterStalled = Boolean(entry && entry.shareCounterStalled === true);
   const likeCounterAvailable = Boolean(entry && entry.likeMetric && entry.likeMetric.available);
   const likeCounterStalled = Boolean(entry && entry.likeCounterStalled === true);
+  const commentCounterAvailable = Boolean(entry && entry.commentMetric && entry.commentMetric.available);
+  const commentCounterStalled = Boolean(entry && entry.commentCounterStalled === true);
 
   const playSampleCount = Math.trunc(num(momentum.playsSampleCount ?? momentum.sampleCount, 0));
   const viewSampleCount = Math.trunc(num(momentum.viewsSampleCount ?? momentum.sampleCount, 0));
   const shareSampleCount = Math.trunc(num(momentum.sharesSampleCount ?? momentum.sampleCount, 0));
   const likeSampleCount = Math.trunc(num(momentum.likesSampleCount ?? momentum.sampleCount, 0));
+  const commentSampleCount = Math.trunc(num(momentum.commentsSampleCount ?? momentum.sampleCount, 0));
 
   const playVelocity = momentum.playsPerMinute == null ? null : Number(momentum.playsPerMinute);
   const viewVelocity = momentum.viewsPerMinute == null ? null : Number(momentum.viewsPerMinute);
   const shareVelocity = momentum.sharesPerMinute == null ? null : Number(momentum.sharesPerMinute);
   const likeVelocity = momentum.likesPerMinute == null ? null : Number(momentum.likesPerMinute);
+  const commentVelocity = momentum.commentsPerMinute == null ? null : Number(momentum.commentsPerMinute);
 
   const playAcceleration = momentum.playsAccelerationPerMinute == null ? null : Number(momentum.playsAccelerationPerMinute);
   const viewAccelerationRaw = momentum.viewsAccelerationPerMinute ?? momentum.accelerationPerMinute;
   const viewAcceleration = viewAccelerationRaw == null ? null : Number(viewAccelerationRaw);
   const shareAcceleration = momentum.sharesAccelerationPerMinute == null ? null : Number(momentum.sharesAccelerationPerMinute);
   const likeAcceleration = momentum.likesAccelerationPerMinute == null ? null : Number(momentum.likesAccelerationPerMinute);
+  const commentAcceleration = momentum.commentsAccelerationPerMinute == null ? null : Number(momentum.commentsAccelerationPerMinute);
 
-  // Velocity needs an independent three-sample window. Acceleration is an
-  // optional ranking bonus; lack of a prior rate must never veto positive velocity.
+  // Reach signals lead. A lower-tier metric is considered only when every higher
+  // counter is unavailable or has a sufficiently sampled, demonstrably flat history.
   const usablePlayVelocity = playCounterAvailable && !playCounterZeroStalled &&
     playSampleCount >= MIN_ACCELERATION_SAMPLES && Number.isFinite(playVelocity);
   const usableViewVelocity = viewSampleCount >= MIN_ACCELERATION_SAMPLES &&
@@ -1574,6 +1586,8 @@ function candidateAccelerationEvidence(entry) {
     Number.isFinite(shareVelocity);
   const usableLikeVelocity = likeCounterAvailable && likeSampleCount >= MIN_ACCELERATION_SAMPLES &&
     Number.isFinite(likeVelocity);
+  const usableCommentVelocity = commentCounterAvailable && commentSampleCount >= MIN_ACCELERATION_SAMPLES &&
+    Number.isFinite(commentVelocity);
 
   if (usablePlayVelocity) {
     const accelerationAvailable = momentum.playsAccelerationAvailable === true &&
@@ -1591,8 +1605,6 @@ function candidateAccelerationEvidence(entry) {
     };
   }
 
-  // Views are the first fallback when plays are unavailable, stalled or not yet
-  // measurable. A positive measured play rate above always remains authoritative.
   if (usableViewVelocity && !viewCounterStalled &&
       (!playCounterAvailable || playCounterZeroStalled || !usablePlayVelocity)) {
     const accelerationAvailable = momentum.viewsAccelerationAvailable === true &&
@@ -1612,8 +1624,6 @@ function candidateAccelerationEvidence(entry) {
     };
   }
 
-  // Shares are a third-tier fallback only when play and view counters are absent
-  // or demonstrably stalled. A positive but weak view rate cannot be bypassed.
   if (usableShareVelocity && !shareCounterStalled &&
       (!viewCounterAvailable || viewCounterStalled) &&
       (!playCounterAvailable || playCounterZeroStalled)) {
@@ -1636,8 +1646,6 @@ function candidateAccelerationEvidence(entry) {
     };
   }
 
-  // Likes are the fourth and final signal. They cannot override a usable
-  // play/view/share rate; a flat higher-priority counter must be proven by samples.
   const shareRateObserved = Number.isFinite(shareVelocity) && shareSampleCount >= 2;
   if (usableLikeVelocity && !likeCounterStalled &&
       (!viewCounterAvailable || viewCounterStalled) &&
@@ -1662,6 +1670,35 @@ function candidateAccelerationEvidence(entry) {
     };
   }
 
+  // Comments are the fifth/lowest-priority signal. They can qualify a candidate
+  // only when plays, views, shares and likes are absent or proven flat; comment
+  // volume can never override a live higher-priority reach counter.
+  const likeRateObserved = Number.isFinite(likeVelocity) && likeSampleCount >= 2;
+  if (usableCommentVelocity && !commentCounterStalled &&
+      (!viewCounterAvailable || viewCounterStalled) &&
+      (!shareCounterAvailable || shareCounterStalled || !shareRateObserved) &&
+      (!likeCounterAvailable || likeCounterStalled || !likeRateObserved) &&
+      (!playCounterAvailable || playCounterZeroStalled)) {
+    const accelerationAvailable = momentum.commentsAccelerationAvailable === true &&
+      Number.isFinite(commentAcceleration);
+    const acceleration = accelerationAvailable ? commentAcceleration : 0;
+    const passed = commentVelocity >= MIN_COMMENTS_VELOCITY_PER_MINUTE;
+    return {
+      passed,
+      reason: !passed ? 'comment_velocity_below_minimum'
+        : accelerationAvailable && acceleration > 0 ? 'positive_comment_acceleration_fallback'
+          : 'positive_comment_velocity_without_acceleration_bonus',
+      metric: 'comments',
+      fallbackReason: 'play_view_share_like_counters_unavailable_or_stalled',
+      sampleCount: commentSampleCount,
+      minimumSamples: MIN_ACCELERATION_SAMPLES,
+      minimumVelocityPerMinute: MIN_COMMENTS_VELOCITY_PER_MINUTE,
+      velocityPerMinute: commentVelocity,
+      accelerationPerMinute: acceleration,
+      accelerationAvailable
+    };
+  }
+
   const reason = playCounterAvailable && !playCounterZeroStalled
     ? playSampleCount < MIN_ACCELERATION_SAMPLES ? 'insufficient_play_samples'
       : 'play_acceleration_unavailable_and_view_acceleration_unavailable'
@@ -1671,21 +1708,27 @@ function candidateAccelerationEvidence(entry) {
       : shareCounterAvailable && !shareCounterStalled
         ? shareSampleCount < MIN_ACCELERATION_SAMPLES ? 'insufficient_share_samples'
           : 'share_velocity_unavailable'
-        : likeCounterAvailable
+        : likeCounterAvailable && !likeCounterStalled
           ? likeSampleCount < MIN_ACCELERATION_SAMPLES ? 'insufficient_like_samples'
             : 'like_velocity_unavailable'
-          : 'insufficient_independent_samples';
+          : commentCounterAvailable
+            ? commentSampleCount < MIN_ACCELERATION_SAMPLES ? 'insufficient_comment_samples'
+              : 'comment_velocity_unavailable'
+            : 'insufficient_independent_samples';
   return {
     passed: false,
     reason,
     metric: null,
-    sampleCount: Math.max(playSampleCount, viewSampleCount, shareSampleCount, likeSampleCount),
+    sampleCount: Math.max(playSampleCount, viewSampleCount, shareSampleCount, likeSampleCount, commentSampleCount),
     minimumSamples: MIN_ACCELERATION_SAMPLES,
-    minimumVelocityPerMinute: likeCounterAvailable && (!viewCounterAvailable || viewCounterStalled) &&
-      (!shareCounterAvailable || shareCounterStalled)
-      ? MIN_LIKES_VELOCITY_PER_MINUTE
-      : shareCounterAvailable && (!viewCounterAvailable || viewCounterStalled)
-        ? MIN_SHARES_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE,
+    minimumVelocityPerMinute: commentCounterAvailable && (!viewCounterAvailable || viewCounterStalled) &&
+      (!shareCounterAvailable || shareCounterStalled) && (!likeCounterAvailable || likeCounterStalled)
+      ? MIN_COMMENTS_VELOCITY_PER_MINUTE
+      : likeCounterAvailable && (!viewCounterAvailable || viewCounterStalled) &&
+        (!shareCounterAvailable || shareCounterStalled)
+        ? MIN_LIKES_VELOCITY_PER_MINUTE
+        : shareCounterAvailable && (!viewCounterAvailable || viewCounterStalled)
+          ? MIN_SHARES_VELOCITY_PER_MINUTE : MIN_MEASURED_VELOCITY_PER_MINUTE,
     velocityPerMinute: null,
     accelerationPerMinute: null,
     accelerationAvailable: false
@@ -2393,13 +2436,14 @@ function candidateRecencyMomentumEvidence(entry) {
   const metricMinimumVelocity = acceleration.metric === 'shares'
     ? MIN_SHARES_VELOCITY_PER_MINUTE
     : acceleration.metric === 'likes' ? MIN_LIKES_VELOCITY_PER_MINUTE
-      : MIN_MEASURED_VELOCITY_PER_MINUTE;
+      : acceleration.metric === 'comments' ? MIN_COMMENTS_VELOCITY_PER_MINUTE
+        : MIN_MEASURED_VELOCITY_PER_MINUTE;
   // A low trickle on an old upload is not a current trend. Keep the more
   // sensitive share floor, but require a stronger measured play/view rate
   // after 72 hours; acceleration remains a ranking bonus, not a hard veto.
   const minimumVelocityPerMinute = ageBand === 'unknown_age'
     ? Math.max(0.12, metricMinimumVelocity)
-    : ageBand === 'older_than_72h' && !['shares', 'likes'].includes(acceleration.metric)
+    : ageBand === 'older_than_72h' && !['shares', 'likes', 'comments'].includes(acceleration.metric)
       ? Math.max(MIN_STALE_MEASURED_VELOCITY_PER_MINUTE, metricMinimumVelocity)
       : metricMinimumVelocity;
   // Playback/view velocity is the primary signal. Acceleration is a ranking
