@@ -17,6 +17,8 @@ on:
       - "scripts/filo_publish_flags.cjs"
       - "scripts/test_filo_publish_flags.cjs"
       - "scripts/test_filo_native_republish.cjs"
+      - "scripts/filo_publication_retry_policy.cjs"
+      - "scripts/test_filo_publication_retry_policy.cjs"
       - "scripts/filo_title_correction.cjs"
       - "scripts/test_filo_title_correction.cjs"
       - ".github/workflows/filo-one-video-title-correction.yml"
@@ -75,6 +77,8 @@ on:
       - "scripts/filo_publish_flags.cjs"
       - "scripts/test_filo_publish_flags.cjs"
       - "scripts/test_filo_native_republish.cjs"
+      - "scripts/filo_publication_retry_policy.cjs"
+      - "scripts/test_filo_publication_retry_policy.cjs"
       - "scripts/filo_title_correction.cjs"
       - "scripts/test_filo_title_correction.cjs"
       - ".github/workflows/filo-one-video-title-correction.yml"
@@ -144,6 +148,8 @@ jobs:
           node scripts/test_filo_account_profile_weights.cjs
           node --check scripts/filo_native_republish.cjs
           node scripts/test_filo_native_republish.cjs
+          node --check scripts/filo_publication_retry_policy.cjs
+          node scripts/test_filo_publication_retry_policy.cjs
           node --check scripts/filo_empty_slot_fallback_gate.cjs
           node scripts/test_filo_empty_slot_fallback_gate.cjs
           node --check scripts/filo_publish_flags.cjs
@@ -166,6 +172,8 @@ jobs:
           node --check scripts/test_filo_publication_cadence.cjs
           node --check scripts/test_filo_external_ingest_due.cjs
           node scripts/test_filo_native_republish.cjs
+          node --check scripts/filo_publication_retry_policy.cjs
+          node scripts/test_filo_publication_retry_policy.cjs
           node --check scripts/dispatch_filo_native_due.cjs
           node scripts/test_dispatch_filo_native_due.cjs
           node scripts/test_filo_publication_cadence.cjs
