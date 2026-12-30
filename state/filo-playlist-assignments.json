@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T01:20:12.785Z",
+  "updatedAt": "2026-12-30T01:24:53.619Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29716,12 +29716,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 46,
-      "nextAttemptAt": "2026-12-30T01:12:00.601Z",
+      "attempts": 48,
+      "nextAttemptAt": "2026-12-30T07:24:53.619Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-29T19:12:00.601Z"
+      "processedAt": "2026-12-30T01:24:53.619Z"
     },
     {
       "code": "xYgSSh2",
@@ -35144,22 +35144,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T01:20:12.785Z",
-    "result": "skipped_publisher_active_before_write",
+    "at": "2026-12-30T01:24:53.619Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 2,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 22,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-30T01:58:58.038Z",
-      "remainingMs": 2349365,
+      "remainingMs": 2065554,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -35168,23 +35168,10 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-30T01:18:58.038Z",
         "nextAllowedAt": "2026-12-30T01:58:58.038Z",
-        "remainingMs": 2349365
+        "remainingMs": 2065554
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "BFD269F",
-      "title": "آهنگ ترکی قلبیم با صدای برهان چاچان",
-      "playlist": "موسیقی",
-      "status": "assigned",
-      "reason": null
-    },
-    "activePublisherRuns": [
-      {
-        "id": 52653615218,
-        "status": "queued",
-        "createdAt": "2026-12-30T01:20:09Z"
-      }
-    ]
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
