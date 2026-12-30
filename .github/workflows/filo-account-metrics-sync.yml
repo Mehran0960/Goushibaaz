@@ -8,6 +8,15 @@ on:
       - "scripts/test_filo_account_metrics_sync.cjs"
       - "scripts/test_filo_account_profile_weights.cjs"
       - ".github/workflows/filo-account-metrics-sync.yml"
+  # Refresh the read-only audience profile when its implementation or validation changes.
+  # State-only commits do not match these paths, so the profile writer cannot self-trigger.
+  push:
+    branches: [main]
+    paths:
+      - "scripts/filo_account_metrics_sync.cjs"
+      - "scripts/test_filo_account_metrics_sync.cjs"
+      - "scripts/test_filo_account_profile_weights.cjs"
+      - ".github/workflows/filo-account-metrics-sync.yml"
   schedule:
     - cron: "23 6,18 * * *"
   workflow_dispatch:
