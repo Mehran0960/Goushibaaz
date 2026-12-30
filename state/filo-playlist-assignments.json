@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T09:56:47.358Z",
+  "updatedAt": "2026-12-30T10:10:35.875Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26847,12 +26847,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 50,
-      "nextAttemptAt": "2026-12-30T10:01:44.571Z",
+      "attempts": 52,
+      "nextAttemptAt": "2026-12-30T16:10:35.874Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-30T04:01:44.571Z"
+      "processedAt": "2026-12-30T10:10:35.874Z"
     },
     {
       "code": "db9Dv14",
@@ -35405,36 +35405,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-30T09:30:00.827Z"
+    },
+    {
+      "code": "l8Ani6B",
+      "title": "آهنگ جدید گوش کن محشره",
+      "description": "بعضی آهنگ‌ها فقط شنیده نمی‌شن، بلکه با تک‌تک کلماتشون به دل آدم می‌شینن...\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آهنگ جدید😍گوش کن محشره😍",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-30T10:09:36.467Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798625376467,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-30T10:10:33.626Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T09:56:47.358Z",
-    "result": "no_pending_video",
+    "at": "2026-12-30T10:10:35.875Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-30T10:08:58.930Z",
-      "remainingMs": 751770,
+      "nextAllowedAt": "2026-12-30T10:49:36.467Z",
+      "remainingMs": 2363815,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-30T09:28:58.930Z",
-        "nextAllowedAt": "2026-12-30T10:08:58.930Z",
-        "remainingMs": 751770
+        "lastOperationAt": "2026-12-30T10:09:36.467Z",
+        "nextAllowedAt": "2026-12-30T10:49:36.467Z",
+        "remainingMs": 2363815
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "l8Ani6B",
+      "title": "آهنگ جدید گوش کن محشره",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
