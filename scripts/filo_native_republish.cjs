@@ -6778,6 +6778,7 @@ async function main() {
       cumulativeViews: entry.viewMetric.value,
       cumulativeShares: entry.shareMetric.value,
       cumulativeLikes: entry.likeMetric.value,
+      cumulativeComments: entry.commentMetric.value,
       rankingMetric: entry.rankingMetric,
       hasPlayCounter: entry.momentum.playCounterPresent === true,
       playsPerMinute: entry.momentum.playsPerMinute,
@@ -6999,7 +7000,8 @@ async function main() {
           playMetric: candidateMetricSnapshot(detailMetricsItem, ['play_count', 'plays', 'playCount']),
           viewMetric: candidateMetricSnapshot(detailMetricsItem, ['visit_count', 'view_count', 'views', 'visits']),
           shareMetric: candidateMetricSnapshot(detailMetricsItem, ['share_count', 'shareCount', 'shares_count', 'sharesCount', 'forward_count', 'forwardCount', 'forwards']),
-          likeMetric: candidateMetricSnapshot(detailMetricsItem, ['favorite_count', 'favoriteCount', 'favorites_count', 'favoritesCount', 'like_count', 'likeCount', 'likes_count', 'likesCount', 'favorites', 'likes'])
+          likeMetric: candidateMetricSnapshot(detailMetricsItem, ['favorite_count', 'favoriteCount', 'favorites_count', 'favoritesCount', 'like_count', 'likeCount', 'likes_count', 'likesCount', 'favorites', 'likes']),
+          commentMetric: candidateMetricSnapshot(detailMetricsItem, ['comment_count', 'commentCount', 'comments_count', 'commentsCount', 'total_comments', 'totalComments', 'comments'])
         };
         const detailMetricsUnavailable = areAllEngagementMetricsUnavailable(detailCounters);
         const detailAbsoluteEngagement = qualifiedAbsoluteEngagementSnapshot({
