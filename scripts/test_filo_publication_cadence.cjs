@@ -12,6 +12,7 @@ const now = Date.parse('2026-11-17T10:00:00.000Z');
 const nativePosts = [
   { status: 'public_verified', submittedAt: '2026-11-17T09:30:00.000Z' },
   { status: 'rejected_by_filo', attemptedAt: '2026-11-17T09:45:00.000Z' },
+  { status: 'retryable_filo_failure', submissionStartedAt: '2026-11-17T09:47:00.000Z' },
   { status: 'ignored', submittedAt: '2026-11-17T09:59:00.000Z' }
 ];
 const externalPosts = [
@@ -24,6 +25,7 @@ assert.deepEqual(
   [
     Date.parse('2026-11-17T09:30:00.000Z'),
     Date.parse('2026-11-17T09:45:00.000Z'),
+    Date.parse('2026-11-17T09:47:00.000Z'),
     Date.parse('2026-11-17T09:50:00.000Z')
   ],
   'all native and external submission operations count toward the rolling daily allowance'
@@ -59,6 +61,16 @@ const pendingOnly = evaluatePublicationCadence({
 });
 assert.equal(pendingOnly.allowed, true,
   'a pending/unverified submission does not start the 40-minute success timer');
+
+const rateLimitedOnly = evaluatePublicationCadence({
+  nativePosts: [{ status: 'retryable_filo_failure', submissionStartedAt: '2026-11-17T09:55:00.000Z' }],
+  externalPosts: [],
+  now
+});
+assert.equal(rateLimitedOnly.allowed, true,
+  'a retryable platform error is not a successful publication and does not start the 40-minute timer');
+assert.equal(rateLimitedOnly.todayCount, 1,
+  'a request that reaches Filo with a retryable HTTP response still counts toward the daily operation cap');
 
 const exactBoundary = evaluatePublicationCadence({
   nativePosts: [{ status: 'public_verified', publicVerifiedAt: new Date(now - DEFAULT_MIN_PUBLICATION_GAP_MS).toISOString() }],
