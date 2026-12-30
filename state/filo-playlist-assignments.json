@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T07:17:15.831Z",
+  "updatedAt": "2026-12-30T07:28:30.925Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29716,12 +29716,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 48,
-      "nextAttemptAt": "2026-12-30T07:24:53.619Z",
+      "attempts": 50,
+      "nextAttemptAt": "2026-12-30T13:28:30.925Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-30T01:24:53.619Z"
+      "processedAt": "2026-12-30T07:28:30.925Z"
     },
     {
       "code": "xYgSSh2",
@@ -35317,36 +35317,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-30T06:47:59.495Z"
+    },
+    {
+      "code": "ISh09S1",
+      "title": "این روبرای آدمای تنها وشکست خؤرده میخونه",
+      "description": "پاپ عاشقانه وغمگین. این روبرای آدمای تنها وشکست خؤرده میخونه،\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آهنگ هوش مصنوعی جدید وارامبخش",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-30T07:27:26.855Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798615646855,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-30T07:28:28.793Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T07:17:15.831Z",
-    "result": "no_pending_video",
+    "at": "2026-12-30T07:28:30.925Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-30T07:26:57.451Z",
-      "remainingMs": 600292,
+      "nextAllowedAt": "2026-12-30T08:07:26.855Z",
+      "remainingMs": 2363946,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-30T06:46:57.451Z",
-        "nextAllowedAt": "2026-12-30T07:26:57.451Z",
-        "remainingMs": 600292
+        "lastOperationAt": "2026-12-30T07:27:26.855Z",
+        "nextAllowedAt": "2026-12-30T08:07:26.855Z",
+        "remainingMs": 2363946
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "ISh09S1",
+      "title": "این روبرای آدمای تنها وشکست خؤرده میخونه",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
