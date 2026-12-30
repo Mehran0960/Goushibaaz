@@ -143,6 +143,8 @@ const reserve = buildCandidateReserve({
   now
 });
 assert.equal(reserve.schemaVersion, 1);
+assert.equal(reserve.sourceSnapshots.trendIntelligence, '2026-12-06T16:25:00.000Z',
+  'candidate monitoring snapshots must retain exact observation time instead of rounding freshness down to an hour');
 assert.equal(reserve.candidates.some(item => item.platform === 'youtube' && item.title === 'چالش طنز تازه و خنده‌دار در مسابقه'), true);
 assert.equal(reserve.candidates.some(item => item.title === 'He is so good.🔥 #shorts'), false,
   'non-Persian global chart entries must not enter the Persian candidate reserve');
