@@ -166,9 +166,12 @@ assert.equal(
   'a fallback with invented subject facts must be rejected when neither the source title nor description supports it'
 );
 assert.equal(buildFiloSourceTitle(
-  'این ویدیو رو دوست داشتین', 'engagement-bait-01', '', 'واکنش ناگهانی گربه به صدای زنگ'
+  'این ویدیو رو دوست داشتین',
+  'engagement-bait-01',
+  'یک گربه پس از شنیدن صدای زنگ واکنش ناگهانی نشان می‌دهد',
+  'واکنش ناگهانی گربه به صدای زنگ'
 ), 'واکنش ناگهانی گربه به صدای زنگ',
-'a generic engagement prompt must be discarded in favor of a source-grounded subject title');
+'a generic engagement prompt may use a fallback only when the source description supports its subject');
 assert.equal(buildFiloSourceTitle(
   'آهنگ های جدید و زیبا و قشنگ و دوست داشتنی', 'generic-song-01', '', ''
 ), '', 'generic song/category/praise wording must fail closed without an identifiable song or artist');
