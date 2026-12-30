@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T12:06:13.359Z",
+  "updatedAt": "2026-12-30T12:18:40.045Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -35471,36 +35471,65 @@
       "playlistId": "1735254965299124",
       "lastError": null,
       "processedAt": "2026-12-30T11:31:38.581Z"
+    },
+    {
+      "code": "6RKP2bY",
+      "title": "تجربه لذت بخش آشپزی و طبیعت گردی در جنگل های گیلان",
+      "description": "در این ویدئو تا یک روز پرماجرا را در دل طبیعت بکر گیلان سپری کنیم. از پیاده‌روی در مسیرهای جنگلی گرفته تا تجربه لذت‌بخش پخت و پز غذاهای خوشمزه در فضای باز، همگی در این ولاگ گرد ما را همراهی خواهند کرد\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "تجربه لذت بخش آشپزی و طبیعت گردی در جنگل های گیلان",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-30T12:17:40.945Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798633060945,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "متفرقه",
+      "playlistId": "1735234440704120",
+      "lastError": null,
+      "processedAt": "2026-12-30T12:18:40.044Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T12:06:13.359Z",
-    "result": "no_pending_video",
+    "at": "2026-12-30T12:18:40.045Z",
+    "result": "processed_videos",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
+    "queuedBefore": 23,
     "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-30T12:10:35.868Z",
-      "remainingMs": 284584,
+      "nextAllowedAt": "2026-12-30T12:57:40.945Z",
+      "remainingMs": 2363709,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-30T11:30:35.868Z",
-        "nextAllowedAt": "2026-12-30T12:10:35.868Z",
-        "remainingMs": 284584
+        "lastOperationAt": "2026-12-30T12:17:40.945Z",
+        "nextAllowedAt": "2026-12-30T12:57:40.945Z",
+        "remainingMs": 2363709
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "6RKP2bY",
+      "title": "تجربه لذت بخش آشپزی و طبیعت گردی در جنگل های گیلان",
+      "playlist": "متفرقه",
+      "status": "assigned",
+      "reason": null
+    }
   }
 }
