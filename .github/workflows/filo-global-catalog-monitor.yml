@@ -4,6 +4,13 @@ on:
   schedule:
     - cron: "*/5 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/filo-global-catalog-monitor.yml"
+      - "scripts/filo_trend_search_worker.cjs"
+      - "scripts/filo_global_search.cjs"
+      - "scripts/persist_state_file.sh"
 
 permissions:
   contents: write
