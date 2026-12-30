@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T14:20:01.504Z",
+  "updatedAt": "2026-12-30T14:27:02.848Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -29260,12 +29260,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 50,
-      "nextAttemptAt": "2026-12-30T14:26:28.031Z",
+      "attempts": 52,
+      "nextAttemptAt": "2026-12-30T20:27:02.847Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-30T08:26:28.031Z"
+      "processedAt": "2026-12-30T14:27:02.847Z"
     },
     {
       "code": "uXldMtn",
@@ -35562,41 +35562,34 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T14:20:01.504Z",
+    "at": "2026-12-30T14:27:02.848Z",
     "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
+    "queuedBefore": 22,
     "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-30T14:59:01.644Z",
-      "remainingMs": 2364080,
+      "remainingMs": 1939830,
       "cadence": {
         "allowed": false,
-        "status": "daily_limit_reached",
-        "todayCount": 36,
+        "status": "publication_cooldown",
+        "todayCount": 35,
         "maxDaily": 36,
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-30T14:19:01.644Z",
         "nextAllowedAt": "2026-12-30T14:59:01.644Z",
-        "remainingMs": 2364080
+        "remainingMs": 1939830
       }
     },
     "playlistCount": 30,
-    "lastVideo": {
-      "code": "6V5fBKI",
-      "title": "فراگمان اول قسمت اول سریال «جواهر» با بازی الچین سانگو و ارتان",
-      "playlist": "بازی بازی",
-      "status": "assigned",
-      "reason": null
-    },
     "error": "filo_edit_write_rejected_http_200"
   }
 }
