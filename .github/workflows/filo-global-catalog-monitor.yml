@@ -1,0 +1,59 @@
+name: Filo global catalog read-only monitor
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Independent from the publisher workflow: discovery must keep running while a publication slot is cooling down.
+concurrency:
+  group: filo-global-catalog-monitor
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: true
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+
+      - name: Install Chromium for read-only Filo catalog search
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright >/dev/null
+          npx playwright install --with-deps chromium >/dev/null
+
+      - name: Refresh Filo catalog candidates and engagement observations
+        id: scan
+        continue-on-error: true
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+        run: |
+          node --check scripts/filo_global_search.cjs
+          node --check scripts/filo_trend_search_worker.cjs
+          node scripts/filo_trend_search_worker.cjs
+
+      - name: Persist latest Filo discovery snapshot
+        if: always()
+        run: bash scripts/persist_state_file.sh state/filo-global-search-candidates.json "Refresh read-only Filo global catalog and engagement snapshot [skip ci]"
+
+      - name: Save monitoring report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: filo-global-catalog-monitor-${{ github.run_id }}
+          path: out/filo-global-search-worker.json
+          if-no-files-found: warn
+          retention-days: 7
