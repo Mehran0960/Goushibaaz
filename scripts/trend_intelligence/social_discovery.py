@@ -41,15 +41,15 @@ PAID_SEARCH_ENABLED = os.environ.get("DISCOVERY_PAID_SEARCH_ENABLED", "true").st
 FIRECRAWL_MONTHLY_CREDIT_BUDGET = 800
 FIRECRAWL_CREDITS_PER_SEARCH = 2
 FIRECRAWL_SEARCHES_PER_RUN = 2
-BING_FALLBACK_SEARCHES_PER_RUN = 3
+BING_FALLBACK_SEARCHES_PER_RUN = 1
 YOUTUBE_SEARCHES_PER_RUN = 1
 YOUTUBE_SEARCH_INTERVAL_SECONDS = 48 * 60
 YOUTUBE_DAILY_SEARCH_BUDGET = 30
-TELEGRAM_CHANNELS_PER_SCAN = 24
-YOUTUBE_CHART_BUCKETS_PER_SCAN = 24
-TREND_SCAN_WINDOW_SECONDS = 15 * 60
-# The free discovery workflow runs every 15 minutes; rotate on each scheduled opportunity.
-BING_ROTATION_WINDOW_SECONDS = 15 * 60
+TELEGRAM_CHANNELS_PER_SCAN = 8
+YOUTUBE_CHART_BUCKETS_PER_SCAN = 8
+TREND_SCAN_WINDOW_SECONDS = 5 * 60
+# The free discovery workflow runs every five minutes; smaller rotating batches preserve hourly provider volume.
+BING_ROTATION_WINDOW_SECONDS = 5 * 60
 # One-time conservative estimate for quota already spent before the ledger existed.
 # The saved ledger carries forward afterward; the estimate is only used if no ledger exists.
 QUOTA_BOOTSTRAP_MONTH = "2026-10"
