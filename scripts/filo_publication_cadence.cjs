@@ -17,7 +17,9 @@ const OPERATION_STATUSES = new Set([
 
 function operationTimestamp(post) {
   if (!post || typeof post !== 'object') return null;
-  const value = post.submittedAt || post.attemptedAt || post.publishedAt || post.checkedAt || post.at;
+  // Prefer the instant the publish request was sent; completion/verification can take extra time.
+  // Older ledger entries remain compatible through submittedAt/attemptedAt fallbacks.
+  const value = post.submissionStartedAt || post.submittedAt || post.attemptedAt || post.publishedAt || post.checkedAt || post.at;
   const timestamp = Date.parse(value || '');
   return Number.isFinite(timestamp) ? timestamp : null;
 }
