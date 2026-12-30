@@ -169,6 +169,7 @@ const TOPIC_DIVERSITY_MIN_VIEWS = 100;
 const TOPIC_DIVERSITY_MIN_SHARES = 3;
 const TOPIC_DIVERSITY_MIN_LIKES = 10;
 const TOPIC_DIVERSITY_MIN_COMMENTS = 3;
+const TOPIC_DIVERSITY_MIN_COMMENTS = 3;
 const FEED_DATE_FIELDS = [
   'create_date', 'styled_create_date', 'created_at', 'createdAt', 'created',
   'created_time', 'create_time', 'created_date', 'createdDate', 'date_created', 'dateCreated',
@@ -1742,6 +1743,7 @@ const MIN_TREND_FALLBACK_VIEW_COUNT = 500;
 const MIN_TREND_FALLBACK_SHARE_COUNT = 20;
 const MIN_TREND_FALLBACK_LIKE_COUNT = 100;
 const MIN_TREND_FALLBACK_COMMENT_COUNT = 10;
+const MIN_TREND_FALLBACK_COMMENT_COUNT = 10;
 const MIN_TREND_FALLBACK_SCORE = 35;
 
 // Popularity thresholds rise with content age: cumulative totals must not make
@@ -1750,16 +1752,17 @@ const MIN_TREND_FALLBACK_SCORE = 35;
 function trendPopularityFallbackThresholds(ageHours) {
   const age = Number(ageHours);
   if (!Number.isFinite(age) || age < 0) {
-    return { plays: Infinity, views: Infinity, shares: Infinity, likes: Infinity, trend: Infinity };
+    return { plays: Infinity, views: Infinity, shares: Infinity, likes: Infinity, comments: Infinity, trend: Infinity };
   }
-  if (age > 168) return { plays: 250, views: 25000, shares: 500, likes: 2500, trend: 50 };
-  if (age > 72) return { plays: 75, views: 5000, shares: 150, likes: 750, trend: 40 };
-  if (age > 24) return { plays: 25, views: 1500, shares: 50, likes: 300, trend: 35 };
+  if (age > 168) return { plays: 250, views: 25000, shares: 500, likes: 2500, comments: 500, trend: 50 };
+  if (age > 72) return { plays: 75, views: 5000, shares: 150, likes: 750, comments: 150, trend: 40 };
+  if (age > 24) return { plays: 25, views: 1500, shares: 50, likes: 300, comments: 75, trend: 35 };
   return {
     plays: MIN_TREND_FALLBACK_PLAY_COUNT,
     views: MIN_TREND_FALLBACK_VIEW_COUNT,
     shares: MIN_TREND_FALLBACK_SHARE_COUNT,
     likes: MIN_TREND_FALLBACK_LIKE_COUNT,
+    comments: MIN_TREND_FALLBACK_COMMENT_COUNT,
     trend: MIN_TREND_FALLBACK_SCORE
   };
 }
@@ -1767,14 +1770,15 @@ function trendPopularityFallbackThresholds(ageHours) {
 // Absolute-counter fallback is a ranking signal, not a velocity estimate.
 // Metric order mirrors the channel policy: plays -> views -> shares -> likes.
 // The selected counter only queues a fresh detail check; it never grants rights.
-const ABSOLUTE_ENGAGEMENT_PRIORITY = Object.freeze({ plays: 4, views: 3, shares: 2, likes: 1 });
+const ABSOLUTE_ENGAGEMENT_PRIORITY = Object.freeze({ plays: 5, views: 4, shares: 3, likes: 2, comments: 1 });
 
 function absoluteEngagementSnapshot(entry = {}) {
   const counters = [
     { metric: 'plays', snapshot: entry.playMetric, stalled: entry.playCounterZeroStalled === true },
     { metric: 'views', snapshot: entry.viewMetric, stalled: entry.viewCounterStalled === true },
     { metric: 'shares', snapshot: entry.shareMetric, stalled: entry.shareCounterStalled === true },
-    { metric: 'likes', snapshot: entry.likeMetric, stalled: entry.likeCounterStalled === true }
+    { metric: 'likes', snapshot: entry.likeMetric, stalled: entry.likeCounterStalled === true },
+    { metric: 'comments', snapshot: entry.commentMetric }
   ];
   for (const counter of counters) {
     if (!counter.snapshot || counter.snapshot.available !== true) continue;
@@ -1790,7 +1794,8 @@ function qualifiedAbsoluteEngagementSnapshot(entry = {}) {
     { metric: 'plays', snapshot: entry.playMetric },
     { metric: 'views', snapshot: entry.viewMetric },
     { metric: 'shares', snapshot: entry.shareMetric },
-    { metric: 'likes', snapshot: entry.likeMetric }
+    { metric: 'likes', snapshot: entry.likeMetric },
+    { metric: 'comments', snapshot: entry.commentMetric }
   ];
   for (const counter of counters) {
     if (!counter.snapshot || counter.snapshot.available !== true) continue;
@@ -2087,7 +2092,8 @@ function topicDiversityMetricEvidence(entry = {}) {
     likeMetric: entry.likeMetric || candidateMetricSnapshot(item, [
       'favorite_count', 'favoriteCount', 'favorites_count', 'favoritesCount',
       'like_count', 'likeCount', 'likes_count', 'likesCount', 'favorites', 'likes'
-    ])
+    ]),
+    commentMetric: entry.commentMetric || candidateMetricSnapshot(item, ['comment_count', 'commentCount', 'comments_count', 'commentsCount', 'total_comments', 'totalComments', 'comments'])
   };
   if (areAllEngagementMetricsUnavailable(metrics)) {
     return { available: false, metric: null, value: null };
@@ -2096,7 +2102,8 @@ function topicDiversityMetricEvidence(entry = {}) {
     { metric: 'plays', snapshot: metrics.playMetric, floor: TOPIC_DIVERSITY_MIN_PLAYS },
     { metric: 'views', snapshot: metrics.viewMetric, floor: TOPIC_DIVERSITY_MIN_VIEWS },
     { metric: 'shares', snapshot: metrics.shareMetric, floor: TOPIC_DIVERSITY_MIN_SHARES },
-    { metric: 'likes', snapshot: metrics.likeMetric, floor: TOPIC_DIVERSITY_MIN_LIKES }
+    { metric: 'likes', snapshot: metrics.likeMetric, floor: TOPIC_DIVERSITY_MIN_LIKES },
+    { metric: 'comments', snapshot: metrics.commentMetric, floor: TOPIC_DIVERSITY_MIN_COMMENTS }
   ];
   const passed = floors.find(({ snapshot, floor }) =>
     snapshot && snapshot.available === true && num(snapshot.value, 0) >= floor
@@ -2159,7 +2166,8 @@ function isTopicDiversityFallbackDetailAllowed(entry, detailCounters = {}) {
       playMetric: detailCounters.playMetric,
       viewMetric: detailCounters.viewMetric,
       shareMetric: detailCounters.shareMetric,
-      likeMetric: detailCounters.likeMetric
+      likeMetric: detailCounters.likeMetric,
+      commentMetric: detailCounters.commentMetric
     }).available;
 }
 
@@ -2197,7 +2205,8 @@ function buildTopicDiversityFallbackQueue(
         playMetric: entry.playMetric,
         viewMetric: entry.viewMetric,
         shareMetric: entry.shareMetric,
-        likeMetric: entry.likeMetric
+        likeMetric: entry.likeMetric,
+        commentMetric: entry.commentMetric
       }),
       selectionMode: 'topic_diversity_trend_probe',
       rankingMetric: 'trend_and_freshness'
