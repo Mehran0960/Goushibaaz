@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T03:21:11.975Z",
+  "updatedAt": "2026-12-30T03:26:27.961Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -35210,22 +35210,22 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T03:21:11.975Z",
-    "result": "failed_open_for_publication",
+    "at": "2026-12-30T03:26:27.961Z",
+    "result": "no_pending_video",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 23,
-    "queuedAfter": 22,
-    "assignedThisRun": 1,
+    "queuedBefore": 22,
+    "queuedAfter": 0,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
       "nextAllowedAt": "2026-12-30T04:00:14.532Z",
-      "remainingMs": 2366970,
+      "remainingMs": 2045735,
       "cadence": {
         "allowed": false,
         "status": "publication_cooldown",
@@ -35234,17 +35234,9 @@
         "minGapMs": 2400000,
         "lastOperationAt": "2026-12-30T03:20:14.532Z",
         "nextAllowedAt": "2026-12-30T04:00:14.532Z",
-        "remainingMs": 2366970
+        "remainingMs": 2045735
       }
     },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "WWhXOt5",
-      "title": "زیبای حفار Digger 2026 زیرنویس فارسی",
-      "playlist": "فیلم و سریال",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    "playlistCount": 30
   }
 }
