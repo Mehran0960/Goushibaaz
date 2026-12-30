@@ -257,19 +257,6 @@ jobs:
         if: always() && steps.external_due.outputs.due == 'true'
         run: bash scripts/persist_state_file.sh state/filo-published.json "Record Filo licensed external publication state [skip ci]"
 
-      - name: Search Filo global catalog using current Iranian trends
-        id: global_filo_search
-        if: steps.external_due.outputs.discovery_due == 'true'
-        continue-on-error: true
-        env:
-          FILO_USER: ${{ secrets.FILO_USER }}
-          FILO_PASS: ${{ secrets.FILO_PASS }}
-        run: node scripts/filo_trend_search_worker.cjs
-
-      - name: Persist global Filo trend-search observations
-        if: always() && steps.external_due.outputs.discovery_due == 'true'
-        run: bash scripts/persist_state_file.sh state/filo-global-search-candidates.json "Record global Filo trend-search observations [skip ci]"
-
       - name: Persist independent global discovery cadence
         if: always() && steps.external_due.outputs.discovery_due == 'true'
         run: bash scripts/persist_state_file.sh state/filo-global-discovery-schedule.json "Record independent Filo discovery cadence [skip ci]"
