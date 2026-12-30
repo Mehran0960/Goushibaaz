@@ -1,22 +1,20 @@
 'use strict';
 
 const RETRY_DELAYS_SECONDS = Object.freeze([120, 300, 600]);
-const MAX_ATTEMPTS = RETRY_DELAYS_SECONDS.length + 1;
 const DISCOVERY_RETRY_DELAY_SECONDS = 120;
 
-// Keep looking for eligible content in the active publishing session.
 const CONTINUOUS_DISCOVERY_STATUSES = new Set([
   'no_recent_feed_candidates',
   'no_feed_candidates_after_safety_filters',
   'no_candidate_passed_measured_velocity_gate',
-  'no_candidate_published_this_cycle'
+  'no_candidate_published_this_cycle',
+  'filo_rejected_candidates_no_success',
+  'rejected_by_filo',
+  'submitted_pending_approval',
+  'submitted_unconfirmed'
 ]);
 
-const SUCCESS_STATUSES = new Set([
-  'submitted_pending_approval',
-  'submitted_unconfirmed',
-  'public_verified'
-]);
+const SUCCESS_STATUSES = new Set(['public_verified', 'published']);
 
 const NON_RETRYABLE_GATE_STATUSES = new Set([
   'cycle_throttled',
@@ -29,17 +27,14 @@ const RETRYABLE_PRE_SUBMISSION_STATUSES = new Set(['failed']);
 
 function hasSubmissionEvidence(report) {
   if (!report || typeof report !== 'object') return false;
+  const status = String(report.status || (report.result && report.result.status) || '');
+  if (SUCCESS_STATUSES.has(status) || CONTINUOUS_DISCOVERY_STATUSES.has(status)) return false;
   const result = report.result && typeof report.result === 'object' ? report.result : {};
-  const discovery = report.discovery && typeof report.discovery === 'object' ? report.discovery : {};
-  const rejections = Array.isArray(discovery.filoRejections) ? discovery.filoRejections : [];
-
   return Boolean(
     report.publicationSubmissionStartedAt ||
     result.submissionStartedAt ||
     (result.publishPayload && result.publishPayload.submissionStartedAt) ||
-    rejections.length ||
-    ['rejected_by_filo', 'retryable_filo_failure', 'filo_rejected_candidates_no_success'].includes(String(report.status || '')) ||
-    SUCCESS_STATUSES.has(String(report.status || ''))
+    status === 'retryable_filo_failure'
   );
 }
 
@@ -54,22 +49,24 @@ function evaluatePublicationRetry(report) {
   }
 
   if (SUCCESS_STATUSES.has(status)) {
-    return { action: 'stop', code: 11, reason: 'publication_submitted_or_verified' };
+    return { action: 'stop', code: 12, reason: 'successful_publication_confirmed_start_next_40_minute_timer' };
   }
 
   if (hasSubmissionEvidence(report)) {
-    return { action: 'stop', code: 10, reason: 'submission_started_do_not_retry_before_account_gap' };
+    return { action: 'stop', code: 10, reason: 'submission_outcome_uncertain_or_platform_throttle_do_not_repeat_blindly' };
   }
 
   if (NON_RETRYABLE_GATE_STATUSES.has(status)) {
-    return { action: 'stop', code: 11, reason: 'publication_gate_blocks_retry' };
+    return { action: 'stop', code: 11, reason: 'publication_gate_blocks_new_submission' };
   }
 
   if (CONTINUOUS_DISCOVERY_STATUSES.has(status)) {
     return {
       action: 'continue_discovery',
       code: 20,
-      reason: 'no_eligible_content_keep_scanning_until_found',
+      reason: status === 'submitted_pending_approval' || status === 'submitted_unconfirmed'
+        ? 'submission_not_public_yet_keep_reconciling_and_searching'
+        : 'no_successful_publication_keep_scanning_until_found',
       retryDelaySeconds: DISCOVERY_RETRY_DELAY_SECONDS,
       unboundedWithinActiveSession: true
     };
@@ -81,7 +78,7 @@ function evaluatePublicationRetry(report) {
       code: 0,
       reason: 'failure_before_any_publish_submission',
       delaysSeconds: RETRY_DELAYS_SECONDS,
-      maxAttempts: MAX_ATTEMPTS
+      retryForeverWithCappedBackoff: true
     };
   }
 
@@ -119,9 +116,9 @@ if (require.main === module) main();
 
 module.exports = {
   RETRY_DELAYS_SECONDS,
-  MAX_ATTEMPTS,
   DISCOVERY_RETRY_DELAY_SECONDS,
   CONTINUOUS_DISCOVERY_STATUSES,
+  SUCCESS_STATUSES,
   hasSubmissionEvidence,
   evaluatePublicationRetry
 };
