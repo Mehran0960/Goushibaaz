@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-30T10:37:27.399Z",
+  "updatedAt": "2026-12-30T10:51:08.619Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -26714,12 +26714,12 @@
         "filo-account"
       ],
       "status": "retry",
-      "attempts": 50,
-      "nextAttemptAt": "2026-12-30T10:41:59.197Z",
+      "attempts": 52,
+      "nextAttemptAt": "2026-12-30T16:51:08.619Z",
       "playlistName": null,
       "playlistId": null,
       "lastError": "filo_edit_write_rejected_http_200",
-      "processedAt": "2026-12-30T04:41:59.197Z"
+      "processedAt": "2026-12-30T10:51:08.619Z"
     },
     {
       "code": "rBiluiw",
@@ -35427,36 +35427,66 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-30T10:10:33.626Z"
+    },
+    {
+      "code": "hsSDOqP",
+      "title": "آهنگ دختر شیرازی _ حسین رضایی _ شیرازی شاد",
+      "description": "آهنگ دختر شیرازی _ حسین رضایی _ شیرازی شاد\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آهنگ دختر شیرازی  _ حسین رضایی  _  شیرازی شاد",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-30T10:50:09.628Z",
+      "createdAtRaw": "1 دقیقه پیش",
+      "priorityMs": 1798627809628,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "assigned",
+      "attempts": 1,
+      "nextAttemptAt": null,
+      "playlistName": "موسیقی",
+      "playlistId": "1733168091823348",
+      "lastError": null,
+      "processedAt": "2026-12-30T10:51:06.441Z"
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T10:37:27.399Z",
-    "result": "no_pending_video",
+    "at": "2026-12-30T10:51:08.619Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": true,
     "accountPagesScanned": 1,
     "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 22,
-    "queuedAfter": 0,
-    "assignedThisRun": 0,
+    "queuedBefore": 23,
+    "queuedAfter": 22,
+    "assignedThisRun": 1,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
     "publicationWindow": {
       "pause": false,
       "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-30T10:49:36.467Z",
-      "remainingMs": 749685,
+      "nextAllowedAt": "2026-12-30T11:30:09.628Z",
+      "remainingMs": 2364723,
       "cadence": {
         "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
+        "status": "daily_limit_reached",
+        "todayCount": 36,
         "maxDaily": 36,
         "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-30T10:09:36.467Z",
-        "nextAllowedAt": "2026-12-30T10:49:36.467Z",
-        "remainingMs": 749685
+        "lastOperationAt": "2026-12-30T10:50:09.628Z",
+        "nextAllowedAt": "2026-12-30T11:30:09.628Z",
+        "remainingMs": 2364723
       }
     },
-    "playlistCount": 30
+    "playlistCount": 30,
+    "lastVideo": {
+      "code": "hsSDOqP",
+      "title": "آهنگ دختر شیرازی _ حسین رضایی _ شیرازی شاد",
+      "playlist": "موسیقی",
+      "status": "assigned",
+      "reason": null
+    },
+    "error": "filo_edit_write_rejected_http_200"
   }
 }
