@@ -113,6 +113,21 @@ assert.equal(disabled.summary.reason, 'account_profile_stale_or_invalid');
 assert.deepEqual(disabled.candidates, ranked,
   'a stale profile must never modify the original publication order');
 
+const viewOnlyProfile = {
+  generatedAt: '2026-12-23T23:00:00.000Z',
+  topics: {
+    comedy: { sampleCount: 12, score: 2, medianPlaysPerHour: 0, medianViewsPerHour: 90, eligibleForRanking: true },
+    tech: { sampleCount: 9, score: 1, medianPlaysPerHour: 0, medianViewsPerHour: 60, eligibleForRanking: true },
+    music: { sampleCount: 30, score: 3, medianPlaysPerHour: 0, medianViewsPerHour: 10, eligibleForRanking: true },
+    weak: { sampleCount: 1, score: 10, medianPlaysPerHour: 0, medianViewsPerHour: 200, eligibleForRanking: false }
+  }
+};
+const viewCore = buildCoreTopicProfile(viewOnlyProfile, now);
+assert.equal(viewCore.enabled, true);
+assert.equal(viewCore.metric, 'median_views_per_hour');
+assert.deepEqual(viewCore.coreTopics, ['comedy'],
+  'measured view growth becomes the secondary audience signal when play rates are absent');
+
 const noPositivePlayProfile = {
   generatedAt: '2026-12-23T23:00:00.000Z',
   topics: {
