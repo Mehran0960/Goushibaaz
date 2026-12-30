@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-02T20:27:46.850Z",
-  "updatedAt": "2026-12-30T08:14:41.423Z",
-  "trendsFetchedAt": "2026-12-30T08:14:02.482Z",
+  "updatedAt": "2026-12-30T08:34:52.813Z",
+  "trendsFetchedAt": "2026-12-30T08:34:26.633Z",
   "trends": [
     {
       "title": "باران",
@@ -11,7 +11,16 @@
       ],
       "traffic": 2000,
       "publishedAt": "Tue, 29 Dec 2026 23:30:00 -0800",
-      "ageHours": 0.7
+      "ageHours": 1.1
+    },
+    {
+      "title": "مرعشی",
+      "keywords": [
+        "مرعشی"
+      ],
+      "traffic": 500,
+      "publishedAt": "Tue, 29 Dec 2026 23:00:00 -0800",
+      "ageHours": 1.6
     },
     {
       "title": "محمدجواد ظریف",
@@ -21,15 +30,6 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 29 Dec 2026 23:20:00 -0800",
-      "ageHours": 0.9
-    },
-    {
-      "title": "مرعشی",
-      "keywords": [
-        "مرعشی"
-      ],
-      "traffic": 200,
-      "publishedAt": "Tue, 29 Dec 2026 23:00:00 -0800",
       "ageHours": 1.2
     },
     {
@@ -41,7 +41,7 @@
       ],
       "traffic": 200,
       "publishedAt": "Tue, 29 Dec 2026 22:50:00 -0800",
-      "ageHours": 1.4
+      "ageHours": 1.7
     },
     {
       "title": "ربات",
@@ -50,7 +50,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 29 Dec 2026 23:50:00 -0800",
-      "ageHours": 0.4
+      "ageHours": 0.7
     },
     {
       "title": "لیگ قهرمانان اروپا",
@@ -61,7 +61,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 29 Dec 2026 23:20:00 -0800",
-      "ageHours": 0.9
+      "ageHours": 1.2
     },
     {
       "title": "عرضه اولیه گلبهار",
@@ -72,7 +72,7 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 29 Dec 2026 21:50:00 -0800",
-      "ageHours": 2.4
+      "ageHours": 2.7
     },
     {
       "title": "هوای کرج",
@@ -82,35 +82,10 @@
       ],
       "traffic": 100,
       "publishedAt": "Tue, 29 Dec 2026 21:50:00 -0800",
-      "ageHours": 2.4
+      "ageHours": 2.7
     }
   ],
   "queries": {
-    "فعالیت شعب کشیک بانک ها در روز تعطیل سه شنبه": {
-      "query": "فعالیت شعب کشیک بانک‌ها در روز تعطیل سه شنبه",
-      "normalized": "فعالیت شعب کشیک بانک ها در روز تعطیل سه شنبه",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 14,
-      "videosSeen": 0,
-      "createdAt": "2026-12-21T08:34:02.982Z",
-      "lastAttemptAt": "2026-12-27T07:54:41.515Z",
-      "lastError": null,
-      "trendTitle": "ساعت کاری بانک ها",
-      "trendTraffic": 100,
-      "trendPublishedAt": "Sat, 26 Dec 2026 19:30:00 -0800",
-      "trendKeywords": [
-        "ساعت",
-        "کاری",
-        "بانک"
-      ],
-      "lastTrendSeenAt": "2026-12-27T08:34:25.400Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-27T07:54:41.515Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-27T07:54:41.515Z"
-    },
     "آلودگی هوای تهران": {
       "query": "آلودگی هوای تهران",
       "normalized": "آلودگی هوای تهران",
@@ -1189,31 +1164,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-27T08:14:48.222Z"
     },
-    "بمب خبری فوتبال آسیا ژاپن می خواهد از afc جدا شود": {
-      "query": "بمب خبری فوتبال آسیا؛ ژاپن می‌خواهد از AFC جدا شود!",
-      "normalized": "بمب خبری فوتبال آسیا ژاپن می خواهد از afc جدا شود",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 5,
-      "videosSeen": 0,
-      "createdAt": "2026-12-27T04:14:17.049Z",
-      "lastAttemptAt": "2026-12-27T08:14:48.222Z",
-      "lastError": null,
-      "trendTitle": "کنفدراسیون فوتبال آسیا",
-      "trendTraffic": 1000,
-      "trendPublishedAt": "Sat, 26 Dec 2026 22:10:00 -0800",
-      "trendKeywords": [
-        "کنفدراسیون",
-        "فوتبال",
-        "آسیا"
-      ],
-      "lastTrendSeenAt": "2026-12-27T08:14:08.422Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-27T08:14:48.222Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-27T08:14:48.222Z"
-    },
     "واریزی ۳ میلیون تومانی بازنشستگان تأمین اجتماعی به کجا رسید": {
       "query": "واریزی ۳ میلیون تومانی بازنشستگان تأمین اجتماعی به کجا رسید؟",
       "normalized": "واریزی ۳ میلیون تومانی بازنشستگان تأمین اجتماعی به کجا رسید",
@@ -1411,31 +1361,6 @@
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-27T08:34:57.429Z"
     },
-    "عضو کمیسیون امنیت ملی آمریکایی ها دیگر تمایلی به استفاده از ظرفیت میانجی ها ندارند مذاکرات جدی میان ایران و آمریکا به بن بست رسیده است باید آمادگی کامل داشته باشیم": {
-      "query": "عضو کمیسیون امنیت ملی: آمریکایی‌ها دیگر تمایلی به استفاده از ظرفیت میانجی‌ها ندارند/ مذاکرات جدی میان ایران و آمریکا به بن بست رسیده است/ باید آمادگی کامل داشته باشیم",
-      "normalized": "عضو کمیسیون امنیت ملی آمریکایی ها دیگر تمایلی به استفاده از ظرفیت میانجی ها ندارند مذاکرات جدی میان ایران و آمریکا به بن بست رسیده است باید آمادگی کامل داشته باشیم",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 4,
-      "videosSeen": 0,
-      "createdAt": "2026-12-27T05:54:08.406Z",
-      "lastAttemptAt": "2026-12-27T08:34:57.429Z",
-      "lastError": null,
-      "trendTitle": "مذاکرات ایران و آمریکا",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 26 Dec 2026 21:20:00 -0800",
-      "trendKeywords": [
-        "مذاکرات",
-        "ایران",
-        "آمریکا"
-      ],
-      "lastTrendSeenAt": "2026-12-27T08:34:25.400Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-27T08:34:57.429Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-27T08:34:57.429Z"
-    },
     "راکاستار گیمز": {
       "query": "راکاستار گیمز",
       "normalized": "راکاستار گیمز",
@@ -1561,33 +1486,6 @@
       "completedAt": "2026-12-27T10:34:33.115Z",
       "refreshOnly": false,
       "lastRefreshAt": "2026-12-27T10:34:33.115Z"
-    },
-    "آغاز ثبت نام بیمه رایگان مادران دارای ۳ فرزند و بیشتر در مناطق روستایی از امروز": {
-      "query": "آغاز ثبت‌نام بیمه رایگان مادران دارای ۳ فرزند و بیشتر در مناطق روستایی از امروز",
-      "normalized": "آغاز ثبت نام بیمه رایگان مادران دارای ۳ فرزند و بیشتر در مناطق روستایی از امروز",
-      "nextPage": 1,
-      "complete": true,
-      "pagesFetched": 3,
-      "videosSeen": 0,
-      "createdAt": "2026-12-27T06:34:18.810Z",
-      "lastAttemptAt": "2026-12-27T07:54:41.520Z",
-      "lastError": null,
-      "trendTitle": "بیمه روستایی مادران سه فرزند",
-      "trendTraffic": 200,
-      "trendPublishedAt": "Sat, 26 Dec 2026 22:10:00 -0800",
-      "trendKeywords": [
-        "بیمه",
-        "روستایی",
-        "مادران",
-        "سه",
-        "فرزند"
-      ],
-      "lastTrendSeenAt": "2026-12-27T08:14:08.422Z",
-      "activeInLatestFeed": false,
-      "termination": "recent_first_pages_refreshed",
-      "completedAt": "2026-12-27T07:54:41.520Z",
-      "refreshOnly": false,
-      "lastRefreshAt": "2026-12-27T07:54:41.520Z"
     },
     "فملی": {
       "query": "فملی",
@@ -14149,7 +14047,7 @@
         "هوای",
         "کرج"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-30T07:34:50.706Z",
@@ -14173,7 +14071,7 @@
         "هوای",
         "کرج"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-30T07:34:50.708Z",
@@ -14313,7 +14211,7 @@
         "هوای",
         "کرج"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-30T07:34:50.708Z",
@@ -15976,7 +15874,7 @@
         "اولیه",
         "گلبهار"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-30T07:34:50.708Z",
@@ -24844,7 +24742,7 @@
         "اولیه",
         "گلبهار"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-30T07:34:50.708Z",
@@ -24869,7 +24767,7 @@
         "اولیه",
         "گلبهار"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "recent_first_pages_refreshed",
       "completedAt": "2026-12-30T07:34:50.708Z",
@@ -25036,12 +24934,12 @@
     "کوین دی بروینه": {
       "query": "کوین دی بروینه",
       "normalized": "کوین دی بروینه",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 6,
-      "videosSeen": 64,
+      "pagesFetched": 11,
+      "videosSeen": 140,
       "createdAt": "2026-12-30T07:14:08.080Z",
-      "lastAttemptAt": "2026-12-30T07:14:38.592Z",
+      "lastAttemptAt": "2026-12-30T08:34:52.496Z",
       "lastError": null,
       "trendTitle": "کوین دی بروینه",
       "trendTraffic": 200,
@@ -25051,20 +24949,22 @@
         "دی",
         "بروینه"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-30T07:14:38.592Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-30T08:34:52.496Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-30T08:34:52.496Z"
     },
     "مقصد غیرمنتظره کوین دی بروینه ستاره بلژیکی در مسیر پاریس": {
       "query": "مقصد غیرمنتظره کوین دی‌بروینه؛ ستاره بلژیکی در مسیر پاریس",
       "normalized": "مقصد غیرمنتظره کوین دی بروینه ستاره بلژیکی در مسیر پاریس",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-30T07:14:08.080Z",
-      "lastAttemptAt": "2026-12-30T07:14:38.592Z",
+      "lastAttemptAt": "2026-12-30T08:34:52.496Z",
       "lastError": null,
       "trendTitle": "کوین دی بروینه",
       "trendTraffic": 200,
@@ -25074,20 +24974,22 @@
         "دی",
         "بروینه"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-30T07:14:38.592Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-30T08:34:52.496Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-30T08:34:52.496Z"
     },
     "غیبت در تمرین جدایی دی بروینه قطعی شد": {
       "query": "غیبت در تمرین: جدایی دی‌بروینه قطعی شد!",
       "normalized": "غیبت در تمرین جدایی دی بروینه قطعی شد",
-      "nextPage": 7,
+      "nextPage": 1,
       "complete": true,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "videosSeen": 0,
       "createdAt": "2026-12-30T07:14:08.080Z",
-      "lastAttemptAt": "2026-12-30T07:14:38.592Z",
+      "lastAttemptAt": "2026-12-30T08:34:52.496Z",
       "lastError": null,
       "trendTitle": "کوین دی بروینه",
       "trendTraffic": 200,
@@ -25097,10 +24999,12 @@
         "دی",
         "بروینه"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
-      "termination": "empty_page",
-      "completedAt": "2026-12-30T07:14:38.592Z"
+      "termination": "recent_first_pages_refreshed",
+      "completedAt": "2026-12-30T08:34:52.496Z",
+      "refreshOnly": false,
+      "lastRefreshAt": "2026-12-30T08:34:52.496Z"
     },
     "مرعشی": {
       "query": "مرعشی",
@@ -25113,12 +25017,12 @@
       "lastAttemptAt": "2026-12-30T07:34:50.713Z",
       "lastError": null,
       "trendTitle": "مرعشی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Tue, 29 Dec 2026 23:00:00 -0800",
       "trendKeywords": [
         "مرعشی"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T07:34:50.713Z"
@@ -25155,12 +25059,12 @@
       "lastAttemptAt": "2026-12-30T07:34:50.713Z",
       "lastError": null,
       "trendTitle": "مرعشی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Tue, 29 Dec 2026 23:00:00 -0800",
       "trendKeywords": [
         "مرعشی"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T07:34:50.713Z"
@@ -25183,7 +25087,7 @@
         "قهرمانان",
         "اروپا"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T07:54:46.557Z"
@@ -25293,7 +25197,7 @@
         "محمدجواد",
         "ظریف"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T07:54:46.566Z"
@@ -25315,7 +25219,7 @@
         "محمدجواد",
         "ظریف"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T07:54:46.566Z"
@@ -25337,7 +25241,7 @@
         "محمدجواد",
         "ظریف"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T07:54:46.566Z"
@@ -25358,7 +25262,7 @@
       "trendKeywords": [
         "باران"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T08:14:40.169Z"
@@ -25379,7 +25283,7 @@
       "trendKeywords": [
         "باران"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T08:14:40.169Z"
@@ -25400,7 +25304,7 @@
       "trendKeywords": [
         "باران"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T08:14:40.169Z"
@@ -25416,12 +25320,12 @@
       "lastAttemptAt": "2026-12-30T08:14:40.169Z",
       "lastError": null,
       "trendTitle": "مرعشی",
-      "trendTraffic": 200,
+      "trendTraffic": 500,
       "trendPublishedAt": "Tue, 29 Dec 2026 23:00:00 -0800",
       "trendKeywords": [
         "مرعشی"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T08:14:40.169Z"
@@ -25442,7 +25346,7 @@
       "trendKeywords": [
         "ربات"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T08:14:40.174Z"
@@ -25465,7 +25369,7 @@
         "قهرمانان",
         "اروپا"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T08:14:40.174Z"
@@ -25488,7 +25392,7 @@
         "قهرمانان",
         "اروپا"
       ],
-      "lastTrendSeenAt": "2026-12-30T08:14:02.915Z",
+      "lastTrendSeenAt": "2026-12-30T08:34:26.828Z",
       "activeInLatestFeed": true,
       "termination": "empty_page",
       "completedAt": "2026-12-30T08:14:40.174Z"
@@ -274109,6 +274013,6 @@
       "lastTrendMatchedAt": "2026-12-30T08:14:40.170Z"
     }
   },
-  "totalPagesFetched": 86926,
-  "totalVideosSeen": 1056646
+  "totalPagesFetched": 86933,
+  "totalVideosSeen": 1056722
 }
