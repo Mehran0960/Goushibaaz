@@ -301,14 +301,18 @@ jobs:
           delays=(0 120 300 600)
           attempt=1
           last_exit=0
-          while [ "$attempt" -le 4 ]; do
-            delay="${delays[$((attempt - 1))]}"
+          discovery_session_started=$SECONDS
+          # Yield cleanly before the 60-minute job timeout so state/ledger persistence
+          # can run; the five-minute watchdog then resumes continuous discovery.
+          discovery_session_budget=2400
+          while true; do
+            delay="${delays[$((attempt - 1))]:-0}"
             if [ "$delay" -gt 0 ]; then
               echo "FILO_RETRY_WAIT attempt=$attempt seconds=$delay"
               sleep "$delay"
             fi
             rm -f out/filo-native-republish.json
-            echo "FILO_PUBLICATION_ATTEMPT attempt=$attempt max_attempts=4"
+            echo "FILO_PUBLICATION_ATTEMPT attempt=$attempt"
             node scripts/filo_native_republish.cjs
             last_exit=$?
             node scripts/filo_publication_retry_policy.cjs out/filo-native-republish.json
@@ -319,6 +323,16 @@ jobs:
                   echo "FILO_RETRY_EXHAUSTED attempts=$attempt"
                   exit "$last_exit"
                 fi
+                attempt=$((attempt + 1))
+                ;;
+              20)
+                elapsed=$((SECONDS - discovery_session_started))
+                if [ $((elapsed + 120)) -ge "$discovery_session_budget" ]; then
+                  echo "FILO_DISCOVERY_YIELD_FOR_CHECKPOINT elapsed_seconds=$elapsed; watchdog_will_resume"
+                  exit 0
+                fi
+                echo "FILO_DISCOVERY_CONTINUES delay_seconds=120 elapsed_seconds=$elapsed"
+                sleep 120
                 attempt=$((attempt + 1))
                 ;;
               10)
