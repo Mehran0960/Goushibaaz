@@ -13,6 +13,8 @@ on:
       - "scripts/test_filo_native_republish.cjs"
       - "scripts/dispatch_filo_native_due.cjs"
       - "scripts/test_dispatch_filo_native_due.cjs"
+      - "scripts/filo_publication_retry_policy.cjs"
+      - "scripts/test_filo_publication_retry_policy.cjs"
       - "scripts/recent_publication.cjs"
       - "scripts/test_recent_publication.cjs"
       - "scripts/pexels_source.cjs"
@@ -288,13 +290,51 @@ jobs:
 
       # The licensed-upload lane has first access to the scheduled slot.
       # Native reposts run afterwards and recheck the same account-wide 40-minute minimum / 36-per-24h guard.
-      - name: Discover Filo videos with native repost permission and publish one
+      - name: Retry Filo publication after safe pre-submission failures
         if: always() && steps.cadence.outputs.due == 'true'
         id: republish
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
           FILO_PASS: ${{ secrets.FILO_PASS }}
-        run: node scripts/filo_native_republish.cjs
+        run: |
+          set +e
+          delays=(0 120 300 600)
+          attempt=1
+          last_exit=0
+          while [ "$attempt" -le 4 ]; do
+            delay="${delays[$((attempt - 1))]}"
+            if [ "$delay" -gt 0 ]; then
+              echo "FILO_RETRY_WAIT attempt=$attempt seconds=$delay"
+              sleep "$delay"
+            fi
+            rm -f out/filo-native-republish.json
+            echo "FILO_PUBLICATION_ATTEMPT attempt=$attempt max_attempts=4"
+            node scripts/filo_native_republish.cjs
+            last_exit=$?
+            node scripts/filo_publication_retry_policy.cjs out/filo-native-republish.json
+            policy_exit=$?
+            case "$policy_exit" in
+              0)
+                if [ "$attempt" -ge 4 ]; then
+                  echo "FILO_RETRY_EXHAUSTED attempts=$attempt"
+                  exit "$last_exit"
+                fi
+                attempt=$((attempt + 1))
+                ;;
+              10)
+                echo "FILO_RETRY_STOP reason=submission_already_started; respect_40_minute_account_gap"
+                exit "$last_exit"
+                ;;
+              11)
+                echo "FILO_RETRY_STOP reason=publication_gate_or_nonretryable_result"
+                exit "$last_exit"
+                ;;
+              *)
+                echo "FILO_RETRY_STOP reason=report_invalid_or_unknown"
+                exit 1
+                ;;
+            esac
+          done
 
       - name: Gate one-time native fallback after all normal sources are empty
         id: empty_slot_fallback_gate
