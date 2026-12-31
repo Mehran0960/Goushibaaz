@@ -105,7 +105,7 @@ const recoveryAfter = {
 };
 assertTitleOnlyChange(recoveryBefore, recoveryAfter, recoveryCorrection.newTitle, { category_id: 21 });
 const badRecoveryAfter = {
-  video: { ...rawVideo, title: recoveryCorrection.newTitle, category_id: 21 },
+  video: { ...recoveryVideoBase, title: recoveryCorrection.newTitle, category_id: 21 },
   model: { ...recoveryPayload, description: 'unintended change' }
 };
 assert.throws(
