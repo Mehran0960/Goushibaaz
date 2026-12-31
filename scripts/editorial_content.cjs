@@ -585,6 +585,42 @@ function fitFiloSourceTitle(value) {
  * Filo titles avoid emoji and put the searchable subject first. The local 20-character
  * floor is deliberately conservative after repeated platform-side short-title rejections.
  */
+function applyEvidenceBasedFiloTitleFrame(title, sourceTitle, sourceContext = '') {
+  const original = String(title || '').trim();
+  if (!original || !/[\u0600-\u06FF]/u.test(original)) return original;
+
+  const evidence = (String(sourceTitle || '') + ' ' + String(sourceContext || ''))
+    .normalize('NFKC').replace(/\s+/gu, ' ').trim();
+
+  // Add a curiosity frame only when the source explicitly documents it.
+  // This remains local-only: no new request, delay, or publishing dependency.
+  const frames = [
+    {
+      evidence: /\b(?:caught\s+on\s+camera|caught\s+on\s+video|camera\s+caught)\b|جلوی\s+دوربین\s+(?:ثبت|ضبط)\s+شد|(?:ثبت|ضبط)\s+شد[^.،؛]{0,24}دوربین/iu,
+      redundantSuffix: /\s*(?:[؛،,:—-]\s*)?(?:(?:این|همین)\s+)?لحظه(?:‌ای)?(?:\s+که)?\s*(?:جلوی\s+دوربین\s+)?(?:ثبت|ضبط)\s+شد\s*$|\s*(?:[؛،,:—-]\s*)?(?:caught\s+on\s+camera|caught\s+on\s+video|camera\s+caught)\s*$/iu,
+      suffix: 'لحظه‌ای که جلوی دوربین ثبت شد'
+    },
+    {
+      evidence: /\b(?:before\s*(?:and|\/|&)\s*after|transformed\s+into|turned\s+into)\b|تفاوت\s+قبل\s+و\s+بعد|قبل\s+و\s+بعد/iu,
+      redundantSuffix: /\s*(?:[؛،,:—-]\s*)?(?:تفاوت\s+)?قبل\s+و\s+بعد(?:\s+(?:از|تعمیر|بازسازی))?\s*$|\s*(?:[؛،,:—-]\s*)?(?:before\s*(?:and|\/|&)\s*after|transformed\s+into|turned\s+into)\s*$/iu,
+      suffix: 'تفاوت قبل و بعد'
+    }
+  ];
+
+  const frame = frames.find(item => item.evidence.test(evidence));
+  if (!frame) return original;
+
+  const core = normalizeFiloTitleText(original)
+    .replace(frame.redundantSuffix, '')
+    .replace(/[؛،,:\s—-]+$/u, '')
+    .trim();
+  if (!core || core.length < 20) return original;
+
+  const candidate = core + '؛ ' + frame.suffix;
+  const checked = validateFiloTitleForSubmit(candidate);
+  return checked.ok ? checked.title : original;
+}
+
 function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbackTitle = '') {
   const structuredTitle = structuredProgramEpisodeTitle(sourceTitle);
   if (structuredTitle) {
@@ -599,7 +635,7 @@ function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbac
   // Keep the existing source-supported fallback precedence.
   if (source && fallback &&
       preferFactualCompactFallback(source, fallback, sourceContext)) {
-    return fallback;
+    return applyEvidenceBasedFiloTitleFrame(fallback, sourceTitle, sourceContext);
   }
 
   // When the source headline is long, repetitive, or otherwise overloaded,
@@ -628,18 +664,18 @@ function buildFiloSourceTitle(sourceTitle, sourceId, sourceContext = '', fallbac
           explicitSourceRewrite ||
           filoTitleScore(editorial) > filoTitleScore(source) ||
           (filoTitleScore(editorial) === filoTitleScore(source) && editorial.length < source.length))) {
-      return editorial;
+      return applyEvidenceBasedFiloTitleFrame(editorial, sourceTitle, sourceContext);
     }
   }
 
-  if (source) return source;
+  if (source) return applyEvidenceBasedFiloTitleFrame(source, sourceTitle, sourceContext);
   // If the original headline cannot safely fit Filo's field, a fallback still
   // needs two concrete facts. A specific source headline takes precedence over
   // conflicting description text even when the headline itself is too long.
   const sourceHasSubject = meaningfulFiloTitleTokens(sourceTitle).length >= 2;
   const fallbackEvidenceContext = sourceHasSubject ? '' : sourceContext;
   if (fallback && fallbackTitleIsSourceSupported(fallback, sourceTitle, fallbackEvidenceContext)) {
-    return fallback;
+    return applyEvidenceBasedFiloTitleFrame(fallback, sourceTitle, sourceContext);
   }
   return '';
 }
