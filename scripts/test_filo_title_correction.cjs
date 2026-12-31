@@ -10,6 +10,8 @@ const {
   metadataWithoutTitle,
   assertTitleOnlyChange,
   assertOriginalRestored,
+  buildTitleCorrectionPayload,
+  buildTitleRollbackPayload,
   isBlockingPublisherRun
 } = require('./filo_title_correction.cjs');
 const { buildFormModel } = require('./filo_card_apply_pilot.cjs');
@@ -51,6 +53,65 @@ assert.equal(planTitleCorrection(gtaEpisodeCorrection.expectedOldTitle, gtaEpiso
 assert.equal(planTitleCorrection(gtaEpisodeCorrection.newTitle, gtaEpisodeCorrection), 'already_correct');
 assert.throws(() => planTitleCorrection('عنوان غیرمنتظره', gtaEpisodeCorrection), /expected_title_mismatch/);
 assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/main', 'MzlUTlN');
+
+
+const recoveryCorrection = resolveTitleCorrection('Rt3BlFd');
+assert.equal(recoveryCorrection.expectedCurrentCategoryId, 0,
+  'the failed transaction left category_id absent/zero in the live edit model');
+assert.equal(recoveryCorrection.restoreCategoryId, 21,
+  'restore the exact pre-transaction category id captured in the encrypted backup snapshot');
+const recoverySnapshot = {
+  id: 901,
+  title: recoveryCorrection.expectedOldTitle,
+  description: 'same description',
+  playlist_id: 12345,
+  category_id: 0,
+  status_id: 1,
+  has_comment: true,
+  allow_download: false,
+  only_in_filo: 0,
+  lat: 0,
+  lng: 0,
+  image_name: '',
+  made_for_kids: false,
+  over18: false,
+  can_republish: false,
+  made_by_me: false,
+  is_republish: false,
+  video_url: 'https://ifilo.net/video/Rt3BlFd',
+  cards: [{ type: 'f', startTime: [0, 0, 12], data: '', position: 1 }],
+  jost_save_cards: false,
+  subtitle_file_name: ''
+};
+const recoveryPayload = buildTitleCorrectionPayload(recoverySnapshot, recoveryCorrection);
+assert.equal(recoveryPayload.title, recoveryCorrection.newTitle);
+assert.equal(recoveryPayload.category_id, 21);
+assert.equal(recoveryPayload.jost_save_cards, true,
+  'the complete model save path must be used to retain category fields');
+assert.deepEqual(recoveryPayload.cards, recoverySnapshot.cards,
+  'the existing card array must be sent unchanged');
+const recoveryRollbackPayload = buildTitleRollbackPayload(recoverySnapshot);
+assert.equal(recoveryRollbackPayload.title, recoverySnapshot.title);
+assert.equal(recoveryRollbackPayload.category_id, 0);
+assert.equal(recoveryRollbackPayload.jost_save_cards, true);
+const recoveryVideoBase = { title: recoverySnapshot.title, category_id: 0 };
+const recoveryBefore = {
+  video: { ...recoveryVideoBase },
+  model: { ...recoverySnapshot }
+};
+const recoveryAfter = {
+  video: { ...recoveryVideoBase, title: recoveryCorrection.newTitle, category_id: 21 },
+  model: { ...recoveryPayload }
+};
+assertTitleOnlyChange(recoveryBefore, recoveryAfter, recoveryCorrection.newTitle, { category_id: 21 });
+const badRecoveryAfter = {
+  video: { ...recoveryVideoBase, title: recoveryCorrection.newTitle, category_id: 21 },
+  model: { ...recoveryPayload, description: 'unintended change' }
+};
+assert.throws(
+  () => assertTitleOnlyChange(recoveryBefore, badRecoveryAfter, recoveryCorrection.newTitle, { category_id: 21 }),
+  /other_metadata_changed/
+);
 
 const auditedBackfills = [
   ['Rt3BlFd', 'کارتون بیبی باس - انیمیشن بی بی باس - قوانین ایمنی راه آهن',
@@ -119,7 +180,7 @@ const rawVideo = {
   subtitle_file_name: ''
 };
 const beforeModel = buildFormModel(rawVideo, false);
-const afterModel = { ...beforeModel, title: TITLE_CORRECTION.newTitle, jost_save_cards: false };
+const afterModel = { ...beforeModel, title: TITLE_CORRECTION.newTitle, jost_save_cards: true };
 const before = { video: rawVideo, model: beforeModel };
 const after = { video: { ...rawVideo, title: TITLE_CORRECTION.newTitle }, model: afterModel };
 

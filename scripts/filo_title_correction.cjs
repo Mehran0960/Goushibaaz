@@ -38,7 +38,9 @@ const TITLE_CORRECTIONS = Object.freeze({
     videoCode: 'Rt3BlFd',
     expectedOldTitle: 'کارتون بیبی باس - انیمیشن بی بی باس - قوانین ایمنی راه آهن',
     newTitle: 'قوانین ایمنی راه‌آهن در کارتون بیبی‌باس',
-    expectedPlaylist: 'فیلم و سریال'
+    expectedPlaylist: 'فیلم و سریال',
+    expectedCurrentCategoryId: 0,
+    restoreCategoryId: 21
   }),
   'OTUkOKJ': Object.freeze({
     repository: 'Mehran0960/Goushibaaz',
@@ -256,11 +258,26 @@ async function putEditModel(request, payload) {
   return body;
 }
 
-function assertTitleOnlyChange(before, after, expectedTitle) {
+function buildTitleCorrectionPayload(snapshot, correction) {
+  const payload = { ...snapshot, title: correction.newTitle, jost_save_cards: true };
+  if (Number.isInteger(correction.restoreCategoryId)) {
+    payload.category_id = correction.restoreCategoryId;
+  }
+  return payload;
+}
+
+function buildTitleRollbackPayload(snapshot) {
+  // Save the complete unchanged card array alongside the form metadata. The
+  // platform's proven card-save path preserves category fields; false can reset them.
+  return { ...snapshot, jost_save_cards: true };
+}
+
+function assertTitleOnlyChange(before, after, expectedTitle, expectedMetadataOverrides = {}) {
   assert.equal(String(after.video.title || '').trim(), expectedTitle, 'title_correction_title_not_persisted');
+  const expectedModel = { ...before.model, ...expectedMetadataOverrides };
   assert.deepStrictEqual(
     metadataWithoutTitle(after.model),
-    metadataWithoutTitle(before.model),
+    metadataWithoutTitle(expectedModel),
     'title_correction_other_metadata_changed'
   );
   assert.deepStrictEqual(after.model.cards, before.model.cards, 'title_correction_cards_changed');
@@ -314,6 +331,10 @@ async function main() {
     const current = await readEditModel(page.request, correction);
     if (current.body.isLockEdit === true) throw new Error('title_correction_video_edit_locked');
     if (Number(current.video.status_id) !== 1) throw new Error('title_correction_video_not_public');
+    if (Number.isInteger(correction.expectedCurrentCategoryId) &&
+        Number(current.model.category_id) !== correction.expectedCurrentCategoryId) {
+      throw new Error('title_correction_current_category_mismatch');
+    }
     if (String(await titleField.inputValue()).trim() !== String(current.video.title || '').trim()) {
       throw new Error('title_correction_visible_form_mismatch');
     }
@@ -338,7 +359,7 @@ async function main() {
     // Recheck the publisher immediately before the single video-edit write.
     await assertPublishersIdle(repository, process.env.GITHUB_TOKEN);
 
-    const updated = { ...snapshot, title: correction.newTitle, jost_save_cards: false };
+    const updated = buildTitleCorrectionPayload(snapshot, correction);
     let writeError = null;
     try {
       await putEditModel(page.request, updated);
@@ -350,7 +371,9 @@ async function main() {
     let verificationError = writeError;
     try {
       verified = await readEditModel(page.request, correction);
-      assertTitleOnlyChange(before, verified, correction.newTitle);
+      const expectedMetadataOverrides = Number.isInteger(correction.restoreCategoryId)
+        ? { category_id: correction.restoreCategoryId } : {};
+      assertTitleOnlyChange(before, verified, correction.newTitle, expectedMetadataOverrides);
       verificationError = null;
     } catch (error) {
       verificationError = error;
@@ -364,7 +387,7 @@ async function main() {
         if (unchanged && writeError) throw writeError;
       }
       try {
-        await putEditModel(page.request, { ...snapshot, jost_save_cards: false });
+        await putEditModel(page.request, buildTitleRollbackPayload(snapshot));
         const restored = await readEditModel(page.request, correction);
         assertOriginalRestored(before, restored);
       } catch (rollbackError) {
@@ -381,7 +404,8 @@ async function main() {
       title: correction.newTitle,
       transactionId,
       encryptedBackupRetained: true,
-      titleOnlyChange: true,
+      titleOnlyChange: !Number.isInteger(correction.restoreCategoryId),
+      restoredCategoryId: Number.isInteger(correction.restoreCategoryId) ? correction.restoreCategoryId : null,
       playlistAssignmentPreserved: true,
       published: false,
       deleted: false
@@ -407,5 +431,7 @@ module.exports = {
   metadataWithoutTitle,
   assertTitleOnlyChange,
   assertOriginalRestored,
-  isBlockingPublisherRun
+  isBlockingPublisherRun,
+  buildTitleCorrectionPayload,
+  buildTitleRollbackPayload
 };
