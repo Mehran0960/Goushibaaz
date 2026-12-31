@@ -157,6 +157,13 @@ async function parseJsonResponse(response, label) {
   return body;
 }
 
+function isBlockingPublisherRun(run) {
+  if (!run || !['queued', 'in_progress'].includes(run.status)) return false;
+  // Pull-request runs execute validation only; the publisher's republish job
+  // is skipped for this event, so they must not lock title-only maintenance.
+  return run.event !== 'pull_request';
+}
+
 async function assertPublishersIdle(repository, token) {
   if (!token) throw new Error('title_correction_github_token_missing');
   const headers = {
@@ -173,7 +180,7 @@ async function assertPublishersIdle(repository, token) {
       const body = await response.json();
       const now = Date.now();
       for (const run of body.workflow_runs || []) {
-        if (!run || !['queued', 'in_progress'].includes(run.status)) continue;
+        if (!isBlockingPublisherRun(run)) continue;
         if (run.status === 'in_progress') {
           throw new Error('title_correction_publisher_active_' + workflow + '_' + run.id);
         }
@@ -399,5 +406,6 @@ module.exports = {
   planTitleCorrection,
   metadataWithoutTitle,
   assertTitleOnlyChange,
-  assertOriginalRestored
+  assertOriginalRestored,
+  isBlockingPublisherRun
 };

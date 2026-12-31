@@ -9,10 +9,23 @@ const {
   planTitleCorrection,
   metadataWithoutTitle,
   assertTitleOnlyChange,
-  assertOriginalRestored
+  assertOriginalRestored,
+  isBlockingPublisherRun
 } = require('./filo_title_correction.cjs');
 const { buildFormModel } = require('./filo_card_apply_pilot.cjs');
 const { validateFiloTitleForSubmit } = require('./editorial_content.cjs');
+
+
+assert.equal(isBlockingPublisherRun({ status: 'in_progress', event: 'schedule' }), true,
+  'a scheduled live publisher run must block title maintenance');
+assert.equal(isBlockingPublisherRun({ status: 'queued', event: 'workflow_dispatch' }), true,
+  'a manually triggered live publisher run must block title maintenance');
+assert.equal(isBlockingPublisherRun({ status: 'in_progress', event: 'pull_request' }), false,
+  'a pull request validation run must not block title maintenance');
+assert.equal(isBlockingPublisherRun({ status: 'queued', event: 'pull_request' }), false,
+  'a queued pull request validation run must not block title maintenance');
+assert.equal(isBlockingPublisherRun({ status: 'completed', event: 'schedule' }), false,
+  'a completed publisher run must not block title maintenance');
 
 assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/main');
 assert.equal(TITLE_CORRECTION.videoCode, 'GzVK0hM');
