@@ -431,5 +431,7 @@ module.exports = {
   metadataWithoutTitle,
   assertTitleOnlyChange,
   assertOriginalRestored,
-  isBlockingPublisherRun
+  isBlockingPublisherRun,
+  buildTitleCorrectionPayload,
+  buildTitleRollbackPayload
 };
