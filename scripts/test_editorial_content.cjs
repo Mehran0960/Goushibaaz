@@ -261,4 +261,37 @@ assert.equal(
   'an overlong source title without a safe clause boundary must not be cut mid-phrase'
 );
 
+
+const caughtOnCameraSource = 'گربه غذا را از میز برداشت؛ لحظه‌ای که جلوی دوربین ثبت شد';
+const caughtOnCameraTitle = 'گربه غذا را از میز برداشت؛ لحظه‌ای که جلوی دوربین ثبت شد';
+assert.equal(
+  buildFiloSourceTitle(caughtOnCameraSource, 'caught-on-camera-01', '', ''),
+  caughtOnCameraTitle,
+  'the witness frame is allowed only when the source explicitly states that the moment was caught on camera'
+);
+assert.equal(validateFiloTitleForSubmit(caughtOnCameraTitle).ok, true);
+
+const beforeAfterTitle = 'بازسازی صندلی آسیب‌دیده؛ تفاوت قبل و بعد';
+assert.equal(
+  buildFiloSourceTitle(
+    'بازسازی صندلی آسیب‌دیده',
+    'before-after-chair-01',
+    'A damaged chair is shown before and after the restoration.',
+    ''
+  ),
+  beforeAfterTitle,
+  'the transformation frame may be added when the source description explicitly documents a before-and-after result'
+);
+assert.equal(validateFiloTitleForSubmit(beforeAfterTitle).ok, true);
+assert.equal(
+  buildFiloSourceTitle(
+    'بازسازی صندلی آسیب‌دیده',
+    'no-before-after-01',
+    'A restored chair is shown.',
+    ''
+  ),
+  'بازسازی صندلی آسیب‌دیده',
+  'no curiosity frame may be invented when the source does not support it'
+);
+
 console.log('EDITORIAL_CONTENT_TESTS_PASSED');

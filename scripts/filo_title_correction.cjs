@@ -32,12 +32,83 @@ const TITLE_CORRECTIONS = Object.freeze({
     expectedOldTitle: 'نیما،نوب سگ قسمت جدید چالش بازی سرگرمی مسابقه',
     newTitle: '«نیما نوب سگ»؛ سرقت از بانک در جی‌تی‌ای ۵',
     expectedPlaylist: 'بازی بازی'
+  }),
+  'Rt3BlFd': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'Rt3BlFd',
+    expectedOldTitle: 'کارتون بیبی باس - انیمیشن بی بی باس - قوانین ایمنی راه آهن',
+    newTitle: 'قوانین ایمنی راه‌آهن در کارتون بیبی‌باس',
+    expectedPlaylist: 'فیلم و سریال'
+  }),
+  'OTUkOKJ': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'OTUkOKJ',
+    expectedOldTitle: 'کارتون پهلوانان در واقعیت کلیپ طنز وایرالی ساخته شده با هوش',
+    newTitle: 'پهلوانان در دنیای واقعی؛ کلیپی طنز با هوش مصنوعی',
+    expectedPlaylist: 'طنز و سرگرمی'
+  }),
+  'Cak0f5H': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'Cak0f5H',
+    expectedOldTitle: 'این ویدیو رو دوست داشتین',
+    newTitle: 'داستان یک گربه با هوش مصنوعی؛ قسمت ۳۶',
+    expectedPlaylist: 'حیوانات'
+  }),
+  'ojpC4tK': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'ojpC4tK',
+    expectedOldTitle: 'بیماری اختاپوس 🎬',
+    newTitle: 'بیماری اختاپوس در انیمیشن باب اسفنجی',
+    expectedPlaylist: 'فیلم و سریال'
+  }),
+  'IqDmh51': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'IqDmh51',
+    expectedOldTitle: 'آهنگ زیبای مادر 🎵',
+    newTitle: 'ترانه‌ای برای تبریک روز مادر',
+    expectedPlaylist: 'مناسبتی'
+  }),
+  'ZtP8M8j': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'ZtP8M8j',
+    expectedOldTitle: 'انیمیشن جدید مورچه',
+    newTitle: 'ماجرای پیک‌نیک مورچه در طبیعت',
+    expectedPlaylist: 'فیلم و سریال'
+  }),
+  'JPfBC3D': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'JPfBC3D',
+    expectedOldTitle: 'جالب و باحال و بامزه و دیدنی و خنده دار از تلاش بی وقفه و نتیجه بخش کودکان برای',
+    newTitle: 'تلاش کودکان برای فوت کردن شمع کیک تولد',
+    expectedPlaylist: 'مناسبتی'
+  }),
+  'HguBxDK': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'HguBxDK',
+    expectedOldTitle: 'به دنیای لحظههای جذاب و دیدنی خوش آمدید',
+    newTitle: 'ترانه «پریزاد» از حجت اشرف‌زاده',
+    expectedPlaylist: 'متفرقه'
+  }),
+  'tDq3CaS': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'tDq3CaS',
+    expectedOldTitle: 'خیلی آهنگش خوبههه',
+    newTitle: 'آهنگ خارجی «Freaked Out»',
+    expectedPlaylist: 'موسیقی'
+  }),
+  '7Z2cZzc': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: '7Z2cZzc',
+    expectedOldTitle: 'پس از ۱۳ سال انتظار',
+    newTitle: 'بازسازی صحنه‌های خاطره‌انگیز با GTA 6',
+    expectedPlaylist: 'نوستالژی'
   })
 });
 const TITLE_CORRECTION = TITLE_CORRECTIONS['GzVK0hM'];
 
 function resolveTitleCorrection(videoCode) {
-  const correction = TITLE_CORRECTIONS[String(videoCode || '').trim()];
+  const correctionKey = String(videoCode || '').trim().replace(/^run-filo-title-correction:/u, '');
+  const correction = TITLE_CORRECTIONS[correctionKey];
   if (!correction) throw new Error('title_correction_video_not_allowlisted');
   return correction;
 }

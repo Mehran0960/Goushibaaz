@@ -12,6 +12,7 @@ const {
   assertOriginalRestored
 } = require('./filo_title_correction.cjs');
 const { buildFormModel } = require('./filo_card_apply_pilot.cjs');
+const { validateFiloTitleForSubmit } = require('./editorial_content.cjs');
 
 assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/main');
 assert.equal(TITLE_CORRECTION.videoCode, 'GzVK0hM');
@@ -37,6 +38,46 @@ assert.equal(planTitleCorrection(gtaEpisodeCorrection.expectedOldTitle, gtaEpiso
 assert.equal(planTitleCorrection(gtaEpisodeCorrection.newTitle, gtaEpisodeCorrection), 'already_correct');
 assert.throws(() => planTitleCorrection('عنوان غیرمنتظره', gtaEpisodeCorrection), /expected_title_mismatch/);
 assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/main', 'MzlUTlN');
+
+const auditedBackfills = [
+  ['Rt3BlFd', 'کارتون بیبی باس - انیمیشن بی بی باس - قوانین ایمنی راه آهن',
+    'قوانین ایمنی راه‌آهن در کارتون بیبی‌باس', 'فیلم و سریال'],
+  ['OTUkOKJ', 'کارتون پهلوانان در واقعیت کلیپ طنز وایرالی ساخته شده با هوش',
+    'پهلوانان در دنیای واقعی؛ کلیپی طنز با هوش مصنوعی', 'طنز و سرگرمی'],
+  ['Cak0f5H', 'این ویدیو رو دوست داشتین',
+    'داستان یک گربه با هوش مصنوعی؛ قسمت ۳۶', 'حیوانات'],
+  ['ojpC4tK', 'بیماری اختاپوس 🎬',
+    'بیماری اختاپوس در انیمیشن باب اسفنجی', 'فیلم و سریال'],
+  ['IqDmh51', 'آهنگ زیبای مادر 🎵',
+    'ترانه‌ای برای تبریک روز مادر', 'مناسبتی'],
+  ['ZtP8M8j', 'انیمیشن جدید مورچه',
+    'ماجرای پیک‌نیک مورچه در طبیعت', 'فیلم و سریال'],
+  ['JPfBC3D', 'جالب و باحال و بامزه و دیدنی و خنده دار از تلاش بی وقفه و نتیجه بخش کودکان برای',
+    'تلاش کودکان برای فوت کردن شمع کیک تولد', 'مناسبتی'],
+  ['HguBxDK', 'به دنیای لحظههای جذاب و دیدنی خوش آمدید',
+    'ترانه «پریزاد» از حجت اشرف‌زاده', 'متفرقه'],
+  ['tDq3CaS', 'خیلی آهنگش خوبههه',
+    'آهنگ خارجی «Freaked Out»', 'موسیقی'],
+  ['7Z2cZzc', 'پس از ۱۳ سال انتظار',
+    'بازسازی صحنه‌های خاطره‌انگیز با GTA 6', 'نوستالژی']
+];
+
+for (const [code, oldTitle, newTitle, playlist] of auditedBackfills) {
+  const correction = resolveTitleCorrection(code);
+  assert.equal(correction.expectedOldTitle, oldTitle, code + ' old title snapshot');
+  assert.equal(correction.newTitle, newTitle, code + ' proposed title');
+  assert.equal(correction.expectedPlaylist, playlist, code + ' playlist guard');
+  assert.equal(planTitleCorrection(oldTitle, correction), 'update', code + ' update plan');
+  assert.equal(planTitleCorrection(newTitle, correction), 'already_correct', code + ' idempotency');
+  assert.equal(validateFiloTitleForSubmit(newTitle).ok, true, code + ' Filo title policy');
+  assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/main', code);
+}
+assert.equal(
+  resolveTitleCorrection('run-filo-title-correction:Rt3BlFd').videoCode,
+  'Rt3BlFd',
+  'the issue command prefix must resolve to one allowlisted video'
+);
+
 
 assert.throws(() => assertAuthorizedTarget('other/repo', 'refs/heads/main'), /repository_not_allowlisted/);
 assert.throws(() => assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/other'), /must_run_on_main/);
