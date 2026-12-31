@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-31T17:31:59.700Z",
+  "updatedAt": "2026-12-31T18:19:02.539Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -36337,11 +36337,12 @@
       "sourceTitle": "كليپ و کارتون و داستان هوش مصنوعی ۱۱",
       "sourceDescription": "",
       "submittedAt": "2026-12-31T16:06:16.920Z",
-      "createdAtRaw": "",
+      "createdAtRaw": "2 ساعت پیش",
       "priorityMs": 1798733176920,
       "sourceOrder": null,
       "sources": [
-        "native-ledger"
+        "native-ledger",
+        "filo-account"
       ],
       "status": "pending",
       "attempts": 0,
@@ -36358,11 +36359,56 @@
       "sourceTitle": "آهنگ کوردی «پیم ئەڵێن فەرمووتە شێتم» | موسیقی کردی",
       "sourceDescription": "",
       "submittedAt": "2026-12-31T16:48:00.092Z",
-      "createdAtRaw": "",
+      "createdAtRaw": "1 ساعت پیش",
       "priorityMs": 1798735680092,
       "sourceOrder": null,
       "sources": [
-        "native-ledger"
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "nextAttemptAt": null,
+      "playlistName": null,
+      "playlistId": null,
+      "lastError": null,
+      "processedAt": null
+    },
+    {
+      "code": "ebhkn8Q",
+      "title": "هنر خط تحریری با نام پرهام",
+      "description": "در این ویدئو شاهد هنرنمایی خیره‌کننده و ظرافت‌های خط تحریری بر روی نام پرهام هستیم که با دقت و عشق نوشته شده است\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "هنر خط تحریری با نام پرهام",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-31T17:36:20.331Z",
+      "createdAtRaw": "نیم ساعت پیش",
+      "priorityMs": 1798738580331,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "nextAttemptAt": null,
+      "playlistName": null,
+      "playlistId": null,
+      "lastError": null,
+      "processedAt": null
+    },
+    {
+      "code": "QXzoDhi",
+      "title": "کوتاه آهنگ ده تا کوچولو روی تخت برای بچه ها",
+      "description": "نوع: ویدیو کوتاه | ده تا کوچولو روی تخت می خوابن و شمارش یاد می گیریم | آهنگ و انیمیشن کودک | آهنگ شمارش، کوچولو، ten in the bed\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "ویدیو کوتاه آهنگ ده تا کوچولو روی تخت برای بچه ها",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-31T18:18:12.900Z",
+      "createdAtRaw": "لحظاتی پیش",
+      "priorityMs": 1798741092900,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger",
+        "filo-account"
       ],
       "status": "pending",
       "attempts": 0,
@@ -36374,22 +36420,40 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-31T17:31:59.700Z",
-    "result": "skipped_publisher_active",
-    "inventoryComplete": false,
-    "accountPagesScanned": 0,
-    "accountRowsSeen": 0,
+    "at": "2026-12-31T18:19:02.539Z",
+    "result": "skipped_publisher_active_before_write",
+    "inventoryComplete": true,
+    "accountPagesScanned": 1,
+    "accountRowsSeen": 24,
     "discoveredCandidates": 0,
-    "queuedBefore": 33,
-    "queuedAfter": 33,
+    "queuedBefore": 35,
+    "queuedAfter": 35,
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
+    "publicationWindow": {
+      "pause": false,
+      "reason": "publication_not_due_yet",
+      "nextAllowedAt": "2026-12-31T18:58:12.900Z",
+      "remainingMs": 2369755,
+      "cadence": {
+        "allowed": false,
+        "status": "publication_cooldown",
+        "todayCount": 35,
+        "maxDaily": 36,
+        "minGapMs": 2400000,
+        "lastOperationAt": "2026-12-31T18:18:01.231Z",
+        "lastSuccessfulPublicationAt": "2026-12-31T18:18:12.900Z",
+        "nextAllowedAt": "2026-12-31T18:58:12.900Z",
+        "remainingMs": 2369755
+      }
+    },
+    "playlistCount": 30,
     "activePublisherRuns": [
       {
-        "id": 53008985374,
-        "status": "in_progress",
-        "createdAt": "2026-12-31T17:31:46Z"
+        "id": 53015732169,
+        "status": "queued",
+        "createdAt": "2026-12-31T18:18:56Z"
       }
     ]
   }
