@@ -1,0 +1,77 @@
+name: Filo read-only title inspector
+
+on:
+  pull_request:
+    paths:
+      - "scripts/filo_title_inspect.cjs"
+      - ".github/workflows/filo-title-inspector.yml"
+  issues:
+    types: [opened]
+
+permissions:
+  contents: read
+  issues: write
+  actions: read
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Install Playwright module used by the shared Filo helpers
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright >/dev/null
+      - name: Validate read-only inspector syntax
+        run: node --check scripts/filo_title_inspect.cjs
+
+  inspect:
+    if: >-
+      github.event_name == 'issues' &&
+      github.event.issue.user.login == 'Mehran0960' &&
+      github.event.issue.title == 'inspect-filo-title:Rt3BlFd' &&
+      github.event.issue.body == 'inspect-filo-title'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Check out the allowlisted main revision
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright >/dev/null
+          npx playwright install --with-deps chromium >/dev/null
+      - name: Inspect live Filo title and metadata without writes
+        env:
+          FILO_USER: ${{ secrets.FILO_USER }}
+          FILO_PASS: ${{ secrets.FILO_PASS }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REF: ${{ github.ref }}
+          FILO_TITLE_INSPECT_CODE: Rt3BlFd
+        run: |
+          test -n "$FILO_USER" && test -n "$FILO_PASS"
+          node scripts/filo_title_inspect.cjs
+      - name: Report the read-only inspection and close the command issue
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body "Read-only Filo inspection completed. No video metadata was written."
+          gh issue close "$ISSUE_NUMBER"
