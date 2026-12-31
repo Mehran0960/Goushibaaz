@@ -94,12 +94,13 @@ const recoveryRollbackPayload = buildTitleRollbackPayload(recoverySnapshot);
 assert.equal(recoveryRollbackPayload.title, recoverySnapshot.title);
 assert.equal(recoveryRollbackPayload.category_id, 0);
 assert.equal(recoveryRollbackPayload.jost_save_cards, true);
+const recoveryVideoBase = { title: recoverySnapshot.title, category_id: 0 };
 const recoveryBefore = {
-  video: { ...rawVideo, title: recoverySnapshot.title, category_id: 0 },
+  video: { ...recoveryVideoBase },
   model: { ...recoverySnapshot }
 };
 const recoveryAfter = {
-  video: { ...rawVideo, title: recoveryCorrection.newTitle, category_id: 21 },
+  video: { ...recoveryVideoBase, title: recoveryCorrection.newTitle, category_id: 21 },
   model: { ...recoveryPayload }
 };
 assertTitleOnlyChange(recoveryBefore, recoveryAfter, recoveryCorrection.newTitle, { category_id: 21 });
