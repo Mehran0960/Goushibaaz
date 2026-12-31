@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2026-12-31T23:10:40.234Z",
+  "updatedAt": "2026-12-31T23:18:29.179Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -36549,45 +36549,47 @@
       "playlistId": "1733168091823348",
       "lastError": null,
       "processedAt": "2026-12-31T23:09:53.595Z"
+    },
+    {
+      "code": "etaFh3i",
+      "title": "آموزش نکات کلیدی و کاربردی",
+      "description": "در این ویدئو قرار است با نکات بسیار مهم و کاربردی آشنا شوید که می‌تواند دیدگاه شما را تغییر دهد. حتما تا انتها تماشا کنید تا چیزی را از دست ندهید!\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "آموزش نکات کلیدی و کاربردی",
+      "sourceDescription": "",
+      "submittedAt": "2026-12-31T23:18:03.713Z",
+      "createdAtRaw": "",
+      "priorityMs": 1798759083713,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "nextAttemptAt": null,
+      "playlistName": null,
+      "playlistId": null,
+      "lastError": null,
+      "processedAt": null
     }
   ],
   "lastRun": {
-    "at": "2026-12-31T23:10:40.234Z",
-    "result": "failed_open_for_publication",
-    "inventoryComplete": true,
-    "accountPagesScanned": 1,
-    "accountRowsSeen": 24,
+    "at": "2026-12-31T23:18:29.179Z",
+    "result": "skipped_publisher_active",
+    "inventoryComplete": false,
+    "accountPagesScanned": 0,
+    "accountRowsSeen": 0,
     "discoveredCandidates": 0,
-    "queuedBefore": 41,
-    "queuedAfter": 22,
-    "assignedThisRun": 19,
+    "queuedBefore": 23,
+    "queuedAfter": 23,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "publicationWindow": {
-      "pause": false,
-      "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2026-12-31T23:16:21.043Z",
-      "remainingMs": 409122,
-      "cadence": {
-        "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
-        "maxDaily": 36,
-        "minGapMs": 2400000,
-        "lastOperationAt": "2026-12-31T22:36:05.986Z",
-        "lastSuccessfulPublicationAt": "2026-12-31T22:36:21.043Z",
-        "nextAllowedAt": "2026-12-31T23:16:21.043Z",
-        "remainingMs": 409122
+    "activePublisherRuns": [
+      {
+        "id": 53054360466,
+        "status": "queued",
+        "createdAt": "2026-12-31T23:18:24Z"
       }
-    },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "sh8e7AZ",
-      "title": "دوبله طنز و هیجان انگیز قسمت های باب اسفنجی",
-      "playlist": "طنز و سرگرمی",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    ]
   }
 }
