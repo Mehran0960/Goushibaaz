@@ -6,10 +6,14 @@ const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
 const { login } = require('./filo_native_republish.cjs');
 const { buildFormModel, normalizeMetadata } = require('./filo_card_apply_pilot.cjs');
+const { buildFiloSourceTitle, validateFiloTitleForSubmit } = require('./editorial_content.cjs');
 
 const BASE = 'https://ifilo.net';
 const VAULT = 'https://filo-card-rollback-vault.m-hoseyni-6966.workers.dev';
 const PLAYLIST_STATE = path.join(__dirname, '..', 'state', 'filo-playlist-assignments.json');
+const NATIVE_STATE = path.join(__dirname, '..', 'state', 'filo-native-republished.json');
+const FULL_INVENTORY_BATCH = 'full-inventory-20270101';
+let inventoryTitleAuditCache = null;
 
 const TITLE_CORRECTIONS = Object.freeze({
   'GzVK0hM': Object.freeze({
@@ -251,15 +255,197 @@ const TITLE_CORRECTION_BATCHES = Object.freeze({
   ])
 });
 
+function buildInventoryTitleAudit() {
+  const nativeState = JSON.parse(fs.readFileSync(NATIVE_STATE, 'utf8'));
+  const playlistState = JSON.parse(fs.readFileSync(PLAYLIST_STATE, 'utf8'));
+  if (!Array.isArray(nativeState.posts) || !Array.isArray(playlistState.videos) ||
+      playlistState.inventoryComplete !== true ||
+      !playlistState.accountScan || !playlistState.accountScan.completedAt) {
+    throw new Error('title_correction_inventory_incomplete');
+  }
+
+  const assignmentByCode = new Map(
+    playlistState.videos
+      .filter(item => item && /^[A-Za-z0-9]{7}$/u.test(String(item.code || '')))
+      .map(item => [String(item.code), item])
+  );
+  const records = new Map();
+  const nativePublic = nativeState.posts.filter(post => post && post.status === 'public_verified');
+
+  for (const post of nativePublic) {
+    const code = String(post.newVideoCode || '').trim();
+    if (!/^[A-Za-z0-9]{7}$/u.test(code)) continue;
+    const assignment = assignmentByCode.get(code) || null;
+    records.set(code, {
+      videoCode: code,
+      currentTitle: String(post.repostTitle || (assignment && assignment.title) || '').trim(),
+      sourceTitle: String(post.sourceTitle || (assignment && assignment.sourceTitle) || '').trim(),
+      sourceContext: [
+        post.repostDescription,
+        assignment && assignment.sourceDescription,
+        assignment && assignment.description
+      ].filter(Boolean).join('\n'),
+      expectedPlaylist: assignment && assignment.status === 'assigned'
+        ? String(assignment.playlistName || '').trim() : '',
+      playlistStatus: assignment ? String(assignment.status || '') : 'missing',
+      inventorySource: 'native-public-ledger',
+      sourceCode: String(post.sourceCode || '')
+    });
+  }
+
+  for (const row of playlistState.videos) {
+    if (!row || !Array.isArray(row.sources) || !row.sources.includes('filo-account')) continue;
+    const code = String(row.code || '').trim();
+    if (!/^[A-Za-z0-9]{7}$/u.test(code) || records.has(code)) continue;
+    records.set(code, {
+      videoCode: code,
+      currentTitle: String(row.title || '').trim(),
+      sourceTitle: String(row.sourceTitle || row.title || '').trim(),
+      sourceContext: [row.sourceDescription, row.description].filter(Boolean).join('\n'),
+      expectedPlaylist: row.status === 'assigned' ? String(row.playlistName || '').trim() : '',
+      playlistStatus: String(row.status || ''),
+      inventorySource: 'filo-account-inventory',
+      sourceCode: ''
+    });
+  }
+
+  const safeCandidates = [];
+  const manualReview = [];
+  const waitingPlaylist = [];
+  const acceptable = [];
+  const reviewedItems = [];
+  const dynamicCorrections = Object.create(null);
+
+  for (const item of records.values()) {
+    const currentTitle = item.currentTitle;
+    const sourceTitle = item.sourceTitle || currentTitle;
+    const currentCheck = validateFiloTitleForSubmit(currentTitle);
+    const proposedTitle = buildFiloSourceTitle(
+      sourceTitle,
+      item.sourceCode || item.videoCode,
+      item.sourceContext,
+      currentTitle
+    );
+    const proposedCheck = proposedTitle ? validateFiloTitleForSubmit(proposedTitle) : null;
+    const staticTarget = Object.prototype.hasOwnProperty.call(TITLE_CORRECTIONS, item.videoCode);
+
+    let reviewStatus = 'acceptable';
+    let reason = 'current_title_passes_policy_and_no_better_source_supported_rewrite';
+    if (staticTarget) {
+      reviewStatus = 'preapproved_static_target';
+      reason = 'already_in_manually_audited_correction_allowlist';
+    } else if (proposedTitle && proposedTitle !== currentTitle && proposedCheck && proposedCheck.ok) {
+      if (item.playlistStatus === 'assigned' && item.expectedPlaylist) {
+        reviewStatus = 'safe_source_backed_candidate';
+        reason = currentCheck.ok
+          ? 'source_supported_editorial_rewrite_improves_existing_title'
+          : 'current_title_fails_policy_and_source_supports_replacement';
+        const correction = Object.freeze({
+          repository: 'Mehran0960/Goushibaaz',
+          videoCode: item.videoCode,
+          expectedOldTitle: currentTitle,
+          newTitle: proposedCheck.title,
+          expectedPlaylist: item.expectedPlaylist,
+          inventorySource: item.inventorySource,
+          sourceTitle
+        });
+        dynamicCorrections[item.videoCode] = correction;
+        safeCandidates.push({
+          videoCode: item.videoCode,
+          expectedOldTitle: currentTitle,
+          newTitle: proposedCheck.title,
+          expectedPlaylist: item.expectedPlaylist,
+          inventorySource: item.inventorySource,
+          reason
+        });
+      } else {
+        reviewStatus = 'waiting_for_playlist_confirmation';
+        reason = 'source_supported_rewrite_exists_but_playlist_assignment_is_not_confirmed';
+        waitingPlaylist.push({
+          videoCode: item.videoCode,
+          currentTitle,
+          proposedTitle: proposedCheck.title,
+          playlistStatus: item.playlistStatus,
+          inventorySource: item.inventorySource
+        });
+      }
+    } else if (!currentCheck.ok) {
+      reviewStatus = 'manual_review_required';
+      reason = proposedTitle
+        ? 'generated_replacement_did_not_pass_title_policy'
+        : 'source_metadata_does_not_support_a_safe_replacement';
+      manualReview.push({
+        videoCode: item.videoCode,
+        currentTitle,
+        sourceTitle,
+        sourceContext: item.sourceContext,
+        inventorySource: item.inventorySource,
+        reason
+      });
+    } else {
+      acceptable.push(item.videoCode);
+    }
+
+    reviewedItems.push({
+      videoCode: item.videoCode,
+      currentTitle,
+      proposedTitle: proposedTitle && proposedTitle !== currentTitle ? proposedTitle : null,
+      reviewStatus,
+      reason,
+      playlistStatus: item.playlistStatus,
+      expectedPlaylist: item.expectedPlaylist || null,
+      inventorySource: item.inventorySource
+    });
+  }
+
+  const report = {
+    generatedAt: new Date().toISOString(),
+    method: 'repository native public ledger + complete Filo account inventory snapshot; every write rechecks live Filo data',
+    inventoryComplete: true,
+    accountScan: playlistState.accountScan,
+    nativePublicVerifiedCount: nativePublic.length,
+    uniqueInventoryCount: records.size,
+    reviewedCount: reviewedItems.length,
+    policyAcceptableCount: acceptable.length,
+    safeSourceBackedCandidateCount: safeCandidates.length,
+    waitingForPlaylistConfirmationCount: waitingPlaylist.length,
+    manualReviewRequiredCount: manualReview.length,
+    staticAllowlistCount: Object.keys(TITLE_CORRECTIONS).length,
+    safeCandidates,
+    waitingPlaylist,
+    manualReview,
+    items: reviewedItems
+  };
+
+  return {
+    ...report,
+    correctionsByCode: dynamicCorrections,
+    report
+  };
+}
+
+function getInventoryTitleAudit() {
+  if (!inventoryTitleAuditCache) inventoryTitleAuditCache = buildInventoryTitleAudit();
+  return inventoryTitleAuditCache;
+}
+
 function resolveTitleCorrection(videoCode) {
   const correctionKey = String(videoCode || '').trim().replace(/^run-filo-title-correction:/u, '');
-  const correction = TITLE_CORRECTIONS[correctionKey];
+  const correction = TITLE_CORRECTIONS[correctionKey] ||
+    getInventoryTitleAudit().correctionsByCode[correctionKey];
   if (!correction) throw new Error('title_correction_video_not_allowlisted');
   return correction;
 }
 
 function resolveTitleCorrectionBatch(batchId) {
   const key = String(batchId || '').trim().replace(/^run-filo-title-correction:/u, '');
+  if (key === FULL_INVENTORY_BATCH) {
+    const audit = getInventoryTitleAudit();
+    return [...new Set([
+      ...Object.keys(TITLE_CORRECTIONS),
+      ...audit.safeCandidates.map(item => item.videoCode)
+    ])];
+  }
   const batch = TITLE_CORRECTION_BATCHES[key];
   return batch ? [...batch] : null;
 }
@@ -322,7 +508,7 @@ async function assertPublishersIdle(repository, token) {
     Accept: 'application/vnd.github+json',
     'X-GitHub-Api-Version': '2022-11-28'
   };
-  for (const workflow of ['filo-native-republish.yml', 'publish-approved-video-to-filo.yml']) {
+  for (const workflow of ['filo-native-republish.yml', 'publish-approved-video-to-filo.yml', 'filo-playlist-assigner.yml']) {
     for (const status of ['queued', 'in_progress']) {
       const url = 'https://api.github.com/repos/' + repository +
         '/actions/workflows/' + workflow + '/runs?status=' + status + '&per_page=100';
@@ -583,6 +769,29 @@ async function main() {
   if (repository !== 'Mehran0960/Goushibaaz') throw new Error('title_correction_repository_not_allowlisted');
   if (process.env.GITHUB_REF !== 'refs/heads/main') throw new Error('title_correction_must_run_on_main');
 
+  const fullInventoryAudit = requestedKey === FULL_INVENTORY_BATCH
+    ? getInventoryTitleAudit() : null;
+  if (fullInventoryAudit) {
+    const outputDirectory = path.join(__dirname, '..', 'out');
+    fs.mkdirSync(outputDirectory, { recursive: true });
+    fs.writeFileSync(
+      path.join(outputDirectory, 'filo-title-review-audit.json'),
+      JSON.stringify(fullInventoryAudit.report, null, 2),
+      'utf8'
+    );
+    console.log('FILO_TITLE_REVIEW_AUDIT', JSON.stringify({
+      inventoryComplete: fullInventoryAudit.inventoryComplete,
+      nativePublicVerifiedCount: fullInventoryAudit.nativePublicVerifiedCount,
+      uniqueInventoryCount: fullInventoryAudit.uniqueInventoryCount,
+      reviewedCount: fullInventoryAudit.reviewedCount,
+      policyAcceptableCount: fullInventoryAudit.policyAcceptableCount,
+      safeSourceBackedCandidateCount: fullInventoryAudit.safeSourceBackedCandidateCount,
+      waitingForPlaylistConfirmationCount: fullInventoryAudit.waitingForPlaylistConfirmationCount,
+      manualReviewRequiredCount: fullInventoryAudit.manualReviewRequiredCount,
+      accountScanCompletedAt: fullInventoryAudit.accountScan.completedAt
+    }));
+  }
+
   const results = [];
   let stoppedByPublisher = false;
   for (const videoCode of targetCodes) {
@@ -611,6 +820,13 @@ async function main() {
     alreadyCorrect: results.filter(item => item.result === 'already_correct').length,
     failed: results.filter(item => item.result === 'failed').length,
     stoppedByPublisher,
+    inventoryAudit: fullInventoryAudit ? {
+      uniqueInventoryCount: fullInventoryAudit.uniqueInventoryCount,
+      reviewedCount: fullInventoryAudit.reviewedCount,
+      safeSourceBackedCandidateCount: fullInventoryAudit.safeSourceBackedCandidateCount,
+      waitingForPlaylistConfirmationCount: fullInventoryAudit.waitingForPlaylistConfirmationCount,
+      manualReviewRequiredCount: fullInventoryAudit.manualReviewRequiredCount
+    } : null,
     results
   };
   console.log('FILO_TITLE_CORRECTION_BATCH_RESULT', JSON.stringify(summary));
@@ -629,6 +845,7 @@ module.exports = {
   TITLE_CORRECTION_BATCHES,
   resolveTitleCorrection,
   resolveTitleCorrectionBatch,
+  buildInventoryTitleAudit,
   assertAuthorizedTarget,
   planTitleCorrection,
   metadataWithoutTitle,
