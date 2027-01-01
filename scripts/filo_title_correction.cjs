@@ -285,7 +285,7 @@ function buildInventoryTitleAudit() {
         assignment && assignment.sourceDescription,
         assignment && assignment.description
       ].filter(Boolean).join('\n'),
-      expectedPlaylist: assignment && assignment.status === 'assigned'
+      expectedPlaylist: assignment && ['assigned', 'already_correct'].includes(assignment.status)
         ? String(assignment.playlistName || '').trim() : '',
       playlistStatus: assignment ? String(assignment.status || '') : 'missing',
       inventorySource: 'native-public-ledger',
@@ -302,7 +302,7 @@ function buildInventoryTitleAudit() {
       currentTitle: String(row.title || '').trim(),
       sourceTitle: String(row.sourceTitle || row.title || '').trim(),
       sourceContext: [row.sourceDescription, row.description].filter(Boolean).join('\n'),
-      expectedPlaylist: row.status === 'assigned' ? String(row.playlistName || '').trim() : '',
+      expectedPlaylist: ['assigned', 'already_correct'].includes(row.status) ? String(row.playlistName || '').trim() : '',
       playlistStatus: String(row.status || ''),
       inventorySource: 'filo-account-inventory',
       sourceCode: ''
@@ -335,7 +335,7 @@ function buildInventoryTitleAudit() {
       reviewStatus = 'preapproved_static_target';
       reason = 'already_in_manually_audited_correction_allowlist';
     } else if (proposedTitle && proposedTitle !== currentTitle && proposedCheck && proposedCheck.ok) {
-      if (item.playlistStatus === 'assigned' && item.expectedPlaylist) {
+      if (['assigned', 'already_correct'].includes(item.playlistStatus) && item.expectedPlaylist) {
         reviewStatus = 'safe_source_backed_candidate';
         reason = currentCheck.ok
           ? 'source_supported_editorial_rewrite_improves_existing_title'
@@ -479,7 +479,7 @@ function readPlaylistState(correction = TITLE_CORRECTION) {
   const entry = Array.isArray(state.videos)
     ? state.videos.find(item => item && item.code === correction.videoCode)
     : null;
-  if (!entry || entry.status !== 'assigned' || entry.playlistName !== correction.expectedPlaylist) {
+  if (!entry || !['assigned', 'already_correct'].includes(entry.status) || entry.playlistName !== correction.expectedPlaylist) {
     throw new Error('title_correction_video_not_confirmed_in_playlist_backfill');
   }
   return entry;
