@@ -10,6 +10,11 @@ on:
       - ".github/workflows/filo-one-video-title-correction.yml"
   issues:
     types: [opened]
+  workflow_run:
+    workflows:
+      - Filo native authorized republisher
+      - Manual verified-license short-video publisher for Filo
+    types: [completed]
 
 concurrency:
   group: filo-title-maintenance-${{ github.event_name == 'issues' && 'account' || github.run_id }}
@@ -45,23 +50,25 @@ jobs:
 
   apply:
     if: >-
-      github.event_name == 'issues' &&
-      github.event.issue.user.login == 'Mehran0960' &&
-      (github.event.issue.title == 'run-filo-title-correction:GzVK0hM' ||
-       github.event.issue.title == 'run-filo-title-correction:viQ2U2C' ||
-       github.event.issue.title == 'run-filo-title-correction:MzlUTlN' ||
-       github.event.issue.title == 'run-filo-title-correction:Rt3BlFd' ||
-       github.event.issue.title == 'run-filo-title-correction:OTUkOKJ' ||
-       github.event.issue.title == 'run-filo-title-correction:Cak0f5H' ||
-       github.event.issue.title == 'run-filo-title-correction:ojpC4tK' ||
-       github.event.issue.title == 'run-filo-title-correction:IqDmh51' ||
-       github.event.issue.title == 'run-filo-title-correction:ZtP8M8j' ||
-       github.event.issue.title == 'run-filo-title-correction:JPfBC3D' ||
-       github.event.issue.title == 'run-filo-title-correction:HguBxDK' ||
-       github.event.issue.title == 'run-filo-title-correction:tDq3CaS' ||
-       github.event.issue.title == 'run-filo-title-correction:7Z2cZzc' ||
-       github.event.issue.title == 'run-filo-title-correction:backfill-20270101') &&
-      github.event.issue.body == 'run-filo-title-correction'
+      (github.event_name == 'issues' &&
+       github.event.issue.user.login == 'Mehran0960' &&
+       (github.event.issue.title == 'run-filo-title-correction:GzVK0hM' ||
+        github.event.issue.title == 'run-filo-title-correction:viQ2U2C' ||
+        github.event.issue.title == 'run-filo-title-correction:MzlUTlN' ||
+        github.event.issue.title == 'run-filo-title-correction:Rt3BlFd' ||
+        github.event.issue.title == 'run-filo-title-correction:OTUkOKJ' ||
+        github.event.issue.title == 'run-filo-title-correction:Cak0f5H' ||
+        github.event.issue.title == 'run-filo-title-correction:ojpC4tK' ||
+        github.event.issue.title == 'run-filo-title-correction:IqDmh51' ||
+        github.event.issue.title == 'run-filo-title-correction:ZtP8M8j' ||
+        github.event.issue.title == 'run-filo-title-correction:JPfBC3D' ||
+        github.event.issue.title == 'run-filo-title-correction:HguBxDK' ||
+        github.event.issue.title == 'run-filo-title-correction:tDq3CaS' ||
+        github.event.issue.title == 'run-filo-title-correction:7Z2cZzc' ||
+        github.event.issue.title == 'run-filo-title-correction:backfill-20270101') &&
+       github.event.issue.body == 'run-filo-title-correction') ||
+      (github.event_name == 'workflow_run' &&
+       github.event.workflow_run.event != 'pull_request')
     runs-on: ubuntu-latest
     timeout-minutes: 45
     permissions:
@@ -95,13 +102,14 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           GITHUB_REF: ${{ github.ref }}
-          FILO_TITLE_CORRECTION_CODE: ${{ github.event.issue.title }}
+          FILO_TITLE_CORRECTION_CODE: ${{ github.event_name == 'issues' && github.event.issue.title || 'run-filo-title-correction:backfill-20270101' }}
+          FILO_TITLE_CORRECTION_MAX_SAVES: ${{ github.event_name == 'workflow_run' && '1' || '0' }}
         run: |
           test -n "$FILO_USER" && test -n "$FILO_PASS"
           test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
           node scripts/filo_title_correction.cjs
       - name: Confirm and close the one-off command issue
-        if: success()
+        if: success() && github.event_name == 'issues'
         env:
           GH_TOKEN: ${{ github.token }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
