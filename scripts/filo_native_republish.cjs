@@ -7396,11 +7396,15 @@ async function main() {
         // skip. Never submit unsafe flags, but do not terminate the 40-minute minimum publication cycle:
         // continue immediately to the next eligible source while preserving cadence.
         check.publishAttempt = 'blocked_before_submission_candidate_skipped';
-        check.gate = 'audience_flags_not_safely_applicable_to_request';
-        check.retryOnNextScheduledRun = true;
-        check.publishError = (attemptResult.publishPayload &&
+        const candidateGuardFailures = attemptResult.publishPayload &&
           Array.isArray(attemptResult.publishPayload.guardFailures)
-          ? attemptResult.publishPayload.guardFailures.join(',')
+          ? attemptResult.publishPayload.guardFailures : [];
+        check.gate = candidateGuardFailures.includes('thumbnail_frame_missing_or_invalid')
+          ? 'thumbnail_not_visually_usable'
+          : 'publish_request_not_safely_rewritable';
+        check.retryOnNextScheduledRun = true;
+        check.publishError = (candidateGuardFailures.length
+          ? candidateGuardFailures.join(',')
           : 'publish_request_not_safely_rewritable').slice(0, 220);
         continue;
       }
