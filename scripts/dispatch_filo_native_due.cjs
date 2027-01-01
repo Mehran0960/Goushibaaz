@@ -13,6 +13,10 @@ function evaluateWatchdogDecision({
   staleQueuedRunMs = DEFAULT_STALE_QUEUED_RUN_MS
 } = {}) {
   const runs = Array.isArray(workflowRuns) ? workflowRuns : [];
+  // The PR trigger runs validation only; its publisher job is explicitly skipped.
+  // Exclude PR runs from both active-run locking and last-cycle timing, otherwise a
+  // long CI checkout/test can block or postpone the real scheduled publisher.
+  const publisherRuns = runs.filter(run => run && run.event !== 'pull_request');
   const now = Number.isFinite(Number(nowMs)) ? Number(nowMs) : Date.now();
   const staleQueuedAfterMs = Math.max(
     60 * 1000,
@@ -21,7 +25,7 @@ function evaluateWatchdogDecision({
   const activeRuns = [];
   const ignoredStaleQueuedRunIds = [];
 
-  for (const run of runs) {
+  for (const run of publisherRuns) {
     if (!run) continue;
     const status = String(run.status || '');
     if (status === 'in_progress') {
@@ -55,7 +59,7 @@ function evaluateWatchdogDecision({
     };
   }
 
-  const latestRun = runs
+  const latestRun = publisherRuns
     .filter(run => run && Number.isFinite(Date.parse(run.created_at || '')))
     .sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at))[0] || null;
   const latestStartedAt = latestRun ? Date.parse(latestRun.created_at) : null;
