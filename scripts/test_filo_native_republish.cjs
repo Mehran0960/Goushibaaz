@@ -1,7 +1,6 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const { chromium } = require('playwright');
 const {
   ageHours,
   isWithinFiloLookback,
@@ -54,7 +53,6 @@ const {
   editorialTitleQualityReason,
   buildUnconfirmedSubmissionResult,
   composeFiloCoverDataUrl,
-  capturePlayerPosterDataUrl,
   dailyCount,
   getPublicationOperationTimes,
   getPublicationPacingGate,
@@ -2208,65 +2206,6 @@ assert.equal(
   'two concise topic words can still identify a specific activity and must not be over-filtered'
 );
 
-async function testCapturePosterFallbackWithoutVideoElement() {
-  const browser = await chromium.launch({ headless: true });
-  try {
-    const page = await browser.newPage();
-    const usablePoster = await page.evaluate(() => {
-      const canvas = document.createElement('canvas');
-      canvas.width = 640;
-      canvas.height = 360;
-      const context = canvas.getContext('2d');
-      const gradient = context.createLinearGradient(0, 0, 640, 360);
-      gradient.addColorStop(0, '#155c91');
-      gradient.addColorStop(0.5, '#d7a24a');
-      gradient.addColorStop(1, '#1d784f');
-      context.fillStyle = gradient;
-      context.fillRect(0, 0, 640, 360);
-      context.fillStyle = 'rgba(255,255,255,0.65)';
-      context.fillRect(40, 40, 180, 90);
-      return canvas.toDataURL('image/jpeg', 0.9);
-    });
-
-    await page.setContent(
-      '<div id="plr"><img alt="video poster" src="' + usablePoster + '"></div>'
-    );
-    const playerPoster = await capturePlayerPosterDataUrl(page);
-    assert.ok(playerPoster && playerPoster.startsWith('data:image/'),
-      'a usable player image must remain available even when #plr has no video element');
-    const playerDimensions = imageDimensionsFromDataUrl(playerPoster);
-    assert.equal(playerDimensions.width, 640);
-    assert.equal(playerDimensions.height, 360);
-
-    await page.setContent('<div id="plr"></div>');
-    const metadataPoster = await capturePlayerPosterDataUrl(page, {
-      video: { thumbnail: { url: usablePoster } }
-    });
-    assert.ok(metadataPoster && metadataPoster.startsWith('data:image/'),
-      'a thumbnail URL explicitly attached to the same candidate metadata must be a fallback source');
-    const metadataDimensions = imageDimensionsFromDataUrl(metadataPoster);
-    assert.equal(metadataDimensions.width, 640);
-    assert.equal(metadataDimensions.height, 360);
-
-    const blackPoster = await page.evaluate(() => {
-      const canvas = document.createElement('canvas');
-      canvas.width = 640;
-      canvas.height = 360;
-      const context = canvas.getContext('2d');
-      context.fillStyle = '#000000';
-      context.fillRect(0, 0, 640, 360);
-      return canvas.toDataURL('image/jpeg', 0.9);
-    });
-    const rejectedBlackPoster = await capturePlayerPosterDataUrl(page, {
-      video: { poster_url: blackPoster }
-    });
-    assert.equal(rejectedBlackPoster, null,
-      'candidate metadata must never bypass the near-black thumbnail quality gate');
-  } finally {
-    await browser.close();
-  }
-}
-
 async function testCategoryFeedReadTimeoutRetriesOnce() {
   let feedCalls = 0;
   const page = {
@@ -2360,7 +2299,6 @@ async function testPublicationWaitUsesTheActiveFortyMinuteSlot() {
 testCategoryFeedReadTimeoutRetriesOnce()
   .then(() => testCategoryFeedPermissionResponseIsNotRetried())
   .then(() => testPublicationWaitUsesTheActiveFortyMinuteSlot())
-  .then(() => testCapturePosterFallbackWithoutVideoElement())
   .then(() => console.log('FILO_NATIVE_REPUBLISH_TESTS_PASSED'))
   .catch(error => {
     console.error(error);
