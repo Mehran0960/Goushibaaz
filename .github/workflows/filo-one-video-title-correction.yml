@@ -17,7 +17,7 @@ on:
     types: [completed]
 
 concurrency:
-  group: filo-title-maintenance-${{ github.event_name == 'issues' && 'account' || github.run_id }}
+  group: filo-title-maintenance-${{ github.event_name == 'pull_request' && github.run_id || 'account' }}
   cancel-in-progress: false
 
 permissions:
