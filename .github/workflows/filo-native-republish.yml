@@ -237,10 +237,9 @@ jobs:
           fi
 
       - name: Independently search Persian trend-led open-license sources and publish one eligible video
-        if: false
         # Disabled: the native authorized republisher is the only Filo publication route.
+        if: false
         id: external_publish
-        if: steps.external_due.outputs.due == 'true'
         continue-on-error: true
         env:
           FILO_USER: ${{ secrets.FILO_USER }}
