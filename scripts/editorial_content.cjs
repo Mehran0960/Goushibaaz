@@ -423,6 +423,24 @@ function normalizeFiloTitleText(value) {
     .trim();
 }
 
+// Remove only a small, known set of generic add-on phrases that have appeared
+// at the end of source titles. Keep the original unchanged unless the remaining
+// headline is still long enough and names at least two distinct subject terms.
+const KNOWN_EDITORIAL_APPENDIX_PATTERN =
+  /\s+(?:[0-9۰-۹]{2,}\s*[-–—]\s*)?(?:(?:ترفند(?:ها|های)?\s+و\s+)?راهکار(?:ها|های)?|خبر(?:های)?\s+مهم|اخبار\s+مهم)\s*$/u;
+
+function trimKnownEditorialAppendix(value) {
+  const normalized = normalizeFiloTitleText(value);
+  const trimmed = normalized
+    .replace(KNOWN_EDITORIAL_APPENDIX_PATTERN, '')
+    .replace(/[،؛:,\-—–]+\s*$/u, '')
+    .trim();
+  if (trimmed === normalized) return normalized;
+  if (trimmed.length < 20) return normalized;
+  if (new Set(meaningfulFiloTitleTokens(trimmed)).size < 2) return normalized;
+  return trimmed;
+}
+
 function filoTitleIsUsable(value) {
   const normalized = normalizeFiloTitleText(value);
   if (normalized.length < 20) return false;
@@ -441,7 +459,7 @@ function filoTitleIsUsable(value) {
  * It normalizes the final value but never truncates an overlong title or invents facts.
  */
 function validateFiloTitleForSubmit(value) {
-  const title = normalizeFiloTitleText(value);
+  const title = trimKnownEditorialAppendix(value);
   const length = title.length;
   if (!title) return { ok: false, title: '', length: 0, reason: 'title_empty_after_normalization' };
   if (length < 20 || length > FILO_TITLE_LIMIT) {
@@ -563,7 +581,7 @@ function preferFactualCompactFallback(sourceTitle, fallbackTitle, sourceContext)
 }
 
 function fitFiloSourceTitle(value) {
-  let title = normalizeFiloTitleText(value);
+  let title = trimKnownEditorialAppendix(value);
   if (!title) return '';
   if (title.length > FILO_TITLE_LIMIT) {
     const prefix = title.slice(0, FILO_TITLE_LIMIT);
@@ -732,4 +750,4 @@ function appendFiloCallToAction(description, maxChars = 1100) {
   return [fallbackBody, FILO_STANDARD_CTA].filter(Boolean).join('\n\n');
 }
 
-module.exports = { looksRelevant, persianTitle, persianFiloTitle, fitShortTitle, buildFiloSourceTitle, structuredProgramEpisodeTitle, hasStructuredProgramEpisodeFormat, validateFiloTitleForSubmit, appendFiloCallToAction, hasStackedGenericPraise, isSpecificRegionalMusicTitle, regionalMusicRewriteTitle, FILO_STANDARD_CTA };
+module.exports = { looksRelevant, persianTitle, persianFiloTitle, fitShortTitle, buildFiloSourceTitle, structuredProgramEpisodeTitle, hasStructuredProgramEpisodeFormat, validateFiloTitleForSubmit, trimKnownEditorialAppendix, appendFiloCallToAction, hasStackedGenericPraise, isSpecificRegionalMusicTitle, regionalMusicRewriteTitle, FILO_STANDARD_CTA };
