@@ -2,22 +2,56 @@
 
 const WORKFLOW_FILE = 'filo-native-republish.yml';
 const DEFAULT_MINIMUM_INTERVAL_MS = 4 * 60 * 1000;
+// Match the playlist safety guard: a queued run older than the 60-minute job timeout
+// plus recovery margin is treated as an abandoned GitHub queue entry, not active work.
+const DEFAULT_STALE_QUEUED_RUN_MS = 2 * 60 * 60 * 1000;
 
 function evaluateWatchdogDecision({
   workflowRuns = [],
   nowMs = Date.now(),
-  minimumIntervalMs = DEFAULT_MINIMUM_INTERVAL_MS
+  minimumIntervalMs = DEFAULT_MINIMUM_INTERVAL_MS,
+  staleQueuedRunMs = DEFAULT_STALE_QUEUED_RUN_MS
 } = {}) {
   const runs = Array.isArray(workflowRuns) ? workflowRuns : [];
-  const activeRuns = runs.filter(run =>
-    run && ['queued', 'in_progress'].includes(String(run.status || ''))
+  const now = Number.isFinite(Number(nowMs)) ? Number(nowMs) : Date.now();
+  const staleQueuedAfterMs = Math.max(
+    60 * 1000,
+    Number(staleQueuedRunMs) || DEFAULT_STALE_QUEUED_RUN_MS
   );
+  const activeRuns = [];
+  const ignoredStaleQueuedRunIds = [];
+
+  for (const run of runs) {
+    if (!run) continue;
+    const status = String(run.status || '');
+    if (status === 'in_progress') {
+      activeRuns.push(run);
+      continue;
+    }
+    if (status !== 'queued') continue;
+
+    const createdAt = Date.parse(run.created_at || '');
+    // Missing or future timestamps remain blocking: fail closed rather than risk
+    // starting another publisher when GitHub's queue state is ambiguous.
+    if (!Number.isFinite(createdAt) || createdAt > now) {
+      activeRuns.push(run);
+      continue;
+    }
+
+    const ageMs = now - createdAt;
+    if (ageMs <= staleQueuedAfterMs) {
+      activeRuns.push(run);
+    } else if (run.id !== undefined) {
+      ignoredStaleQueuedRunIds.push(run.id);
+    }
+  }
 
   if (activeRuns.length) {
     return {
       shouldDispatch: false,
       reason: 'native_run_already_active',
-      activeRunIds: activeRuns.map(run => run.id).filter(value => value !== undefined)
+      activeRunIds: activeRuns.map(run => run.id).filter(value => value !== undefined),
+      ignoredStaleQueuedRunIds
     };
   }
 
@@ -25,7 +59,7 @@ function evaluateWatchdogDecision({
     .filter(run => run && Number.isFinite(Date.parse(run.created_at || '')))
     .sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at))[0] || null;
   const latestStartedAt = latestRun ? Date.parse(latestRun.created_at) : null;
-  const elapsedMs = latestStartedAt === null ? null : Number(nowMs) - latestStartedAt;
+  const elapsedMs = latestStartedAt === null ? null : now - latestStartedAt;
   const minInterval = Math.max(0, Number(minimumIntervalMs) || 0);
 
   if (elapsedMs !== null && elapsedMs < minInterval) {
@@ -34,7 +68,8 @@ function evaluateWatchdogDecision({
       reason: 'native_cycle_started_recently',
       latestRunId: latestRun.id ?? null,
       elapsedMs,
-      minimumIntervalMs: minInterval
+      minimumIntervalMs: minInterval,
+      ignoredStaleQueuedRunIds
     };
   }
 
@@ -43,7 +78,8 @@ function evaluateWatchdogDecision({
     reason: latestRun ? 'native_cycle_is_overdue' : 'no_native_run_found',
     latestRunId: latestRun ? latestRun.id ?? null : null,
     elapsedMs,
-    minimumIntervalMs: minInterval
+    minimumIntervalMs: minInterval,
+    ignoredStaleQueuedRunIds
   };
 }
 
@@ -123,5 +159,6 @@ if (require.main === module) {
 module.exports = {
   WORKFLOW_FILE,
   DEFAULT_MINIMUM_INTERVAL_MS,
+  DEFAULT_STALE_QUEUED_RUN_MS,
   evaluateWatchdogDecision
 };
