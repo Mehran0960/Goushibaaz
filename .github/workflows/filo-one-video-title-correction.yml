@@ -7,15 +7,13 @@ on:
       - "scripts/test_filo_title_correction.cjs"
       - "scripts/editorial_content.cjs"
       - "scripts/test_editorial_content.cjs"
+      - "scripts/filo_title_maintenance_coordinator.cjs"
+      - "scripts/test_filo_title_maintenance_coordinator.cjs"
       - ".github/workflows/filo-one-video-title-correction.yml"
+      - ".github/workflows/filo-title-maintenance-coordinator.yml"
   issues:
     types: [opened]
-  workflow_run:
-    workflows:
-      - Filo native authorized republisher
-      - Manual verified-license short-video publisher for Filo
-      - Filo Playlist Assignment
-    types: [completed]
+  workflow_dispatch: {}
 
 concurrency:
   group: filo-title-maintenance-${{ github.event_name == 'pull_request' && github.run_id || 'account' }}
@@ -45,12 +43,16 @@ jobs:
         run: |
           node --check scripts/filo_title_correction.cjs
           node --check scripts/test_filo_title_correction.cjs
+          node --check scripts/filo_title_maintenance_coordinator.cjs
+          node --check scripts/test_filo_title_maintenance_coordinator.cjs
           node --check scripts/editorial_content.cjs
           node scripts/test_editorial_content.cjs
+          node scripts/test_filo_title_maintenance_coordinator.cjs
           node scripts/test_filo_title_correction.cjs
 
   apply:
     if: >-
+      (github.event_name == 'workflow_dispatch') ||
       (github.event_name == 'issues' &&
        github.event.issue.user.login == 'Mehran0960' &&
        (github.event.issue.title == 'run-filo-title-correction:GzVK0hM' ||
@@ -67,9 +69,7 @@ jobs:
         github.event.issue.title == 'run-filo-title-correction:tDq3CaS' ||
         github.event.issue.title == 'run-filo-title-correction:7Z2cZzc' ||
         github.event.issue.title == 'run-filo-title-correction:backfill-20270101') &&
-       github.event.issue.body == 'run-filo-title-correction') ||
-      (github.event_name == 'workflow_run' &&
-       github.event.workflow_run.event != 'pull_request')
+       github.event.issue.body == 'run-filo-title-correction')
     runs-on: ubuntu-latest
     timeout-minutes: 360
     permissions:

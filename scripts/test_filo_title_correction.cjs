@@ -72,10 +72,15 @@ assert.ok(inventoryAudit.safeCandidates.every(item =>
   validateFiloTitleForSubmit(item.newTitle).ok
 ), 'every automatically eligible candidate must have a valid evidence-based title and confirmed playlist');
 const fullInventoryCodes = resolveTitleCorrectionBatch('full-inventory-20270101');
-assert.ok(fullInventoryCodes.length >= Object.keys(TITLE_CORRECTIONS).length,
-  'the full inventory batch must include all manually audited static targets');
+assert.equal(fullInventoryCodes.length, inventoryAudit.safeCandidates.length,
+  'the full inventory queue must contain exactly the currently safe, still-pending candidates');
+assert.deepEqual(new Set(fullInventoryCodes), new Set(inventoryAudit.safeCandidates.map(item => item.videoCode)),
+  'the full inventory queue must be rebuilt from safe candidates only');
 assert.equal(new Set(fullInventoryCodes).size, fullInventoryCodes.length,
   'the full inventory correction batch must not contain duplicate video codes');
+assert.ok(fullInventoryCodes.every(code =>
+  !inventoryAudit.items.some(item => item.videoCode === code && item.reviewStatus === 'already_correct')
+), 'already-correct static targets must not consume later idle windows');
 for (const candidate of inventoryAudit.safeCandidates) {
   assert.ok(fullInventoryCodes.includes(candidate.videoCode));
   assert.equal(resolveTitleCorrection(candidate.videoCode).newTitle, candidate.newTitle);
