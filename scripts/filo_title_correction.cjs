@@ -104,7 +104,7 @@ const TITLE_CORRECTIONS = Object.freeze({
     expectedOldTitle: 'پس از ۱۳ سال انتظار',
     newTitle: 'بازسازی صحنه‌های خاطره‌انگیز با GTA 6',
     expectedPlaylist: 'نوستالژی'
-  })
+  }),
   'RtGr844': Object.freeze({
     repository: 'Mehran0960/Goushibaaz',
     videoCode: 'RtGr844',
