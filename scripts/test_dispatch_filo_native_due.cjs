@@ -118,4 +118,43 @@ assert.equal(futureQueuedDecision.shouldDispatch, false,
   'future-dated queued entries must fail closed');
 assert.deepEqual(futureQueuedDecision.activeRunIds, [74]);
 
+
+const pullRequestValidationDoesNotBlockPublisher = evaluateWatchdogDecision({
+  nowMs: now,
+  workflowRuns: [
+    {
+      id: 81,
+      status: 'in_progress',
+      event: 'pull_request',
+      created_at: new Date(now - 60 * 1000).toISOString()
+    }
+  ]
+});
+assert.equal(pullRequestValidationDoesNotBlockPublisher.shouldDispatch, true,
+  'a PR validation run with a skipped publisher job must not block native recovery');
+assert.equal(pullRequestValidationDoesNotBlockPublisher.reason, 'no_native_run_found');
+
+const pullRequestTimestampDoesNotResetPublisherCadence = evaluateWatchdogDecision({
+  nowMs: now,
+  workflowRuns: [
+    {
+      id: 82,
+      status: 'completed',
+      event: 'workflow_dispatch',
+      head_branch: 'main',
+      created_at: new Date(now - 5 * 60 * 1000).toISOString()
+    },
+    {
+      id: 83,
+      status: 'in_progress',
+      event: 'pull_request',
+      head_branch: 'fix/ci-only-change',
+      created_at: new Date(now - 30 * 1000).toISOString()
+    }
+  ]
+});
+assert.equal(pullRequestTimestampDoesNotResetPublisherCadence.shouldDispatch, true,
+  'a recent PR validation must not reset the four-minute publisher watchdog interval');
+assert.equal(pullRequestTimestampDoesNotResetPublisherCadence.latestRunId, 82);
+
 console.log('FILO_NATIVE_WATCHDOG_TESTS_PASSED');
