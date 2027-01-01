@@ -4383,7 +4383,6 @@ async function capturePlayerPosterDataUrl(page) {
 }
 
 async function captureVideoFrameDataUrl(page) {
- const candidates=[];
  const canvasFrame=await page.locator('#plr video').first().evaluate(video=>{
   if(!video||video.readyState<2||!video.videoWidth||!video.videoHeight)return null;
   try{
@@ -4397,22 +4396,44 @@ async function captureVideoFrameDataUrl(page) {
    return dataUrl&&dataUrl.startsWith('data:image/')?dataUrl:null;
   }catch{return null;}
  }).catch(()=>null);
- if(canvasFrame)candidates.push({dataUrl:canvasFrame,source:'video_canvas'});
- const screenshot=await page.locator('#plr video').first()
-  .screenshot({type:'jpeg',quality:90,timeout:7000}).catch(()=>null);
- if(screenshot&&screenshot.length>1200){
-  candidates.push({dataUrl:'data:image/jpeg;base64,'+screenshot.toString('base64'),source:'video_element_screenshot'});
- }
- const poster=await capturePlayerPosterDataUrl(page);
- if(poster)candidates.push({dataUrl:poster,source:'player_poster'});
  let lastQuality=null;
- for(const candidate of candidates){
-  const quality=await inspectThumbnailFrameDataUrl(page,candidate.dataUrl).catch(()=>null);
+ if(canvasFrame){
+  const quality=await inspectThumbnailFrameDataUrl(page,canvasFrame).catch(()=>null);
   lastQuality=quality;
   if(thumbnailFrameQualityIsAcceptable(quality)){
    return {
-    dataUrl:candidate.dataUrl,
-    source:candidate.source,
+    dataUrl:canvasFrame,
+    source:'video_canvas',
+    quality,
+    score:thumbnailFrameQualityScore(quality)
+   };
+  }
+ }else{
+  // Screenshot is a last-resort capture path only when the decoded video canvas is unavailable.
+  const screenshot=await page.locator('#plr video').first()
+   .screenshot({type:'jpeg',quality:90,timeout:7000}).catch(()=>null);
+  if(screenshot&&screenshot.length>1200){
+   const screenshotDataUrl='data:image/jpeg;base64,'+screenshot.toString('base64');
+   const quality=await inspectThumbnailFrameDataUrl(page,screenshotDataUrl).catch(()=>null);
+   lastQuality=quality;
+   if(thumbnailFrameQualityIsAcceptable(quality)){
+    return {
+     dataUrl:screenshotDataUrl,
+     source:'video_element_screenshot',
+     quality,
+     score:thumbnailFrameQualityScore(quality)
+    };
+   }
+  }
+ }
+ const poster=await capturePlayerPosterDataUrl(page);
+ if(poster){
+  const quality=await inspectThumbnailFrameDataUrl(page,poster).catch(()=>null);
+  lastQuality=quality;
+  if(thumbnailFrameQualityIsAcceptable(quality)){
+   return {
+    dataUrl:poster,
+    source:'player_poster',
     quality,
     score:thumbnailFrameQualityScore(quality)
    };
@@ -4423,7 +4444,7 @@ async function captureVideoFrameDataUrl(page) {
   source:null,
   quality:lastQuality,
   score:null,
-  reason:candidates.length?'thumbnail_frame_near_black_or_unreadable':'player_frame_and_poster_unavailable'
+  reason:lastQuality?'thumbnail_frame_near_black_or_unreadable':'player_frame_and_poster_unavailable'
  };
 }
 
