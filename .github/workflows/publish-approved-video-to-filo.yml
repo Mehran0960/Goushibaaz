@@ -12,6 +12,8 @@ concurrency:
 
 jobs:
   publish:
+    if: false
+    # Disabled: native authorized republisher is the sole Filo publisher.
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

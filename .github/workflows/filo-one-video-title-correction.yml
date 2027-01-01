@@ -1,4 +1,4 @@
-name: Filo one-video title correction
+name: Filo one-video title correction (paused)
 
 on:
   pull_request:
@@ -7,13 +7,7 @@ on:
       - "scripts/test_filo_title_correction.cjs"
       - "scripts/editorial_content.cjs"
       - "scripts/test_editorial_content.cjs"
-      - "scripts/filo_title_maintenance_coordinator.cjs"
-      - "scripts/test_filo_title_maintenance_coordinator.cjs"
       - ".github/workflows/filo-one-video-title-correction.yml"
-      - ".github/workflows/filo-title-maintenance-coordinator.yml"
-  issues:
-    types: [opened]
-  workflow_dispatch: {}
 
 concurrency:
   group: filo-title-maintenance-${{ github.event_name == 'pull_request' && github.run_id || 'account' }}
@@ -51,25 +45,8 @@ jobs:
           node scripts/test_filo_title_correction.cjs
 
   apply:
-    if: >-
-      (github.event_name == 'workflow_dispatch') ||
-      (github.event_name == 'issues' &&
-       github.event.issue.user.login == 'Mehran0960' &&
-       (github.event.issue.title == 'run-filo-title-correction:GzVK0hM' ||
-        github.event.issue.title == 'run-filo-title-correction:viQ2U2C' ||
-        github.event.issue.title == 'run-filo-title-correction:MzlUTlN' ||
-        github.event.issue.title == 'run-filo-title-correction:Rt3BlFd' ||
-        github.event.issue.title == 'run-filo-title-correction:OTUkOKJ' ||
-        github.event.issue.title == 'run-filo-title-correction:Cak0f5H' ||
-        github.event.issue.title == 'run-filo-title-correction:ojpC4tK' ||
-        github.event.issue.title == 'run-filo-title-correction:IqDmh51' ||
-        github.event.issue.title == 'run-filo-title-correction:ZtP8M8j' ||
-        github.event.issue.title == 'run-filo-title-correction:JPfBC3D' ||
-        github.event.issue.title == 'run-filo-title-correction:HguBxDK' ||
-        github.event.issue.title == 'run-filo-title-correction:tDq3CaS' ||
-        github.event.issue.title == 'run-filo-title-correction:7Z2cZzc' ||
-        github.event.issue.title == 'run-filo-title-correction:backfill-20270101') &&
-       github.event.issue.body == 'run-filo-title-correction')
+    if: false
+    # Title edits are paused while the native publisher is restored.
     runs-on: ubuntu-latest
     timeout-minutes: 360
     permissions:

@@ -1,17 +1,7 @@
-name: Filo title maintenance coordinator
+name: Filo title maintenance coordinator (paused)
 
 on:
-  # Reliable fallback: retry independently even when a completion event is missed.
-  schedule:
-    - cron: "*/5 * * * *"
-  # Fast path: wake immediately after a publisher or playlist assignment completes.
-  workflow_run:
-    workflows:
-      - Filo native authorized republisher
-      - Manual verified-license short-video publisher for Filo
-      - Filo Playlist Assignment
-    types: [completed]
-  workflow_dispatch: {}
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -23,6 +13,7 @@ concurrency:
 
 jobs:
   coordinate:
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
