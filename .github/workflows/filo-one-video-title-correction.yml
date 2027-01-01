@@ -14,6 +14,7 @@ on:
     workflows:
       - Filo native authorized republisher
       - Manual verified-license short-video publisher for Filo
+      - Filo Playlist Assignment
     types: [completed]
 
 concurrency:
@@ -91,7 +92,7 @@ jobs:
           npm init -y >/dev/null
           npm install --no-save playwright >/dev/null
           npx playwright install --with-deps chromium >/dev/null
-      - name: Test the exact one-video correction before using credentials
+      - name: Validate the complete inventory audit and title-correction transactions before editing
         run: |
           node --check scripts/filo_title_correction.cjs
           node scripts/test_filo_title_correction.cjs
@@ -102,12 +103,20 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           GITHUB_REF: ${{ github.ref }}
-          FILO_TITLE_CORRECTION_CODE: ${{ github.event_name == 'issues' && github.event.issue.title || 'run-filo-title-correction:backfill-20270101' }}
+          FILO_TITLE_CORRECTION_CODE: ${{ github.event_name == 'issues' && github.event.issue.title || 'run-filo-title-correction:full-inventory-20270101' }}
 
         run: |
           test -n "$FILO_USER" && test -n "$FILO_PASS"
           test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
           node scripts/filo_title_correction.cjs
+      - name: Save the complete title review report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: filo-title-review-${{ github.run_id }}
+          path: out/filo-title-review-audit.json
+          if-no-files-found: warn
+          retention-days: 30
       - name: Confirm and close the one-off command issue
         if: success() && github.event_name == 'issues'
         env:

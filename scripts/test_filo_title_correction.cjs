@@ -7,6 +7,8 @@ const {
   TITLE_CORRECTION_BATCHES,
   resolveTitleCorrection,
   resolveTitleCorrectionBatch,
+  buildInventoryTitleAudit,
+  extractLiveInventoryPage,
   assertAuthorizedTarget,
   planTitleCorrection,
   metadataWithoutTitle,
@@ -32,6 +34,53 @@ assert.equal(isBlockingPublisherRun({ status: 'completed', event: 'schedule' }),
   'a completed publisher run must not block title maintenance');
 
 // Historical maintenance is intentionally unlimited per safe idle window.
+
+const inventoryAudit = buildInventoryTitleAudit();
+const livePageWithTopLevelItems = extractLiveInventoryPage({
+  items: [
+    { video_code: 'Abc1234', title: 'عنوان زندهٔ نمونه', message: 'شرح نمونه' },
+    { videoCode: 'Def5678', title: 'عنوان دوم', description: 'شرح دوم' },
+    { video_code: 'bad', title: 'شناسه نامعتبر' }
+  ],
+  has_more_load: 1
+});
+assert.equal(livePageWithTopLevelItems.hasMore, true);
+assert.equal(livePageWithTopLevelItems.rows.length, 3);
+assert.deepEqual(livePageWithTopLevelItems.items, [
+  { videoCode: 'Abc1234', title: 'عنوان زندهٔ نمونه', description: 'شرح نمونه' },
+  { videoCode: 'Def5678', title: 'عنوان دوم', description: 'شرح دوم' }
+]);
+const livePageWithNestedItems = extractLiveInventoryPage({
+  data: {
+    items: [{ video_code: 'Ghi9012', title: 'عنوان صفحه بعد', message: 'شرح' }],
+    has_more_load: false
+  }
+});
+assert.equal(livePageWithNestedItems.hasMore, false);
+assert.equal(livePageWithNestedItems.items[0].videoCode, 'Ghi9012');
+
+assert.equal(inventoryAudit.inventoryComplete, true,
+  'the full title review requires a completed Filo account inventory snapshot');
+assert.ok(inventoryAudit.uniqueInventoryCount >= 1000,
+  'the title review must cover the full historical account inventory');
+assert.equal(inventoryAudit.reviewedCount, inventoryAudit.uniqueInventoryCount,
+  'every unique video in the inventory must receive a title review status');
+assert.ok(inventoryAudit.nativePublicVerifiedCount >= 1000,
+  'the published native ledger must be included in the review');
+assert.ok(inventoryAudit.safeCandidates.every(item =>
+  item.expectedOldTitle && item.newTitle && item.expectedPlaylist &&
+  validateFiloTitleForSubmit(item.newTitle).ok
+), 'every automatically eligible candidate must have a valid evidence-based title and confirmed playlist');
+const fullInventoryCodes = resolveTitleCorrectionBatch('full-inventory-20270101');
+assert.ok(fullInventoryCodes.length >= Object.keys(TITLE_CORRECTIONS).length,
+  'the full inventory batch must include all manually audited static targets');
+assert.equal(new Set(fullInventoryCodes).size, fullInventoryCodes.length,
+  'the full inventory correction batch must not contain duplicate video codes');
+for (const candidate of inventoryAudit.safeCandidates) {
+  assert.ok(fullInventoryCodes.includes(candidate.videoCode));
+  assert.equal(resolveTitleCorrection(candidate.videoCode).newTitle, candidate.newTitle);
+  assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/main', candidate.videoCode);
+}
 
 assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/main');
 assert.equal(TITLE_CORRECTION.videoCode, 'GzVK0hM');
