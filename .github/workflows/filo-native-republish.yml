@@ -216,7 +216,8 @@ jobs:
 
       - name: Evaluate independent catalog discovery and licensed-source publication windows
         id: external_due
-        if: always() && steps.cadence.outcome == 'success'
+        if: false
+        # Native-only recovery: the licensed external-source lane must not consume or delay Filo publication slots.
         env:
           FILO_ENABLE_ORIGINAL_PUZZLE_FALLBACK: "false"
         run: node scripts/filo_external_ingest_due.cjs
