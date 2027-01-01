@@ -139,6 +139,18 @@ assert.equal(thumbnailFrameQualityIsAcceptable({
 }), false, 'a nearly uniform black frame must be rejected even when image dimensions are valid');
 assert.equal(thumbnailFrameQualityIsAcceptable({
   sampleCount: 144,
+  meanLuminance: 1.56,
+  darkPixelRatio: 0.986,
+  luminanceStdDev: 12.73
+}), false, 'the exact near-black screenshot measured in the public Filo run report must be rejected despite codec noise');
+assert.equal(thumbnailFrameQualityIsAcceptable({
+  sampleCount: 144,
+  meanLuminance: 8.5,
+  darkPixelRatio: 0.97,
+  luminanceStdDev: 18
+}), false, 'a near-black image cannot pass only because compression noise raises variance');
+assert.equal(thumbnailFrameQualityIsAcceptable({
+  sampleCount: 144,
   meanLuminance: 11,
   darkPixelRatio: 0.70,
   luminanceStdDev: 21
