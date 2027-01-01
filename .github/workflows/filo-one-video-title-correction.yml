@@ -70,7 +70,7 @@ jobs:
       (github.event_name == 'workflow_run' &&
        github.event.workflow_run.event != 'pull_request')
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 360
     permissions:
       contents: read
       issues: write
@@ -103,7 +103,7 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
           GITHUB_REF: ${{ github.ref }}
           FILO_TITLE_CORRECTION_CODE: ${{ github.event_name == 'issues' && github.event.issue.title || 'run-filo-title-correction:backfill-20270101' }}
-          FILO_TITLE_CORRECTION_MAX_SAVES: ${{ github.event_name == 'workflow_run' && '1' || '0' }}
+
         run: |
           test -n "$FILO_USER" && test -n "$FILO_PASS"
           test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
