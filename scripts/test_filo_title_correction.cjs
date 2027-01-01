@@ -8,6 +8,7 @@ const {
   resolveTitleCorrection,
   resolveTitleCorrectionBatch,
   buildInventoryTitleAudit,
+  extractLiveInventoryPage,
   assertAuthorizedTarget,
   planTitleCorrection,
   metadataWithoutTitle,
@@ -35,6 +36,29 @@ assert.equal(isBlockingPublisherRun({ status: 'completed', event: 'schedule' }),
 // Historical maintenance is intentionally unlimited per safe idle window.
 
 const inventoryAudit = buildInventoryTitleAudit();
+const livePageWithTopLevelItems = extractLiveInventoryPage({
+  items: [
+    { video_code: 'Abc1234', title: 'عنوان زندهٔ نمونه', message: 'شرح نمونه' },
+    { videoCode: 'Def5678', title: 'عنوان دوم', description: 'شرح دوم' },
+    { video_code: 'bad', title: 'شناسه نامعتبر' }
+  ],
+  has_more_load: 1
+});
+assert.equal(livePageWithTopLevelItems.hasMore, true);
+assert.equal(livePageWithTopLevelItems.rows.length, 3);
+assert.deepEqual(livePageWithTopLevelItems.items, [
+  { videoCode: 'Abc1234', title: 'عنوان زندهٔ نمونه', description: 'شرح نمونه' },
+  { videoCode: 'Def5678', title: 'عنوان دوم', description: 'شرح دوم' }
+]);
+const livePageWithNestedItems = extractLiveInventoryPage({
+  data: {
+    items: [{ video_code: 'Ghi9012', title: 'عنوان صفحه بعد', message: 'شرح' }],
+    has_more_load: false
+  }
+});
+assert.equal(livePageWithNestedItems.hasMore, false);
+assert.equal(livePageWithNestedItems.items[0].videoCode, 'Ghi9012');
+
 assert.equal(inventoryAudit.inventoryComplete, true,
   'the full title review requires a completed Filo account inventory snapshot');
 assert.ok(inventoryAudit.uniqueInventoryCount >= 1000,
