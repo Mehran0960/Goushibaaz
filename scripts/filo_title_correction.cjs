@@ -408,7 +408,11 @@ async function putEditModel(request, payload) {
 }
 
 function buildTitleCorrectionPayload(snapshot, correction) {
-  const payload = { ...snapshot, title: correction.newTitle, jost_save_cards: true };
+  // Filo's frontend uses jost_save_cards=true only for the card-editor's
+  // specialized save action. Normal metadata edits (including title) must
+  // leave it false, otherwise the API may acknowledge the request while
+  // persisting only the cards branch and silently ignoring the title.
+  const payload = { ...snapshot, title: correction.newTitle, jost_save_cards: false };
   if (Number.isInteger(correction.restoreCategoryId)) {
     payload.category_id = correction.restoreCategoryId;
   }
@@ -416,9 +420,9 @@ function buildTitleCorrectionPayload(snapshot, correction) {
 }
 
 function buildTitleRollbackPayload(snapshot) {
-  // Save the complete unchanged card array alongside the form metadata. The
-  // platform's proven card-save path preserves category fields; false can reset them.
-  return { ...snapshot, jost_save_cards: true };
+  // Rollback is also a normal metadata-form save, not a card-editor save.
+  // Keep the full cards array unchanged while selecting the ordinary save branch.
+  return { ...snapshot, jost_save_cards: false };
 }
 
 function assertTitleOnlyChange(before, after, expectedTitle, expectedMetadataOverrides = {}) {
