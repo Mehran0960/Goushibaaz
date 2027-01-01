@@ -471,9 +471,46 @@ function buildInventoryTitleAudit(liveInventory = null) {
       reviewStatus = 'not_present_in_live_public_inventory';
       reason = 'snapshot_or_native_ledger_entry_not_visible_in_current_public_video_list';
       absentFromLive.push(item.videoCode);
+    } else if (staticTarget && currentTitle === TITLE_CORRECTIONS[item.videoCode].newTitle) {
+      reviewStatus = 'already_correct';
+      reason = 'preapproved_title_already_matches_live_account';
+      acceptable.push(item.videoCode);
+    } else if (staticTarget && currentTitle !== TITLE_CORRECTIONS[item.videoCode].expectedOldTitle) {
+      reviewStatus = 'manual_review_required';
+      reason = 'live_title_differs_from_preapproved_original_title';
+      manualReview.push({
+        videoCode: item.videoCode,
+        currentTitle,
+        sourceTitle,
+        sourceContext: item.sourceContext,
+        inventorySource: item.inventorySource,
+        reason
+      });
     } else if (staticTarget) {
-      reviewStatus = 'preapproved_static_target';
-      reason = 'already_in_manually_audited_correction_allowlist';
+      if (['assigned', 'already_correct'].includes(item.playlistStatus) &&
+          item.expectedPlaylist && item.playlistId) {
+        reviewStatus = 'preapproved_static_target';
+        reason = 'exact_original_title_and_confirmed_playlist_match_allowlist';
+        safeCandidates.push({
+          videoCode: item.videoCode,
+          expectedOldTitle: currentTitle,
+          newTitle: TITLE_CORRECTIONS[item.videoCode].newTitle,
+          expectedPlaylist: item.expectedPlaylist,
+          inventorySource: item.inventorySource,
+          reason,
+          staticAllowlist: true
+        });
+      } else {
+        reviewStatus = 'waiting_for_playlist_confirmation';
+        reason = 'preapproved_title_waiting_for_confirmed_playlist_assignment';
+        waitingPlaylist.push({
+          videoCode: item.videoCode,
+          currentTitle,
+          proposedTitle: TITLE_CORRECTIONS[item.videoCode].newTitle,
+          playlistStatus: item.playlistStatus,
+          inventorySource: item.inventorySource
+        });
+      }
     } else if (proposedTitle && proposedTitle !== currentTitle && proposedCheck && proposedCheck.ok) {
       if (['assigned', 'already_correct'].includes(item.playlistStatus) &&
           item.expectedPlaylist && item.playlistId) {
@@ -598,13 +635,9 @@ function resolveTitleCorrectionBatch(batchId) {
   const key = String(batchId || '').trim().replace(/^run-filo-title-correction:/u, '');
   if (key === FULL_INVENTORY_BATCH) {
     const audit = getInventoryTitleAudit();
-    const staticCodes = Object.keys(TITLE_CORRECTIONS).filter(code =>
-      !audit.liveCodeSet || audit.liveCodeSet.has(code)
-    );
-    return [...new Set([
-      ...staticCodes,
-      ...audit.safeCandidates.map(item => item.videoCode)
-    ])];
+    // Rebuild the pending queue from the current inventory on every attempt.
+    // Already-correct items and items whose live titles changed are not retried.
+    return [...new Set(audit.safeCandidates.map(item => item.videoCode))];
   }
   const batch = TITLE_CORRECTION_BATCHES[key];
   return batch ? [...batch] : null;
