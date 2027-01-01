@@ -1,7 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const { looksRelevant, persianTitle, persianFiloTitle, buildFiloSourceTitle, structuredProgramEpisodeTitle, hasStructuredProgramEpisodeFormat, validateFiloTitleForSubmit, appendFiloCallToAction, hasStackedGenericPraise, FILO_STANDARD_CTA } = require('./editorial_content.cjs');
+const { looksRelevant, persianTitle, persianFiloTitle, buildFiloSourceTitle, structuredProgramEpisodeTitle, hasStructuredProgramEpisodeFormat, validateFiloTitleForSubmit, trimKnownEditorialAppendix, appendFiloCallToAction, hasStackedGenericPraise, FILO_STANDARD_CTA } = require('./editorial_content.cjs');
 
 assert.equal(looksRelevant('Cat Jumpscare', 'A cat suddenly jumps in front of the camera'), true);
 assert.equal(looksRelevant('Unexpected football trick shot', ''), true);
@@ -293,5 +293,33 @@ assert.equal(
   'بازسازی صندلی آسیب‌دیده',
   'no curiosity frame may be invented when the source does not support it'
 );
+
+// Known generic appendices are removed locally, without adding work to the
+// publication path. The content-bearing part must remain complete and specific.
+const titleCleanupCases = [
+  {
+    source: 'چالش جالب آشپزی من در برابر مادربزرگ ۵۹۸- ترفندها و راهکارهای',
+    expected: 'چالش جالب آشپزی من در برابر مادربزرگ'
+  },
+  {
+    source: '«میا پلیر»؛ چیزهایی که تو سفر با خودم می‌برم خبرهای مهم',
+    expected: '«میا پلیر»؛ چیزهایی که تو سفر با خودم می‌برم'
+  }
+];
+for (const item of titleCleanupCases) {
+  assert.equal(trimKnownEditorialAppendix(item.source), item.expected,
+    'only a known generic trailing appendix should be removed');
+  const checked = validateFiloTitleForSubmit(item.source);
+  assert.equal(checked.ok, true, 'the cleaned title should remain eligible');
+  assert.equal(checked.title, item.expected, 'the final validator should return the cleaned title');
+  assert.equal(
+    buildFiloSourceTitle(item.source, 'title-cleanup-regression', '', ''),
+    item.expected,
+    'the shared source-title builder should apply the same safe cleanup'
+  );
+}
+const shortAppendixOnlyTitle = 'خبرهای مهم';
+assert.equal(trimKnownEditorialAppendix(shortAppendixOnlyTitle), shortAppendixOnlyTitle,
+  'do not strip an appendix when doing so would leave no useful headline');
 
 console.log('EDITORIAL_CONTENT_TESTS_PASSED');
