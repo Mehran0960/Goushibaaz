@@ -61,6 +61,7 @@ const {
   buildVideoTagFeedPath,
   buildFiloGlobalSearchRequest,
   fetchFiloGlobalSearchPage,
+  fetchCategoryPage,
   normalizeVideoFeedItem,
   extractVideoTagFeeds,
   mergeVideoTagFeeds,
@@ -2205,6 +2206,50 @@ assert.equal(
   'two concise topic words can still identify a specific activity and must not be over-filtered'
 );
 
+async function testCategoryFeedReadTimeoutRetriesOnce() {
+  let feedCalls = 0;
+  const page = {
+    evaluate: async (_fn, arg) => {
+      if (arg === undefined) return 1365;
+      feedCalls += 1;
+      if (feedCalls === 1) {
+        throw new Error('page.evaluate: TimeoutError: signal timed out');
+      }
+      return {
+        status: 200,
+        body: JSON.stringify({ items: [] }),
+        contentType: 'application/json'
+      };
+    }
+  };
+  const items = await fetchCategoryPage(page, 'q-طنز', 1);
+  assert.deepEqual(items, []);
+  assert.equal(feedCalls, 2,
+    'a read-only category feed timeout should receive exactly one bounded retry');
+}
+
+async function testCategoryFeedPermissionResponseIsNotRetried() {
+  let feedCalls = 0;
+  const page = {
+    evaluate: async (_fn, arg) => {
+      if (arg === undefined) return 1365;
+      feedCalls += 1;
+      return {
+        status: 403,
+        body: JSON.stringify({ message: 'forbidden' }),
+        contentType: 'application/json'
+      };
+    }
+  };
+  await assert.rejects(
+    () => fetchCategoryPage(page, 'q-طنز', 1),
+    /filo_tag_feed_http_403/,
+    'permission/access responses must not be retried or bypassed'
+  );
+  assert.equal(feedCalls, 1,
+    'a 403 response must stop after the first read attempt');
+}
+
 async function testPublicationWaitUsesTheActiveFortyMinuteSlot() {
   const twentyMinutesAgo = cadenceNow - 20 * 60 * 1000;
   let simulatedNow = cadenceNow;
@@ -2251,7 +2296,9 @@ async function testPublicationWaitUsesTheActiveFortyMinuteSlot() {
   assert.equal(cappedWait.waitSkipped, true,
     'a daily-cap cooldown longer than 40 minutes must not be mistaken for the minimum-gap wait');
 }
-testPublicationWaitUsesTheActiveFortyMinuteSlot()
+testCategoryFeedReadTimeoutRetriesOnce()
+  .then(() => testCategoryFeedPermissionResponseIsNotRetried())
+  .then(() => testPublicationWaitUsesTheActiveFortyMinuteSlot())
   .then(() => console.log('FILO_NATIVE_REPUBLISH_TESTS_PASSED'))
   .catch(error => {
     console.error(error);
