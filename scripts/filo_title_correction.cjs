@@ -255,7 +255,100 @@ const TITLE_CORRECTION_BATCHES = Object.freeze({
   ])
 });
 
-function buildInventoryTitleAudit() {
+function extractLiveInventoryPage(payload) {
+  const rows = Array.isArray(payload && payload.items) ? payload.items
+    : Array.isArray(payload && payload.data && payload.data.items) ? payload.data.items
+      : [];
+  const hasMoreValue = payload && (payload.has_more_load ??
+    (payload.data && payload.data.has_more_load));
+  const hasMore = hasMoreValue === true || hasMoreValue === 1 || hasMoreValue === '1';
+  const items = rows.map(row => ({
+    videoCode: String(row && (row.video_code || row.videoCode) || '').trim(),
+    title: String(row && row.title || '').trim(),
+    description: String(row && (row.message || row.description) || '').trim()
+  })).filter(item => /^[A-Za-z0-9]{7}$/u.test(item.videoCode));
+  return { rows, items, hasMore };
+}
+
+async function fetchLiveFiloAccountInventory() {
+  if (!process.env.FILO_USER || !process.env.FILO_PASS) {
+    throw new Error('title_correction_filo_credentials_missing');
+  }
+
+  const browser = await chromium.launch({ headless: true });
+  const context = await browser.newContext({
+    locale: 'fa-IR',
+    viewport: { width: 1365, height: 1000 }
+  });
+  const page = await context.newPage();
+  page.setDefaultTimeout(15000);
+
+  try {
+    const loginResult = await login(page);
+    if (!loginResult || !loginResult.authenticated) {
+      throw new Error('title_correction_filo_login_not_verified');
+    }
+
+    const itemsByCode = new Map();
+    const fingerprints = new Set();
+    let pagesScanned = 0;
+    let totalRows = 0;
+    const maxPages = 400;
+    const rowCount = 24;
+
+    for (let pageNumber = 1; pageNumber <= maxPages; pageNumber += 1) {
+      const response = await page.request.post(BASE + '/api/v1/my/videos', {
+        data: { status: 1, page: pageNumber, rowCount, title: '' },
+        headers: { Accept: 'application/json' },
+        timeout: 20000
+      });
+      const payload = await parseJsonResponse(response, 'title_correction_live_inventory');
+      const parsed = extractLiveInventoryPage(payload);
+      pagesScanned += 1;
+      totalRows += parsed.rows.length;
+
+      const fingerprint = parsed.items.map(item => item.videoCode).join(',');
+      if (fingerprints.has(fingerprint) && parsed.hasMore) {
+        throw new Error('title_correction_live_inventory_repeated_page_' + pageNumber);
+      }
+      fingerprints.add(fingerprint);
+
+      for (const item of parsed.items) {
+        const existing = itemsByCode.get(item.videoCode);
+        if (!existing || item.title.length > existing.title.length ||
+            item.description.length > existing.description.length) {
+          itemsByCode.set(item.videoCode, {
+            videoCode: item.videoCode,
+            title: item.title || (existing && existing.title) || '',
+            description: item.description || (existing && existing.description) || ''
+          });
+        }
+      }
+
+      if (!parsed.hasMore) {
+        if (pagesScanned > 1 && parsed.rows.length === 0 && itemsByCode.size === 0) {
+          throw new Error('title_correction_live_inventory_empty');
+        }
+        return {
+          items: [...itemsByCode.values()],
+          pagesScanned,
+          totalRows,
+          completed: true,
+          completedAt: new Date().toISOString()
+        };
+      }
+      if (!parsed.rows.length) {
+        throw new Error('title_correction_live_inventory_empty_page_' + pageNumber);
+      }
+    }
+
+    throw new Error('title_correction_live_inventory_page_limit_reached');
+  } finally {
+    await browser.close().catch(() => {});
+  }
+}
+
+function buildInventoryTitleAudit(liveInventory = null) {
   const nativeState = JSON.parse(fs.readFileSync(NATIVE_STATE, 'utf8'));
   const playlistState = JSON.parse(fs.readFileSync(PLAYLIST_STATE, 'utf8'));
   if (!Array.isArray(nativeState.posts) || !Array.isArray(playlistState.videos) ||
@@ -263,12 +356,22 @@ function buildInventoryTitleAudit() {
       !playlistState.accountScan || !playlistState.accountScan.completedAt) {
     throw new Error('title_correction_inventory_incomplete');
   }
+  if (liveInventory && (liveInventory.completed !== true || !Array.isArray(liveInventory.items) ||
+      !Number.isInteger(liveInventory.pagesScanned) || !liveInventory.completedAt)) {
+    throw new Error('title_correction_live_inventory_incomplete');
+  }
 
   const assignmentByCode = new Map(
     playlistState.videos
       .filter(item => item && /^[A-Za-z0-9]{7}$/u.test(String(item.code || '')))
       .map(item => [String(item.code), item])
   );
+  const liveByCode = new Map(
+    (liveInventory ? liveInventory.items : [])
+      .filter(item => item && /^[A-Za-z0-9]{7}$/u.test(String(item.videoCode || '')))
+      .map(item => [String(item.videoCode), item])
+  );
+  const liveCodeSet = liveInventory ? new Set(liveByCode.keys()) : null;
   const records = new Map();
   const nativePublic = nativeState.posts.filter(post => post && post.status === 'public_verified');
 
@@ -276,20 +379,24 @@ function buildInventoryTitleAudit() {
     const code = String(post.newVideoCode || '').trim();
     if (!/^[A-Za-z0-9]{7}$/u.test(code)) continue;
     const assignment = assignmentByCode.get(code) || null;
+    const live = liveByCode.get(code) || null;
     records.set(code, {
       videoCode: code,
-      currentTitle: String(post.repostTitle || (assignment && assignment.title) || '').trim(),
+      currentTitle: String((live && live.title) || post.repostTitle || (assignment && assignment.title) || '').trim(),
       sourceTitle: String(post.sourceTitle || (assignment && assignment.sourceTitle) || '').trim(),
       sourceContext: [
         post.repostDescription,
         assignment && assignment.sourceDescription,
-        assignment && assignment.description
+        assignment && assignment.description,
+        live && live.description
       ].filter(Boolean).join('\n'),
       expectedPlaylist: assignment && ['assigned', 'already_correct'].includes(assignment.status)
         ? String(assignment.playlistName || '').trim() : '',
+      playlistId: assignment ? String(assignment.playlistId || '') : '',
       playlistStatus: assignment ? String(assignment.status || '') : 'missing',
       inventorySource: 'native-public-ledger',
-      sourceCode: String(post.sourceCode || '')
+      sourceCode: String(post.sourceCode || ''),
+      liveVisible: liveInventory ? Boolean(live) : null
     });
   }
 
@@ -297,21 +404,50 @@ function buildInventoryTitleAudit() {
     if (!row || !Array.isArray(row.sources) || !row.sources.includes('filo-account')) continue;
     const code = String(row.code || '').trim();
     if (!/^[A-Za-z0-9]{7}$/u.test(code) || records.has(code)) continue;
+    const live = liveByCode.get(code) || null;
     records.set(code, {
       videoCode: code,
-      currentTitle: String(row.title || '').trim(),
+      currentTitle: String((live && live.title) || row.title || '').trim(),
       sourceTitle: String(row.sourceTitle || row.title || '').trim(),
-      sourceContext: [row.sourceDescription, row.description].filter(Boolean).join('\n'),
+      sourceContext: [
+        row.sourceDescription,
+        row.description,
+        live && live.description
+      ].filter(Boolean).join('\n'),
       expectedPlaylist: ['assigned', 'already_correct'].includes(row.status) ? String(row.playlistName || '').trim() : '',
+      playlistId: String(row.playlistId || ''),
       playlistStatus: String(row.status || ''),
       inventorySource: 'filo-account-inventory',
-      sourceCode: ''
+      sourceCode: '',
+      liveVisible: liveInventory ? Boolean(live) : null
     });
+  }
+
+  if (liveInventory) {
+    for (const live of liveByCode.values()) {
+      if (records.has(live.videoCode)) continue;
+      const row = assignmentByCode.get(live.videoCode) || null;
+      records.set(live.videoCode, {
+        videoCode: live.videoCode,
+        currentTitle: live.title,
+        sourceTitle: String((row && (row.sourceTitle || row.title)) || live.title || '').trim(),
+        sourceContext: [row && row.sourceDescription, row && row.description, live.description]
+          .filter(Boolean).join('\n'),
+        expectedPlaylist: row && ['assigned', 'already_correct'].includes(row.status)
+          ? String(row.playlistName || '').trim() : '',
+        playlistId: row ? String(row.playlistId || '') : '',
+        playlistStatus: row ? String(row.status || '') : 'missing',
+        inventorySource: 'live-filo-account',
+        sourceCode: '',
+        liveVisible: true
+      });
+    }
   }
 
   const safeCandidates = [];
   const manualReview = [];
   const waitingPlaylist = [];
+  const absentFromLive = [];
   const acceptable = [];
   const reviewedItems = [];
   const dynamicCorrections = Object.create(null);
@@ -328,14 +464,19 @@ function buildInventoryTitleAudit() {
     );
     const proposedCheck = proposedTitle ? validateFiloTitleForSubmit(proposedTitle) : null;
     const staticTarget = Object.prototype.hasOwnProperty.call(TITLE_CORRECTIONS, item.videoCode);
-
     let reviewStatus = 'acceptable';
     let reason = 'current_title_passes_policy_and_no_better_source_supported_rewrite';
-    if (staticTarget) {
+
+    if (liveInventory && !item.liveVisible) {
+      reviewStatus = 'not_present_in_live_public_inventory';
+      reason = 'snapshot_or_native_ledger_entry_not_visible_in_current_public_video_list';
+      absentFromLive.push(item.videoCode);
+    } else if (staticTarget) {
       reviewStatus = 'preapproved_static_target';
       reason = 'already_in_manually_audited_correction_allowlist';
     } else if (proposedTitle && proposedTitle !== currentTitle && proposedCheck && proposedCheck.ok) {
-      if (['assigned', 'already_correct'].includes(item.playlistStatus) && item.expectedPlaylist) {
+      if (['assigned', 'already_correct'].includes(item.playlistStatus) &&
+          item.expectedPlaylist && item.playlistId) {
         reviewStatus = 'safe_source_backed_candidate';
         reason = currentCheck.ok
           ? 'source_supported_editorial_rewrite_improves_existing_title'
@@ -346,6 +487,7 @@ function buildInventoryTitleAudit() {
           expectedOldTitle: currentTitle,
           newTitle: proposedCheck.title,
           expectedPlaylist: item.expectedPlaylist,
+          expectedPlaylistId: item.playlistId,
           inventorySource: item.inventorySource,
           sourceTitle
         });
@@ -394,18 +536,32 @@ function buildInventoryTitleAudit() {
       reason,
       playlistStatus: item.playlistStatus,
       expectedPlaylist: item.expectedPlaylist || null,
-      inventorySource: item.inventorySource
+      inventorySource: item.inventorySource,
+      liveVisible: item.liveVisible
     });
   }
 
+  const liveRows = liveInventory ? liveInventory.items.length : null;
   const report = {
     generatedAt: new Date().toISOString(),
-    method: 'repository native public ledger + complete Filo account inventory snapshot; every write rechecks live Filo data',
+    method: liveInventory
+      ? 'live authenticated Filo public account inventory merged with native publication ledger and playlist evidence'
+      : 'repository native public ledger + complete Filo account inventory snapshot; offline test mode only',
     inventoryComplete: true,
+    liveInventory: liveInventory ? {
+      pagesScanned: liveInventory.pagesScanned,
+      totalRows: liveInventory.totalRows,
+      uniqueCodes: liveRows,
+      completedAt: liveInventory.completedAt
+    } : null,
     accountScan: playlistState.accountScan,
     nativePublicVerifiedCount: nativePublic.length,
     uniqueInventoryCount: records.size,
+    liveAccountCount: liveInventory ? liveRows : null,
     reviewedCount: reviewedItems.length,
+    liveReviewedCount: liveInventory
+      ? reviewedItems.filter(item => item.liveVisible).length : null,
+    notPresentInLivePublicInventoryCount: absentFromLive.length,
     policyAcceptableCount: acceptable.length,
     safeSourceBackedCandidateCount: safeCandidates.length,
     waitingForPlaylistConfirmationCount: waitingPlaylist.length,
@@ -413,6 +569,7 @@ function buildInventoryTitleAudit() {
     staticAllowlistCount: Object.keys(TITLE_CORRECTIONS).length,
     safeCandidates,
     waitingPlaylist,
+    absentFromLive,
     manualReview,
     items: reviewedItems
   };
@@ -420,10 +577,10 @@ function buildInventoryTitleAudit() {
   return {
     ...report,
     correctionsByCode: dynamicCorrections,
+    liveCodeSet,
     report
   };
 }
-
 function getInventoryTitleAudit() {
   if (!inventoryTitleAuditCache) inventoryTitleAuditCache = buildInventoryTitleAudit();
   return inventoryTitleAuditCache;
@@ -441,8 +598,11 @@ function resolveTitleCorrectionBatch(batchId) {
   const key = String(batchId || '').trim().replace(/^run-filo-title-correction:/u, '');
   if (key === FULL_INVENTORY_BATCH) {
     const audit = getInventoryTitleAudit();
+    const staticCodes = Object.keys(TITLE_CORRECTIONS).filter(code =>
+      !audit.liveCodeSet || audit.liveCodeSet.has(code)
+    );
     return [...new Set([
-      ...Object.keys(TITLE_CORRECTIONS),
+      ...staticCodes,
       ...audit.safeCandidates.map(item => item.videoCode)
     ])];
   }
@@ -479,7 +639,8 @@ function readPlaylistState(correction = TITLE_CORRECTION) {
   const entry = Array.isArray(state.videos)
     ? state.videos.find(item => item && item.code === correction.videoCode)
     : null;
-  if (!entry || !['assigned', 'already_correct'].includes(entry.status) || entry.playlistName !== correction.expectedPlaylist) {
+  if (!entry || !['assigned', 'already_correct'].includes(entry.status) ||
+      entry.playlistName !== correction.expectedPlaylist || !String(entry.playlistId || '').trim()) {
     throw new Error('title_correction_video_not_confirmed_in_playlist_backfill');
   }
   return entry;
@@ -667,6 +828,11 @@ async function applyTitleCorrection(repository, correction) {
 
     const current = await readEditModel(page.request, correction);
     if (current.body.isLockEdit === true) throw new Error('title_correction_video_edit_locked');
+    const playlistAssignment = readPlaylistState(correction);
+    const expectedPlaylistId = String(correction.expectedPlaylistId || playlistAssignment.playlistId || '').trim();
+    if (!expectedPlaylistId || String(current.model.playlist_id || '').trim() !== expectedPlaylistId) {
+      throw new Error('title_correction_live_playlist_mismatch');
+    }
     if (Number(current.video.status_id) !== 1) throw new Error('title_correction_video_not_public');
     if (Number.isInteger(correction.expectedCurrentCategoryId) &&
         Number(current.model.category_id) !== correction.expectedCurrentCategoryId) {
@@ -763,14 +929,20 @@ async function main() {
   const repository = process.env.GITHUB_REPOSITORY || '';
   const requested = String(process.env.FILO_TITLE_CORRECTION_CODE || '').trim();
   const requestedKey = requested.replace(/^run-filo-title-correction:/u, '');
-  const batch = resolveTitleCorrectionBatch(requestedKey);
-  const targetCodes = batch || [requestedKey];
-  if (!targetCodes.length || !targetCodes[0]) throw new Error('title_correction_code_missing');
   if (repository !== 'Mehran0960/Goushibaaz') throw new Error('title_correction_repository_not_allowlisted');
   if (process.env.GITHUB_REF !== 'refs/heads/main') throw new Error('title_correction_must_run_on_main');
 
-  const fullInventoryAudit = requestedKey === FULL_INVENTORY_BATCH
-    ? getInventoryTitleAudit() : null;
+  let fullInventoryAudit = null;
+  if (requestedKey === FULL_INVENTORY_BATCH) {
+    await assertPublishersIdle(repository, process.env.GITHUB_TOKEN);
+    const liveInventory = await fetchLiveFiloAccountInventory();
+    fullInventoryAudit = buildInventoryTitleAudit(liveInventory);
+    inventoryTitleAuditCache = fullInventoryAudit;
+  }
+
+  const batch = resolveTitleCorrectionBatch(requestedKey);
+  const targetCodes = batch || [requestedKey];
+  if (!targetCodes.length || !targetCodes[0]) throw new Error('title_correction_code_missing');
   if (fullInventoryAudit) {
     const outputDirectory = path.join(__dirname, '..', 'out');
     fs.mkdirSync(outputDirectory, { recursive: true });
@@ -788,7 +960,8 @@ async function main() {
       safeSourceBackedCandidateCount: fullInventoryAudit.safeSourceBackedCandidateCount,
       waitingForPlaylistConfirmationCount: fullInventoryAudit.waitingForPlaylistConfirmationCount,
       manualReviewRequiredCount: fullInventoryAudit.manualReviewRequiredCount,
-      accountScanCompletedAt: fullInventoryAudit.accountScan.completedAt
+      accountScanCompletedAt: fullInventoryAudit.accountScan.completedAt,
+      liveInventory: fullInventoryAudit.liveInventory
     }));
   }
 
@@ -846,6 +1019,7 @@ module.exports = {
   resolveTitleCorrection,
   resolveTitleCorrectionBatch,
   buildInventoryTitleAudit,
+  extractLiveInventoryPage,
   assertAuthorizedTarget,
   planTitleCorrection,
   metadataWithoutTitle,
