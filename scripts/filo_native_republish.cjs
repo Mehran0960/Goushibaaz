@@ -4288,8 +4288,11 @@ function thumbnailFrameQualityIsAcceptable(metrics) {
  if(sampleCount<36||!Number.isFinite(mean)||!Number.isFinite(darkRatio)||!Number.isFinite(deviation))return false;
  // Reject near-uniform black frames (including a player screenshot taken before decode).
  // Low-light footage with visible detail remains eligible because its variance is higher.
- if(mean<=8&&darkRatio>=0.90&&deviation<=12)return false;
- if(mean<=14&&darkRatio>=0.98&&deviation<=5)return false;
+ // Absolute near-black thresholds do not depend on standard deviation:
+ // codec noise can create variance in a blank/black video element screenshot.
+ if(mean<=5&&darkRatio>=0.90)return false;
+ if(mean<=10&&darkRatio>=0.96)return false;
+ if(mean<=16&&darkRatio>=0.985)return false;
  return true;
 }
 
@@ -4382,7 +4385,7 @@ async function capturePlayerPosterDataUrl(page) {
  }).catch(()=>null);
 }
 
-async function captureVideoFrameDataUrl(page) {
+async function captureVideoFrameDataUrl(page,{allowElementScreenshot=true}={}) {
  const canvasFrame=await page.locator('#plr video').first().evaluate(video=>{
   if(!video||video.readyState<2||!video.videoWidth||!video.videoHeight)return null;
   try{
@@ -4408,8 +4411,24 @@ async function captureVideoFrameDataUrl(page) {
     score:thumbnailFrameQualityScore(quality)
    };
   }
- }else{
-  // Screenshot is a last-resort capture path only when the decoded video canvas is unavailable.
+ }
+ // Prefer the actual poster image; it is not a screenshot of a possibly blank player surface.
+ const poster=await capturePlayerPosterDataUrl(page);
+ if(poster){
+  const quality=await inspectThumbnailFrameDataUrl(page,poster).catch(()=>null);
+  lastQuality=quality;
+  if(thumbnailFrameQualityIsAcceptable(quality)){
+   return {
+    dataUrl:poster,
+    source:'player_poster',
+    quality,
+    score:thumbnailFrameQualityScore(quality)
+   };
+  }
+ }
+ // A video-element screenshot is only eligible when the video has already passed
+ // the decoded-frame readiness gate. Never screenshot the blank player placeholder.
+ if(!canvasFrame&&allowElementScreenshot){
   const screenshot=await page.locator('#plr video').first()
    .screenshot({type:'jpeg',quality:90,timeout:7000}).catch(()=>null);
   if(screenshot&&screenshot.length>1200){
@@ -4426,25 +4445,13 @@ async function captureVideoFrameDataUrl(page) {
    }
   }
  }
- const poster=await capturePlayerPosterDataUrl(page);
- if(poster){
-  const quality=await inspectThumbnailFrameDataUrl(page,poster).catch(()=>null);
-  lastQuality=quality;
-  if(thumbnailFrameQualityIsAcceptable(quality)){
-   return {
-    dataUrl:poster,
-    source:'player_poster',
-    quality,
-    score:thumbnailFrameQualityScore(quality)
-   };
-  }
- }
  return {
   dataUrl:null,
   source:null,
   quality:lastQuality,
   score:null,
-  reason:lastQuality?'thumbnail_frame_near_black_or_unreadable':'player_frame_and_poster_unavailable'
+  reason:lastQuality?'thumbnail_frame_near_black_or_unreadable':
+   allowElementScreenshot?'player_frame_and_poster_unavailable':'video_not_ready_no_poster_available'
  };
 }
 
@@ -5547,7 +5554,9 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     report.thumbnailPreparationError=String(error&&error.message||error).slice(0,180);
   }
   if(!thumbnailSelection||!thumbnailSelection.coverFrameDataUrl) {
-    const fallbackFrame=await captureVideoFrameDataUrl(page).catch(()=>({
+    const fallbackFrame=await captureVideoFrameDataUrl(page,{
+      allowElementScreenshot:videoReady
+    }).catch(()=>({
       dataUrl:null,reason:'thumbnail_capture_failed'
     }));
     thumbnailSelection=recordThumbnailSelection(report,{
