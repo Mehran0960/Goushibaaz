@@ -4286,10 +4286,12 @@ function thumbnailFrameQualityIsAcceptable(metrics) {
  const darkRatio=Number(metrics&&metrics.darkPixelRatio);
  const deviation=Number(metrics&&metrics.luminanceStdDev);
  if(sampleCount<36||!Number.isFinite(mean)||!Number.isFinite(darkRatio)||!Number.isFinite(deviation))return false;
- // Reject near-uniform black frames (including a player screenshot taken before decode).
- // Low-light footage with visible detail remains eligible because its variance is higher.
+ // Reject genuinely near-black frames even when a few bright UI/control pixels
+ // inflate variance. Mean luminance and dark-pixel coverage are independent hard guards.
+ if(mean<=6&&darkRatio>=0.95)return false;
+ // Also reject nearly uniform black images at slightly higher average brightness.
  if(mean<=8&&darkRatio>=0.90&&deviation<=12)return false;
- if(mean<=14&&darkRatio>=0.98&&deviation<=5)return false;
+ if(mean<=14&&darkRatio>=0.98&&deviation<=16)return false;
  return true;
 }
 
@@ -5547,19 +5549,29 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     report.thumbnailPreparationError=String(error&&error.message||error).slice(0,180);
   }
   if(!thumbnailSelection||!thumbnailSelection.coverFrameDataUrl) {
-    const fallbackFrame=await captureVideoFrameDataUrl(page).catch(()=>({
-      dataUrl:null,reason:'thumbnail_capture_failed'
-    }));
+    // Do not retry the same current video frame after the multi-time scan failed.
+    // The only fallback here is a separately supplied player poster, validated
+    // with the same pixel-quality gate. Otherwise this candidate is skipped.
+    const fallbackPoster=await capturePlayerPosterDataUrl(page).catch(()=>null);
+    const fallbackQuality=fallbackPoster
+      ? await inspectThumbnailFrameDataUrl(page,fallbackPoster).catch(()=>null)
+      : null;
+    const fallbackPosterUsable=Boolean(
+      fallbackPoster&&thumbnailFrameQualityIsAcceptable(fallbackQuality)
+    );
     thumbnailSelection=recordThumbnailSelection(report,{
-      strategy:'validated_player_frame_or_poster_fallback_v1',
+      strategy:'validated_poster_only_fallback_v2',
       fallback:true,
-      reason:fallbackFrame&&fallbackFrame.dataUrl?null:
-        (fallbackFrame&&fallbackFrame.reason)||'no_nonblack_thumbnail_available',
+      reason:fallbackPosterUsable?null:
+        (fallbackPoster?'poster_frame_near_black_or_unreadable':
+          (thumbnailSelection&&thumbnailSelection.reason)||'no_scanned_frame_or_usable_poster'),
       framesAnalyzed:thumbnailSelection&&thumbnailSelection.framesAnalyzed||0,
-      selectedFrameSource:fallbackFrame&&fallbackFrame.source||null,
-      quality:fallbackFrame&&fallbackFrame.quality||null,
-      qualityScore:fallbackFrame&&fallbackFrame.score||null,
-      coverFrameDataUrl:fallbackFrame&&fallbackFrame.dataUrl||null
+      usableFrames:thumbnailSelection&&thumbnailSelection.usableFrames||0,
+      selectedFrameSource:fallbackPosterUsable?'player_poster':null,
+      quality:fallbackPosterUsable?fallbackQuality:
+        (thumbnailSelection&&thumbnailSelection.quality)||fallbackQuality,
+      qualityScore:fallbackPosterUsable?thumbnailFrameQualityScore(fallbackQuality):null,
+      coverFrameDataUrl:fallbackPosterUsable?fallbackPoster:null
     });
   }
 
