@@ -5333,28 +5333,49 @@ async function fetchCategoryPage(page, categoryId, pageNo) {
   const windowWidth = await page.evaluate(() => Number(window.innerWidth) || 1365);
   const requestPayload = buildCategoryPageRequestPayload(pageNo, windowWidth);
   const requestPath = buildVideoTagFeedPath(categoryId);
-  const result = await page.evaluate(async ({ requestPath, requestPayload }) => {
-    const response = await fetch(requestPath, {
-      method: 'POST',
-      credentials: 'include',
-      headers: {
-        'Accept': 'application/json, text/plain, */*',
-        'Content-Type': 'application/json',
-        'X-Requested-With': 'XMLHttpRequest'
-      },
-      body: JSON.stringify(requestPayload),
-      signal: AbortSignal.timeout(9000)
-    });
-    return {
-      status: response.status,
-      body: await response.text(),
-      contentType: response.headers.get('content-type') || 'unknown'
-    };
-  }, { requestPath, requestPayload });
+  let result = null;
+  let lastReadError = null;
 
-  if (!result || result.status !== 200) {
-    const hint = result ? categoryApiErrorHint(result) : 'empty_response';
-    throw new Error(('filo_tag_feed_http_' + (result && result.status) + ':' + hint).slice(0, 260));
+  // This is a read-only feed request. Retry one time only when the browser/network
+  // times out; never retry HTTP permission, authentication, rate-limit, or policy responses.
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      result = await page.evaluate(async ({ requestPath, requestPayload }) => {
+        const response = await fetch(requestPath, {
+          method: 'POST',
+          credentials: 'include',
+          headers: {
+            'Accept': 'application/json, text/plain, */*',
+            'Content-Type': 'application/json',
+            'X-Requested-With': 'XMLHttpRequest'
+          },
+          body: JSON.stringify(requestPayload),
+          signal: AbortSignal.timeout(9000)
+        });
+        return {
+          status: response.status,
+          body: await response.text(),
+          contentType: response.headers.get('content-type') || 'unknown'
+        };
+      }, { requestPath, requestPayload });
+      lastReadError = null;
+      break;
+    } catch (error) {
+      lastReadError = error;
+      const message = String(error && error.message || error);
+      const transientTimeout = /(?:timeout|timed out|signal timed out)/i.test(message);
+      if (!transientTimeout || attempt === 2) throw error;
+      await sleep(350 * attempt);
+    }
+  }
+
+  if (!result) {
+    if (lastReadError) throw lastReadError;
+    throw new Error('filo_tag_feed_empty_response');
+  }
+  if (result.status !== 200) {
+    const hint = categoryApiErrorHint(result);
+    throw new Error(('filo_tag_feed_http_' + result.status + ':' + hint).slice(0, 260));
   }
   const data = parseApiBody(result.body);
   if (!data) throw new Error('filo_tag_feed_invalid_json');
@@ -7681,6 +7702,7 @@ module.exports = {
   buildVideoTagFeedPath,
   buildFiloGlobalSearchRequest,
   fetchFiloGlobalSearchPage,
+  fetchCategoryPage,
   normalizeVideoFeedItem,
   extractVideoTagFeeds,
   mergeVideoTagFeeds,
