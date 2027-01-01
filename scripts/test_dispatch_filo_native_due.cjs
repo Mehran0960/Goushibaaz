@@ -3,6 +3,7 @@
 const assert = require('node:assert/strict');
 const {
   DEFAULT_MINIMUM_INTERVAL_MS,
+  DEFAULT_STALE_QUEUED_RUN_MS,
   evaluateWatchdogDecision
 } = require('./dispatch_filo_native_due.cjs');
 
@@ -74,5 +75,47 @@ const futureTimestampDecision = evaluateWatchdogDecision({
 });
 assert.equal(futureTimestampDecision.shouldDispatch, false,
   'a future-dated latest run must not cause another dispatch');
+
+
+const recentQueuedDecision = evaluateWatchdogDecision({
+  nowMs: now,
+  workflowRuns: [
+    { id: 71, status: 'queued', created_at: new Date(now - 5 * 60 * 1000).toISOString() }
+  ]
+});
+assert.equal(recentQueuedDecision.shouldDispatch, false,
+  'a recently queued publisher must block another dispatch');
+assert.equal(recentQueuedDecision.reason, 'native_run_already_active');
+assert.deepEqual(recentQueuedDecision.activeRunIds, [71]);
+
+const staleQueuedDecision = evaluateWatchdogDecision({
+  nowMs: now,
+  workflowRuns: [
+    { id: 72, status: 'queued', created_at: new Date(now - DEFAULT_STALE_QUEUED_RUN_MS - 1).toISOString() }
+  ]
+});
+assert.equal(staleQueuedDecision.shouldDispatch, true,
+  'an abandoned queued entry must not permanently block publisher recovery');
+assert.deepEqual(staleQueuedDecision.ignoredStaleQueuedRunIds, [72]);
+
+const ambiguousQueuedDecision = evaluateWatchdogDecision({
+  nowMs: now,
+  workflowRuns: [
+    { id: 73, status: 'queued', created_at: 'not-a-timestamp' }
+  ]
+});
+assert.equal(ambiguousQueuedDecision.shouldDispatch, false,
+  'queued entries with missing or invalid timestamps must fail closed');
+assert.deepEqual(ambiguousQueuedDecision.activeRunIds, [73]);
+
+const futureQueuedDecision = evaluateWatchdogDecision({
+  nowMs: now,
+  workflowRuns: [
+    { id: 74, status: 'queued', created_at: '2026-12-07T06:02:00.000Z' }
+  ]
+});
+assert.equal(futureQueuedDecision.shouldDispatch, false,
+  'future-dated queued entries must fail closed');
+assert.deepEqual(futureQueuedDecision.activeRunIds, [74]);
 
 console.log('FILO_NATIVE_WATCHDOG_TESTS_PASSED');
