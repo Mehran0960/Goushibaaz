@@ -4,7 +4,9 @@ const assert = require('node:assert/strict');
 const {
   TITLE_CORRECTION,
   TITLE_CORRECTIONS,
+  TITLE_CORRECTION_BATCHES,
   resolveTitleCorrection,
+  resolveTitleCorrectionBatch,
   assertAuthorizedTarget,
   planTitleCorrection,
   metadataWithoutTitle,
@@ -133,7 +135,45 @@ const auditedBackfills = [
   ['tDq3CaS', 'خیلی آهنگش خوبههه',
     'آهنگ خارجی «Freaked Out»', 'موسیقی'],
   ['7Z2cZzc', 'پس از ۱۳ سال انتظار',
-    'بازسازی صحنه‌های خاطره‌انگیز با GTA 6', 'نوستالژی']
+    'بازسازی صحنه‌های خاطره‌انگیز با GTA 6', 'نوستالژی'],
+  ['RtGr844', 'چالش جالب آشپزی من در برابر مادربزرگ 598- ترفندها و راهکارهای',
+    'چالش آشپزی من در برابر مادربزرگ', 'ترفندهای کاربردی'],
+  ['kBfjYW2', '«میا پلیز»؛ چیزهایی که تو سفر با خودم میبرم خبرهای مهم',
+    '«میا پلیز»؛ چیزهایی که در سفر با خودم می‌برم', 'فیلم و سریال'],
+  ['4t6XaTi', 'شن روان فرو می رود!؛ کارتون سگهای نگهبان - انیمیشن پاترول',
+    'شهردار گودوی در شن روان فرو می‌رود', 'حیوانات'],
+  ['ZmJ9z2v', 'جنگل؛ زیبا از کمک به حیوانات',
+    'ساخت حوضچه‌ای در جنگل برای حیوانات', 'حیوانات'],
+  ['WWhXOt5', 'زیبای حفار Digger 2026 زیرنویس فارسی',
+    'فیلم «حفار» (Digger، ۲۰۲۶) با زیرنویس فارسی', 'فیلم و سریال'],
+  ['fePVE72', 'غریبه ها: قسمت سوم The Strangers: Chapter 3 2026 زیرنویس فارسی',
+    'فیلم «غریبه‌ها: قسمت سوم» (۲۰۲۶) با زیرنویس فارسی', 'تعقیب و گریز'],
+  ['6V5fBKI', 'فراگمان اول قسمت اول سریال «جواهر» با بازی الچین سانگو و ارتان',
+    'سریال «جواهر»؛ پیش‌نمایش قسمت اول', 'بازی بازی'],
+  ['sh8e7AZ', 'دوبله طنز و هیجان انگیز قسمت های باب اسفنجی',
+    'دوبله خنده‌دار شخصیت‌های باب اسفنجی', 'طنز و سرگرمی'],
+  ['c5N7Cmb', 'کوتاه آهنگ راسوی کوچولو برای بچه ها',
+    'آواز راسوی کوچولو؛ ترانه‌ای کودکانه', 'موسیقی'],
+  ['u0nRJ5r', 'کوتاه آهنگ قایق کوچولو روی آب برای بچه ها',
+    'ترانه کودکانهٔ قایق کوچولو روی آب', 'وسیله نقلیه'],
+  ['JVEfzNu', 'کوتاه آهنگ کشاورز کوچولو و مزرعه برای بچه ها',
+    'آواز کشاورز کوچولو در مزرعه', 'موسیقی'],
+  ['KLWwCNg', 'کوتاه آهنگ پل لندن کوچولو برای بچه ها',
+    'ترانه کودکانهٔ پل لندن کوچولو', 'موسیقی'],
+  ['QXzoDhi', 'کوتاه آهنگ ده تا کوچولو روی تخت برای بچه ها',
+    'ترانه کودکانهٔ ده کوچولو روی تخت', 'موسیقی'],
+  ['sANxzlP', 'بعضی آهنگ‌ها فقط شنیده نمی‌شن، بلکه با تک‌تک کلماتشون به دل آدم',
+    'آهنگی که با کلماتش به دل می‌نشیند', 'موسیقی'],
+  ['6RKP2bY', 'تجربه لذت بخش آشپزی و طبیعت گردی در جنگل های گیلان',
+    'آشپزی و طبیعت‌گردی در جنگل‌های گیلان', 'متفرقه'],
+  ['oLiVa4V', 'موقعیت سال 1384،وقتی اینترنتی نبود که آهنگ مورد علاقه تو به عشقت',
+    'فرستادن آهنگ برای عشق در سال ۱۳۸۴', 'موسیقی'],
+  ['Gp3k9Ma', 'انیمیشن کوتاه: گربه نارنجی، حیوانات بانمک. گربه هوش مصنوعی.',
+    'انیمیشن کوتاه گربه نارنجی با هوش مصنوعی', 'حیوانات'],
+  ['17RV3oq', 'کارتون گربه آشپز. گربه هوش مصنوعی',
+    'گربه نارنجی در حال آشپزی', 'حیوانات'],
+  ['ISh09S1', 'این روبرای آدمای تنها وشکست خؤرده میخونه',
+    'ترانه‌ای آرامش‌بخش برای دل‌شکستگان', 'موسیقی']
 ];
 
 for (const [code, oldTitle, newTitle, playlist] of auditedBackfills) {
@@ -146,6 +186,20 @@ for (const [code, oldTitle, newTitle, playlist] of auditedBackfills) {
   assert.equal(validateFiloTitleForSubmit(newTitle).ok, true, code + ' Filo title policy');
   assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/main', code);
 }
+const backfillCodes = resolveTitleCorrectionBatch('backfill-20270101');
+assert.deepEqual(backfillCodes, TITLE_CORRECTION_BATCHES['backfill-20270101']);
+const expectedBatchCodes = new Set([
+  'GzVK0hM','viQ2U2C','MzlUTlN',
+  ...auditedBackfills.map(([code]) => code)
+]);
+assert.equal(backfillCodes.length, 32,
+  'the historical batch must contain all 13 previously audited and 19 newly audited codes');
+assert.deepEqual(new Set(backfillCodes), expectedBatchCodes,
+  'the batch must exactly match the individually validated correction set');
+assert.equal(new Set(backfillCodes).size, backfillCodes.length,
+  'the historical title batch must not contain duplicate video codes');
+assert.equal(resolveTitleCorrectionBatch('unknown-batch'), null);
+
 assert.equal(
   resolveTitleCorrection('run-filo-title-correction:Rt3BlFd').videoCode,
   'Rt3BlFd',

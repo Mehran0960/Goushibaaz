@@ -104,15 +104,164 @@ const TITLE_CORRECTIONS = Object.freeze({
     expectedOldTitle: 'پس از ۱۳ سال انتظار',
     newTitle: 'بازسازی صحنه‌های خاطره‌انگیز با GTA 6',
     expectedPlaylist: 'نوستالژی'
+  }),
+  'RtGr844': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'RtGr844',
+    expectedOldTitle: 'چالش جالب آشپزی من در برابر مادربزرگ 598- ترفندها و راهکارهای',
+    newTitle: 'چالش آشپزی من در برابر مادربزرگ',
+    expectedPlaylist: 'ترفندهای کاربردی'
+  }),
+  'kBfjYW2': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'kBfjYW2',
+    expectedOldTitle: '«میا پلیز»؛ چیزهایی که تو سفر با خودم میبرم خبرهای مهم',
+    newTitle: '«میا پلیز»؛ چیزهایی که در سفر با خودم می‌برم',
+    expectedPlaylist: 'فیلم و سریال'
+  }),
+  '4t6XaTi': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: '4t6XaTi',
+    expectedOldTitle: 'شن روان فرو می رود!؛ کارتون سگهای نگهبان - انیمیشن پاترول',
+    newTitle: 'شهردار گودوی در شن روان فرو می‌رود',
+    expectedPlaylist: 'حیوانات'
+  }),
+  'ZmJ9z2v': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'ZmJ9z2v',
+    expectedOldTitle: 'جنگل؛ زیبا از کمک به حیوانات',
+    newTitle: 'ساخت حوضچه‌ای در جنگل برای حیوانات',
+    expectedPlaylist: 'حیوانات'
+  }),
+  'WWhXOt5': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'WWhXOt5',
+    expectedOldTitle: 'زیبای حفار Digger 2026 زیرنویس فارسی',
+    newTitle: 'فیلم «حفار» (Digger، ۲۰۲۶) با زیرنویس فارسی',
+    expectedPlaylist: 'فیلم و سریال'
+  }),
+  'fePVE72': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'fePVE72',
+    expectedOldTitle: 'غریبه ها: قسمت سوم The Strangers: Chapter 3 2026 زیرنویس فارسی',
+    newTitle: 'فیلم «غریبه‌ها: قسمت سوم» (۲۰۲۶) با زیرنویس فارسی',
+    expectedPlaylist: 'تعقیب و گریز'
+  }),
+  '6V5fBKI': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: '6V5fBKI',
+    expectedOldTitle: 'فراگمان اول قسمت اول سریال «جواهر» با بازی الچین سانگو و ارتان',
+    newTitle: 'سریال «جواهر»؛ پیش‌نمایش قسمت اول',
+    expectedPlaylist: 'بازی بازی'
+  }),
+  'sh8e7AZ': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'sh8e7AZ',
+    expectedOldTitle: 'دوبله طنز و هیجان انگیز قسمت های باب اسفنجی',
+    newTitle: 'دوبله خنده‌دار شخصیت‌های باب اسفنجی',
+    expectedPlaylist: 'طنز و سرگرمی'
+  }),
+  'c5N7Cmb': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'c5N7Cmb',
+    expectedOldTitle: 'کوتاه آهنگ راسوی کوچولو برای بچه ها',
+    newTitle: 'آواز راسوی کوچولو؛ ترانه‌ای کودکانه',
+    expectedPlaylist: 'موسیقی'
+  }),
+  'u0nRJ5r': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'u0nRJ5r',
+    expectedOldTitle: 'کوتاه آهنگ قایق کوچولو روی آب برای بچه ها',
+    newTitle: 'ترانه کودکانهٔ قایق کوچولو روی آب',
+    expectedPlaylist: 'وسیله نقلیه'
+  }),
+  'JVEfzNu': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'JVEfzNu',
+    expectedOldTitle: 'کوتاه آهنگ کشاورز کوچولو و مزرعه برای بچه ها',
+    newTitle: 'آواز کشاورز کوچولو در مزرعه',
+    expectedPlaylist: 'موسیقی'
+  }),
+  'KLWwCNg': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'KLWwCNg',
+    expectedOldTitle: 'کوتاه آهنگ پل لندن کوچولو برای بچه ها',
+    newTitle: 'ترانه کودکانهٔ پل لندن کوچولو',
+    expectedPlaylist: 'موسیقی'
+  }),
+  'QXzoDhi': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'QXzoDhi',
+    expectedOldTitle: 'کوتاه آهنگ ده تا کوچولو روی تخت برای بچه ها',
+    newTitle: 'ترانه کودکانهٔ ده کوچولو روی تخت',
+    expectedPlaylist: 'موسیقی'
+  }),
+  'sANxzlP': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'sANxzlP',
+    expectedOldTitle: 'بعضی آهنگ‌ها فقط شنیده نمی‌شن، بلکه با تک‌تک کلماتشون به دل آدم',
+    newTitle: 'آهنگی که با کلماتش به دل می‌نشیند',
+    expectedPlaylist: 'موسیقی'
+  }),
+  '6RKP2bY': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: '6RKP2bY',
+    expectedOldTitle: 'تجربه لذت بخش آشپزی و طبیعت گردی در جنگل های گیلان',
+    newTitle: 'آشپزی و طبیعت‌گردی در جنگل‌های گیلان',
+    expectedPlaylist: 'متفرقه'
+  }),
+  'oLiVa4V': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'oLiVa4V',
+    expectedOldTitle: 'موقعیت سال 1384،وقتی اینترنتی نبود که آهنگ مورد علاقه تو به عشقت',
+    newTitle: 'فرستادن آهنگ برای عشق در سال ۱۳۸۴',
+    expectedPlaylist: 'موسیقی'
+  }),
+  'Gp3k9Ma': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'Gp3k9Ma',
+    expectedOldTitle: 'انیمیشن کوتاه: گربه نارنجی، حیوانات بانمک. گربه هوش مصنوعی.',
+    newTitle: 'انیمیشن کوتاه گربه نارنجی با هوش مصنوعی',
+    expectedPlaylist: 'حیوانات'
+  }),
+  '17RV3oq': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: '17RV3oq',
+    expectedOldTitle: 'کارتون گربه آشپز. گربه هوش مصنوعی',
+    newTitle: 'گربه نارنجی در حال آشپزی',
+    expectedPlaylist: 'حیوانات'
+  }),
+  'ISh09S1': Object.freeze({
+    repository: 'Mehran0960/Goushibaaz',
+    videoCode: 'ISh09S1',
+    expectedOldTitle: 'این روبرای آدمای تنها وشکست خؤرده میخونه',
+    newTitle: 'ترانه‌ای آرامش‌بخش برای دل‌شکستگان',
+    expectedPlaylist: 'موسیقی'
   })
 });
 const TITLE_CORRECTION = TITLE_CORRECTIONS['GzVK0hM'];
+
+const TITLE_CORRECTION_BATCHES = Object.freeze({
+  'backfill-20270101': Object.freeze([
+    'GzVK0hM','viQ2U2C','MzlUTlN','Rt3BlFd','OTUkOKJ','Cak0f5H','ojpC4tK',
+    'IqDmh51','ZtP8M8j','JPfBC3D','HguBxDK','tDq3CaS','7Z2cZzc',
+    'RtGr844','kBfjYW2','4t6XaTi','ZmJ9z2v','WWhXOt5','fePVE72','6V5fBKI',
+    'sh8e7AZ','c5N7Cmb','u0nRJ5r','JVEfzNu','KLWwCNg','QXzoDhi','sANxzlP',
+    '6RKP2bY','oLiVa4V','Gp3k9Ma','17RV3oq','ISh09S1'
+  ])
+});
 
 function resolveTitleCorrection(videoCode) {
   const correctionKey = String(videoCode || '').trim().replace(/^run-filo-title-correction:/u, '');
   const correction = TITLE_CORRECTIONS[correctionKey];
   if (!correction) throw new Error('title_correction_video_not_allowlisted');
   return correction;
+}
+
+function resolveTitleCorrectionBatch(batchId) {
+  const key = String(batchId || '').trim().replace(/^run-filo-title-correction:/u, '');
+  const batch = TITLE_CORRECTION_BATCHES[key];
+  return batch ? [...batch] : null;
 }
 
 function assertAuthorizedTarget(repository, ref, videoCode = 'GzVK0hM') {
@@ -289,9 +438,7 @@ function assertOriginalRestored(before, after) {
   assert.deepStrictEqual(after.model.cards, before.model.cards);
 }
 
-async function main() {
-  const repository = process.env.GITHUB_REPOSITORY || '';
-  const correction = resolveTitleCorrection(process.env.FILO_TITLE_CORRECTION_CODE || '');
+async function applyTitleCorrection(repository, correction) {
   assertAuthorizedTarget(repository, process.env.GITHUB_REF || '', correction.videoCode);
   if (!process.env.FILO_USER || !process.env.FILO_PASS) throw new Error('title_correction_filo_credentials_missing');
   readPlaylistState(correction);
@@ -341,19 +488,21 @@ async function main() {
 
     const plan = planTitleCorrection(current.video.title, correction);
     if (plan === 'already_correct') {
-      console.log(JSON.stringify({
+      const result = {
         result: 'already_correct',
         videoCode: correction.videoCode,
         title: correction.newTitle,
         changed: false
-      }));
-      return;
+      };
+      console.log(JSON.stringify(result));
+      return result;
     }
 
     const before = current;
     const snapshot = current.model;
     const token = await getOidcToken();
-    const transactionId = 'goushibaaz-title-' + process.env.GITHUB_RUN_ID + '-' + process.env.GITHUB_RUN_ATTEMPT;
+    const transactionId = 'goushibaaz-title-' + process.env.GITHUB_RUN_ID + '-' +
+      process.env.GITHUB_RUN_ATTEMPT + '-' + correction.videoCode;
     await vaultBackup(token, repository, correction.videoCode, transactionId, snapshot);
 
     // Recheck the publisher immediately before the single video-edit write.
@@ -397,7 +546,7 @@ async function main() {
         String(verificationError.message || verificationError).slice(0, 250));
     }
 
-    console.log(JSON.stringify({
+    const result = {
       result: 'saved_and_verified',
       videoCode: correction.videoCode,
       previousTitle: correction.expectedOldTitle,
@@ -409,12 +558,58 @@ async function main() {
       playlistAssignmentPreserved: true,
       published: false,
       deleted: false
-    }));
+    };
+    console.log(JSON.stringify(result));
+    return result;
   } finally {
     await browser.close().catch(() => {});
   }
 }
 
+
+async function main() {
+  const repository = process.env.GITHUB_REPOSITORY || '';
+  const requested = String(process.env.FILO_TITLE_CORRECTION_CODE || '').trim();
+  const requestedKey = requested.replace(/^run-filo-title-correction:/u, '');
+  const batch = resolveTitleCorrectionBatch(requestedKey);
+  const targetCodes = batch || [requestedKey];
+  if (!targetCodes.length || !targetCodes[0]) throw new Error('title_correction_code_missing');
+  if (repository !== 'Mehran0960/Goushibaaz') throw new Error('title_correction_repository_not_allowlisted');
+  if (process.env.GITHUB_REF !== 'refs/heads/main') throw new Error('title_correction_must_run_on_main');
+
+  const results = [];
+  let stoppedByPublisher = false;
+  for (const videoCode of targetCodes) {
+    const correction = resolveTitleCorrection(videoCode);
+    try {
+      const result = await applyTitleCorrection(repository, correction);
+      results.push(result);
+    } catch (error) {
+      const reason = String(error && error.message || error).slice(0, 500);
+      results.push({ result: 'failed', videoCode, reason });
+      console.error('FILO_TITLE_CORRECTION_ITEM_FAILED', JSON.stringify({ videoCode, reason }));
+      if (/title_correction_publisher_(?:active|queued)|CRITICAL_TITLE_CORRECTION_ROLLBACK_FAILED|title_correction_filo_credentials_missing|title_correction_filo_login_not_verified|title_correction_oidc_|title_correction_vault_/u.test(reason)) {
+        stoppedByPublisher = /title_correction_publisher_(?:active|queued)/u.test(reason);
+        console.error('FILO_TITLE_CORRECTION_BATCH_STOPPED', JSON.stringify({ videoCode, reason }));
+        break;
+      }
+    }
+  }
+
+  const summary = {
+    result: results.some(item => item.result === 'failed') ? 'completed_with_failures' : 'completed',
+    requestedBatch: batch ? requestedKey : null,
+    requestedCount: targetCodes.length,
+    processedCount: results.length,
+    savedAndVerified: results.filter(item => item.result === 'saved_and_verified').length,
+    alreadyCorrect: results.filter(item => item.result === 'already_correct').length,
+    failed: results.filter(item => item.result === 'failed').length,
+    stoppedByPublisher,
+    results
+  };
+  console.log('FILO_TITLE_CORRECTION_BATCH_RESULT', JSON.stringify(summary));
+  if (summary.failed > 0) process.exitCode = 1;
+}
 if (require.main === module) {
   main().catch(error => {
     console.error('FILO_TITLE_CORRECTION_FATAL', String(error && error.message || error).slice(0, 600));
@@ -425,7 +620,9 @@ if (require.main === module) {
 module.exports = {
   TITLE_CORRECTION,
   TITLE_CORRECTIONS,
+  TITLE_CORRECTION_BATCHES,
   resolveTitleCorrection,
+  resolveTitleCorrectionBatch,
   assertAuthorizedTarget,
   planTitleCorrection,
   metadataWithoutTitle,

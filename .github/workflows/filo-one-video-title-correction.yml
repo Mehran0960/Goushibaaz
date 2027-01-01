@@ -11,6 +11,10 @@ on:
   issues:
     types: [opened]
 
+concurrency:
+  group: filo-title-maintenance-${{ github.event_name == 'issues' && 'account' || github.run_id }}
+  cancel-in-progress: false
+
 permissions:
   contents: read
   issues: write
@@ -55,10 +59,11 @@ jobs:
        github.event.issue.title == 'run-filo-title-correction:JPfBC3D' ||
        github.event.issue.title == 'run-filo-title-correction:HguBxDK' ||
        github.event.issue.title == 'run-filo-title-correction:tDq3CaS' ||
-       github.event.issue.title == 'run-filo-title-correction:7Z2cZzc') &&
+       github.event.issue.title == 'run-filo-title-correction:7Z2cZzc' ||
+       github.event.issue.title == 'run-filo-title-correction:backfill-20270101') &&
       github.event.issue.body == 'run-filo-title-correction'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     permissions:
       contents: read
       issues: write
@@ -101,5 +106,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
-          gh issue comment "$ISSUE_NUMBER" --body "The single-video title correction was verified. Only the title was changed; the existing playlist assignment and other metadata were preserved."
+          gh issue comment "$ISSUE_NUMBER" --body "The title-correction batch finished. Each saved item has an individual encrypted backup and title-only verification. Items with mismatched live metadata were skipped and reported; existing playlist assignments and other metadata were preserved."
           gh issue close "$ISSUE_NUMBER"
