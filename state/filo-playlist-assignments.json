@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2027-01-01T18:17:16.173Z",
+  "updatedAt": "2027-01-01T19:19:26.275Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -37154,8 +37154,8 @@
     }
   ],
   "lastRun": {
-    "at": "2027-01-01T18:17:16.173Z",
-    "result": "skipped_publisher_active",
+    "at": "2027-01-01T19:19:26.275Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": false,
     "accountPagesScanned": 0,
     "accountRowsSeen": 0,
@@ -37165,12 +37165,23 @@
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "activePublisherRuns": [
-      {
-        "id": 53179189183,
-        "status": "in_progress",
-        "createdAt": "2027-01-01T18:16:42Z"
+    "publicationWindow": {
+      "pause": false,
+      "reason": "publication_window_open",
+      "nextAllowedAt": null,
+      "remainingMs": null,
+      "cadence": {
+        "allowed": true,
+        "status": "allowed",
+        "todayCount": 33,
+        "maxDaily": 36,
+        "minGapMs": 2400000,
+        "lastOperationAt": "2027-01-01T18:16:10.834Z",
+        "lastSuccessfulPublicationAt": "2027-01-01T18:16:21.517Z",
+        "nextAllowedAt": null,
+        "remainingMs": 0
       }
-    ]
+    },
+    "error": "filo_login_api_rejected:{\"httpStatus\":500,\"responseKeys\":[],\"explicitApiRejection\":false}"
   }
 }
