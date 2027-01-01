@@ -139,6 +139,12 @@ assert.equal(thumbnailFrameQualityIsAcceptable({
 }), false, 'a nearly uniform black frame must be rejected even when image dimensions are valid');
 assert.equal(thumbnailFrameQualityIsAcceptable({
   sampleCount: 144,
+  meanLuminance: 1.56,
+  darkPixelRatio: 0.986,
+  luminanceStdDev: 12.73
+}), false, 'near-black screenshots with a few bright UI pixels must be rejected even when variance exceeds the old threshold');
+assert.equal(thumbnailFrameQualityIsAcceptable({
+  sampleCount: 144,
   meanLuminance: 11,
   darkPixelRatio: 0.70,
   luminanceStdDev: 21
