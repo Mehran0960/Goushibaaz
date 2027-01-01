@@ -12,7 +12,6 @@ const {
   metadataWithoutTitle,
   assertTitleOnlyChange,
   assertOriginalRestored,
-  shouldStopAfterTitleSave,
   buildTitleCorrectionPayload,
   buildTitleRollbackPayload,
   isBlockingPublisherRun
@@ -32,14 +31,7 @@ assert.equal(isBlockingPublisherRun({ status: 'queued', event: 'pull_request' })
 assert.equal(isBlockingPublisherRun({ status: 'completed', event: 'schedule' }), false,
   'a completed publisher run must not block title maintenance');
 
-assert.equal(shouldStopAfterTitleSave(0, 1), false,
-  'a deferred maintenance run must not stop before a verified title save');
-assert.equal(shouldStopAfterTitleSave(1, 1), true,
-  'a deferred maintenance run must stop immediately after one verified title save');
-assert.equal(shouldStopAfterTitleSave(2, 1), true,
-  'the one-save limit must remain enforced if more than one save is counted');
-assert.equal(shouldStopAfterTitleSave(1, 0), false,
-  'manual batch execution remains unlimited when the save limit is unset');
+// Historical maintenance is intentionally unlimited per safe idle window.
 
 assertAuthorizedTarget('Mehran0960/Goushibaaz', 'refs/heads/main');
 assert.equal(TITLE_CORRECTION.videoCode, 'GzVK0hM');
