@@ -21,15 +21,18 @@ concurrency:
 
 jobs:
   dispatch:
-    if: >-
-      ${{ github.event_name != 'workflow_run' ||
-        (github.event.workflow_run.head_branch == 'main' &&
-         (github.event.workflow_run.conclusion == 'success' ||
-          (github.event.workflow_run.name == 'Filo native authorized republisher' &&
-           github.event.workflow_run.conclusion != 'cancelled'))) }}
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
+      - name: Record watchdog trigger context
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SOURCE_WORKFLOW: ${{ github.event.workflow_run.name || '' }}
+          SOURCE_EVENT: ${{ github.event.workflow_run.event || '' }}
+          SOURCE_CONCLUSION: ${{ github.event.workflow_run.conclusion || '' }}
+          SOURCE_BRANCH: ${{ github.event.workflow_run.head_branch || '' }}
+        run: |
+          echo "FILO_WATCHDOG_TRIGGER event=$EVENT_NAME source_workflow=$SOURCE_WORKFLOW source_event=$SOURCE_EVENT source_conclusion=$SOURCE_CONCLUSION source_branch=$SOURCE_BRANCH"
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
