@@ -88,14 +88,15 @@ const recoverySnapshot = {
 const recoveryPayload = buildTitleCorrectionPayload(recoverySnapshot, recoveryCorrection);
 assert.equal(recoveryPayload.title, recoveryCorrection.newTitle);
 assert.equal(recoveryPayload.category_id, 21);
-assert.equal(recoveryPayload.jost_save_cards, true,
-  'the complete model save path must be used to retain category fields');
+assert.equal(recoveryPayload.jost_save_cards, false,
+  'title updates must use the normal metadata-save branch, not the card-only save branch');
 assert.deepEqual(recoveryPayload.cards, recoverySnapshot.cards,
   'the existing card array must be sent unchanged');
 const recoveryRollbackPayload = buildTitleRollbackPayload(recoverySnapshot);
 assert.equal(recoveryRollbackPayload.title, recoverySnapshot.title);
 assert.equal(recoveryRollbackPayload.category_id, 0);
-assert.equal(recoveryRollbackPayload.jost_save_cards, true);
+assert.equal(recoveryRollbackPayload.jost_save_cards, false,
+  'rollback must also use the normal metadata-save branch');
 const recoveryVideoBase = { title: recoverySnapshot.title, category_id: 0 };
 const recoveryBefore = {
   video: { ...recoveryVideoBase },
@@ -234,11 +235,13 @@ const rawVideo = {
   subtitle_file_name: ''
 };
 const beforeModel = buildFormModel(rawVideo, false);
-const afterModel = { ...beforeModel, title: TITLE_CORRECTION.newTitle, jost_save_cards: true };
+const afterModel = { ...beforeModel, title: TITLE_CORRECTION.newTitle, jost_save_cards: false };
 const before = { video: rawVideo, model: beforeModel };
 const after = { video: { ...rawVideo, title: TITLE_CORRECTION.newTitle }, model: afterModel };
 
 assert.deepEqual(metadataWithoutTitle(beforeModel), metadataWithoutTitle(afterModel));
+assert.equal(afterModel.jost_save_cards, false,
+  'a title-only save must not enter Filo card-editor save mode');
 assertTitleOnlyChange(before, after, TITLE_CORRECTION.newTitle);
 assertOriginalRestored(before, { video: rawVideo, model: beforeModel });
 
