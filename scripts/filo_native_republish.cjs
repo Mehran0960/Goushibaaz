@@ -4357,33 +4357,262 @@ async function inspectThumbnailFrameDataUrl(page,dataUrl) {
  },dataUrl);
 }
 
-async function capturePlayerPosterDataUrl(page) {
- return page.locator('#plr video').first().evaluate(async video=>{
-  if(!video)return null;
-  const sources=[
-   video.poster,
-   ...Array.from(video.parentElement?.querySelectorAll('img')||[])
-    .map(image=>image.currentSrc||image.src)
-  ].filter(Boolean);
-  for(const source of [...new Set(sources)]){
-   try{
-    const response=await fetch(source,{credentials:'include'});
-    if(!response.ok)continue;
-    const blob=await response.blob();
-    if(!/^image\//i.test(String(blob.type||'')))continue;
-    const dataUrl=await new Promise(resolve=>{
-     const reader=new FileReader();
-     reader.onload=()=>resolve(typeof reader.result==='string'?reader.result:null);
-     reader.onerror=()=>resolve(null);
-     reader.readAsDataURL(blob);
-    });
-    if(dataUrl&&/^data:image\/(?:png|jpe?g);base64,/i.test(dataUrl))return dataUrl;
-   }catch{}
-  }
+function collectThumbnailImageUrls(...sources) {
+ const output=[];
+ const seen=new Set();
+ const includeKey=/(?:poster|thumb(?:nail)?|cover|image|preview|picture|snapshot|still|photo)/i;
+ const excludeKey=/(?:avatar|profile|logo|icon|emoji|sprite|favicon|author|user|channel)/i;
+ const normalize=value=>{
+  const raw=String(value||'').trim().replace(/&amp;/g,'&');
+  if(/^data:image\/(?:png|jpe?g);base64,/i.test(raw))return raw;
+  if(raw.startsWith('//'))return 'https:'+raw;
+  if(raw.startsWith('/')&&!raw.startsWith('//'))return 'https://ifilo.net'+raw;
+  if(/^https:\/\//i.test(raw))return raw;
   return null;
- }).catch(()=>null);
+ };
+ let visitedNodes=0;
+ const visit=(value,path,depth)=>{
+  if(output.length>=20||depth>6||visitedNodes>500)return;
+  if(typeof value==='string'){
+   const pathText=path.join('.');
+   if(!includeKey.test(pathText)||excludeKey.test(pathText))return;
+   const url=normalize(value);
+   if(url&&!seen.has(url)){
+    seen.add(url);
+    output.push(url);
+   }
+   return;
+  }
+  if(!value||typeof value!=='object')return;
+  visitedNodes++;
+  if(Array.isArray(value)){
+   for(const item of value)visit(item,path,depth+1);
+   return;
+  }
+  for(const [key,item] of Object.entries(value)){
+   visit(item,[...path,String(key)],depth+1);
+   if(output.length>=20||visitedNodes>500)break;
+  }
+ };
+ for(const value of sources)visit(value,[],0);
+ return output.slice(0,12);
 }
 
+async function capturePlayerPosterDataUrl(page,...metadataSources) {
+ const domCandidates=await page.evaluate(()=>{
+  const found=[];
+  const seen=new Set();
+  const blocked=/avatar|profile|logo|icon|emoji|sprite|favicon|author|user|channel/i;
+  const normalize=value=>{
+   const raw=String(value||'').trim();
+   if(!raw)return null;
+   try{
+    if(/^data:image\/(?:png|jpe?g);base64,/i.test(raw))return raw;
+    const url=new URL(raw,location.href);
+    if(url.protocol!=='https:')return null;
+    return url.href;
+   }catch{return null;}
+  };
+  const add=(raw,kind,score=0)=>{
+   const url=normalize(raw);
+   if(!url||seen.has(url))return;
+   seen.add(url);
+   found.push({url,kind,score:Number(score)||0});
+  };
+  const player=document.querySelector('#plr');
+  if(player){
+   for(const video of player.querySelectorAll('video')){
+    add(video.poster||video.getAttribute('poster'),'video_poster',100000000);
+    for(const attr of ['data-poster','data-thumbnail','data-thumb','data-cover','data-preview']){
+     add(video.getAttribute(attr),'video_'+attr,90000000);
+    }
+   }
+   const collectImages=(root,sourcePrefix,minimumWidth,minimumHeight)=>{
+    for(const image of root.querySelectorAll('img')){
+     const rect=image.getBoundingClientRect();
+     const style=getComputedStyle(image);
+     const identity=[
+      image.alt||'',image.id||'',String(image.className||''),image.currentSrc||image.src||''
+     ].join(' ');
+     if(blocked.test(identity)||style.display==='none'||style.visibility==='hidden'||
+        Number(style.opacity||1)<=0||rect.width<minimumWidth||rect.height<minimumHeight)continue;
+     const width=Math.max(Number(image.naturalWidth)||0,rect.width);
+     const height=Math.max(Number(image.naturalHeight)||0,rect.height);
+     const aspect=width/Math.max(1,height);
+     if(aspect<1.2||aspect>2.5)continue;
+     add(image.currentSrc||image.src,sourcePrefix+'_image',width*height);
+    }
+   };
+   collectImages(player,'player',160,90);
+   let ancestor=player.parentElement;
+   for(let depth=0;ancestor&&depth<2;depth++,ancestor=ancestor.parentElement){
+    const identity=String(ancestor.id||'')+' '+String(ancestor.className||'');
+    if(!/(?:video|player|preview|poster|thumb|cover|republish)/i.test(identity))continue;
+    collectImages(ancestor,'player_wrapper',240,135);
+   }
+   for(const element of [player,...player.querySelectorAll('*')]){
+    const identity=String(element.id||'')+' '+String(element.className||'');
+    const rect=element.getBoundingClientRect();
+    if(blocked.test(identity)||rect.width<160||rect.height<90)continue;
+    for(const attr of ['data-poster','data-thumbnail','data-thumb','data-cover','data-preview','data-image']){
+     add(element.getAttribute(attr),'player_attribute',rect.width*rect.height);
+    }
+    if(/(?:poster|thumb|cover|preview|video)/i.test(identity)){
+     const background=getComputedStyle(element).backgroundImage||'';
+     for(const match of background.matchAll(/url\((['"]?)(.*?)\1\)/g)){
+      add(match[2],'player_background',rect.width*rect.height);
+     }
+    }
+   }
+  }
+  for(const meta of document.querySelectorAll(
+   'meta[property="og:image"],meta[name="twitter:image"],meta[name="twitter:image:src"],link[rel="image_src"]'
+  )){
+   add(meta.content||meta.href,'page_meta_image',1000);
+  }
+  return found.sort((a,b)=>b.score-a.score).slice(0,12);
+ });
+ const metadataCandidates=collectThumbnailImageUrls(...metadataSources)
+  .map(url=>({url,kind:'candidate_metadata',score:0}));
+ const candidates=[];
+ const seen=new Set();
+ for(const item of [...domCandidates,...metadataCandidates]){
+  if(!item||!item.url||seen.has(item.url))continue;
+  seen.add(item.url);
+  candidates.push(item);
+ }
+ const isUsable=async dataUrl=>{
+  if(!/^data:image\/(?:png|jpe?g);base64,/i.test(String(dataUrl||'')))return false;
+  const metrics=await inspectThumbnailFrameDataUrl(page,dataUrl).catch(()=>null);
+  return thumbnailFrameQualityIsAcceptable(metrics);
+ };
+ const fetchAsDataUrl=async source=>page.evaluate(async url=>{
+  if(/^data:image\/(?:png|jpe?g);base64,/i.test(String(url||'')))return url;
+  let parsed;
+  try{parsed=new URL(url,location.href);}catch{return null;}
+  if(parsed.protocol!=='https:')return null;
+  try{
+   const sameOrigin=parsed.origin===location.origin;
+   const response=await fetch(parsed.href,{
+    credentials:sameOrigin?'include':'omit',
+    mode:'cors',
+    cache:'no-store',
+    signal:AbortSignal.timeout(4500)
+   });
+   if(!response.ok)return null;
+   const blob=await response.blob();
+   if(!/^image\//i.test(String(blob.type||''))||blob.size<1000||blob.size>10000000)return null;
+   const dataUrl=await new Promise(resolve=>{
+    const reader=new FileReader();
+    reader.onload=()=>resolve(typeof reader.result==='string'?reader.result:null);
+    reader.onerror=()=>resolve(null);
+    reader.readAsDataURL(blob);
+   });
+   if(/^data:image\/(?:png|jpe?g);base64,/i.test(String(dataUrl||'')))return dataUrl;
+   if(!/^data:image\//i.test(String(dataUrl||'')))return null;
+   const image=new Image();
+   image.src=dataUrl;
+   try{await image.decode();}catch{return null;}
+   if(!image.naturalWidth||!image.naturalHeight)return null;
+   const canvas=document.createElement('canvas');
+   canvas.width=image.naturalWidth;
+   canvas.height=image.naturalHeight;
+   const context=canvas.getContext('2d');
+   if(!context)return null;
+   context.drawImage(image,0,0);
+   return canvas.toDataURL('image/jpeg',0.92);
+  }catch{return null;}
+ },source).catch(()=>null);
+ const screenshotAsDataUrl=async(source,index)=>{
+  if(!/^https:\/\//i.test(String(source||'')))return null;
+  const marker='filo-thumbnail-probe-'+index;
+  const probe=await page.evaluate(async({url,marker})=>{
+   const image=document.createElement('img');
+   image.setAttribute('data-filo-thumbnail-probe',marker);
+   image.alt='';
+   image.decoding='async';
+   image.style.cssText=[
+    'position:fixed','left:8px','top:8px','z-index:2147483647',
+    'display:block','max-width:1280px','max-height:720px',
+    'width:auto','height:auto','object-fit:contain',
+    'background:#fff','pointer-events:none'
+   ].join(';');
+   document.body.appendChild(image);
+   image.src=url;
+   const loaded=await Promise.race([
+    image.decode().then(()=>true).catch(()=>false),
+    new Promise(resolve=>setTimeout(()=>resolve(false),3500))
+   ]);
+   return {
+    loaded:Boolean(loaded&&image.naturalWidth>=240&&image.naturalHeight>=135),
+    width:image.naturalWidth||0,
+    height:image.naturalHeight||0
+   };
+  },{url:source,marker}).catch(()=>({loaded:false}));
+  if(!probe.loaded){
+   await page.locator('[data-filo-thumbnail-probe="'+marker+'"]').evaluate(node=>node.remove()).catch(()=>{});
+   return null;
+  }
+  try{
+   const bytes=await page.locator('[data-filo-thumbnail-probe="'+marker+'"]').screenshot({
+    type:'png',timeout:5000
+   });
+   return bytes&&bytes.length>1000?'data:image/png;base64,'+bytes.toString('base64'):null;
+  }catch{return null;}
+  finally{
+   await page.locator('[data-filo-thumbnail-probe="'+marker+'"]').evaluate(node=>node.remove()).catch(()=>{});
+  }
+ };
+ for(let index=0;index<Math.min(candidates.length,12);index++){
+  const candidate=candidates[index];
+  const direct=await fetchAsDataUrl(candidate.url);
+  if(direct&&await isUsable(direct))return direct;
+  if(index<4){
+   const screenshot=await screenshotAsDataUrl(candidate.url,index);
+   if(screenshot&&await isUsable(screenshot))return screenshot;
+  }
+ }
+ return null;
+}
+
+async function inspectPlayerThumbnailDiagnostics(page) {
+ return page.evaluate(()=>{
+  const sanitize=value=>{
+   try{
+    const url=new URL(value,location.href);
+    return {host:url.hostname,path:url.pathname};
+   }catch{return null;}
+  };
+  const player=document.querySelector('#plr');
+  const videos=player?[...player.querySelectorAll('video')]:[];
+  const images=player?[...player.querySelectorAll('img')]:[];
+  return {
+   playerPresent:Boolean(player),
+   videoCount:videos.length,
+   videos:videos.slice(0,4).map(video=>({
+    readyState:Number(video.readyState)||0,
+    networkState:Number(video.networkState)||0,
+    width:Number(video.videoWidth)||0,
+    height:Number(video.videoHeight)||0,
+    duration:Number.isFinite(video.duration)?Number(video.duration):null,
+    currentSrc:sanitize(video.currentSrc||video.src),
+    poster:sanitize(video.poster),
+    errorCode:video.error&&Number(video.error.code)||null
+   })),
+   playerImageCount:images.length,
+   images:images.slice(0,8).map(image=>({
+    width:Number(image.naturalWidth)||0,
+    height:Number(image.naturalHeight)||0,
+    src:sanitize(image.currentSrc||image.src),
+    alt:String(image.alt||'').slice(0,80),
+    className:String(image.className||'').slice(0,100)
+   })),
+   metaImageCount:document.querySelectorAll(
+    'meta[property="og:image"],meta[name="twitter:image"],meta[name="twitter:image:src"]'
+   ).length
+  };
+ }).catch(error=>({diagnosticError:String(error&&error.message||error).slice(0,160)}));
+}
 async function captureVideoFrameDataUrl(page) {
  const canvasFrame=await page.locator('#plr video').first().evaluate(video=>{
   if(!video||video.readyState<2||!video.videoWidth||!video.videoHeight)return null;
@@ -5570,10 +5799,32 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
     report.thumbnailPreparationError=String(error&&error.message||error).slice(0,180);
   }
   if(!thumbnailSelection||!thumbnailSelection.coverFrameDataUrl) {
-    // Do not retry the same current video frame after the multi-time scan failed.
-    // The only fallback here is a separately supplied player poster, validated
-    // with the same pixel-quality gate. Otherwise this candidate is skipped.
-    const fallbackPoster=await capturePlayerPosterDataUrl(page).catch(()=>null);
+    // When the player has not reached decoded-frame readiness, make one bounded
+    // screenshot attempt of the visible video element. It remains subject to the
+    // same non-black visual-quality gate as decoded frames.
+    const lateVideoCapture=await captureVideoFrameDataUrl(page).catch(()=>null);
+    if(lateVideoCapture&&lateVideoCapture.dataUrl&&
+       thumbnailFrameQualityIsAcceptable(lateVideoCapture.quality)){
+      thumbnailSelection=recordThumbnailSelection(report,{
+        strategy:'late_visible_video_element_fallback_v1',
+        fallback:true,
+        reason:null,
+        framesAnalyzed:1,
+        usableFrames:1,
+        selectedTimeSeconds:null,
+        selectedFrameSource:lateVideoCapture.source||'video_element_screenshot',
+        quality:lateVideoCapture.quality,
+        qualityScore:lateVideoCapture.score||thumbnailFrameQualityScore(lateVideoCapture.quality),
+        coverFrameDataUrl:lateVideoCapture.dataUrl
+      });
+    }
+  }
+  if(!thumbnailSelection||!thumbnailSelection.coverFrameDataUrl) {
+    // Inspect the entire actual player, page preview metadata, and the same
+    // candidate's API metadata. Cross-origin image URLs are captured as rendered
+    // images when CORS prevents a byte fetch; every result still passes the
+    // unchanged visual-quality gate before it can enter the publish payload.
+    const fallbackPoster=await capturePlayerPosterDataUrl(page,candidate,sourceVideo,detail.root).catch(()=>null);
     const fallbackQuality=fallbackPoster
       ? await inspectThumbnailFrameDataUrl(page,fallbackPoster).catch(()=>null)
       : null;
@@ -5581,19 +5832,20 @@ async function prepareAndPublish(page, candidate, detail, report, beforeSubmit =
       fallbackPoster&&thumbnailFrameQualityIsAcceptable(fallbackQuality)
     );
     thumbnailSelection=recordThumbnailSelection(report,{
-      strategy:'validated_poster_only_fallback_v2',
+      strategy:'player_and_candidate_metadata_image_fallback_v3',
       fallback:true,
-      reason:fallbackPosterUsable?null:
-        (fallbackPoster?'poster_frame_near_black_or_unreadable':
-          (thumbnailSelection&&thumbnailSelection.reason)||'no_scanned_frame_or_usable_poster'),
+      reason:fallbackPosterUsable?null:'no_visually_usable_player_or_metadata_image',
       framesAnalyzed:thumbnailSelection&&thumbnailSelection.framesAnalyzed||0,
       usableFrames:thumbnailSelection&&thumbnailSelection.usableFrames||0,
-      selectedFrameSource:fallbackPosterUsable?'player_poster':null,
+      selectedFrameSource:fallbackPosterUsable?'player_or_candidate_metadata_image':null,
       quality:fallbackPosterUsable?fallbackQuality:
         (thumbnailSelection&&thumbnailSelection.quality)||fallbackQuality,
       qualityScore:fallbackPosterUsable?thumbnailFrameQualityScore(fallbackQuality):null,
       coverFrameDataUrl:fallbackPosterUsable?fallbackPoster:null
     });
+  }
+  if(!thumbnailSelection||!thumbnailSelection.coverFrameDataUrl){
+    report.thumbnailCaptureDiagnostics=await inspectPlayerThumbnailDiagnostics(page).catch(()=>null);
   }
 
   // Cover controls are best-effort only; they must never block a publication.
