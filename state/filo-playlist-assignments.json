@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2027-01-01T03:49:37.721Z",
+  "updatedAt": "2027-01-01T04:11:37.467Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -36703,45 +36703,47 @@
       "playlistId": "1729629885389108",
       "lastError": null,
       "processedAt": "2027-01-01T03:49:22.875Z"
+    },
+    {
+      "code": "ie05wE3",
+      "title": "طنز خنده دار. انیمیشن کوتاه. گربه هوش مصنوعی. جالب",
+      "description": "کلیپ طنز خنده دار. انیمیشن کوتاه. گربه هوش مصنوعی. جالب\n\n👍 خوشت اومد؟ لایک کن و گوشی‌باز رو در فیلو دنبال کن.",
+      "sourceTitle": "کلیپ طنز خنده دار. انیمیشن کوتاه . گربه هوش مصنوعی . جالب",
+      "sourceDescription": "",
+      "submittedAt": "2027-01-01T04:11:04.993Z",
+      "createdAtRaw": "",
+      "priorityMs": 1798776664993,
+      "sourceOrder": null,
+      "sources": [
+        "native-ledger"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "nextAttemptAt": null,
+      "playlistName": null,
+      "playlistId": null,
+      "lastError": null,
+      "processedAt": null
     }
   ],
   "lastRun": {
-    "at": "2027-01-01T03:49:37.721Z",
-    "result": "failed_open_for_publication",
-    "inventoryComplete": true,
-    "accountPagesScanned": 1,
-    "accountRowsSeen": 24,
+    "at": "2027-01-01T04:11:37.467Z",
+    "result": "skipped_publisher_active",
+    "inventoryComplete": false,
+    "accountPagesScanned": 0,
+    "accountRowsSeen": 0,
     "discoveredCandidates": 0,
-    "queuedBefore": 29,
-    "queuedAfter": 22,
-    "assignedThisRun": 7,
+    "queuedBefore": 23,
+    "queuedAfter": 23,
+    "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "publicationWindow": {
-      "pause": false,
-      "reason": "publication_not_due_yet",
-      "nextAllowedAt": "2027-01-01T04:09:09.056Z",
-      "remainingMs": 1207282,
-      "cadence": {
-        "allowed": false,
-        "status": "publication_cooldown",
-        "todayCount": 35,
-        "maxDaily": 36,
-        "minGapMs": 2400000,
-        "lastOperationAt": "2027-01-01T03:28:57.565Z",
-        "lastSuccessfulPublicationAt": "2027-01-01T03:29:09.056Z",
-        "nextAllowedAt": "2027-01-01T04:09:09.056Z",
-        "remainingMs": 1207282
+    "activePublisherRuns": [
+      {
+        "id": 53086728107,
+        "status": "in_progress",
+        "createdAt": "2027-01-01T04:11:25Z"
       }
-    },
-    "playlistCount": 30,
-    "lastVideo": {
-      "code": "etaFh3i",
-      "title": "آموزش نکات کلیدی و کاربردی",
-      "playlist": "آموزشی",
-      "status": "assigned",
-      "reason": null
-    },
-    "error": "filo_edit_write_rejected_http_200"
+    ]
   }
 }
