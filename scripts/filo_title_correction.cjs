@@ -571,6 +571,13 @@ async function applyTitleCorrection(repository, correction) {
 }
 
 
+function shouldStopAfterTitleSave(savedAndVerified, maxSaves) {
+  const completed = Number(savedAndVerified);
+  const limit = Number(maxSaves);
+  return Number.isFinite(completed) && completed >= 1 &&
+    Number.isFinite(limit) && limit > 0 && completed >= Math.floor(limit);
+}
+
 async function main() {
   const repository = process.env.GITHUB_REPOSITORY || '';
   const requested = String(process.env.FILO_TITLE_CORRECTION_CODE || '').trim();
@@ -583,11 +590,26 @@ async function main() {
 
   const results = [];
   let stoppedByPublisher = false;
+  let savedAndVerified = 0;
+  const rawMaxSaves = Number(process.env.FILO_TITLE_CORRECTION_MAX_SAVES || 0);
+  const maxVerifiedSaves = Number.isFinite(rawMaxSaves) && rawMaxSaves > 0
+    ? Math.floor(rawMaxSaves) : 0;
   for (const videoCode of targetCodes) {
     const correction = resolveTitleCorrection(videoCode);
     try {
       const result = await applyTitleCorrection(repository, correction);
       results.push(result);
+      if (result.result === 'saved_and_verified') {
+        savedAndVerified += 1;
+        if (shouldStopAfterTitleSave(savedAndVerified, maxVerifiedSaves)) {
+          console.log('FILO_TITLE_CORRECTION_PAUSED_AFTER_VERIFIED_SAVE', JSON.stringify({
+            savedAndVerified,
+            maxVerifiedSaves,
+            remainingAllowlistedCandidates: targetCodes.length - results.length
+          }));
+          break;
+        }
+      }
     } catch (error) {
       const reason = String(error && error.message || error).slice(0, 500);
       results.push({ result: 'failed', videoCode, reason });
@@ -609,6 +631,7 @@ async function main() {
     alreadyCorrect: results.filter(item => item.result === 'already_correct').length,
     failed: results.filter(item => item.result === 'failed').length,
     stoppedByPublisher,
+    maxVerifiedSavesPerRun: maxVerifiedSaves || null,
     results
   };
   console.log('FILO_TITLE_CORRECTION_BATCH_RESULT', JSON.stringify(summary));
@@ -633,6 +656,7 @@ module.exports = {
   assertTitleOnlyChange,
   assertOriginalRestored,
   isBlockingPublisherRun,
+  shouldStopAfterTitleSave,
   buildTitleCorrectionPayload,
   buildTitleRollbackPayload
 };
