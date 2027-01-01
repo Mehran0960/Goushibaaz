@@ -7944,6 +7944,7 @@ module.exports = {
   categoryApiErrorHint,
   buildUnconfirmedSubmissionResult,
   composeFiloCoverDataUrl,
+  capturePlayerPosterDataUrl,
   dailyCount,
   publicationOperationTimestamp,
   isPublicationOperation,
