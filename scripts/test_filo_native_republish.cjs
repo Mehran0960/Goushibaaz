@@ -27,6 +27,9 @@ const {
   cleanRepostDescription,
   policyTextRiskReason,
   imageDimensionsFromDataUrl,
+  thumbnailFrameQualityIsAcceptable,
+  thumbnailFrameQualityScore,
+  thumbnailFrameTargetTimes,
   createRepostMetadata,
   normalizeComparable,
   detailGate,
@@ -121,6 +124,44 @@ const {
   isCandidateLevelFiloRejection,
   buildFiloRejectionAuditRecord
 } = require('./filo_native_republish.cjs');
+
+assert.equal(thumbnailFrameQualityIsAcceptable({
+  sampleCount: 144,
+  meanLuminance: 0.2,
+  darkPixelRatio: 1,
+  luminanceStdDev: 0.3
+}), false, 'a completely black decoded player frame must never be accepted as a cover');
+assert.equal(thumbnailFrameQualityIsAcceptable({
+  sampleCount: 144,
+  meanLuminance: 4.5,
+  darkPixelRatio: 0.985,
+  luminanceStdDev: 3.2
+}), false, 'a nearly uniform black frame must be rejected even when image dimensions are valid');
+assert.equal(thumbnailFrameQualityIsAcceptable({
+  sampleCount: 144,
+  meanLuminance: 11,
+  darkPixelRatio: 0.70,
+  luminanceStdDev: 21
+}), true, 'low-light footage with visible texture must remain eligible');
+assert.equal(thumbnailFrameQualityIsAcceptable({
+  sampleCount: 144,
+  meanLuminance: 76,
+  darkPixelRatio: 0.28,
+  luminanceStdDev: 42
+}), true, 'a normally exposed video frame must be eligible');
+assert.equal(Number.isFinite(thumbnailFrameQualityScore({
+  sampleCount: 144, meanLuminance: 76, darkPixelRatio: 0.28, luminanceStdDev: 42
+})), true, 'visually usable frames receive a comparable quality score');
+assert.equal(thumbnailFrameQualityScore({
+  sampleCount: 144, meanLuminance: 0, darkPixelRatio: 1, luminanceStdDev: 0
+}), Number.NEGATIVE_INFINITY, 'black frames cannot win thumbnail frame selection');
+assert.deepEqual(thumbnailFrameTargetTimes(100), [8, 18, 32],
+  'frame sampling must scan multiple meaningful positions instead of always selecting the first four seconds');
+assert.deepEqual(thumbnailFrameTargetTimes(2), [0.16, 0.36, 0.64],
+  'short videos receive distinct safe sample positions');
+assert.deepEqual(thumbnailFrameTargetTimes(0), [],
+  'unknown-duration videos cannot produce a blind frame seek');
+
 
 assert.equal(classifyAudienceFit({
   title: 'نیما نوب سگ/قسمت جدید/از خفن ترین بانک سرقت کردیم(جی تی ای وی)/پایان فصل ۳'
