@@ -188,8 +188,14 @@ for (const [code, oldTitle, newTitle, playlist] of auditedBackfills) {
 }
 const backfillCodes = resolveTitleCorrectionBatch('backfill-20270101');
 assert.deepEqual(backfillCodes, TITLE_CORRECTION_BATCHES['backfill-20270101']);
-assert.equal(backfillCodes.length, auditedBackfills.length,
-  'the one-off batch must include each individually validated correction exactly once');
+const expectedBatchCodes = new Set([
+  'GzVK0hM','viQ2U2C','MzlUTlN',
+  ...auditedBackfills.map(([code]) => code)
+]);
+assert.equal(backfillCodes.length, 32,
+  'the historical batch must contain all 13 previously audited and 19 newly audited codes');
+assert.deepEqual(new Set(backfillCodes), expectedBatchCodes,
+  'the batch must exactly match the individually validated correction set');
 assert.equal(new Set(backfillCodes).size, backfillCodes.length,
   'the historical title batch must not contain duplicate video codes');
 assert.equal(resolveTitleCorrectionBatch('unknown-batch'), null);
