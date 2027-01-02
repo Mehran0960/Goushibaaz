@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-12-23T20:06:56.463Z",
-  "updatedAt": "2027-01-02T00:48:37.591Z",
+  "updatedAt": "2027-01-02T02:15:03.041Z",
   "ledgerSeeded": true,
   "inventoryComplete": true,
   "accountScan": {
@@ -37168,8 +37168,8 @@
     }
   ],
   "lastRun": {
-    "at": "2027-01-02T00:48:37.591Z",
-    "result": "skipped_publisher_active",
+    "at": "2027-01-02T02:15:03.041Z",
+    "result": "failed_open_for_publication",
     "inventoryComplete": false,
     "accountPagesScanned": 0,
     "accountRowsSeen": 0,
@@ -37179,12 +37179,23 @@
     "assignedThisRun": 0,
     "alreadyCorrectThisRun": 0,
     "skippedThisRun": 0,
-    "activePublisherRuns": [
-      {
-        "id": 53225180896,
-        "status": "in_progress",
-        "createdAt": "2027-01-02T00:48:04Z"
+    "publicationWindow": {
+      "pause": false,
+      "reason": "publication_window_open",
+      "nextAllowedAt": null,
+      "remainingMs": null,
+      "cadence": {
+        "allowed": true,
+        "status": "allowed",
+        "todayCount": 23,
+        "maxDaily": 36,
+        "minGapMs": 2400000,
+        "lastOperationAt": "2027-01-01T18:16:10.834Z",
+        "lastSuccessfulPublicationAt": "2027-01-01T18:16:21.517Z",
+        "nextAllowedAt": null,
+        "remainingMs": 0
       }
-    ]
+    },
+    "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://ifilo.net/login?m=3&r=%2Fupload\nCall log:\n  - navigating to \"https://ifilo.net/login?m=3&r=%2Fupload\", waiting until \"domcontentloaded\"\n"
   }
 }
